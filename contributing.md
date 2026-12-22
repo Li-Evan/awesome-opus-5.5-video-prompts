@@ -2,105 +2,87 @@
 
 **English** · [简体中文](contributing.zh-CN.md)
 
-Thanks for helping build the most useful library of prompts people used to make videos with Claude Opus 5.5. By contributing you agree to follow the [Code of Conduct](code-of-conduct.md).
+Thanks for helping build the most useful library of real AI video work and how it was prompted. By contributing you agree to follow the [Code of Conduct](code-of-conduct.md).
 
 ## What belongs here
 
-A prompt qualifies when all four are true:
+A case qualifies when all of these are true:
 
-1. **The creator shared the prompt text itself**, in the post, its thread, or their own replies. "I made this with one prompt" without the prompt does not count, and neither does a prompt that only appears in a screenshot.
-2. **Opus 5.5 made it**, through Claude Code, the Claude app, or the API. Pipelines that add other tools (ElevenLabs, Seedance, Blender, and so on) are welcome as long as Opus wrote the code or directed the build.
-3. **The result is a rendered video or animation**: an MP4, a loop, an explainer, a motion graphic. Games, apps, and websites belong only when the post is about a rendered video of them.
-4. **It is not an ad, spam, or NSFW.**
+1. **It is the creator's own post** (X, Reddit, Bilibili, YouTube, 小红书, LINUX DO, or their own page) and the video plays there.
+2. **The model is stated** in the post, its thread, or the creator's replies. Guessing from the look is not enough.
+3. **It is worth studying**: a striking result, a clear technique, or a useful workflow.
+4. **It is not an ad, engagement bait ("comment to get the prompt"), or spam.** No deepfakes of real people, no lookalikes of copyrighted characters, nothing NSFW.
 
-Not accepted:
+Not accepted: other people's lists, galleries, and prompt directories (link the creator's post instead; the build fails on known aggregators), and anything that leaks API keys or private data.
 
-- Other people's lists, galleries, and prompt directories. Link the creator's original post instead; the build fails on known aggregators.
-- Prompts copied from somewhere other than the creator's own words.
-- Anything that leaks API keys or private data.
+## Prompts
 
-## The three rules
+- **Your own work:** include the full prompt verbatim (`access: full`).
+- **Openly licensed prompts** (model makers' docs under CC BY, MIT, Apache…): add them to `data/open/` with the source and license.
+- **Someone else's post:** do not copy their prompt here. Set `access: post` (the prompt is in their post) or `access: none`, and describe the method in your own words in `craft`.
 
-1. **Link the original.** `url` points to the creator's own post (X, Reddit, LINUX DO, Bilibili, 小红书, or their own page).
-2. **Copy the prompt verbatim.** Same characters, line breaks, typos, and casing. Strip only labels like `Prompt:` and wrapping quotes. If the creator shared only part of it, set `partial: true`.
-3. **Translate, don't rewrite.** English prompts get a Chinese translation in `prompt_zh`; Chinese prompts get `prompt_en`; any other language gets both. Keep code, tags like `<inputs>`, file names, numbers, and quoted on-screen text as they are.
+## How to add a case
 
-## How to add a prompt
+Everything under `README*.md`, `models/`, `prompts/`, `guide/`, `zh-CN/`, `index.html`, `llms.txt`, `sitemap.xml`, `site/data.json` and `site/prompts.json` is generated. Do not edit it by hand.
 
-`README.md`, `README.zh-CN.md`, `prompts/`, `zh-CN/`, `guide/`, `index.html`, and `site/data.json` are generated. Do not edit them by hand.
-
-1. Pick the category file in `data/`:
-
-   | File | What goes there |
-   |---|---|
-   | `showreel.yaml` | Showreels, abstract motion graphics, UI motion, kinetic type |
-   | `launch.yaml` | Product launches, app and SaaS promos, brand films, ads |
-   | `explainer.yaml` | Science, math, tech, how-it-works, data stories |
-   | `history.yaml` | Timelines, civilizations, biographies, documentary style |
-   | `music.yaml` | Music videos, lyric videos, audio-reactive pieces |
-   | `story.yaml` | Narrative shorts, hand-drawn, line art, poems |
-   | `self.yaml` | Videos about Claude itself |
-   | `worlds.yaml` | 3D scenes, flythroughs, simulations, shaders |
-   | `remix.yaml` | Turning existing footage, screenshots, or a reference video into a new video |
-
-2. Add an entry. Required fields are marked; everything else is optional.
+1. Add an entry to `data/cases/<model>.yaml` (model slugs are in [`data/models.yaml`](data/models.yaml); categories, looks, techniques and input modes are in [`data/taxonomy.yaml`](data/taxonomy.yaml)).
 
    ```yaml
-   - id: twoclipping-402193               # required: <author lowercase>-<last 6 digits of the post id>
-     title: One-shape UI morph loop       # required: what the video is, 8 words or fewer
-     title_zh: 单个形状变形的 UI 动效循环      # required
-     url: https://x.com/twoclipping/status/2103273003555402193   # required: the creator's post
-     author: twoclipping                  # required: handle without @
-     author_name: zero
-     platform: x                          # x, reddit, linuxdo, bilibili, xhs, web (default x)
-     date: '2026-09-24'                   # required: when the post went up
-     description: A square UI motion loop where one shape morphs through eleven states on a 120 BPM grid.   # required, 30 words or fewer
-     description_zh: 同一个形状踩着 120 BPM 变成十一种界面状态的方形循环动效。   # required
-     prompt: |-                           # required: verbatim
-       ...
-     prompt_lang: en                      # required: en, zh, ja, es, ...
-     prompt_zh: |-                        # translation (see rule 3)
-       ...
-     partial: true                        # only if the creator shared part of it
-     prompt_url: https://x.com/...        # only if the prompt is in a different post than `url`
-     watch_url: https://www.bilibili.com/video/...   # only if the video lives somewhere else
-     kind: spec                           # required: one-shot, brief, template, spec, pipeline
-     tools: [playwright, ffmpeg]          # only tools named by the creator
-     inputs: [music]                      # none, images, screenshots, logo, music, footage, reference-video, script, data, brand
-     effort: max                          # only if the creator says so: max, xhigh, high, medium
-     note: 'Author: about 40 minutes and 3 revisions.'   # time, cost, or tokens as stated by the creator
-     note_zh: 作者称约 40 分钟、改了 3 轮。
-     media:                               # hotlinked from the original post, never uploaded here
+   - id: somecreator-402193            # required: <author lowercase>-<last 6 digits of the post id>
+     model: kling                      # required
+     version: "3.0"                    # if the post says
+     category: story                   # required
+     url: https://x.com/somecreator/status/2103273003555402193   # required: the creator's post
+     author: somecreator               # required: handle without @
+     platform: x                       # x, reddit, linuxdo, bilibili, xhs, youtube, web
+     date: '2026-12-01'                # required
+     title: Ramen shop at closing time # required, 8 words or fewer, what the video is
+     title_zh: 打烊时分的拉面馆          # required
+     description: A night shift in one take, lit only by the noodle steam and the neon sign.   # required
+     description_zh: 一镜到底的夜班拉面馆，只靠面汤热气和霓虹招牌打光。                      # required
+     craft: Image-to-video from a Midjourney still; one slow push-in; ambient sound only.     # how it was done
+     craft_zh: 用 Midjourney 出首帧做图生视频，只做一个缓慢推近，只留环境声。
+     mode: image                       # text, image, refs, video, code
+     access: post                      # full, partial, post, none
+     styles: [photoreal]
+     techniques: [onetake, soundtrack]
+     media:                            # hotlinked from the original post, never uploaded here
        thumb: https://pbs.twimg.com/...
        video: https://video.twimg.com/...     # a small MP4 for hover previews
        video_hd: https://video.twimg.com/...  # up to 1280 px for the player
+       duration: 10
+       width: 1280
+       height: 720
      metrics: {bookmarks: 1200, likes: 3400, views: 250000}
    ```
 
-   `kind` in one line each: **one-shot** is one to three sentences; **brief** is a paragraph or a short list of direction; **template** has placeholders or asks you for inputs; **spec** is a long structured document; **pipeline** chains several tools or prompts.
+   With your own prompt, add `prompt` (verbatim), `prompt_lang`, and a translation: English prompts need `prompt_zh`, Chinese prompts need `prompt_en`, other languages need both.
 
-3. Run the build and commit everything it changes:
+2. Run the build and commit everything it changes:
 
    ```bash
    uv run scripts/build.py
    ```
 
-   The build checks required fields, duplicate ids and links, the `kind`, `tools`, and `inputs` vocabularies, missing translations, and aggregator links. CI runs the same check with `--check`.
+   The build checks required fields, duplicate ids and links, the vocabularies, missing translations and aggregator links. CI runs the same check with `--check`.
 
-4. Open a pull request. One prompt per pull request is easiest to review.
+3. Open a pull request. One case per pull request is easiest to review.
 
-Don't want to edit YAML? [Open an issue](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new/choose) with the link to the creator's post and a maintainer will add it.
+Don't want to edit YAML? [Open an issue](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new/choose) with the link to the creator's post.
+
+## New or updated models
+
+Models live in [`data/models.yaml`](data/models.yaml): version, specs, where to use it, and a short prompting guide. Check every number against the maker's own pages and link the official guide. Mark discontinued models `status: retired` instead of deleting them.
 
 ## Same prompt, different video
 
-If someone re-runs a prompt that is already listed, do not add a new entry. Add their post to the existing entry's `remakes`:
+If someone re-runs a listed prompt, add their post to that entry's `remakes`:
 
 ```yaml
 remakes:
   - author: someone
     url: https://x.com/someone/status/...
     thumb: https://pbs.twimg.com/...
-    video: https://video.twimg.com/...
 ```
 
 ## Writing style
@@ -111,6 +93,6 @@ remakes:
 
 ## Updating or removing
 
-If a preview stopped playing, a post is gone, or a translation is wrong, open an issue or a pull request. A weekly job checks every thumbnail and preview and opens an issue for the ones that broke.
+If a preview stopped playing, a post is gone, or something is wrong, open an issue or a pull request. A weekly job checks every thumbnail and preview and opens an issue for the broken ones.
 
-Creators who want a prompt removed or credited differently can use the [takedown form](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=creator-request.yml); these requests are handled first.
+Creators who want their work removed or credited differently can use the [takedown form](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=creator-request.yml); these requests are handled first.

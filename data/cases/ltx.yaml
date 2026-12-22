@@ -1,0 +1,386 @@
+entries:
+- id: deadsun_0-899247
+  model: ltx
+  version: '2.5'
+  category: music
+  mode: refs
+  access: partial
+  title: Singer in red performs under warm club lights
+  title_zh: 红衣女歌手在暖光舞台献唱
+  url: https://x.com/deadsun_0/status/2088358218862899247
+  author: deadsun_0
+  author_name: Dead Sun
+  platform: x
+  date: '2026-08-14'
+  description: A close performance shot of a woman in a red turtleneck singing into a stage mic, with the song from MiniMax Music 3 and the footage from LTX 2.5. Both were run locally for free on an RTX 3060.
+  description_zh: 穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx.jpg
+    video: https://video.twimg.com/amplify_video/2088350412898222080/vid/avc1/480x270/EPZSr1FkuIZ0qnM2.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2088350412898222080/vid/avc1/1280x720/Dfp9gJeDsa4iM7L8.mp4?tag=29
+  metrics:
+    bookmarks: 1117
+    likes: 993
+    views: 72100
+- id: amirmushich-370090
+  model: ltx
+  version: ''
+  category: showreel
+  mode: image
+  access: post
+  title: Car configurator site animated by AI video transitions
+  title_zh: 用 AI 视频做转场的汽车选配网页
+  url: https://x.com/AmirMushich/status/2098464881498370090
+  author: AmirMushich
+  author_name: AmirMušić
+  platform: x
+  date: '2026-09-11'
+  description: A demo car website where repainting, opening the hood and peeling down to the battery chassis play as smooth clips, built by a coding agent calling the LTX API, with GPT Images 2.5 for colour and wheel options and no 3D models. The post links the repo and website prompt.
+  description_zh: 汽车展示网页里，换车漆、开前盖、剥开看底盘电池都是顺滑的视频过渡。作者让编程助手接入 LTX API 生成转场，车色和轮毂用 GPT Images 2.5 做，全程没建 3D 模型，并附上代码仓库和建站提示词。
+  craft: Generate short clips between product states and play them on click to fake a real-time 3D configurator.
+  craft_zh: 给产品的各个状态之间生成过渡短片，点击时播放，就能做出像实时 3D 选配一样的效果。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - transition
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0.jpg
+    video: https://video.twimg.com/amplify_video/2098459847088103424/vid/avc1/360x270/Wi0AYvlkg40QRy_1.mp4?tag=29
+    duration: 25
+    width: 1440
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2098459847088103424/vid/avc1/960x720/Zss70XDO1Jxrn421.mp4?tag=29
+  metrics:
+    bookmarks: 598
+    likes: 625
+    views: 249577
+- id: d_studioproject-684644
+  model: ltx
+  version: '2.5'
+  category: story
+  mode: text
+  access: none
+  title: Giant woman lounging in a pastel miniature town
+  title_zh: 微缩小镇里的巨人女生
+  url: https://x.com/D_studioproject/status/2117646123569684644
+  author: D_studioproject
+  author_name: DStudioproject
+  platform: x
+  date: '2026-11-03'
+  description: A giant woman handles a panel on a rooftop and sprawls by a pool among pastel houses and toy-sized people. The creator used LTX 2.5, noting that one prompt can carry a whole scene with cuts, speech and sound.
+  description_zh: 巨人女生在屋顶上摆弄一块面板，又躺到泳池边，身旁是粉彩小房子和忙碌的小人。作者用 LTX 2.5 制作，并说一条提示词就能写出带切镜、对白和声音的整段戏。
+  craft: Write cuts, lines and camera moves into one prompt like a shot list instead of generating each shot alone.
+  craft_zh: 把切镜、台词和运镜像分镜表一样写进一条提示词，不用一镜一镜分开生成。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117645658513645568/img/U9tOMCvCi84J7dEP.jpg
+    video: https://video.twimg.com/amplify_video/2117645658513645568/vid/avc1/360x270/A75H1TfmEzJGJ9KA.mp4?tag=29
+    duration: 61
+    width: 2880
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2117645658513645568/vid/avc1/960x720/40b0CGAf5CB3VxiE.mp4?tag=29
+  metrics:
+    bookmarks: 160
+    likes: 148
+    views: 13209
+- id: amirmushich-666918
+  model: ltx
+  version: '2.5'
+  category: game
+  mode: text
+  access: post
+  title: AI fire footage becomes explosions in a browser game
+  title_zh: AI 生成的火焰变成网页游戏爆炸
+  url: https://x.com/AmirMushich/status/2131449211287666918
+  author: AmirMushich
+  author_name: AmirMušić
+  platform: x
+  date: '2026-12-11'
+  description: A first-person browser shooter sets off blasts built from a few seconds of LTX 2.5 fire, which Claude sliced into 3D sprites that also light the scene. Two generation takes cost about $1, and the prompt is in the post.
+  description_zh: 浏览器里的第一人称射击游戏，爆炸特效来自几秒钟的 LTX 2.5 火焰视频：Claude 把素材切成还能照亮场景的 3D 精灵图，两次生成约花 1 美元，帖子里附提示词。
+  craft: Generate a short effect plate with a video model, slice it into light-emitting sprites and drop them into a real-time scene.
+  craft_zh: 先用视频模型生成一小段特效素材，再切成会发光的精灵图放进实时场景。
+  styles:
+  - cg3d
+  - photoreal
+  tools:
+  - claude-code
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2131449162738589696/pu/img/SE6odu0oYtJ2LBrU.jpg
+    video: https://video.twimg.com/ext_tw_video/2131449162738589696/pu/vid/avc1/480x270/JLR689VYxJf3Lbv8.mp4?tag=12
+    duration: 19
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2131449162738589696/pu/vid/avc1/1280x720/zvNjLo8YGwdgUP_Z.mp4?tag=12
+  metrics:
+    bookmarks: 89
+    likes: 86
+    views: 9108
+- id: eugeniofierro3-040613
+  model: ltx
+  version: '2'
+  category: story
+  mode: text
+  access: post
+  title: Worn commander rallies her troops after battle
+  title_zh: 女指挥官在战场上鼓舞残部
+  url: https://x.com/EugenioFierro3/status/1983946989462040613
+  author: EugenioFierro3
+  author_name: Eugenio Fierro
+  platform: x
+  date: '2025-10-30'
+  description: A dirt-streaked woman in an exosuit turns to her exhausted soldiers and delivers a speech before the view widens to an army carrying red banners. Generated with LTX-2 Fast, with the full prompt covering lines, camera and sound in the post.
+  description_zh: 穿外骨骼、满脸尘土的女指挥官对着疲惫的士兵喊话动员，镜头随后拉到举着红色战旗的大军。用 LTX-2 Fast 生成，帖子给出了含台词、运镜和声音设计的完整提示词。
+  craft: Script the speech, camera path, lighting and score as separate blocks within one prompt.
+  craft_zh: 在一条提示词里把台词、运镜、灯光和配乐分块写清。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  - dialogue
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1983946747635253248/img/AZApgmOiJQdPs4T4.jpg
+    video: https://video.twimg.com/amplify_video/1983946747635253248/vid/avc1/480x270/1wlkdduPofScAQLi.mp4?tag=21
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1983946747635253248/vid/avc1/1280x720/DXq1L1wrMVCrG2gT.mp4?tag=21
+  metrics:
+    bookmarks: 29
+    likes: 77
+    views: 4657
+- id: wilzap-083328
+  model: ltx
+  version: '2.5'
+  category: action
+  mode: refs
+  access: none
+  title: Fox and panda spar on a temple walkway
+  title_zh: 狐狸和熊猫在红鸟居前过招
+  url: https://x.com/wilzap/status/2106854902035083328
+  author: wilzap
+  author_name: Wilzap
+  platform: x
+  date: '2026-10-04'
+  description: A fox in blue and a panda in red square off in a kung fu style spar between red gates. The creator built a 3D reference in Blender, gave it to LTX 2.5 alongside text instructions and found the result better that way.
+  description_zh: 红色鸟居间，穿蓝衣的狐狸和穿红衣的熊猫像功夫片一样过招。作者先在 Blender 里做 3D 参考，再配提示词交给 LTX 2.5，觉得这样出来的效果更好。
+  craft: Rough out characters and staging in Blender and pass that to the video model as a visual anchor.
+  craft_zh: 先用 Blender 搭出角色和站位，再交给视频模型当视觉锚点。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106854075832602625/img/lkRNHT7xJHvUaHoo.jpg
+    video: https://video.twimg.com/amplify_video/2106854075832602625/vid/avc1/490x270/PlbNz9I85mQQ3Dgn.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2106854075832602625/vid/avc1/1280x704/7dkeCJhyR5P4WjBr.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 62
+    views: 1524
+- id: yanokusnir-1qae922
+  model: ltx
+  version: '2'
+  category: ugc
+  mode: image
+  access: partial
+  title: Talking-Character Clips Generated Locally on 16GB VRAM
+  title_zh: 16G 显存本地跑出的对口型短片
+  url: https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/
+  author: yanokusnir
+  author_name: yanokusnir
+  platform: reddit
+  date: '2026-01-11'
+  description: A montage of LTX-2 image-to-video tests rendered locally from Z-Image Turbo stills, from a couple gazing at each other to a cigar-puffing pig boss and two friends chatting into a mirror. The creator shares the ComfyUI workflow and the launch setting that made it work on a 16GB card.
+  description_zh: 本地用 LTX-2 跑的一组图生视频：对视的情侣、抽雪茄的猪老大、对着镜子自拍聊天的两个女生等，首帧都用 Z-Image Turbo 生成。作者公开了 ComfyUI 工作流，以及让 16G 显卡正常出片的启动设置。
+  craft: If LTX-2 only gives slow zooms or a white grid on limited VRAM, try launching ComfyUI with the --novram flag.
+  craft_zh: 显存有限、出来的视频只会慢慢推近或蒙着白色网格时，启动 ComfyUI 加上 --novram 试试。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - dialogue
+  - reference
+  tools:
+  - comfyui
+  quality: 3
+  watch_url: https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/
+  media:
+    thumb: https://external-preview.redd.it/cXpvZnQwemd4c2NnMZwB9rY3vv_wVvyDyHFnqKF8-61C7a8m8Asg44S7FFSI.png?width=640&crop=smart&format=pjpg&auto=webp&s=35696019bc1fd15bc2644ffe787f71a1e210d909
+    video: https://v.redd.it/icuhdpygxscg1/CMAF_360.mp4
+    duration: 47
+    width: 1280
+    height: 682
+    video_hd: https://v.redd.it/icuhdpygxscg1/CMAF_720.mp4
+  metrics:
+    likes: 2583
+- id: beautiful_egg6188-1uz6nza
+  model: ltx
+  version: '2.3'
+  category: story
+  mode: image
+  access: none
+  title: A painterly woman moves through a quiet evening
+  title_zh: 油画质感女生的居家夜晚
+  url: https://www.reddit.com/r/StableDiffusion/comments/1uz6nza/in_love_with_how_simple_the_process_is_ltx23krea2/
+  author: Beautiful_Egg6188
+  author_name: Beautiful_Egg6188
+  platform: reddit
+  date: '2026-07-17'
+  description: A dark-haired character in a painted style holds a drink, cooks and checks her phone under warm indoor light, in a half-minute piece made with LTX 2.3 and Krea 2.
+  description_zh: 油画质感的黑发女生在暖色室内灯光下端着饮料、做饭、看手机，半分钟的短片由 LTX 2.3 配合 Krea 2 做成。
+  craft: Making stylized stills first and then animating them keeps one painted character consistent across everyday scenes.
+  craft_zh: 先出风格化静帧再让它动起来，同一个手绘角色能在多个日常场景里保持一致。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  watch_url: https://www.reddit.com/r/StableDiffusion/comments/1uz6nza/in_love_with_how_simple_the_process_is_ltx23krea2/
+  media:
+    thumb: https://external-preview.redd.it/NzhuNDhxcjJ1dGRoMcF5K-rBEOBDqgc09W81q8UWUJa81cfc2W44DJs-aiab.png?width=320&crop=smart&format=pjpg&auto=webp&s=98c202862e314140984949203c532f761a26ebf7
+    video: https://v.redd.it/ka6rhuz2utdh1/CMAF_360.mp4
+    duration: 31
+    width: 720
+    height: 1080
+    video_hd: https://v.redd.it/ka6rhuz2utdh1/CMAF_720.mp4
+  metrics:
+    likes: 1834
+- id: beautiful_egg6188-1uxxfzo
+  model: ltx
+  version: '2.3'
+  category: story
+  mode: image
+  access: none
+  title: Moody painted scenes from diner to dim bar
+  title_zh: 复古油画风的餐馆、扶梯与酒馆
+  url: https://www.reddit.com/r/StableDiffusion/comments/1uxxfzo/i_love_ltx23_cant_believe_we_have_free_things/
+  author: Beautiful_Egg6188
+  author_name: Beautiful_Egg6188
+  platform: reddit
+  date: '2026-07-16'
+  description: A woman lingers in a busy diner, rides an escalator and shares a smoke in a dim bar, all in warm painterly tones. Stills came from Krea 2 with the creator's own LoRA; LTX 2.3 animated them at 18 fps and 720p.
+  description_zh: 女人在热闹的餐馆里发呆、乘扶梯、在昏暗酒馆里抽烟，画面是温暖的油画质感。静帧用 Krea 2 加作者自训的 LoRA 生成，再用 LTX 2.3 以 18 帧、720p 做成视频。
+  craft: Lock the look with a personal LoRA on the stills, then animate each one so every shot shares the same painted style.
+  craft_zh: 先用自训 LoRA 把静帧风格定死，再逐张做动画，每个镜头都是同一种油画质感。
+  styles:
+  - illustration
+  - retro
+  techniques:
+  - multishot
+  - reference
+  quality: 4
+  watch_url: https://www.reddit.com/r/StableDiffusion/comments/1uxxfzo/i_love_ltx23_cant_believe_we_have_free_things/
+  media:
+    thumb: https://external-preview.redd.it/d2x0djI1cTE0a2RoMa7lnxwvVO0pW-tWmBwp-5ZRKCHCTYOzRxaambNqFodh.png?width=640&crop=smart&format=pjpg&auto=webp&s=264e0a0ee128c65663dde40b56f7a1f7628e116e
+    video: https://v.redd.it/j1cbrlp14kdh1/CMAF_360.mp4
+    duration: 31
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/j1cbrlp14kdh1/CMAF_1080.mp4
+  metrics:
+    likes: 1654
+- id: bigboss_97-1tw6zsc
+  model: ltx
+  version: '2.3'
+  category: remix
+  mode: video
+  access: none
+  title: Towel miming becomes a jungle snake handler
+  title_zh: 拿毛巾比划，变成丛林耍蛇人
+  url: https://www.reddit.com/r/comfyui/comments/1tw6zsc/ltx23_union_control_lora_8gb_vram/
+  author: big-boss_97
+  author_name: big-boss_97
+  platform: reddit
+  date: '2026-06-03'
+  description: A man acts with a rolled towel at home, and LTX-2.3 carries the motion into a jungle scene where he handles a big snake. The reference image came from Nano Banana; the run took about 900 seconds on an 8GB RTX 4070.
+  description_zh: 男人在家拿卷起的毛巾比划，LTX-2.3 把同样的动作变成丛林里摆弄大蛇。参考图用 Nano Banana 生成，在 8GB 显存的 RTX 4070 上约跑 900 秒。
+  craft: Act with a stand-in prop and combine DW-Pose with depth as control, so the model follows both the body and the object.
+  craft_zh: 用随手的道具代替实物表演，把姿态骨架和深度图叠在一起做控制，身体和手里的东西都能跟住。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  watch_url: https://www.reddit.com/r/comfyui/comments/1tw6zsc/ltx23_union_control_lora_8gb_vram/
+  media:
+    thumb: https://external-preview.redd.it/cWg1cXRxNWduNTVoMWQfDSZOYwKhGzpnJzlg3K_BLpWxpbYHVM5rYw5-u4eq.png?width=640&crop=smart&format=pjpg&auto=webp&s=cd6c2beb07d640ddb79fe17d6135510ba5ccd396
+    video: https://v.redd.it/es1biq4gn55h1/CMAF_360.mp4
+    duration: 8
+    width: 1080
+    height: 1530
+    video_hd: https://v.redd.it/es1biq4gn55h1/CMAF_1080.mp4
+  metrics:
+    likes: 602
+- id: tanzim31-1qflmgy
+  model: ltx
+  version: '2'
+  category: story
+  mode: image
+  access: none
+  title: A spy story in neon, rain-soaked Dhaka
+  title_zh: 霓虹雨夜达卡的女特工故事
+  url: https://www.reddit.com/r/comfyui/comments/1qflmgy/ltx_2_is_amazing_ltx2_in_comfyui_on_rtx_3060_12gb/
+  author: tanzim31
+  author_name: tanzim31
+  platform: reddit
+  date: '2026-01-17'
+  description: Illustrated scenes trail a mysterious woman across wet streets and rooftops. LTX-2 on a 12GB RTX 3060 took about 12 minutes per 8-second shot with sound, mixing text-to-video with Midjourney stills.
+  description_zh: 插画风画面跟着一位神秘女子穿过湿漉漉的街道和天台。用 LTX-2 在 12GB 的 RTX 3060 上生成，每段 8 秒带声音约 12 分钟，文生视频和 Midjourney 静帧图生视频混着用。
+  craft: Try three or four prompt variants per scene and start key shots from stills to keep the character consistent.
+  craft_zh: 每场戏换三四种提示词挑最好的，需要角色一致的镜头先出静帧再做图生视频。
+  styles:
+  - illustration
+  - cyber
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - comfyui
+  - midjourney
+  quality: 4
+  watch_url: https://www.reddit.com/r/comfyui/comments/1qflmgy/ltx_2_is_amazing_ltx2_in_comfyui_on_rtx_3060_12gb/
+  media:
+    thumb: https://external-preview.redd.it/Z2YwN2xrM2tpeWRnMfWvr9Dc6vcNv_OJH5Q1SxggFX1GGkS6ZbT-TlFA5acn.png?width=640&crop=smart&format=pjpg&auto=webp&s=fbabee81d8b620f3abc36dbf4fd95a00cb411c03
+    video: https://v.redd.it/h4ugm53kiydg1/CMAF_360.mp4
+    duration: 50
+    width: 1920
+    height: 1056
+    dark: true
+    video_hd: https://v.redd.it/h4ugm53kiydg1/CMAF_1080.mp4
+  metrics:
+    likes: 357

@@ -1,0 +1,173 @@
+entries:
+- id: leaf_sanren-359434
+  model: gemini
+  version: '4'
+  category: remix
+  mode: code
+  access: post
+  title: Robot blade test redrawn as a cartoon
+  title_zh: 机器人测试片段逐拍复刻成卡通
+  url: https://x.com/leaf_sanren/status/2127700121794359434
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-12-01'
+  description: Side by side, footage of a bladed robot attacking training dummies is rebuilt as a thick-outlined adult-animation cartoon with matching camera, positions and timing. Gemini 4 coded it with Canvas2D and HyperFrames from a detailed five-step prompt.
+  description_zh: 左边是带刀机器人攻击训练假人的参考片段，右边用代码重画成粗描边的美式搞笑卡通风，机位、站位和节奏都对得上。作者给了 Gemini 4 一套五步提示词，让它用 Canvas2D 和 HyperFrames 写出来。
+  craft: Have the model measure timestamps and audio peaks first, then inspect a contact sheet of snapshots before the final render.
+  craft_zh: 先让模型量出时间点和音频峰值，正式渲染前抽帧拼图自查一轮。
+  styles:
+  - illustration
+  techniques:
+  - reference
+  - timeline
+  tools:
+  - canvas
+  - hyperframes
+  - gsap
+  - ffmpeg
+  - python
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127699813932343296/img/aui4r4PeVjbg_jzd.jpg
+    video: https://video.twimg.com/amplify_video/2127699813932343296/vid/avc1/302x270/2P7dEpEycc1VcxBL.mp4?tag=29
+    duration: 23
+    width: 1080
+    height: 960
+    video_hd: https://video.twimg.com/amplify_video/2127699813932343296/vid/avc1/810x720/IqDNIuSERMRkaVsV.mp4?tag=29
+  metrics:
+    bookmarks: 303
+    likes: 195
+    views: 34523
+- id: mengto-478619
+  model: gemini
+  version: '3.1'
+  category: showreel
+  mode: code
+  access: none
+  title: Moody title cards animated from an HTML page
+  title_zh: 一句提示把网页做成暗调电影感动效
+  url: https://x.com/MengTo/status/2046591491066478619
+  author: MengTo
+  author_name: Meng To
+  platform: x
+  date: '2026-04-21'
+  description: Elegant title cards, a drifting golden line and spinning rings make up a dark, cinematic motion piece. The creator says Gemini 3.1 Pro turned an HTML page into it with a single prompt.
+  description_zh: 雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。
+  craft: Starting from an existing HTML page hands the model finished type and layout to animate.
+  craft_zh: 从现成的 HTML 页面起步，字体和版式已经定好，模型专心做动画就行。
+  styles:
+  - motion
+  techniques:
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2046590370667270144/img/-kvFvLnHFx9uMcVl.jpg
+    video: https://video.twimg.com/amplify_video/2046590370667270144/vid/avc1/360x270/jimlLhGh_7P65WKk.mp4?tag=21
+    duration: 58
+    width: 2880
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2046590370667270144/vid/avc1/960x720/9b11nkPgsiskt3PS.mp4?tag=21
+  metrics:
+    bookmarks: 1075
+    likes: 988
+    views: 65403
+- id: chetaslua-718647
+  model: gemini
+  version: '4'
+  category: showreel
+  mode: code
+  access: post
+  title: Code-only showreel from a Gemini arena checkpoint
+  title_zh: Gemini 内测版纯代码动效作品集
+  url: https://x.com/chetaslua/status/2121584421807718647
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-11-14'
+  description: Kinetic type, a spinning shape, a shader dashboard and an iridescent ribbon cycle through in 15 seconds. The poster ran a short résumé-showreel brief through an unreleased Gemini model nicknamed Krypton, asking for pure code.
+  description_zh: 动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。
+  craft: Framing the job as a résumé showreel pushes the model to demonstrate range instead of a single look.
+  craft_zh: 把任务设定成求职作品集，模型会主动展示多种手法，而不是只出一种风格。
+  styles:
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121584107658645504/img/f4cP0Rk9KbxO0Jx7.jpg
+    video: https://video.twimg.com/amplify_video/2121584107658645504/vid/avc1/480x270/H5nhiTqvMt6iX5c9.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2121584107658645504/vid/avc1/1280x720/Ai-WRfWUSMkr5L3K.mp4?tag=29
+  metrics:
+    bookmarks: 82
+    likes: 292
+    views: 29473
+- id: iamemily2050-320012
+  model: gemini
+  version: '4'
+  category: showreel
+  mode: code
+  access: post
+  title: Editorial motion reel on parallax and sound
+  title_zh: 杂志排版风的动效原理演示短片
+  url: https://x.com/IamEmily2050/status/2111381391246320012
+  author: IamEmily2050
+  author_name: Emily
+  platform: x
+  date: '2026-10-17'
+  description: Magazine-dense layouts demonstrate motion principles with layered parallax cards and audio-reactive frequency charts. Gemini 4 Argon in Antigravity built it from a one-line 45-second showreel request, and the creator shared the source on GitHub.
+  description_zh: 版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。
+  craft: Let each section name one motion principle and demonstrate it on screen at the same moment.
+  craft_zh: 每一段只讲一条动效原理，并在画面上当场演示给观众看。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HU0iJLfbMAAokwn.jpg
+    video: https://video.twimg.com/amplify_video/2111381341770313728/vid/avc1/480x270/_IB0oE5XhEO95QHj.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2111381341770313728/vid/avc1/1280x720/UTGlQg1hgO7KjmNd.mp4?tag=29
+  metrics:
+    bookmarks: 158
+    likes: 282
+    views: 13064
+- id: cheerselflin-634996
+  model: gemini
+  version: '4'
+  category: showreel
+  mode: code
+  access: none
+  title: Kinetic type promo with a particle ring
+  title_zh: 动态文字配粒子光环的宣传短片
+  url: https://x.com/cheerselflin/status/2110333207929634996
+  author: cheerselflin
+  author_name: 林悦己Cheer
+  platform: x
+  date: '2026-10-14'
+  description: An 18-second promo types a line onto white, then flies words through a ring of colored particles and sets them beside a social-post card. The creator says Gemini 4 produced it from a single prompt.
+  description_zh: 18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。
+  craft: Cutting from plain typing on white to a dense particle field gives each phrase its own beat.
+  craft_zh: 从干净白底打字切到浓密的粒子场，每句话都有自己的节奏点。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2110332751048310784/img/3kGbTPhWNNaVksWz.jpg
+    video: https://video.twimg.com/amplify_video/2110332751048310784/vid/avc1/480x270/Ghu1T68ho8bOT3qL.mp4?tag=29
+    duration: 18
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2110332751048310784/vid/avc1/1280x720/jtmhG1Nqo3VPQRGH.mp4?tag=29
+    dark: true
+  metrics:
+    bookmarks: 227
+    likes: 206
+    views: 23876

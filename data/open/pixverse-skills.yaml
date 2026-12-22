@@ -1,0 +1,151 @@
+model: pixverse
+source_name: "PixVerse skills"
+source_url: https://github.com/PixVerseAI/skills/tree/eafb0eab6860a3da34c14788c59259897b061028/skills
+license: MIT
+license_url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/LICENSE
+change_note: "© 2026 PixVerse (MIT). Prompts copied unchanged from CLI examples and tables; some target other models offered on PixVerse (Seedance). Chinese translations added."
+change_note_zh: "版权归 PixVerse（MIT）；提示词从命令示例和表格中原样摘录，部分写给 PixVerse 上提供的其他模型（Seedance）。另附中文翻译。"
+prompts:
+  - id: pixverse-skills-001
+    title: "Cat astronaut floating in space"
+    title_zh: "太空漂浮的猫宇航员"
+    category: social
+    styles: []
+    techniques: []
+    note: "The smallest text-to-video call: subject, role and place in one line."
+    note_zh: "最小的文生视频写法：主体、身份、地点一行说完。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/README.md
+    prompt: |-
+      A cat astronaut floating in space
+    prompt_zh: |-
+      一只漂浮在太空中的猫宇航员
+  - id: pixverse-skills-002
+    title: "Slow aerial orbit of an alpine lake"
+    title_zh: "高山湖泊缓慢环绕航拍"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera]
+    note: "One camera move plus one place; the example runs PixVerse V7 at 1080p, 12 s, 21:9."
+    note_zh: "一个运镜加一个地点；示例用 PixVerse V7 生成 1080p、12 秒、21:9。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/references/video-models.md
+    prompt: |-
+      A slow aerial orbit around an alpine lake
+    prompt_zh: |-
+      环绕一座高山湖泊的缓慢航拍
+  - id: pixverse-skills-003
+    title: "Dolly-in on a lonely wait at a rainy bus stop"
+    title_zh: "雨夜公交站的孤独等待"
+    category: story
+    styles: [photoreal]
+    techniques: [camera]
+    note: "Turns a feeling into one camera move, a lit setting and a mood line (written for Seedance)."
+    note_zh: "把情绪落成一个运镜、一处有光的场景和一句氛围（写给 Seedance）。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-vibe-creating.md
+    prompt: |-
+      Slow dolly-in on a girl waiting alone at a rainy bus stop at night. Neon reflections in the rain; the long wait feels lonely.
+    prompt_zh: |-
+      缓慢推近一个在雨夜公交站独自等车的女孩。雨中霓虹倒影；漫长的等待透着孤单。
+  - id: pixverse-skills-004
+    title: "Extend a clip: the truck falls, the driver jumps"
+    title_zh: "续写片段：卡车坠落司机跳车"
+    category: action
+    styles: []
+    techniques: [reference]
+    note: "Video extension: point at the clip as @video1 and say only what happens next (Seedance)."
+    note_zh: "续写视频：用 @video1 指代原片段，只说接下来发生什么（Seedance）。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md
+    prompt: |-
+      Continue @video1: the truck falls and the driver jumps out.
+    prompt_zh: |-
+      接着 @video1 往下拍：卡车坠落，司机跳了出来。
+  - id: pixverse-skills-005
+    title: "Borrow motion from a video and voice from audio"
+    title_zh: "动作来自视频、声音来自音频"
+    category: remix
+    styles: []
+    techniques: [reference, dialogue]
+    note: "Each reference has one job: image for identity, video for motion, audio for voice (PixVerse V7)."
+    note_zh: "每个参考各司其职：图片定长相、视频定动作、音频定声音（PixVerse V7）。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/references/video-reference.md
+    prompt: |-
+      @image1 follows the movement in @video1 and speaks with @audio1
+    prompt_zh: |-
+      @image1 跟着 @video1 里的动作，用 @audio1 的声音说话
+  - id: pixverse-skills-006
+    title: "Relight footage into a sunset"
+    title_zh: "把午后光线改成日落"
+    category: remix
+    styles: []
+    techniques: []
+    note: "Video edit: state the single change as one imperative sentence."
+    note_zh: "改视频：用一句祈使句只说一处改动。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/edit-video.md
+    prompt: |-
+      Turn the afternoon light into a sunset
+    prompt_zh: |-
+      把午后的光线变成日落
+  - id: pixverse-skills-007
+    title: "Pull back to reveal a poster"
+    title_zh: "镜头拉远揭示整张海报"
+    category: showreel
+    styles: [illustration]
+    techniques: [camera, reference]
+    note: "Image-to-video for a designed poster: describe only the reveal motion."
+    note_zh: "给设计好的海报做动效：只描述揭示它的运动。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/workflows/mondo-poster-to-video-pipeline.md
+    prompt: |-
+      Camera slowly pulls back revealing the full poster
+    prompt_zh: |-
+      摄影机缓缓拉远，露出整张海报
+  - id: pixverse-skills-008
+    title: "Screen-print poster builds up layer by layer"
+    title_zh: "丝网海报逐层上色"
+    category: showreel
+    styles: [illustration, retro]
+    techniques: [reference]
+    note: "Animate the printing process itself so the layers arrive one by one."
+    note_zh: "直接动画化印刷过程，让颜色一层层出现。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/workflows/mondo-poster-to-video-pipeline.md
+    prompt: |-
+      Screen-print colors appear one layer at a time
+    prompt_zh: |-
+      丝网印刷的颜色一层一层地出现
+  - id: pixverse-skills-009
+    title: "Pulsing neon and drifting haze on a sci-fi poster"
+    title_zh: "科幻海报上的霓虹脉动与薄雾"
+    category: showreel
+    styles: [cyber]
+    techniques: [reference]
+    note: "Keep the poster still and add two small motions to bring it alive."
+    note_zh: "海报本体不动，只加两处微小运动让它活起来。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/workflows/mondo-poster-to-video-pipeline.md
+    prompt: |-
+      Neon accents pulse subtly; atmospheric haze drifts
+    prompt_zh: |-
+      霓虹点缀轻轻脉动；雾气缓缓飘移
+  - id: pixverse-skills-010
+    title: "Template: replace one feature in a video"
+    title_zh: "模板：替换视频中的一个元素"
+    category: remix
+    styles: []
+    techniques: [reference]
+    note: "Name the old and new feature, and say which action and camera must survive the edit (Seedance)."
+    note_zh: "写明旧元素和新元素，并说清哪些动作和运镜必须保留（Seedance）。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md
+    prompt: |-
+      Strictly edit @video1, replacing [old feature] with [new feature]; preserve the requested action and camera.
+    prompt_zh: |-
+      严格编辑 @video1，把[原有特征]替换为[新特征]；保留指定的动作和镜头。
+  - id: pixverse-skills-011
+    title: "Template: add an element to a video"
+    title_zh: "模板：给视频添加元素"
+    category: remix
+    styles: []
+    techniques: [reference]
+    note: "Say what to add, where or when, and what stays unchanged (Seedance)."
+    note_zh: "写清加什么、加在哪里或何时、哪些内容保持不变（Seedance）。"
+    url: https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md
+    prompt: |-
+      In @video1, add [element] at [requested place/time]; preserve [unchanged content].
+    prompt_zh: |-
+      在 @video1 中，于[指定位置/时间]加入[元素]；保持[不变的内容]。

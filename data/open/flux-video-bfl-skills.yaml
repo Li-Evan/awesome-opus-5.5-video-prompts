@@ -1,0 +1,147 @@
+model: flux-video
+source_name: "Black Forest Labs skills (FLUX 3 video)"
+source_url: https://github.com/black-forest-labs/skills/tree/8907d515b0ac270a988ec7a239add81ee13d6cba/skills
+license: MIT
+license_url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/LICENSE
+change_note: "© 2026 Black Forest Labs Inc. (MIT). Prompts copied unchanged from the skill files (list indentation removed); Chinese translations added."
+change_note_zh: "版权归 Black Forest Labs Inc.（MIT）；提示词从技能文件中原样摘录（仅去掉列表缩进），另附中文翻译。"
+prompts:
+  - id: flux-video-bfl-skills-001
+    title: "Weather presenter delivers one line to camera"
+    title_zh: "气象主播对镜头说一句话"
+    category: ugc
+    styles: [photoreal]
+    techniques: [dialogue]
+    note: "Quote the spoken line, name delivery and lighting, and rule out on-screen text and subtitles."
+    note_zh: "引号写台词，点明语气和灯光，并明确不要画面文字和字幕。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-audio-dialogue/SKILL.md
+    prompt: |-
+      A weather presenter on camera in front of a stylized storm map, speaking directly to
+      the lens: "Storm season is here, and this time, we're ready." Confident delivery,
+      clean studio lighting. No on-screen text, no subtitles.
+    prompt_zh: |-
+      一位气象主播站在风格化的风暴地图前，直视镜头说：“风暴季来了，这一次，我们准备好了。”语气自信，演播室灯光干净。画面里不要任何文字，不要字幕。
+  - id: flux-video-bfl-skills-002
+    title: "Layering a voice over café sound and piano"
+    title_zh: "人声、咖啡馆环境声与钢琴的分层"
+    category: ugc
+    styles: []
+    techniques: [dialogue, soundtrack]
+    note: "A mix direction in plain words: voice in front, ambience low, music entering late without masking it."
+    note_zh: "用大白话写混音：人声在前，环境声压低，音乐后段进入且不盖人声。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-audio-dialogue/SKILL.md
+    prompt: |-
+      Her line is foreground and fully intelligible. Café chatter and espresso hiss remain
+      low and diffuse. A restrained piano pulse enters beneath the final words without
+      masking them.
+    prompt_zh: |-
+      她的台词在前景，清晰可辨。咖啡馆的交谈声和浓缩咖啡机的嘶嘶声保持低而散。最后几个词响起时，一段克制的钢琴律动在人声之下进入，但不盖住人声。
+  - id: flux-video-bfl-skills-003
+    title: "A ceramic cup cracks in sync with its sound"
+    title_zh: "瓷杯落地与碎裂声同步"
+    category: social
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Tie a sound to the exact action ('as the cup hits the tile') to land it on the right frame."
+    note_zh: "把声音绑在具体动作上（“杯子撞上瓷砖时”），让声音落在正确的帧上。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-audio-dialogue/SKILL.md
+    prompt: |-
+      As the cup hits the tile, it cracks with one sharp ceramic snap.
+    prompt_zh: |-
+      杯子撞上瓷砖的瞬间裂开，发出一声清脆的陶瓷脆响。
+  - id: flux-video-bfl-skills-004
+    title: "Closed bud to full bloom between two keyframes"
+    title_zh: "首尾帧之间的花苞绽放"
+    category: history
+    styles: [photoreal]
+    techniques: [keyframes, camera]
+    note: "With first and last frames supplied, describe only the motion between them and what must stay put."
+    note_zh: "给了首尾帧，就只写中间怎么动、哪些东西必须不变。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-keyframes-continuation/SKILL.md
+    prompt: |-
+      The camera continues a slow push-in as the closed flower opens naturally into the final
+      bloom. The stem remains fixed in place, the same soft morning light holds across the
+      shot, and a light breeze moves the surrounding leaves without changing the composition.
+    prompt_zh: |-
+      摄影机继续缓慢推近，闭合的花朵自然绽放成最终盛开的样子。花茎位置不动，同样柔和的晨光贯穿整个镜头，微风拂动周围的叶子，但不改变构图。
+  - id: flux-video-bfl-skills-005
+    title: "Continue a horseback ride into the fog"
+    title_zh: "续写：骑马冲进浓雾"
+    category: remix
+    styles: [photoreal]
+    techniques: [camera, soundtrack]
+    note: "A continuation names what carries across the seam: momentum, camera angle and sound."
+    note_zh: "续写提示词要点明跨过接缝延续什么：动势、机位和声音。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-keyframes-continuation/SKILL.md
+    prompt: |-
+      Continue from the rider's existing forward momentum. The camera keeps the same low
+      trailing angle as the horse crests the hill and enters dense fog; hoofbeats and wind
+      carry across the boundary without a reset.
+    prompt_zh: |-
+      顺着骑手原有的前冲势头继续。马匹翻过山脊进入浓雾时，摄影机保持同样的低位尾随角度；蹄声和风声跨过接缝延续，不重新开始。
+  - id: flux-video-bfl-skills-006
+    title: "Three hard-cut shots of a desert drive"
+    title_zh: "沙漠公路的三镜硬切"
+    category: action
+    styles: [photoreal]
+    techniques: [multishot, soundtrack]
+    note: "Label each shot, write HARD CUT, contrast scale and place between shots, and run one music bed across them."
+    note_zh: "给每个镜头编号、写明 HARD CUT，镜头间拉开景别和场所差异，音乐底贯穿全程。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-prompt-doctor/SKILL.md
+    prompt: |-
+      SHOT ONE: wide aerial of a desert highway at dawn, a single red car speeding through.
+      HARD CUT. SHOT TWO: interior close-up, the driver's hands drumming the wheel to the radio.
+      HARD CUT. SHOT THREE: from the roadside, the car shrinking into the heat haze.
+      Warm engine hum under one continuous music bed across all three shots.
+    prompt_zh: |-
+      镜头一：黎明时分沙漠公路的大远景航拍，一辆红色汽车飞驰而过。
+      硬切。镜头二：车内特写，司机的手跟着收音机敲打方向盘。
+      硬切。镜头三：从路边看去，汽车在热浪里越缩越小。
+      温暖的引擎嗡鸣垫在同一条音乐底下，贯穿三个镜头。
+  - id: flux-video-bfl-skills-007
+    title: "1970s Super 8 home movie look (template)"
+    title_zh: "70 年代 Super 8 家庭录像（模板）"
+    category: history
+    styles: [retro]
+    techniques: []
+    note: "Name the format's physical flaws (grain, gate corners, weave, splice jumps), not just 'vintage'."
+    note_zh: "写出这种介质的物理缺陷（颗粒、圆角片门、抖动、接片跳帧），别只说“复古”。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-archival-formats/SKILL.md
+    prompt: |-
+      Super 8 home-movie footage from the 1970s. [SUBJECT AND ACTION] in [SETTING], warm
+      afternoon light. Heavy warm-toned film grain, rounded film-gate corners, blooming
+      highlights, dust and hair visible in the gate, slight gate weave, occasional splice jump.
+      Handheld, softly focused, saturated faded film color.
+    prompt_zh: |-
+      1970 年代的 Super 8 家庭录像画面。[主体与动作]在[场景]里，午后暖光。浓重的暖色胶片颗粒、圆角片门、高光泛开、片门里的灰尘和毛发、轻微片门抖动、偶尔的接片跳帧。手持、焦点偏软、饱和但褪色的胶片色彩。
+  - id: flux-video-bfl-skills-008
+    title: "1980s VHS camcorder look (template)"
+    title_zh: "80 年代 VHS 摄像机画面（模板）"
+    category: history
+    styles: [retro]
+    techniques: []
+    note: "4:3 pillarbox, chroma bleed and a head-switching band are concrete artifacts that sell the era."
+    note_zh: "4:3 黑边、色彩渗色、磁头切换带这些具体瑕疵，才能让年代感成立。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-archival-formats/SKILL.md
+    prompt: |-
+      1980s VHS camcorder footage, soft and visibly low-resolution, 4:3 pillarboxed.
+      [SUBJECT AND ACTION] in [SETTING]. Heavy chroma bleed, horizontal scan lines, a magenta
+      head-switching band along the bottom of frame, tracking-error flicker, washed-out
+      low-contrast color. Bright sources bloom as a soft haze rather than a sharp flare.
+    prompt_zh: |-
+      1980 年代 VHS 家用摄像机画面，柔和、清晰度明显很低，4:3 两侧黑边。[主体与动作]在[场景]里。严重的色彩渗色、横向扫描线、画面底部一条品红色磁头切换带、跟踪误差闪烁、发白的低对比色彩。亮光源晕成一团柔雾，而不是锐利眩光。
+  - id: flux-video-bfl-skills-009
+    title: "1960s 16mm documentary look (template)"
+    title_zh: "60 年代 16mm 纪录片质感（模板）"
+    category: history
+    styles: [retro, documentary]
+    techniques: []
+    note: "Film-stock color bias, scratches and available light define a period documentary look."
+    note_zh: "胶片偏色、划痕和现场光共同定义年代纪录片质感。"
+    url: https://github.com/black-forest-labs/skills/blob/8907d515b0ac270a988ec7a239add81ee13d6cba/skills/flux-3-archival-formats/SKILL.md
+    prompt: |-
+      16mm documentary footage from the 1960s. [SUBJECT AND ACTION] in [SETTING]. Muted
+      green-leaning film stock, handheld weave, visible print wear and vertical scratches,
+      shallow depth of field from a fast prime, available light only.
+    prompt_zh: |-
+      1960 年代的 16mm 纪录片画面。[主体与动作]在[场景]里。偏绿的低饱和胶片、手持晃动、明显的拷贝磨损和竖向划痕、大光圈定焦镜头带来的浅景深、只用现场光。

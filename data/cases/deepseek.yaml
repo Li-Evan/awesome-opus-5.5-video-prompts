@@ -1,0 +1,33 @@
+entries:
+- id: minlibuilds-915944
+  model: deepseek
+  version: ''
+  category: worlds
+  mode: code
+  access: post
+  title: Van Gogh's Sower rebuilt as a walkable 3D world
+  title_zh: 把梵高《播种者》做成可漫步的3D画
+  url: https://x.com/MinLiBuilds/status/2125246857760915944
+  author: MinLiBuilds
+  author_name: 实践哥 Li
+  platform: x
+  date: '2026-11-24'
+  description: 'The Sower becomes an interactive scene from a text prompt alone, built by an anonymous model called HungerG and by DeepSeek-Flash under one setup: HungerG''s grass sways and its crows scatter, while DeepSeek''s stay still. The runs took 142 and 101 minutes unaided.'
+  description_zh: 只靠文字提示把梵高《播种者》做成能走进去互动的画，匿名模型 HungerG 和 DeepSeek-Flash 同条件对比：只有前者做到了草随风摆、撒种惊起乌鸦。两边分别跑了 142 和 101 分钟，全程没人插手。
+  craft: Have the agent run its own build and screenshot-check it in rounds; that loop catches flaws a compiler never will, such as crows that should fly.
+  craft_zh: 要求智能体写完自己运行、反复截图挑毛病，才能发现编译器查不出的问题，比如画得不像样、乌鸦不会飞。
+  styles:
+  - illustration
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125246417220571136/img/wSkqznQNaNfq-KD6.jpg
+    video: https://video.twimg.com/amplify_video/2125246417220571136/vid/avc1/480x270/cdtwfLADNuYO397J.mp4?tag=29
+    duration: 47
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125246417220571136/vid/avc1/1280x720/gNhjypjTg8j-IOKF.mp4?tag=29
+  metrics:
+    bookmarks: 45
+    likes: 77
+    views: 273357

@@ -1,0 +1,254 @@
+# Amazon Nova Reel（Amazon Nova Reel）
+
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/nova-reel.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=nova-reel&lang=zh)
+
+> 亚马逊云在 2026 年 9 月 30 日让 Nova Reel 下线，现在调用会直接报错。
+
+| | |
+|---|---|
+| **最新版本** | 1.1 |
+| **发布时间** | 2025-04-07 |
+| **状态** | 已下线 |
+| **厂商** | 亚马逊 |
+| **哪里能用** | 已下线 |
+| **价格** | 已停售 |
+| **单条时长** | — |
+| **分辨率** | — |
+| **声音** | — |
+| **输入方式** | 纯文字, 图生视频 |
+
+AWS 的写法建议对很多模型仍适用：像写图片说明那样写，别写成指令，别用“不要”“没有”。
+
+[官方提示指南 ↗](https://docs.aws.amazon.com/nova/latest/userguide/prompting-video-generation.html) · [Amazon Nova Reel ↗](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-reel.html)
+
+## 官方公开、可直接复制的提示词
+
+### 浪中贝壳特写推近
+
+Nova Reel 要的是画面描述而不是指令：先主体和动态，运镜放在结尾。
+
+```text
+Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+沙滩上一只大贝壳的特写，柔和的海浪在贝壳周围涌动。镜头推近。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 只写运镜的图生视频
+
+画面已由输入图给定时，两个词的运镜就能当整条提示词。
+
+```text
+Dolly forward.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头向前推进。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 第一人称走进飘雪森林
+
+链式长视频的第一段：视角、天气、光线和匀速前推。
+
+```text
+First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
+```
+
+<details><summary>中文译文</summary>
+
+```text
+第一人称视角穿行在飘着小雪的森林里，阳光穿过树林，镜头向前推进，电影感
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 续接：进入大雪纷飞的空地
+
+第二段从上一段末帧起步，并重复核心元素（“继续前推”）。
+
+```text
+First person view entering a clearing with heavy snowfall, sun creating diamond-like sparkles, continuing dolly forward, cinematic
+```
+
+<details><summary>中文译文</summary>
+
+```text
+第一人称视角走进大雪纷飞的林间空地，阳光映出钻石般的闪光，镜头继续向前推进，电影感
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 海滩晾衣绳上的棕榈 T 恤
+
+把产品生活方式广告写成场景：先布料动态，再前景、背景和光线。
+
+```text
+fabric shirts ripple in the strong breeze, white collared t-shirts with black palm tree graphics in their centers hang rippling on a clothes line between two real palm trees. Lush greenery in the foreground opens to a beautiful beach and waves in the background. Soft sunlight.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+布料衬衫在强劲的风中起伏，胸口印着黑色棕榈树图案的白色带领 T 恤挂在两棵真棕榈树之间的晾衣绳上随风飘动。前景茂盛的绿植向后打开，露出美丽的海滩和远处的海浪。柔和的阳光。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/01-text-to-video.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 固定机位拍海滩上的印花 T 恤
+
+开头写“固定机位”，主体只做微小动作，图生视频的产品画面更稳。
+
+```text
+static camera: waves roll in, sandy beach, a man wearing a tshirt with a palm tree graphic on it. The man shifts his body subtley
+```
+
+<details><summary>中文译文</summary>
+
+```text
+固定机位：海浪涌来，沙滩，一个穿着棕榈树图案 T 恤的男人。男人微微挪动身体
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/02-image-to-video.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 热带海岛三段式巡游
+
+Nova Reel 1.1 自动多镜头：一条提示词里写“先拍、转到、最后”。
+
+```text
+A cinematic video that showcases the beauty and calm of a tropical island. Start with a closeup of a shell in the sand near the surf. Transition to handheld shot (shakey) of a simple, welcoming hut at the edge of a jungle of palm trees bordering the sand, slowy approaching the hut's dark entrance. End with a drone shot of the beautiful isolated tropical island the hut is on.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段电影感视频，展现热带海岛的美丽与宁静。从海浪边沙子里一枚贝壳的特写开始。过渡到手持镜头（晃动），缓缓走近沙滩边棕榈丛林旁一间朴素而温馨的小屋，逼近小屋幽暗的入口。最后以无人机镜头俯瞰小屋所在的这座美丽孤岛收尾。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 成品印花的慢动作微距
+
+分镜中的一镜：先写景别类型，再用光线变化带出材质。
+
+```text
+Slow motion macro shot of a finished white t-shirt with the palm tree graphic being illuminated by changing light, showing the texture and print quality in detail.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一件印着棕榈树图案的白色成品 T 恤的慢动作微距镜头，光线变化将它照亮，细致呈现布料纹理和印花质量。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 地铁隧道里发光的红气球
+
+运镜开头，单一发光主体及其光效，最后一个简短画质标签。
+
+```text
+Track right shot of single red balloon floating through empty subway tunnel. Balloon glows from within, casting soft red light on concrete walls. Cinematic 4k, moody lighting
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只红色气球飘过空荡的地铁隧道，摄影机向右横移跟拍。气球从内部发光，在水泥墙上投下柔和红光。电影级 4k，情绪化布光
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 环绕拍摄高端耳机
+
+环绕运镜加强侧光，突出产品轮廓和做工。
+
+```text
+Orbit shot of premium over-ear headphones on a reflective surface. Dramatic side lighting accentuates the curves and edges, casting subtle shadows that highlight the product’s premium build quality.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+环绕拍摄放在反光台面上的高端头戴式耳机。戏剧性的侧光突出曲线和边缘，投下细腻阴影，彰显产品的高端做工。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 城市尘爆慢动作
+
+三行写出特效素材：发生什么、怎样占满画面、画质标签。
+
+```text
+Slow motion massive dust explosion in an urban setting.
+                   Dust and debris erupt up to the sky occuping the full image.
+                   Cinematic, 4K.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+慢动作：城市环境中一场巨大的尘土爆炸。
+尘土与碎片直冲天空，占满整个画面。
+电影感，4K。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 驾驶舱视角跃入超空间
+
+按节拍写第一人称科幻镜头：星光拉伸、仪表框景、蓝光增强。
+
+```text
+First-person view inside a spacecraft cockpit entering hyperspace.
+                   Stars visible through windshield begin stretching into blue-white streaks, creating a radial tunnel effect.
+                   Control panels with blinking lights frame the view.
+                   The cockpit illuminates with cool blue glow as the hyperjump intensifies.
+                   Capture the sensation of incredible speed from the safety of the pilot's seat.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+超空间跃迁中飞船驾驶舱内的第一人称视角。
+透过风挡可见的星星开始拉成蓝白色光带，形成放射状隧道效果。
+闪烁灯光的控制面板框住视野。
+随着超空间跳跃加剧，驾驶舱被冷蓝色光芒照亮。
+从飞行员座位的安全处感受这不可思议的速度。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+<sub>最后更新于 2026-12-22。</sub>

@@ -1,0 +1,188 @@
+model: muse-video
+source_name: "Meta Model Cookbook (Muse Video)"
+source_url: https://github.com/meta-models/meta-model-cookbook/tree/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video
+license: MIT
+license_url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE
+change_note: "© Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added."
+change_note_zh: "版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。"
+prompts:
+  - id: muse-video-meta-cookbook-001
+    title: "30-second felt-puppet tea shop story in five shots"
+    title_zh: "30 秒毛毡偶茶铺故事（五个镜头）"
+    category: story
+    styles: [stopmotion]
+    techniques: [multishot, reference, soundtrack]
+    note: "A numbered shot list, locked signage text, puppet heights and two character sheets hold consistency over 30 seconds."
+    note_zh: "用编号分镜、固定招牌文字、角色身高和两张角色设定图，撑住 30 秒的一致性。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md
+    prompt: |-
+      Stop-motion animation of handmade felt puppets on a miniature set, with the slightly stepped motion and the tactile felt and knit textures of real stop-motion. No speech. No music. Only soft natural sounds: wind, crunching snow, a door bell, a kettle and tea pouring.
+
+      Pip from @Image1, a felt hedgehog puppet in a mustard knitted scarf, opens a tiny tea shop on a snowy street at dawn. The sign above the door reads "PIP'S TEA", and Pip turns the door sign to "OPEN". Pip spots Wren from @Image2, a felt sparrow puppet in a red bobble hat, on the frosty window ledge, brings it inside and pours it the first cup of the day.
+
+      Shot by shot:
+      1. Wide shot of a snowy miniature street at dawn, pink and gold light, snow falling gently. The tiny tea shop has a green wooden door with a glass pane, a frosty front window with a snowy ledge, and a painted wooden sign above the door that reads exactly "PIP'S TEA". Pip opens the door from inside and steps onto the doorstep.
+      2. Close shot of the door: a small sign hanging on the door reads "CLOSED". Pip turns it around so that it reads "OPEN".
+      3. Pip looks along the shopfront and spots Wren, sitting on the frosty window ledge, fluffed up against the cold.
+      4. Pip gently scoops Wren up in both paws and carries it inside through the door.
+      5. Inside the warm, cozy tea shop, Wren sits on the wooden counter next to a tiny teacup. Pip lifts a small teapot and pours steaming tea into the cup, the first cup of the day. Wren looks up at Pip.
+
+      All lettering is already painted before the first shot and stays unchanged through every camera move: the sign above the door reads exactly "PIP'S TEA" on one line, and the door sign reads exactly "OPEN" after Pip turns it. The window glass and the walls are blank.
+
+      Pip is about 20 cm (8 inches) tall and Wren about 10 cm (4 inches) tall. Pip wears the mustard knitted scarf and Wren wears the red bobble hat in every shot.
+
+      References:
+      @Image1: character sheet of Pip, the felt hedgehog puppet.
+      @Image2: character sheet of Wren, the felt sparrow puppet.
+    prompt_zh: |-
+      手工毛毡偶在微缩布景中的定格动画，带真实定格动画那种略微一顿一顿的动作，以及毛毡和针织的触感纹理。没有对白，没有音乐。只有轻柔的自然声：风声、踩雪声、门铃、水壶和倒茶声。
+
+      @Image1 中的 Pip 是一只戴芥末黄针织围巾的毛毡刺猬偶，黎明时分在雪街上开张一家小小的茶铺。门上方的招牌写着“PIP'S TEA”，Pip 把门上的牌子翻到“OPEN”。Pip 发现 @Image2 中的 Wren——一只戴红色毛球帽的毛毡麻雀偶——待在结霜的窗台上，就把它带进屋，给它倒上当天第一杯茶。
+
+      分镜：
+      1. 黎明时分微缩雪街的全景，粉金色光线，雪轻轻飘落。小茶铺有一扇带玻璃的绿色木门、结霜的前窗和积雪的窗台，门上方挂着手绘木招牌，上面一字不差地写着“PIP'S TEA”。Pip 从里面打开门，走到门阶上。
+      2. 门的近景：门上挂的小牌子写着“CLOSED”。Pip 把它翻过来，变成“OPEN”。
+      3. Pip 沿着店面望过去，看见 Wren 蹲在结霜的窗台上，冻得把羽毛都蓬了起来。
+      4. Pip 用两只小爪轻轻捧起 Wren，带它进门。
+      5. 温暖舒适的茶铺里，Wren 坐在木柜台上一只小茶杯旁。Pip 提起小茶壶，把热气腾腾的茶倒进杯里，这是当天第一杯茶。Wren 抬头看着 Pip。
+
+      所有文字在第一个镜头前就已画好，任何运镜中都保持不变：门上方招牌一行写着“PIP'S TEA”，Pip 翻过之后门牌写着“OPEN”。窗玻璃和墙面没有任何文字。
+
+      Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头里 Pip 都戴着芥末黄针织围巾，Wren 都戴着红色毛球帽。
+
+      参考：
+      @Image1：毛毡刺猬偶 Pip 的角色设定图。
+      @Image2：毛毡麻雀偶 Wren 的角色设定图。
+  - id: muse-video-meta-cookbook-002
+    title: "Redo only the ending as a continuation"
+    title_zh: "只重做结尾：续接生成"
+    category: remix
+    styles: [stopmotion]
+    techniques: [reference, soundtrack]
+    note: "To fix a weak ending, continue the take from 22 s and restate scene, style, sizes and references instead of regenerating all 30 s."
+    note_zh: "结尾不理想时从第 22 秒续接，重申场景、风格、比例和参考图，不必重做整段 30 秒。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md
+    prompt: |-
+      Hard cut to inside the warm, cozy tea shop, after Pip has carried Wren in through the door in the previous video. Wren from @Image2, a felt sparrow puppet in a red bobble hat, sits on the wooden counter next to a tiny teacup. Pip from @Image1, a felt hedgehog puppet in a mustard knitted scarf, lifts a small teapot and pours steaming tea into the cup, the first cup of the day. Wren looks up at Pip.
+
+      Stop-motion animation of handmade felt puppets on a miniature set, with the slightly stepped motion and the tactile felt and knit textures of real stop-motion. No speech. No music. Only soft natural sounds: a kettle and tea pouring.
+
+      Pip is about 20 cm (8 inches) tall and Wren about 10 cm (4 inches) tall. Pip wears the mustard knitted scarf and Wren wears the red bobble hat in every shot.
+
+      References:
+      @Image1: character sheet of Pip, the felt hedgehog puppet.
+      @Image2: character sheet of Wren, the felt sparrow puppet.
+    prompt_zh: |-
+      硬切到温暖舒适的茶铺内部，接在前一段视频里 Pip 把 Wren 抱进门之后。@Image2 中戴红色毛球帽的毛毡麻雀偶 Wren 坐在木柜台上一只小茶杯旁。@Image1 中戴芥末黄针织围巾的毛毡刺猬偶 Pip 提起小茶壶，把热气腾腾的茶倒进杯里，这是当天第一杯茶。Wren 抬头看着 Pip。
+
+      手工毛毡偶在微缩布景中的定格动画，带真实定格动画那种略微一顿一顿的动作，以及毛毡和针织的触感纹理。没有对白，没有音乐。只有轻柔的自然声：水壶和倒茶声。
+
+      Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头里 Pip 都戴着芥末黄针织围巾，Wren 都戴着红色毛球帽。
+
+      参考：
+      @Image1：毛毡刺猬偶 Pip 的角色设定图。
+      @Image2：毛毡麻雀偶 Wren 的角色设定图。
+  - id: muse-video-meta-cookbook-003
+    title: "Split-screen moka pot vs siphon explainer"
+    title_zh: "摩卡壶与虹吸壶分屏科普"
+    category: explainer
+    styles: [motion, illustration]
+    techniques: [onetake, keyframes, reference, timeline, soundtrack]
+    note: "Four stage drawings are pinned to second marks, each side's physics is stated as levels over time, and labels are locked."
+    note_zh: "四张阶段图钉在具体秒数上，两侧的物理过程用随时间变化的液位描述，标签锁死不动。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md
+    prompt: |-
+      A 20-second split-screen explainer animation with no speech and no music, one continuous shot with no cuts and a locked-off static camera. It animates between the four stage drawings in order: it starts exactly on the stage drawing in @Image1, passes through the stage drawing in @Image2 at about 8 seconds and the stage drawing in @Image3 at about 15 seconds, and ends on the stage drawing in @Image4. All four drawings show the same scene: a cutaway aluminum moka pot on a gas burner in the left half and a glass siphon coffee maker on a gas burner in the right half, divided by a thin vertical white line, on a plain light warm-gray background. The devices, the burners, the layout and the labels stay exactly as drawn; only the liquids, the bubbles and the right burner's flame change.
+
+      Left, moka pot: the left burner under the moka pot keeps burning with blue flames from the first frame to the last. From 0 to 3 seconds the water in the bottom water chamber heats and small bubbles form. From 3 seconds, steam pressure pushes the water up through the coffee and the central column into the top chamber: the water goes up the filter basket's tube and through the ground coffee, which stays packed in the filter basket and darkens, and dark brown coffee bubbles out of the side opening near the top of the hollow central column and runs down into the top collecting chamber. The water level in the bottom water chamber falls steadily: about one third full at 8 seconds, a shallow layer at 15 seconds, a thin layer over the bare floor at 20 seconds. At the same time the coffee level in the top collecting chamber rises steadily: about one third full at 8 seconds, about half full at 15 seconds and about 60 percent full at 20 seconds, with the top of the column always standing above the coffee. Throughout the clip the water in the bottom chamber only goes down and the coffee in the top chamber only goes up.
+
+      Right, siphon: from 0 to 3 seconds the water in the lower flask heats over the blue flame and starts to bubble. From 3 to 8 seconds the water rises up through the glass tube into the upper funnel, the level in the lower flask falling as the funnel fills, and the water soaks the ground coffee and turns dark brown. From 8 to 12 seconds the coffee brews in the upper funnel, gently bubbling under a light-brown foam, while a shallow layer of water stays in the flask below the end of the tube. At 12 seconds the right burner under the siphon switches off and its blue flame goes out; it is the only burner that goes out. From 12 to 20 seconds the coffee is pulled back down through the glass filter and the tube into the lower flask: the level in the upper funnel sinks while dark brown coffee streams out of the bottom end of the tube and the lower flask fills up, leaving a low dome of spent coffee grounds on the glass filter.
+
+      Labels: six labels in dark-gray sans-serif type with thin leader lines, already printed on the background before the shot begins and unchanged throughout. On the left, from top to bottom, they read exactly "Collecting chamber", "Filter basket" and "Water chamber"; on the right, from top to bottom, "Upper funnel", "Glass filter" and "Lower flask". The background, the devices and the burners carry no other writing.
+
+      Sound: only the soft hiss of the gas flames, the bubbling and gurgling of the liquids, and a click as the right burner switches off. No speech, no music.
+
+      References: @Image1 is stage 1 and the first frame; @Image2 is stage 2, at about 8 seconds; @Image3 is stage 3, at about 15 seconds; @Image4 is stage 4 and the last frame.
+    prompt_zh: |-
+      一段 20 秒的分屏科普动画，没有对白和音乐，一镜到底、没有剪辑，机位固定不动。它按顺序在四张阶段图之间做动画：从 @Image1 的阶段图精确开始，约第 8 秒经过 @Image2，约第 15 秒经过 @Image3，最后停在 @Image4。四张图画的是同一个场景：左半边是燃气灶上的剖面铝制摩卡壶，右半边是燃气灶上的玻璃虹吸壶，中间一条细白竖线分隔，背景是素净的浅暖灰。器具、灶头、布局和标签严格保持原图，只有液体、气泡和右侧灶头的火焰在变。
+
+      左侧摩卡壶：壶下的左灶头从第一帧到最后一帧一直燃着蓝色火焰。0 到 3 秒，下壶水室里的水受热，冒出小气泡。第 3 秒起，蒸汽压力把水顶上去，穿过咖啡粉和中央导管进入上壶：水沿粉槽下方的导管上升、穿过咖啡粉（粉始终压实在粉槽里，颜色变深），深棕色咖啡从空心中央导管顶部附近的侧孔冒着泡涌出，流进上方的收集室。下水室水位稳步下降：第 8 秒约三分之一，第 15 秒浅浅一层，第 20 秒只剩薄薄一层盖着壶底。与此同时，上收集室的咖啡液面稳步上升：第 8 秒约三分之一，第 15 秒约一半，第 20 秒约 60%，导管顶端始终高出液面。整段里下室的水只减不增，上室的咖啡只增不减。
+
+      右侧虹吸壶：0 到 3 秒，下球里的水在蓝色火焰上加热并开始冒泡。3 到 8 秒，水沿玻璃管升入上方漏斗，下球水位随之下降，水浸透咖啡粉变成深棕色。8 到 12 秒，咖啡在上漏斗里萃取，浅棕色泡沫下轻轻翻泡，下球里仍留着浅浅一层水（低于管口末端）。第 12 秒，虹吸壶下的右灶头关闭，蓝色火焰熄灭；这是唯一熄灭的灶头。12 到 20 秒，咖啡经玻璃滤器和玻璃管被吸回下球：上漏斗液面下降，深棕色咖啡从管子下端流出，下球逐渐装满，玻璃滤器上留下一个低矮的咖啡渣圆丘。
+
+      标签：六个深灰色无衬线标签，带细引线，镜头开始前就已印在背景上，全程不变。左侧从上到下依次是“Collecting chamber”“Filter basket”“Water chamber”；右侧从上到下依次是“Upper funnel”“Glass filter”“Lower flask”。背景、器具和灶头上没有其他文字。
+
+      声音：只有燃气火焰轻微的嘶嘶声、液体的咕嘟冒泡声，以及右灶头关闭时的一声咔嗒。没有对白，没有音乐。
+
+      参考：@Image1 是阶段 1，也是首帧；@Image2 是阶段 2，约第 8 秒；@Image3 是阶段 3，约第 15 秒；@Image4 是阶段 4，也是尾帧。
+  - id: muse-video-meta-cookbook-004
+    title: "Explainer continuation that lands on the final drawing"
+    title_zh: "科普片续接并落在最终图上"
+    category: explainer
+    styles: [motion, illustration]
+    techniques: [onetake, keyframes, soundtrack]
+    note: "A continuation restates only what happens in the last 5 seconds and pins the end frame to a drawing."
+    note_zh: "续接提示词只描述最后 5 秒发生什么，并把尾帧钉在一张图上。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md
+    prompt: |-
+      Continue the previous video as one continuous shot with no cuts, with the same locked-off static camera and the same split-screen layout, no speech and no music. These are the last 5 seconds of the explainer, and they end on the stage drawing in @Image1.
+
+      Left, moka pot: the left burner under the moka pot keeps burning with blue flames to the last frame. Steam pressure pushes the last of the water up through the coffee and the central column into the top chamber: a last gentle sputter of coffee comes out of the side opening near the top of the hollow central column and runs down into the top collecting chamber, whose coffee level rises slightly to about 60 percent full, with the top of the column standing above the coffee. The bottom water chamber ends with only a thin layer of water over its bare floor. The coffee in the top chamber stays in the top chamber.
+
+      Right, siphon: the right burner under the siphon stays off. The coffee keeps being pulled back down through the glass filter and the tube into the lower flask: the level in the upper funnel sinks until the funnel is empty, while dark brown coffee streams out of the bottom end of the tube and the lower flask fills up. A low dome of spent coffee grounds is left on the glass filter, inside the clear glass upper funnel, which stays in place on top of the flask.
+
+      Labels: the six labels in dark-gray sans-serif type with thin leader lines stay exactly as they are, unchanged to the last frame. On the left, from top to bottom, they read exactly "Collecting chamber", "Filter basket" and "Water chamber"; on the right, from top to bottom, "Upper funnel", "Glass filter" and "Lower flask". The background, the devices and the burners carry no other writing.
+
+      Sound: only the soft hiss of the left gas flame and the gurgling of the liquids. No speech, no music.
+
+      References: @Image1 is the final stage drawing and the last frame.
+    prompt_zh: |-
+      把前一段视频作为一个连续镜头接着做，不剪辑，保持同样固定的机位和分屏布局，没有对白和音乐。这是科普片的最后 5 秒，结束在 @Image1 的阶段图上。
+
+      左侧摩卡壶：壶下左灶头的蓝色火焰一直烧到最后一帧。蒸汽压力把最后的水顶上去，穿过咖啡和中央导管进入上壶：咖啡从空心中央导管顶部附近的侧孔最后轻轻喷溅几下，流进上收集室，液面略升到约 60%，导管顶端仍高出咖啡。下水室最后只剩薄薄一层水盖着壶底。上室里的咖啡就留在上室。
+
+      右侧虹吸壶：壶下右灶头保持熄灭。咖啡继续经玻璃滤器和玻璃管被吸回下球：上漏斗液面下降直到排空，深棕色咖啡从管子下端流出，下球逐渐装满。玻璃滤器上留下一个低矮的咖啡渣圆丘，位于透明玻璃上漏斗内，漏斗仍稳稳装在下球上。
+
+      标签：六个带细引线的深灰色无衬线标签保持原样，直到最后一帧都不变。左侧从上到下依次是“Collecting chamber”“Filter basket”“Water chamber”；右侧从上到下依次是“Upper funnel”“Glass filter”“Lower flask”。背景、器具和灶头上没有其他文字。
+
+      声音：只有左侧燃气火焰轻微的嘶嘶声和液体的咕噜声。没有对白，没有音乐。
+
+      参考：@Image1 是最终阶段图，也是尾帧。
+  - id: muse-video-meta-cookbook-005
+    title: "One-take sparkling water ad from orchard to pool"
+    title_zh: "一镜到底气泡水广告：果园到泳池"
+    category: launch
+    styles: [photoreal]
+    techniques: [onetake, camera, reference, keyframes, soundtrack]
+    note: "A written camera path, a product-lock paragraph and exact end-card text, anchored by first-frame and end-card images."
+    note_zh: "写清运镜路线、锁定产品外观、给出片尾卡原文，并用首帧图和片尾图定住两端。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md
+    prompt: |-
+      A 20-second ad for BRIGHTWATER sparkling water, in one continuous, fast-moving shot, no cuts, no speech. Start on the can from @Image1 among yuzu fruit on a sunlit branch, exactly as in the first frame @Image3. The camera pulls away and flies low and fast through the sunlit yuzu orchard, racing between the trees, and out over a turquoise pool, skimming just above the glittering water toward a second can of the same drink standing still on the stone edge of the pool, visible ahead as the camera approaches. The camera lands on that can, rushing in close to it, as a big splash of pool water erupts high behind and around it, sparkling droplets flying through the sunlight. Then the camera settles, and in the last three seconds it finishes on the end card from @Image4: the can standing at the pool's edge on the right, and on the left, over the turquoise water, large white bold condensed capitals reading exactly "BRIGHTWATER" with the line "Bright by nature." in smaller white type directly below it. The end card lettering stays still and unchanged until the end. The trees, water and sky carry no other writing.
+
+      Keep the can exactly as in @Image1 and @Image2 throughout: a tall slim pale butter-yellow matte can beaded with water droplets, a silver lid with a pull tab, a silver base, a white wave logo, "BRIGHTWATER" in white bold condensed capitals and "YUZU SPARKLING" in green capitals between two short green lines below it. The lettering on the can reads exactly "BRIGHTWATER" and "YUZU SPARKLING" and stays unchanged through the camera moves and the splash.
+
+      Sound: upbeat instrumental music, rushing air, and the big splash. No speech.
+
+      References: @Image1 is the product photo of the can; @Image2 shows the same can from three angles; @Image3 is the first frame; @Image4 is the final end card frame.
+    prompt_zh: |-
+      BRIGHTWATER 气泡水的 20 秒广告，一个快速运动的连续镜头，不剪辑、无对白。从阳光下枝头柚子果实间、@Image1 那只易拉罐开始，与首帧 @Image3 完全一致。摄影机拉开，贴低高速飞过洒满阳光的柚子园，在树间穿梭，冲到一片碧绿的泳池上方，贴着波光粼粼的水面掠向立在池边石台上的另一只同款饮料罐——飞近时它已在前方可见。摄影机落到那只罐子上、快速贴近时，身后和周围猛地炸起一大片池水水花，晶亮的水珠在阳光里飞溅。随后摄影机稳住，最后三秒停在 @Image4 的片尾卡上：右侧是立在池边的罐子，左侧碧水之上是白色粗体窄身大写字母“BRIGHTWATER”，正下方用较小的白字写“Bright by nature.”。片尾文字静止不变直到结束。树木、水面和天空上没有其他文字。
+
+      全程让罐子与 @Image1、@Image2 完全一致：高瘦的浅奶油黄哑光罐身，挂着水珠，带拉环的银色罐盖、银色罐底、白色波浪标志、白色粗体窄身大写“BRIGHTWATER”，下方两道绿色短线之间是绿色大写“YUZU SPARKLING”。罐身文字准确写作“BRIGHTWATER”和“YUZU SPARKLING”，运镜和水花中都不变形。
+
+      声音：轻快的纯音乐、呼啸的风声和那一声大水花。无对白。
+
+      参考：@Image1 是罐子的产品照；@Image2 是同一只罐子的三个角度；@Image3 是首帧；@Image4 是最终片尾卡画面。
+  - id: muse-video-meta-cookbook-006
+    title: "Seamless looping hero video of a snowy tea shop"
+    title_zh: "雪天茶铺无缝循环首屏视频"
+    category: story
+    styles: [stopmotion]
+    techniques: [onetake, loop, reference, soundtrack]
+    note: "For a web hero loop: locked camera, steady pour, steam and snow, and an empty dark left third for the headline."
+    note_zh: "网页首屏循环：固定机位，倒茶、热气和落雪保持匀速，左侧三分之一留暗给标题文字。"
+    url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md
+    prompt: |-
+      One continuous shot, no cuts, static locked-off camera. Inside the cozy miniature snowy tea shop: Pip from @Image1, a hand-stitched felt hedgehog with brown wool-loop spines, cream face and a mustard-yellow knit scarf, stands behind the wooden counter on the right of frame and gently pours steaming tea from a small copper kettle into a white teacup, a thin steady stream, steam curling upward. Wren from @Image2, a small grey felt sparrow in a red knit beanie with a cream pom-pom, sits on the counter watching the pour, head tilting softly. Snow drifts past the lace-curtained window behind them, warm lamplight glows, hanging lavender sways almost imperceptibly. Calm, slow, seamless motion that loops cleanly from end back to start: the pour, steam and snowfall hold steady throughout. Use @Image4 for the target composition and framing; the left third stays calm, dark and empty. No speech, no music, gentle teashop ambience only. References: Pip is the hedgehog from @Image1; Wren is the sparrow from @Image2; the snowy shop set is @Image3; the composition keyframe is @Image4.
+    prompt_zh: |-
+      一个连续镜头，不剪辑，机位固定。温馨的微缩雪景茶铺内部：@Image1 的 Pip——一只手缝毛毡刺猬，棕色毛圈做的刺、奶油色的脸、芥末黄针织围巾——站在画面右侧木柜台后，用小铜壶把热茶轻轻倒进白色茶杯，细细一股稳定的茶流，热气袅袅上升。@Image2 的 Wren——戴奶白毛球红色针织帽的灰色毛毡小麻雀——蹲在柜台上看着倒茶，脑袋轻轻歪了歪。身后挂蕾丝窗帘的窗外雪花飘过，暖黄灯光，悬挂的薰衣草几乎难以察觉地轻晃。动作平静、缓慢、无缝，能从结尾干净地循环回开头：倒茶、热气和落雪全程保持稳定。按 @Image4 的目标构图取景；左侧三分之一保持安静、偏暗、留空。无对白、无音乐，只有茶铺里轻柔的环境声。参考：Pip 是 @Image1 的刺猬；Wren 是 @Image2 的麻雀；雪景店铺布景是 @Image3；构图关键帧是 @Image4。

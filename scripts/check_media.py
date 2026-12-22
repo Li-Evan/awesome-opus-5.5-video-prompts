@@ -37,24 +37,23 @@ def alive(url, tries=3):
 
 
 def main():
-    order = yaml.safe_load((ROOT / "data" / "sections.yaml").read_text())["categories"]
     checks = []
-    for slug in order:
-        for e in yaml.safe_load((ROOT / "data" / f"{slug}.yaml").read_text()).get("entries") or []:
+    for path in sorted((ROOT / "data" / "cases").glob("*.yaml")):
+        for e in yaml.safe_load(path.read_text()).get("entries") or []:
             for key in ("thumb", "video"):
                 url = (e.get("media") or {}).get(key)
                 if url:
-                    checks.append((slug, e["id"], key, url))
+                    checks.append((path.name, e["id"], key, url))
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(lambda c: alive(c[3]), checks))
     dead = [c for c, ok in zip(checks, results) if not ok]
-    for slug, eid, key, url in dead:
-        print(f"{slug}/{eid} {key} {url}")
+    for name, eid, key, url in dead:
+        print(f"{name}/{eid} {key} {url}")
     print(f"{len(checks) - len(dead)}/{len(checks)} media URLs load")
     if dead and "--report" in sys.argv:
         path = Path(sys.argv[sys.argv.index("--report") + 1])
         lines = ["These previews or thumbnails no longer load. Remove the `media` key or refresh it from the original post.", ""]
-        lines += [f"- `data/{slug}.yaml` · `{eid}` · {key}: {url}" for slug, eid, key, url in dead]
+        lines += [f"- `data/cases/{name}` · `{eid}` · {key}: {url}" for name, eid, key, url in dead]
         path.write_text("\n".join(lines) + "\n")
 
 

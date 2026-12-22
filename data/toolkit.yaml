@@ -5,17 +5,17 @@ quickstart:
   title: Quick Start
   title_zh: 三分钟上手
   intro: >-
-    Opus 5.5 does not output video. It writes code that draws every frame (HTML Canvas, SVG, Three.js, Remotion,
+    Claude does not output video. Opus 5.6 writes code that draws every frame (HTML Canvas, SVG, Three.js, Remotion,
     HyperFrames, Manim), renders the frames in a headless browser and stitches them into an MP4 with ffmpeg.
     That is why it is great at motion graphics, explainers and launch films, and why a change is a one-line edit
     and a re-render instead of a new roll of the dice.
   intro_zh: >-
-    Opus 5.5 本身不输出视频。它写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim），
+    Claude 本身不输出视频。Opus 5.6 写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim），
     在无头浏览器里逐帧渲染，再用 ffmpeg 合成 MP4。所以它擅长动效、科普讲解和发布片；想改哪里，是改一行代码重新渲染，
     而不是重新抽卡。
   steps:
-    - en: Open Claude Code (or the Claude app) with Opus 5.5 and set effort to high or max.
-      zh: 打开 Claude Code（或 Claude App），模型选 Opus 5.5，effort 调到 high 或 max。
+    - en: "Open Claude Code (or the Claude app) with Opus 5.6. Add one line to what you ask for: “Make visuals look better.” Anthropic's own advice: 5.6 keeps visuals plain unless you ask."
+      zh: 打开 Claude Code（或 Claude App），模型选 Opus 5.6。要求里加一句「Make visuals look better.」（画面做得更好看）。这是 Anthropic 官方建议：5.6 不点名要，画面就偏朴素。
     - en: "Give it a renderer so it can produce a real MP4: `npx skills add heygen-com/hyperframes` or `npx skills add remotion-dev/skills`. You need Node 22+, Chrome and ffmpeg."
       zh: "装一个渲染器，让它能直接出 MP4：`npx skills add heygen-com/hyperframes` 或 `npx skills add remotion-dev/skills`。本机需要 Node 22+、Chrome 和 ffmpeg。"
     - en: Start in an empty folder, paste a prompt from this list, and swap in your own subject, brand and assets.
@@ -32,8 +32,8 @@ workflow:
   steps:
     - title: Pick a reference
       title_zh: 选参考片
-      en: Choose one or two videos whose pacing and type you want and tell Opus to match them. Naming a style beats describing one. Without a reference it falls back to centered text on a gradient with everything fading in.
-      zh: 挑一两条你想要的节奏和字体风格的视频，让 Opus 照着做。点名一种风格，比描述一种风格好用得多。没有参考，它会退回默认样子：居中文字、渐变背景、所有东西淡入。
+      en: Choose one or two videos whose pacing and type you want and tell Claude to match them. Naming a style beats describing one. Without a reference it falls back to centered text on a gradient with everything fading in.
+      zh: 挑一两条你想要的节奏和字体风格的视频，让 Claude 照着做。点名一种风格，比描述一种风格好用得多。没有参考，它会退回默认样子：居中文字、渐变背景、所有东西淡入。
     - title: Install a renderer
       title_zh: 装渲染器
       en: HyperFrames or Remotion lets it write each scene as code and render straight to MP4. Every frame is exact, and a change edits one line instead of starting over.
@@ -63,7 +63,7 @@ anatomy:
   credit_url: https://x.com/twoclipping/status/2103273003555402193
   parts:
     - tag: "<inputs>"
-      en: What Opus should ask you for before it starts, such as brand name, 8 to 12 photos or UI states, and a royalty-free track around 120 BPM.
+      en: What Claude should ask you for before it starts, such as brand name, 8 to 12 photos or UI states, and a royalty-free track around 120 BPM.
       zh: 开工前它要向你要的东西，比如品牌名、8–12 张照片或界面状态、一首 120 BPM 左右的免版权音乐。
     - tag: "<direction>"
       en: The look in one paragraph, plus a banned list (crossfades, glows, particles, holds over one second, anything that looks like a template). The banned list does more work than the style words.
@@ -84,8 +84,8 @@ anatomy:
 vocabulary:
   title: Director's Vocabulary
   title_zh: 导演词汇表
-  intro: Say these instead of "make it better". Each one maps to a concrete change Opus can make in code.
-  intro_zh: 别再说「再好一点」，换成这些词。每一个都对应 Opus 能在代码里做出的具体改动。
+  intro: Say these instead of "make it better". Each one maps to a concrete change Claude can make in code.
+  intro_zh: 别再说「再好一点」，换成这些词。每一个都对应 Claude 能在代码里做出的具体改动。
   terms:
     - term: push in
       want: Emphasize one element

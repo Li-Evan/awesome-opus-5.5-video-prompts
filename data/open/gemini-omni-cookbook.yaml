@@ -1,0 +1,176 @@
+model: gemini-omni
+source_name: Gemini Cookbook Omni quickstart
+source_url: https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb
+license: Apache-2.0
+license_url: https://github.com/google-gemini/cookbook/blob/main/LICENSE
+change_note: © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.
+change_note_zh: 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。
+prompts:
+  - id: gemini-omni-cookbook-001
+    title: Claymation explainer of protein folding
+    title_zh: 黏土定格讲解蛋白质折叠
+    category: explainer
+    styles: [stopmotion]
+    techniques: []
+    note: Subject, material, a constraint (no hands) and an accuracy demand in two lines; the notebook pairs it with high thinking.
+    note_zh: 两行写清主题、材质、限制（不出现手）和准确性要求；笔记本里配了高思考级别。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |2-
+          claymation explainer of protein folding, everything is made out of clay,
+          no hands, stop motion, accurate
+    prompt_zh: |-
+      用黏土动画讲解蛋白质折叠，所有东西都用黏土做成，不出现手，定格动画，内容准确
+  - id: gemini-omni-cookbook-002
+    title: Alphabet shown as 26 unusual objects
+    title_zh: 用 26 件奇特物品演示字母表
+    category: explainer
+    styles: []
+    techniques: [multishot, timeline, soundtrack]
+    note: 'A structured brief: one item per letter, matching lower thirds, frame-level pacing and a music direction.'
+    note_zh: 结构化需求：每个字母一件物品、配下三分之一字幕条、按帧控制节奏，并指定配乐。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |2-
+          The video shows items of the alphabet. An unusual item starting with each
+          letter is shown sitting on a table (like a Capybara for C, disco globe for D
+          and Lava Lamp for L). Show 3 to 5 letters at the same time, then move to the
+          next group. All 26 letters must be represented by 26 items with matching lower
+          thirds displaying the letter. Rapid fire, roughly 9 frames per item at 24FPS.
+          Accompanied by calm smooth music.
+    prompt_zh: |-
+      视频展示字母表主题的物品。每个字母对应一件不寻常的物品，摆在桌上（比如 C 是水豚（Capybara）、D 是迪斯科球（disco globe）、L 是熔岩灯（Lava Lamp））。每次同时展示 3 到 5 个字母，然后换下一组。26 个字母必须用 26 件物品全部呈现，并配有显示该字母的对应下三分之一字幕条。快节奏切换，24FPS 下每件物品约 9 帧。配以舒缓流畅的音乐。
+  - id: gemini-omni-cookbook-003
+    title: Woman opens a yellow umbrella in snow
+    title_zh: 雪中女子撑开黄色雨伞
+    category: story
+    styles: []
+    techniques: [timeline, onetake, camera]
+    note: Bracketed timecodes split one continuous handheld shot into two beats.
+    note_zh: 用方括号时间码把一个手持长镜头分成两个节拍。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      [0-3s] A continuous handheld shot of a woman in a red coat standing still on a snowy city sidewalk looking forward. [3-6s] She slowly opens a bright yellow umbrella as soft snowflakes fall around her.
+    prompt_zh: |-
+      [0-3s] 连续的手持镜头：一位穿红色外套的女子静静站在积雪的城市人行道上，目视前方。[3-6s] 她缓缓撑开一把亮黄色的伞，柔软的雪花在她身边飘落。
+  - id: gemini-omni-cookbook-004
+    title: Vertical neon rain on a cyberpunk corner
+    title_zh: 赛博朋克街角的竖屏霓虹雨
+    category: worlds
+    styles: [cyber]
+    techniques: [vertical, camera]
+    note: Place, light, reflections and traffic, then the shot type; the 9:16 aspect ratio is also set in the API call.
+    note_zh: 先写地点、光、倒影和飞行器，最后点明镜头类型；9:16 画幅同时在 API 调用里设置。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |2-
+          A futuristic cyberpunk street corner at night with glowing neon rain, reflections on
+          wet pavement, and flying vehicles passing overhead. Cinematic vertical establishing shot.
+    prompt_zh: |-
+      夜晚一处未来感十足的赛博朋克街角，霓虹雨闪着光，湿漉路面上映着倒影，飞行器从头顶掠过。电影感的竖屏定场镜头。
+  - id: gemini-omni-cookbook-005
+    title: Puppy wizard and goggled owl by a campfire
+    title_zh: 营火旁的巫师帽小狗与护目镜猫头鹰
+    category: story
+    styles: [illustration, fantasy]
+    techniques: [reference, onetake]
+    note: Assigns four reference images by order (two characters, two accessories) in plain language, with no special tags.
+    note_zh: 用自然语言按顺序指派四张参考图（两个角色、两件配饰），不需要特殊标签。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |2-
+          In a single unbroken scene around a twilight campfire in a forest, use the provided
+          images as character and wardrobe references: the golden retriever puppy from the first
+          reference image is wearing the starry blue wizard hat from the second reference image,
+          and the brown owl from the third reference image is wearing the brass steampunk goggles
+          from the fourth reference image. Both characters sit happily together as embers float
+          into the evening sky. Do not use the reference images as literal starting frames.
+    prompt_zh: |-
+      在黄昏森林营火旁的一个不间断场景中，把所给图片用作角色和服装参考：第一张参考图里的金毛幼犬戴着第二张参考图里带星星的蓝色巫师帽，第三张参考图里的棕色猫头鹰戴着第四张参考图里的黄铜蒸汽朋克护目镜。两个角色开心地坐在一起，火星飘向夜空。不要把参考图直接用作起始帧。
+  - id: gemini-omni-cookbook-006
+    title: Reference art framed as a painting in a study
+    title_zh: 把参考图变成书房墙上的画
+    category: remix
+    styles: []
+    techniques: [reference, camera, onetake]
+    note: 'Reference-to-video: reuse an image as a painting inside a new room and say it is not the first frame.'
+    note_zh: 参考图生视频：把参考图当作新房间墙上的一幅画，并说明它不是首帧。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      A continuous handheld shot moving slowly through a cozy Victorian study with warm fireplace lighting. Hanging framed on the wooden wall is a painting depicting the exact scene from the reference image. Do not use the reference image as the literal starting frame.
+    prompt_zh: |-
+      一个连续的手持镜头缓缓穿过一间温馨的维多利亚风格书房，壁炉光线温暖。木墙上挂着一幅装框的画，画的正是参考图中的场景。不要把参考图直接用作起始帧。
+  - id: gemini-omni-cookbook-007
+    title: Looping light transition inside a cavern
+    title_zh: 洞穴内的循环光影过渡
+    category: worlds
+    styles: [pixel]
+    techniques: [keyframes, loop, transition]
+    note: Passes the same image as both first and last frame so the light change can loop.
+    note_zh: 把同一张图同时作为首帧和尾帧传入，让光影变化可以循环。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      Use the first image as the starting frame and the second image as the ending frame for a smooth continuous looping light transition inside the cavern.
+    prompt_zh: |-
+      把第一张图片用作起始帧，第二张图片用作结束帧，在洞穴内做一段流畅连续、可循环的光影过渡。
+  - id: gemini-omni-cookbook-008
+    title: Sports car slows for a waving traveler
+    title_zh: 跑车减速，旅人在路边挥手
+    category: remix
+    styles: []
+    techniques: [reference, timeline, onetake, camera]
+    note: Extends an earlier clip and brings in a new character from a reference image while restating the same camera position.
+    note_zh: 续写上一段视频，用参考图引入新角色，同时重申沿用完全相同的机位。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      [0-10s] The single continuous tracking shot continues unbroken from the exact same camera perspective behind the car. The silver sports car gently slows down near the shoulder of the road as the traveler from the reference image with her yellow backpack comes into view by the railing and waves cheerfully.
+    prompt_zh: |-
+      [0-10s] 同一个连续的跟拍镜头从车后方完全相同的机位不间断地延续。银色跑车在靠近路肩处缓缓减速，这时参考图中那位背着黄色背包的女旅人出现在护栏旁，开心地挥手。
+  - id: gemini-omni-cookbook-009
+    title: Recolor the car to metallic blue
+    title_zh: 把车改成金属蓝
+    category: remix
+    styles: []
+    techniques: []
+    note: 'Conversational edit: name the one change and ask to keep everything else the same.'
+    note_zh: 对话式编辑：只说要改的那一点，并要求其余保持不变。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      Change the car color to metallic blue. Keep everything else the same.
+    prompt_zh: |-
+      把车的颜色改成金属蓝。其他一切保持不变。
+  - id: gemini-omni-cookbook-010
+    title: Style changes on every mirror touch
+    title_zh: 每碰一次镜子就换画风
+    category: remix
+    styles: []
+    techniques: [transition]
+    note: Second-turn edit keyed to an on-screen action, not timecodes; the first clip has her touching a mirror at 0:05, 0:07, 0:08 and 0:09.
+    note_zh: 第二轮编辑按画面里的动作触发，而不是按时间码；第一段视频让她在 0:05、0:07、0:08、0:09 触碰镜子。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      The style of the video changes every time the person touches the mirror
+    prompt_zh: |-
+      每当这个人触碰镜子，视频的风格就改变一次
+  - id: gemini-omni-cookbook-011
+    title: Pixel robot raises its lantern
+    title_zh: 像素机器人举起灯笼
+    category: game
+    styles: [pixel]
+    techniques: [reference]
+    note: 'Image-to-video on a generated pixel-art still: ask only for the gesture and the drifting particles.'
+    note_zh: 对生成的像素风静帧做图生视频：只要求动作和飘动的晶尘。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      Animate the robot raising its lantern high as shimmering crystal dust swirls gently around the cavern.
+    prompt_zh: |-
+      让机器人高高举起灯笼，闪着微光的晶尘在洞穴中轻轻旋舞。
+  - id: gemini-omni-cookbook-012
+    title: Quiet campfire with no speech or text
+    title_zh: 无人声无字幕的静谧营火
+    category: worlds
+    styles: []
+    techniques: [soundtrack]
+    note: States unwanted speech and on-screen text as plain 'No ...' sentences inside the prompt.
+    note_zh: 把不要的人声和画面文字直接写成 No 开头的否定句放进提示词。
+    url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    prompt: |-
+      A peaceful campfire glowing softly in a misty forest at dusk. No dialogue or voiceover. No text overlay on screen.
+    prompt_zh: |-
+      暮色中薄雾笼罩的森林里，一堆营火静静散发着柔和的光。不要对白或旁白。画面上不要叠加任何文字。

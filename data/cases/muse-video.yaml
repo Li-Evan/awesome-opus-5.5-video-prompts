@@ -1,0 +1,708 @@
+entries:
+- id: genel_ai-191832
+  model: muse-video
+  version: ''
+  category: remix
+  mode: image
+  access: post
+  title: Office walk staged from floor plan and previz
+  title_zh: 按平面图预演的办公室走位
+  url: https://x.com/genel_ai/status/2119356659877191832
+  author: genel_ai
+  author_name: GENEL | リアルなAI動画制作
+  platform: x
+  date: '2026-11-08'
+  description: A woman walks into a busy office while the grey Blender previz that fixed the layout plays above. Muse built the previz from a floor plan, Muse Video animated between its first and last frames, and Kling 4.0 swapped the person.
+  description_zh: 女子走进忙碌的开放办公室，上方同步播放固定站位的灰色 Blender 预演。作者让 Muse 按平面图搭预演，用预演首尾帧让 Muse Video 生成实拍风画面，抽帧对照平面图纠偏，人物替换用可灵 4.0。
+  craft: Previsualize from a floor plan, animate between the previz's first and last frames, then check frames against the plan.
+  craft_zh: 先按平面图做预演，用预演首尾帧生成，再抽帧对图纠偏，室内人物位置就不容易跑偏。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - keyframes
+  - reference
+  tools:
+  - blender
+  - kling
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119351277583007744/img/ey5Cp_zQbZU08gBK.jpg
+    video: https://video.twimg.com/amplify_video/2119351277583007744/vid/avc1/320x400/yQHVWRsjVymR-liD.mp4?tag=29
+    duration: 8
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2119351277583007744/vid/avc1/720x900/37fUtQjWV0qut_gz.mp4?tag=29
+  metrics:
+    bookmarks: 354
+    likes: 330
+    views: 42628
+- id: maxescu-968607
+  model: muse-video
+  version: '2'
+  category: story
+  mode: image
+  access: post
+  title: One film still becomes a sci-fi comedy trailer
+  title_zh: 一张剧照扩成科幻喜剧预告片
+  url: https://x.com/maxescu/status/2134999097668968607
+  author: maxescu
+  author_name: Alex Patrascu
+  platform: x
+  date: '2026-12-21'
+  description: A Midjourney V9 still sits above the 25-second trailer it became, with consoles, ships and hangars in the same world and colours, cut fast with gags and spoken lines. Muse Video 2 made it from the short prompt in the post.
+  description_zh: 上面是一张 Midjourney V9 电影感剧照，下面是它扩出的 25 秒预告片：控制台、飞船、机库，同一个世界和色调，剪得飞快还带台词和笑点。Muse Video 2 按帖子里的短提示词生成。
+  craft: Treat one image as the world bible and ask for a trailer with a set shot count, hard cuts and a stated comic tone.
+  craft_zh: 把一张图当世界观设定，写清镜头数量、硬切和喜剧基调，让模型扩成预告片。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134998924310061057/img/e99PqEazuS6MKm9D.jpg
+    video: https://video.twimg.com/amplify_video/2134998924310061057/vid/avc1/320x360/BNPJybfxP9gJN20V.mp4?tag=29
+    duration: 25
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2134998924310061057/vid/avc1/720x810/HEbOc0nbBUnvOBs2.mp4?tag=29
+  metrics:
+    bookmarks: 150
+    likes: 123
+    views: 6414
+- id: bobolv235824-263658
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Unretouched-looking portrait close-up of a young woman
+  title_zh: 素颜质感的女生面部特写
+  url: https://x.com/bobolv235824/status/2125565638341263658
+  author: bobolv235824
+  author_name: bobolv
+  platform: x
+  date: '2026-11-25'
+  description: A tight vertical shot of a young woman's face as she shifts her gaze, with visible skin texture and loose strands of hair. Made with Muse, and the creator put a 3,500-word prompt in the comments.
+  description_zh: 竖屏近景拍一位年轻女子的脸，她眼神和角度微微变化，皮肤纹理和碎发清晰可见。用 Muse 生成，评论区放出了长达 3500 词的完整提示词。
+  craft: Keep makeup, light and framing plain so realism comes from skin texture and tiny movements.
+  craft_zh: 妆容、光线和构图都保持朴素，真实感来自皮肤细节和细微动作。
+  styles:
+  - photoreal
+  techniques:
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125564363046359040/img/9peWw3IL0_JIBabZ.jpg
+    video: https://video.twimg.com/amplify_video/2125564363046359040/vid/avc1/320x568/UujEECdF1v3ZBlMd.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2125564363046359040/vid/avc1/720x1280/CkjH0isEAJehuw4E.mp4?tag=29
+  metrics:
+    bookmarks: 7550
+    likes: 9708
+    views: 1301812
+- id: kevin_t_ngo-021034
+  model: muse-video
+  version: '2'
+  category: game
+  mode: text
+  access: none
+  title: Video model concepts rebuilt as real game effects
+  title_zh: 视频模型打样再做成游戏特效
+  url: https://x.com/kevin_t_ngo/status/2133594565752021034
+  author: kevin_t_ngo
+  author_name: Kevin Ngo
+  platform: x
+  date: '2026-12-17'
+  description: 'Portal rings with lightning, a cracking lava cube and creeping vines appear side by side: Muse Video 2 drafted each effect on the left, and Astra 6.3 recreated it on the right as a game-ready version.'
+  description_zh: 传送环电弧、裂开的熔岩方块、蔓延的藤蔓左右对照：左边是 Muse Video 2 快速打的特效样稿，右边是 Astra 6.3 照着做出的游戏可用版本。
+  craft: Prototype how an effect should look and move with a video model, then have a coding model rebuild it in real time.
+  craft_zh: 先用视频模型试出特效的样子和节奏，再让写代码的模型做成实时特效。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133592769004544001/img/iGPW4bUaKbnD7uKi.jpg
+    video: https://video.twimg.com/amplify_video/2133592769004544001/vid/avc1/634x270/BfsYXDdTxVruytUn.mp4?tag=29
+    duration: 21
+    width: 1920
+    height: 816
+    video_hd: https://video.twimg.com/amplify_video/2133592769004544001/vid/avc1/1694x720/CGZP02ettd6hou4e.mp4?tag=29
+  metrics:
+    bookmarks: 2104
+    likes: 2702
+    views: 136425
+- id: gillesguerraz-847404
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: text
+  access: post
+  title: Actress replays one line on a director's cue
+  title_zh: 同一句台词演出四种情绪的试镜
+  url: https://x.com/gillesguerraz/status/2133648217438847404
+  author: gillesguerraz
+  author_name: Gilles Guerraz
+  platform: x
+  date: '2026-12-17'
+  description: In a locked audition close-up, an off-screen voice calls pride, guilt, relief and suspicion, and the woman plays each before repeating the same three-word line in sync. Muse Video 2 made the 30-second single take from the timed prompt in the post.
+  description_zh: 固定机位的试镜特写：画外的选角导演依次报出自豪、内疚、释然、怀疑，她每次演出对应的情绪，再说同一句三个词的短台词，口型也对得上。Muse Video 2 按帖子里带时间轴的提示词生成 30 秒一镜到底。
+  craft: Call emotions from off screen at set timestamps and keep one short line fixed, so only the acting changes.
+  craft_zh: 用画外指令按时间点报情绪、台词固定不变，变化就全落在表演上。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  - onetake
+  - structured
+  - timeline
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133647724419457024/img/5ChCIDvkmL44hK4M.jpg
+    video: https://video.twimg.com/amplify_video/2133647724419457024/vid/avc1/480x270/CnV7D8vew6FftUJq.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133647724419457024/vid/avc1/1280x720/WYILqfL1m0qgErEg.mp4?tag=29
+  metrics:
+    bookmarks: 2251
+    likes: 2552
+    views: 350026
+- id: mattshumer_-787904
+  model: muse-video
+  version: '2'
+  category: action
+  mode: text
+  access: none
+  title: Mechanical insect war machine stalks city buildings
+  title_zh: 机械虫型战争机器爬过城市高楼
+  url: https://x.com/mattshumer_/status/2133332472737787904
+  author: mattshumer_
+  author_name: Matt Shumer
+  platform: x
+  date: '2026-12-16'
+  description: A black mechanical insect scrambles across a building, shows off its parts in macro and confronts a smaller bee-like drone, with a cheeky CENSORED stamp over a bee climbing onto an ant robot. The creator says one text prompt on Higgsfield's Muse Video 2 returned a 30-second, 20-cut edit for $1.20.
+  description_zh: 黑色虫形机器人爬过楼体外墙，近距离展示机械细节，又和蜜蜂似的小无人机对上，还有个蜜蜂骑上机器蚂蚁、被打上“CENSORED”的搞笑镜头。作者说只用一条文字提示词，就在 Higgsfield 上让 Muse Video 2 出了含 20 个切镜的 30 秒成片，花费 1.2 美元。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133332384225308672/img/VVNJ3eaQQf6yYOnc.jpg
+    video: https://video.twimg.com/amplify_video/2133332384225308672/vid/avc1/360x270/w73wGzLOZFpgIoCp.mp4?tag=29
+    duration: 30
+    width: 960
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133332384225308672/vid/avc1/960x720/V6fuT4doyLUxARPL.mp4?tag=29
+  metrics:
+    bookmarks: 374
+    likes: 1244
+    views: 115606
+- id: venturetwins-266115
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: text
+  access: none
+  title: Phone video of a man walking his curly dog
+  title_zh: 手机随拍大叔遛卷毛狗
+  url: https://x.com/venturetwins/status/2133637348395266115
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2026-12-17'
+  description: Handheld vertical footage of an older man on a driveway with a curly-haired dog on a blue leash, which passes at a glance for a neighbour's phone clip. A single text-to-video generation from Muse Video 2.
+  description_zh: 竖屏手持画面里，一位大叔在车道上用蓝色牵引绳遛卷毛狗，乍看就是邻居随手拍的手机视频。Muse Video 2 纯文字一次生成。
+  craft: Ordinary framing, flat daylight and casual handheld wobble are what sell user-style footage.
+  craft_zh: 普通构图、平常日光和随手晃动，最能让这类视频以假乱真。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133636864808718336/img/FnRbmsx7ieOvyBwb.jpg
+    video: https://video.twimg.com/amplify_video/2133636864808718336/vid/avc1/320x568/FUuWRG-QHs082sk5.mp4?tag=29
+    duration: 29
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2133636864808718336/vid/avc1/720x1280/-r_ai18jYpaC2SE8.mp4?tag=29
+  metrics:
+    bookmarks: 671
+    likes: 1047
+    views: 170364
+- id: msjiaozhu-018453
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: text
+  access: post
+  title: Travel vlogger chats from a dusk viewpoint
+  title_zh: 傍晚观景台上的旅行口播
+  url: https://x.com/msjiaozhu/status/2134502568089018453
+  author: msjiaozhu
+  author_name: MapleShaw
+  platform: x
+  date: '2026-12-20'
+  description: A young woman talks to camera, turns to take in a river view at dusk and comes back smiling, keeping the same face and a Taiwanese accent. A 30-second Muse Video 2 generation with the prompt in the comments.
+  description_zh: 年轻女子对着镜头聊天，转身看暮色中的河景，再回头微笑，人物始终一致，还带台湾腔。Muse Video 2 直出 30 秒，提示词在评论区。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134502519510573056/img/CWlsE8pmbJHXla6s.jpg
+    video: https://video.twimg.com/amplify_video/2134502519510573056/vid/avc1/480x270/zaK7CAFAvMy5_1GR.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2134502519510573056/vid/avc1/1280x720/cWEKQ22qYKzfLaXL.mp4?tag=29
+  metrics:
+    bookmarks: 748
+    likes: 872
+    views: 113644
+- id: techhalla-477261
+  model: muse-video
+  version: '2'
+  category: music
+  mode: refs
+  access: partial
+  title: Multi-camera band video lip-synced from separate stems
+  title_zh: 按分轨演奏的多机位乐队 MV
+  url: https://x.com/techhalla/status/2133323010308477261
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-12-16'
+  description: A roughly six-minute how-to built around a retro suburban band video, where each player performs to a separate audio track between home scenes and kids on bikes. Eight angle-specific start frames came from one group shot, and five-second clips were chained end to end.
+  description_zh: 一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。
+  craft: Feed each musician only their own stem so hits and lyrics land, and extend each angle by chaining short clips.
+  craft_zh: 每个乐手只喂自己的分轨，鼓点和口型才对得上；每个机位用短片段接力续长。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - keyframes
+  - multishot
+  - reference
+  - soundtrack
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HZsXFTDWUAAKysv.jpg
+    video: https://video.twimg.com/amplify_video/2133322752199155712/vid/avc1/480x270/t1Hv_5l1RBarXd6h.mp4?tag=29
+    duration: 351
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133322752199155712/vid/avc1/1280x720/2Xzi9t-A7BXrUiQn.mp4?tag=29
+  metrics:
+    bookmarks: 523
+    likes: 574
+    views: 81428
+- id: orisilver-199697
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: text
+  access: none
+  title: UGC-style close-up of hands opening a packet
+  title_zh: UGC 风格的手部拆包装特写
+  url: https://x.com/OriSilver/status/2133708028155199697
+  author: OriSilver
+  author_name: Ori Silver
+  platform: x
+  date: '2026-12-17'
+  description: A 25-second vertical clip in which ringed hands unfold a long paper slip and tear open a small packet in warm window light, made with Muse Video 2 in the style of user-shot footage. The creator links their own write-up on prompting it.
+  description_zh: 25 秒竖屏短片：戴戒指的手在暖光里展开长纸条、撕开小包装，用 Muse Video 2 做出普通用户随手拍的质感。作者另附一篇讲提示词写法的长文。
+  craft: A tight handheld close-up on hands, lit by window light, reads as real phone footage without ever needing a face.
+  craft_zh: 只拍手部，手持近景配窗边自然光，不用露脸就很像手机实拍。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133707257309257728/img/mZBpRbV_3NtGytcw.jpg
+    video: https://video.twimg.com/amplify_video/2133707257309257728/vid/avc1/320x568/tjCdPLrHRNeVsiFK.mp4?tag=29
+    duration: 25
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2133707257309257728/vid/avc1/720x1280/01lv6lSoN6mjn1UR.mp4?tag=29
+  metrics:
+    bookmarks: 980
+    likes: 444
+    views: 67990
+- id: vastxie-844198
+  model: muse-video
+  version: '2'
+  category: worlds
+  mode: text
+  access: post
+  title: Ink-wash long take with a red umbrella
+  title_zh: 水墨长镜头：红伞行人过石桥
+  url: https://x.com/vastxie/status/2133357152974844198
+  author: vastxie
+  author_name: 弎水
+  platform: x
+  date: '2026-12-17'
+  description: Muse Video 2 (top, 30 seconds) and Kling 4.5 (bottom, 45 seconds) paint the same unbroken ink-painting journey without any reference image, following a figure under a red umbrella past cliffs, bridges and waterfalls. The full prompt is in the replies.
+  description_zh: 同一段水墨长镜头，不给参考图，上面是 Muse Video 2（30 秒），下面是 Kling 4.5（45 秒）：红伞行人穿过山崖、石桥和瀑布。提示词全文贴在评论里。
+  craft: A single red accent inside a monochrome ink world keeps the traveller readable through every camera move.
+  craft_zh: 黑白水墨里只点一抹红，镜头怎么运动，视线都能跟住主角。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - onetake
+  tools:
+  - kling
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133356408125239296/img/3OzEI5U2VA7GyKIf.jpg
+    video: https://video.twimg.com/amplify_video/2133356408125239296/vid/avc1/320x362/O9lke60il7eAYGEx.mp4?tag=29
+    duration: 45
+    width: 1080
+    height: 1222
+    video_hd: https://video.twimg.com/amplify_video/2133356408125239296/vid/avc1/720x814/V144H5f6_A5lNhwp.mp4?tag=29
+  metrics:
+    bookmarks: 275
+    likes: 424
+    views: 57260
+- id: suoha_ai-212199
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: refs
+  access: partial
+  title: Side-street vlog shots from two Muse generations
+  title_zh: 街头生活感短片：两代 Muse 对比
+  url: https://x.com/SUOHA_AI/status/2134569983120212199
+  author: SUOHA_AI
+  author_name: 梭哈.AI
+  platform: x
+  date: '2026-12-20'
+  description: 'A stacked comparison of the earlier Muse Video (top) and Muse Video 2 (bottom) on an unchanged prompt with a different lead: a young woman wanders side streets with a drink in a 30-second cut. The creator finds face, outfit and props far steadier on the newer model.'
+  description_zh: 上下对比旧版 Muse Video 和 Muse Video 2：提示词照旧、只换主角，拍一位年轻女生拿着饮料逛小巷。作者觉得新版的长相、穿搭和手里的东西稳得多。
+  craft: For a lived-in look, spell out concrete details, such as no glance at the lens, a slight hand shake, stray hairs and ambient sound only, instead of words like HD or beautiful.
+  craft_zh: 别堆“高清唯美”这类空词，换成具体细节：人不盯镜头、手持画面微晃、保留碎发和毛孔、只留环境声。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - camera
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134566936260313088/img/vxPf3UHG7JlVZCKM.jpg
+    video: https://video.twimg.com/amplify_video/2134566936260313088/vid/avc1/320x360/LahfHS2no6BacNQb.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2134566936260313088/vid/avc1/720x810/_1ZlhGDliJ31Kt_l.mp4?tag=29
+  metrics:
+    bookmarks: 408
+    likes: 356
+    views: 62924
+- id: maxescu-514178
+  model: muse-video
+  version: '2'
+  category: story
+  mode: image
+  access: post
+  title: Rover driver's farewell in one unbroken close-up
+  title_zh: 一镜到底：探测车驾驶员的告别
+  url: https://x.com/maxescu/status/2135099680971514178
+  author: maxescu
+  author_name: Alex Patrascu
+  platform: x
+  date: '2026-12-21'
+  description: Starting from a Midjourney V9 still, Muse Video 2 plays a 25-second close-up of a woman parking her rover for the last time and quietly saying goodbye to it. The complete prompt, spoken lines and lens choices included, is in the post.
+  description_zh: 以一张 Midjourney V9 图片为起点，Muse Video 2 生成 25 秒不切镜的特写：女驾驶员最后一次停好探测车，轻声和它道别。帖子给出完整提示词，台词和镜头选择都写清了。
+  craft: 'Treat the input image as a frame from a film and direct the performance: exact lines, pauses, eye behaviour and lens.'
+  craft_zh: 把输入图当成电影里的一帧往下写戏：台词、停顿、眼神和镜头都交代清楚。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  - dialogue
+  - keyframes
+  - onetake
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135099532429926400/img/RwHP88UFS6KjduYs.jpg
+    video: https://video.twimg.com/amplify_video/2135099532429926400/vid/avc1/320x360/oeeY2xM7A9Vo0ZPY.mp4?tag=29
+    duration: 25
+    width: 1280
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2135099532429926400/vid/avc1/720x810/CRJAI5TsgrOianPY.mp4?tag=29
+  metrics:
+    bookmarks: 315
+    likes: 326
+    views: 13805
+- id: marcusyul-725156
+  model: muse-video
+  version: '2'
+  category: story
+  mode: text
+  access: none
+  title: One diner scene restyled across film eras
+  title_zh: 同一间小餐馆拍出几代电影质感
+  url: https://x.com/marcusyul/status/2133338116295725156
+  author: marcusyul
+  author_name: marcus
+  platform: x
+  date: '2026-12-16'
+  description: The same customer and waitress at a diner counter move from 1950s black-and-white through saturated color and grainy 1970s stock to a modern close-up, a 30-second Muse Video 2 clip the creator says came from a single prompt.
+  description_zh: 同一位男客和女服务员守着餐馆吧台，画面从五十年代黑白、浓艳彩色、七十年代胶片颗粒一路变到现代特写。作者称这段 30 秒 Muse Video 2 视频只用了一条提示词。
+  craft: Holding cast, set and blocking fixed while changing only film stock, lighting and lens makes the gap between eras instantly legible.
+  craft_zh: 人物、场景和站位都不动，只换胶片质感、打光和镜头，年代差别一眼就看得出来。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - multishot
+  - transition
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133338091419267072/img/Pfg7uXHC4OrPCozA.jpg
+    video: https://video.twimg.com/amplify_video/2133338091419267072/vid/avc1/480x270/-Pv-Bki93NG4E0am.mp4?tag=16
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133338091419267072/vid/avc1/1280x720/p5SxWyKIp-w9TFfw.mp4?tag=16
+  metrics:
+    bookmarks: 92
+    likes: 260
+    views: 78742
+- id: henrydaubrez-829791
+  model: muse-video
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Nine-minute hand-drawn style fable of woodland creatures
+  title_zh: 九分钟手绘风森林小动物寓言
+  url: https://x.com/henrydaubrez/status/2133324104480829791
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-16'
+  description: A narrated fable of over nine minutes about small woodland animals, styled like 1970s hand-drawn features, which the creator assembled in ten days with early access to Muse Video 2. Each clip continued into the next, and most effort went into narration and pacing.
+  description_zh: 九分多钟、带旁白的森林小动物寓言，画风像上世纪七十年代的手绘长片。作者拿到 Muse Video 2 内测资格后十天做完，靠续接上一段推进剧情，主要精力花在旁白和节奏上。
+  craft: Extending each clip into the next holds a long narrative together, so effort can shift from repairing shots to pacing and voice-over.
+  craft_zh: 让下一段直接接着上一段生成，长故事就连得起来，精力可以从修镜头挪到节奏和旁白上。
+  styles:
+  - illustration
+  - retro
+  techniques:
+  - multishot
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133298615926022144/img/zR4T-dkqkvbE7mSf.jpg
+    video: https://video.twimg.com/amplify_video/2133298615926022144/vid/avc1/480x270/kIGrzOjXniqkc7iy.mp4?tag=29
+    duration: 564
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2133298615926022144/vid/avc1/1280x720/nqMkYAhLYCK9Wh1D.mp4?tag=29
+  metrics:
+    bookmarks: 67
+    likes: 155
+    views: 16958
+- id: ddjcxx-292529
+  model: muse-video
+  version: '2'
+  category: ugc
+  mode: text
+  access: partial
+  title: Glossy versus imperfect takes of one car monologue
+  title_zh: 车内独白：精修版对比瑕疵版
+  url: https://x.com/DDJCXX/status/2134891617249292529
+  author: DDJCXX
+  author_name: 硅基废话
+  platform: x
+  date: '2026-12-21'
+  description: 'Two text-only Muse Video 2 takes of the same spoken line sit side by side: a polished beauty shot from the usual cinematic wording and a dim, tired, phone-like shot from a prompt that asks for flaws. The formula is in the creator''s linked article.'
+  description_zh: 两条都由 Muse Video 2 纯文字生成、说同一句话：左边按常见的高清电影感写法，精致得像广告；右边主动要求瑕疵，昏暗疲惫，像手机随手拍。完整写法见作者长文。
+  craft: Drop quality words such as 8K or cinematic lighting and describe the imperfections a real phone recording would have.
+  craft_zh: 删掉“8K、电影光效”这类画质词，换成手机实拍才会有的小毛病。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134886410205446145/img/SKCvdouM-47PWwX4.jpg
+    video: https://video.twimg.com/amplify_video/2134886410205446145/vid/avc1/302x270/WDFNRFR-CzUfjoZe.mp4?tag=29
+    duration: 18
+    width: 1440
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2134886410205446145/vid/avc1/810x720/Gdd5KBg2qw1bpnUl.mp4?tag=29
+  metrics:
+    bookmarks: 198
+    likes: 146
+    views: 21241
+- id: saccc_c-592136
+  model: muse-video
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Tabletop puck duel animated from manga panels
+  title_zh: 漫画分镜变成的桌上对决动画
+  url: https://x.com/Saccc_c/status/2133363014489592136
+  author: Saccc_c
+  author_name: Sac
+  platform: x
+  date: '2026-12-17'
+  description: An old man and a boy battle over a tabletop puck game in a sunny courtyard, animated by Muse Video 2 on Higgsfield from the black-and-white manga panels shown underneath. The creator says the 30-second short came out in one pass for about $1.20.
+  description_zh: 阳光小院里，老人和少年在桌上推盘对决，下方同步展示黑白漫画分镜。作者先用 Higgsfield 画分镜，再当参考图交给 Muse Video 2，一次生成 30 秒动画，花费约 1.2 美元。
+  craft: Draw the action as manga panels first and feed them as reference, leaving the in-between motion and cut timing to the video model.
+  craft_zh: 先把动作画成漫画分格当参考，中间的过渡和切镜节奏交给模型补。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133362498531438592/img/1u_BqXLHMR_dBugT.jpg
+    video: https://video.twimg.com/amplify_video/2133362498531438592/vid/avc1/320x340/ypyRwUwYobdDK65Z.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 2040
+    video_hd: https://video.twimg.com/amplify_video/2133362498531438592/vid/avc1/720x764/UbW6YMlR9cz-Fu8w.mp4?tag=29
+  metrics:
+    bookmarks: 64
+    likes: 115
+    views: 10523
+- id: leaf_sanren-858611
+  model: muse-video
+  version: ''
+  category: history
+  mode: text
+  access: post
+  title: Yak and red-robed walker on a Tibetan lane
+  title_zh: 藏区石板巷里的牦牛与红袍行人
+  url: https://x.com/leaf_sanren/status/2115780679669858611
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-10-29'
+  description: A handheld follow shot moves along a wet flagstone lane strung with prayer flags, a yak ambling beside a robed walker under snowy peaks, made with Muse. The creator worked the style backwards from popular Douyin clips and shares two complete prompts.
+  description_zh: 手持镜头跟着一头牦牛和一位红袍行人走进挂满经幡的湿石板小巷，远处是雪山。作者参照抖音热门视频反推提示词，再交给 Muse 生成，帖子里公开了两条完整版本。
+  craft: Ask for flat overcast light and a gently breathing handheld follow, and rule out glossy highlights, to keep a travel shot documentary-like.
+  craft_zh: 用阴天散射光和带呼吸感的手持跟拍，再明确不要艳丽高光和塑料感，纪录片味就出来了。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q.jpg
+    video: https://video.twimg.com/amplify_video/2115779867879108609/vid/avc1/480x270/Xcul-smJ1QKNXPhz.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2115779867879108609/vid/avc1/1280x720/bvDax5BkQei5GRNg.mp4?tag=29
+  metrics:
+    bookmarks: 50
+    likes: 46
+    views: 11418
+- id: leaf_sanren-183753
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: post
+  title: Flash-lit close-up portrait with realistic skin texture
+  title_zh: 闪光灯下的超近距离真实肤质人像
+  url: https://x.com/leaf_sanren/status/2105645639703183753
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-10-01'
+  description: The camera drifts around a young woman's face at very close range while event flashes briefly fire. Generated with Meta's Muse from a long, second-by-second Chinese prompt that the creator includes in the post.
+  description_zh: 镜头在极近距离绕着一位年轻女子的脸缓缓移动，偶尔有现场闪光灯亮起。用 Meta 的 Muse 生成，作者在帖子里贴出了按秒分段的中文长提示词。
+  craft: Name specific skin flaws and add a few natural flash bursts to keep an extreme close-up from looking plastic.
+  craft_zh: 把毛孔、卡粉、碎发这些瑕疵逐条写出来，再加几次自然闪光，特写才不会像塑料。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105645218175557632/img/vTa-8qxPEWbJR06k.jpg
+    video: https://video.twimg.com/amplify_video/2105645218175557632/vid/avc1/320x568/-oOYWiYgCEEzeKG0.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2105645218175557632/vid/avc1/720x1280/SoNR2QeeNHojNKIu.mp4?tag=29
+  metrics:
+    bookmarks: 1484
+    likes: 1456
+    views: 334965
+- id: yobert88ace-804012
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Anime opening made with and without a director skill
+  title_zh: 有无导演技能，同款动画片头对比
+  url: https://x.com/Yobert88ace/status/2130943227817804012
+  author: Yobert88ace
+  author_name: Yobert88ace（Y君）
+  platform: x
+  date: '2026-12-10'
+  description: 'A 24-second original intro about a boy in a Chinese town in 2000 and a strange creature, made twice with Muse: natively on the left, with the open-source muse-video-skill on the right. The reviewer finds the skill''s camera work richer but notes a continuity glitch.'
+  description_zh: 24 秒的原创片头讲千禧年小城男孩偶遇神秘生物。同样用 Muse 做两版，左边直接生成，右边装开源技能 muse-video-skill；作者认为装技能后运镜更有电影感，但连续性出过错。
+  craft: Keep story, characters and generator identical and take each shot only once, so the gap reflects planning rather than luck.
+  craft_zh: 故事、角色、生成器都不变，每个镜头只生成一次，差别就来自前期策划而不是抽卡。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130942939270696960/img/Zs-1mxNmJqk8U4UZ.jpg
+    video: https://video.twimg.com/amplify_video/2130942939270696960/vid/avc1/480x270/O6gaF-OkQW4kyVMD.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130942939270696960/vid/avc1/1280x720/2ZvqW-kV_RqPtbvB.mp4?tag=29
+  metrics:
+    bookmarks: 193
+    likes: 172
+    views: 21025

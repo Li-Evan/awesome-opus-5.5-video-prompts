@@ -1,0 +1,376 @@
+entries:
+- id: blue_pen5805-765460
+  model: flux-video
+  version: '3.1'
+  category: social
+  mode: refs
+  access: none
+  title: Loaf-shaped shiba lounging around a home
+  title_zh: 像面包一样的柴犬在家躺平
+  url: https://x.com/blue_pen5805/status/2130716393452765460
+  author: blue_pen5805
+  author_name: ぶるぺん/blue.pen5805
+  platform: x
+  date: '2026-12-09'
+  description: Vertical phone-style shots follow a shiba whose rounded, striped body looks like a bread loaf as it naps on the floor, sits by the cabinets and settles into the sink. The poster shared it as FLUX 3.1 Video, noting the model's reputation for reference-based generation.
+  description_zh: 像手机随手拍的竖屏镜头里，一只身形像面包的条纹柴犬在地板上打盹、靠着橱柜坐着、趴进水槽。作者发布时提到 FLUX 3.1 Video 据说很擅长参考生成。
+  craft: Casual handheld framing in an ordinary kitchen makes an absurd creature look believable.
+  craft_zh: 随手拍的视角加上普通的家居环境，能让离谱的造型看起来像真的。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130716289471741953/img/Dd3qEya3avxYmKPd.jpg
+    video: https://video.twimg.com/amplify_video/2130716289471741953/vid/avc1/320x564/J0tIVJlRGS6WIOZL.mp4?tag=29
+    duration: 11
+    width: 1088
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2130716289471741953/vid/avc1/720x1270/Yboz_tpi6M_c6lWh.mp4?tag=29
+  metrics:
+    bookmarks: 376
+    likes: 1410
+    views: 575709
+- id: umesh_ai-529601
+  model: flux-video
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Split screen hides the dog behind the hedge
+  title_zh: 树篱分屏：一边看不见狗，一边全看见
+  url: https://x.com/umesh_ai/status/2081664138942529601
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-27'
+  description: One half trails a red-jacketed walker beside a tall hedge, while the other looks down from above and also sees a golden dog on the far side heading for the gap, until the two meet. FLUX 3 made it from a detailed two-camera prompt, then Topaz upscaled it.
+  description_zh: 半边跟拍穿红外套的女子沿高树篱走路，另一半从高处还能看到树篱那头的金毛朝缺口跑去，最后狗钻出来和她碰面。用 FLUX 3 按详细的双机位提示词生成，再用 Topaz 放大。
+  craft: State what each camera must never see; hiding information in one half builds suspense that the other half pays off.
+  craft_zh: 写清每个机位绝对看不到什么，一半藏信息、一半揭示，悬念就立起来了。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2081663780132630528/img/mJv_BMsKvm0gNprw.jpg
+    video: https://video.twimg.com/amplify_video/2081663780132630528/vid/avc1/490x270/_ASGLvFx11l8XDVB.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 2112
+    video_hd: https://video.twimg.com/amplify_video/2081663780132630528/vid/avc1/1308x720/Z5E2el_HujEcR4zW.mp4?tag=29
+  metrics:
+    bookmarks: 446
+    likes: 678
+    views: 54960
+- id: venturetwins-852912
+  model: flux-video
+  version: '3'
+  category: story
+  mode: text
+  access: none
+  title: Poodle, pizza dough and night-street film moments
+  title_zh: 卷毛狗、抛面团、夜街老车的电影感片段
+  url: https://x.com/venturetwins/status/2080318877154852912
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2026-07-23'
+  description: Warm, film-like clips include a curly-haired dog peering from a car, a chef tossing pizza dough and vintage cars on a dim street. After weeks of testing FLUX 3, the creator notes that one prompt can yield multi-shot videos as long as 20 seconds.
+  description_zh: 几段暖色电影感画面：车窗里探头的卷毛狗、抛披萨面团的厨师、昏暗街道上的老式汽车。作者试用 FLUX 3 几周后说，一个提示词就能生成最长 20 秒的多镜头视频。
+  craft: Warm practical light plus small physical details such as curly fur, stretching dough and haze sell the realism.
+  craft_zh: 暖色实景光，加上卷毛、抻开的面团、薄雾这些细节，真实感就出来了。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080317576668991488/img/ycIuWrrGoD0v19Nz.jpg
+    video: https://video.twimg.com/amplify_video/2080317576668991488/vid/avc1/490x270/i16vLEGorDv_13aN.mp4?tag=29
+    duration: 23
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2080317576668991488/vid/avc1/1280x704/gi9IdsI92sKlJfUH.mp4?tag=29
+  metrics:
+    bookmarks: 263
+    likes: 655
+    views: 67421
+- id: umesh_ai-644043
+  model: flux-video
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Waiter and cyclist in rain, seen two ways
+  title_zh: 雨中侍者与单车，双机位同步分屏
+  url: https://x.com/umesh_ai/status/2081376099519644043
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-26'
+  description: A rainy café terrace plays twice side by side, as a high fixed wide shot and a waist-level tracking view, while a cyclist cuts close to a waiter balancing three drinks. FLUX 3 made it from one detailed prompt, which also asks for a sliding glass to be caught.
+  description_zh: 雨中的露天咖啡座左右同步呈现：一边是高处固定全景，一边是齐腰跟拍，骑车人从端着三杯饮料的侍者身边擦过。整条由 FLUX 3 按一段详细提示词生成，提示词里还写了接住快滑落的酒杯。
+  craft: Describe the event once with timestamps, then give each camera its own position and moments of occlusion.
+  craft_zh: 事件只描述一次并标好秒数，再分别写明两台机位的位置和被遮挡的瞬间。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2081375350022692864/img/AtIYneTgWh03tbT5.jpg
+    video: https://video.twimg.com/amplify_video/2081375350022692864/vid/avc1/490x270/xnWF_tg6KAqD9yP-.mp4?tag=29
+    duration: 5
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2081375350022692864/vid/avc1/1280x704/s-XTYsDYTHHzS8OC.mp4?tag=29
+  metrics:
+    bookmarks: 193
+    likes: 293
+    views: 13447
+- id: axsauer-230307
+  model: flux-video
+  version: '3.1'
+  category: worlds
+  mode: video
+  access: none
+  title: Gray 3D blockout flight becomes photoreal Freiburg
+  title_zh: 灰模飞行渲成写实弗莱堡，还有巨型猞猁
+  url: https://x.com/axsauer/status/2130715552788230307
+  author: axsauer
+  author_name: Axel Sauer
+  platform: x
+  date: '2026-12-09'
+  description: Side by side, a plain 3D blockout flythrough turns into a sunlit tour of Freiburg's rooftops, gate tower and tree avenue, with a giant lynx clambering on a tower. The creator, who led the FLUX 3.1 Video project, used the model as a renderer guided by image references.
+  description_zh: 左边是简单的 3D 灰模飞行，右边变成阳光下的弗莱堡：屋顶、城门塔楼、林荫道，还有一只巨型猞猁扒在塔上。作者是 FLUX 3.1 Video 项目负责人，把模型当渲染器用，再配参考图控制画面。
+  craft: Block out geometry and camera path in cheap gray 3D, then let the video model paint materials and characters from reference images.
+  craft_zh: 先用灰模定好几何结构和镜头路线，再让视频模型按参考图补上材质和角色。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130715268858916864/img/rlWtMlLlzoHzZEiD.jpg
+    video: https://video.twimg.com/amplify_video/2130715268858916864/vid/avc1/480x270/yDQlMDF9st_RE_js.mp4?tag=29
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130715268858916864/vid/avc1/1280x720/ZTvFt6xdJe2-Y16X.mp4?tag=29
+  metrics:
+    bookmarks: 84
+    likes: 285
+    views: 13067
+- id: umesh_ai-311553
+  model: flux-video
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Fisherman hauls a sunken bicycle, seen above and below
+  title_zh: 渔夫拉起沉水自行车，水上水下同步
+  url: https://x.com/umesh_ai/status/2082010903097311553
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-28'
+  description: A dusk split screen pairs an old fisherman straining on a rope with an underwater view of the weed-wrapped bicycle he is slowly lifting. FLUX 3 made it from a prompt timed in segments, and Topaz upscaled it.
+  description_zh: 黄昏分屏里，一边是老渔夫吃力地拉绳，另一边是水下缠着发光水草的自行车被一点点拽起。用 FLUX 3 按分段计时的提示词生成，再用 Topaz 放大。
+  craft: Pair each timed action with its effect in the other view and require the object to cross the waterline on the same frame in both.
+  craft_zh: 按时间段给两边动作一一配对，并要求物体出水那一刻在两个视角里同帧发生。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082010486925910016/img/mmlugUbnEmrXDugu.jpg
+    video: https://video.twimg.com/amplify_video/2082010486925910016/vid/avc1/490x270/6GadgpXhYaBASEyP.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 2112
+    video_hd: https://video.twimg.com/amplify_video/2082010486925910016/vid/avc1/1308x720/vg6pS21Iz9BBke9s.mp4?tag=29
+  metrics:
+    bookmarks: 144
+    likes: 251
+    views: 19203
+- id: umesh_ai-781096
+  model: flux-video
+  version: '3'
+  category: story
+  mode: image
+  access: post
+  title: Lantern-bearing traveler paddles through a misty swamp
+  title_zh: 浓雾沼泽里提灯划舟的旅人
+  url: https://x.com/umesh_ai/status/2100598282271781096
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-09-17'
+  description: A robed figure in a conical hat pushes past hanging roots, glides between towering trunks in fog and raises an oil lantern. It was made with FLUX 3 image-to-video, and the creator posted the prompt.
+  description_zh: 戴斗笠、穿长袍的人拨开垂根，在浓雾里从巨树之间划过，举起一盏油灯。用 FLUX 3 图生视频制作，作者公开了提示词。
+  craft: Reusing one shot sequence across video models is a practical way to learn where each is strong or weak.
+  craft_zh: 用同一套分镜去试不同的视频模型，能实打实看清各家的长短。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2100596706916388865/img/LyTutCqEc5FWx8hy.jpg
+    video: https://video.twimg.com/amplify_video/2100596706916388865/vid/avc1/490x270/s14tOgxGEkIhgzPC.mp4?tag=29
+    duration: 19
+    width: 3840
+    height: 2112
+    video_hd: https://video.twimg.com/amplify_video/2100596706916388865/vid/avc1/1308x720/5bchOjy2EDFqdSsP.mp4?tag=29
+  metrics:
+    bookmarks: 105
+    likes: 170
+    views: 14170
+- id: cyrildiagne-869274
+  model: flux-video
+  version: '3.1'
+  category: game
+  mode: video
+  access: partial
+  title: Drag a portal seam, the runner changes worlds
+  title_zh: 拖动传送门，奔跑小人瞬间换世界
+  url: https://x.com/cyrildiagne/status/2131312306516869274
+  author: cyrildiagne
+  author_name: Cyril Diagne
+  platform: x
+  date: '2026-12-11'
+  description: On a phone held sideways, a finger drags a portal seam while a looping runner crosses into new worlds, from a snowfield with a huge creature to an office and a cottage. The creator's making-of says one image-to-video loop was restyled 91 times with FLUX 3.1 Video, keeping 50 worlds.
+  description_zh: 横拿的手机上，手指拖动传送门分界线，一个不停奔跑的小人穿过去就换了世界：有巨兽的雪地、办公室、林间小屋。作者在制作拆解里说，先用图生视频做一段跑步循环，再用 FLUX 3.1 Video 改风格做出 91 版，留下 50 个世界。
+  craft: Generate one running loop with the same still as first and last frame, then restyle it with motion locked so every world stays in step.
+  craft_zh: 同一张图既当首帧又当尾帧生成跑步循环，再锁住动作做视频改风格，各个世界的步子就能对齐。
+  styles:
+  - fantasy
+  - surreal
+  techniques:
+  - keyframes
+  - loop
+  - transition
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131311592482443264/img/enscrvQQ92nnKPWx.jpg
+    video: https://video.twimg.com/amplify_video/2131311592482443264/vid/avc1/320x568/vfCJprR5ZnWDCK1W.mp4?tag=29
+    duration: 62
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2131311592482443264/vid/avc1/720x1280/9dN6sYy5xF57fTy-.mp4?tag=29
+  metrics:
+    bookmarks: 75
+    likes: 168
+    views: 10172
+- id: seeksteve-625959
+  model: flux-video
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Birthday candles that make the lights come on
+  title_zh: 吹灭生日蜡烛，房间灯自己亮了
+  url: https://x.com/seeksteve/status/2085582765911625959
+  author: seeksteve
+  author_name: seeksteve
+  platform: x
+  date: '2026-08-07'
+  description: In a grainy home-video scene, a child blows out birthday candles and the room lights switch on, though nobody asked for that. The creator uses it to show FLUX 3 filling in the likely next event; the whole prompt sits in the first comment.
+  description_zh: 颗粒感的老式家庭录像里，小女孩吹灭蜡烛后房间灯亮了起来，提示词里并没要求。作者借此说明 FLUX 3 会按常识补上下一步，完整提示词在首条评论里。
+  craft: Write lighting and state changes explicitly, because the model tends to add whatever usually happens next.
+  craft_zh: 模型常会自己补上“通常的下一步”，灯光和状态变化要紧的话就写明白。
+  styles:
+  - retro
+  - documentary
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HPF6btuXAAASKfo.jpg
+    video: https://video.twimg.com/amplify_video/2085582719015165952/vid/avc1/490x270/fZdAkIZaq_1_uR3L.mp4?tag=29
+    duration: 12
+    width: 1964
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2085582719015165952/vid/avc1/1308x720/2finNAs9SXjoeIhX.mp4?tag=29
+  metrics:
+    bookmarks: 71
+    likes: 102
+    views: 16641
+- id: lars_pragmata-700643
+  model: flux-video
+  version: '3.1'
+  category: story
+  mode: text
+  access: none
+  title: One anime sunset prompt, three video models
+  title_zh: 动漫黄昏镜头的三模型同题对比
+  url: https://x.com/Lars_pragmata/status/2130758689707700643
+  author: Lars_pragmata
+  author_name: Lars_Pragmata
+  platform: x
+  date: '2026-12-09'
+  description: Stacked panels put FLUX 3.1 Video on top, Seedance 2.5 in the middle and Black Falcon below, each rendering a girl on a rooftop water tower, a paper plane and a close-up. All ran at 5 seconds and 480p without reference images.
+  description_zh: 上中下三格分别是 FLUX 3.1 Video、Seedance 2.5 和 Black Falcon 按同一提示做的动漫场景：楼顶水塔上的少女、纸飞机和面部特写。统一 5 秒、480p，不给参考图。
+  craft: Fixing length and resolution and giving no references isolates each model's native art style.
+  craft_zh: 时长、分辨率固定又不给参考图，才能看出各家模型本来的画风。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - vertical
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130758002395230208/img/UPLGs1Qll0auclmd.jpg
+    video: https://video.twimg.com/amplify_video/2130758002395230208/vid/avc1/320x538/zHiXPFw97CBJ3Db4.mp4?tag=14
+    duration: 5
+    width: 854
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2130758002395230208/vid/avc1/720x1214/_YmV9B_5pEaICRUu.mp4?tag=14
+  metrics:
+    bookmarks: 30
+    likes: 49
+    views: 7659
+- id: elegant_cow454-1xgcofh
+  model: flux-video
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Bodycam Footage of a Chef Buried in Spaghetti
+  title_zh: 执法记录仪拍到被意面淹没的厨师
+  url: https://www.reddit.com/r/SoraAi/comments/1xgcofh/flux_is_very_close_to_being_the_same_as_sora_2/
+  author: Elegant_Cow454
+  author_name: Elegant_Cow454
+  platform: reddit
+  date: '2026-10-26'
+  description: Body-camera style footage of a car stuffed with spaghetti and a sauce-splattered chef inside, shared as a Flux result the creator rates near Sora 2 despite some glitches.
+  description_zh: 执法记录仪视角：一辆车塞满意大利面，满身酱汁的厨师坐在里面。作者用 Flux 生成，认为虽有瑕疵但已接近 Sora 2。
+  craft: A timestamp overlay and wide bodycam lens make an absurd scene read as found footage.
+  craft_zh: 加上时间戳和广角畸变，荒诞场面立刻有了现场实拍感。
+  styles:
+  - documentary
+  - photoreal
+  quality: 3
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1xgcofh/flux_is_very_close_to_being_the_same_as_sora_2/
+  media:
+    thumb: https://external-preview.redd.it/a2RjZjRrZG5id3hoMToPwEeL9MIfmifsK4XZMOT7Jql8S0i5eSyrRnkaIYFm.png?width=640&crop=smart&format=pjpg&auto=webp&s=267e8073099ad6944480ad86b0d5943f45202e3d
+    video: https://v.redd.it/x64bf9anbwxh1/CMAF_360.mp4
+    duration: 10
+    width: 854
+    height: 470
+    video_hd: https://v.redd.it/x64bf9anbwxh1/CMAF_480.mp4
+  metrics:
+    likes: 205

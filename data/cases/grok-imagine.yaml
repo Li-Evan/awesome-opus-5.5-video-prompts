@@ -1,0 +1,282 @@
+entries:
+- id: dvorahfr-498969
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Sketch-drawn children chat beside a forest pond
+  title_zh: 手绘小孩在林间池边说法语
+  url: https://x.com/dvorahfr/status/2029112532204498969
+  author: dvorahfr
+  author_name: Déborah
+  platform: x
+  date: '2026-03-04'
+  description: Two sketch-style children meet at a pond, talk and wander into the woods with a fox. The creator made the image, animated and extended it in Grok Imagine, and says a native-language prompt asking for no dialogue still got French lines, while a later English prompt got English.
+  description_zh: 两个手绘素描风的小孩在池边相遇聊天，又和一只狐狸走进树林。作者在 Grok Imagine 里生成图片、做成动画再续写，称用母语写提示词、没要对白，模型也自己配了法语，后来换英文提示词就成了英文对白。
+  craft: Extend the same clip rather than generating new ones to keep style, voices and music consistent.
+  craft_zh: 想让画风、声音和配乐保持一致，就在同一段视频上续写，不要另起新片段。
+  styles:
+  - illustration
+  - cg3d
+  techniques:
+  - dialogue
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2029110715282243584/img/oIHtLLllCyRKPIdW.jpg
+    video: https://video.twimg.com/amplify_video/2029110715282243584/vid/avc1/320x320/MgNhuxOoU_wxhfhf.mp4?tag=21
+    duration: 50
+    width: 2160
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2029110715282243584/vid/avc1/720x720/3TbkwE5XLVzE08Bf.mp4?tag=21
+  metrics:
+    bookmarks: 345
+    likes: 2700
+    views: 501675
+- id: dvorahfr-534591
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: image
+  access: partial
+  title: Golden-winged angel on a mountaintop at sunset
+  title_zh: 落日山巅展开金翼的天使
+  url: https://x.com/dvorahfr/status/2031360154969534591
+  author: dvorahfr
+  author_name: Déborah
+  platform: x
+  date: '2026-03-10'
+  description: A winged woman in flowing robes stands on a peak in low golden light while the view swings around her. Image and video were both made in Grok Imagine, then lengthened with a short instruction to pan right.
+  description_zh: 身披长袍、背生双翼的女子立在落日山巅，镜头缓缓绕向一侧。图片和视频都在 Grok Imagine 里生成，再用一句向右摇镜的指令续写。
+  craft: Use video extension with one short camera instruction to reveal more of the scene.
+  craft_zh: 续写时只给一句简短的运镜指令，就能带出更多场景。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - camera
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2031360101915791360/pu/img/0L2RCMIevGwOhIAQ.jpg
+    video: https://video.twimg.com/ext_tw_video/2031360101915791360/pu/vid/avc1/320x476/6nBHhkyQgM564SgR.mp4?tag=22
+    duration: 20
+    width: 784
+    height: 1168
+    video_hd: https://video.twimg.com/ext_tw_video/2031360101915791360/pu/vid/avc1/320x476/6nBHhkyQgM564SgR.mp4?tag=22
+  metrics:
+    bookmarks: 124
+    likes: 1964
+    views: 648440
+- id: venturetwins-648120
+  model: grok-imagine
+  version: ''
+  category: ugc
+  mode: text
+  access: none
+  title: Three lifelike talking clips testing lip sync
+  title_zh: 三段逼真短片实测说话对口型
+  url: https://x.com/venturetwins/status/2048087980913648120
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2026-04-25'
+  description: An office worker at her desk, students in uniform on a Japanese side street and a man cradling a fluffy cat each speak over ambient sound. The creator tried the updated Grok Imagine video generator and says every clip took a single try.
+  description_zh: 办公桌旁的上班族、日本小巷里的制服学生、抱着长毛猫的男子，三段都带台词和环境声。作者试用更新后的 Grok Imagine 视频生成，称每段都是一次出片。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2048087816878665728/img/Mc8bgrwhI34OHA2g.jpg
+    video: https://video.twimg.com/amplify_video/2048087816878665728/vid/avc1/478x270/SjfQFGVm6alh3mgq.mp4?tag=21
+    duration: 15
+    width: 1904
+    height: 1072
+    video_hd: https://video.twimg.com/amplify_video/2048087816878665728/vid/avc1/1278x720/yGE2K2zSakrqrrqK.mp4?tag=21
+  metrics:
+    bookmarks: 219
+    likes: 1914
+    views: 1094511
+- id: aimikoda-330977
+  model: grok-imagine
+  version: ''
+  category: action
+  mode: image
+  access: post
+  title: White-haired elf swordswoman transforms into cat warrior
+  title_zh: 白发精灵剑士变身猫形战士
+  url: https://x.com/aimikoda/status/2128465932389330977
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-12-03'
+  description: An anime elf draws her katana, vanishes into ribbons of pale green energy and comes back in sleek feline armor. Made with Grok Imagine image-to-video, with the prompt shared in the thread.
+  description_zh: 动漫精灵横刀出鞘，被淡绿色能量流吞没，再现身时已披上猫形战甲。用 Grok Imagine 图生视频制作，提示词在帖子串里公开。
+  craft: Let a sweeping ribbon of energy fill the frame to hide the switch between the two forms.
+  craft_zh: 让能量流光铺满画面做遮挡，变身前后的切换就很自然。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - reference
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128465511767855104/img/Emzb2M3jQdtldH6L.jpg
+    video: https://video.twimg.com/amplify_video/2128465511767855104/vid/avc1/490x270/3aSFO3U27xwste-m.mp4?tag=25
+    duration: 15
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2128465511767855104/vid/avc1/490x270/3aSFO3U27xwste-m.mp4?tag=25
+  metrics:
+    bookmarks: 314
+    likes: 654
+    views: 39259
+- id: huff4congress-065863
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: text
+  access: post
+  title: Odysseus and Circe as a four-minute film
+  title_zh: 四分钟讲完奥德修斯与喀耳刻
+  url: https://x.com/Huff4Congress/status/2091703665216065863
+  author: Huff4Congress
+  author_name: Huff
+  platform: x
+  date: '2026-08-24'
+  description: A live-action style short follows Odysseus through olive groves, a pen of pigs and Circe's stone halls. The creator says a single brief asking Grok for a film of about four minutes, strong enough to win a contest, produced it.
+  description_zh: 真人风格短片跟着奥德修斯走过橄榄林、猪圈和喀耳刻的石殿。作者称只给了 Grok 一条很短的要求：拍一部约四分钟、足以拿大奖的片子。
+  craft: State only the story, running time and quality bar, and let the model plan the scenes itself.
+  craft_zh: 只交代故事、时长和质量目标，让模型自己规划分场。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2091703440850206720/img/ZolhE_KoWNT6jDEK.jpg
+    video: https://video.twimg.com/amplify_video/2091703440850206720/vid/avc1/480x270/-nBa4N9T5QcBt3gy.mp4?tag=29
+    duration: 227
+    width: 1232
+    height: 692
+    video_hd: https://video.twimg.com/amplify_video/2091703440850206720/vid/avc1/1232x692/qWpmRcm6zc9ydSbM.mp4?tag=29
+  metrics:
+    bookmarks: 47
+    likes: 231
+    views: 79113
+- id: aimikoda-334711
+  model: grok-imagine
+  version: ''
+  category: action
+  mode: text
+  access: post
+  title: Elf archer draws her bow in rapid close-ups
+  title_zh: 精灵弓手拉弓的快切特写
+  url: https://x.com/aimikoda/status/2128383767924334711
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-12-03'
+  description: A silver-haired elf crosses a dark forest, catches a sound and draws a rune-carved black bow, shown almost entirely through extreme close-ups and crash zooms. Text-to-video in Grok Imagine from a sectioned prompt posted with it.
+  description_zh: 银发精灵穿过幽暗森林，听到动静后拉开刻着符文的黑弓，几乎全程用大特写和急推镜头呈现。Grok Imagine 文生视频，分段写好的提示词随帖公开。
+  craft: 'Stay in close-ups and macro shots: the creator found detail holds up much better than in wide views.'
+  craft_zh: 全程用特写和微距，作者发现镜头一拉远画面就容易穿帮。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - camera
+  - multishot
+  - slowmo
+  - structured
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128383339547512832/img/tJ312EyEflqtCePV.jpg
+    video: https://video.twimg.com/amplify_video/2128383339547512832/vid/avc1/490x270/gtKLtxzHDIDwl6Ue.mp4?tag=25
+    duration: 15
+    width: 1280
+    height: 704
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128383339547512832/vid/avc1/490x270/gtKLtxzHDIDwl6Ue.mp4?tag=25
+  metrics:
+    bookmarks: 118
+    likes: 197
+    views: 9442
+- id: dvorahfr-938035
+  model: grok-imagine
+  version: ''
+  category: social
+  mode: text
+  access: partial
+  title: Feisty fluffy chick seen from ground level
+  title_zh: 地面视角看暴躁小毛鸡
+  url: https://x.com/dvorahfr/status/2107161388367938035
+  author: dvorahfr
+  author_name: Déborah
+  platform: x
+  date: '2026-10-05'
+  description: A plump 3D chick struts, squabbles with a yellow rival and faces off with a passing dragonfly, filmed from near the dirt. Grown in about an hour in Grok Imagine from one short opening prompt.
+  description_zh: 圆滚滚的 3D 小鸡昂首阔步，跟黄色小对手掐架，又和飞过的蜻蜓对峙，全程贴地拍摄。作者从一句简短提示词起步，在 Grok Imagine 里约一小时做完。
+  craft: A low camera angle plus one clear personality trait gives a tiny animal real presence.
+  craft_zh: 低机位加一个鲜明性格词，小动物立刻有了戏。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107161243219853313/img/WTEPjK-Jc-6C0I2G.jpg
+    video: https://video.twimg.com/amplify_video/2107161243219853313/vid/avc1/320x480/S_MwHFtZUi6yOG4K.mp4?tag=29
+    duration: 78
+    width: 1080
+    height: 1620
+    video_hd: https://video.twimg.com/amplify_video/2107161243219853313/vid/avc1/720x1080/07U-62OGZSHpY3ME.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 133
+    views: 5710
+- id: knightworlds-870531
+  model: grok-imagine
+  version: ''
+  category: remix
+  mode: image
+  access: post
+  title: Camera drifts inside a frozen knighting painting
+  title_zh: 镜头在静止的骑士册封油画里游走
+  url: https://x.com/KnightWorlds/status/2115786168985870531
+  author: KnightWorlds
+  author_name: Knight World
+  platform: x
+  date: '2026-10-29'
+  description: A classical painting of a crowned woman knighting a kneeling warrior becomes a still diorama the camera pushes into and circles. The painting was uploaded to Grok Imagine with a posted prompt that keeps every element motionless and moves only the viewpoint.
+  description_zh: 一幅女王册封跪地骑士的古典油画变成静止的立体场景，镜头推进去绕着看。作者把画上传给 Grok Imagine，公开的提示词要求画中一切不动、只动视角。
+  craft: Freeze every element explicitly and describe only the camera path to fly through a still image with parallax.
+  craft_zh: 明确要求画中一切静止、只描述运镜路线，平面画作就能产生立体视差漫游。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - camera
+  - onetake
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115785431933444096/img/l60Q96XKSFOROJno.jpg
+    video: https://video.twimg.com/amplify_video/2115785431933444096/vid/avc1/320x404/s1JaSG5hTZFmg9M0.mp4?tag=25
+    duration: 15
+    width: 480
+    height: 608
+    video_hd: https://video.twimg.com/amplify_video/2115785431933444096/vid/avc1/320x404/s1JaSG5hTZFmg9M0.mp4?tag=25
+  metrics:
+    bookmarks: 16
+    likes: 126
+    views: 5320

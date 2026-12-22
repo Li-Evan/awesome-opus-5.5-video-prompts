@@ -1,0 +1,73 @@
+model: runway
+source_name: "Runway skills"
+source_url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+license: MIT
+license_url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE
+change_note: "© 2026 RunwayML, Inc. (MIT). Prompt strings copied unchanged from code samples in the rw-integrate-video skill at commit 16353db (since replaced); Chinese translations added."
+change_note_zh: "版权归 RunwayML, Inc.（MIT）；提示词从提交 16353db 的 rw-integrate-video 技能代码示例中原样摘录（该技能现已被替换），另附中文翻译。"
+prompts:
+  - id: runway-skills-001
+    title: "Golden retriever in a wildflower field at sunset"
+    title_zh: "日落花田里的金毛"
+    category: social
+    styles: [photoreal]
+    techniques: []
+    note: "Gen-4.5 text-to-video: subject, action, place and light in one sentence."
+    note_zh: "Gen-4.5 文生视频：一句话写清主体、动作、地点和光线。"
+    url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+    prompt: |-
+      A golden retriever running through a field of wildflowers at sunset
+    prompt_zh: |-
+      一只金毛寻回犬在日落时分的野花田里奔跑
+  - id: runway-skills-002
+    title: "Bring a still to life with a gentle wind"
+    title_zh: "一阵微风让静图活起来"
+    category: worlds
+    styles: []
+    techniques: [reference]
+    note: "Image-to-video: the still carries the content; add one soft motion."
+    note_zh: "图生视频：画面内容交给图片，只补一个轻柔的动。"
+    url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+    prompt: |-
+      The scene comes to life with gentle wind
+    prompt_zh: |-
+      画面在轻柔的风中活了起来
+  - id: runway-skills-003
+    title: "Slow pan right to reveal mountains"
+    title_zh: "缓慢右摇揭示群山"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, reference]
+    note: "One named camera move and what it reveals."
+    note_zh: "点名一个运镜，并说清它露出什么。"
+    url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+    prompt: |-
+      Camera slowly pans right revealing a mountain range
+    prompt_zh: |-
+      摄影机缓缓向右摇，露出一道山脉
+  - id: runway-skills-004
+    title: "Restyle footage as a cartoon"
+    title_zh: "把实拍改成卡通风格"
+    category: remix
+    styles: [illustration]
+    techniques: []
+    note: "Gen-4 Aleph video-to-video restyle: one instruction over existing footage."
+    note_zh: "Gen-4 Aleph 视频转视频：对现有画面下一条改风格指令。"
+    url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+    prompt: |-
+      Transform into an animated cartoon style
+    prompt_zh: |-
+      变成动画卡通风格
+  - id: runway-skills-005
+    title: "Day to night at a mountain cabin"
+    title_zh: "山间小屋从白天到夜晚"
+    category: worlds
+    styles: [photoreal]
+    techniques: [keyframes, transition]
+    note: "First and last frame images plus one transition sentence (the sample runs Seedance 2 through Runway)."
+    note_zh: "首尾两张图加一句过渡描述（示例是通过 Runway 调用 Seedance 2）。"
+    url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md
+    prompt: |-
+      Smooth transition from day to night in a cozy mountain cabin
+    prompt_zh: |-
+      温馨的山间小屋从白天平滑过渡到夜晚

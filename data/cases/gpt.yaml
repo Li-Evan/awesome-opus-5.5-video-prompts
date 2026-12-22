@@ -1,0 +1,379 @@
+entries:
+- id: mattshumer_-573013
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: First-person demolition game with collapsing city buildings
+  title_zh: 第一人称爆破游戏，楼体接连崩塌
+  url: https://x.com/mattshumer_/status/2131474253505573013
+  author: mattshumer_
+  author_name: Matt Shumer
+  platform: x
+  date: '2026-12-11'
+  description: Gameplay from a first-person shooter where explosive shots tear chunks out of office blocks above a wet city street. The creator says GPT-6.3 Astra built the game in a single attempt and links a playable version.
+  description_zh: 第一人称射击游戏实录：湿漉漉的街道旁，一发发爆破弹把写字楼炸出大缺口、碎块横飞。作者称整个游戏是 GPT-6.3 Astra 一次生成的，并附了可试玩链接。
+  styles:
+  - photoreal
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg
+    video: https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/514x270/VwqV0uzfMQ_XyIKc.mp4?tag=29
+    duration: 57
+    width: 3022
+    height: 1586
+    video_hd: https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29
+  metrics:
+    bookmarks: 10938
+    likes: 17791
+    views: 7872065
+- id: re7_ai-497137
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: HD-2D pixel RPG with lantern towns and boss fights
+  title_zh: HD-2D 像素 RPG：灯火小镇和首领战
+  url: https://x.com/Re7_AI/status/2133880088823497137
+  author: Re7_AI
+  author_name: 睿奇Re7
+  platform: x
+  date: '2026-12-18'
+  description: Pixel heroes walk through a lantern-lit town and a glowing forest, then fight a boss with a turn-order bar on screen. The creator says the playable game took two days with no prior Godot experience, built with GPT-6.3 Astra and Nano Banana 3.
+  description_zh: 像素小队穿过灯火小镇和发光森林，接着打一场带行动顺序条的首领战。作者称自己没用过 Godot，靠 GPT-6.3 Astra 和 Nano Banana 3 两天做出了可玩版本。
+  craft: If AI-built 3D looks cheap, switch to pixel sprites inside lit 3D sets for much richer scenes.
+  craft_zh: 嫌 AI 做的 3D 画面廉价时，改成像素角色配立体光影场景，质感会好很多。
+  styles:
+  - pixel
+  - fantasy
+  tools:
+  - nano-banana
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133877469942038530/img/YvHl2HVjgr7cisGm.jpg
+    video: https://video.twimg.com/amplify_video/2133877469942038530/vid/avc1/404x270/l2u8ET8JRcPSXW4Q.mp4?tag=29
+    duration: 37
+    width: 1920
+    height: 1280
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2133877469942038530/vid/avc1/1080x720/vflCKrfSAg1Hqqcv.mp4?tag=29
+  metrics:
+    bookmarks: 1669
+    likes: 1812
+    views: 147063
+- id: j4kcdq-925694
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Ink-wash Chinese dragon flying through misty peaks
+  title_zh: 水墨中国龙穿行云雾群山
+  url: https://x.com/j4kcdq/status/2131519395314925694
+  author: j4kcdq
+  author_name: Dzy
+  platform: x
+  date: '2026-12-11'
+  description: A dark dragon with golden horns sweeps out of ink-painted mountains under a red sun, its body curling like a single thick brush stroke. The creator says GPT-6.3 Astra made it purely with code.
+  description_zh: 金角黑龙从红日下的水墨群山里扑面而来，身躯卷起时像一笔浓墨。作者称这是 GPT-6.3 Astra 纯用代码做出来的。
+  craft: Set a richly textured creature against flat ink-wash mountains, and keep bright color to a red sun and gold details.
+  craft_zh: 立体细腻的主角配平面水墨远山，亮色只给红日和金色细节，主体一下就跳出来。
+  styles:
+  - illustration
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg
+    video: https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/480x270/TmM0UDQb8dRvc8Nr.mp4?tag=29
+    duration: 20
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/1280x720/Z3SGvgxcDUzVGzUO.mp4?tag=29
+  metrics:
+    bookmarks: 256
+    likes: 1260
+    views: 154422
+- id: blendibyl-384348
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: AI video clips rebuilt as rigged 3D creatures
+  title_zh: 把 AI 视频逐帧还原成 3D 骨骼动画
+  url: https://x.com/BlendiByl/status/2134358303241384348
+  author: BlendiByl
+  author_name: Blendi
+  platform: x
+  date: '2026-12-19'
+  description: A dragon, a spider-like creature and a gloved fist move in a playable demo, with AI footage shown beside its 3D version. The creator made reference footage in Kling 4.5 as well as Seedance 2.6, then had GPT-6.3 Astra rebuild each movement on 3D rigs one frame at a time.
+  description_zh: 演示里有巨龙、蜘蛛状怪物和戴手套的拳头，还把 AI 原片和 3D 版放在一起对照。作者先用 Kling 4.5、Seedance 2.6 生成参考视频，再让 GPT-6.3 Astra 在 3D 骨骼上逐帧还原动作。
+  craft: Use generated video as motion reference, then have a code model re-animate it on rigs you can control and reuse.
+  craft_zh: 先用视频模型出动作参考，再让代码模型在骨骼上照着做，得到能控制、能复用的动画。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  tools:
+  - kling
+  - seedance
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134353920612823040/img/Lszzb151mZaIdzWI.jpg
+    video: https://video.twimg.com/amplify_video/2134353920612823040/vid/avc1/540x270/b5CPIqtergWuOpic.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 960
+    video_hd: https://video.twimg.com/amplify_video/2134353920612823040/vid/avc1/1440x720/sQgvjoZ02sGayVIi.mp4?tag=29
+  metrics:
+    bookmarks: 1267
+    likes: 1248
+    views: 70611
+- id: gabrielchua-029437
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: A butterfly travels from blossom to orbit
+  title_zh: 一只蝴蝶从花丛一路飞到太空
+  url: https://x.com/gabrielchua/status/2131510090822029437
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-12-11'
+  description: Asked to greet the world, GPT-6.3 Astra follows a red butterfly from sunlit blossoms through a giant brass orrery to a swarm above Earth's night side. The creator says it took a single attempt and posted the prompt.
+  description_zh: 让 GPT-6.3 Astra 跟世界打个招呼，它交出一段红蝴蝶之旅：从阳光下的花丛出发，穿过巨大的黄铜太阳系仪，最后随蝶群飞到夜色中的地球上空。作者称一次成片，并公开了提示词。
+  craft: Let one small recurring subject carry the viewer across settings of wildly different scale.
+  craft_zh: 用一个反复出现的小主角串起尺度悬殊的场景，观众自然跟着走。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - camera
+  - transition
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg
+    video: https://video.twimg.com/amplify_video/2131508087584690176/vid/avc1/480x270/SlqZAAbPImbzB4bQ.mp4?tag=29
+    duration: 64
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131508087584690176/vid/avc1/1280x720/dRj-E6xwt33mnidP.mp4?tag=29
+  metrics:
+    bookmarks: 433
+    likes: 936
+    views: 88867
+- id: benwerner-440513
+  model: gpt
+  version: ''
+  category: game
+  mode: code
+  access: none
+  title: Rifle soldier animated using AI video as mocap
+  title_zh: 用 AI 视频做动捕的持枪士兵动画
+  url: https://x.com/benwerner/status/2133045441348440513
+  author: benwerner
+  author_name: Ben Werner
+  platform: x
+  date: '2026-12-16'
+  description: A soldier model aims and shifts stance with a rifle on a bare test range. Instead of using a mocap suit, the creator generated motion clips with Seedance 2.5 and pointed Astra at an open-source RGB mocap tool.
+  description_zh: 士兵模型在空旷的测试场上举枪瞄准、变换站姿。作者没用动捕服，而是用 Seedance 2.5 生成动作视频，再让 Astra 借助开源 RGB 动捕工具提取动作。
+  craft: Film yourself or generate a clip of the move, extract mocap from it, and let the model clean up the data.
+  craft_zh: 自己录像或用视频模型生成动作片段，从中提取动捕数据，再交给模型清理。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133043359346511872/img/_sHsc99oSbyka3mv.jpg
+    video: https://video.twimg.com/amplify_video/2133043359346511872/vid/avc1/480x270/QXlMMPtBiL2ns_5V.mp4?tag=29
+    duration: 18
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133043359346511872/vid/avc1/1280x720/b5Ja9t26Q5zqELrI.mp4?tag=29
+  metrics:
+    bookmarks: 957
+    likes: 684
+    views: 54029
+- id: dimillian-505054
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Indoor swimming pool with convincing underwater views
+  title_zh: 室内泳池，水上水下都逼真
+  url: https://x.com/Dimillian/status/2132850781275505054
+  author: Dimillian
+  author_name: Thomas Ricouard
+  platform: x
+  date: '2026-12-15'
+  description: A float-filled indoor pool is seen from the deck, at water level and from underwater looking up. The creator says GPT-6.3 Astra studied reference clips for movement on land and in water, and underwater photography for the shader.
+  description_zh: 漂满玩具的室内泳池，镜头分别在池边和贴着水面处拍摄，还潜到水下往上看。作者称 GPT-6.3 Astra 先研究参考视频来做走跑跳游的动作，又研究水下摄影来写水下着色器。
+  craft: Have the model study motion footage and underwater photography before it writes the animation and shader.
+  craft_zh: 动手写动画和着色器前，先让模型研究动作视频和水下摄影等参考资料。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132850451800285184/img/QDinj2zTl_0TVlhw.jpg
+    video: https://video.twimg.com/amplify_video/2132850451800285184/vid/avc1/490x270/ApP_iX3RgG63eoP9.mp4?tag=29
+    duration: 31
+    width: 3840
+    height: 2112
+    video_hd: https://video.twimg.com/amplify_video/2132850451800285184/vid/avc1/1308x720/IwvUX6t_0yqHTojM.mp4?tag=29
+  metrics:
+    bookmarks: 192
+    likes: 428
+    views: 20214
+- id: mulight-630219
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: Suzhou drone shot rebuilt as a Blender scene
+  title_zh: 用 Blender 复刻苏州东方之门航拍
+  url: https://x.com/Mulight/status/2132084621676630219
+  author: Mulight
+  author_name: Mulight 沐光
+  platform: x
+  date: '2026-12-13'
+  description: A split screen sets real dusk footage of Suzhou's Gate of the Orient above a 3D version that follows the same flight path. The creator says Codex got only that clip, and GPT-6.3 rebuilt the scene and camera move in Blender in a little over ten minutes.
+  description_zh: 上下分屏对照：上面是黄昏时分拍摄苏州东方之门的原片，下面是沿同一航线运镜的三维复刻。作者称只给了 Codex 这段素材，GPT-6.3 十几分钟就在 Blender 里还原出场景和运镜。
+  craft: Give the model a real drone clip, ask for both the camera path and the scene, then compare them side by side.
+  craft_zh: 直接给一段实拍航拍，让模型同时还原机位轨迹和场景，再分屏对照检查。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  - codex
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132083896292696065/img/1gZteBCXNKwR3Heg.jpg
+    video: https://video.twimg.com/amplify_video/2132083896292696065/vid/avc1/320x360/t4asBIKjRlaJvDoS.mp4?tag=29
+    duration: 91
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2132083896292696065/vid/avc1/720x810/oyKOaMi8ImiqkJWu.mp4?tag=29
+  metrics:
+    bookmarks: 208
+    likes: 220
+    views: 34171
+- id: crazykaomei-229183
+  model: gpt
+  version: '6.3'
+  category: explainer
+  mode: code
+  access: none
+  title: Code-only montage in popular explainer channel styles
+  title_zh: 纯代码复刻热门科普频道画风
+  url: https://x.com/CrazyKaomei/status/2132311549654229183
+  author: CrazyKaomei
+  author_name: 疯狂的烤妹儿 🩵
+  platform: x
+  date: '2026-12-14'
+  description: A quick mix jumps from an electric motor diagram to a fleet of ancient ships and a sci-fi cargo craft, each drawn like a different explainer channel. It demos the creator's open-source explainer skill, rendered purely with code by GPT-6.3 Astra.
+  description_zh: 混剪从电机磁场示意图跳到古代船队，再到科幻货运飞船，每段模仿一种科普频道的画风。这是作者开源讲解视频 Skill 的演示，由 GPT-6.3 Astra 纯代码渲染。
+  craft: Package each visual style as a reusable skill so the model can switch looks for each topic.
+  craft_zh: 把不同画风做成可复用的 Skill，换题材时让模型直接换风格。
+  styles:
+  - motion
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132311014675013632/img/fCpllU9ATmAB4L6D.jpg
+    video: https://video.twimg.com/amplify_video/2132311014675013632/vid/avc1/480x270/m7cawS40zqYWan3R.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132311014675013632/vid/avc1/1280x720/NIABnmSsVIYSR8iU.mp4?tag=29
+  metrics:
+    bookmarks: 270
+    likes: 156
+    views: 17673
+- id: pradeepxkapoor-401645
+  model: gpt
+  version: '6.3'
+  category: story
+  mode: code
+  access: post
+  title: Paper-craft boat voyage past a lantern bridge
+  title_zh: 纸艺小船穿过灯笼桥的童话航程
+  url: https://x.com/pradeepXkapoor/status/2131778739776401645
+  author: pradeepXkapoor
+  author_name: Pradeep Kapoor
+  platform: x
+  date: '2026-12-12'
+  description: A red paper boat drifts down a layered-paper river, under a lantern-strung bridge and into a toy town where a child raises a star, rendered in code by GPT 6.3 Astra. The creator says no Blender or imported assets were used.
+  description_zh: 红色纸船沿着层叠纸片做的河漂下，穿过挂灯笼的拱桥，驶进玩具般的小镇，孩子举起一颗星星。由 GPT 6.3 Astra 写代码渲染，作者称没用 Blender 和任何现成素材。
+  craft: Layered paper terrain, warm lantern light and shallow focus give simple geometry a handmade, tabletop feel.
+  craft_zh: 层叠纸片地形配暖色灯光和浅景深，简单几何体也有手工模型的味道。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131777901209272320/img/xZNtNEXYXfRhn7RQ.jpg
+    video: https://video.twimg.com/amplify_video/2131777901209272320/vid/avc1/480x270/m8rfqqvrpxT1UCM9.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131777901209272320/vid/avc1/1280x720/j9I4wvVGFnHVlHNv.mp4?tag=29
+  metrics:
+    bookmarks: 1131
+    likes: 1395
+    views: 138925
+- id: rionaifantasy-702027
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Submarine adventure game with giant sea monsters
+  title_zh: 鹦鹉螺号海底冒险游戏预告
+  url: https://x.com/rionaifantasy/status/2132688382526702027
+  author: rionaifantasy
+  author_name: Rion Wu
+  platform: x
+  date: '2026-12-15'
+  description: 'A trailer for a browser 3D game based on Jules Verne''s submarine novel: brass instruments on board, a sea serpent in shafts of light and a mech firing at a huge beast. Over 17 days the creator combined GPT 6.3 Astra with Opus 5.6, Gemini 4 and Tripo to make it.'
+  description_zh: 改编自凡尔纳《海底两万里》的浏览器 3D 游戏预告：艇内的黄铜仪器、光束中的海蛇、机甲对轰巨型海怪。作者用 GPT 6.3 Astra、Opus 5.6、Gemini 4 和 Tripo 花 17 天做成。
+  craft: Building on a classic novel hands a solo game its places and set pieces ready-made.
+  craft_zh: 借经典小说搭世界观，单人项目也有现成的场景和名场面。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132687397024591872/img/mq51Qz29-XZU4gwh.jpg
+    video: https://video.twimg.com/amplify_video/2132687397024591872/vid/avc1/480x270/BdLVmkDes7qLegFz.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2132687397024591872/vid/avc1/1280x720/8_-w-iOiPS_dUrUs.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 74
+    views: 13949

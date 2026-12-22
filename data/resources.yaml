@@ -1,6 +1,27 @@
-# Tools, skills and guides. Stars checked 2026-09-27; the weekly CI refreshes nothing, update by hand.
+# Tools, skills and guides. Stars checked 2026-12-22; update by hand.
 # Other people's prompt/video lists are discovery sources only and are never linked here.
 groups:
+  - slug: video-models
+    title: Running and Comparing Video Models
+    title_zh: 跑视频模型和看排名
+    entries:
+      - name: Artificial Analysis video leaderboard
+        url: https://artificialanalysis.ai/video/leaderboard/text-to-video
+        description: Blind side-by-side preference rankings for text-to-video and image-to-video models; the quickest sanity check before paying for a run.
+        description_zh: 文生视频、图生视频模型的盲测偏好榜，花钱跑之前先看一眼。
+      - name: ComfyUI
+        url: https://github.com/Comfy-Org/ComfyUI
+        description: Node-based runner for open-weight video models (Wan, LTX, HunyuanVideo and others) on your own GPU.
+        description_zh: 节点式工作流工具，在自己的显卡上跑开源权重视频模型（Wan、LTX、HunyuanVideo 等）。
+        stars: 152409
+        license: GPL-3.0
+      - name: Diffusers
+        url: https://github.com/huggingface/diffusers
+        description: Python pipelines for most open-weight video models.
+        description_zh: 大多数开源权重视频模型都有现成的 Python 管线。
+        stars: 35163
+        license: Apache-2.0
+
   - slug: renderers
     title: Renderers and Frameworks
     title_zh: 渲染器与框架
@@ -9,41 +30,41 @@ groups:
         url: https://github.com/heygen-com/hyperframes
         description: HeyGen's open-source HTML-to-video renderer built for agents. Scenes are HTML/CSS/GSAP, captured frame by frame in headless Chrome and encoded with ffmpeg. Install as a skill with `npx skills add heygen-com/hyperframes`.
         description_zh: HeyGen 开源的 HTML 转视频渲染器，专为 Agent 设计。场景用 HTML/CSS/GSAP 写，无头 Chrome 逐帧截图，ffmpeg 编码。用 `npx skills add heygen-com/hyperframes` 安装成 skill。
-        stars: 53522
+        stars: 111646
         license: Apache-2.0
       - name: Remotion
         url: https://github.com/remotion-dev/remotion
         description: Make videos programmatically with React. Pairs with the official Agent Skills below; companies need a license, see remotion.dev.
         description_zh: 用 React 写视频。配合下面的官方 Agent Skills 使用；公司商用需要购买许可，见 remotion.dev。
-        stars: 60707
+        stars: 80797
       - name: Remotion Agent Skills
         url: https://github.com/remotion-dev/skills
         description: Official skills that teach Claude Code and other agents to build Remotion videos. Install with `npx skills add remotion-dev/skills`.
         description_zh: Remotion 官方 skill，教 Claude Code 等 Agent 用 Remotion 做视频。安装命令 `npx skills add remotion-dev/skills`。
-        stars: 4739
+        stars: 9957
       - name: Manim (3Blue1Brown)
         url: https://github.com/3b1b/manim
         description: The animation engine behind 3Blue1Brown. Most prompts here leave the renderer to Opus; name Manim when you want a 3Blue1Brown-style math explainer.
         description_zh: 3Blue1Brown 的动画引擎。本列表里多数提示词不指定渲染器，想要 3Blue1Brown 风格的数学讲解时点名用它。
-        stars: 94308
+        stars: 98014
         license: MIT
       - name: Manim Community
         url: https://github.com/ManimCommunity/manim
         description: Community-maintained Manim with better docs and a stable API; easier for agents to install.
         description_zh: 社区维护版 Manim，文档更全、API 更稳定，Agent 安装起来更省事。
-        stars: 41078
+        stars: 44650
         license: MIT
       - name: three.js
         url: https://github.com/mrdoob/three.js
         description: The 3D library that prompts in the 3D section name most often, for scenes, shaders and camera flythroughs.
         description_zh: 3D 板块的提示词里被点名最多的库，用来做场景、着色器和镜头穿梭。
-        stars: 115973
+        stars: 121987
         license: MIT
       - name: p5.js
         url: https://github.com/processing/p5.js
         description: Creative-coding library for generative and hand-drawn looks; name it when you want sketchy, organic motion.
         description_zh: 创意编程库，适合生成艺术和手绘质感；想要随手画、有机感的动效时可以点名用它。
-        stars: 24055
+        stars: 24576
 
   - slug: skills
     title: Video Skills for Agents
@@ -53,33 +74,34 @@ groups:
         url: https://github.com/latent-spaces/brag
         description: Point it at the project you just built and it writes and renders a short launch video about it.
         description_zh: 对着你刚做完的项目运行，它会自己写一支发布短片并渲染出来。
-        stars: 10463
+        stars: 24659
         license: MIT
       - name: Hypit
         url: https://github.com/hypit-ai/hypit
         description: Clones the production structure of an existing viral video (shots, captions, sound design) with coding agents, then swaps in your content. The remix counterpart to drawing from scratch.
         description_zh: 用编程 Agent 复刻一条现成爆款视频的制作结构（镜头、字幕、音效），再换成你的内容。和从零画是同一范式的两端。
-        stars: 16581
+        stars: 33345
       - name: onetake
         url: https://github.com/feitangyuan/onetake
         description: Motion films that never cut to the next slide; every beat grows out of the previous one. Built as a reaction to loose, slideshow-like Opus videos.
         description_zh: 不切到「下一页幻灯片」的动效短片，每一拍都从上一拍里长出来。作者正是针对「很多 Opus 视频其实是松散拼接」做的。
-        stars: 471
+        stars: 5302
       - name: guizang-product-video-skill
         url: https://github.com/op7418/guizang-product-video-skill
         description: Makes software update and launch videos from your real product components and design language, with storyboard copy, original music and sound effects.
         description_zh: 歸藏的产品视频 skill：复用真实产品组件和设计语言做软件更新宣传片，包含分镜文案、原创配乐和音效。
-        stars: 450
+        stars: 1019
       - name: JavaScript animation skills
         url: https://github.com/iart-ai/javascript-animation-skills
         description: The "every frame drawn in JavaScript" technique packaged as skills, with canvas drawing and Web Audio music on one timeline.
         description_zh: 把「每一帧都用 JavaScript 画」的做法打包成 skill，画面和 Web Audio 配乐共用一条时间线。
-        stars: 6
+        stars: 103
         license: MIT
       - name: lemo-opuscar
         url: https://github.com/lemomo-ai/lemo-opuscar
         description: One creator's open library of Opus 5.5 video works with prompts, design styles and directing notes.
         description_zh: 一位创作者公开的 Opus 5.5 视频作品库，附提示词、设计风格和导演笔记。
+        stars: 31741
 
   - slug: assets
     title: References and Assets

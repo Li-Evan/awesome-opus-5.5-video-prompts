@@ -4,7 +4,7 @@
 # ///
 """Render site/og.png (1200x630) and site/banner.png (1600x560) from site/og.html with the local Chrome.
 
-Usage: uv run scripts/render_cards.py [comma-separated entry ids for the film strip]
+Usage: uv run scripts/render_cards.py [comma-separated case ids for the film strip; default: top picks, one per model]
 """
 
 import functools

@@ -2,11 +2,13 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/guide/director-toolkit.md)
 
+For code-rendered video (Claude and other code-writing models). Video models are covered in the [prompting craft guide](prompting.md).
+
 ## Quick Start
 
-Opus 5.5 does not output video. It writes code that draws every frame (HTML Canvas, SVG, Three.js, Remotion, HyperFrames, Manim), renders the frames in a headless browser and stitches them into an MP4 with ffmpeg. That is why it is great at motion graphics, explainers and launch films, and why a change is a one-line edit and a re-render instead of a new roll of the dice.
+Claude does not output video. Opus 5.6 writes code that draws every frame (HTML Canvas, SVG, Three.js, Remotion, HyperFrames, Manim), renders the frames in a headless browser and stitches them into an MP4 with ffmpeg. That is why it is great at motion graphics, explainers and launch films, and why a change is a one-line edit and a re-render instead of a new roll of the dice.
 
-1. Open Claude Code (or the Claude app) with Opus 5.5 and set effort to high or max.
+1. Open Claude Code (or the Claude app) with Opus 5.6. Add one line to what you ask for: “Make visuals look better.” Anthropic's own advice: 5.6 keeps visuals plain unless you ask.
 2. Give it a renderer so it can produce a real MP4: `npx skills add heygen-com/hyperframes` or `npx skills add remotion-dev/skills`. You need Node 22+, Chrome and ffmpeg.
 3. Start in an empty folder, paste a prompt from this list, and swap in your own subject, brand and assets.
 4. Ask for one still frame per scene before the full render, then give notes like a director (see the vocabulary below).
@@ -17,7 +19,7 @@ Adapted from a thread by @rexan_wong, who reverse-engineered dozens of "one prom
 
 ### 1. Pick a reference
 
-Choose one or two videos whose pacing and type you want and tell Opus to match them. Naming a style beats describing one. Without a reference it falls back to centered text on a gradient with everything fading in.
+Choose one or two videos whose pacing and type you want and tell Claude to match them. Naming a style beats describing one. Without a reference it falls back to centered text on a gradient with everything fading in.
 
 ### 2. Install a renderer
 
@@ -45,7 +47,7 @@ Structure from the open template shared by @twoclipping, the most saved prompt i
 
 | Section | What goes in it |
 |---|---|
-| `<inputs>` | What Opus should ask you for before it starts, such as brand name, 8 to 12 photos or UI states, and a royalty-free track around 120 BPM. |
+| `<inputs>` | What Claude should ask you for before it starts, such as brand name, 8 to 12 photos or UI states, and a royalty-free track around 120 BPM. |
 | `<direction>` | The look in one paragraph, plus a banned list (crossfades, glows, particles, holds over one second, anything that looks like a template). The banned list does more work than the style words. |
 | `<structure>` | A beat grid and a scene chain, for example "120 BPM, 54 beats, something happens on every beat", with each scene growing out of the previous one. |
 | `<build>` | Engineering rules that make it renderable, such as one HTML file, every value computed from time inside seek(t), closed-form springs, beat analysis, and subframe motion blur. |
@@ -54,7 +56,7 @@ Structure from the open template shared by @twoclipping, the most saved prompt i
 
 ## Director's Vocabulary
 
-Say these instead of "make it better". Each one maps to a concrete change Opus can make in code.
+Say these instead of "make it better". Each one maps to a concrete change Claude can make in code.
 
 | Term | When you want | Say |
 |---|---|---|

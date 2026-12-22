@@ -1,14 +1,58 @@
-# 🎬 Showreels and Motion Design
+# ✨ Motion Design and Showreels
 
-[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/showreel.md)
+[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/showreel.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=showreel)
 
-Showreels, abstract motion graphics, UI motion and kinetic type. The genre that started the trend. 48 prompts, most saved first.
+Motion graphics, UI animation, kinetic type, title sequences and designer showreels. 71 cases, most saved first.
+
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy.jpg" alt="Noodles Take Shape as You Scroll" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945">Noodles Take Shape as You Scroll</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>Dough whips into wide noodles and a bowl of Shanxi oil-splashed noodles comes together as the page scrolls, reworking a viral croissant site. Six same-angle Nano Banana 3 stills become five Gemini Omni 1.2 Flash morphs, replayed frame by frame on a canvas.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0.jpg" alt="Car configurator site animated by AI video transitions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090">Car configurator site animated by AI video transitions</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>A demo car website where repainting, opening the hood and peeling down to the battery chassis play as smooth clips, built by a coding agent calling the LTX API, with GPT Images 2.5 for colour and wheel options and no 3D models. The post links the repo and website prompt.</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl.jpg" alt="Japanese flat-design motion graphic for a labour consultancy" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849">Japanese flat-design motion graphic for a labour consultancy</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ponzponz15 · 🔖 176</sub><br>Big Japanese headlines over vector office scenes explain that hiring staff brings more rules to follow, under a consultancy logo. MiniMax H3 generated the 15-second piece on Runway&#x27;s unlimited plan, with the prompt given in the thread.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg" alt="Painted Worlds and a Street Interview Reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394">Painted Worlds and a Street Interview Reel</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>A reel of Veo 3.1 tests, moving from a swimmer in a starry painted sea and a leopard in a blue jungle to a Chinese street interview. Eight examples come with prompts in the thread.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502">Noir opening titles built from split comic panels</a></b><br><sub>Hailuo (MiniMax H3) H3 · @Stellakjbk · 🔖 166</sub><br>Silhouettes, a subway, a watch and a bridge flash through split panels with bold type and invented cast names. Made with MiniMax H3; the creator finds its light and camera work strong, but overly detailed prompts made results drift.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487">Title sequence morphing from lens to iris to light</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>Centred words such as ORIGIN, MATTER and LIGHT sit over round forms that flow from a camera lens to an eye&#x27;s iris to a flare. The 30-second sequence is a Seedance 2.5 generation run on Runway, with its prompt in the thread.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg" alt="One skateboarder shifts through nine visual styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226">One skateboarder shifts through nine visual styles</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>A rider in a red jacket keeps skating as the world flips from anime to live-action looks to neon wireframe and beyond. The creator says PixVerse V7 fitted nine looks into one 60-second generation, priced at $0.14 per second.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q.jpg" alt="Orange dot leads a kinetic type showreel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305">Orange dot leads a kinetic type showreel</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>A 15-second motion-graphics piece in which a bouncing orange dot plays through big black type and ends on a card naming Opus 5.5 a motion designer. A design studio founder says it took three prompts.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116">Fifteen animation styles in one code-made reel</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>A three-minute tour of polished looks, from flat vector branding to a radar-screen HUD and pixel art, with the pictures, music and sound effects all written as code by Opus 5.5.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg" alt="Real squeezes and bounces drive the typography" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129">Real squeezes and bounces drive the typography</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>Filmed actions such as squeezing a sponge or bouncing a ball sit beside large type that deforms in step with them, shown in a custom control panel. The creator guided Opus 5.6 with an approach grounded in classic animation principles.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619">Moody title cards animated from an HTML page</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>Elegant title cards, a drifting golden line and spinning rings make up a dark, cinematic motion piece. The creator says Gemini 3.1 Pro turned an HTML page into it with a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg" alt="Three models animate onboarding from one prompt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013">Three models animate onboarding from one prompt</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>Side-by-side phone mockups compare Fable 5.2, GPT 6.3 Astra and Opus 5.6 on an identical prompt, each animating a splash screen and onboarding with little objects tumbling into place, all from code.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Xrpj6ZEkk/"><img src="https://i0.hdslb.com/bfs/archive/31226dfe0bd4c76b344f80ed1ec0560fb096a715.jpg@640w.webp" alt="24 code-rendered styles from metro maps to glitch" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xrpj6zekk">24 code-rendered styles from metro maps to glitch</a></b><br><sub>Claude Opus 5.5 · @哈库那玛塔塔AI · 🔖 337</sub><br>A sampler of 24 looks made with Claude Opus 5.5 over a national holiday, from clay stop-motion and ink painting to a subway-map line animation and a variety-show cooking gag. The prompts are only shared by private message.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996">Kinetic type promo with a particle ring</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>An 18-second promo types a line onto white, then flies words through a ring of colored particles and sets them beside a social-post card. The creator says Gemini 4 produced it from a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi.jpg" alt="Blocky 3D lettering and oversized headline cuts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999">Blocky 3D lettering and oversized headline cuts</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>A 15-second motion piece snaps between chunky block lettering, dot patterns and giant condensed headlines on vivid color. The creator says Opus 5.6 nailed it first try in under five minutes, using the prompt file they had earlier given GPT 6.3.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012">Editorial motion reel on parallax and sound</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>Magazine-dense layouts demonstrate motion principles with layered parallax cards and audio-reactive frequency charts. Gemini 4 Argon in Antigravity built it from a one-line 45-second showreel request, and the creator shared the source on GitHub.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647">Code-only showreel from a Gemini arena checkpoint</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>Kinetic type, a spinning shape, a shader dashboard and an iridescent ribbon cycle through in 15 seconds. The poster ran a short résumé-showreel brief through an unreleased Gemini model nicknamed Krypton, asking for pure code.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298">Glitchy Zoomer Edit of Angels and Jets</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>A 26-second hyper-cut collage of a painted angel, swarms of fighter jets on a red sky, a turbine-like iris and towering type. Opus 5.6 Max spent just over four hours on it from a very detailed brief posted in the replies; the poster still finds it recognisably AI-made.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600">Four Models Build Identical Demos Side by Side</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>A two-minute split screen running the same prompts through Sonnet 5.6, Opus 5.6, Opus 5.5 and GPT-6.3 Astra: a pre-dawn highway animation, a 3D fighting game, an MMORPG website, a sushi counter and more. The poster rates Opus 5.6 the clear winner.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867">Neon Letters and Dominoes Taunt a Rival Model</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>Asked for a motion piece flaunting how it outclasses GPT-6.3 Astra, Opus 5.6 answered with a 34-second reel of glassy neon lettering, a glossy orb and toppling dominoes that poke fun at the rival.</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN.jpg" alt="One Circle Morphs From Pupil to Black Hole" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023">One Circle Morphs From Pupil to Black Hole</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 and 5.5 each answer the same brief with a 15-second code animation in which a single round shape passes through an eye, vinyl record, moon, coffee, space station and black hole. The poster says 5.6 accelerates into a climax, pushes the camera between scenes and adds a clock, eclipse and orange unprompted.</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM.jpg" alt="3D Demoscene Reel of Gears, Torii and Phoenix" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054">3D Demoscene Reel of Gears, Torii and Phoenix</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>Asked for a serious modern demoscene production in full 3D, Opus 5.6 on medium effort delivered about two and a half minutes of turning gears, torii over water and flames reshaping into a phoenix, soundtrack included, in just over 20 minutes.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1vbSKzHEkw/"><img src="https://i1.hdslb.com/bfs/archive/83d20928992c149370d004e4fec63179de093224.jpg@640w.webp" alt="Four Models Animate a Clock, Sea and Crane" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vbskzhekw">Four Models Animate a Clock, Sea and Crane</a></b><br><sub>Claude Opus 5.6 · @是科学吖 · 🔖 3</sub><br>A two-minute code-only face-off between Opus 5.6, Opus 5.5, Fable 5.2 and GPT-6.3 Astra at max effort, each building offline web pages for a Song-era water clock, a storm in a bottle and a self-folding paper crane. Opus 5.6 also wrote the briefs and cut the video; listed totals put it at about 81 minutes and an estimated $25.90.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1osSPzLE5F/"><img src="https://i1.hdslb.com/bfs/archive/b803e8053f81a25a48c48f70b5e0d2d5dd69f26b.jpg@640w.webp" alt="Poetry Characters Bloom Into Winter Solstice Scenery" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1osspzle5f">Poetry Characters Bloom Into Winter Solstice Scenery</a></b><br><sub>Claude Opus 5.6 · @Ai咖啡因 · 🔖 2</sub><br>A 59-second winter-solstice animation in a classical Chinese style, where characters from old poems regroup into a sun wheel, plum blossom, a lamp-lit inn, wild geese, snow and sunrise, co-created with Claude Opus 5.6.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tcballard-576395">Pixel Logo Animations From a Three-Model Duel</a></b><br><sub>Claude Opus 5.6 · @tcballard · 🔖 1</sub><br>An unofficial test where Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra each animate the Omarchy logo for 30 seconds from one identical prompt, cycling through retro poster colours, wireframe lettering and clean pixel type.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="Galloping Horse Travels Through Art History Styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22">Galloping Horse Travels Through Art History Styles</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>From a very open request that mainly asks for top-tier aesthetics, Opus 5.6 on Extra built a 70-second lantern-like cabinet in which one running horse is redrawn as stone relief, Van Gogh brushwork and stained glass.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered, with full prompts
 
 ### One-shape UI morph loop synced to music
 
 <a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA.jpg" alt="One-shape UI morph loop synced to music" width="480"></a>
 
-[@twoclipping](https://x.com/twoclipping) · 2026-09-24 · 🔖 19.4k · ▶ 933.8k · `Template` · Playwright · ffmpeg · Python
+[@twoclipping](https://x.com/twoclipping) · 2026-09-24 · **Claude Opus 5.5** · 🔖 21.3k · ▶ 1.2M · `Template` · Playwright · ffmpeg · Python
 
 A square UI motion loop where one shape morphs through button, player, slider, tabs, chart and ⌘K on a 120 BPM grid, rendered with Playwright and ffmpeg motion blur.
 
@@ -94,9 +138,7 @@ Dribbble 水准的 UI 动效。只有一个形状，全程不切镜：每个状�
 
 ### Showreel with Blender 3D and self-made soundtrack
 
-<a href="https://x.com/shneural/status/2103151003272962130"><img src="https://pbs.twimg.com/amplify_video_thumb/2103149570440024064/img/QKgvRP_unggJVH6M.jpg" alt="Showreel with Blender 3D and self-made soundtrack" width="480"></a>
-
-[@shneural](https://x.com/shneural) · 2026-09-24 · 🔖 6.2k · ▶ 1.7M · `One-shot` · Blender · Python
+[@shneural](https://x.com/shneural) · 2026-09-24 · **Claude Opus 5.5** · 🔖 6.5k · ▶ 1.9M · `One-shot` · Blender · Python
 
 The one-sentence showreel prompt in stock Claude Code on max: Opus chose to add a Blender 3D section and sequenced its own 128 BPM soundtrack.
 
@@ -120,37 +162,11 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### Motion designer résumé reel on max effort
-
-<a href="https://x.com/darel023/status/2103424524297420829"><img src="https://pbs.twimg.com/amplify_video_thumb/2103424396299845632/img/rGis5XitfBgZGtnY.jpg" alt="Motion designer résumé reel on max effort" width="480"></a>
-
-[@darel023](https://x.com/darel023) · 2026-09-25 · 🔖 1.1k · ▶ 66k · `Brief`
-
-A 15-second motion design résumé reel on max effort: a hook in the first second, then typography, shape play, camera moves and colour shifts, paced as if cut to music.
-
-```text
-You're a world-class motion designer, and this is your 15-second résumé reel. Make it dynamic and confident: open with a striking hook in the first second, build through a sequence of distinct techniques (typography, shape play, camera moves, colour shifts), and land on a clean, memorable final frame. Pacing should feel like it's cut to music. Go crazy.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你是世界级的动效设计师，这是你的 15 秒简历作品集。要有动感、有自信：第一秒就用一个抓人的钩子开场，接着依次展示一系列不同的技法（字体排印、形状玩法、镜头运动、色彩变化），最后落在一个干净、令人难忘的结束画面上。节奏要像是卡着音乐剪出来的。放开了做。
-```
-
-</details>
-
-<sub>Effort: max · Author: about 1 hour on max effort.</sub>
-
-[Original post ↗](https://x.com/darel023/status/2103424524297420829)
-
----
-
 ### Mobile game reward animation template
 
 <a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb.jpg" alt="Mobile game reward animation template" width="480"></a>
 
-[@op7418](https://x.com/op7418) · 2026-09-27 · 🔖 899 · ▶ 65.1k · `Template` · Three.js · GSAP · Canvas · Web Audio
+[@op7418](https://x.com/op7418) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1.6k · ▶ 142.1k · `Template` · Three.js · GSAP · Canvas · Web Audio
 
 A template for mobile-game reward animations like opening a chest or ranking up: a toon-shaded Three.js object, five staged beats, GSAP timelines and Web Audio sound.
 
@@ -322,11 +338,35 @@ Finally tell me: how long each stage lasts, and which parameters adjust the inte
 
 ---
 
+### Motion designer résumé reel on max effort
+
+[@darel023](https://x.com/darel023) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `Brief`
+
+A 15-second motion design résumé reel on max effort: a hook in the first second, then typography, shape play, camera moves and colour shifts, paced as if cut to music.
+
+```text
+You're a world-class motion designer, and this is your 15-second résumé reel. Make it dynamic and confident: open with a striking hook in the first second, build through a sequence of distinct techniques (typography, shape play, camera moves, colour shifts), and land on a clean, memorable final frame. Pacing should feel like it's cut to music. Go crazy.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+你是世界级的动效设计师，这是你的 15 秒简历作品集。要有动感、有自信：第一秒就用一个抓人的钩子开场，接着依次展示一系列不同的技法（字体排印、形状玩法、镜头运动、色彩变化），最后落在一个干净、令人难忘的结束画面上。节奏要像是卡着音乐剪出来的。放开了做。
+```
+
+</details>
+
+<sub>Effort: max · Author: about 1 hour on max effort.</sub>
+
+[Original post ↗](https://x.com/darel023/status/2103424524297420829)
+
+---
+
 ### Kinetic type bumper for a creator brand
 
 <a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X.jpg" alt="Kinetic type bumper for a creator brand" width="480"></a>
 
-[@techhalla](https://x.com/techhalla) · 2026-09-25 · 🔖 329 · ▶ 30.4k · `Spec`
+[@techhalla](https://x.com/techhalla) · 2026-09-25 · **Claude Opus 5.5** · 🔖 332 · ▶ 33.9k · `Spec`
 
 A 20-second looping 1080×1080 kinetic-typography bumper for TechHalla in black, magenta and acid green, with per-glyph springs, mask wipes and print misregistration, built in one HTML file.
 
@@ -442,11 +482,35 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 ---
 
+### Showreel of advanced motion design techniques
+
+<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="Showreel of advanced motion design techniques" width="480"></a>
+
+[@lukasersil](https://x.com/lukasersil) · 2026-09-26 · **Claude Opus 5.5** · 🔖 111 · ▶ 8.9k · `Brief`
+
+A 15-second motion showreel covering kinetic type, 3D, fluid sims and particles, made at max effort; the post also shows a version using the author's brand kit.
+
+```text
+Create a bold, dynamic 15-second motion graphics showreel that feels like the ultimate portfolio piece of an exceptionally talented motion designer. Showcase a wide range of advanced techniques: kinetic typography, smooth transitions, 2D and 3D animation, abstract geometry, fluid simulations, particles, distortion, creative masking, compositing, lighting, depth, and seamless camera movement. Keep the pacing fast, confident, and visually surprising, with every shot transitioning naturally into the next. Make it feel meticulously art-directed rather than like a random collection of effects. Push the creativity, polish, timing, and visual impact as far as possible. This should feel like the opening reel that gets a motion designer hired.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段大胆、动感的 15 秒动态图形作品集，让人感觉这是一位极其出色的动效设计师的终极代表作。展示多种高阶技法：动态文字排版、流畅转场、2D 与 3D 动画、抽象几何、流体模拟、粒子、扭曲变形、创意遮罩、合成、光照、景深，以及无缝的镜头运动。节奏要快、自信、视觉上出人意料，每个镜头都自然过渡到下一个。要让它看起来经过精心的美术指导，而不是一堆特效的随意拼凑。把创意、打磨、节奏把控和视觉冲击力推到极限。它应该像一支能让动效设计师拿到工作的开场作品集。
+```
+
+</details>
+
+<sub>Effort: max</sub>
+
+[Original post ↗](https://x.com/lukasersil/status/2103742861971726495)
+
+---
+
 ### Showreel with a code-synthesized, beat-synced soundtrack
 
-<a href="https://x.com/prasenx/status/2103538744695693512"><img src="https://pbs.twimg.com/amplify_video_thumb/2103537567853666304/img/0aV5KGQ8E6aPmgLx.jpg" alt="Showreel with a code-synthesized, beat-synced soundtrack" width="480"></a>
-
-[@prasenx](https://x.com/prasenx) · 2026-09-25 · 🔖 100 · ▶ 13k · `Brief`
+[@prasenx](https://x.com/prasenx) · 2026-09-25 · **Claude Opus 5.5** · 🔖 110 · ▶ 15.2k · `Brief`
 
 The showreel prompt extended with a fully code-synthesized soundtrack, cuts locked to the beat and a 1080p 60fps MP4 output; made in Cursor.
 
@@ -476,37 +540,11 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 ---
 
-### Showreel of advanced motion design techniques
-
-<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="Showreel of advanced motion design techniques" width="480"></a>
-
-[@lukasersil](https://x.com/lukasersil) · 2026-09-26 · 🔖 99 · ▶ 7.8k · `Brief`
-
-A 15-second motion showreel covering kinetic type, 3D, fluid sims and particles, made at max effort; the post also shows a version using the author's brand kit.
-
-```text
-Create a bold, dynamic 15-second motion graphics showreel that feels like the ultimate portfolio piece of an exceptionally talented motion designer. Showcase a wide range of advanced techniques: kinetic typography, smooth transitions, 2D and 3D animation, abstract geometry, fluid simulations, particles, distortion, creative masking, compositing, lighting, depth, and seamless camera movement. Keep the pacing fast, confident, and visually surprising, with every shot transitioning naturally into the next. Make it feel meticulously art-directed rather than like a random collection of effects. Push the creativity, polish, timing, and visual impact as far as possible. This should feel like the opening reel that gets a motion designer hired.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段大胆、动感的 15 秒动态图形作品集，让人感觉这是一位极其出色的动效设计师的终极代表作。展示多种高阶技法：动态文字排版、流畅转场、2D 与 3D 动画、抽象几何、流体模拟、粒子、扭曲变形、创意遮罩、合成、光照、景深，以及无缝的镜头运动。节奏要快、自信、视觉上出人意料，每个镜头都自然过渡到下一个。要让它看起来经过精心的美术指导，而不是一堆特效的随意拼凑。把创意、打磨、节奏把控和视觉冲击力推到极限。它应该像一支能让动效设计师拿到工作的开场作品集。
-```
-
-</details>
-
-<sub>Effort: max</sub>
-
-[Original post ↗](https://x.com/lukasersil/status/2103742861971726495)
-
----
-
 ### 90-second showreel with its own piano score
 
 <a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA.jpg" alt="90-second showreel with its own piano score" width="480"></a>
 
-[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · 🔖 72 · ▶ 43.9k · `Brief`
+[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 75 · ▶ 46.2k · `Brief`
 
 A 90-second 16:9 motion design showreel with sound design and a piano score Opus composed itself, exported as a 1080p MP4.
 
@@ -530,7 +568,7 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 
 <a href="https://x.com/ChatGptAstra/status/2103834787647807540"><img src="https://pbs.twimg.com/amplify_video_thumb/2103834731167264768/img/cHxyp922JQDILh2G.jpg" alt="15-second motion graphics with a designer&#x27;s taste" width="480"></a>
 
-[@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · 🔖 60 · ▶ 9k · `One-shot`
+[@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · **Claude Opus 5.5** · 🔖 63 · ▶ 10.2k · `One-shot`
 
 A 15-second abstract motion graphics piece from a single Chinese sentence that asks only for a motion designer's refined taste.
 
@@ -554,7 +592,7 @@ With the refined taste of a motion designer, make a dynamic 15-second motion gra
 
 <a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR.jpg" alt="Job-application showreel for a motion agency" width="480"></a>
 
-[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · 🔖 51 · ▶ 4.6k · `One-shot`
+[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · **Claude Opus 5.5** · 🔖 56 · ▶ 5.2k · `One-shot`
 
 A 15-second showreel framed as Opus applying for a motion designer job at an agency, made directly in Claude.
 
@@ -576,9 +614,7 @@ You are applying as a motion designer in my agency. Make 15s video to showcase y
 
 ### "Overthinking" concept film from style references
 
-<a href="https://x.com/gizakdag/status/2103566030916239768"><img src="https://pbs.twimg.com/amplify_video_thumb/2103565216839602176/img/57KPQXjy3tJoHg0n.jpg" alt="&quot;Overthinking&quot; concept film from style references" width="480"></a>
-
-[@gizakdag](https://x.com/gizakdag) · 2026-09-25 · 🔖 48 · ▶ 9k · `One-shot`
+[@gizakdag](https://x.com/gizakdag) · 2026-09-25 · **Claude Opus 5.5** · 🔖 52 · ▶ 11.3k · `One-shot`
 
 A 15-second abstract motion film on the idea of overthinking, guided by the author's own attached style-reference graphics.
 
@@ -600,37 +636,9 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### Showreel tied to a designer's portfolio
-
-<a href="https://x.com/monokern/status/2103489794143613142"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489704490385409/img/t2fbfQ5hJS6eRo97.jpg" alt="Showreel tied to a designer&#x27;s portfolio" width="480"></a>
-
-[@monokern](https://x.com/monokern) · 2026-09-25 · 🔖 42 · ▶ 4.7k · `One-shot`
-
-A 15-second motion and sound design showreel conceptually tied to the author's portfolio, made in a Claude Code cloud session with access to the portfolio repo.
-
-```text
-make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. make it conceptually connected to my portfolio at http://monokern.design
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。让它在概念上和我在 http://monokern.design 的作品集呼应
-```
-
-</details>
-
-<sub>Inputs: Brand kit · Effort: xhigh · Author: about $13 and about 1 hour from prompt to final MP4, including about 20 minutes of rendering.</sub>
-
-[Original post ↗](https://x.com/monokern/status/2103489794143613142) · Prompt posted in [this reply](https://x.com/monokern/status/2103491467402493975).
-
----
-
 ### Psychedelic motion design showreel
 
-<a href="https://x.com/monokern/status/2103563538828832979"><img src="https://pbs.twimg.com/amplify_video_thumb/2103563440631476224/img/DjAROE6KswcU3o4s.jpg" alt="Psychedelic motion design showreel" width="480"></a>
-
-[@monokern](https://x.com/monokern) · 2026-09-25 · 🔖 34 · ▶ 3.3k · `One-shot`
+[@monokern](https://x.com/monokern) · 2026-09-25 · **Claude Opus 5.5** · 🔖 38 · ▶ 4.2k · `One-shot`
 
 A 20-second psychedelic, hypnotic showreel from one prompt on xhigh effort; Opus 5.5 also did the sound design.
 
@@ -656,7 +664,7 @@ make a dynamic 20-second motion graphics video that shows what an incredible mot
 
 <a href="https://x.com/polydao/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS.jpg" alt="Topic showreel template with brand colors" width="480"></a>
 
-[@polydao](https://x.com/polydao) · 2026-09-26 · 🔖 19 · ▶ 3.4k · `Template`
+[@polydao](https://x.com/polydao) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `Template`
 
 A fill-in version of the résumé showreel prompt with slots for length, topic and brand colors, sound synced to cuts; run in Claude Code on max.
 
@@ -686,7 +694,7 @@ Only about [TOPIC]. Style: [BRAND COLORS], sound synced to the cuts.
 
 <a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34.jpg" alt="Motion designer showreel from a one-line greeting" width="480"></a>
 
-[@zheke](https://x.com/zheke) · 2026-09-25 · 🔖 19 · ▶ 6.2k · `One-shot`
+[@zheke](https://x.com/zheke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 23 · ▶ 7.7k · `One-shot`
 
 A 15-second motion design piece from a one-line prompt that simply asks Opus 5.5 to show off as a motion designer.
 
@@ -708,9 +716,7 @@ Hello Opus 5.5 show me what an incredible motion designer you are.
 
 ### Poster breaking out of its own frame
 
-<a href="https://x.com/pankajkumar_dev/status/2103502614134718609"><img src="https://pbs.twimg.com/amplify_video_thumb/2103501360423649280/img/eGvjdiAFv9ygWCj2.jpg" alt="Poster breaking out of its own frame" width="480"></a>
-
-[@pankajkumar_dev](https://x.com/pankajkumar_dev) · 2026-09-25 · 🔖 16 · ▶ 3.6k · `One-shot`
+[@pankajkumar_dev](https://x.com/pankajkumar_dev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 4.6k · `One-shot`
 
 A 30-second motion design piece where a poster breaks out of its frame, with camera moves and a self-composed soundtrack synced to the beat.
 
@@ -732,89 +738,15 @@ create a motion design video of a poster breaking out of its own frame.
 
 ---
 
-### Portfolio-piece motion graphics reel
-
-<a href="https://x.com/AIStockSavvy/status/2103482258774483320"><img src="https://pbs.twimg.com/amplify_video_thumb/2103482178684272640/img/KS8d_HOuDfWMzpEB.jpg" alt="Portfolio-piece motion graphics reel" width="480"></a>
-
-[@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · 🔖 13 · ▶ 5.5k · `One-shot`
-
-A 15-second motion graphics reel framed as the best piece in a dream-job portfolio; the author also gave Opus a few website screenshots.
-
-```text
-Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段大胆、有冲击力的 15 秒动态图形视频，展示你最好的动效设计功力，就像它是你为梦想工作准备的作品集里的压轴之作。要有利落的节奏、流畅的转场和抢眼的画面。把创意推到极限，让每一秒都有价值。
-```
-
-</details>
-
-<sub>Inputs: Screenshots</sub>
-
-[Original post ↗](https://x.com/AIStockSavvy/status/2103482258774483320)
-
----
-
-### Futuristic particle and kinetic type reel
-
-<a href="https://x.com/kopert0x/status/2103872213812158914"><img src="https://pbs.twimg.com/amplify_video_thumb/2103870430138277888/img/25Ch3D6Ck8-uA9er.jpg" alt="Futuristic particle and kinetic type reel" width="480"></a>
-
-[@kopert0x](https://x.com/kopert0x) · 2026-09-26 · 🔖 12 · ▶ 549 · `One-shot`
-
-A 15-second, 60fps reel of 3D particle fields, kinetic type and cuts synced to the beat.
-
-```text
-Make this even more insane and futuristic, with such intricate details that when I watch it, it feels like 'damn, what have they done, it's like we had Adobe do it'
-```
-
-<details><summary>中文译文</summary>
-
-```text
-把它做得更疯狂、更有未来感，细节要精细到我看的时候会觉得“天哪，他们这是做了什么，简直像请 Adobe 做的”
-```
-
-</details>
-
-<sub>Author: 31 minutes of reasoning and $4.20 in tokens.</sub>
-
-[Original post ↗](https://x.com/kopert0x/status/2103872213812158914) · Prompt posted in [this reply](https://x.com/kopert0x/status/2103872310675439629).
-
----
-
-### Motion designer showreel on max effort
-
-<a href="https://x.com/rendesr/status/2103395846578676116"><img src="https://pbs.twimg.com/amplify_video_thumb/2103395348689670144/img/oKCJi4CPL3rwwgaw.jpg" alt="Motion designer showreel on max effort" width="480"></a>
-
-[@rendesr](https://x.com/rendesr) · 2026-09-25 · 🔖 12 · ▶ 1.1k · `One-shot`
-
-A 15-second résumé-style motion graphics showreel made on Opus 5.5 at max effort, from a reworded take on the viral showreel prompt.
-
-```text
-Make a dynamic 15 second motion graphics video that shows off what an incredible motion designer you are. Imagine it's your showreel for a resume!
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段 15 秒的动态图形视频，秀一秀你是多么厉害的动效设计师。想象这是你简历里附的作品集！
-```
-
-</details>
-
-[Original post ↗](https://x.com/rendesr/status/2103395846578676116)
-
----
-
 ### Beat-synced morphing UI element template
 
 <a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW.jpg" alt="Beat-synced morphing UI element template" width="480"></a>
 
-[@diamai_](https://x.com/diamai_) · 2026-09-27 · 🔖 11 · ▶ 314 · `Template` · Python · Playwright · ffmpeg
+[@diamai_](https://x.com/diamai_) · 2026-09-27 · **Claude Opus 5.5** · 🔖 14 · ▶ 1k · `Template` · Python · Playwright · ffmpeg
 
 A 30-second square video where one UI element morphs through 8–12 states on the beat, rendered with Playwright subframes for motion blur.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
 
 ```text
 Make me a 30-second motion design video in code, 1080x1080, 60 fps. The music is [path to your track].
@@ -872,7 +804,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 <a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi.jpg" alt="Showreel centerpiece motion graphics" width="480"></a>
 
-[@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · 🔖 10 · ▶ 1.5k · `One-shot`
+[@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.9k · `One-shot`
 
 A 15-second highlight reel Opus 5.5 made of itself, from a reworded version of the viral showreel prompt.
 
@@ -892,11 +824,128 @@ Create a motion graphics video that feels like the centerpiece of a world-class 
 
 ---
 
+### Portfolio-piece motion graphics reel
+
+[@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 6k · `One-shot`
+
+A 15-second motion graphics reel framed as the best piece in a dream-job portfolio; the author also gave Opus a few website screenshots.
+
+```text
+Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段大胆、有冲击力的 15 秒动态图形视频，展示你最好的动效设计功力，就像它是你为梦想工作准备的作品集里的压轴之作。要有利落的节奏、流畅的转场和抢眼的画面。把创意推到极限，让每一秒都有价值。
+```
+
+</details>
+
+<sub>Inputs: Screenshots</sub>
+
+[Original post ↗](https://x.com/AIStockSavvy/status/2103482258774483320)
+
+---
+
+### 3D badge unlock animation from Figma
+
+<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D badge unlock animation from Figma" width="480"></a>
+
+[@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.1k · `Brief` · Figma
+
+A mobile badge-unlock screen animated from a Figma frame: the 3D badge tilts toward the cursor with physics, then bursts into gold particles.
+
+```text
+Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the
+cursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用链接里的 Figma 画框做一个徽章解锁界面。严格还原设计稿。沿用文件里的素材、光影、字体和布局，只加动效。让徽章的动画显得高级、有庆祝感。先搭好它的场景，再用金色粒子庆祝。把徽章当作一个实心 3D 物体，让它按物理规律朝光标倾斜。要快、要顺滑，不要有弹跳感。
+```
+
+</details>
+
+<sub>Inputs: Images</sub>
+
+[Original post ↗](https://x.com/BThreeAgency/status/2103739079745827092)
+
+---
+
+### Motion designer showreel on max effort
+
+[@rendesr](https://x.com/rendesr) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.3k · `One-shot`
+
+A 15-second résumé-style motion graphics showreel made on Opus 5.5 at max effort, from a reworded take on the viral showreel prompt.
+
+```text
+Make a dynamic 15 second motion graphics video that shows off what an incredible motion designer you are. Imagine it's your showreel for a resume!
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段 15 秒的动态图形视频，秀一秀你是多么厉害的动效设计师。想象这是你简历里附的作品集！
+```
+
+</details>
+
+[Original post ↗](https://x.com/rendesr/status/2103395846578676116)
+
+---
+
+### Futuristic particle and kinetic type reel
+
+[@kopert0x](https://x.com/kopert0x) · 2026-09-26 · **Claude Opus 5.5** · 🔖 12 · ▶ 704 · `One-shot`
+
+A 15-second, 60fps reel of 3D particle fields, kinetic type and cuts synced to the beat.
+
+```text
+Make this even more insane and futuristic, with such intricate details that when I watch it, it feels like 'damn, what have they done, it's like we had Adobe do it'
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把它做得更疯狂、更有未来感，细节要精细到我看的时候会觉得“天哪，他们这是做了什么，简直像请 Adobe 做的”
+```
+
+</details>
+
+<sub>Author: 31 minutes of reasoning and $4.20 in tokens.</sub>
+
+[Original post ↗](https://x.com/kopert0x/status/2103872213812158914) · Prompt posted in [this reply](https://x.com/kopert0x/status/2103872310675439629).
+
+---
+
+### Vertical motion designer showreel
+
+[@ndhabarde11](https://x.com/ndhabarde11) · 2026-09-26 · **Claude Opus 5.5** · 🔖 9 · ▶ 1.4k · `One-shot`
+
+The widely shared showreel prompt with "in portrait mode" added, giving a vertical 15-second motion graphics reel.
+
+```text
+make a dynamic 15-second motion graphics video in portrait mode that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的竖屏动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。
+```
+
+</details>
+
+[Original post ↗](https://x.com/ndhabarde11/status/2103832593355686104)
+
+---
+
 ### Python-rendered 3D cube and type reel
 
-<a href="https://x.com/Dannnnnok/status/2103846630088716687"><img src="https://pbs.twimg.com/amplify_video_thumb/2103781198417788928/img/wGOsQjt4SWpmNrE4.jpg" alt="Python-rendered 3D cube and type reel" width="480"></a>
-
-[@Dannnnnok](https://x.com/Dannnnnok) · 2026-09-26 · 🔖 9 · ▶ 232 · `Brief` · Python
+[@Dannnnnok](https://x.com/Dannnnnok) · 2026-09-26 · **Claude Opus 5.5** · 🔖 9 · ▶ 504 · `Brief` · Python
 
 A 20-second, 60fps reel with every frame and the music written in Python: a from-scratch 3D renderer with 784 cubes and a morphing font.
 
@@ -918,53 +967,27 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 ---
 
-### Vertical motion designer showreel
+### Looping showreel of one person's life cycle
 
-<a href="https://x.com/ndhabarde11/status/2103832593355686104"><img src="https://pbs.twimg.com/amplify_video_thumb/2103832375251857408/img/POE7BUc-Fyjb1Rml.jpg" alt="Vertical motion designer showreel" width="480"></a>
+<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="Looping showreel of one person&#x27;s life cycle" width="480"></a>
 
-[@ndhabarde11](https://x.com/ndhabarde11) · 2026-09-26 · 🔖 4 · ▶ 339 · `One-shot`
+[@loicRambo](https://x.com/loicRambo) · 2026-09-25 · **Claude Opus 5.5** · 🔖 7 · ▶ 392 · `Brief`
 
-The widely shared showreel prompt with "in portrait mode" added, giving a vertical 15-second motion graphics reel.
+A 20-second looping motion-design showreel following one person from childhood through the 9-to-5, family and old age to death and back.
 
 ```text
-make a dynamic 15-second motion graphics video in portrait mode that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+make a dynamic 20-second motion graphics and animation video that shows what an incredible motion designer and animator you are, like it's your showreel for a résumé. make it about the cycle of life showing the same individual going from childhood to adolescence to the 9-5 cycle, to family life to elder life and death, then cutting ready to loop to the beginning.  go all out , use whatever you need.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段 15 秒的竖屏动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。
+做一段 20 秒、有活力的动态图形与动画视频，展示你是多么出色的动效设计师和动画师，就像简历里的作品集一样。主题是生命的循环：同一个人从童年到青春期，到朝九晚五的循环，到家庭生活，再到晚年和死亡，然后剪回开头，可以循环播放。拿出全部本事，需要什么就用什么。
 ```
 
 </details>
 
-[Original post ↗](https://x.com/ndhabarde11/status/2103832593355686104)
-
----
-
-### Japanese version of the showreel prompt
-
-<a href="https://x.com/uroborosu_ai/status/2103763635424407915"><img src="https://pbs.twimg.com/amplify_video_thumb/2103763023878135808/img/Ta8u-9BUEmzxUVHD.jpg" alt="Japanese version of the showreel prompt" width="480"></a>
-
-[@uroborosu_ai](https://x.com/uroborosu_ai) · 2026-09-26 · 🔖 2 · ▶ 405 · `One-shot`
-
-The widely shared 15-second showreel prompt written in Japanese; the author's result is a shogunate-themed video, though the shared prompt names no subject.
-
-```text
-あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。
-```
-
-<details><summary>English translation</summary>
-
-```text
-Create a dynamic 15-second motion graphics video that shows how incredible a motion designer you are. Make it feel like a showreel for a résumé, and go all out.
-```
-
-</details>
-
-<sub>Also rendered from this prompt by: [@_topi_003](https://x.com/_topi_003/status/2104086342204592443)</sub>
-
-[Original post ↗](https://x.com/uroborosu_ai/status/2103763635424407915) · Prompt posted in [this reply](https://x.com/uroborosu_ai/status/2103774050644607142).
+[Original post ↗](https://x.com/loicRambo/status/2103428454355980558)
 
 ---
 
@@ -972,7 +995,7 @@ Create a dynamic 15-second motion graphics video that shows how incredible a mot
 
 <a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW.jpg" alt="Kinetic typography speech: Build the Floor" width="480"></a>
 
-[@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · 🔖 2 · ▶ 631 · `Spec` · SVG · Canvas
+[@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.9k · `Spec` · SVG · Canvas
 
 A 20-second 1080×1080 kinetic-type film where a five-line speech's words become lintel, supports and platform, as a deterministic, seamlessly looping SVG/Canvas HTML.
 
@@ -1015,30 +1038,25 @@ Create a 20.00-second kinetic spoken-word film titled “BUILD THE FLOOR.”  Tr
 
 ---
 
-### 3D badge unlock animation from Figma
+### 15-second self-intro for a recruiter
 
-<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D badge unlock animation from Figma" width="480"></a>
+[@blushpetal795](https://x.com/blushpetal795) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 171 · `One-shot`
 
-[@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · 🔖 1 · ▶ 302 · `Brief` · Figma
-
-A mobile badge-unlock screen animated from a Figma frame: the 3D badge tilts toward the cursor with physics, then bursts into gold particles.
+A 15-second motion graphics self-introduction pitched at a recruiter, a variation on the popular résumé showreel prompt.
 
 ```text
-Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the
-cursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.
+Make a dynamic 15-second motion graphics video of me introducing myself to a recruiter. Use all the motion design skills you have, like it's your showreel for a resume. Go all out.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-用链接里的 Figma 画框做一个徽章解锁界面。严格还原设计稿。沿用文件里的素材、光影、字体和布局，只加动效。让徽章的动画显得高级、有庆祝感。先搭好它的场景，再用金色粒子庆祝。把徽章当作一个实心 3D 物体，让它按物理规律朝光标倾斜。要快、要顺滑，不要有弹跳感。
+制作一段 15 秒的动态图形视频，内容是我向招聘官介绍自己。用上你所有的动效设计本事，就像简历里的作品集一样。拿出全部本事。
 ```
 
 </details>
 
-<sub>Inputs: Images</sub>
-
-[Original post ↗](https://x.com/BThreeAgency/status/2103739079745827092)
+[Original post ↗](https://x.com/blushpetal795/status/2103744870041170220)
 
 ---
 
@@ -1046,7 +1064,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 
 <a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ.jpg" alt="No-questions 15-second showreel" width="480"></a>
 
-[@levabashidze](https://x.com/levabashidze) · 2026-09-26 · 🔖 1 · ▶ 46 · `One-shot`
+[@levabashidze](https://x.com/levabashidze) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 181 · `One-shot`
 
 The viral showreel prompt plus "dont ask just make", run at max effort for a 15-second motion graphics reel.
 
@@ -1066,107 +1084,33 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### Code-only 15-second motion showreel
+### Japanese version of the showreel prompt
 
-<a href="https://x.com/johnsavage_ai/status/2103600308010041677"><img src="https://pbs.twimg.com/amplify_video_thumb/2103600085913235456/img/0J2hUhiaTZIPSLbJ.jpg" alt="Code-only 15-second motion showreel" width="480"></a>
+[@uroborosu_ai](https://x.com/uroborosu_ai) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 437 · `One-shot`
 
-[@johnsavage_ai](https://x.com/johnsavage_ai) · 2026-09-25 · 🔖 1 · ▶ 468 · `One-shot`
-
-The viral showreel prompt with one extra rule, "use only code", producing a 15-second motion graphics résumé piece.
+The widely shared 15-second showreel prompt written in Japanese; the author's result is a shogunate-themed video, though the shared prompt names no subject.
 
 ```text
-make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. go all out. use only code
+あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。
 ```
 
-<details><summary>中文译文</summary>
+<details><summary>English translation</summary>
 
 ```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。只用代码。
-```
-
-</details>
-
-[Original post ↗](https://x.com/johnsavage_ai/status/2103600308010041677)
-
----
-
-### Looping showreel of one person's life cycle
-
-<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="Looping showreel of one person&#x27;s life cycle" width="480"></a>
-
-[@loicRambo](https://x.com/loicRambo) · 2026-09-25 · 🔖 1 · ▶ 147 · `Brief`
-
-A 20-second looping motion-design showreel following one person from childhood through the 9-to-5, family and old age to death and back.
-
-```text
-make a dynamic 20-second motion graphics and animation video that shows what an incredible motion designer and animator you are, like it's your showreel for a résumé. make it about the cycle of life showing the same individual going from childhood to adolescence to the 9-5 cycle, to family life to elder life and death, then cutting ready to loop to the beginning.  go all out , use whatever you need.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段 20 秒、有活力的动态图形与动画视频，展示你是多么出色的动效设计师和动画师，就像简历里的作品集一样。主题是生命的循环：同一个人从童年到青春期，到朝九晚五的循环，到家庭生活，再到晚年和死亡，然后剪回开头，可以循环播放。拿出全部本事，需要什么就用什么。
+Create a dynamic 15-second motion graphics video that shows how incredible a motion designer you are. Make it feel like a showreel for a résumé, and go all out.
 ```
 
 </details>
 
-[Original post ↗](https://x.com/loicRambo/status/2103428454355980558)
+<sub>Also rendered from this prompt by: [@_topi_003](https://x.com/_topi_003/status/2104086342204592443)</sub>
 
----
-
-### 10-second motion designer showreel
-
-<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10-second motion designer showreel" width="480"></a>
-
-[@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · 🔖 1 · ▶ 52 · `One-shot`
-
-A 10-second take on the popular résumé-showreel prompt, which the author found on X and ran unchanged apart from the length.
-
-```text
-make a dynamic 10-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事
-```
-
-</details>
-
-[Original post ↗](https://x.com/bhanujraj/status/2103496403544928454) · Prompt posted in [this reply](https://x.com/bhanujraj/status/2103496503419613231).
-
----
-
-### Samurai routine in a fiery display
-
-<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="Samurai routine in a fiery display" width="480"></a>
-
-[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · ▶ 353 · `One-shot`
-
-An 18-second pure JavaScript animation of a samurai performing a routine on one spot, cycling through poses amid fire effects.
-
-```text
-make a samurai dude in only javascript and have him doing a routine in a single spot going through various seriously impressive poses and motions and positions in a fiery awesome display
-```
-
-<details><summary>中文译文</summary>
-
-```text
-只用 JavaScript 做一个武士小哥，让他在原地打一套动作，摆出各种非常厉害的姿势、动作和架势，呈现一场火光四射的酷炫表演
-```
-
-</details>
-
-[Original post ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
+[Original post ↗](https://x.com/uroborosu_ai/status/2103763635424407915) · Prompt posted in [this reply](https://x.com/uroborosu_ai/status/2103774050644607142).
 
 ---
 
 ### Code-driven animation render recipe
 
-<a href="https://x.com/xelandre__/status/2103473030160687413"><img src="https://pbs.twimg.com/amplify_video_thumb/2103471876106272768/img/oiQSyZ1k6Cpf6nPd.jpg" alt="Code-driven animation render recipe" width="480"></a>
-
-[@xelandre__](https://x.com/xelandre__) · 2026-09-25 · ▶ 138 · `One-shot` · Playwright · ffmpeg
+[@xelandre__](https://x.com/xelandre__) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `One-shot` · Playwright · ffmpeg
 
 A one-sentence render recipe: time-driven HTML/JS frames captured with Playwright and joined by ffmpeg into an MP4 with motion blur and synthesized sound.
 
@@ -1186,13 +1130,97 @@ Code-driven animation: an HTML/JS page where every frame is calculated from the 
 
 ---
 
+### Code-only 15-second motion showreel
+
+[@johnsavage_ai](https://x.com/johnsavage_ai) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 562 · `One-shot`
+
+The viral showreel prompt with one extra rule, "use only code", producing a 15-second motion graphics résumé piece.
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. go all out. use only code
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。只用代码。
+```
+
+</details>
+
+[Original post ↗](https://x.com/johnsavage_ai/status/2103600308010041677)
+
+---
+
+### Open-ended show-off motion graphic
+
+<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="Open-ended show-off motion graphic" width="480"></a>
+
+[@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 456 · `Brief`
+
+A 45-second motion graphic where Opus 5.5 picks the style and subject itself, told not to use memories or skills and to beat GPT 6.
+
+```text
+Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+请不要参考任何之前的记忆或技能。我在 X 上看到很多人用 opus 5.5 做出很酷的动态图形视频。所以——我希望你尽情给我炫一下技。设计风格、视觉、主题等都由你来选。我只想被你做的动态图形视频狠狠惊艳到。我希望你在动态图形视频上碾压 GPT 6——因为 astra 只会给我一个愚蠢的、美化过的 powerpoint 演示。
+```
+
+</details>
+
+<sub>Effort: high</sub>
+
+[Original post ↗](https://x.com/nolkeeg/status/2103841917603635633)
+
+---
+
+### Showreel prompt with a render recipe
+
+<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="Showreel prompt with a render recipe" width="480"></a>
+
+[@aichrislee](https://x.com/aichrislee) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 238 · `Brief` · Playwright · ffmpeg
+
+The résumé showreel prompt extended with a 1920x1080, 30 fps spec and a render recipe: one HTML file, Playwright frames, ffmpeg stitch.
+
+```text
+Make a dynamic 15-second motion graphics video that shows off everything you can do as a motion designer. Treat it like the showreel for a job you really want. Go all out: something moves every second, big type, bold color, real camera moves, no slow fades.
+
+16:9, 1920x1080, 30 fps. Build it as one HTML file where every frame is a pure function of time, then render every frame with Playwright and stitch them into an MP4 with ffmpeg.
+
+Do not ask me any questions. Just build it and give me the MP4.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你作为动效设计师能做的一切。把它当作你非常想要的一份工作的作品集。拿出全部本事：每一秒都有东西在动，大字号，大胆的颜色，真实的镜头运动，不要慢吞吞的淡入淡出。
+
+16:9，1920x1080，30 fps。做成一个 HTML 文件，每一帧都是时间的纯函数，然后用 Playwright 渲染每一帧，再用 ffmpeg 拼接成 MP4。
+
+不要问我任何问题。直接做出来，把 MP4 给我。
+```
+
+</details>
+
+<sub>Author: took 36 minutes.</sub>
+
+[Original post ↗](https://x.com/aichrislee/status/2103878567540961335)
+
+---
+
 ### Poké Ball morphing through Pokédex UI states
 
 <a href="https://x.com/TheGrootDev/status/2103516567824966114"><img src="https://pbs.twimg.com/amplify_video_thumb/2103516534241120256/img/la4WoyATEbAUArza.jpg" alt="Poké Ball morphing through Pokédex UI states" width="480"></a>
 
-[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · ▶ 131 · `Spec` · Playwright · ffmpeg
+[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `Spec` · Playwright · ffmpeg
 
 A 14-second square UI motion loop in which one Poké Ball morphs through Pokédex states on a 120 BPM beat grid, rendered with Playwright and ffmpeg motion blur.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
 
 ```text
 <inputs>
@@ -1380,327 +1408,33 @@ Ask me for the inputs, then show me the proposed Pokémon state list on the 28-b
 
 ---
 
-### 30-second Hollywood-grade showreel with sound design
+### Samurai routine in a fiery display
 
-<a href="https://x.com/kraithz/status/2103537329306546252"><img src="https://pbs.twimg.com/amplify_video_thumb/2103536987957346304/img/_VxjT1uGcLrEaheH.jpg" alt="30-second Hollywood-grade showreel with sound design" width="480"></a>
+<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="Samurai routine in a fiery display" width="480"></a>
 
-[@kraithz](https://x.com/kraithz) · 2026-09-25 · ▶ 74 · `One-shot`
+[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · **Claude Opus 5.5** · ♥ 6 · ▶ 511 · `One-shot`
 
-A 30-second motion graphics showreel with its own sound design, made entirely in code without MCP servers or extra skills.
+An 18-second pure JavaScript animation of a samurai performing a routine on one spot, cycling through poses amid fire effects.
 
 ```text
-Make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like a showreel for your resume to show dominance among top Hollywood motion designers.
-
-You also come up with your own sound design.
-
-Go all out, don't hold back, and show me how incredible you can be at the peak of your creativity and design perspective.
+make a samurai dude in only javascript and have him doing a routine in a single spot going through various seriously impressive poses and motions and positions in a fiery awesome display
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段 30 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，要在好莱坞顶级动效设计师中力压群雄。
-
-音效设计也由你自己来想。
-
-拿出全部本事，别保留，让我看看你在创意和设计眼光的巅峰状态能有多厉害。
+只用 JavaScript 做一个武士小哥，让他在原地打一套动作，摆出各种非常厉害的姿势、动作和架势，呈现一场火光四射的酷炫表演
 ```
 
 </details>
 
-[Original post ↗](https://x.com/kraithz/status/2103537329306546252) · Prompt posted in [this reply](https://x.com/kraithz/status/2103537545262850430).
-
----
-
-### 15-second motion reel from a nine-word prompt
-
-<a href="https://x.com/ghinaiya_nirmal/status/2103540656182308943"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539852624977920/img/gk61oC7kXA7am_rG.jpg" alt="15-second motion reel from a nine-word prompt" width="480"></a>
-
-[@ghinaiya_nirmal](https://x.com/ghinaiya_nirmal) · 2026-09-25 · ▶ 70 · `One-shot`
-
-A 15-second motion reel that Opus 5.5 designed, animated and scored from a nine-word prompt, with no After Effects involved.
-
-```text
-make your own 15-second motion reel. go all out
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段属于你自己的 15 秒动效短片。拿出全部本事
-```
-
-</details>
-
-[Original post ↗](https://x.com/ghinaiya_nirmal/status/2103540656182308943)
-
----
-
-### 10-second motion designer showreel
-
-<a href="https://x.com/VanshWTFFF/status/2103644352794992798"><img src="https://pbs.twimg.com/amplify_video_thumb/2103644169562710016/img/iNpSJDw0xBCmXHYm.jpg" alt="10-second motion designer showreel" width="480"></a>
-
-[@VanshWTFFF](https://x.com/VanshWTFFF) · 2026-09-26 · ▶ 22 · `One-shot`
-
-A 10-second take on the viral showreel prompt without "go all out", run on max effort.
-
-```text
-make a dynamic 10 second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。
-```
-
-</details>
-
-<sub>Author: 1 h 12 min.</sub>
-
-[Original post ↗](https://x.com/VanshWTFFF/status/2103644352794992798)
-
----
-
-### Showreel prompt with a render recipe
-
-<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="Showreel prompt with a render recipe" width="480"></a>
-
-[@aichrislee](https://x.com/aichrislee) · 2026-09-26 · ▶ 115 · `Brief` · Playwright · ffmpeg
-
-The résumé showreel prompt extended with a 1920x1080, 30 fps spec and a render recipe: one HTML file, Playwright frames, ffmpeg stitch.
-
-```text
-Make a dynamic 15-second motion graphics video that shows off everything you can do as a motion designer. Treat it like the showreel for a job you really want. Go all out: something moves every second, big type, bold color, real camera moves, no slow fades.
-
-16:9, 1920x1080, 30 fps. Build it as one HTML file where every frame is a pure function of time, then render every frame with Playwright and stitch them into an MP4 with ffmpeg.
-
-Do not ask me any questions. Just build it and give me the MP4.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你作为动效设计师能做的一切。把它当作你非常想要的一份工作的作品集。拿出全部本事：每一秒都有东西在动，大字号，大胆的颜色，真实的镜头运动，不要慢吞吞的淡入淡出。
-
-16:9，1920x1080，30 fps。做成一个 HTML 文件，每一帧都是时间的纯函数，然后用 Playwright 渲染每一帧，再用 ffmpeg 拼接成 MP4。
-
-不要问我任何问题。直接做出来，把 MP4 给我。
-```
-
-</details>
-
-<sub>Author: took 36 minutes.</sub>
-
-[Original post ↗](https://x.com/aichrislee/status/2103878567540961335)
-
----
-
-### India and cricket themed motion showreel
-
-<a href="https://x.com/mango0_s/status/2103612491922293019"><img src="https://pbs.twimg.com/amplify_video_thumb/2103612228834324480/img/UfvMlHB7mHfkhjqB.jpg" alt="India and cricket themed motion showreel" width="480"></a>
-
-[@mango0_s](https://x.com/mango0_s) · 2026-09-25 · ▶ 111 · `One-shot`
-
-A 20-second showreel variant themed on India and cricket, made by adding three words to the viral motion designer prompt.
-
-```text
-make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, indian and cricket . make it feel like a showreel piece. go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 20 秒的动态图形视频，展示你是多么出色的动效设计师，主题是印度和板球。让它像一件作品集作品。拿出全部本事。
-```
-
-</details>
-
-[Original post ↗](https://x.com/mango0_s/status/2103612491922293019)
-
----
-
-### Open-ended show-off motion graphic
-
-<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="Open-ended show-off motion graphic" width="480"></a>
-
-[@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · ▶ 96 · `Brief`
-
-A 45-second motion graphic where Opus 5.5 picks the style and subject itself, told not to use memories or skills and to beat GPT 6.
-
-```text
-Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-请不要参考任何之前的记忆或技能。我在 X 上看到很多人用 opus 5.5 做出很酷的动态图形视频。所以——我希望你尽情给我炫一下技。设计风格、视觉、主题等都由你来选。我只想被你做的动态图形视频狠狠惊艳到。我希望你在动态图形视频上碾压 GPT 6——因为 astra 只会给我一个愚蠢的、美化过的 powerpoint 演示。
-```
-
-</details>
-
-<sub>Effort: high</sub>
-
-[Original post ↗](https://x.com/nolkeeg/status/2103841917603635633)
-
----
-
-### Software engineer showreel from a portfolio
-
-<a href="https://x.com/TomWebwalker/status/2103875264815964468"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103875243869659136/pu/img/wRcOl6VKOy8hmTWh.jpg" alt="Software engineer showreel from a portfolio" width="480"></a>
-
-[@TomWebwalker](https://x.com/TomWebwalker) · 2026-09-26 · ▶ 55 · `One-shot` · Canvas · ffmpeg · Python
-
-A 15-second showreel of the author's career drawn from their portfolio site: canvas frames rendered at 1080p60 with headless Chromium and ffmpeg, cut to 128 BPM.
-
-```text
-make a dynamic 15-second motion graphics video that shows what an incredible software engineer you are, like it's your showreel for a résumé. go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的软件工程师，就像简历里的作品集一样。拿出全部本事。
-```
-
-</details>
-
-<sub>Inputs: Brand kit</sub>
-
-[Original post ↗](https://x.com/TomWebwalker/status/2103875264815964468) · Prompt posted in [this reply](https://x.com/TomWebwalker/status/2103875265898184709).
-
----
-
-### 15-second self-intro for a recruiter
-
-<a href="https://x.com/blushpetal795/status/2103744870041170220"><img src="https://pbs.twimg.com/amplify_video_thumb/2103744827301220352/img/_M_R6GNGd-5fbI1o.jpg" alt="15-second self-intro for a recruiter" width="480"></a>
-
-[@blushpetal795](https://x.com/blushpetal795) · 2026-09-26 · ▶ 53 · `One-shot`
-
-A 15-second motion graphics self-introduction pitched at a recruiter, a variation on the popular résumé showreel prompt.
-
-```text
-Make a dynamic 15-second motion graphics video of me introducing myself to a recruiter. Use all the motion design skills you have, like it's your showreel for a resume. Go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，内容是我向招聘官介绍自己。用上你所有的动效设计本事，就像简历里的作品集一样。拿出全部本事。
-```
-
-</details>
-
-[Original post ↗](https://x.com/blushpetal795/status/2103744870041170220)
-
----
-
-### Emmy-style title sequence for a fictional thriller
-
-<a href="https://x.com/abhinayguptha/status/2103565090721259981"><img src="https://pbs.twimg.com/amplify_video_thumb/2103564849188069376/img/w4D7_UKSw3SlXVJB.jpg" alt="Emmy-style title sequence for a fictional thriller" width="480"></a>
-
-[@abhinayguptha](https://x.com/abhinayguptha) · 2026-09-25 · ▶ 46 · `One-shot`
-
-A 20-second main title sequence for an invented Netflix thriller; Opus came up with the concept, credits, animation, music and sound effects in code.
-
-```text
-Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. Make it feel like it won an Emmy for main title design.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-为一部还不存在的 Netflix 惊悚剧做一段 20 秒的片头。要让它看起来像拿过艾美奖最佳片头设计。
-```
-
-</details>
-
-[Original post ↗](https://x.com/abhinayguptha/status/2103565090721259981) · Prompt posted in [this reply](https://x.com/abhinayguptha/status/2103565092940108214).
-
----
-
-### 15-second motion designer showreel
-
-<a href="https://x.com/Shinskinakamoto/status/2103580532852589043"><img src="https://pbs.twimg.com/amplify_video_thumb/2103580286726656000/img/i47FU523zhRtWrEB.jpg" alt="15-second motion designer showreel" width="480"></a>
-
-[@Shinskinakamoto](https://x.com/Shinskinakamoto) · 2026-09-25 · ▶ 37 · `One-shot`
-
-A community run of the viral showreel prompt, retyped with small wording changes, producing a 15-second motion graphics reel.
-
-```text
-Make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume, go all out!
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，拿出全部本事！
-```
-
-</details>
-
-<sub>Also rendered from this prompt by: [@codeSTACKr](https://x.com/codeSTACKr/status/2103656229717328129), [@motiondsgnr](https://x.com/motiondsgnr/status/2103692944771313960)</sub>
-
-[Original post ↗](https://x.com/Shinskinakamoto/status/2103580532852589043)
-
----
-
-### Motion showreel branded for Based Agency
-
-<a href="https://x.com/dansushik/status/2103547478482289121"><img src="https://pbs.twimg.com/amplify_video_thumb/2103547336722989056/img/weExtcRRny0a6U-P.jpg" alt="Motion showreel branded for Based Agency" width="480"></a>
-
-[@dansushik](https://x.com/dansushik) · 2026-09-25 · ▶ 31 · `One-shot`
-
-The viral 15-second showreel prompt with one added clause that brands the whole reel for Based Agency.
-
-```text
-make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume. go all out, and brand it for Based Agency.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事，并把它做成 Based Agency 的品牌风格。
-```
-
-</details>
-
-<sub>Inputs: Brand kit</sub>
-
-[Original post ↗](https://x.com/dansushik/status/2103547478482289121) · Prompt posted in [this reply](https://x.com/dansushik/status/2103547616055492702).
-
----
-
-### UI motion designer 15-second showreel
-
-<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI motion designer 15-second showreel" width="480"></a>
-
-[@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · ▶ 26 · `Brief`
-
-A 15-second UI motion showreel cut like a music edit: instant hook, typography, shapes, camera and color changes, then a clean finale.
-
-```text
-You're a world-class UI motion designer, and this is your 15-second showreel. Go wild with a confident, music-driven edit: open with an instant hook, cycle through diverse techniques (typography, shapes, camera, colors), and land on a clean, memorable finale.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你是世界级的 UI 动效设计师，这是你的 15 秒作品集。放开手脚，用自信、跟着音乐走的剪辑：开场立刻抓人，轮番使用多种技法（字体排版、图形、镜头、色彩），最后落在一个干净、令人难忘的结尾。
-```
-
-</details>
-
-[Original post ↗](https://x.com/michael_uxe/status/2103577403138429016) · Prompt posted in [this reply](https://x.com/michael_uxe/status/2103580274911236119).
+[Original post ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
 
 ---
 
 ### 30-second showreel built from a résumé
 
-<a href="https://x.com/soroucsh/status/2103986528527765885"><img src="https://pbs.twimg.com/amplify_video_thumb/2103986329868550144/img/d2UTgencL-Sfv5uX.jpg" alt="30-second showreel built from a résumé" width="480"></a>
-
-[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · ▶ 26 · `One-shot`
+[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · **Claude Opus 5.5** · ♥ 2 · ▶ 66 · `One-shot`
 
 A 30-second personal showreel of the author's skills, generated from their résumé with an adapted version of the showreel prompt.
 
@@ -1722,11 +1456,103 @@ make a dynamic 30-second motion graphics video that shows what an incredible mot
 
 ---
 
+### 15-second motion reel from a nine-word prompt
+
+[@ghinaiya_nirmal](https://x.com/ghinaiya_nirmal) · 2026-09-25 · **Claude Opus 5.5** · ♥ 1 · ▶ 195 · `One-shot`
+
+A 15-second motion reel that Opus 5.5 designed, animated and scored from a nine-word prompt, with no After Effects involved.
+
+```text
+make your own 15-second motion reel. go all out
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段属于你自己的 15 秒动效短片。拿出全部本事
+```
+
+</details>
+
+[Original post ↗](https://x.com/ghinaiya_nirmal/status/2103540656182308943)
+
+---
+
+### Software engineer showreel from a portfolio
+
+[@TomWebwalker](https://x.com/TomWebwalker) · 2026-09-26 · **Claude Opus 5.5** · ♥ 1 · ▶ 110 · `One-shot` · Canvas · ffmpeg · Python
+
+A 15-second showreel of the author's career drawn from their portfolio site: canvas frames rendered at 1080p60 with headless Chromium and ffmpeg, cut to 128 BPM.
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible software engineer you are, like it's your showreel for a résumé. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的软件工程师，就像简历里的作品集一样。拿出全部本事。
+```
+
+</details>
+
+<sub>Inputs: Brand kit</sub>
+
+[Original post ↗](https://x.com/TomWebwalker/status/2103875264815964468) · Prompt posted in [this reply](https://x.com/TomWebwalker/status/2103875265898184709).
+
+---
+
+### India and cricket themed motion showreel
+
+[@mango0_s](https://x.com/mango0_s) · 2026-09-25 · **Claude Opus 5.5** · ▶ 128 · `One-shot`
+
+A 20-second showreel variant themed on India and cricket, made by adding three words to the viral motion designer prompt.
+
+```text
+make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, indian and cricket . make it feel like a showreel piece. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 20 秒的动态图形视频，展示你是多么出色的动效设计师，主题是印度和板球。让它像一件作品集作品。拿出全部本事。
+```
+
+</details>
+
+[Original post ↗](https://x.com/mango0_s/status/2103612491922293019)
+
+---
+
+### Motion showreel branded for Based Agency
+
+[@dansushik](https://x.com/dansushik) · 2026-09-25 · **Claude Opus 5.5** · ▶ 126 · `One-shot`
+
+The viral 15-second showreel prompt with one added clause that brands the whole reel for Based Agency.
+
+```text
+make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume. go all out, and brand it for Based Agency.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事，并把它做成 Based Agency 的品牌风格。
+```
+
+</details>
+
+<sub>Inputs: Brand kit</sub>
+
+[Original post ↗](https://x.com/dansushik/status/2103547478482289121) · Prompt posted in [this reply](https://x.com/dansushik/status/2103547616055492702).
+
+---
+
 ### Portfolio video from the portfolio's own assets
 
 <a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX.jpg" alt="Portfolio video from the portfolio&#x27;s own assets" width="480"></a>
 
-[@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · ▶ 20 · `One-shot`
+[@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · **Claude Opus 5.5** · ▶ 106 · `One-shot`
 
 A 20-second video about a designer's personal portfolio, made from scratch with nothing but the portfolio's own assets.
 
@@ -1748,11 +1574,57 @@ Make a 20 second video about my portfolio from scratch, using only the portfolio
 
 ---
 
+### 15-second motion designer showreel
+
+[@Shinskinakamoto](https://x.com/Shinskinakamoto) · 2026-09-25 · **Claude Opus 5.5** · ▶ 104 · `One-shot`
+
+A community run of the viral showreel prompt, retyped with small wording changes, producing a 15-second motion graphics reel.
+
+```text
+Make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume, go all out!
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，拿出全部本事！
+```
+
+</details>
+
+<sub>Also rendered from this prompt by: [@codeSTACKr](https://x.com/codeSTACKr/status/2103656229717328129), [@motiondsgnr](https://x.com/motiondsgnr/status/2103692944771313960)</sub>
+
+[Original post ↗](https://x.com/Shinskinakamoto/status/2103580532852589043)
+
+---
+
+### Emmy-style title sequence for a fictional thriller
+
+[@abhinayguptha](https://x.com/abhinayguptha) · 2026-09-25 · **Claude Opus 5.5** · ▶ 96 · `One-shot`
+
+A 20-second main title sequence for an invented Netflix thriller; Opus came up with the concept, credits, animation, music and sound effects in code.
+
+```text
+Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. Make it feel like it won an Emmy for main title design.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+为一部还不存在的 Netflix 惊悚剧做一段 20 秒的片头。要让它看起来像拿过艾美奖最佳片头设计。
+```
+
+</details>
+
+[Original post ↗](https://x.com/abhinayguptha/status/2103565090721259981) · Prompt posted in [this reply](https://x.com/abhinayguptha/status/2103565092940108214).
+
+---
+
 ### Showreel ad for a demanding jury
 
 <a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL.jpg" alt="Showreel ad for a demanding jury" width="480"></a>
 
-[@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · ▶ 6 · `One-shot`
+[@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · **Claude Opus 5.5** · ▶ 76 · `One-shot`
 
 A 15-second motion graphics ad framed as a submission to a very demanding jury, a variation on the résumé showreel prompt.
 
@@ -1772,4 +1644,52 @@ Create a dynamic 15-second motion graphics ad that showcases the full extent of 
 
 ---
 
-<sub>Last updated 2026-09-27.</sub>
+### 10-second motion designer showreel
+
+<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10-second motion designer showreel" width="480"></a>
+
+[@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · **Claude Opus 5.5** · ▶ 70 · `One-shot`
+
+A 10-second take on the popular résumé-showreel prompt, which the author found on X and ran unchanged apart from the length.
+
+```text
+make a dynamic 10-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事
+```
+
+</details>
+
+[Original post ↗](https://x.com/bhanujraj/status/2103496403544928454) · Prompt posted in [this reply](https://x.com/bhanujraj/status/2103496503419613231).
+
+---
+
+### UI motion designer 15-second showreel
+
+<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI motion designer 15-second showreel" width="480"></a>
+
+[@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · **Claude Opus 5.5** · ▶ 45 · `Brief`
+
+A 15-second UI motion showreel cut like a music edit: instant hook, typography, shapes, camera and color changes, then a clean finale.
+
+```text
+You're a world-class UI motion designer, and this is your 15-second showreel. Go wild with a confident, music-driven edit: open with an instant hook, cycle through diverse techniques (typography, shapes, camera, colors), and land on a clean, memorable finale.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+你是世界级的 UI 动效设计师，这是你的 15 秒作品集。放开手脚，用自信、跟着音乐走的剪辑：开场立刻抓人，轮番使用多种技法（字体排版、图形、镜头、色彩），最后落在一个干净、令人难忘的结尾。
+```
+
+</details>
+
+[Original post ↗](https://x.com/michael_uxe/status/2103577403138429016) · Prompt posted in [this reply](https://x.com/michael_uxe/status/2103580274911236119).
+
+---
+
+<sub>Last updated 2026-12-22.</sub>

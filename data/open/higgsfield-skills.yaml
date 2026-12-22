@@ -1,0 +1,141 @@
+model: higgsfield
+source_name: "Higgsfield skills"
+source_url: https://github.com/higgsfield-ai/skills/tree/27000402070db19d958789d05b3b52b6f4718d7c
+license: MIT
+license_url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE
+change_note: "© 2026 Higgsfield AI (MIT). Prompts copied unchanged (blockquote markers removed); some are requests to the Higgsfield agent. Chinese translations added."
+change_note_zh: "版权归 Higgsfield AI（MIT）；提示词原样摘录（仅去掉引用符号），部分是发给 Higgsfield 代理的需求。另附中文翻译。"
+prompts:
+  - id: higgsfield-skills-001
+    title: "Five-second motion cover reveal (template)"
+    title_zh: "5 秒动态封面揭幕（模板）"
+    category: showreel
+    styles: [motion]
+    techniques: [keyframes, camera, reference]
+    note: "Starts without text, animates title, tagline and button in, and ends exactly on the supplied end frame."
+    note_zh: "开场无文字，标题、副标语、按钮依次入场，最后精确停在给定尾帧上。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-websites/references/cover-animator.md
+    prompt: |-
+      Premium 5-second motion cover reveal, smooth cinematic easing. The scene
+      starts WITHOUT any text or plates: [SCENE AT START + CONTEXT MOTION — e.g.
+      "the fluffy lime creature slowly rotates, its fur rippling in the light,
+      stars drifting"]. Then the title "[TITLE TEXT]" [ENTRANCE MOTION matched to
+      its typography], the tagline fades up beneath it, and the small rounded pill
+      button slides in with a soft bounce. All elements ease precisely into their
+      final positions and the video ends exactly on the provided end frame, holding
+      still for the last moments. Subtle camera push-in, no flicker, no extra text,
+      no new objects.
+    prompt_zh: |-
+      高级感 5 秒动态封面揭幕，顺滑的电影级缓动。开场画面里
+      没有任何文字或色块：[开场画面 + 环境运动——例如
+      “毛茸茸的青柠色小生物缓缓旋转，绒毛在光里起伏，
+      星星飘移”]。接着标题“[标题文字]”[与字体气质匹配的
+      入场动效]，副标语在其下方淡入上浮，小圆角胶囊按钮
+      带轻柔回弹滑入。所有元素精准缓动到最终位置，视频
+      严格结束在给定的尾帧上，最后片刻静止不动。轻微的
+      摄影机推近，无闪烁、无多余文字、无新物体。
+  - id: higgsfield-skills-002
+    title: "Locked-camera sprite action loop (template)"
+    title_zh: "锁定机位的精灵动作循环（模板）"
+    category: game
+    styles: [illustration]
+    techniques: [loop, keyframes]
+    note: "Same start and end frame plus strict locks on camera, framing and facing make a loopable game sprite."
+    note_zh: "首尾用同一帧，再锁死机位、构图和朝向，得到可循环的游戏动作。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-websites/references/game-2d-animation.md
+    prompt: |-
+      <one action>. Camera locked, no camera movement, no zoom, subject stays fully in frame, plain static background. The character performs ONLY this action; nothing else happens. The subject keeps facing the same direction for the entire video.
+    prompt_zh: |-
+      <一个动作>。镜头锁定，不运镜、不变焦，主体始终完整在画面内，纯色静止背景。角色只做这一个动作，别的什么都不发生。整段视频中主体保持面朝同一方向。
+  - id: higgsfield-skills-003
+    title: "Subtle product reveal from a still photo"
+    title_zh: "静态产品图的克制亮相"
+    category: launch
+    styles: [photoreal]
+    techniques: [camera, reference]
+    note: "Image-to-video for ads: one restrained camera move plus 'ambient motion' keeps the product intact."
+    note_zh: "广告图生视频：一个克制的运镜加“环境动态”，产品不容易变形。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md
+    prompt: |-
+      subtle product reveal, camera slowly pulls back, ambient motion
+    prompt_zh: |-
+      低调的产品亮相，摄影机缓缓拉远，带环境动态
+  - id: higgsfield-skills-004
+    title: "Handheld neon rainy street from a start image"
+    title_zh: "手持霓虹雨街（首帧生成）"
+    category: story
+    styles: [cyber, photoreal]
+    techniques: [camera, reference]
+    note: "With a start image, the prompt adds only camera feel and atmosphere."
+    note_zh: "有首帧时，提示词只补镜头手感和氛围。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-generate/SKILL.md
+    prompt: |-
+      cinematic handheld shot, neon rainy street
+    prompt_zh: |-
+      电影感手持镜头，霓虹雨夜街道
+  - id: higgsfield-skills-005
+    title: "Sketch-guided edit: make the jacket red"
+    title_zh: "草图定位编辑：把外套改红"
+    category: remix
+    styles: []
+    techniques: [reference]
+    note: "Draw-to-video: a marked-up frame and timestamp show where to edit; the words only say what."
+    note_zh: "画图改视频：标注帧和时间点指明位置，文字只说改什么。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/higgsfield-generate/references/workflows.md
+    prompt: |-
+      make the jacket red
+    prompt_zh: |-
+      把外套改成红色
+  - id: higgsfield-skills-006
+    title: "Four UGC ad angles from one product link"
+    title_zh: "一个商品链接出四种 UGC 广告"
+    category: ugc
+    styles: [photoreal]
+    techniques: [vertical]
+    note: "A one-message brief to a video agent: product URL, four ad angles, aspect ratio and length."
+    note_zh: "一句话交代给视频代理：商品链接、四个广告角度、画幅和时长。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md
+    prompt: |-
+      Make UGC ads for my product https://shop.example.com/sneakers — try 4 different
+      angles: organic UGC, unboxing reveal, presenter review, and a TV-spot version.
+      9:16 for TikTok and Reels. 15 seconds each.
+    prompt_zh: |-
+      给我的产品做 UGC 广告 https://shop.example.com/sneakers ——试 4 个不同
+      角度：原生 UGC、开箱揭晓、主播测评和电视广告版。
+      9:16，用于 TikTok 和 Reels。每条 15 秒。
+  - id: higgsfield-skills-007
+    title: "Turn a PDF into a vertical Spanish explainer"
+    title_zh: "把 PDF 做成西语竖屏讲解"
+    category: explainer
+    styles: []
+    techniques: [vertical]
+    note: "Give the source file, length, format and language, and ask to preview styles first."
+    note_zh: "说明源文件、时长、画幅和语言，并要求先看风格再生成。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md
+    prompt: |-
+      Turn report.pdf into a one-minute vertical explainer in Spanish. Show me the available styles first.
+    prompt_zh: |-
+      把 report.pdf 做成一分钟的西班牙语竖屏讲解视频。先给我看看有哪些风格可选。
+  - id: higgsfield-skills-008
+    title: "Weekly founder update from a pasted script"
+    title_zh: "创始人周报口播视频"
+    category: ugc
+    styles: [photoreal]
+    techniques: [dialogue]
+    note: "Paste the exact script and set framing, background and tone; placeholders mark what to fill in."
+    note_zh: "贴出逐字脚本，设定画幅、背景和语气；占位符处自行填写。"
+    url: https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md
+    prompt: |-
+      Make a 60-second video of me with this script:
+
+        Hey team — this week we shipped X and started Y. Three things to know:
+        one, [...]. Two, [...]. Three, [...]. See you Friday.
+
+      Landscape, neutral background, conversational tone.
+    prompt_zh: |-
+      用这段脚本给我做一条 60 秒的视频：
+
+        大家好——这周我们上线了 X，开始做 Y。有三件事要知道：
+        第一，[...]。第二，[...]。第三，[...]。周五见。
+
+      横屏、中性背景、聊天式语气。

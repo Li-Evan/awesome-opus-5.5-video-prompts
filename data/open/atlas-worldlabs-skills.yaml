@@ -1,0 +1,60 @@
+model: atlas
+source_name: "World Labs Atlas skills"
+source_url: https://github.com/worldlabsai/skills/tree/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough
+license: Apache-2.0
+license_url: https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE
+change_note: "© 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added."
+change_note_zh: "版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。"
+prompts:
+  - id: atlas-worldlabs-skills-001
+    title: "Move into a photographed room and circle the table"
+    title_zh: "走进照片里的房间并绕桌一圈"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, onetake, reference]
+    note: "A flythrough request from one photo: name the entry move and what to circle."
+    note_zh: "一张照片做穿越镜头：说清怎么进场、绕什么转。"
+    url: https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/README.md
+    prompt: |-
+      Make a video that moves into the room in this photo and circles the table.
+    prompt_zh: |-
+      做一段视频：镜头走进这张照片里的房间，并绕桌子环绕。
+  - id: atlas-worldlabs-skills-002
+    title: "Eight-second orbit inside a bookshop"
+    title_zh: "书店里的 8 秒环绕"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, onetake, reference]
+    note: "Adding a duration and 'once' pins down how far the orbit travels."
+    note_zh: "写明时长和“一圈”，环绕的幅度就定下来了。"
+    url: https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json
+    prompt: |-
+      Make an 8-second video that goes into the room in evals/files/bookshop.jpg and circles the display table once.
+    prompt_zh: |-
+      做一段 8 秒视频：走进 evals/files/bookshop.jpg 里的房间，绕陈列桌转一圈。
+  - id: atlas-worldlabs-skills-003
+    title: "Open-ended flythrough of a bookshop"
+    title_zh: "书店自由穿越飞行"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, reference]
+    note: "An open request: the skill builds the room out first, then picks a path that ends on a new view."
+    note_zh: "开放式需求：技能先把房间补全，再挑一条结束在新视角的路线。"
+    url: https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json
+    prompt: |-
+      Make a flythrough video of the room in evals/files/bookshop.jpg.
+    prompt_zh: |-
+      给 evals/files/bookshop.jpg 里的房间做一段穿越飞行视频。
+  - id: atlas-worldlabs-skills-004
+    title: "Four-second push-in with a slight right turn"
+    title_zh: "4 秒推近并略微右转"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, onetake, reference]
+    note: "Direction, length and 'don't check in' get a short push-in with no back-and-forth."
+    note_zh: "说清方向、时长和“不用确认”，一次拿到短推镜。"
+    url: https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json
+    prompt: |-
+      From evals/files/bookshop.jpg, make a 4-second push toward the display table with a slight turn to the right. Don't check in with me, just deliver the video.
+    prompt_zh: |-
+      以 evals/files/bookshop.jpg 为起点，做一段 4 秒的推镜，朝陈列桌推近并略微右转。不用跟我确认，直接把视频交给我。

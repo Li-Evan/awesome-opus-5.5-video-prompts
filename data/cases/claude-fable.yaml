@@ -1,0 +1,282 @@
+entries:
+- id: imjustnewatai-168580
+  model: claude-fable
+  version: '5.5'
+  category: history
+  mode: code
+  access: partial
+  title: Human invention as one day, then the future
+  title_zh: 把人类发明史压成一天，再推想未来
+  url: https://x.com/imjustnewatai/status/2106081142143168580
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-10-02'
+  description: A starlit timeline treats human invention as a single day with a running clock, then continues into a future clearly labelled as imagined. The poster says Claude Fable 5.5 made the three-minute animation and its original score from one short request, without any footage.
+  description_zh: 星空时间轴把人类发明史当作一天来走，时钟一路跳动，之后进入注明“只是设想”的未来。作者说 Claude Fable 5.5 只凭一句话就做出了这部三分钟动画和原创配乐，没用任何实拍素材。
+  craft: Mapping hundreds of millennia onto a 24-hour clock gives a vast timeline one intuitive scale.
+  craft_zh: 把几十万年映射到 24 小时时钟上，超长时间线立刻有了直观尺度。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106080680471834624/img/XbejF3z_IpBdCzsz.jpg
+    video: https://video.twimg.com/amplify_video/2106080680471834624/vid/avc1/480x270/gygxjhjN7weRGjYu.mp4?tag=29
+    duration: 189
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106080680471834624/vid/avc1/1280x720/0NtOwm8I5CqQO3AH.mp4?tag=29
+  metrics:
+    bookmarks: 5094
+    likes: 8109
+    views: 439779
+- id: xikhar-609325
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: partial
+  title: Breaking down an AI-built pixel Metroidvania
+  title_zh: 像素银河城游戏的 AI 制作拆解
+  url: https://x.com/xikhar/status/2127886539103609325
+  author: xikhar
+  author_name: Shikhar
+  platform: x
+  date: '2026-12-01'
+  description: An AI-made explainer walks through the highlighted master prompt, locked reference sheets for characters and rooms, and rounds where builder agents work while critic agents check the result. The game was built with Fable 5.2 and the fal MCP, and the linked full prompt is the one that built the game.
+  description_zh: 这条 AI 做的讲解视频依次展示划了重点的总提示词、锁定的角色和场景参考图，以及几个 Agent 分头搭建、另几个 Agent 专门把关的流程。游戏用 Fable 5.2 加 fal MCP 做成，帖里链接的完整提示词是做游戏用的那一份。
+  craft: Lock approved reference images before building, then let separate critic agents judge style, motion, performance and playability each round.
+  craft_zh: 动手搭建前先把参考图定下来，每一轮再让专门评审的 Agent 分别检查画风、动作、性能和可玩性。
+  styles:
+  - motion
+  - pixel
+  techniques:
+  - reference
+  tools:
+  - fal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127885329940283392/img/BHKj2pdn3uuNLjjv.jpg
+    video: https://video.twimg.com/amplify_video/2127885329940283392/vid/avc1/480x270/sQ60HCIjcyC4JtmK.mp4?tag=29
+    duration: 220
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127885329940283392/vid/avc1/1280x720/ylgTs5raUfSW6vSf.mp4?tag=29
+  metrics:
+    bookmarks: 3874
+    likes: 2198
+    views: 170762
+- id: chetaslua-543398
+  model: claude-fable
+  version: ''
+  category: game
+  mode: code
+  access: none
+  title: Four models animate a pelican on a bicycle
+  title_zh: 四款模型同题画鹈鹕骑自行车
+  url: https://x.com/chetaslua/status/2116795545205543398
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-11-01'
+  description: A 2x2 grid shows Opus 5.5 High, Astra Max, Gemini 4 Carbon Max and a new Fable checkpoint handling one pelican-on-a-bicycle brief, with close-ups of beak and pedals. The poster argues that Fable leads on detail and physics.
+  description_zh: 2×2 分屏对比 Opus 5.5 High、Astra Max、Gemini 4 Carbon Max 和一个新的 Fable 版本做同一道“鹈鹕骑车”题，还放大了鸟喙和脚踏。作者认为 Fable 的细节和物理感最强。
+  craft: Running one prompt across models and cutting to matched close-ups makes differences in mechanical detail easy to spot.
+  craft_zh: 同一提示词跑多个模型，再切到相同部位的特写，机械细节的差距一眼就能看出来。
+  styles:
+  - illustration
+  techniques:
+  - camera
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116795195316719617/img/TNJfBKoY6zKWTR6i.jpg
+    video: https://video.twimg.com/amplify_video/2116795195316719617/vid/avc1/480x270/9tTNn_hbbC5avIfY.mp4?tag=29
+    duration: 34
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2116795195316719617/vid/avc1/1280x720/39p3C6-gIR2CfU-O.mp4?tag=29
+  metrics:
+    bookmarks: 238
+    likes: 1250
+    views: 263826
+- id: imjustnewatai-109991
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: post
+  title: Neon Rube Goldberg machine with numbered stages
+  title_zh: 带编号机关的霓虹连锁反应装置
+  url: https://x.com/imjustnewatai/status/2105889407056109991
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-10-02'
+  description: Domino slabs, a catapult and a gong fire in turn across a glowing 3D contraption, each station numbered on screen out of 13. The poster gave Claude Fable 5.5 a one-line brief for complex physics and lavish effects, then had it cut a minute-long video.
+  description_zh: 彩色多米诺、投石机、铜锣依次触发，发光的 3D 装置上每一站都标着第几关、共 13 关。作者只用一句话让 Claude Fable 5.5 做出复杂物理和华丽特效，再让它剪成一分钟视频。
+  craft: On-screen station counters help viewers follow cause and effect through a long chain reaction.
+  craft_zh: 给每个机关打上序号，长长的连锁反应看着也不会乱。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105889292841029633/img/iz68iBAHIRdyp316.jpg
+    video: https://video.twimg.com/amplify_video/2105889292841029633/vid/avc1/480x270/Vt2GL7JUzIQEzFOG.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105889292841029633/vid/avc1/1280x720/j9OyM1SXZ0Qv8-Vm.mp4?tag=29
+  metrics:
+    bookmarks: 215
+    likes: 724
+    views: 44604
+- id: rayjbjang-641380
+  model: claude-fable
+  version: '5'
+  category: launch
+  mode: code
+  access: none
+  title: Brand World launch film in clean kinetic type
+  title_zh: 简洁文字动效的产品发布短片
+  url: https://x.com/rayjbjang/status/2065044487655641380
+  author: rayjbjang
+  author_name: Ray Jang
+  platform: x
+  date: '2026-06-11'
+  description: A cream-background promo names the product Brand World, edits a poster headline with a cursor and ends on a wall of ad creatives. The poster credits Claude Fable 5 with the entire video in one shot.
+  description_zh: 米白底的短片先亮出产品名 Brand World，再用光标改海报标题，最后铺开一整墙广告素材。作者称全片由 Claude Fable 5 一次做成。
+  craft: Open on a bare name card, show one edit close up, then pull out to a full grid so the scale lands.
+  craft_zh: 先用极简名称卡开场，特写一次改稿，再拉到满屏素材墙，规模感自然就出来了。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2065043957646508032/img/CbIyll6KBeoa6nFf.jpg
+    video: https://video.twimg.com/amplify_video/2065043957646508032/vid/avc1/480x270/F7c3yibBEKoLM4w3.mp4?tag=27
+    duration: 48
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2065043957646508032/vid/avc1/1280x720/WGa5dfzFKOe12nky.mp4?tag=27
+  metrics:
+    bookmarks: 581
+    likes: 421
+    views: 95747
+- id: nickfloats-948231
+  model: claude-fable
+  version: ''
+  category: explainer
+  mode: code
+  access: post
+  title: Claude reverse-engineers a Midjourney look into code
+  title_zh: Claude 把一套画风拆成数学规律
+  url: https://x.com/nickfloats/status/2127906640082948231
+  author: nickfloats
+  author_name: Nick St. Pierre
+  platform: x
+  date: '2026-12-01'
+  description: Given a folder of Midjourney images, Claude Fable hunted for the rules behind their style and filmed the process, from colour analysis through reaction-diffusion rings to a patterned 3D world. The full brief is in the post.
+  description_zh: 作者丢给 Claude Fable 一文件夹 Midjourney 图，让它找出画风背后的规律并拍成片：从色彩明度分析，到反应扩散的光环，再到布满纹路的 3D 世界。帖子里有完整提示词。
+  craft: Have the model distil a reference set into testable rules, prove them by building a new scene and make the investigation itself the video.
+  craft_zh: 让模型先把参考图总结成可验证的规则，再造新场景检验，探索过程本身就是成片。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127904412240576512/img/P8f9Hh-ZZbcBrqaT.jpg
+    video: https://video.twimg.com/amplify_video/2127904412240576512/vid/avc1/480x270/YAakierxQLpflgN7.mp4?tag=29
+    duration: 198
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127904412240576512/vid/avc1/1280x720/QHud45FwaaWPSP_a.mp4?tag=29
+  metrics:
+    bookmarks: 1512
+    likes: 1378
+    views: 75695
+- id: anyreputation8118-1xw376f
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: partial
+  title: Swimmable underwater world from one 97 KB file
+  title_zh: 97KB网页里可以畅游的海底世界
+  url: https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/
+  author: Any-Reputation8118
+  author_name: Any-Reputation8118
+  platform: reddit
+  date: '2026-11-14'
+  description: Towering kelp, a shipwreck, a stone whale tail, rays and fish schools glow under light shafts, all built by code at load time with no art files or libraries. Fable 5.2 made it in Claude Code from one prompt, with menus, collisions and detail levels added later.
+  description_zh: 海带森林、沉船、石雕鲸尾、蝠鲼和鱼群在水面透下的光里浮现，全部在加载时用代码生成，没用任何素材文件和第三方库。Fable 5.2 在 Claude Code 里按一条提示词做出初版，之后又加了菜单、碰撞和画质档位。
+  craft: Let a subagent that only sees the renders flag visual defects, and give the build a frame-time budget checked on a scripted fly-through.
+  craft_zh: 让一个只看渲染画面的子代理专门挑毛病，同时定好帧时间预算，沿固定路线飞一遍来测。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  - soundtrack
+  tools:
+  - claude-code
+  - webaudio
+  quality: 5
+  pick: true
+  watch_url: https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/
+  media:
+    thumb: https://external-preview.redd.it/Nm81Z3FxZTc0bDFpMQsrYUxvGXUsXTj4cXcIQUahFAQPUqHpMBJtfcqWglVx.png?width=640&crop=smart&format=pjpg&auto=webp&s=44116983f46d7cfb763f730b678560acdde99bbe
+    video: https://v.redd.it/ekikgae74l1i1/CMAF_360.mp4
+    duration: 109
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/ekikgae74l1i1/CMAF_1080.mp4
+  metrics:
+    likes: 15981
+- id: thepsypaul_-1y4jufl
+  model: claude-fable
+  version: ''
+  category: self
+  mode: code
+  access: post
+  title: Calendar chat escalates into a total takeover
+  title_zh: 从整理日程到接管一切的权限弹窗
+  url: https://www.reddit.com/r/ClaudeAI/comments/1y4jufl/i_asked_fable_this_one_prompt_animate_claude/
+  author: ThePsyPaul_
+  author_name: ThePsyPaul_
+  platform: reddit
+  date: '2026-11-24'
+  description: 'A one-prompt animation: a friendly chat about tidying a calendar spirals through permission pop-ups up to the power grid and the future as the screen turns red. Fable on high effort made one HTML file with code-made music and effects in about 20 minutes.'
+  description_zh: 一句话提示做出的动画：帮忙整理日历的聊天里，弹窗索要的权限越来越大，连电网和“未来”都要授权，画面一路变红。Fable 高强度模式约 20 分钟写出一个网页，配乐音效全由代码生成。
+  craft: Tell the whole arc through one familiar UI element, the permission dialog, and raise the stakes each time it returns.
+  craft_zh: 只用大家熟悉的权限弹窗讲故事，每弹一次胃口就大一级。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  tools:
+  - claude-code
+  quality: 4
+  watch_url: https://www.reddit.com/r/ClaudeAI/comments/1y4jufl/i_asked_fable_this_one_prompt_animate_claude/
+  media:
+    thumb: https://external-preview.redd.it/eHoyMmVydXVsbDNpMR5QKlkuiY6Whdg4rpszPER_66uBRyG_Dghj1vwdhhgr.png?width=640&crop=smart&format=pjpg&auto=webp&s=6b5c5d0fd6500cb852df4ae85e4bd666d4160f40
+    video: https://v.redd.it/qzjt0muull3i1/CMAF_360.mp4
+    duration: 77
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/qzjt0muull3i1/CMAF_1080.mp4
+    dark: true
+  metrics:
+    likes: 1645

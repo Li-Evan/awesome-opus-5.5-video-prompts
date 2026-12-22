@@ -1,0 +1,140 @@
+model: step-video
+source_name: "Step-Video-T2V-Eval benchmark"
+source_url: https://github.com/stepfun-ai/Step-Video-T2V/tree/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark
+license: MIT
+license_url: https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE
+change_note: "Chinese prompts copied unchanged, one line of the benchmark file each."
+change_note_zh: "中文提示词原样复制，每条对应评测文件的一行。"
+prompts:
+  - id: step-video-benchmark-001
+    title: "One clean drive and jump shot"
+    title_zh: "一次运球过人加跳投"
+    category: action
+    styles: [photoreal]
+    techniques: []
+    note: "Ends by limiting the clip to a single shot attempt, which keeps a short video from cramming in more action."
+    note_zh: "结尾限定只拍这一个投篮动作，避免几秒的视频塞进太多内容。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L2"
+    prompt: |-
+      篮球运动员运球过人，跳起投篮，篮球飞入篮筐，运动员庆祝进球。画面只专注于这一个投篮动作。
+  - id: step-video-benchmark-002
+    title: "High-heat stir-fry from wok to plate"
+    title_zh: "大火翻炒到装盘"
+    category: social
+    styles: [photoreal]
+    techniques: [multishot, slowmo]
+    note: "Food-video structure: ingredients, wok close-up, slow-motion seasoning, freeze on the finished dish."
+    note_zh: "美食视频结构：食材、炒勺特写、淋酱慢镜头、成品定格。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L13"
+    prompt: |-
+      展示厨师用大火炒菜的场景，食材有青菜、红椒、肉片等。特写炒勺翻炒时食材的色泽与油光，锅边飘出热气。慢镜头展示淋酱油或调味料的瞬间，最后定格在一道色香味俱全的成品热炒盘。
+  - id: step-video-benchmark-003
+    title: "Golden Gate Bridge push-in, glide and pull-out"
+    title_zh: "金门大桥推近、穿桥、拉远"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera, onetake]
+    note: "Chains a slow push-in, a pass under the deck and a pull-out into one camera path."
+    note_zh: "把缓慢推近、桥下滑过、拉远全景连成一条运镜路线。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L30"
+    prompt: |-
+      从远处缓慢推近，金门大桥红色的雄伟桥身在晨雾或夕阳下格外显眼。桥下的海水缓缓流动，偶尔有帆船经过，镜头平稳地从桥底滑过，展现其宏伟的结构，直至镜头缓慢拉远，将桥梁与海湾景观尽收眼底。
+  - id: step-video-benchmark-004
+    title: "Lion stalks, then pounces"
+    title_zh: "雄狮潜行后扑击"
+    category: history
+    styles: [documentary]
+    techniques: []
+    note: "Writes behaviour in beats (walk, stop, stare, spring) so the hunt builds."
+    note_zh: "按走、停、盯、扑分拍写行为，捕猎的张力才能一步步攒起来。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L36"
+    prompt: |-
+      一只狮子在广袤的草原上缓慢前行，阳光洒在它的鬃毛上。它停下脚步，盯着前方的猎物，随后突然跃起，飞奔向猎物。
+  - id: step-video-benchmark-005
+    title: "Walking on a desert that mirrors the stars"
+    title_zh: "踩在倒映星空的沙漠上"
+    category: worlds
+    styles: [surreal]
+    techniques: []
+    note: "One impossible rule plus a cause and effect: each step makes the reflected stars ripple."
+    note_zh: "一条反常设定加一个因果：每走一步，脚下的星星像水纹一样散开。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L72"
+    prompt: |-
+      无尽的沙漠中，地面像镜子一样清晰地倒映着星空，仿佛天地逆转。每当主角走过时，脚下的星星会如水纹般散开，营造出一种梦幻的效果。
+  - id: step-video-benchmark-006
+    title: "Morning street in one unbroken take"
+    title_zh: "一镜到底的清晨街道"
+    category: worlds
+    styles: [documentary, photoreal]
+    techniques: [onetake, camera]
+    note: "Asks explicitly for one continuous shot with no cuts and lists what should move inside it."
+    note_zh: "明确要求一个连续镜头、没有剪辑痕迹，并列出画面里该动的东西。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L106"
+    prompt: |-
+      一个平静的早晨，镜头从街道的一端缓慢地移动，捕捉行人、车辆的自然运动。行人穿过街道，咖啡店外有人交谈，所有细节都在同一个连续镜头中，毫无剪辑痕迹，观众仿佛亲历其中。（场景：城市街道）
+  - id: step-video-benchmark-007
+    title: "Fast-cut gym montage"
+    title_zh: "快切健身房蒙太奇"
+    category: launch
+    styles: [photoreal]
+    techniques: [multishot]
+    note: "Directs the edit itself: rapid cuts between exercises, shoe close-ups and faces to build rhythm."
+    note_zh: "直接指挥剪辑：在器械、鞋子特写和表情之间快速切换，做出节奏感。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L108"
+    prompt: |-
+      镜头在每个锻炼动作间快速切换。举重、跑步机上的汗水飞溅、快速的俯卧撑，交替出现的短促镜头让观众感受到强烈的节奏和能量。画面在锻炼器材、运动鞋特写和人物表情之间不断切换，强化了紧张感。（场景：健身房锻炼）
+  - id: step-video-benchmark-008
+    title: "Pool jump frozen mid-splash"
+    title_zh: "跳水水花瞬间定格"
+    category: action
+    styles: [photoreal]
+    techniques: [slowmo]
+    note: "Uses a freeze frame as the payoff so every droplet and the pose can be read."
+    note_zh: "用定格做收尾，让每颗水珠和人物姿势都看得清。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L112"
+    prompt: |-
+      人物跳入泳池的瞬间，水花四溅，突然定格在空中。观众可以仔细欣赏每滴水珠和人物的姿势，定格画面让这一刻永恒。（场景：人物跳入水中的瞬间）
+  - id: step-video-benchmark-009
+    title: "City square from day to night"
+    title_zh: "城市广场从白天到黑夜的延时"
+    category: worlds
+    styles: [photoreal]
+    techniques: [slowmo]
+    note: "Time-lapse prompt that names the sky colour sequence and the moment the lights come on."
+    note_zh: "延时写法：把天色变化顺序和亮灯时刻写出来。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L113"
+    prompt: |-
+      广场上的人群和交通快速流动，日落时天空的色彩从明亮到橙红再到深蓝。时间流逝，城市从白天进入夜晚，城市的灯光点亮，整个过程无缝连接，呈现出城市的活力。（场景：繁忙的城市广场）
+  - id: step-video-benchmark-010
+    title: "First-person walk on a forest trail"
+    title_zh: "第一人称穿行林间小路"
+    category: worlds
+    styles: [documentary, photoreal]
+    techniques: [camera, onetake]
+    note: "Gets a handheld point of view by asking for branches brushing past, leaf sounds and natural camera sway."
+    note_zh: "靠树枝擦身、落叶声和视角自然摇晃，拿到手持第一人称感。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L114"
+    prompt: |-
+      观众以第一人称视角走在森林的小径上，树枝从身边擦过，地上的落叶发出沙沙的声音。视角自然摇晃，仿佛观众自己正在行走，带来沉浸式的体验。（场景：穿越森林的小路）
+  - id: step-video-benchmark-011
+    title: "1950s sedan on a neon town street"
+    title_zh: "霓虹老街上的 50 年代轿车"
+    category: story
+    styles: [retro]
+    techniques: []
+    note: "The period look comes from consistent era details: car, neon signs, brickwork, costumes and sunset light."
+    note_zh: "年代感靠成套细节堆出来：车型、霓虹招牌、砖瓦、服装和夕阳。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L117"
+    prompt: |-
+      一辆经典的50年代轿车行驶在老式小镇街道上，夕阳照耀，橘黄色的光洒在复古的霓虹灯招牌和砖瓦建筑上，街边行人穿着复古服饰，背景有微微闪烁的霓虹灯。
+  - id: step-video-benchmark-012
+    title: "Graffiti comes alive behind passers-by"
+    title_zh: "墙上涂鸦在行人身后活过来"
+    category: action
+    styles: [surreal]
+    techniques: [camera, transition]
+    note: "A follow shot in which the wall art keeps changing behind the walkers, an effect that needs no cut."
+    note_zh: "跟拍中让背景壁画不断变化，不用切镜头就有特效。"
+    url: "https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L125"
+    prompt: |-
+      街道两旁的墙上布满了涂鸦和壁画，行人走过时，涂鸦中的图案仿佛在他们背后活了过来。镜头跟随他们的步伐，墙上的艺术作品不断变化，呈现出一种街头与艺术交融的动态画面。

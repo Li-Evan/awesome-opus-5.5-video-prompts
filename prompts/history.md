@@ -1,14 +1,41 @@
 # 📜 History and Documentary
 
-[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/history.md)
+[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/history.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=history)
 
-Timelines, civilizations, battles and biographies told in motion. 20 prompts, most saved first.
+Timelines, civilizations, period scenes, nature and documentary style. 32 cases, most saved first.
+
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1mYd8BqELa/"><img src="https://i2.hdslb.com/bfs/archive/79d6c00ab5eb27bdb837c42b703f725476d37810.jpg@640w.webp" alt="Humanity&#x27;s flight dream told through close-up objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1myd8bqela">Humanity&#x27;s flight dream told through close-up objects</a></b><br><sub>Wan 2.7 · @冒牌行星 · 🔖 712</sub><br>A three-minute history short about reaching the sky, told through close-ups such as a feather dipped in ink, a tiny rocket held in hand and a camera beside a notebook. Made with Wan 2.7 in a collaboration with Tongyi Wanxiang.</td><td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_.jpg" alt="Ancient Travelers Journey All the Way to Chang&#x27;an" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952">Ancient Travelers Journey All the Way to Chang&#x27;an</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>A captioned journey runs from terraced waterfall gardens through India to Chang&#x27;an under the stars. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q.jpg" alt="Yak and red-robed walker on a Tibetan lane" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611">Yak and red-robed walker on a Tibetan lane</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>A handheld follow shot moves along a wet flagstone lane strung with prayer flags, a yak ambling beside a robed walker under snowy peaks, made with Muse. The creator worked the style backwards from popular Douyin clips and shares two complete prompts.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/"><img src="https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb" alt="Ancient Roman life presented as restored footage" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=frontbackend-1uo146e">Ancient Roman life presented as restored footage</a></b><br><sub>Midjourney Video · u/frontbackend · ♥ 1.1k</sub><br>A concept of about eight and a half minutes that treats ancient Rome like recovered film: army camps, painted street fronts and a man tending his donkey, with captions.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-168580">Human invention as one day, then the future</a></b><br><sub>Claude Fable 5.5 · @imjustnewatai · 🔖 5.1k</sub><br>A starlit timeline treats human invention as a single day with a running clock, then continues into a future clearly labelled as imagined. The poster says Claude Fable 5.5 made the three-minute animation and its original score from one short request, without any footage.</td><td width="33%" valign="top"><a href="https://x.com/treyscalez/status/2129510962940072293"><img src="https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR.jpg" alt="Paper-map explainer of the American colonial revolt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=treyscalez-072293">Paper-map explainer of the American colonial revolt</a></b><br><sub>Claude Opus 5.5 · @treyscalez · 🔖 2.1k</sub><br>Animated vintage maps, ships and paper labels run through the taxes, the tea protest and the 1775 to 1783 war with a voice-over, built in code with Opus 5.5 and a skill the creator offers in a linked article.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kewai386772-046855">Lamp-lit museum tour of a painted Buddhist grotto</a></b><br><sub>Claude Opus 5.5 · @KeWai386772 · 🔖 1.7k</sub><br>A dim, museum-style walkthrough where a small light picks out walls of tiny Buddha murals and a floating seated statue, with bilingual captions, made with Opus 5.5 and running about two and a half minutes. The creator says the prompt has been shared.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/camperaigg/status/2132842466051244049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132838113181638656/img/lyxTLRKDm0qJnknN.jpg" alt="Human history up to AI takeover, in three.js" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=camperaigg-244049">Human history up to AI takeover, in three.js</a></b><br><sub>Claude Opus 5.6 · @camperaigg · 🔖 1.2k</sub><br>A one-minute cinematic timeline moves from grassland foragers through industrial streets to a fleet of rockets as AI supersedes people. The creator says Opus 5.6 made it purely in three.js in 122 minutes for $23.</td><td width="33%" valign="top"><a href="https://x.com/babaohuang/status/2132660321609449526"><img src="https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg" alt="Old Summer Palace rebuilt, then burned, in code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=babaohuang-449526">Old Summer Palace rebuilt, then burned, in code</a></b><br><sub>Claude Sonnet 5.6 · @babaohuang · 🔖 157</sub><br>A nine-and-a-half-minute captioned documentary flies over a 3D reconstruction of the Yuanmingyuan, from its maze and lakes to the fire that destroyed it. The creator says an early-access Sonnet 5.6 made it over two nights.</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2128470679649489017"><img src="https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz.jpg" alt="Army ants form a living bridge and nest" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-489017">Army ants form a living bridge and nest</a></b><br><sub>Claude Sonnet 5.6 · @RezAIT00 · 🔖 47</sub><br>A macro-style nature film follows swarming ants across the forest floor, builds toward their living bridge and shows a cut-away nest full of white brood. Claude Sonnet 5.6 (next) made the whole square video in code.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2135215369724055619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215231467208704/img/Vf2bq_2Djk0bjWtz.jpg" alt="Colosseum Ruins Rebuild Into Imperial Rome" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-055619">Colosseum Ruins Rebuild Into Imperial Rome</a></b><br><sub>Claude Opus 5.6 · @servasyy_ai · 🔖 24</sub><br>A 20-second 1080p flight over the Colosseum and Forum in which a sweep of golden light restores the ruins to ancient glory. Opus 5.6 on high wrote 3,698 lines of Python for Blender with 36 procedural materials and no external assets; the whole run, including six self-review rounds and about 1.5 hours of Colab L4 rendering, took 3h50m.</td><td width="33%" valign="top"><a href="https://x.com/KawaiiSamizu/status/2135205538409382114"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148795235041281/img/Qtw9pKxq8yNy-OIl.jpg" alt="Sand Painting Tells 250 Years of American History" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kawaiisamizu-382114">Sand Painting Tells 250 Years of American History</a></b><br><sub>Claude Opus 5.6 · @KawaiiSamizu · ♥ 7</sub><br>From a one-sentence request, Opus 5.6 produced a two-minute simulated sand-art performance covering moments such as the Trail of Tears, women&#x27;s suffrage and the Moon landing, without Blender or three.js. The poster compares it with an Opus 5.5 take made months earlier.</td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered, with full prompts
 
 ### Battle of Austerlitz as a 5-minute film
 
-<a href="https://x.com/WinterArc2125/status/2103116235009347650"><img src="https://pbs.twimg.com/amplify_video_thumb/2103113452726140928/img/cjQI93QJwNev_gQ1.jpg" alt="Battle of Austerlitz as a 5-minute film" width="480"></a>
-
-[@WinterArc2125](https://x.com/WinterArc2125) · 2026-09-24 · 🔖 1k · ▶ 394.5k · `Brief`
+[@WinterArc2125](https://x.com/WinterArc2125) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1.6k · ▶ 654k · `Brief`
 
 A 5-minute cinematic film of the Battle of Austerlitz rendered in code, with real satellite terrain, a historically placed sunrise, and its own score and narration.
 
@@ -52,7 +79,7 @@ You have complete creative control. Surprise me.
 
 <a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="https://pbs.twimg.com/amplify_video_thumb/2102465460545675264/img/ILlgAuA7ctODSBai.jpg" alt="1906 San Francisco Market Street in Blender" width="480"></a>
 
-[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · 🔖 418 · ▶ 147.2k · `Spec` · Blender · Python
+[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · **Claude Opus 5.5** · 🔖 433 · ▶ 169.9k · `Spec` · Blender · Python
 
 A 10-second camera move up San Francisco's Market Street on the eve of the 1906 earthquake, modeled in Blender Python from fire-insurance maps, period film and photos.
 
@@ -90,9 +117,7 @@ Provide a 10 second video up the street.
 
 ### Sand animation of 250 years of US history
 
-<a href="https://x.com/Michaelzsguo/status/2102592355165782312"><img src="https://pbs.twimg.com/amplify_video_thumb/2102592220888965120/img/wUEZT8hOqEwK1d1r.jpg" alt="Sand animation of 250 years of US history" width="480"></a>
-
-[@Michaelzsguo](https://x.com/Michaelzsguo) · 2026-09-23 · 🔖 353 · ▶ 71.4k · `One-shot`
+[@Michaelzsguo](https://x.com/Michaelzsguo) · 2026-09-23 · **Claude Opus 5.5** · 🔖 367 · ▶ 81.2k · `One-shot`
 
 A 2-minute sand-art animation of 250 years of U.S. history, with music and sound design, generated in code by Claude Code without Blender or Three.js.
 
@@ -116,37 +141,11 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 
 ---
 
-### Doodle history of humanity ending with Opus 5.5
-
-<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v.jpg" alt="Doodle history of humanity ending with Opus 5.5" width="480"></a>
-
-[@songkeys](https://x.com/songkeys) · 2026-09-23 · 🔖 212 · ▶ 35.2k · `Brief`
-
-A 108-second origami and doodle animation of civilization from its start to the hatching of AI and Opus 5.5, with almost no text, built in pure JavaScript.
-
-```text
-Create a short origami / doodle-style animation showing humanity’s development, progress, and civilization from birth to the present, and ultimately the hatching of AI. AI then gradually develops and advances, eventually hatching today’s Opus 5.5 (you). Style: doodly, cute, warm, strongly narrative, no spoken language (simple text is OK, but don’t use too much explanatory/narrative text, because I want different civilizations to be able to understand it), poetic, moving, high quality.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段折纸 / 涂鸦风格的短动画，展现人类从诞生到现在的发展、进步与文明，最终孵化出 AI。随后 AI 逐步发展、进化，最终孵化出今天的 Opus 5.5（也就是你）。风格：涂鸦感、可爱、温暖、叙事性强，不用口语对白（可以有简单文字，但别用太多解释性或叙述性的文字，因为我希望不同的文明都能看懂），有诗意、动人、高质量。
-```
-
-</details>
-
-<sub>Effort: max · Author: 2 prompts (the second was notes on draft scenes), 3 hours, max effort, about 130M tokens (about $60 at API prices).</sub>
-
-[Original post ↗](https://x.com/songkeys/status/2102743212922384673) · Prompt posted in [this reply](https://x.com/songkeys/status/2102995593111163246).
-
----
-
 ### Epic chronicle of Chinese civilization
 
 <a href="https://x.com/dotey/status/2103964025683927166"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961534720360448/img/YAzcNoKyq4Tk0IsR.jpg" alt="Epic chronicle of Chinese civilization" width="480"></a>
 
-[@dotey](https://x.com/dotey) · 2026-09-26 · 🔖 212 · ▶ 25.5k · `Brief` · ffmpeg
+[@dotey](https://x.com/dotey) · 2026-09-26 · **Claude Opus 5.5** · 🔖 251 · ▶ 36.5k · `Brief` · ffmpeg
 
 A 3.5-minute chronicle of Chinese history alternating ink line art and gold-on-black styles, cut to a pentatonic score whose BPM rises with each era.
 
@@ -176,37 +175,35 @@ Maps are schematic only; do not draw real modern or contemporary people; check t
 
 ---
 
-### 81 years of Indonesian history in a minute
+### Doodle history of humanity ending with Opus 5.5
 
-<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi.jpg" alt="81 years of Indonesian history in a minute" width="480"></a>
+<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v.jpg" alt="Doodle history of humanity ending with Opus 5.5" width="480"></a>
 
-[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-23 · 🔖 120 · ▶ 9.9k · `One-shot` · ElevenLabs
+[@songkeys](https://x.com/songkeys) · 2026-09-23 · **Claude Opus 5.5** · 🔖 216 · ▶ 36.6k · `Brief`
 
-A 59-second, light-hearted line-drawing recap of 81 years of Indonesian history, with music and an ElevenLabs voiceover.
+A 108-second origami and doodle animation of civilization from its start to the hatching of AI and Opus 5.5, with almost no text, built in pure JavaScript.
 
 ```text
-Create an animation that quickly recaps the 81 years of Indonesian history. The style should be simple, lighthearted and fun, in a line drawing animation format, with suitable music and voiceover added. The video should be less than 1 minute
+Create a short origami / doodle-style animation showing humanity’s development, progress, and civilization from birth to the present, and ultimately the hatching of AI. AI then gradually develops and advances, eventually hatching today’s Opus 5.5 (you). Style: doodly, cute, warm, strongly narrative, no spoken language (simple text is OK, but don’t use too much explanatory/narrative text, because I want different civilizations to be able to understand it), poetic, moving, high quality.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段动画，快速回顾印度尼西亚 81 年的历史。风格要简单、轻松、有趣，采用线描动画形式，配上合适的音乐和旁白。视频要短于 1 分钟
+制作一段折纸 / 涂鸦风格的短动画，展现人类从诞生到现在的发展、进步与文明，最终孵化出 AI。随后 AI 逐步发展、进化，最终孵化出今天的 Opus 5.5（也就是你）。风格：涂鸦感、可爱、温暖、叙事性强，不用口语对白（可以有简单文字，但别用太多解释性或叙述性的文字，因为我希望不同的文明都能看懂），有诗意、动人、高质量。
 ```
 
 </details>
 
-<sub>Author: about Rp 9,000 per video, including Rp 2,000 for ElevenLabs.</sub>
+<sub>Effort: max · Author: 2 prompts (the second was notes on draft scenes), 3 hours, max effort, about 130M tokens (about $60 at API prices).</sub>
 
-[Original post ↗](https://x.com/hanifproduktif/status/2102695622042411419)
+[Original post ↗](https://x.com/songkeys/status/2102743212922384673) · Prompt posted in [this reply](https://x.com/songkeys/status/2102995593111163246).
 
 ---
 
 ### 83 years of AI history in 172 seconds
 
-<a href="https://x.com/kloss_xyz/status/2103652674336067876"><img src="https://pbs.twimg.com/amplify_video_thumb/2103651413096288256/img/qSDb0XnhXZrcwb5n.jpg" alt="83 years of AI history in 172 seconds" width="480"></a>
-
-[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-26 · 🔖 113 · ▶ 9.4k · `One-shot`
+[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-26 · **Claude Opus 5.5** · 🔖 128 · ▶ 10.8k · `One-shot`
 
 A 2-minute-52-second history of AI from one short prompt; Claude did the research, script and all 5,160 frames, using real recorded sounds.
 
@@ -228,11 +225,35 @@ make a video highlighting key moments in the history of AI.
 
 ---
 
+### 81 years of Indonesian history in a minute
+
+<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi.jpg" alt="81 years of Indonesian history in a minute" width="480"></a>
+
+[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-23 · **Claude Opus 5.5** · 🔖 118 · ▶ 10.7k · `One-shot` · ElevenLabs
+
+A 59-second, light-hearted line-drawing recap of 81 years of Indonesian history, with music and an ElevenLabs voiceover.
+
+```text
+Create an animation that quickly recaps the 81 years of Indonesian history. The style should be simple, lighthearted and fun, in a line drawing animation format, with suitable music and voiceover added. The video should be less than 1 minute
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段动画，快速回顾印度尼西亚 81 年的历史。风格要简单、轻松、有趣，采用线描动画形式，配上合适的音乐和旁白。视频要短于 1 分钟
+```
+
+</details>
+
+<sub>Author: about Rp 9,000 per video, including Rp 2,000 for ElevenLabs.</sub>
+
+[Original post ↗](https://x.com/hanifproduktif/status/2102695622042411419)
+
+---
+
 ### Earth from the dinosaurs to the Jōmon period
 
-<a href="https://x.com/mellow_neet2000/status/2103487198758834408"><img src="https://pbs.twimg.com/amplify_video_thumb/2103484992500494336/img/QdFAyZlG-IfMUCX7.jpg" alt="Earth from the dinosaurs to the Jōmon period" width="480"></a>
-
-[@mellow_neet2000](https://x.com/mellow_neet2000) · 2026-09-25 · 🔖 61 · ▶ 8.4k · `One-shot`
+[@mellow_neet2000](https://x.com/mellow_neet2000) · 2026-09-25 · **Claude Opus 5.5** · 🔖 71 · ▶ 9.8k · `One-shot`
 
 A 140-second Japanese motion graphics lesson tracing Earth's history from the dinosaurs to Japan's Jōmon period, made from a three-line prompt.
 
@@ -262,7 +283,7 @@ Use Japanese as the language.
 
 <a href="https://x.com/tetumemo/status/2102652072252584046"><img src="https://pbs.twimg.com/amplify_video_thumb/2102650776539791360/img/Sadc4NxaayPoPP2D.jpg" alt="Battle of Dan-no-ura as a 3D TV special" width="480"></a>
 
-[@tetumemo](https://x.com/tetumemo) · 2026-09-23 · 🔖 47 · ▶ 14.4k · `Brief`
+[@tetumemo](https://x.com/tetumemo) · 2026-09-23 · **Claude Opus 5.5** · 🔖 45 · ▶ 14.7k · `Brief`
 
 A 74-second 3D overhead reconstruction of the Battle of Dan-no-ura, showing fleets, shifting tidal currents and low cameras skimming the sea.
 
@@ -292,7 +313,7 @@ Add a low camera skimming the sea surface, an orbiting camera following the flee
 
 ### 5,000 years of Chinese history in line art
 
-[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · 🔖 28 · ▶ 6.3k · `One-shot`
+[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 26 · ▶ 8.3k · `One-shot`
 
 A 2-minute-38-second line-art animation with music that races through five thousand years of Chinese history in a light, playful tone.
 
@@ -316,9 +337,7 @@ Make an animation that quickly recaps five thousand years of Chinese history. Ke
 
 ### Morocco's political life since independence
 
-<a href="https://x.com/TrigLyceee/status/2103804459986161719"><img src="https://pbs.twimg.com/amplify_video_thumb/2103804301537685504/img/NEvTJUs3hgZ583ko.jpg" alt="Morocco&#x27;s political life since independence" width="480"></a>
-
-[@TrigLyceee](https://x.com/TrigLyceee) · 2026-09-26 · 🔖 3 · ▶ 1.8k · `One-shot`
+[@TrigLyceee](https://x.com/TrigLyceee) · 2026-09-26 · **Claude Opus 5.5** · 🔖 11 · ▶ 12.7k · `One-shot`
 
 A 3.5-minute video summarizing Moroccan politics since independence, grown from this one-line French prompt.
 
@@ -342,9 +361,7 @@ make a video summarizing political life in Morocco since independence
 
 ### Futuristic motion graphics on camera evolution
 
-<a href="https://x.com/sachingmt/status/2104077647206821899"><img src="https://pbs.twimg.com/amplify_video_thumb/2104076155737546753/img/y89CGa31I7X7ZZsW.jpg" alt="Futuristic motion graphics on camera evolution" width="480"></a>
-
-[@sachingmt](https://x.com/sachingmt) · 2026-09-27 · 🔖 2 · ▶ 54 · `One-shot`
+[@sachingmt](https://x.com/sachingmt) · 2026-09-27 · **Claude Opus 5.5** · 🔖 2 · ▶ 325 · `One-shot`
 
 A 15-second futuristic motion-graphics piece on how cameras evolved, from a one-line prompt with no style direction; Opus also made the soundtrack.
 
@@ -370,7 +387,7 @@ futuristic motion graphics about the evolution of cameras.
 
 <a href="https://x.com/harryworld/status/2103495753335460295"><img src="https://pbs.twimg.com/amplify_video_thumb/2103495077926707200/img/YYBGxFDPsxfA6HGx.jpg" alt="Sand animation of 100 years of Hong Kong" width="480"></a>
 
-[@harryworld](https://x.com/harryworld) · 2026-09-25 · 🔖 1 · ▶ 389 · `One-shot`
+[@harryworld](https://x.com/harryworld) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 545 · `One-shot`
 
 A 2-minute sand-animation-style story of a century of Hong Kong history with music and sound design, posted alongside a GPT-6 Astra version.
 
@@ -390,11 +407,53 @@ Make a 2-minute sand animation that tells the story of 100 years of Hong Kong hi
 
 ---
 
+### History of the Las Vegas Sphere in GSAP
+
+[@RetropunkAI](https://x.com/RetropunkAI) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 366 · `Brief` · GSAP
+
+A one-minute GSAP motion graphic tracing the Las Vegas Sphere from bare structure to Metallica's upcoming debut, built with three supplied photos.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
+
+```text
+Render a fun motion graphic animation using the GSAP animation platform (see below) to show a brief history of The Sphere in Las Vegas from start to today (start with a minimal architecture to completed venue) - Explainer video style - Talk about how bands now play there, The Wizard of Oz film and next how on Oct 1 2026 Metallica will make their debut - and guess who is attending? We are! Should be a 30-60s video depending on the info. Use the images in the folder.
+
+Sphere History:
+https://en.wikipedia.org/wiki/Sphere_(venue)
+
+Animation Platforms:
+https://gsap.com/
+
+Ask me any questions if you need, but if you feel confident please have fun and make something awesome that will go super viral!
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用 GSAP 动画平台（见下方）渲染一段有趣的动态图形动画，讲拉斯维加斯 The Sphere 从开建到今天的简史（从最简单的建筑结构开始，到建成的场馆）——讲解视频风格——讲讲现在乐队怎么在那里演出、《绿野仙踪》电影，以及接下来 2026 年 10 月 1 日 Metallica 将在那里首演——猜猜谁会去？我们！视频根据信息量控制在 30-60s。使用文件夹里的图片。
+
+Sphere 历史：
+https://en.wikipedia.org/wiki/Sphere_(venue)
+
+动画平台：
+https://gsap.com/
+
+有需要可以随时问我，但如果你有把握，就尽情发挥，做一个能疯狂传播的精彩作品！
+```
+
+</details>
+
+<sub>Inputs: Images · Author: 25 minutes in one go, no questions asked.</sub>
+
+<sub>Also rendered from this prompt by: [@RetropunkAI](https://x.com/RetropunkAI/status/2103237991091060898)</sub>
+
+[Original post ↗](https://x.com/RetropunkAI/status/2103237989065277590) · Prompt posted in [this reply](https://x.com/RetropunkAI/status/2103237991091060898).
+
+---
+
 ### History of LLMs as a growth montage
 
-<a href="https://x.com/calebcterry/status/2103149485023023601"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148922495549441/img/2ZzXpmjYYCB7wmNJ.jpg" alt="History of LLMs as a growth montage" width="480"></a>
-
-[@calebcterry](https://x.com/calebcterry) · 2026-09-24 · 🔖 1 · ▶ 86 · `One-shot`
+[@calebcterry](https://x.com/calebcterry) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 108 · `One-shot`
 
 A 90-second code-drawn montage tracing language models from early research to September 2026, with music, under the tagline "78 years of one idea".
 
@@ -416,11 +475,11 @@ Create an animation entirely in code featuring a growth montage of the history o
 
 ### History of Google, 1996–2026 explainer
 
-<a href="https://x.com/aakashbuildsAI/status/2104141972135121079"><img src="https://pbs.twimg.com/amplify_video_thumb/2104141516918972416/img/4sm3l-tetrZcHOHs.jpg" alt="History of Google, 1996–2026 explainer" width="480"></a>
-
-[@aakashbuildsAI](https://x.com/aakashbuildsAI) · 2026-09-27 · 🔖 1 · ▶ 86 · `Spec` · Python · TTS
+[@aakashbuildsAI](https://x.com/aakashbuildsAI) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 390 · `Spec` · Python · TTS
 
 A 2–3 minute 4K documentary-style explainer on Google's history, animated in Python with the era-correct logo shown for every year and a code-made soundtrack.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
 
 ```text
 ROLE
@@ -556,11 +615,37 @@ http://google.com 于 1997 年注册。
 
 ---
 
+### Apple's history in apple.com style
+
+<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO.jpg" alt="Apple&#x27;s history in apple.com style" width="480"></a>
+
+[@bhushanpawar_ai](https://x.com/bhushanpawar_ai) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 101 · `Brief`
+
+A 90-second 1080p motion graphic on Apple's history in apple.com's white, Inter-typed style, with the user's photos in rounded cards and mood-shifting music.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
+
+```text
+Create a 90-second 1080p MP4 motion graphic on Apple's history (1976–2026) in http://apple.com style: white/light-grey backgrounds, dark text, Inter font, short headlines ending in a period, lots of white space. Open on the Apple logo, then "The story of Apple." Follow Steve Jobs' arc: garage, Apple II, IPO, Macintosh, forced out, NeXT/Pixar, return, iMac, iPod, iPhone, App Store, iPad, a tribute (1955–2011), then Tim Cook, Apple Watch, $1 trillion, M1, Vision Pro. End on "50 years of Apple." Use my uploaded photos in rounded cards with a slow zoom, and simple flat illustrations for products. Fast, beat-synced cuts. Original music that follows the mood: hopeful, then dark when Jobs is forced out, triumphant at his return, solo piano for the tribute, then a big finale.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 90 秒、1080p 的 MP4 动态图形，讲 Apple 的历史（1976–2026），采用 http://apple.com 的风格：白色/浅灰背景、深色文字、Inter 字体、以句号结尾的短标题、大量留白。以 Apple logo 开场，接着是 "The story of Apple."。沿着 Steve Jobs 的人生弧线：车库、Apple II、IPO、Macintosh、被赶走、NeXT/Pixar、回归、iMac、iPod、iPhone、App Store、iPad、一段致敬（1955–2011），然后是 Tim Cook、Apple Watch、1 万亿美元、M1、Vision Pro。以 "50 years of Apple." 结尾。把我上传的照片放进圆角卡片并缓慢推近，产品用简单的扁平插画。剪辑要快，卡着节拍。原创音乐随情绪变化：先是充满希望，Jobs 被赶走时转暗，他回归时凯旋，致敬段落用钢琴独奏，最后是盛大的收尾。
+```
+
+</details>
+
+<sub>Inputs: Images</sub>
+
+[Original post ↗](https://x.com/bhushanpawar_ai/status/2104203816782700707) · Prompt posted in [this reply](https://x.com/bhushanpawar_ai/status/2104212786264064363).
+
+---
+
 ### Hindenburg disaster recreated in Blender
 
-<a href="https://x.com/aimanhasnoname/status/2102547809140355250"><img src="https://pbs.twimg.com/amplify_video_thumb/2102547615216738305/img/I1mu22GFuBasPyMV.jpg" alt="Hindenburg disaster recreated in Blender" width="480"></a>
-
-[@aimanhasnoname](https://x.com/aimanhasnoname) · 2026-09-22 · 🔖 1 · ▶ 268 · `One-shot` · Blender
+[@aimanhasnoname](https://x.com/aimanhasnoname) · 2026-09-22 · **Claude Opus 5.5** · ▶ 289 · `One-shot` · Blender
 
 A 90-second realistic Blender recreation of the Hindenburg airship accident, with modeling and cinematography done by Opus from a one-line prompt.
 
@@ -582,81 +667,9 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 
 ---
 
-### Apple's history in apple.com style
-
-<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO.jpg" alt="Apple&#x27;s history in apple.com style" width="480"></a>
-
-[@bhushanpawar_ai](https://x.com/bhushanpawar_ai) · 2026-09-27 · 🔖 1 · ▶ 22 · `Brief`
-
-A 90-second 1080p motion graphic on Apple's history in apple.com's white, Inter-typed style, with the user's photos in rounded cards and mood-shifting music.
-
-```text
-Create a 90-second 1080p MP4 motion graphic on Apple's history (1976–2026) in http://apple.com style: white/light-grey backgrounds, dark text, Inter font, short headlines ending in a period, lots of white space. Open on the Apple logo, then "The story of Apple." Follow Steve Jobs' arc: garage, Apple II, IPO, Macintosh, forced out, NeXT/Pixar, return, iMac, iPod, iPhone, App Store, iPad, a tribute (1955–2011), then Tim Cook, Apple Watch, $1 trillion, M1, Vision Pro. End on "50 years of Apple." Use my uploaded photos in rounded cards with a slow zoom, and simple flat illustrations for products. Fast, beat-synced cuts. Original music that follows the mood: hopeful, then dark when Jobs is forced out, triumphant at his return, solo piano for the tribute, then a big finale.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 90 秒、1080p 的 MP4 动态图形，讲 Apple 的历史（1976–2026），采用 http://apple.com 的风格：白色/浅灰背景、深色文字、Inter 字体、以句号结尾的短标题、大量留白。以 Apple logo 开场，接着是 "The story of Apple."。沿着 Steve Jobs 的人生弧线：车库、Apple II、IPO、Macintosh、被赶走、NeXT/Pixar、回归、iMac、iPod、iPhone、App Store、iPad、一段致敬（1955–2011），然后是 Tim Cook、Apple Watch、1 万亿美元、M1、Vision Pro。以 "50 years of Apple." 结尾。把我上传的照片放进圆角卡片并缓慢推近，产品用简单的扁平插画。剪辑要快，卡着节拍。原创音乐随情绪变化：先是充满希望，Jobs 被赶走时转暗，他回归时凯旋，致敬段落用钢琴独奏，最后是盛大的收尾。
-```
-
-</details>
-
-<sub>Inputs: Images</sub>
-
-[Original post ↗](https://x.com/bhushanpawar_ai/status/2104203816782700707) · Prompt posted in [this reply](https://x.com/bhushanpawar_ai/status/2104212786264064363).
-
----
-
-### History of the Las Vegas Sphere in GSAP
-
-<a href="https://x.com/RetropunkAI/status/2103237989065277590"><img src="https://pbs.twimg.com/amplify_video_thumb/2103235968073437184/img/Yl8_SUZolXRQuqnz.jpg" alt="History of the Las Vegas Sphere in GSAP" width="480"></a>
-
-[@RetropunkAI](https://x.com/RetropunkAI) · 2026-09-24 · ▶ 222 · `Brief` · GSAP
-
-A one-minute GSAP motion graphic tracing the Las Vegas Sphere from bare structure to Metallica's upcoming debut, built with three supplied photos.
-
-```text
-Render a fun motion graphic animation using the GSAP animation platform (see below) to show a brief history of The Sphere in Las Vegas from start to today (start with a minimal architecture to completed venue) - Explainer video style - Talk about how bands now play there, The Wizard of Oz film and next how on Oct 1 2026 Metallica will make their debut - and guess who is attending? We are! Should be a 30-60s video depending on the info. Use the images in the folder.
-
-Sphere History:
-https://en.wikipedia.org/wiki/Sphere_(venue)
-
-Animation Platforms:
-https://gsap.com/
-
-Ask me any questions if you need, but if you feel confident please have fun and make something awesome that will go super viral!
-```
-
-<details><summary>中文译文</summary>
-
-```text
-用 GSAP 动画平台（见下方）渲染一段有趣的动态图形动画，讲拉斯维加斯 The Sphere 从开建到今天的简史（从最简单的建筑结构开始，到建成的场馆）——讲解视频风格——讲讲现在乐队怎么在那里演出、《绿野仙踪》电影，以及接下来 2026 年 10 月 1 日 Metallica 将在那里首演——猜猜谁会去？我们！视频根据信息量控制在 30-60s。使用文件夹里的图片。
-
-Sphere 历史：
-https://en.wikipedia.org/wiki/Sphere_(venue)
-
-动画平台：
-https://gsap.com/
-
-有需要可以随时问我，但如果你有把握，就尽情发挥，做一个能疯狂传播的精彩作品！
-```
-
-</details>
-
-<sub>Inputs: Images · Author: 25 minutes in one go, no questions asked.</sub>
-
-<sub>Also rendered from this prompt by: [@RetropunkAI](https://x.com/RetropunkAI/status/2103237991091060898)</sub>
-
-[Original post ↗](https://x.com/RetropunkAI/status/2103237989065277590) · Prompt posted in [this reply](https://x.com/RetropunkAI/status/2103237991091060898).
-
----
-
 ### Two-minute cinematic history of AI
 
-<a href="https://x.com/linke1427832/status/2104099543839343079"><img src="https://pbs.twimg.com/amplify_video_thumb/2104098977893457920/img/9dnfDfW5KUXc1c8h.jpg" alt="Two-minute cinematic history of AI" width="480"></a>
-
-[@linke1427832](https://x.com/linke1427832) · 2026-09-27 · ▶ 55 · `Brief`
+[@linke1427832](https://x.com/linke1427832) · 2026-09-27 · **Claude Opus 5.5** · ▶ 212 · `Brief`
 
 A 2-minute documentary-trailer-style history of AI at 1920x1080, 60fps, with every frame and the soundtrack synthesized in code.
 
@@ -688,7 +701,7 @@ Compose the soundtrack yourself, fully synthesized in code. No samples, no audio
 
 <a href="https://x.com/moyingy66/status/2103110271711728101"><img src="https://pbs.twimg.com/amplify_video_thumb/2103110105273356289/img/pseEpmSeTXOYrOgF.jpg" alt="Dinosaur evolution told by a baby Triceratops" width="480"></a>
 
-[@moyingy66](https://x.com/moyingy66) · 2026-09-24 · ▶ 41 · `One-shot`
+[@moyingy66](https://x.com/moyingy66) · 2026-09-24 · **Claude Opus 5.5** · ▶ 69 · `One-shot`
 
 A two-and-a-half-minute pure-code animated video that walks through dinosaur evolution from a little Triceratops's point of view.
 
@@ -710,4 +723,4 @@ Implement it purely in code: from the perspective of a little Triceratops, tell 
 
 ---
 
-<sub>Last updated 2026-09-27.</sub>
+<sub>Last updated 2026-12-22.</sub>

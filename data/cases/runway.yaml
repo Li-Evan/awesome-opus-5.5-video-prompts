@@ -1,0 +1,236 @@
+entries:
+- id: rayisdoingfilm-610297
+  model: runway
+  version: Aleph
+  category: game
+  mode: video
+  access: partial
+  title: Mushroom-capped creature wanders a glowing blue forest
+  title_zh: 蘑菇帽小精灵漫游发光森林
+  url: https://x.com/rayisdoingfilm/status/1950923736619610297
+  author: rayisdoingfilm
+  author_name: Ray (movie arc)
+  platform: x
+  date: '2025-07-31'
+  description: A round yellow creature with a mossy cap and glowing cheeks explores a bioluminescent woodland over several shots. All of it came from Runway Aleph, reusing one starting clip as the character reference.
+  description_zh: 戴着苔藓蘑菇帽、脸颊发光的黄色小团子在荧光森林里闲逛。整部片子用 Runway Aleph 生成，最初那段素材一直当角色参考。
+  craft: Reuse one good clip as a video reference to spin off new shots with the same character and world.
+  craft_zh: 把一段满意的画面当视频参考反复用，就能衍生出同一角色、同一世界的新镜头。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1950922025796513792/img/SlmG0yqiHFkL2y7n.jpg
+    video: https://video.twimg.com/amplify_video/1950922025796513792/vid/avc1/480x270/lkktsARN7_Q8uGFF.mp4?tag=21
+    duration: 53
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1950922025796513792/vid/avc1/1280x720/HHRcVoaKFdZRvUZW.mp4?tag=21
+  metrics:
+    bookmarks: 347
+    likes: 415
+    views: 30410
+- id: joelkwartler-391612
+  model: runway
+  version: '4.5'
+  category: explainer
+  mode: text
+  access: post
+  title: Same prompts on Runway Gen-2 and Gen-4.5
+  title_zh: 同样提示词对比两代 Runway
+  url: https://x.com/JoelKwartler/status/1995530996960391612
+  author: JoelKwartler
+  author_name: Joel Kwartler
+  platform: x
+  date: '2025-12-01'
+  description: Stacked clips of a bird, a jogger with an apple and a passing train set Runway's 2023 model against Gen-4.5. Both generations ran identical short text prompts, printed on screen.
+  description_zh: 鸟、拿着苹果跑步的男人、穿过小镇的火车，上下画面分别是 2023 年的 Gen-2 和 2025 年底的 Gen-4.5。两代用的是同一批简短提示词，直接标在画面上。
+  craft: Keep a small fixed set of simple prompts and rerun them on each new model to measure progress.
+  craft_zh: 留一组固定的简单提示词，新模型出来就重跑一遍，进步一目了然。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1995530243277533184/img/dYA5H-DY4ILAQdc9.jpg
+    video: https://video.twimg.com/amplify_video/1995530243277533184/vid/avc1/320x360/e4t_ze2R2X7LUt03.mp4?tag=21
+    duration: 36
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/1995530243277533184/vid/avc1/720x810/Iz8KXgV0OzUVan-m.mp4?tag=21
+  metrics:
+    bookmarks: 78
+    likes: 317
+    views: 45462
+  techniques:
+  - compare
+- id: jerrod_lew-146688
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: partial
+  title: Aleph adds sweeping camera transitions to existing shots
+  title_zh: 用 Aleph 给原片加运镜转场
+  url: https://x.com/jerrod_lew/status/1951640088414146688
+  author: jerrod_lew
+  author_name: Jerrod Lew
+  platform: x
+  date: '2025-08-02'
+  description: Side-by-side views show an explosion, a waterfall and a subway platform before and after Runway Aleph swings the camera to a new viewpoint, with no closing frame to guide it. The creator was trying out a prompt approach another user had shared.
+  description_zh: 左右对照展示爆炸、瀑布和地铁站台三段画面，Runway Aleph 不靠尾帧就把镜头从原视角移到了新角度。作者试的是另一位用户分享的提示词思路。
+  craft: Tell the editing model to leave the opening frame untouched, then describe a rapid camera move and what it should reveal.
+  craft_zh: 让模型保持开头画面不动，再写清镜头怎么快速移动、移过去看到什么，就能生出转场。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1951639907081863168/img/WzIlLTaFE3Rc5tEd.jpg
+    video: https://video.twimg.com/amplify_video/1951639907081863168/vid/avc1/480x270/MOybwEtiRFTM6CB-.mp4?tag=21
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1951639907081863168/vid/avc1/1280x720/EmWVnLt6MRJtoI2g.mp4?tag=21
+  metrics:
+    bookmarks: 251
+    likes: 315
+    views: 28016
+- id: 0xink_-715716
+  model: runway
+  version: '4.5'
+  category: action
+  mode: text
+  access: none
+  title: Rider drifts a sci-fi bike across a white void
+  title_zh: 纯白空间里骑科幻摩托扬尘
+  url: https://x.com/0xInk_/status/2014248415291715716
+  author: 0xInk_
+  author_name: INK
+  platform: x
+  date: '2026-01-22'
+  description: A woman in a hoodie and wraparound shades leans into a futuristic motorbike as it kicks up thick dust on a seamless white stage. The eight-second shot is an early experiment with Runway Gen-4.5.
+  description_zh: 戴墨镜、穿卫衣的女子伏在科幻摩托上，在纯白背景里扬起大团尘土。这是作者试玩 Runway Gen-4.5 的一段 8 秒镜头。
+  craft: A bare white stage makes dust and momentum read clearly and keeps every eye on the subject.
+  craft_zh: 纯白背景能让扬尘和动势格外清楚，视线全落在主体上。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2014247869830852608/img/7-O6IRwHLMTEOpmg.jpg
+    video: https://video.twimg.com/amplify_video/2014247869830852608/vid/avc1/480x270/AKTMDG2r-9mnJumP.mp4?tag=21
+    duration: 8
+    width: 4096
+    height: 2304
+    video_hd: https://video.twimg.com/amplify_video/2014247869830852608/vid/avc1/1280x720/eG_EZzJZGuP5uvGF.mp4?tag=21
+  metrics:
+    bookmarks: 68
+    likes: 296
+    views: 11082
+- id: genel_ai-653487
+  model: runway
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Winter seaside road trip with a quiet heroine
+  title_zh: 雪国海岸边的静谧旅途
+  url: https://x.com/genel_ai/status/2014611775627653487
+  author: genel_ai
+  author_name: GENEL | リアルなAI動画制作
+  platform: x
+  date: '2026-01-23'
+  description: A woman dozes in a moving car, stands on a snowy shore and gazes into the evening light under a cool film grade. Made with Runway Gen-4.5 image-to-video; the creator praises its camerawork and colour but says prompt fidelity and consistency still slip.
+  description_zh: 女子在车里打盹、站在积雪的海边、望向黄昏天色，整体是清冷的电影调色。用 Runway Gen-4.5 图生视频制作，作者称赞运镜和调色，但认为对提示词的遵循和一致性仍有欠缺。
+  craft: Hold one cool palette across car, shore and close-up shots so separate image-to-video clips feel like a single film.
+  craft_zh: 车内、海边、特写都用同一套冷色调，几段图生视频接起来也像一部片子。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2014610435547574272/img/U8Ffkvh22ChAqOw_.jpg
+    video: https://video.twimg.com/amplify_video/2014610435547574272/vid/avc1/480x270/VfzdWrm9z271mgS7.mp4?tag=21
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2014610435547574272/vid/avc1/1280x720/eqRKCKikYhT9dTaG.mp4?tag=21
+  metrics:
+    bookmarks: 163
+    likes: 266
+    views: 18018
+- id: mayorkingai-962176
+  model: runway
+  version: '4.5'
+  category: action
+  mode: image
+  access: post
+  title: Kling 2.6 and Gen-4.5 action shots head-to-head
+  title_zh: 动作大场面两款模型同图对比
+  url: https://x.com/MayorKingAI/status/2015893708751962176
+  author: MayorKingAI
+  author_name: MayorkingAI
+  platform: x
+  date: '2026-01-26'
+  description: A soldier fleeing a blast, a fire-breathing dragon and a lightning-lit gargoyle appear in stacked comparisons of Kling 2.6 and Runway Gen-4.5. Source stills came from Nano Banana Pro, and the thread lists the prompts for all nine tests.
+  description_zh: 逃离爆炸的士兵、喷火巨龙、电光缠身的石像鬼，上下两格分别是 Kling 2.6 和 Runway Gen-4.5。首帧图用 Nano Banana Pro 生成，帖串里给出九组测试的完整提示词。
+  craft: Start both models from the same still so the comparison isolates how each one animates it.
+  craft_zh: 两个模型从同一张静图起步，比出来的才是各自的动画能力。
+  styles:
+  - photoreal
+  - fantasy
+  tools:
+  - kling
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2015893631841009665/img/oDNJo17BFHYYYimZ.jpg
+    video: https://video.twimg.com/amplify_video/2015893631841009665/vid/avc1/320x400/nB9DkW9YS7Dpmicz.mp4?tag=14
+    duration: 45
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2015893631841009665/vid/avc1/720x900/xFMfcTOUmGcriJlg.mp4?tag=14
+  metrics:
+    bookmarks: 174
+    likes: 240
+    views: 25443
+  techniques:
+  - compare
+- id: aifreak_tool-359951
+  model: runway
+  version: '4.5'
+  category: game
+  mode: text
+  access: none
+  title: Yellow tortoise surfs a cloud past floating towers
+  title_zh: 黄色乌龟趴在云上飞过浮空塔楼
+  url: https://x.com/AiFreak_tool/status/2014224727603359951
+  author: AiFreak_tool
+  author_name: AI FREAK@AI最新情報をお届け
+  platform: x
+  date: '2026-01-22'
+  description: A cartoon tortoise with a little bird sidekick rides a cloud between brick towers hanging in the sky. The creator tried Runway Gen-4.5 right at release and felt the 3D animation was close to cinema quality.
+  description_zh: 一只黄色卡通乌龟趴在云朵上飞行，身边跟着小鸟伙伴，红砖塔楼悬在云海间。作者在 Runway Gen-4.5 一发布就试用，觉得画质已经接近动画电影。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2014222657063976960/img/qHOjoDE02028NNKp.jpg
+    video: https://video.twimg.com/amplify_video/2014222657063976960/vid/avc1/480x270/7teDAK0a9xRgtHiq.mp4?tag=21
+    duration: 10
+    width: 4096
+    height: 2304
+    video_hd: https://video.twimg.com/amplify_video/2014222657063976960/vid/avc1/1280x720/row-_H8yKnpnRZd1.mp4?tag=21
+  metrics:
+    bookmarks: 53
+    likes: 156
+    views: 16135

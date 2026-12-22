@@ -1,0 +1,60 @@
+model: genie
+source_name: Gemini Skills Genie 4 guide
+source_url: https://github.com/google-gemini/gemini-skills/tree/main/skills/genie-4-live-world
+license: Apache-2.0
+license_url: https://github.com/google-gemini/gemini-skills/blob/main/LICENSE
+change_note: Prompt strings copied unchanged from the skill's Python and JSON examples (decoded string values), Chinese translations added.
+change_note_zh: 提示词取自该 Skill 的 Python 和 JSON 示例（按字符串解码后的值原样摘录），另附中文翻译。
+prompts:
+  - id: genie-gemini-skills-001
+    title: First-person walk along a painted canal
+    title_zh: 油画运河边的第一人称漫步
+    category: worlds
+    styles: [illustration]
+    techniques: [camera, soundtrack]
+    note: 'World setup: viewpoint, place and art style, then concrete contact sounds (footsteps, water, leaves).'
+    note_zh: 世界初始化：先定视角、地点和画风，再写具体的接触类声音（脚步、水声、树叶）。
+    url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#quickstart-python-async-websocket-google-genai
+    prompt: |-
+      First-person view walking along a sunlit cobblestone canal path inside a thick impasto oil painting. Audio: footsteps on stone, water lapping against canal walls, leaves rustling in a light breeze.
+    prompt_zh: |-
+      第一人称视角，沿着阳光照耀的鹅卵石运河小径行走，置身于一幅厚涂油画之中。音频：踩在石头上的脚步声、河水拍打运河堤壁、树叶在微风中沙沙作响。
+  - id: genie-gemini-skills-002
+    title: Snow starts and lanterns light up mid-stream
+    title_zh: 中途下起雪、灯笼亮起
+    category: worlds
+    styles: []
+    techniques: [transition]
+    note: 'Mid-session steering: one short sentence changes weather and lighting while the world keeps running.'
+    note_zh: 会话中途引导：一句话就能在世界持续运行时改变天气和灯光。
+    url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#quickstart-python-async-websocket-google-genai
+    prompt: |-
+      Soft snow begins falling across the canal and lanterns light up.
+    prompt_zh: |-
+      柔软的雪花开始飘落在运河上，灯笼一一亮起。
+  - id: genie-gemini-skills-003
+    title: Rainy walk down a lantern-lit Kyoto alley
+    title_zh: 雨中漫步灯笼映照的京都小巷
+    category: worlds
+    styles: []
+    techniques: [camera, soundtrack]
+    note: The guide prefers first-person walking and physical foley over music or engine drones.
+    note_zh: 指南建议用第一人称步行视角和具体的实物音效，而不是配乐或持续的引擎声。
+    url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#1-world_setup-mandatory-first-client-event
+    prompt: |-
+      First-person walk through a lantern-lit Kyoto alley in light rain. Audio: footsteps on wet stone, rain pattering on wooden eaves.
+    prompt_zh: |-
+      第一人称漫步，穿过细雨中灯笼映照的京都小巷。音频：踩在湿石板上的脚步声、雨点敲打木屋檐。
+  - id: genie-gemini-skills-004
+    title: A merchant invites you in from the rain
+    title_zh: 商人招呼你进屋避雨
+    category: game
+    styles: []
+    techniques: [dialogue]
+    note: 'Steers in a character with a spoken line: the event, the action, then the quoted speech.'
+    note_zh: 中途插入带台词的角色：先写事件和动作，再用引号写台词。
+    url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#3-mid-session-input-steering--dialogue
+    prompt: |-
+      A wooden shop door opens ahead and a merchant waves, saying "Come in out of the rain!"
+    prompt_zh: |-
+      前方一扇木制店门打开，一位商人挥着手说：“快进来躲躲雨！”

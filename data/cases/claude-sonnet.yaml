@@ -1,0 +1,350 @@
+entries:
+- id: blueemi99-619623
+  model: claude-sonnet
+  version: '5.6'
+  category: self
+  mode: code
+  access: none
+  title: A model reflects on being a language model
+  title_zh: 模型讲述身为语言模型的感受
+  url: https://x.com/blueemi99/status/2129053747099619623
+  author: blueemi99
+  author_name: bluedev
+  platform: x
+  date: '2026-12-05'
+  description: 'A six-minute film on what being a language model feels like: galaxies of words, handwritten letters and recipes, emotion names circling a glowing sphere, with captions and sound. The creator says Sonnet 5.6 built it purely from code before public release.'
+  description_zh: 一部 6 分钟短片，讲做语言模型是什么感觉：词语星云、手写信和食谱、围着发光球体的情绪词，配字幕和声音。作者称由尚未发布的 Sonnet 5.6 纯代码完成。
+  craft: Ask the model an open question about itself and let fragments of human writing become the imagery.
+  craft_zh: 向模型问一个关于它自己的开放问题，让人类的文字片段变成画面。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129053529121738752/img/585Ty-8ZrxhYM-ZH.jpg
+    video: https://video.twimg.com/amplify_video/2129053529121738752/vid/avc1/480x270/hjU9LwG1qSQaDV3O.mp4?tag=29
+    duration: 353
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2129053529121738752/vid/avc1/1280x720/UdZOlFYav3lndGJu.mp4?tag=29
+  metrics:
+    bookmarks: 188
+    likes: 410
+    views: 23497
+- id: rezait00-364102
+  model: claude-sonnet
+  version: '5.6'
+  category: action
+  mode: code
+  access: none
+  title: Rainbow fighter paints color into a grayscale brawl
+  title_zh: 彩色斗士把黑白世界打出颜色
+  url: https://x.com/RezAIT00/status/2126412815162364102
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-11-27'
+  description: A 50-second 3D fight where a rainbow-trailing character clashes with a monochrome opponent, splashing color over a grey city. Claude Sonnet 5.6 (next) produced every frame and sound in code, without imported assets, media generators or subagents.
+  description_zh: 50 秒 3D 打斗：拖着彩虹轨迹的角色对战黑白对手，把灰色城市打得色彩四溅。画面和声音全由 Claude Sonnet 5.6（next）写代码生成，没用任何素材、生成模型或子代理。
+  craft: Build a fight on one visual rule, color against no color, so every hit reads and reshapes the set.
+  craft_zh: 给打斗定一条视觉规则：彩色对黑白，每一击都看得清，还能改变场景。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - camera
+  - soundtrack
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126412740843417600/img/76icaesgCMv90mJ3.jpg
+    video: https://video.twimg.com/amplify_video/2126412740843417600/vid/avc1/480x270/NUFUGTYfIpu6O32Z.mp4?tag=29
+    duration: 50
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126412740843417600/vid/avc1/1280x720/cc8DoST_lATpIbvp.mp4?tag=29
+  metrics:
+    bookmarks: 140
+    likes: 327
+    views: 22562
+- id: snooptyx-810890
+  model: claude-sonnet
+  version: '5.6'
+  category: worlds
+  mode: code
+  access: none
+  title: Floating-island sakura city built entirely in Blender
+  title_zh: Blender 搭出樱花浮空岛之城
+  url: https://x.com/SnooptyX/status/2134376317298810890
+  author: SnooptyX
+  author_name: Maximilian Haskell
+  platform: x
+  date: '2026-12-19'
+  description: A flight over a Japanese-style city of red bridges, cherry blossoms, floating islands and a snowy peak dips to a tea setting by the water. The creator says an early-access Sonnet 5.6 built it in Blender, with the sound also written as code.
+  description_zh: 镜头飞过红桥、樱花、浮空岛和雪山环绕的和风城市，再落到水边茶席。作者称是灰度到的 Sonnet 5.6 在 Blender 里搭的，声音也是代码写的。
+  craft: Alternate city-wide aerials with an intimate tabletop close-up to make a generated world feel lived in.
+  craft_zh: 城市大全景和桌面小特写交替出现，代码生成的世界才有生活气。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - soundtrack
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134376198243504128/img/0dtyJ31dUmgmdiZB.jpg
+    video: https://video.twimg.com/amplify_video/2134376198243504128/vid/avc1/480x270/y81XqsiImTnPnL3S.mp4?tag=16
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2134376198243504128/vid/avc1/1280x720/2IR9Ex5GW8Rubh3Y.mp4?tag=16
+  metrics:
+    bookmarks: 94
+    likes: 269
+    views: 28388
+- id: babaohuang-449526
+  model: claude-sonnet
+  version: '5.6'
+  category: history
+  mode: code
+  access: none
+  title: Old Summer Palace rebuilt, then burned, in code
+  title_zh: 代码复原圆明园，再现焚毁
+  url: https://x.com/babaohuang/status/2132660321609449526
+  author: babaohuang
+  author_name: 黄八宝
+  platform: x
+  date: '2026-12-15'
+  description: A nine-and-a-half-minute captioned documentary flies over a 3D reconstruction of the Yuanmingyuan, from its maze and lakes to the fire that destroyed it. The creator says an early-access Sonnet 5.6 made it over two nights.
+  description_zh: 9 分 39 秒的字幕纪录片：俯瞰复原出的圆明园黄花阵迷宫和湖景建筑群，最后是焚毁它的那场大火。作者称全片由灰度版 Sonnet 5.6 花两个晚上做完。
+  craft: Tour a reconstructed site place by place with captions, then save its destruction for the end.
+  craft_zh: 先配字幕带观众逐处游览复原场景，最后才呈现它被焚毁，反差更强。
+  styles:
+  - cg3d
+  - documentary
+  techniques:
+  - camera
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg
+    video: https://video.twimg.com/amplify_video/2132642648079192065/vid/avc1/480x270/-m-qhc8Lp4bHQG-f.mp4?tag=29
+    duration: 579
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132642648079192065/vid/avc1/1280x720/GHjxO2hpz-ub30nC.mp4?tag=29
+  metrics:
+    bookmarks: 157
+    likes: 252
+    views: 45860
+- id: jimosax-063736
+  model: claude-sonnet
+  version: '5.6'
+  category: story
+  mode: code
+  access: none
+  title: Girl with a lantern meets a giant fox
+  title_zh: 提灯女孩与月下巨狐
+  url: https://x.com/Jimosax/status/2129306111300063736
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-12-05'
+  description: In vertical storybook scenes, a red-hooded child with a lantern wades past a mossy animal-shaped mound and meets a huge fox that lowers its head to her under the moon. Sonnet 5.6 made it purely in code in 46 minutes, without Blender or game engines.
+  description_zh: 竖屏绘本风画面：红帽小孩提灯涉水，经过长满草木、形似动物的小丘，月下一只巨狐向她低下头。作者称 Sonnet 5.6 纯代码花 46 分钟做成，没用 Blender 或游戏引擎。
+  craft: Set a tiny lantern-bearer against a towering gentle creature so a storybook moment reads at a glance.
+  craft_zh: 用小小的提灯人对比温柔的庞然大物，绘本感一眼就出来。
+  styles:
+  - illustration
+  techniques:
+  - vertical
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129304007848210433/img/uWuzfagMdqW-W0R2.jpg
+    video: https://video.twimg.com/amplify_video/2129304007848210433/vid/avc1/320x568/mX7T-6ufn0vC3u_3.mp4?tag=29
+    duration: 10
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2129304007848210433/vid/avc1/720x1280/Qe6Hbx9Xi4EnPIHa.mp4?tag=29
+  metrics:
+    bookmarks: 97
+    likes: 181
+    views: 12745
+- id: rezait00-489017
+  model: claude-sonnet
+  version: '5.6'
+  category: history
+  mode: code
+  access: none
+  title: Army ants form a living bridge and nest
+  title_zh: 行军蚁搭起活体桥梁与蚁巢
+  url: https://x.com/RezAIT00/status/2128470679649489017
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-03'
+  description: A macro-style nature film follows swarming ants across the forest floor, builds toward their living bridge and shows a cut-away nest full of white brood. Claude Sonnet 5.6 (next) made the whole square video in code.
+  description_zh: 微距自然纪录片：蚁群在林地上铺开、架起活体桥梁，还能看到装满白色幼体的蚁巢剖面。整支方形视频由 Claude Sonnet 5.6（next）写代码生成。
+  craft: Frame code-built swarms at macro scale with warm light and shallow focus so they read like nature footage.
+  craft_zh: 代码做的群体动画用微距、暖光和浅景深来拍，就很像自然纪录片。
+  styles:
+  - documentary
+  - cg3d
+  techniques:
+  - camera
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz.jpg
+    video: https://video.twimg.com/amplify_video/2128470620945960960/vid/avc1/320x320/CfSdjl0wlSnjy9Dv.mp4?tag=29
+    duration: 24
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2128470620945960960/vid/avc1/720x720/XW2auybR-AS3M9Sk.mp4?tag=29
+  metrics:
+    bookmarks: 47
+    likes: 139
+    views: 5295
+- id: filicroval-968096
+  model: claude-sonnet
+  version: '5.6'
+  category: self
+  mode: code
+  access: none
+  title: Kintsugi cracks turn into a planet-scale teaser
+  title_zh: 金缮裂纹化作星球的自制预告
+  url: https://x.com/filicroval/status/2129343493310968096
+  author: filicroval
+  author_name: filipe
+  platform: x
+  date: '2026-12-05'
+  description: A 15-second concept teaser moves from a gold-mended blue plate to a molten sphere and a dawn-lit planet before showing the name Sonnet 5.6. Prompted to announce itself, the model added a note that the piece is fan-made, not official.
+  description_zh: 15 秒概念预告：金缮修补的蓝盘过渡到熔岩球体和晨曦中的星球，最后打出 Sonnet 5.6。作者让模型给自己做发布视频，模型在片尾注明这是爱好者作品、非官方发布。
+  craft: Carry one circular shape through three materials so a short teaser feels like a single transformation.
+  craft_zh: 让同一个圆形依次换三种材质，短短的预告就像一次完整蜕变。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129343291548180480/img/MRIhW9DH-QkFxYpB.jpg
+    video: https://video.twimg.com/amplify_video/2129343291548180480/vid/avc1/480x270/JlR4fKKWZY3nyxG6.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2129343291548180480/vid/avc1/1280x720/jnBwpxtmWDCVDt70.mp4?tag=29
+  metrics:
+    bookmarks: 24
+    likes: 98
+    views: 7411
+- id: rezait00-930518
+  model: claude-sonnet
+  version: '5.6'
+  category: story
+  mode: code
+  access: none
+  title: Lonely tall ship through calm, fog and night
+  title_zh: 孤帆穿越晴海、浓雾与夜色
+  url: https://x.com/RezAIT00/status/2127825391544930518
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-01'
+  description: A tall ship sails open blue water, slips into thick fog and glows with lamps after dark. Claude Sonnet 5.6 (next) built every image and sound from code, with no photos, ready-made models or recordings.
+  description_zh: 高桅帆船驶过蓝色海面，钻进浓雾，入夜后亮起灯火。画面和声音都由 Claude Sonnet 5.6（next）用代码生成，没用任何照片、现成模型或录音。
+  craft: Take one subject through clear, foggy and night conditions to show off water, light and atmosphere.
+  craft_zh: 让同一艘船经历晴天、浓雾和黑夜，水面、光线和气氛都能展示出来。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127823813031477248/img/oF8fY-oTcFHKofZb.jpg
+    video: https://video.twimg.com/amplify_video/2127823813031477248/vid/avc1/480x270/XtraxzZxOxbyePt8.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127823813031477248/vid/avc1/1280x720/sEqPODMTTpOWN8Re.mp4?tag=29
+  metrics:
+    bookmarks: 23
+    likes: 98
+    views: 7303
+- id: imjustnewatai-335466
+  model: claude-sonnet
+  version: '5.6'
+  category: story
+  mode: code
+  access: none
+  title: Silhouette cowboy gallops into a crimson sunset
+  title_zh: 剪影牛仔策马奔向落日
+  url: https://x.com/imjustnewatai/status/2128065996481335466
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-12-02'
+  description: A cowboy silhouette gallops past telegraph poles and across mirror-like shallows as the sky deepens from gold to crimson. The creator says Claude Sonnet 5.6 animated the 90-second ride from a simple request.
+  description_zh: 牛仔剪影策马掠过电线杆、踏过倒映天空的浅水，天色由金黄转为绯红。作者称这段 90 秒动画由 Claude Sonnet 5.6 按一个简单要求做出。
+  craft: Flat silhouettes against layered gradient skies look polished without detailed character modelling.
+  craft_zh: 纯剪影配分层渐变天空，不用精细建模也很好看。
+  styles:
+  - motion
+  - illustration
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128065920761245696/img/lV1BFq_Lkcfqv04u.jpg
+    video: https://video.twimg.com/amplify_video/2128065920761245696/vid/avc1/480x270/INtbUJcNbi9gR9it.mp4?tag=29
+    duration: 90
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128065920761245696/vid/avc1/1280x720/PTXSH5XDJJo1Y5zi.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 71
+    views: 3850
+- id: exitcode0dev-260301
+  model: claude-sonnet
+  version: '5.6'
+  category: explainer
+  mode: code
+  access: partial
+  title: One unbroken zoom from silicon atom to orbit
+  title_zh: 一镜到底：从硅原子拉到地球轨道
+  url: https://x.com/exitcode0dev/status/2129798514855260301
+  author: exitcode0dev
+  author_name: ExitCode ZERO
+  platform: x
+  date: '2026-12-07'
+  description: A single 58-second shot pulls back from chip circuitry to a laptop on a desk, a city and finally Earth, with a scale readout throughout. Claude Sonnet 5.6 wrote all visuals and sound as code, rendered on the creator's laptop GPU.
+  description_zh: 58 秒一镜到底：从芯片线路拉远到书桌上的笔记本、城市灯火，直到地球入画，左下角一直标着尺度。画面和声音都由 Claude Sonnet 5.6 写代码生成，用作者的笔记本显卡渲染。
+  craft: Keep a live scale readout on screen so a powers-of-ten zoom stays legible across sixteen orders of magnitude.
+  craft_zh: 画面角落实时标注尺度，跨 16 个数量级的拉远才看得懂。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - onetake
+  - soundtrack
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129751715817893888/img/-alz90gcxrsi-qlt.jpg
+    video: https://video.twimg.com/amplify_video/2129751715817893888/vid/avc1/320x400/69kUOjaEqTiFxVl_.mp4?tag=29
+    duration: 58
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2129751715817893888/vid/avc1/720x900/cnckx12sqfLic_Kh.mp4?tag=29
+  metrics:
+    bookmarks: 19
+    likes: 64
+    views: 2375

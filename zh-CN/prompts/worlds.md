@@ -1,14 +1,82 @@
-# 🧊 3D、着色器与世界
+# 🌍 世界观、3D 与风景
 
-[← 返回列表](../../README.zh-CN.md) · [English](../../prompts/worlds.md) · **简体中文**
+[← 返回首页](../../README.zh-CN.md) · [English](../../prompts/worlds.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=worlds&lang=zh)
 
-3D 场景、镜头穿梭、模拟、着色器和宇宙尺度缩放。 共 15 条，按收藏数排序。
+穿越飞行、3D 场景、模拟、风景、建筑和梦境空间。 共 67 个，按收藏数排序。
+
+跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
+
+## 视频生成模型做的
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1PARxBUENH/"><img src="https://i0.hdslb.com/bfs/archive/a60b676ef6b0abdc7ee54338d43e04b669902836.jpg@640w.webp" alt="雨窗侧脸、风暴灯塔与雷电之城" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1parxbuenh&amp;lang=zh">雨窗侧脸、风暴灯塔与雷电之城</a></b><br><sub>Kling · @何止维 · 🔖 2.7k</sub><br>几组细节很满的可灵画面：雨夜车窗旁的女子侧脸、被巨浪拍打的灯塔、城市上空密布的闪电，每个画面都附中英文提示词。</td><td width="33%" valign="top"><a href="https://x.com/kodama_aiojisan/status/2124344622327689338"><img src="https://pbs.twimg.com/amplify_video_thumb/2124331335510810624/img/Bd-g0bS7cvDJ3yiC.jpg" alt="Blender 画面变黄昏东京航拍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kodama_aiojisan-689338&amp;lang=zh">Blender 画面变黄昏东京航拍</a></b><br><sub>Gemini Omni 1.2 · @kodama_aiojisan · 🔖 2.3k</sub><br>黄昏时分掠过亮灯高楼、飞向东京塔的航拍：先在 Colab 上用 Blender 渲染，再交给 Gemini Omni 1.2 Flash 生成，全程在 Antigravity 里完成。画面标注了日本 PLATEAU 城市模型。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-009126&amp;lang=zh">用土耳其湿拓画拍国家宣传片</a></b><br><sub>Kling 4.5 · @ozansihay · 🔖 2.1k</sub><br>用土耳其传统湿拓画（ebru）拍国家宣传片：少女塔浮在流动的蓝色颜料上，梳子划过红色墨点，最后化成一朵郁金香。30 秒画面只用一段提示词让可灵 4.5 生成，旁白用 ElevenLabs。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/venturetwins/status/1992725268855968071"><img src="https://pbs.twimg.com/amplify_video_thumb/1992725046331371520/img/KBidKuGzUdxRcQFo.jpg" alt="首尾帧做出室内改造延时" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-968071&amp;lang=zh">首尾帧做出室内改造延时</a></b><br><sub>Veo 3.1 · @venturetwins · 🔖 1.8k</sub><br>快放画面里，工人一点点在空房间里搭起树屋阁楼等新布置。先用 Nano Banana Pro 在空房照片上画出成品，再把前后两张图交给 Veo 3.1 当首尾帧，补出施工过程。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Dit36sETc/"><img src="https://i0.hdslb.com/bfs/archive/a5de272b5a60d498dcb695f4042111acb1bb218b.jpg@640w.webp" alt="中式色卡：雪宫、荷叶与蓝夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1dit36setc&amp;lang=zh">中式色卡：雪宫、荷叶与蓝夜</a></b><br><sub>Vidu · @Vidu-AI · 🔖 1.7k</sub><br>把九组传统中式配色各拍成一个 Vidu 镜头：宫墙落雪、仰拍荷叶、大漠驼队、雪夜宫城等，画面上附提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/leaf_sanren/status/2126944249136730359"><img src="https://pbs.twimg.com/amplify_video_thumb/2126733066127499264/img/LyjNITzjS6Fc_fnj.jpg" alt="维港穿越机航拍的两版对比" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-730359&amp;lang=zh">维港穿越机航拍的两版对比</a></b><br><sub>Gemini Omni · @leaf_sanren · 🔖 1.4k</sub><br>两条维港夜景航拍用同一套地图数据和 Colab 显卡：能看参考视频动态的 Antigravity 让镜头贴水疾飞再猛然拉升，只能抽帧看图的 Claude Code 版则又平又慢。Blender 预演再由 Gemini Omni 转成实拍质感，帖子给出相机参数和提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Artedeingenio/status/1953804191677170039"><img src="https://pbs.twimg.com/amplify_video_thumb/1953804044754997248/img/sEYDrPMY8kj99JD3.jpg" alt="线稿城市长成彩色车流街景" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-170039&amp;lang=zh">线稿城市长成彩色车流街景</a></b><br><sub>Midjourney Video 1 · @Artedeingenio · 🔖 821</sub><br>俯瞰十字路口，钢笔线稿逐渐长成色彩浓烈、车流涌动的街景。用 Midjourney V1 视频功能，线稿做首帧，再用编辑器改出的成品图做尾帧。</td><td width="33%" valign="top"><a href="https://x.com/GeekCatX/status/2091813717721940275"><img src="https://pbs.twimg.com/amplify_video_thumb/2091794659618197504/img/vhM-aDWzPHSQosES.jpg" alt="樱花树下的治愈系日式小店" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geekcatx-940275&amp;lang=zh">樱花树下的治愈系日式小店</a></b><br><sub>Hailuo (MiniMax H3) H3 · @GeekCatX · 🔖 574</sub><br>MiniMax H3 生成的慢生活画面：樱花树下的绿色小咖啡店，门前停着自行车、摆满花盆，画面几乎静止，看着很放松。提示词发在评论区。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2133494409102831873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133484563410382848/img/qWph5jva3uvDvSGr.jpg" alt="红色飞机一路飞向太空的无缝循环" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-831873&amp;lang=zh">红色飞机一路飞向太空的无缝循环</a></b><br><sub>Kling 4.5 · @studio_yebisu · 🔖 397</sub><br>78 秒无缝循环：一架红色小飞机穿过水晶般的通道和光环，一路飞到地球轨道。作者说只拼接了 3 条可灵 4.5 Preview 长镜头，特意多做场景切换来考验模型，环境音也卡得很准。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/vastxie/status/2133357152974844198"><img src="https://pbs.twimg.com/amplify_video_thumb/2133356408125239296/img/3OzEI5U2VA7GyKIf.jpg" alt="水墨长镜头：红伞行人过石桥" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vastxie-844198&amp;lang=zh">水墨长镜头：红伞行人过石桥</a></b><br><sub>Muse Video 2 · @vastxie · 🔖 275</sub><br>同一段水墨长镜头，不给参考图，上面是 Muse Video 2（30 秒），下面是 Kling 4.5（45 秒）：红伞行人穿过山崖、石桥和瀑布。提示词全文贴在评论里。</td><td width="33%" valign="top"><a href="https://x.com/axsauer/status/2130715552788230307"><img src="https://pbs.twimg.com/amplify_video_thumb/2130715268858916864/img/rlWtMlLlzoHzZEiD.jpg" alt="灰模飞行渲成写实弗莱堡，还有巨型猞猁" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=axsauer-230307&amp;lang=zh">灰模飞行渲成写实弗莱堡，还有巨型猞猁</a></b><br><sub>FLUX Video 3.1 · @axsauer · 🔖 84</sub><br>左边是简单的 3D 灰模飞行，右边变成阳光下的弗莱堡：屋顶、城门塔楼、林荫道，还有一只巨型猞猁扒在塔上。作者是 FLUX 3.1 Video 项目负责人，把模型当渲染器用，再配参考图控制画面。</td><td width="33%" valign="top"><a href="https://x.com/KanaWorks_AI/status/1968937683415408677"><img src="https://pbs.twimg.com/amplify_video_thumb/1968935212735414273/img/lNXUMJxK8ywjqEEC.jpg" alt="六个模型同画星空天马群" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kanaworks_ai-408677&amp;lang=zh">六个模型同画星空天马群</a></b><br><sub>Luma Ray 3 · @KanaWorks_AI · 🔖 37</sub><br>白色天马群踏着发光的海面冲向星空，分别由 Ray3、可灵 2.1、Hailuo 02、Veo 3、Runway Gen-4 和 Seedance Pro 1 用同一提示词、同一首帧生成，各跑 5 次只放最好的一条。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1987630042185072882"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1987630022648045568/pu/img/pdAnPNmwpzWp5xBm.jpg" alt="日本老街屋顶从黄昏到入夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-072882&amp;lang=zh">日本老街屋顶从黄昏到入夜</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 23</sub><br>固定大景俯看瓦顶、晾晒的衣物和远处电车，天色由粉转蓝，灯笼和窗户一盏盏亮起。Luma Ray3 做的延时片段，帖子里附提示词。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1992703471368216816"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1992703452292546561/pu/img/TCbQ8jNWiqP-5iSx.jpg" alt="变色森林里与影子同行" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-216816&amp;lang=zh">变色森林里与影子同行</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 19</sub><br>男子走进雾气弥漫、藤根倒垂的森林，树叶由红变蓝再变绿，前方有像他的影子在游走。Luma Ray3 生成，帖子里有提示词。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1985640685760823708"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1985640664831328256/pu/img/CtHE8PZUh9p1yENN.jpg" alt="日出云海边打坐的年轻僧人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-823708&amp;lang=zh">日出云海边打坐的年轻僧人</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 16</sub><br>年轻僧人盘坐在崖边，经幡在身旁飘动，小鸟落在附近，脚下云雾填满山谷。Luma Ray3 生成，帖子附提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/churvikv/status/2115009555364975049"><img src="https://pbs.twimg.com/amplify_video_thumb/2115009204968620032/img/7l8g1eD4AVBw3o2Q.jpg" alt="贴着河面穿越到秋色中的城堡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=churvikv-975049&amp;lang=zh">贴着河面穿越到秋色中的城堡</a></b><br><sub>Wan 3 · @churvikv · 🔖 4</sub><br>10 秒穿越机视角：贴着碧绿河水掠过秋天的树林，再抬升到洒满阳光的童话城堡。用 Wan 3 和 GPT Image 2.5 Flare 在 ImagineArt 上制作，视频提示词在原帖里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/double_burger_2/status/2134253834126172298"><img src="https://pbs.twimg.com/amplify_video_thumb/2134253079801245696/img/MReA5nQ8jpqDyi4t.jpg" alt="彩墨炸开变成彩虹巨鱼" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=double_burger_2-172298&amp;lang=zh">彩墨炸开变成彩虹巨鱼</a></b><br><sub>Seedance 2.6 · @double_burger_2 · 🔖 4</sub><br>少年挥笔甩出红色与彩虹色颜料，最后在海边村庄上空化成一条巨鱼。同一张首帧和 30 秒提示词分别交给 Seedance 2.6（上）和 Kling 4.5（下）对比。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/aivideo/comments/1xlbsb6/i_had_a_dream_then_i_generated_it_the_backrooms/"><img src="https://external-preview.redd.it/b3Ixcjk2ZGd1MXpoMVB829uTMqccxNTBTixzfMrhfF8Hnns_0XN51mQh2ycJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=008f111db1c3f6ef99513e35599bb8dc7dfa0c2f" alt="水上滑梯漂进无尽的后室走廊" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamifonly-1xlbsb6&amp;lang=zh">水上滑梯漂进无尽的后室走廊</a></b><br><sub>Seedance · u/IamIfOnly · ♥ 5.1k</sub><br>两个人坐着皮筏大笑，水道把他们从彩球走廊冲进黑暗拱洞，再冲进黄色办公走廊，像是筏头的运动相机拍的。作者说灵感来自一个梦。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1rjo1ri/i_of_the_storm/"><img src="https://external-preview.redd.it/eDY2Yng4c2JxdG1nMX8fqsPYvj7JnTMbhO-Ln47KQLDg1HBOZC_7_o5E47dr.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9390f5255d1152da823d50b30673fd58224f011c" alt="风暴与海浪汇成一只巨眼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dropdeadlegs84-1rjo1ri&amp;lang=zh">风暴与海浪汇成一只巨眼</a></b><br><sub>Midjourney Video · u/Dropdeadlegs84 · ♥ 3.2k</sub><br>油画般的海岸风景里，翻涌的云和浪卷成一只俯瞰小路的巨眼，用 Midjourney 视频让它动了 5 秒。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1x9h9av/driving_under_the_influence/"><img src="https://external-preview.redd.it/Mzl4YW96eXY1YndoMZ3HK8q7hzxjpmx_jNvUI2mlanto4PPwbvs1kVAZHSk6.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4811c63219a0a320d6aa1754fbee39fb593fbc31" alt="开车驶入扭曲变形的超现实公路" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1x9h9av&amp;lang=zh">开车驶入扭曲变形的超现实公路</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 2.5k</sub><br>双手握着方向盘，挡风玻璃外的路不断扭成柱廊和缠绕的钢架结构。16 秒竖屏 Midjourney 视频。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1vc2z2s/transcending_the_body/"><img src="https://external-preview.redd.it/amljMGlxcnRvbWdoMZkxrV63gi7Kvi7mt8uPnqfTG2lBJj5o88vBtoeXBZpW.png?width=320&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2fb20d6352d5473e6456da8a145f2bf6b02ccd24" alt="花朵肋骨与镜面湖的超现实梦境" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1vc2z2s&amp;lang=zh">花朵肋骨与镜面湖的超现实梦境</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.6k</sub><br>31 秒竖屏超现实短片，主题是超脱肉身：一群女子俯向橙红色花丛，一个人影的躯干化作缀满花朵的肋骨，最后落在静止的山间湖面。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1wi85by/for_anyone_wondering_how_i_manage_to_do_this/"><img src="https://external-preview.redd.it/OWluenowaWh1eHBoMbOEAuNyBn8r_xymiuN8dIAn5xNBzt6a6UIPaIHVEDuh.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3a8bc6b8b9f5d843a42218e28ca4118ca9e261a4" alt="把 AI 环绕镜头变成高斯泼溅模型" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=manyad6225-1wi85by&amp;lang=zh">把 AI 环绕镜头变成高斯泼溅模型</a></b><br><sub>Hailuo (MiniMax H3) · u/Many-Ad-6225 · ♥ 1.5k</sub><br>先让 MiniMax 生成一段绕着静止角色转一圈的视频，再用 COLMAP 从抽出的帧里解算相机位置，最后导入高斯泼溅软件得到 3D 模型。原帖给了完整步骤和视频提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1xxxdqc/driving_on_bad_news/"><img src="https://external-preview.redd.it/Z2JnaWc2ZW9yMDJpMbnAzpy5o6G3k8kuTDFiYi7JiouxhQ9x1zo_ATt0Pjrm.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=de5d01ea0a3edcd6dcc9a2922ccaaf1235d5f905" alt="第一视角开车，高速路卷到头顶" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1xxxdqc&amp;lang=zh">第一视角开车，高速路卷到头顶</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.4k</sub><br>18 秒竖屏主观镜头：坐在驾驶位上，看着挤满车的高速路向上卷曲折叠，像整座城市对折过来。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1uwx3hp/angelic_visions/"><img src="https://external-preview.redd.it/MDYzY2kwZDAyY2RoMYzmka_7xzNGZUuhwtyUMRJUdE5RIRw5MPwoyrvDbLt7.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=956c55ffd91fff7b9b8579854788d49040e6b485" alt="复古舞台质感的天使群像幻境" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1uwx3hp&amp;lang=zh">复古舞台质感的天使群像幻境</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.3k</sub><br>20 秒竖屏幻象：长着翅膀的雕像般人影围着一个坐着的旁观者，最后被发光的几何线条框住。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1wwo7uu/flooded_rooms/"><img src="https://external-preview.redd.it/aG1oY25mbDZmOXRoMUATM9FunrhmRcSd3-X_eJ8933QI_c2gH-uDKSMevmfs.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9aa22184e6ab7b4e7ca98c93e3572ae9ab58c38d" alt="海水灌满宫殿与房间的梦境" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hauntedplayback-1wwo7uu&amp;lang=zh">海水灌满宫殿与房间的梦境</a></b><br><sub>Midjourney Video 8.2 · u/HauntedPlayback · ♥ 1.2k</sub><br>93 秒竖屏超现实组画：华丽的大厅、拱门和安静的房间里涌进翻滚的海浪与云层。用 Midjourney 制作（作者标注 V8.2），配乐是作者自己写的。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1vd15nn/the_inner_ego/"><img src="https://external-preview.redd.it/a3RlOTZ5d2JldWdoMUzgDPo9FmmIIVRviULFtfYdUnDjvrQZ3fr6IGdcAQTC.png?width=320&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=836e1b9a094944cac5fe1d339a0e60f5e1fdc86b" alt="钴蓝色复古梦境里的金字塔与仪式" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1vd15nn&amp;lang=zh">钴蓝色复古梦境里的金字塔与仪式</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.2k</sub><br>34 秒竖屏梦境短片：帆布似的金字塔前站着戴太阳面具的孩子，还有脸上像缝了线的女子和蓝光里起舞的白衣人。</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1twcn1j/hello_is_what_a_mirror_says/"><img src="https://external-preview.redd.it/Z3hlcHRrazZ4NjVoMWuO9TyC17nT0DubhWdAuHxIJOZqSqOV4XMKgZd3xQOA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b90600ab214454f8a054e096f1fcd606bde09edd" alt="印象派油画村庄里的镜像人群" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mueducationresearch-1twcn1j&amp;lang=zh">印象派油画村庄里的镜像人群</a></b><br><sub>Midjourney Video · u/mueducationresearch · ♥ 1.1k</sub><br>74 秒竖屏短片，画面像厚涂的印象派油画：从湖边人群和水中倒影，走到窄巷和挤满人的山坡石阶。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1yml5zj/overwhelmed/"><img src="https://external-preview.redd.it/cG81YnpvNDJwejdpMYRGRSFiCP4MdOzqKILrs5DIzQoM1UtoEap5eP9DODPY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=69e4a7b9a4065143b826383d6418b182a12e69b9" alt="开车时立交桥层层叠成漩涡" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1yml5zj&amp;lang=zh">开车时立交桥层层叠成漩涡</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 302</sub><br>20 秒竖屏第一视角驾驶：匝道和高架桥不断叠加，绕着挡风玻璃往里收，整座城市像要压过来。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1yndh2n/tsu/"><img src="https://external-preview.redd.it/cmJpYXZqcmJvNjhpMTqJ4FYAciGtjKlcaP3SfHJA34kLiRd_m-bnEOcXAZsb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=05c6fabdb2e08c7ef75e583cbf4baaab3b38ab48" alt="环形外星飞船悬在怒海上蓄能" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sharpdress176-1yndh2n&amp;lang=zh">环形外星飞船悬在怒海上蓄能</a></b><br><sub>Midjourney Video · u/SharpDress176 · ♥ 160</sub><br>16 秒短镜头，取材自作者一场外星飞船放出海啸的噩梦：巨大的环形飞船悬在海面上蓄能，随后爆成一片白光。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1yhu8p2/in_the_future/"><img src="https://external-preview.redd.it/d2JocnlxM2t3czZpMQkPj590OZ1EwX8iWw49ag_ozJDMc3_RLZWMm2dTehIh.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf92130cb65e6ebdaafea1feff47584fe13d56a" alt="黑白未来里巨型飞船下的人影" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=garywray-1yhu8p2&amp;lang=zh">黑白未来里巨型飞船下的人影</a></b><br><sub>Midjourney Video · u/GaryWray · ♥ 121</sub><br>101 秒黑白组画：庞大的飞船和工业平台，压在三三两两的小人影上方。</td>
+</tr>
+</table>
+
+## 代码成片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/anmoltukrel/status/2135147978532737435"><img src="https://pbs.twimg.com/amplify_video_thumb/2135131839073280000/img/sGPVVIlaWjJhkxY3.jpg" alt="骑车穿越纯代码复刻的曼哈顿" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anmoltukrel-737435&amp;lang=zh">骑车穿越纯代码复刻的曼哈顿</a></b><br><sub>Claude Opus 5.6 · @anmoltukrel · 🔖 5.6k</sub><br>主角解锁共享单车，穿过褐石公寓和停满车的街道，远处是帝国大厦。这座能在浏览器里骑行探索的曼哈顿，由一百多个 Opus 5.6 智能体协作写代码搭成。</td><td width="33%" valign="top"><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg" alt="肥皂泡牛顿摆等超现实小场景" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dalucasgonzalez-972190&amp;lang=zh">肥皂泡牛顿摆等超现实小场景</a></b><br><sub>Claude Opus 5.6 · @DaLucasGonzalez · 🔖 896</sub><br>几组写实到像实拍的超现实小场景：肥皂泡做的牛顿摆、剪刀剪水龙头的水流、夕阳下悬在鸡蛋上方的叉子。作者让 Opus 5.6 反复改进，写代码加 3D 软件花了 8 到 12 小时。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135191531745382474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135191302245634048/img/Vv7ox29ZCx5jxMbU.jpg" alt="用真实地图数据拼出京都四季片头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-382474&amp;lang=zh">用真实地图数据拼出京都四季片头</a></b><br><sub>Claude Opus 5.6 · @studio_yebisu · 🔖 834</sub><br>剧集片头风格的京都 3D 巡礼：用国土地理院高程数据和约 47 万栋建筑的地图搭出城市，按方位分配四季，配原创音乐。作者只提了 5 行要求，约 3 个半小时出片，大部分时间花在渲染上。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/gabrielchua/status/2131510090822029437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg" alt="一只蝴蝶从花丛一路飞到太空" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-029437&amp;lang=zh">一只蝴蝶从花丛一路飞到太空</a></b><br><sub>GPT 6.3 · @gabrielchua · 🔖 433</sub><br>让 GPT-6.3 Astra 跟世界打个招呼，它交出一段红蝴蝶之旅：从阳光下的花丛出发，穿过巨大的黄铜太阳系仪，最后随蝶群飞到夜色中的地球上空。作者称一次成片，并公开了提示词。</td><td width="33%" valign="top"><a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" alt="水墨中国龙穿行云雾群山" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=j4kcdq-925694&amp;lang=zh">水墨中国龙穿行云雾群山</a></b><br><sub>GPT 6.3 · @j4kcdq · 🔖 256</sub><br>金角黑龙从红日下的水墨群山里扑面而来，身躯卷起时像一笔浓墨。作者称这是 GPT-6.3 Astra 纯用代码做出来的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-109991&amp;lang=zh">带编号机关的霓虹连锁反应装置</a></b><br><sub>Claude Fable 5.5 · @imjustnewatai · 🔖 215</sub><br>彩色多米诺、投石机、铜锣依次触发，发光的 3D 装置上每一站都标着第几关、共 13 关。作者只用一句话让 Claude Fable 5.5 做出复杂物理和华丽特效，再让它剪成一分钟视频。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mulight/status/2132084621676630219"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083896292696065/img/1gZteBCXNKwR3Heg.jpg" alt="用 Blender 复刻苏州东方之门航拍" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mulight-630219&amp;lang=zh">用 Blender 复刻苏州东方之门航拍</a></b><br><sub>GPT 6.3 · @Mulight · 🔖 208</sub><br>上下分屏对照：上面是黄昏时分拍摄苏州东方之门的原片，下面是沿同一航线运镜的三维复刻。作者称只给了 Codex 这段素材，GPT-6.3 十几分钟就在 Blender 里还原出场景和运镜。</td><td width="33%" valign="top"><a href="https://x.com/Dimillian/status/2132850781275505054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132850451800285184/img/QDinj2zTl_0TVlhw.jpg" alt="室内泳池，水上水下都逼真" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dimillian-505054&amp;lang=zh">室内泳池，水上水下都逼真</a></b><br><sub>GPT 6.3 · @Dimillian · 🔖 192</sub><br>漂满玩具的室内泳池，镜头分别在池边和贴着水面处拍摄，还潜到水下往上看。作者称 GPT-6.3 Astra 先研究参考视频来做走跑跳游的动作，又研究水下摄影来写水下着色器。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-937630&amp;lang=zh">深海水母群与太空海水玻璃方块</a></b><br><sub>Claude Opus 5.6 · @studio_yebisu · 🔖 147</sub><br>用 C++ 做的十场景演示：深海里发光的水母群、漂在太空中装着海水的玻璃方块，约 9600 万个多边形，没有任何实拍素材。作者称 Opus 5.6 花约 6 小时完成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/SnooptyX/status/2134376317298810890"><img src="https://pbs.twimg.com/amplify_video_thumb/2134376198243504128/img/0dtyJ31dUmgmdiZB.jpg" alt="Blender 搭出樱花浮空岛之城" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=snooptyx-810890&amp;lang=zh">Blender 搭出樱花浮空岛之城</a></b><br><sub>Claude Sonnet 5.6 · @SnooptyX · 🔖 94</sub><br>镜头飞过红桥、樱花、浮空岛和雪山环绕的和风城市，再落到水边茶席。作者称是灰度到的 Sonnet 5.6 在 Blender 里搭的，声音也是代码写的。</td><td width="33%" valign="top"><a href="https://x.com/EnvolDev/status/2135148353919050235"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148242258341888/img/WL9SmGqKIJfR_18H.jpg" alt="四个模型同题渲染翡翠巨浪冲浪" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=envoldev-050235&amp;lang=zh">四个模型同题渲染翡翠巨浪冲浪</a></b><br><sub>Claude Opus 5.6 · @EnvolDev · 🔖 55</sub><br>同一个冲浪提示词，四个模型各做一次纯代码版本（超高档），拼成四宫格：Opus 5.6 花 14.99 美元、约 3 小时 6 分，Sonnet 5.6 花 13.37 美元、2 小时 55 分，GPT-6.3 Astra 花 6.73 美元、54 分钟，Fable 5.2 花 74.26 美元、2 小时 8 分。发帖人仍认为 Astra 最强。</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2125246857760915944"><img src="https://pbs.twimg.com/amplify_video_thumb/2125246417220571136/img/wSkqznQNaNfq-KD6.jpg" alt="把梵高《播种者》做成可漫步的3D画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-915944&amp;lang=zh">把梵高《播种者》做成可漫步的3D画</a></b><br><sub>DeepSeek · @MinLiBuilds · 🔖 45</sub><br>只靠文字提示把梵高《播种者》做成能走进去互动的画，匿名模型 HungerG 和 DeepSeek-Flash 同条件对比：只有前者做到了草随风摆、撒种惊起乌鸦。两边分别跑了 142 和 101 分钟，全程没人插手。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/evgenia_vibes/status/2135107707115819052"><img src="https://pbs.twimg.com/amplify_video_thumb/2135107667831947264/img/gjMwWNNEfxrJgzeX.jpg" alt="能坐火车、会放烟花的迷你星球" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=evgenia_vibes-819052&amp;lang=zh">能坐火车、会放烟花的迷你星球</a></b><br><sub>Claude Opus 5.6 · @evgenia_vibes · 🔖 17</sub><br>同一句话、不做任何修改：Opus 5.5 花 2 分钟做出一颗插满房子的星球，5.6 花 4 分钟做出会走路的居民、红绿灯、灯塔和能搭乘的火车，到了午夜还放烟花。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135232298434126133"><img src="https://pbs.twimg.com/amplify_video_thumb/2135231452841435136/img/VJdLhQEMjq0zv9Md.jpg" alt="40 个平价智能体拼出的一镜到底" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-126133&amp;lang=zh">40 个平价智能体拼出的一镜到底</a></b><br><sub>Kimi 3.2 · @studio_yebisu · 🔖 16</sub><br>60 秒一镜到底的 three.js 微缩世界漫游，零图片、零模型、零实拍。Opus 5.6 当导演，40 个 Kimi K3.2 Flash（最多 29 个同时干活）写出 99% 的场景代码，全程约 1 小时 24 分；按 API 标价，导演花 6539 日元，工人合计 2363 日元。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Ericbn09/status/2135120404297687171"><img src="https://pbs.twimg.com/amplify_video_thumb/2135120326803484672/img/dHA_yrUrgjf9-qOK.jpg" alt="小木屋里的雪景球套着另一个世界" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericbn09-687171&amp;lang=zh">小木屋里的雪景球套着另一个世界</a></b><br><sub>Claude Opus 5.6 · @Ericbn09 · 🔖 2</sub><br>让 Opus 5.6 用一支视频展示本事，它交出 24 秒节日短片：炉火小屋、桌上的雪景球、极光下的松林层层相套，连音乐也是代码写的，没用 3D 素材和视频模型。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/leo114119/status/2135223810119127441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135218076249714689/img/itjBTgDpFQNTRdre.jpg" alt="雨夜里的日式 3D 便利店" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leo114119-127441&amp;lang=zh">雨夜里的日式 3D 便利店</a></b><br><sub>Claude Opus 5.6 · @leo114119 · 🔖 1</sub><br>Opus 5.6 生成的 34 秒雨夜便利店微缩场景，镜头从俯视一路转到店门口，货架、单车、斑马线都清清楚楚；发帖人特别提到背面的零碎物件和避雨的花猫也没糊掉。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/charbs_io/status/2135222791482064911"><img src="https://pbs.twimg.com/amplify_video_thumb/2135222698062368768/img/Y2DqxSM8nsgzWgNV.jpg" alt="浏览器里实时渲染的黎巴嫩山村" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charbs_io-064911&amp;lang=zh">浏览器里实时渲染的黎巴嫩山村</a></b><br><sub>Claude Opus 5.6 · @charbs_io · 🔖 1</sub><br>竖屏飞览石头房子、层层梯田和石灰岩峭壁：Opus 5.6 在 max 档跑了约一小时，用 three.js、WebGL 2 和自写渲染器做成，直接在浏览器里运行。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/"><img src="https://external-preview.redd.it/Nm81Z3FxZTc0bDFpMQsrYUxvGXUsXTj4cXcIQUahFAQPUqHpMBJtfcqWglVx.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=44116983f46d7cfb763f730b678560acdde99bbe" alt="97KB网页里可以畅游的海底世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anyreputation8118-1xw376f&amp;lang=zh">97KB网页里可以畅游的海底世界</a></b><br><sub>Claude Fable 5.2 · u/Any-Reputation8118 · ♥ 16k</sub><br>海带森林、沉船、石雕鲸尾、蝠鲼和鱼群在水面透下的光里浮现，全部在加载时用代码生成，没用任何素材文件和第三方库。Fable 5.2 在 Claude Code 里按一条提示词做出初版，之后又加了菜单、碰撞和画质档位。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1x7v7gj/this_is_61_kb_html_file/"><img src="https://external-preview.redd.it/YnN3bnFsdjB5d3ZoMRJy8ktkrENMwFs2mSpDVAH5vpc3thEy2iqFXx5AN9T6.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b9f81489deb2c1414ffd9464c1d57832fe6e37d4" alt="61KB网页里的实时日落海面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anyreputation8118-1x7v7gj&amp;lang=zh">61KB网页里的实时日落海面</a></b><br><sub>Claude Opus 5.5 · u/Any-Reputation8118 · ♥ 11.7k</sub><br>实时 WebGPU 海面，有波浪、浪花、物理天空和阳光碎闪，可以用键盘鼠标在上面飞。Opus 5.5 在 Claude Code 里不用任何引擎，按一句简短要求约 30 分钟写完。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1ym9n2n/i_gave_claude_a_33_second_phone_video_of_my_room/"><img src="https://external-preview.redd.it/dXE1NnhpOGNieDdpMVsAHxvV1bvWt_i3F39AjIBtKTD9WK2MXk_G0nRyphP_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=bf6082bca5f662c175445b5b1630a95a9f28cdeb" alt="手机拍33秒，按真实尺寸重建房间" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tielixir-1ym9n2n&amp;lang=zh">手机拍33秒，按真实尺寸重建房间</a></b><br><sub>Claude Opus 5.5 · u/TiElixir · ♥ 2.8k</sub><br>Claude Code（Opus 5.5）从一段 33 秒的手机视频里找墙角、螺丝和瓷砖缝做参照，反推相机位置，再写脚本在 Blender 里按实际尺寸搭房间，和原视频对比修正。大约两小时，并标出哪些是量出来、哪些是猜的。</td><td width="33%" valign="top"><a href="https://x.com/ordwxjhj/status/2135232158654726425"><img src="https://pbs.twimg.com/amplify_video_thumb/2135230663376986112/img/mGMKfQoNLJ40lZzL.jpg" alt="按下雨键全员撑伞的涩谷路口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ordwxjhj-726425&amp;lang=zh">按下雨键全员撑伞的涩谷路口</a></b><br><sub>Claude Opus 5.6 · @ordwxjhj · ♥ 8</sub><br>Opus 5.6 花 7 分钟做出的涩谷十字路口 3D 场景，无人机、街头、行人视角随意切换看人潮；一开下雨，所有人齐刷刷撑起伞。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mycndota-222538&amp;lang=zh">一镜走进《千里江山》画卷</a></b><br><sub>Claude Opus 5.6 · @mycndota · ♥ 5</sub><br>画轴缓缓展开，镜头一气呵成穿过青绿山水、村落、云海日出和漫天孔明灯，取意宋画《千里江山图》。Opus 5.6 凭一句指令写出约 90KB 的单页网页，还附带能进画里游玩的模式。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## 代码成片（含完整提示词）
 
 ### 巴黎雨夜像素风 lofi 循环
 
 <a href="https://x.com/minosdevs/status/2103112945341251920"><img src="https://pbs.twimg.com/amplify_video_thumb/2103112926575910912/img/iZVnHGYtDMTFx5O4.jpg" alt="巴黎雨夜像素风 lofi 循环" width="480"></a>
 
-[@minosdevs](https://x.com/minosdevs) · 2026-09-24 · 🔖 1.4k · ▶ 135.3k · `详细规格` · Canvas · Remotion
+[@minosdevs](https://x.com/minosdevs) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1.3k · ▶ 139.9k · `详细规格` · Canvas · Remotion
 
 4 分钟无缝循环的巴黎雨夜像素画，有埃菲尔铁塔、塞纳河和飘落的欧元钞票，用作 lofi 视频背景。
 
@@ -82,7 +150,7 @@ TECHNIQUE (important)
 
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="https://pbs.twimg.com/amplify_video_thumb/2103123431558348801/img/Y0JXLfCRvHmqUs6I.jpg" alt="穿过复古物件的无限缩放" width="480"></a>
 
-[@koldo2k](https://x.com/koldo2k) · 2026-09-24 · 🔖 933 · ▶ 67.5k · `多工具流程` · Magnific · Kling
+[@koldo2k](https://x.com/koldo2k) · 2026-09-24 · **Claude Opus 5.5** · 🔖 930 · ▶ 74.5k · `多工具流程` · Magnific · Kling
 
 20 秒无缝循环的无限缩放，穿过怀表、放大镜等复古物件飞进下一片风景，素材都经 Magnific MCP 生成。
 
@@ -155,9 +223,7 @@ Show me screenshots before each expensive step.
 
 ### 由一个词生成的宇宙诞生动画
 
-<a href="https://x.com/MiaAI_lab/status/2103837519615774895"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835194968973312/img/vTWjv7AbUxDEVaTy.jpg" alt="由一个词生成的宇宙诞生动画" width="480"></a>
-
-[@MiaAI_lab](https://x.com/MiaAI_lab) · 2026-09-26 · 🔖 747 · ▶ 75.3k · `一句话` · Web Audio
+[@MiaAI_lab](https://x.com/MiaAI_lab) · 2026-09-26 · **Claude Opus 5.5** · 🔖 791 · ▶ 86.1k · `一句话` · Web Audio
 
 输入一个词就生成一整个宇宙的实时视听作品：星星、星系、行星都用着色器画，Web Audio 实时出音乐，不用素材文件。
 
@@ -199,7 +265,7 @@ Be proud. Show your best. Don't disappoint.
 
 <a href="https://x.com/leo_xiaolei/status/2102724347446305104"><img src="https://pbs.twimg.com/amplify_video_thumb/2102724181070839808/img/tpN8vCDfQk3W-WYg.jpg" alt="从小生物到宇宙的变形之旅" width="480"></a>
 
-[@leo_xiaolei](https://x.com/leo_xiaolei) · 2026-09-23 · 🔖 140 · ▶ 18.5k · `详细规格` · Canvas · Three.js
+[@leo_xiaolei](https://x.com/leo_xiaolei) · 2026-09-23 · **Claude Opus 5.5** · 🔖 160 · ▶ 34k · `详细规格` · Canvas · Three.js
 
 30 秒手绘风 Canvas 动画，照参考视频风格，从小生物形变到神经元、棱镜、向日葵、星系、黑洞、地出。
 
@@ -847,9 +913,7 @@ Give a light little hop
 
 ### 它能做出的最好的水模拟
 
-<a href="https://x.com/Avenoxai/status/2102500841097756743"><img src="https://pbs.twimg.com/amplify_video_thumb/2102500422355185664/img/lZxF7e1Imu3jot_Z.jpg" alt="它能做出的最好的水模拟" width="480"></a>
-
-[@Avenoxai](https://x.com/Avenoxai) · 2026-09-22 · 🔖 124 · ▶ 39.9k · `一句话`
+[@Avenoxai](https://x.com/Avenoxai) · 2026-09-22 · **Claude Opus 5.5** · 🔖 121 · ▶ 42.4k · `一句话`
 
 直播时用一句土耳其语提示词做的水模拟，帖子里展示的是 Opus 做出的三个模拟之一。
 
@@ -873,7 +937,7 @@ Bana yapabildiğin en iyi su simülasyonunu yap
 
 <a href="https://x.com/AxtonLiu/status/2103119648271290566"><img src="https://pbs.twimg.com/amplify_video_thumb/2103119572568313856/img/vedd97bTOFX7F0Qg.jpg" alt="光线步进渲染的鹈鹕骑车" width="480"></a>
 
-[@AxtonLiu](https://x.com/AxtonLiu) · 2026-09-24 · 🔖 57 · ▶ 10k · `短描述`
+[@AxtonLiu](https://x.com/AxtonLiu) · 2026-09-24 · **Claude Opus 5.5** · 🔖 63 · ▶ 12.1k · `短描述`
 
 38 秒「鹈鹕骑自行车」短片，Opus 自写 GPU 光线步进渲染器，栈桥、海面、天空和配乐全由代码生成。
 
@@ -899,7 +963,7 @@ Every time a new model comes out, everyone asks it to draw a “pelican riding a
 
 <a href="https://x.com/FornYapayZeka/status/2102888241443795431"><img src="https://pbs.twimg.com/amplify_video_thumb/2102871387123724288/img/VWZ6gVvt5QbO7k5x.jpg" alt="实时烟花与发光粒子秀" width="480"></a>
 
-[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-23 · 🔖 36 · ▶ 5.3k · `短描述`
+[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-23 · **Claude Opus 5.5** · 🔖 35 · ▶ 5.4k · `短描述`
 
 纯代码做的 38 秒实时烟花和发光粒子表演，场景、美术方向和可重播的结尾都由 Opus 自己定。
 
@@ -927,7 +991,7 @@ Yaratıcı seçimler senin: sahne, sanat yönü, kamera, mekanik, teknoloji ve e
 
 <a href="https://x.com/FornYapayZeka/status/2102971287224135914"><img src="https://pbs.twimg.com/amplify_video_thumb/2102873199868342272/img/XvykHznZiFho8-eo.jpg" alt="陨石空爆压倒整片森林" width="480"></a>
 
-[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-24 · 🔖 15 · ▶ 3.4k · `短描述`
+[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-24 · **Claude Opus 5.5** · 🔖 15 · ▶ 3.6k · `短描述`
 
 可重播的纯代码模拟：陨石在森林上空爆炸，压力模型算出 24 万棵树里哪些倒下，最后给出卫星视角损毁图。
 
@@ -955,7 +1019,7 @@ Yaratıcı seçimler senin: sahne, sanat yönü, kamera, mekanik, teknoloji ve e
 
 <a href="https://x.com/EnvolDev/status/2103144263735562388"><img src="https://pbs.twimg.com/amplify_video_thumb/2103144186962960386/img/tmFHMZ2kO2IT-auI.jpg" alt="火箭发射场景四模型对比" width="480"></a>
 
-[@EnvolDev](https://x.com/EnvolDev) · 2026-09-24 · 🔖 11 · ▶ 7.8k · `一句话`
+[@EnvolDev](https://x.com/EnvolDev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 11 · ▶ 8k · `一句话`
 
 四个词的提示词生成的火箭发射动画，与 GPT-6 Astra、Sol、Luna 的结果并排对比。
 
@@ -981,7 +1045,7 @@ Build a rocket launch.
 
 <a href="https://x.com/Artless101/status/2102598487170822281"><img src="https://pbs.twimg.com/amplify_video_thumb/2102598400742924288/img/pwUVM1tgSfP1dueM.jpg" alt="穿越山间高架桥的夜行列车" width="480"></a>
 
-[@Artless101](https://x.com/Artless101) · 2026-09-23 · 🔖 10 · ▶ 5.1k · `详细规格` · Three.js · WebGL · Web Audio
+[@Artless101](https://x.com/Artless101) · 2026-09-23 · **Claude Opus 5.5** · 🔖 10 · ▶ 5.4k · `详细规格` · Three.js · WebGL · Web Audio
 
 Three.js 程序化夜景：酒红色列车绕石拱高架桥行驶，带四个机位、光照预设和 Web Audio 环境音。
 
@@ -1051,7 +1115,7 @@ Balance visual richness with smooth performance using instancing, geometry batch
 
 ### 夕阳海面上航行的海盗船
 
-[@vib3coded](https://x.com/vib3coded) · 2026-09-22 · 🔖 5 · ▶ 660 · `详细规格`
+[@vib3coded](https://x.com/vib3coded) · 2026-09-22 · **Claude Opus 5.5** · 🔖 8 · ▶ 1.3k · `详细规格`
 
 风格化的实时 3D 海盗船场景，夕阳、浪花、尾迹和索具俱全，单个 HTML 文件交付，要求模型自己进浏览器测试。
 
@@ -1073,9 +1137,7 @@ Create from scratch a fully interactive 3D scene of a pirate ship sailing across
 
 ### 粒子插画风圣莫尼卡海滩
 
-<a href="https://x.com/ishuagra02/status/2102920408743678129"><img src="https://pbs.twimg.com/amplify_video_thumb/2102920337184694272/img/7oyIS-xiio7Eiutr.jpg" alt="粒子插画风圣莫尼卡海滩" width="480"></a>
-
-[@ishuagra02](https://x.com/ishuagra02) · 2026-09-24 · 🔖 3 · ▶ 902 · `一句话`
+[@ishuagra02](https://x.com/ishuagra02) · 2026-09-24 · **Claude Opus 5.5** · 🔖 4 · ▶ 1.1k · `一句话`
 
 用成千上万个发光粒子和飘带笔触画出的 3D 圣莫尼卡海滩，会随时段变化；宣传视频也是 Opus 做的。
 
@@ -1101,7 +1163,7 @@ Create a stylistic 3D environment of a busy Santa Monica beach that adapts to th
 
 <a href="https://x.com/leogao25/status/2102544078927741369"><img src="https://pbs.twimg.com/amplify_video_thumb/2102543614786043904/img/4rK2k4JOTpApKivu.jpg" alt="自动运行的 3D 连锁机关" width="480"></a>
 
-[@leogao25](https://x.com/leogao25) · 2026-09-22 · 🔖 2 · ▶ 1.2k · `详细规格` · Three.js
+[@leogao25](https://x.com/leogao25) · 2026-09-22 · **Claude Opus 5.5** · 🔖 2 · ▶ 1.5k · `详细规格` · Three.js
 
 用 three.js 做的自动循环鲁布·戈德堡机械，物理全手写，镜头跟拍，按 1280×720 录屏。
 
@@ -1157,33 +1219,9 @@ Rules:
 
 ---
 
-### Three.js 体素足球动画
-
-<a href="https://x.com/AGI_FromWalmart/status/2102739444256383089"><img src="https://pbs.twimg.com/amplify_video_thumb/2102739314178400256/img/CzvxEdPB8dkuikUB.jpg" alt="Three.js 体素足球动画" width="480"></a>
-
-[@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 2026-09-23 · ▶ 210 · `短描述` · Three.js
-
-单个 HTML 文件里的体素风 Three.js 动画：方块球员连过两名后卫破门，随后飘起庆祝粒子。
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-用 Three.js（CDN）写一个单 HTML 文件，做一段简单的体素风足球动画。一个方块小人带球过掉 2 名后卫，打进一记精彩进球，并伴有庆祝粒子。球场要色彩丰富。只输出完整的 HTML 代码。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/AGI_FromWalmart/status/2102739444256383089)
-
----
-
 ### 黎明海上平台火箭发射
 
-[@Artless101](https://x.com/Artless101) · 2026-09-25 · ▶ 128 · `详细规格` · Three.js · WebGL
+[@Artless101](https://x.com/Artless101) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 358 · `详细规格` · Three.js · WebGL
 
 用 Three.js 做的 46 秒火箭发射：海上升空、级间分离、卫星展开，带进度条，界面可隐藏方便录屏。
 
@@ -1275,4 +1313,28 @@ Test the final HTML in a desktop browser. Inspect the console and capture screen
 
 ---
 
-<sub>最后更新于 2026-09-27。</sub>
+### Three.js 体素足球动画
+
+<a href="https://x.com/AGI_FromWalmart/status/2102739444256383089"><img src="https://pbs.twimg.com/amplify_video_thumb/2102739314178400256/img/CzvxEdPB8dkuikUB.jpg" alt="Three.js 体素足球动画" width="480"></a>
+
+[@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 2026-09-23 · **Claude Opus 5.5** · ♥ 1 · ▶ 253 · `短描述` · Three.js
+
+单个 HTML 文件里的体素风 Three.js 动画：方块球员连过两名后卫破门，随后飘起庆祝粒子。
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用 Three.js（CDN）写一个单 HTML 文件，做一段简单的体素风足球动画。一个方块小人带球过掉 2 名后卫，打进一记精彩进球，并伴有庆祝粒子。球场要色彩丰富。只输出完整的 HTML 代码。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/AGI_FromWalmart/status/2102739444256383089)
+
+---
+
+<sub>最后更新于 2026-12-22。</sub>

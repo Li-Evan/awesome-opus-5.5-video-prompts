@@ -1,0 +1,99 @@
+# Atlas
+
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/atlas.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=atlas)
+
+> World Labs' model makes new views, videos and 3D from your images along camera paths you set. The text describes the scene; the camera is set in the tool.
+
+| | |
+|---|---|
+| **Latest** | Atlas |
+| **Released** | 2026-11-12 |
+| **Status** | Available |
+| **By** | World Labs |
+| **Where to use** | Atlas web app and developer API |
+| **Pricing** | Credits (1,000 per US$); Frameboy live session up to 1 min $0.50 |
+| **Clip length** | Up to 1 min per video |
+| **Resolution** | 720p-class via API; up to 1440p announced |
+| **Sound** | None |
+| **Inputs** | Text only, Image to video, Multiple references, Video editing |
+
+Martel, announced December 21, 2026, turns one image into a persistent 3D world; so far it is a research post.
+
+## How to prompt Atlas
+
+**Formula**
+
+```text
+[Place], [time of day and light], [materials and objects], [visual style].
+(Camera path: place cameras in the Atlas app, or pass targetCameras in the API.)
+```
+
+**Do**
+
+- Describe the scene's content and look only.
+- Supply sharp, overlapping views with consistent exposure.
+- Render a video as one request, one camera per frame; don't split it into batches.
+- Keep the path in open space, close to views you already have.
+- Reuse the returned promptUsed with enhancement off to keep a consistent look.
+
+**Avoid**
+
+- Don't write camera directions such as 'rotate around the person'.
+- Don't write edits such as 'add a car'; use masked editing.
+- Don't make crowds or moving people the main subject.
+
+### Syntax examples
+
+Written for this list to show the syntax; results will vary.
+
+**Scene description only; the camera path is set separately.**
+
+```text
+A narrow stone alley in an old hill town just after rain, warm lamps in the doorways, a blue evening sky, weathered ochre walls, realistic photograph.
+```
+
+[Official guide ↗](https://docs.atlas.worldlabs.ai/atlas-generate) · [Atlas ↗](https://www.worldlabs.ai/blog/atlas)
+
+## Copy-ready prompts from official sources
+
+### Move into a photographed room and circle the table
+
+A flythrough request from one photo: name the entry move and what to circle.
+
+```text
+Make a video that moves into the room in this photo and circles the table.
+```
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/README.md) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
+
+### Eight-second orbit inside a bookshop
+
+Adding a duration and 'once' pins down how far the orbit travels.
+
+```text
+Make an 8-second video that goes into the room in evals/files/bookshop.jpg and circles the display table once.
+```
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
+
+### Open-ended flythrough of a bookshop
+
+An open request: the skill builds the room out first, then picks a path that ends on a new view.
+
+```text
+Make a flythrough video of the room in evals/files/bookshop.jpg.
+```
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
+
+### Four-second push-in with a slight right turn
+
+Direction, length and 'don't check in' get a short push-in with no back-and-forth.
+
+```text
+From evals/files/bookshop.jpg, make a 4-second push toward the display table with a slight turn to the right. Don't check in with me, just deliver the video.
+```
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
+
+<sub>Last updated 2026-12-22.</sub>

@@ -1,0 +1,37 @@
+entries:
+- id: nrqa__-654990
+  model: pika
+  version: H3 Flex
+  category: story
+  mode: refs
+  access: partial
+  title: Masquerade assassination thriller built from character sheets
+  title_zh: 靠角色设定图拍出的舞会刺杀短片
+  url: https://x.com/nrqa__/status/2115867448897654990
+  author: nrqa__
+  author_name: Nelly;
+  platform: x
+  date: '2026-10-29'
+  description: A masked ballroom dance ends in a quiet assassination, framed by a foggy park bench and a gilded revolving door. Every shot came from Pika H3 Flex reference-to-video, in 15-second takes at 768p that mostly rendered within a minute.
+  description_zh: 假面舞会上一场悄无声息的刺杀，前后是雾夜公园的长椅和金色旋转门。全片用 Pika H3 Flex 的参考图生视频完成，每段 15 秒、768p，多数一分钟内出片。
+  craft: Make grey-backdrop character sheets, write each clip as a shot list that cuts about every two seconds, and reveal the face only in close-ups so identity holds.
+  craft_zh: 先做灰底角色设定图，提示词按分镜表写、约两秒一切，远景只拍背影、脸只在特写里出现，人物才不走样。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115867138900836352/img/8E4zrYW0Gjz9LJMH.jpg
+    video: https://video.twimg.com/amplify_video/2115867138900836352/vid/avc1/476x270/FCDHSu0rlmiVPLGV.mp4?tag=29
+    duration: 62
+    width: 1906
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115867138900836352/vid/avc1/1270x720/6vvQxiwdpJdpWz8x.mp4?tag=29
+  metrics:
+    bookmarks: 18
+    likes: 157
+    views: 94212

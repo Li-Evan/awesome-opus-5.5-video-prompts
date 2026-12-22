@@ -1,0 +1,210 @@
+model: veo
+source_name: Google Cloud video prompt guide
+source_url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide
+license: CC-BY-4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+change_note: © Google, Google Cloud documentation; prompts copied unchanged from the pages' code blocks and tables (the docs' quotation marks kept), Chinese translations added. Google licenses page text under CC BY 4.0 and code samples under Apache 2.0, and most of these prompts sit in code blocks.
+change_note_zh: 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。
+prompts:
+  - id: veo-vertex-docs-001
+    title: Shaman portrait with a mechanical owl
+    title_zh: 带机械猫头鹰的萨满肖像
+    category: story
+    styles: [photoreal, cyber, fantasy]
+    techniques: []
+    note: 'Dense subject description: skin, clothing, props and a companion together make one very specific character.'
+    note_zh: 高密度主体描写：皮肤、服装、道具和随身伙伴一起把角色定得非常具体。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#subject
+    prompt: |-
+      "A hyper-realistic, cinematic portrait of a wise, androgynous shaman of
+      indeterminate age. Their weathered skin is etched with intricate, bioluminescent
+      circuit-like tattoos that pulse with a soft, cyan light. They are draped in
+      ceremonial robes woven from dark moss and shimmering, metallic fiber-optic
+      threads. In one hand, they hold a gnarled wooden staff entwined with glowing
+      energy conduits and topped with a floating, crystalline artifact. Perched on
+      their shoulder is a small, mechanical owl with holographic wings and camera-lens
+      eyes that blink with a soft, red light. Their expression is serene and ancient,
+      eyes holding a deep, knowing look"
+    prompt_zh: |-
+      “一幅超写实、电影感的肖像：一位年龄难辨、雌雄莫辨的智慧萨满。饱经风霜的皮肤上蚀刻着繁复的、生物发光的电路状纹身，随柔和的青色光芒脉动。身披用深色苔藓和闪着微光的金属光纤丝线织成的仪式长袍。一只手握着一根盘结的木杖，杖身缠绕着发光的能量导管，顶端悬浮着一件水晶圣物。肩头栖着一只小巧的机械猫头鹰，长着全息翅膀，镜头般的眼睛闪着柔和的红光。神情宁静而古老，眼中是深邃、了然的目光”
+  - id: veo-vertex-docs-002
+    title: Gloved hand extracts a hidden data chip
+    title_zh: 戴手套的手取出藏在书脊里的芯片
+    category: story
+    styles: []
+    techniques: [soundtrack]
+    note: 'Sequences actions and an emotional turn: a careful cut, the extraction, then an off-screen creak that flips calm into alarm.'
+    note_zh: 按顺序写动作和情绪转折：小心切开、取出芯片，再由画外一声吱呀把平静变成警觉。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#action
+    prompt: |-
+      "A gloved hand carefully slices open the spine of an ancient, leather-bound book
+      with a scalpel. The hand then delicately extracts a tiny, metallic data chip
+      hidden within the binding. The character's eyes, previously focused and calm,
+      widen in a flash of alarm as a floorboard creaks off-screen. They quickly palm
+      the chip, their head snapping up to scan the dimly lit room, their body tense
+      and listening for any other sound"
+    prompt_zh: |-
+      “一只戴着手套的手用手术刀小心地划开一本古老皮面书的书脊，随后轻巧地取出藏在装订里的一枚微小的金属数据芯片。角色原本专注而平静的双眼，在画面外地板吱呀一响时骤然睁大，闪过惊觉。他们迅速把芯片攥进手心，猛地抬头扫视昏暗的房间，身体紧绷，侧耳听着任何别的动静”
+  - id: veo-vertex-docs-003
+    title: Rainy street of giant glowing mushrooms
+    title_zh: 巨型发光蘑菇的雨夜街道
+    category: worlds
+    styles: [fantasy, surreal]
+    techniques: [soundtrack]
+    note: 'World-building in one scene: place, light source, reflections and the only sounds you hear.'
+    note_zh: 一个场景搭出世界观：地点、光源、倒影，以及仅有的几种声音。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#scene-or-context
+    prompt: |-
+      "The scene is a rain-slicked, crumbling street in a forgotten city, shrouded in
+      perpetual twilight. Giant, bioluminescent mushrooms have sprouted from the
+      cracked asphalt, casting an eerie, pulsating green and purple glow onto the
+      decaying facades of skeletal skyscrapers. A gentle, constant rain creates
+      shimmering reflections in the puddles below, and the only sounds are the soft
+      patter of rain and a low, otherworldly hum from the glowing fungi"
+    prompt_zh: |-
+      “场景是一座被遗忘之城里被雨水浸得发亮、残破崩塌的街道，笼罩在永无止境的暮色中。巨大的发光蘑菇从开裂的沥青中冒出，在骨架般摩天楼的破败外墙上投下诡异、脉动的绿紫色光芒。绵绵细雨在下方的水洼里映出粼粼倒影，唯一的声音是轻柔的雨声，和发光菌群发出的低沉、异世界般的嗡鸣”
+  - id: veo-vertex-docs-004
+    title: Bird's-eye view of a hedge maze
+    title_zh: 俯瞰树篱迷宫
+    category: worlds
+    styles: []
+    techniques: [camera]
+    note: Names the camera angle first, then adds one contrasting detail, a red coat, so the eye has a target.
+    note_zh: 开头先点明机位，再加一个跳色细节（红外套），让视线有落点。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles
+    prompt: |-
+      "A bird's-eye view of a vast, intricate maze made of high green hedges. A lone
+      figure in a red coat is visible, moving through the labyrinthine paths below"
+    prompt_zh: |-
+      “鸟瞰一座由高大绿篱组成的巨大而复杂的迷宫。一个身穿红色外套的孤独身影清晰可见，正沿着下方迷宫般的小径移动”
+  - id: veo-vertex-docs-005
+    title: Slow zoom into an ancient compass
+    title_zh: 缓慢推近古老罗盘
+    category: story
+    styles: []
+    techniques: [camera, onetake]
+    note: Writes the zoom from its starting frame to its ending frame, so the camera move has a clear destination.
+    note_zh: 把变焦从起始构图写到结束构图，运镜就有明确的终点。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements
+    prompt: |-
+      "A slow, dramatic zoom in on a mysterious, ancient compass lying on a dusty map.
+      The camera starts wide, showing the map and a flickering candle, then smoothly
+      zooms in until the intricate, glowing symbols on the compass face fill the
+      entire frame"
+    prompt_zh: |-
+      “缓慢而富有戏剧性地推近一只躺在落满灰尘的地图上的神秘古老罗盘。镜头起初是全景，展现地图和一支摇曳的蜡烛，然后平稳推近，直到罗盘表面繁复发光的符号填满整个画面”
+  - id: veo-vertex-docs-006
+    title: Rack focus from a bullet casing to a witness
+    title_zh: 从弹壳移焦到目击者
+    category: story
+    styles: []
+    techniques: [camera]
+    note: 'Rack focus: name the foreground object, the background subject and the direction focus travels.'
+    note_zh: 移焦写法：点明前景物体、后景人物，以及焦点转移的方向。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects
+    prompt: |-
+      "A medium shot of a detective's hand in the foreground, holding a single, spent
+      bullet casing. The camera then performs a slow rack focus, shifting from the
+      casing to reveal the anxious face of a witness in the background, now in sharp
+      focus"
+    prompt_zh: |-
+      “中景：前景中一位侦探的手，捏着一枚用过的弹壳。随后镜头缓慢移焦，焦点从弹壳转向背景中一位目击者焦虑的脸，使其清晰入焦”
+  - id: veo-vertex-docs-007
+    title: City skyline time-lapse from day to night
+    title_zh: 城市天际线日夜延时
+    category: worlds
+    styles: []
+    techniques: [slowmo, camera]
+    note: 'States that the camera is static, then lists what changes over time: sun, shadows, city lights and traffic.'
+    note_zh: 先声明机位固定，再列出随时间变化的东西：太阳、影子、城市灯火和车流。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#temporal-elements
+    prompt: |-
+      "A time-lapse of a bustling city skyline as day transitions to night. The camera
+      is static. Watch as the sun sets, casting long shadows, and the city lights
+      begin to twinkle on, with streaks of car headlights moving along the streets
+      below"
+    prompt_zh: |-
+      “繁忙城市天际线从白昼过渡到黑夜的延时摄影。镜头固定不动。看着太阳落下、投下长长的影子，城市灯火开始点点亮起，下方街道上车灯拉出一道道光带”
+  - id: veo-vertex-docs-008
+    title: Detective questions a sweating informant
+    title_zh: 侦探审问冒汗的线人
+    category: story
+    styles: []
+    techniques: [dialogue, soundtrack]
+    note: Two speakers with lines written after colons, plus the only ambient sounds to set the tension.
+    note_zh: 两个角色的台词都写在冒号后，再点名仅有的环境声来营造紧张感。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#audio
+    prompt: |-
+      "A medium shot in a dimly lit interrogation room. The seasoned detective says:
+      Your story has holes. The nervous informant, sweating under a single bare bulb,
+      replies: I'm telling you everything I know. The only other sounds are the slow,
+      rhythmic ticking of a wall clock and the faint sound of rain against the window"
+    prompt_zh: |-
+      “昏暗审讯室里的中景。经验丰富的侦探说：你的说法漏洞百出。紧张的线人在一盏光秃秃的灯泡下直冒汗，答道：我知道的全告诉你了。除此之外，只有墙上时钟缓慢而有节奏的滴答声，和雨打在窗上的微弱声响”
+  - id: veo-vertex-docs-009
+    title: Jump-cut outfit changes in place
+    title_zh: 原地跳切换装
+    category: social
+    styles: []
+    techniques: [multishot, transition]
+    note: 'Jump-cut effect: say what stays locked (background, framing, light) and what changes on every cut.'
+    note_zh: 跳切效果：写清哪些保持不变（背景、构图、光线），哪些每次切换都变。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#cinematic-terms
+    prompt: |-
+      "A person sitting in the same position but wearing different outfits, with sharp
+      jump cuts between each outfit change. The background should stay static and the
+      person should reappear instantly in the new outfit, creating a fast-paced,
+      rhythmic jump cut effect. The lighting and framing should remain consistent to
+      emphasize the sudden changes"
+    prompt_zh: |-
+      “一个人坐在同一个位置，却穿着不同的服装，每次换装之间用利落的跳切。背景应保持静止，人物应瞬间换上新装重新出现，营造快节奏、有韵律的跳切效果。打光和构图应保持一致，以突出这些突然的变化”
+  - id: veo-vertex-docs-010
+    title: Stylized oak tree in a strong wind
+    title_zh: 强风中的风格化橡树
+    category: worlds
+    styles: [illustration]
+    techniques: [soundtrack]
+    note: 'Pair with the negative prompt ''urban background, man-made structures, dark, stormy, or threatening atmosphere'': list unwanted things instead of writing ''no'' or ''don''t''.'
+    note_zh: 配上负向提示词 urban background, man-made structures, dark, stormy, or threatening atmosphere：直接列出不想要的东西，不要写 no 或 don't。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#negative-prompts
+    prompt: |-
+      Generate a short, stylized animation of a large, solitary oak tree with leaves blowing vigorously in a strong wind. The tree should have a slightly exaggerated, whimsical form, with dynamic, flowing branches. The leaves should display a variety of autumn colors, swirling and dancing in the wind. The animation should feature a gentle, atmospheric soundtrack and use a warm, inviting color palette.
+    prompt_zh: |-
+      生成一段简短的风格化动画：一棵高大孤立的橡树，树叶在强风中剧烈翻飞。树形应略带夸张、童趣，枝条灵动飘逸。树叶应呈现丰富的秋色，在风中旋转起舞。动画应配以轻柔、有氛围感的配乐，采用温暖宜人的色调。
+  - id: veo-vertex-docs-011
+    title: Historian Clara finds a clue in a Paris archive
+    title_zh: 历史学者在巴黎档案馆寻找线索
+    category: story
+    styles: []
+    techniques: [reference, dialogue, camera]
+    note: 'Reusable character and voice block: paste it unchanged into every scene prompt and keep the same seed (scene 1 of 3).'
+    note_zh: 可复用的角色与声音描述：原样粘贴进每个场景提示词并使用同一个 seed（三场中的第 1 场）。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/best-practice#achieve-character-and-voice-consistency
+    prompt: |-
+      "A medium shot, with the camera slowly dollying forward in a dimly lit, grand
+      Parisian archive. Dust motes dance in a single beam of light from a high window.
+      Clara, a historian in her early 30s, with observant, dark brown
+      eyes that hold a quiet intensity. She has chin-length, black hair styled in a
+      classic bob. She is dressed in a sophisticated, dark navy-blue
+      wool coat, with a silk scarf patterned with subtle gold and cream designs tied
+      around her neck. She stands before a large, ancient wooden table, carefully
+      turning the fragile, yellowed page of a massive, leather-bound book. Her
+      expression is one of deep concentration. In a voice that is crisp
+      and clear, with a thoughtful, analytical tone and a standard American
+      accent, Clara says: It has to be here"
+    prompt_zh: |-
+      “中景，镜头缓缓向前推进，身处一间光线昏暗、宏伟的巴黎档案馆。尘埃在高窗透下的一束光中飞舞。克拉拉，一位三十出头的历史学者，一双观察敏锐的深棕色眼睛带着沉静的力度。她留着下巴长度的黑发，剪成经典波波头。她穿着考究的深藏青色羊毛大衣，颈间系着一条带有淡雅金色与米色花纹的丝巾。她站在一张巨大的古老木桌前，小心地翻动一本厚重皮面书脆弱泛黄的书页。她的神情全神贯注。她用清脆清晰、带着思索与分析口吻的标准美式口音说道：它一定就在这里”
+  - id: veo-vertex-docs-012
+    title: Drone-like rise revealing a wide landscape
+    title_zh: 无人机式升起展现辽阔风景
+    category: worlds
+    styles: []
+    techniques: [reference, camera]
+    note: 'Image-to-video: the source still (a blue pickup before sunflowers) already sets subject and style, so the prompt only moves the camera.'
+    note_zh: 图生视频：首帧图（向日葵田前的蓝色皮卡）已经定好主体和风格，提示词只写运镜。
+    url: https://docs.cloud.google.com/gemini/platform/models/video/best-practice#direct-camera-movement
+    prompt: |-
+      "A sweeping drone-like aerial view starting from ground level and rising to
+      reveal the entire landscape in epic proportions"
+    prompt_zh: |-
+      “一段扫掠式的无人机视角航拍，从地面高度起步，不断升起，以史诗般的尺度展现整片风景”

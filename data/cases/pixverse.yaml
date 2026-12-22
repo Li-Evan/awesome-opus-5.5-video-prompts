@@ -1,0 +1,243 @@
+entries:
+- id: checheluna3-010358
+  model: pixverse
+  version: '7'
+  category: social
+  mode: text
+  access: none
+  title: Zombie hairdresser delivers a perfect hairdo in 3D
+  title_zh: 僵尸发型师做出完美发型
+  url: https://x.com/checheluna3/status/2132741409426010358
+  author: checheluna3
+  author_name: LunaKim𓆩🩷𓆪
+  platform: x
+  date: '2026-12-15'
+  description: A customer is washed and styled by a zombie stylist who turns out to be great at the job, ending with a festive selfie together. The vertical PixVerse V7 clip borrows the idea for its prompt from another creator.
+  description_zh: 顾客让一位僵尸发型师洗头做造型，手艺意外地好，最后两人来了张圣诞自拍。竖屏视频用 PixVerse V7 生成，提示词思路受另一位创作者启发。
+  craft: Drop an eerie character into a cosy everyday service and let the contrast carry the comedy.
+  craft_zh: 把吓人的角色放进温馨的日常服务场景，反差本身就是笑点。
+  styles:
+  - cg3d
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132741353373368320/img/mH2s7X0CGoS33MLx.jpg
+    video: https://video.twimg.com/amplify_video/2132741353373368320/vid/avc1/320x568/erDz-4Uwzygp5B7m.mp4?tag=29
+    duration: 53
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2132741353373368320/vid/avc1/720x1280/Ec2V7Je0uYhvk7mr.mp4?tag=29
+  metrics:
+    bookmarks: 295
+    likes: 899
+    views: 120314
+- id: bymirum-258974
+  model: pixverse
+  version: '7'
+  category: action
+  mode: text
+  access: none
+  title: Sea monsters swallow each other around a tiny boat
+  title_zh: 小船旁海怪一个吞一个
+  url: https://x.com/byMirum/status/2133223379981258974
+  author: byMirum
+  author_name: Mirum
+  platform: x
+  date: '2026-12-16'
+  description: A shark, a kraken, a sea serpent and a gigantic whale devour one another beside a small boat in a storm, while one more shape waits in the fog. Each arrival was timed with second markers written into a PixVerse V7 prompt.
+  description_zh: 暴风海面上，鲨鱼先被大章鱼怪抓走，章鱼怪又进了海蛇嘴里，最后巨鲸把它们一口吞下；小船始终没挪窝，雾里还有一个家伙正盯着它。作者在 PixVerse V7 提示词里按秒标出每只怪物的登场时间。
+  craft: Write timestamps such as [1s] and [4s] into the prompt so each reveal lands on cue, and escalate by letting every new threat eat the last one.
+  craft_zh: 在提示词里直接写 [1s]、[4s] 这样的时间点让每次登场卡准，再用后来者吃掉前一个的方式层层升级。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133222213729796096/img/DUXPiLCx2Fl0hpeU.jpg
+    video: https://video.twimg.com/amplify_video/2133222213729796096/vid/avc1/320x568/nkM4a1FZLU1X3xX5.mp4?tag=29
+    duration: 12
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2133222213729796096/vid/avc1/720x1280/SG25QFRuL8UasHIj.mp4?tag=29
+  metrics:
+    bookmarks: 112
+    likes: 271
+    views: 105524
+- id: monami_ai01-462226
+  model: pixverse
+  version: '7'
+  category: showreel
+  mode: text
+  access: none
+  title: One skateboarder shifts through nine visual styles
+  title_zh: 一个滑板少年连换九种画风
+  url: https://x.com/monami_ai01/status/2132761549840462226
+  author: monami_ai01
+  author_name: Monami
+  platform: x
+  date: '2026-12-15'
+  description: A rider in a red jacket keeps skating as the world flips from anime to live-action looks to neon wireframe and beyond. The creator says PixVerse V7 fitted nine looks into one 60-second generation, priced at $0.14 per second.
+  description_zh: 穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。
+  craft: Keep one action and silhouette constant while swapping art styles, so every change reads as a transition rather than a new scene.
+  craft_zh: 主角的动作和轮廓保持不变，只换画风，每次切换都像自然的转场而不是换了一场戏。
+  styles:
+  - anime
+  - photoreal
+  - cyber
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg
+    video: https://video.twimg.com/amplify_video/2132761492189765632/vid/avc1/480x270/e86sR4dDgtMsUkn2.mp4?tag=16
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132761492189765632/vid/avc1/1280x720/s-dr_FOP2S0Yvzqd.mp4?tag=16
+  metrics:
+    bookmarks: 50
+    likes: 95
+    views: 25844
+- id: pluvio9yte-251051
+  model: pixverse
+  version: '7'
+  category: ugc
+  mode: refs
+  access: post
+  title: Nine-shot coastal travel vlog from one portrait
+  title_zh: 一张人像生成海岸旅拍短片
+  url: https://x.com/Pluvio9yte/status/2132658235547251051
+  author: Pluvio9yte
+  author_name: 雪踏乌云
+  platform: x
+  date: '2026-12-15'
+  description: A woman travels from bright sea cliffs to an evening waterfront while her face and outfit stay stable. Nine shots, spoken lines and ambient sound went into one PixVerse V7 prompt with a portrait reference, giving 20 seconds at 1080p in about five minutes for 320 credits.
+  description_zh: 女生从白天的海崖一路走到入夜的水边，长相和衣服基本没变。作者把 9 个分镜、台词和环境声写进一条提示词，配一张人像参考，用 PixVerse V7 出了 20 秒 1080p 成片，约 5 分钟、320 积分。
+  craft: Put the storyboard, dialogue and ambient sound into a single prompt and add a portrait reference to keep a travel vlog's subject consistent.
+  craft_zh: 分镜、台词、环境声一次写进同一条提示词，再给一张人像做参考，旅拍里的人就不容易变脸换装。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132658205671215104/img/NK4lD8djJRqrL8Bq.jpg
+    video: https://video.twimg.com/amplify_video/2132658205671215104/vid/avc1/480x270/VodW4ExknkXaoT_G.mp4?tag=16
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132658205671215104/vid/avc1/1280x720/SNOxU2xL2sEguySN.mp4?tag=16
+  metrics:
+    bookmarks: 8
+    likes: 92
+    views: 68208
+- id: yangleiocx3-756522
+  model: pixverse
+  version: '7'
+  category: story
+  mode: refs
+  access: none
+  title: Ink-wash swordsman story animated from twelve paintings
+  title_zh: 十二幅水墨画拍成武侠短片
+  url: https://x.com/yangleiocx3/status/2132754511789756522
+  author: yangleiocx3
+  author_name: 阿磊
+  platform: x
+  date: '2026-12-15'
+  description: An old master and a child share a wuxia tale in splashed black ink and red ribbon, where one two-character line is heard twice, sixty years apart. The 32-second short was made in PixVerse V7 from a dozen ink paintings, keeping the model's own voice audio.
+  description_zh: 泼墨江湖里一老一少、一缕红绸，全片就一句两个字的话，相隔六十年各说一次。作者用十二幅水墨画作素材，靠 PixVerse V7 做出 32 秒短片，结尾人声直接用模型生成的。
+  craft: Feed a set of stylistically matched paintings as references and let one short repeated line carry the emotion across time.
+  craft_zh: 用一组画风统一的水墨图做参考，再让一句短台词前后呼应，情绪就串起来了。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132753229003796481/img/4_xJaVo9J5Mb1Oyw.jpg
+    video: https://video.twimg.com/amplify_video/2132753229003796481/vid/avc1/480x270/HQxLvlQ03Q7XXkOT.mp4?tag=29
+    duration: 32
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132753229003796481/vid/avc1/1280x720/YfFt5fxTjB3Y81lf.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 71
+    views: 45537
+- id: lb1800-340224
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: post
+  title: A mother and son's life in one schoolyard shot
+  title_zh: 一个长镜头讲完母子半生
+  url: https://x.com/lb1800/status/2132666328704340224
+  author: lb1800
+  author_name: 吾日三省
+  platform: x
+  date: '2026-12-15'
+  description: On an autumn school playground a boy grows up beside his mother until only an old woman remains, without a line of dialogue. PixVerse V7 produced the 60-second single-take animation in about 20 minutes, and the full prompt is in the comments.
+  description_zh: 秋日操场上，男孩在母亲身边一点点长大，最后只剩一位老人独自站着，全程没有一句台词。PixVerse V7 一次生成 60 秒一镜到底动画，约 20 分钟出片，完整提示词放在评论区。
+  craft: Hold the camera on one place and let years pass inside the shot, so the ageing characters tell the story without words.
+  craft_zh: 机位固定在一个地方，让岁月在同一个镜头里流过，人物长大变老，不用台词也能讲完故事。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132664843509669888/img/nR3sF4h5Z4MNK_X4.jpg
+    video: https://video.twimg.com/amplify_video/2132664843509669888/vid/avc1/480x270/apWpM_YElw8dcErD.mp4?tag=29
+    duration: 60
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2132664843509669888/vid/avc1/1280x720/XF8LpF6Fww0p11QL.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 61
+    views: 28382
+- id: chatgptastra-627568
+  model: pixverse
+  version: '7'
+  category: action
+  mode: image
+  access: none
+  title: Umbrella against blade in a rain-soaked alley fight
+  title_zh: 雨夜小巷里雨伞对长刀的打斗
+  url: https://x.com/ChatGptAstra/status/2132786932635627568
+  author: ChatGptAstra
+  author_name: 摸鱼巨匠🔨
+  platform: x
+  date: '2026-12-15'
+  description: Two fighters trade armed strikes in a wet, neon-tinged alley across several angles. The creator says one prompt and one reference image in PixVerse V7 produced the 30-second test in about six minutes.
+  description_zh: 潮湿的小巷里，一男一女持械过招，镜头几次换角度。作者说只用一段提示词加一张参考图，PixVerse V7 约 6 分钟就生成了这段 30 秒打戏。
+  craft: 'Use a fight as a stress test: contact, occlusion and cuts quickly show whether a model keeps bodies and sets consistent.'
+  craft_zh: 想考验模型就拍打戏：肢体接触、遮挡和切镜一多，人物和场景稳不稳马上露馅。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132785008058552320/img/u01KQewx70BnaYLw.jpg
+    video: https://video.twimg.com/amplify_video/2132785008058552320/vid/avc1/480x270/V6dxmP17RccWQiQS.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2132785008058552320/vid/avc1/1280x720/U0_7_ap80PsmcMm7.mp4?tag=29
+  metrics:
+    bookmarks: 34
+    likes: 54
+    views: 14787

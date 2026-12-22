@@ -1,0 +1,171 @@
+# SANA-Video
+
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/sana-video.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=sana-video)
+
+> NVIDIA's open model turns text into 5-15 s clips with multiple shots, speech, sound and music. It runs on a single GPU with about 46-80 GB of memory.
+
+| | |
+|---|---|
+| **Latest** | 2.5 |
+| **Released** | 2026-12-07 |
+| **Status** | Available |
+| **By** | NVIDIA |
+| **Where to use** | Open weights (Hugging Face, GitHub) and online demo; 46 GB GPU for 5 s |
+| **Pricing** | Free; license differs by component |
+| **Clip length** | 5, 10 or 15 s |
+| **Resolution** | 1344x768, 24 fps |
+| **Sound** | Speech, SFX, music (32 kHz stereo) |
+| **Inputs** | Text only |
+
+Base and few-step weights are Apache 2.0, but the audio VAE it downloads is MiniMax H3's, whose license does not cover the US, EU, UK or South Korea.
+
+## How to prompt SANA-Video
+
+**Formula**
+
+```text
+integrated_multimodal_description: [Shot 1] [style], [shot size] of [people and place]. [Speaker and voice] (S1) says: <d>[English] [line]</d> [Shot 2] At 00:05.000, the camera cuts to [new view and action].
+
+overall_soundscape: [ambient and action sounds]
+
+non_diegetic_music: [background music, or N/A]
+```
+
+**Do**
+
+- Use the three labelled sections in order, separated by blank lines.
+- Start later shots with a time, as in 'At 00:05.000, the camera cuts to'.
+- Give each speaker a voice and an ID (S1, S2); wrap lines in <d>[English] …</d> or <d>[Chinese] …</d>.
+- Write the descriptions in English, even when the dialogue is Chinese.
+- For a one-line idea, let the built-in LLM rewriter expand it.
+
+**Avoid**
+
+- Don't send a short raw prompt without rewriting it.
+- Don't expect stable text or anatomy in crowded scenes.
+
+### Syntax examples
+
+Written for this list to show the syntax; results will vary.
+
+**Two 5-second shots with two speakers, then soundscape and music.**
+
+```text
+integrated_multimodal_description: [Shot 1] Realistic live action, a medium shot of a small bicycle repair shop in late afternoon light. A woman mechanic in a grease-stained green apron spins the rear wheel of an upside-down red bike and watches the rim wobble; in a calm, low voice (S1) she says: <d>[English] Still wobbling. Hand me the spoke key.</d> [Shot 2] At 00:05.000, the camera cuts to a close-up of a boy's hand holding up a small silver tool, and the boy asks in a high, eager voice (S2): <d>[English] This one?</d> No subtitles or captions appear on screen.
+
+overall_soundscape: A ticking freewheel, tools clinking on the bench, a bus passing outside.
+
+non_diegetic_music: N/A
+```
+
+[Official guide ↗](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5#prompt-format) · [SANA-Video ↗](https://nvlabs.github.io/Sana/Video25/)
+
+## Copy-ready prompts from official sources
+
+### Chef and sous chef trade lines in a busy kitchen
+
+Two shots with a timestamped cut; dialogue sits in <d> tags tied to a described speaker and voice.
+
+```text
+integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a medium shot frames a busy restaurant kitchen with steel counters and copper pans, where a head chef in his fifties with a white chef's jacket and a neat grey beard tastes a sauce from a wooden spoon, and the head chef with a deep, gravelly voice (S1) says: <d>[English] Almost there. It needs a pinch more salt.</d> The camera holds a static shot. [Shot 2] At 00:05.000, the camera cuts to a medium close-up of a young sous chef in her twenties with a black bandana, who stirs the pan and nods, and the young woman with a quick, confident voice (S2) says: <d>[English] Got it, chef. Plating it now.</d> Flames flicker on the stove behind her. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
+
+overall_soundscape: Pans sizzling softly on a hot stove, plates and utensils clinking, a gas burner hissing and the low murmur of a busy kitchen.
+
+non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+
+### Boat ride under a bridge in a misty water town
+
+Fifteen seconds of Chinese dialogue in three shots: a silent establishing shot, then one line per character.
+
+```text
+integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a wide shot frames a quiet Chinese water town on a misty morning, white walls and black tiled roofs along a narrow canal, a small wooden boat gliding toward an old stone arch bridge. No one speaks, and the camera slowly moves forward along the water. [Shot 2] At 00:05.000, the camera cuts to a medium shot of the boatwoman, a Chinese woman in her forties with a blue printed headscarf and a blue cotton jacket, who pushes a long wooden oar at the back of the boat, and the woman with a clear, friendly voice (S1) says: <d>[Chinese] 坐稳了，要过桥了。</d> [Shot 3] At 00:10.000, the camera cuts to a medium close-up of the passenger, a young Chinese woman in her twenties with long black hair and a beige coat, who looks up at the bridge passing overhead, and the young woman with a soft, amazed voice (S2) says: <d>[Chinese] 这里真美，像画一样。</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
+
+overall_soundscape: A wooden oar creaking and dipping into calm water, small ripples lapping against the boat, birds singing in the mist and distant footsteps on a stone bridge.
+
+non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+
+### Baby dragon's first flight
+
+A three-beat arc (try, resolve, fly) with one shot per beat and at most one line in each.
+
+```text
+integrated_multimodal_description: [Shot 1] 3D animated, Pixar-style, a wide shot frames a grassy cliff edge above a green valley at sunrise, where a small round baby dragon with bright green scales, tiny wings and big golden eyes flaps its wings hard but only hops a little off the ground. No one speaks. [Shot 2] At 00:05.000, the camera cuts to a close-up of the little dragon as it takes a deep breath and narrows its eyes, and the little dragon with a small, determined voice (S1) says: <d>[English] I can do this.</d> [Shot 3] At 00:10.000, the shot cuts to a wide shot as the little dragon runs, leaps off the cliff and soars over the valley with its wings spread wide, and the little dragon (S1) shouts with joy: <d>[English] I'm flying!</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
+
+overall_soundscape: A soft morning breeze, small wings flapping hard, little feet thudding on the grass and a big rush of wind as the dragon takes off.
+
+non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+
+### Rooftop promise at sunset, anime
+
+Two-shot anime dialogue: name the art style first, then give each speaker a look and a voice.
+
+```text
+integrated_multimodal_description: [Shot 1] 2D anime style, hand-drawn cel animation, a medium shot frames a school rooftop at sunset, the sky glowing orange and pink and cherry blossom petals drifting past. A high school girl with short black hair and a sailor uniform leans on the railing, turns to her friend and, with a bright, youthful voice (S1), says: <d>[English] Promise we'll still be friends next year.</d> [Shot 2] At 00:05.000, the camera cuts to a close-up of her friend, a boy with messy brown hair and a dark school blazer, who grins as the wind ruffles his hair, and the boy with a warm, cheerful voice (S2) replies: <d>[English] Of course. That's a promise.</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
+
+overall_soundscape: A gentle evening breeze, cicadas buzzing in the distance, a school bell ringing far away and petals rustling across the rooftop.
+
+non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+
+### T-rex breathes fire at sunset
+
+Single static shot: the energy comes from the subject, while sound and music get their own labelled fields.
+
+```text
+integrated_multimodal_description: [Shot 1] Cinematic, live-action, a close-up shot frames a Tyrannosaurus rex roaring fiercely against a dramatic sunset backdrop with rolling hills and scattered clouds. The dinosaur's mouth is agape as flames erupt from its jaws, sparks fly, and its eyes glow with intense prehistoric power. The camera holds a static shot to capture the raw energy and epic action of the moment. overall_soundscape: A deep, guttural roar fills the air as flames roar and crackle violently from the dinosaur's jaws. Sparks hiss and pop against the wind, accompanied by the distant rumble of thunder and the ambient whoosh of fire. non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+
+### Dogfight through an asteroid field
+
+Colour-codes the two ships and states camera amplitude and speed.
+
+```text
+integrated_multimodal_description: [Shot 1] 3D CG, cinematic, a medium-wide shot captures a dynamic space battle between two sleek futuristic spacecraft amidst a field of asteroids with a distant planet in the background. The leading ship, emitting bright blue exhaust, maneuvers skillfully and fires blue energy beams at adversaries. The trailing ship, with red glowing thrusters, retaliates with red laser shots, creating a vivid display of light and motion. Explosions and debris fly as the ships weave through the asteroid field, their engines roaring with power. The camera tracks the action with large amplitude at fast speed to emphasize the high-speed combat. overall_soundscape: The roaring of powerful engines dominates the scene, punctuated by the sharp crackle of blue and red energy beams firing, the metallic clatter of debris flying, and the deep rumble of distant explosions. non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+
+### Dancer spinning among fire rings in slow motion
+
+Names the camera rig, its height and its speed: steadicam, hip height, slow motion.
+
+```text
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium-wide shot at dusk frames a cobblestone square illuminated by flickering torches casting intense orange flames. A dancer wearing a golden bodysuit and a flowing skirt performs graceful spins, her metal belt enhancing her fluid movements. Fire rings create spiraling patterns in the air around her. A steadicam captures her dance in slow motion at hip height, casting dramatic shadows on the ground. overall_soundscape: The crackle of torches and the rhythmic whoosh of fire rings fill the air, accompanied by the soft thud of cobblestones and the swish of the dancer's flowing skirt. non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+
+### A little robot asks what a flower is
+
+Question and answer split across a timestamped cut, each voice described differently.
+
+```text
+integrated_multimodal_description: [Shot 1] 3D animated, Pixar-style, a medium shot frames a sunny backyard garden full of colorful flowers, where a small round white robot with big glowing blue eyes kneels beside a little girl of about seven with red pigtails and green overalls. The robot points one metal finger at a tiny yellow flower, and the little robot with a gentle, curious, slightly electronic voice (S1) asks: <d>[English] What is this? It's so small.</d> [Shot 2] At 00:05.000, the camera cuts to a close-up of the little girl, who smiles widely, and the little girl with a sweet, high voice (S2) replies: <d>[English] It's a flower. Be gentle, it's alive.</d> Butterflies flutter in the soft-focus background. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Birds chirping in a sunny garden, bees buzzing softly around the flowers, the faint whir and click of the robot's motors and leaves rustling in a light breeze. non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+
+### Keeper lights the lamp as a storm rolls in
+
+Fifteen seconds in three shots, moving from the exterior to the lamp room to the face, each cut timed.
+
+```text
+integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a wide shot frames a white stone lighthouse on a rocky cliff at dusk, dark waves crashing against the rocks below and storm clouds rolling in over the sea. No one speaks, and the camera slowly pushes in toward the lighthouse. [Shot 2] At 00:05.000, the camera cuts to a medium shot inside the lamp room, where an old lighthouse keeper in his seventies with a thick white beard and a dark blue wool sweater turns a brass crank beside the great glass lens, and the old man with a deep, rough voice (S1) mutters: <d>[English] Steady now. Almost there.</d> [Shot 3] At 00:10.000, the shot cuts to a medium close-up of the keeper as the lamp flares to life and its bright beam sweeps out across the dark sea, the warm light passing over his face, and the old man (S1) smiles and says quietly: <d>[English] There. Now the ships can see us.</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Waves crashing on the rocks, a strong sea wind howling around the tower, the creak and click of a brass crank and a low ship's horn far away. non_diegetic_music: N/A
+```
+
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+
+<sub>Last updated 2026-12-22.</sub>

@@ -1,0 +1,21 @@
+model: claude-opus
+source_name: "Anthropic Skills: Managed Agents quickstarts"
+source_url: https://github.com/anthropics/skills/tree/main/skills/claude-api/shared/managed-agents-quickstarts
+license: Apache-2.0
+license_url: https://github.com/anthropics/skills/blob/main/skills/claude-api/LICENSE.txt
+change_note: Prompt copied unchanged; the quickstart sends it to an agent whose system prompt (not reproduced here) plans, renders and reviews the video.
+change_note_zh: 提示词原样复制。官方快速上手里，它发给一个带系统提示词的 Agent（系统提示词这里没有收录），由后者分镜、渲染和复查。
+prompts:
+  - id: claude-opus-anthropic-skills-001
+    title: Why a torn QR code still scans
+    title_zh: 撕掉一角的二维码为什么还能扫
+    category: explainer
+    styles: [motion]
+    techniques: []
+    note: One plain sentence with a length and a question is enough when the agent's system prompt already plans and reviews scenes.
+    note_zh: Agent 的系统提示词已经管好分镜和复查时，一句话给出时长和要回答的问题就够了。
+    url: "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/managed-agents-quickstarts/video-explainer-maker.md?plain=1#L99"
+    prompt: |-
+      Make a 30-second explainer video on how a QR code still scans with a corner torn off.
+    prompt_zh: |-
+      做一个 30 秒的讲解视频：二维码撕掉一角后，为什么还能扫出来。

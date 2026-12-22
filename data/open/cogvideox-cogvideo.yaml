@@ -1,0 +1,125 @@
+model: cogvideox
+source_name: "CogVideo gallery prompts"
+source_url: https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md
+license: Apache-2.0
+license_url: https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE
+change_note: "Prompts copied unchanged; list numbers dropped."
+change_note_zh: "提示词原样复制，只去掉了列表序号。"
+prompts:
+  - id: cogvideox-cogvideo-001
+    title: "Butterfly garden with a fountain and a wooden chair"
+    title_zh: "蝴蝶纷飞的花园、喷泉与木椅"
+    category: worlds
+    styles: [photoreal]
+    techniques: []
+    note: "Layers a scene front to back: moving butterflies, a fountain behind, a still chair in the shade."
+    note_zh: "按远近分层写场景：飞舞的蝴蝶、后面的喷泉、树荫下静止的木椅。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5"
+    prompt: |-
+      A garden comes to life as a kaleidoscope of butterflies flutters amidst the blossoms, their delicate wings casting shadows on the petals below. In the background, a grand fountain cascades water with a gentle splendor, its rhythmic sound providing a soothing backdrop. Beneath the cool shade of a mature tree, a solitary wooden chair invites solitude and reflection, its smooth surface worn by the touch of countless visitors seeking a moment of tranquility in nature's embrace.
+    prompt_zh: |-
+      花园活了过来：万花筒般的蝴蝶在花丛中翩翩飞舞，纤薄的翅膀在下方花瓣上投下影子。背景里，一座宏伟的喷泉以轻柔的气势倾泻水流，有节奏的水声构成舒缓的衬底。一棵大树的阴凉下，一把孤零零的木椅邀人独处沉思，光滑的椅面被无数来此寻找片刻宁静的访客磨得发亮。
+  - id: cogvideox-cogvideo-002
+    title: "Astronaut shakes hands with an alien on Mars"
+    title_zh: "宇航员在火星上与外星人握手"
+    category: story
+    styles: [cyber, photoreal]
+    techniques: []
+    note: "Anchors one clear action, the handshake, then places the rocket and sky around it."
+    note_zh: "先定一个清楚的核心动作（握手），再把火箭和天空摆在周围。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9"
+    prompt: |-
+      A suited astronaut, with the red dust of Mars clinging to their boots, reaches out to shake hands with an alien being, their skin a shimmering blue, under the pink-tinged sky of the fourth planet. In the background, a sleek silver rocket, a beacon of human ingenuity, stands tall, its engines powered down, as the two representatives of different worlds exchange a historic greeting amidst the desolate beauty of the Martian landscape.
+    prompt_zh: |-
+      一名穿着宇航服的宇航员，靴子上沾着火星的红色尘土，在第四颗行星泛粉的天空下，伸手与一位皮肤闪着蓝光的外星生命握手。背景里，一枚光滑的银色火箭象征着人类的智慧，高高矗立，发动机已经熄火；两个世界的代表在荒凉而美丽的火星地貌中完成了历史性的问候。
+  - id: cogvideox-cogvideo-003
+    title: "Elderly painter by the sea at sunset"
+    title_zh: "夕阳海边作画的老人"
+    category: story
+    styles: [photoreal]
+    techniques: []
+    note: "Small wind-driven details (hair, shirt, steam) give a seated subject enough motion."
+    note_zh: "用风吹银发、衬衫鼓起、茶冒热气这些细节，让坐着的人物也有动感。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11"
+    prompt: |-
+      An elderly gentleman, with a serene expression, sits at the water's edge, a steaming cup of tea by his side. He is engrossed in his artwork, brush in hand, as he renders an oil painting on a canvas that's propped up against a small, weathered table. The sea breeze whispers through his silver hair, gently billowing his loose-fitting white shirt, while the salty air adds an intangible element to his masterpiece in progress. The scene is one of tranquility and inspiration, with the artist's canvas capturing the vibrant hues of the setting sun reflecting off the tranquil sea.
+    prompt_zh: |-
+      一位神情安详的老先生坐在水边，身旁放着一杯冒热气的茶。他手握画笔，全神贯注地在一块支在风化小桌上的画布上画油画。海风拂过他的银发，轻轻鼓起他宽松的白衬衫，咸咸的空气为这幅正在创作的杰作添上一丝无形的韵味。画面宁静而富有灵感，画布上捕捉着夕阳在平静海面上映出的绚丽色彩。
+  - id: cogvideox-cogvideo-004
+    title: "Thoughtful face in purple bar light"
+    title_zh: "酒吧紫光里的沉思特写"
+    category: story
+    styles: [photoreal]
+    techniques: []
+    note: "A compact portrait formula: coloured key light, one micro-action, blurred background."
+    note_zh: "人像短公式：有色主光、一个细微动作、虚化背景。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13"
+    prompt: |-
+      In a dimly lit bar, purplish light bathes the face of a mature man, his eyes blinking thoughtfully as he ponders in close-up, the background artfully blurred to focus on his introspective expression, the ambiance of the bar a mere suggestion of shadows and soft lighting.
+    prompt_zh: |-
+      昏暗的酒吧里，紫色的光洒在一个成熟男人的脸上，他若有所思地眨着眼睛，特写镜头；背景被有意虚化，聚焦他内省的神情，酒吧的氛围只剩下若隐若现的阴影和柔光。
+  - id: cogvideox-cogvideo-005
+    title: "Golden retriever in sunglasses runs at the camera"
+    title_zh: "戴墨镜的金毛冲向镜头"
+    category: social
+    styles: [photoreal]
+    techniques: []
+    note: "Describes motion relative to the camera: the dog starts far away and grows larger as it runs in."
+    note_zh: "用相对镜头的方式写运动：狗从远处跑来，在画面里越来越大。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15"
+    prompt: |-
+      A golden retriever, sporting sleek black sunglasses, with its lengthy fur flowing in the breeze, sprints playfully across a rooftop terrace, recently refreshed by a light rain. The scene unfolds from a distance, the dog's energetic bounds growing larger as it approaches the camera, its tail wagging with unrestrained joy, while droplets of water glisten on the concrete behind it. The overcast sky provides a dramatic backdrop, emphasizing the vibrant golden coat of the canine as it dashes towards the viewer.
+    prompt_zh: |-
+      一只戴着时髦黑色墨镜的金毛寻回犬，长毛在风中飘动，在刚下过小雨的屋顶露台上欢快地奔跑。画面从远处开始，狗狗活力十足地蹦跳着冲向镜头、身影越来越大，尾巴尽情摇摆，身后的水泥地上水珠闪闪发亮。阴天的天空作为富有戏剧感的背景，衬得它金色的皮毛格外鲜亮。
+  - id: cogvideox-cogvideo-006
+    title: "Swans on a willow-lined lake"
+    title_zh: "柳岸湖面上的天鹅"
+    category: worlds
+    styles: [photoreal]
+    techniques: []
+    note: "A calm nature shot built from gentle motion verbs: swaying branches, gliding swans, spreading ripples."
+    note_zh: "用摇摆、滑行、涟漪这类轻柔动词拼出安静的自然镜头。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17"
+    prompt: |-
+      On a brilliant sunny day, the lakeshore is lined with an array of willow trees, their slender branches swaying gently in the soft breeze. The tranquil surface of the lake reflects the clear blue sky, while several elegant swans glide gracefully through the still water, leaving behind delicate ripples that disturb the mirror-like quality of the lake. The scene is one of serene beauty, with the willows' greenery providing a picturesque frame for the peaceful avian visitors.
+    prompt_zh: |-
+      阳光灿烂的日子里，湖岸边排列着一行柳树，细长的枝条在微风中轻轻摇摆。平静的湖面映出清澈的蓝天，几只优雅的天鹅在静水中缓缓滑过，身后留下细细的涟漪，打破了镜面般的湖水。画面宁静优美，翠绿的柳树为这些安详的水鸟构成了一幅如画的边框。
+  - id: cogvideox-cogvideo-007
+    title: "Mother rocking a baby in a dim nursery"
+    title_zh: "昏暗婴儿房里哄睡的母亲"
+    category: story
+    styles: [photoreal]
+    techniques: []
+    note: "Night-light glow and mobile shadows set the mood; lines about scent or a soothing voice will not show on screen."
+    note_zh: "暖色夜灯和挂饰投影定下情绪；香味、嗓音这类描写在画面里是看不见的。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19"
+    prompt: |-
+      A Chinese mother, draped in a soft, pastel-colored robe, gently rocks back and forth in a cozy rocking chair positioned in the tranquil setting of a nursery. The dimly lit bedroom is adorned with whimsical mobiles dangling from the ceiling, casting shadows that dance on the walls. Her baby, swaddled in a delicate, patterned blanket, rests against her chest, the child's earlier cries now replaced by contented coos as the mother's soothing voice lulls the little one to sleep. The scent of lavender fills the air, adding to the serene atmosphere, while a warm, orange glow from a nearby nightlight illuminates the scene with a gentle hue, capturing a moment of tender love and comfort.
+    prompt_zh: |-
+      一位中国母亲身披柔和粉彩色长袍，在婴儿房宁静角落的舒适摇椅里轻轻地前后摇晃。昏暗的卧室里，天花板上垂挂着童趣的旋转挂饰，在墙上投下跳动的影子。她的宝宝裹在精致的花纹毯子里，靠在她胸前，先前的哭声已变成满足的咿呀声，母亲轻柔的嗓音正哄着小家伙入睡。空气中弥漫着薰衣草香，增添了安宁气息，旁边夜灯暖橙色的光柔柔照亮画面，记录下一个温柔、有爱和安心的瞬间。
+  - id: cogvideox-cogvideo-008
+    title: "Toy ship sailing across a blue carpet"
+    title_zh: "蓝地毯上航行的玩具船"
+    category: story
+    styles: [photoreal]
+    techniques: []
+    note: "Turns an indoor object into an adventure by naming what the carpet stands in for."
+    note_zh: "点明地毯在扮演大海，室内静物就变成了一场冒险。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25"
+    prompt: |-
+      A detailed wooden toy ship with intricately carved masts and sails is seen gliding smoothly over a plush, blue carpet that mimics the waves of the sea. The ship's hull is painted a rich brown, with tiny windows. The carpet, soft and textured, provides a perfect backdrop, resembling an oceanic expanse. Surrounding the ship are various other toys and children's items, hinting at a playful environment. The scene captures the innocence and imagination of childhood, with the toy ship's journey symbolizing endless adventures in a whimsical, indoor setting.
+    prompt_zh: |-
+      一艘精致的木制玩具船，桅杆和船帆雕刻繁复，在一块模仿海浪的厚绒蓝地毯上平稳滑行。船身漆成浓郁的棕色，开着小小的窗户。柔软有纹理的地毯是绝佳背景，好像一片海洋。船周围散落着各种其他玩具和儿童用品，暗示这是一个游戏环境。画面捕捉了童年的天真和想象力，玩具船的旅程象征着在这个奇幻室内场景里无尽的冒险。
+  - id: cogvideox-cogvideo-009
+    title: "Street artist spray-painting a bird"
+    title_zh: "喷画小鸟的街头艺术家"
+    category: story
+    styles: [photoreal]
+    techniques: []
+    note: "A short prompt that still fixes who, wearing what, where, holding what and doing what."
+    note_zh: "短提示词也把谁、穿什么、在哪、拿什么、做什么交代齐了。"
+    url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29"
+    prompt: |-
+      A street artist, clad in a worn-out denim jacket and a colorful bandana, stands before a vast concrete wall in the heart, holding a can of spray paint, spray-painting a colorful bird on a mottled wall.
+    prompt_zh: |-
+      一位街头艺术家穿着旧牛仔外套、戴着彩色头巾，站在市中心一面巨大的水泥墙前，手握喷漆罐，在斑驳的墙上喷画一只彩色的鸟。

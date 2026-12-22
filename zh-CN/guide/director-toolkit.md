@@ -1,12 +1,14 @@
 # 导演工具箱
 
-[← 返回列表](../../README.zh-CN.md) · [English](../../guide/director-toolkit.md) · **简体中文**
+[← 返回首页](../../README.zh-CN.md) · [English](../../guide/director-toolkit.md) · **简体中文**
+
+适用于代码成片（Claude 等写代码的模型）。视频生成模型看[提示词手法](prompting.md)。
 
 ## 三分钟上手
 
-Opus 5.5 本身不输出视频。它写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim）， 在无头浏览器里逐帧渲染，再用 ffmpeg 合成 MP4。所以它擅长动效、科普讲解和发布片；想改哪里，是改一行代码重新渲染， 而不是重新抽卡。
+Claude 本身不输出视频。Opus 5.6 写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim）， 在无头浏览器里逐帧渲染，再用 ffmpeg 合成 MP4。所以它擅长动效、科普讲解和发布片；想改哪里，是改一行代码重新渲染， 而不是重新抽卡。
 
-1. 打开 Claude Code（或 Claude App），模型选 Opus 5.5，effort 调到 high 或 max。
+1. 打开 Claude Code（或 Claude App），模型选 Opus 5.6。要求里加一句「Make visuals look better.」（画面做得更好看）。这是 Anthropic 官方建议：5.6 不点名要，画面就偏朴素。
 2. 装一个渲染器，让它能直接出 MP4：`npx skills add heygen-com/hyperframes` 或 `npx skills add remotion-dev/skills`。本机需要 Node 22+、Chrome 和 ffmpeg。
 3. 新建一个空文件夹，从本列表挑一条提示词粘进去，把主题、品牌和素材换成你自己的。
 4. 正式渲染前，先让它每个场景出一张静帧；确认后再像导演一样给修改意见（见下方导演词汇表）。
@@ -17,7 +19,7 @@ Opus 5.5 本身不输出视频。它写代码画出每一帧（HTML Canvas、SVG
 
 ### 1. 选参考片
 
-挑一两条你想要的节奏和字体风格的视频，让 Opus 照着做。点名一种风格，比描述一种风格好用得多。没有参考，它会退回默认样子：居中文字、渐变背景、所有东西淡入。
+挑一两条你想要的节奏和字体风格的视频，让 Claude 照着做。点名一种风格，比描述一种风格好用得多。没有参考，它会退回默认样子：居中文字、渐变背景、所有东西淡入。
 
 ### 2. 装渲染器
 
@@ -54,7 +56,7 @@ Opus 5.5 本身不输出视频。它写代码画出每一帧（HTML Canvas、SVG
 
 ## 导演词汇表
 
-别再说「再好一点」，换成这些词。每一个都对应 Opus 能在代码里做出的具体改动。
+别再说「再好一点」，换成这些词。每一个都对应 Claude 能在代码里做出的具体改动。
 
 | 术语 | 你想要 | 这样说 |
 |---|---|---|

@@ -1,0 +1,151 @@
+model: veo
+source_name: Google Cloud Veo notebooks
+source_url: https://github.com/GoogleCloudPlatform/generative-ai/tree/main/vision/getting-started
+license: Apache-2.0
+license_url: https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE
+change_note: © Google LLC; prompt strings copied unchanged from the notebooks' code cells (surrounding blank lines dropped), Chinese translations added.
+change_note_zh: 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。
+prompts:
+  - id: veo-notebooks-001
+    title: Garden gnome sings a pop song
+    title_zh: 花园小矮人唱流行歌
+    category: music
+    styles: [fantasy]
+    techniques: [soundtrack]
+    note: 'Shortest text-to-video recipe: who, what sound they make and where, in one line (the notebook runs it at 16:9, 6 s, audio on).'
+    note_zh: 最短的文生视频写法：一句话交代谁、发出什么声音、在哪儿（笔记本里用 16:9、6 秒、开启音频生成）。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb
+    prompt: |-
+      a garden gnome singing a pop song in a whimsical outdoor garden
+    prompt_zh: |-
+      一个花园小矮人在充满童趣的户外花园里唱流行歌
+  - id: veo-notebooks-002
+    title: Potter praises a bowl on the wheel
+    title_zh: 陶轮上做碗时的一句赞叹
+    category: ugc
+    styles: []
+    techniques: [dialogue, vertical]
+    note: A colon after 'remarks' puts a spoken line inside an action shot; generated 9:16 with audio on Veo 3.1 Fast.
+    note_zh: 在 remarks 后用冒号写出台词，让动作镜头里带上一句人声；用 Veo 3.1 Fast 生成 9:16 带音频的视频。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb
+    prompt: |-
+      sculpting a bowl on a pottery wheel while the person sculpting remarks: wow, I love this one
+    prompt_zh: |-
+      在陶轮上塑一只碗，塑碗的人一边说：哇，这个我太喜欢了
+  - id: veo-notebooks-003
+    title: White chair spins and turns purple
+    title_zh: 白色转椅旋转中变成紫色
+    category: launch
+    styles: []
+    techniques: [transition, onetake]
+    note: Ties a color change to one 360-degree rotation, so the transformation has a clear start, path and end (Veo 3.1 Lite).
+    note_zh: 把变色绑在一次 360 度旋转上，变化有清楚的起点、过程和终点（Veo 3.1 Lite）。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb
+    prompt: |-
+      A sleek, modern white swivel chair begins to rotate smoothly in a full 360-degree circle. As it spins, a vibrant purple glow gradually washes over the fabric, transitioning the chair from pure white to a deep royal purple by the time it completes its rotation.
+    prompt_zh: |-
+      一把造型流畅、现代的白色转椅开始平稳地旋转整整 360 度。旋转过程中，鲜亮的紫色光晕逐渐漫过布面，到转完一圈时，椅子已从纯白变成浓郁的皇家紫。
+  - id: veo-notebooks-004
+    title: Zoom out over a flower field
+    title_zh: 花田拉远配俏皮音乐
+    category: worlds
+    styles: []
+    techniques: [reference, camera, soundtrack]
+    note: 'Image-to-video: the still already gives the scene, so the prompt only asks for a camera move and the music.'
+    note_zh: 图生视频：静帧已经给了场景，提示词只要求运镜和音乐。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb
+    prompt: |-
+      zoom out of the flower field, play whimsical music
+    prompt_zh: |-
+      从花田拉远镜头，播放俏皮的音乐
+  - id: veo-notebooks-005
+    title: Glass of milk placed beside cookies
+    title_zh: 一杯牛奶放到饼干盘旁
+    category: launch
+    styles: []
+    techniques: [keyframes, vertical]
+    note: 'First-and-last-frame control: a cookie still and a cookies-with-milk still are the endpoints; the text describes the action between them.'
+    note_zh: 首尾帧控制：只有饼干和饼干加牛奶两张图作为两端，文字只描述中间发生的动作。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb
+    prompt: |-
+      a hand reaches in and places a glass of milk next to the plate of cookies
+    prompt_zh: |-
+      一只手伸进画面，把一杯牛奶放在装饼干的盘子旁边
+  - id: veo-notebooks-006
+    title: Chipmunk climbs down to join a rabbit
+    title_zh: 花栗鼠爬下树坐到兔子身边
+    category: story
+    styles: []
+    techniques: [keyframes]
+    note: 'Interpolation between two forest stills: name the character, the path it takes and where it ends up.'
+    note_zh: 在两张森林画面之间插帧：写清角色、移动路径和最终位置。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb
+    prompt: |-
+      the chipmunk climbs down the tree to sit next to the rabbit
+    prompt_zh: |-
+      花栗鼠爬下树，坐到兔子旁边
+  - id: veo-notebooks-007
+    title: Butterfly lands on a flower
+    title_zh: 蝴蝶飞来停在花上
+    category: remix
+    styles: []
+    techniques: [reference]
+    note: 'Video extension: describe only what happens next in the existing clip (a 7-second continuation of a red-flower video).'
+    note_zh: 视频续写：只描述现有片段接下来发生什么（给一段红花视频续 7 秒）。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb
+    prompt: |-
+      a butterfly flies in and lands on the flower
+    prompt_zh: |-
+      一只蝴蝶飞进画面，落在花上
+  - id: veo-notebooks-008
+    title: Two people chat over coffee
+    title_zh: 两人边喝咖啡边聊天
+    category: story
+    styles: []
+    techniques: [reference, dialogue]
+    note: Two subject reference images keep both people consistent; the text adds the setting, the action and the conversation topic.
+    note_zh: 用两张人物参考图保持两人形象一致，文字补上场景、动作和聊天话题。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb
+    prompt: |-
+      a woman and a man drinking a cup of coffee in a cafe, chatting about the new restaurant around the block
+    prompt_zh: |-
+      一位女士和一位男士在咖啡馆里喝咖啡，聊着附近新开的那家餐厅
+  - id: veo-notebooks-009
+    title: Corgi jumps onto the couch to read
+    title_zh: 柯基跳上沙发看书
+    category: social
+    styles: []
+    techniques: [reference, vertical]
+    note: A single scene reference fixes the living room while the text introduces a new character and a chain of actions.
+    note_zh: 只用一张场景参考图锁定客厅，文字引入新角色和一连串动作。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb
+    prompt: |-
+      a Corgi walks around in a living room, then jumps on the couch and starts reading a book on the coffee table
+    prompt_zh: |-
+      一只柯基犬在客厅里走来走去，然后跳上沙发，开始看茶几上的一本书
+  - id: veo-notebooks-010
+    title: Vase of flowers set on a kitchen table
+    title_zh: 把插花花瓶放上餐桌
+    category: launch
+    styles: []
+    techniques: [reference, vertical]
+    note: A product reference image keeps the vase consistent while someone carries it in and sets it down.
+    note_zh: 用商品参考图让花瓶在被人端进来、放下的过程中保持一致。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb
+    prompt: |-
+      a person walks in carrying a vase full of flowers and places the vase on a kitchen table
+    prompt_zh: |-
+      一个人捧着插满鲜花的花瓶走进来，把花瓶放在厨房的餐桌上
+  - id: veo-notebooks-011
+    title: Woman wheels a blue suitcase through flowers
+    title_zh: 女子推着蓝色行李箱穿过花田
+    category: launch
+    styles: []
+    techniques: [reference, camera]
+    note: Combines scene, product and person references, then uses a shot size to frame them together.
+    note_zh: 把场景、商品、人物三类参考图合在一起，再用景别把它们框进同一画面。
+    url: https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb
+    prompt: |-
+      a wide shot of a woman wheeling a blue suitcase through a flower field
+    prompt_zh: |-
+      全景镜头：一位女士拖着蓝色行李箱穿过花田

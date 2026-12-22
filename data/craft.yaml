@@ -1,0 +1,105 @@
+# Cross-model prompting craft, written for this list. Rendered to guide/prompting.md and the gallery site.
+title: Prompting Craft
+title_zh: 提示词手法
+intro: >-
+  What works across video models, written for this list. Model-specific syntax lives on each model page.
+intro_zh: >-
+  跨模型通用的写法，本库整理。各模型专有的语法看各自的模型页。
+
+sections:
+  - title: One shot, one sentence of intent
+    title_zh: 一个镜头，一句话讲清要什么
+    text: >-
+      A clip of a few seconds can hold one action and one camera move. Write the shot you would hand a camera
+      operator: who, doing what, where, how the camera sees it, what it sounds like. Stack two actions and the
+      model usually drops one.
+    text_zh: >-
+      几秒钟的片段只装得下一个动作、一个运镜。像交代摄影师那样写：谁、在干什么、在哪、镜头怎么看、听到什么。
+      塞两个动作，模型通常只做一个。
+    example: |-
+      [Shot size + angle] of [subject, with 2-3 concrete details] [one action] in [place, time of day].
+      Camera: [one move]. Light: [source, quality]. Look: [film stock / style]. Sound: [ambience, effects, line].
+    example_zh: |-
+      [景别+角度]，[主体，带两三个具体细节] 正在 [一个动作]，地点 [场景、时间]。
+      运镜：[一个]。光线：[光源、质感]。画风：[胶片/风格]。声音：[环境声、音效、台词]。
+
+  - title: Shot sizes
+    title_zh: 景别
+    columns: [Term, Frames, Use it for]
+    columns_zh: [术语, 画面里有什么, 用在]
+    rows:
+      - {en: [Extreme wide shot, "The place; people are specks", "Scale, loneliness, openings"], zh: [大远景, "环境为主，人很小", "交代规模、孤独感、开场"]}
+      - {en: [Wide shot, "Full body plus surroundings", "Action and blocking"], zh: [全景, "全身加环境", "动作和走位"]}
+      - {en: [Medium shot, "Waist up", "Dialogue, UGC talking to camera"], zh: [中景, "腰以上", "对话、口播"]}
+      - {en: [Close-up, "Face or object fills frame", "Emotion, product detail"], zh: [特写, "脸或物体占满画面", "情绪、产品细节"]}
+      - {en: [Macro, "Texture up close", "Food, materials, ASMR"], zh: [微距, "纹理细节", "食物、材质、解压"]}
+      - {en: [Over-the-shoulder, "Past one person to another", "Conversations"], zh: [过肩, "越过一人看另一人", "对话"]}
+
+  - title: Camera moves
+    title_zh: 运镜
+    text: >-
+      Name one move and give it a speed. "Slow dolly in" is an instruction; "cinematic camera" is a wish.
+    text_zh: >-
+      只点一个运镜，并给它速度。「镜头缓慢推近」是指令，「电影感运镜」只是愿望。
+    columns: [Say, What happens, When]
+    columns_zh: [这样写, 画面效果, 什么时候用]
+    rows:
+      - {en: [slow dolly in, "Camera walks toward the subject", "Tension, realization"], zh: [缓慢推近 slow dolly in, "镜头走向主体", "紧张、顿悟"]}
+      - {en: [pull back reveal, "Starts close, ends on the whole scene", "Reveals, endings"], zh: [拉远揭示 pull back reveal, "从局部拉到全景", "揭晓、结尾"]}
+      - {en: [orbit, "Circles the subject", "Products, hero moments"], zh: [环绕 orbit, "绕主体转一圈", "产品、高光时刻"]}
+      - {en: [tracking shot, "Moves with the subject", "Walking, running, cars"], zh: [跟拍 tracking shot, "跟着主体移动", "走、跑、车"]}
+      - {en: [crane up, "Rises from eye level to overhead", "Scale, farewells"], zh: [升镜 crane up, "从平视升到俯视", "气势、告别"]}
+      - {en: [handheld, "Small natural shake", "Documentary, UGC realism"], zh: [手持 handheld, "轻微自然晃动", "纪实、UGC 真实感"]}
+      - {en: [FPV drone, "Fast flight through gaps", "Travel, action, one-take tours"], zh: [穿越机 FPV, "高速穿过缝隙", "旅行、动作、一镜到底"]}
+      - {en: [whip pan, "Blurred fast turn", "Transitions between beats"], zh: [甩镜 whip pan, "快速横摇带模糊", "节拍转场"]}
+      - {en: [dolly zoom, "Background stretches while subject stays", "Vertigo, shock"], zh: [希区柯克变焦 dolly zoom, "主体不动、背景拉伸", "眩晕、震惊"]}
+      - {en: [locked-off, "Camera does not move", "Let the action carry it; safest for text and faces"], zh: [固定机位 locked-off, "镜头不动", "让动作说话；文字和人脸最稳"]}
+
+  - title: Light and color
+    title_zh: 光线与色彩
+    columns: [Say, Feel]
+    columns_zh: [这样写, 感觉]
+    rows:
+      - {en: ["golden hour, long shadows", "Warm, nostalgic"], zh: ["黄金时刻，长影子", "温暖、怀旧"]}
+      - {en: ["overcast soft light", "Calm, honest, documentary"], zh: ["阴天柔光", "平静、真实、纪实"]}
+      - {en: ["hard side light, deep shadows", "Noir, drama"], zh: ["硬侧光，深阴影", "黑色电影、戏剧张力"]}
+      - {en: ["neon practicals, wet street reflections", "Night city, cyber"], zh: ["霓虹实景光，湿地反光", "夜城、赛博"]}
+      - {en: ["candlelight, flicker", "Intimate, historical"], zh: ["烛光摇曳", "亲密、古典"]}
+      - {en: ["teal and orange grade", "Blockbuster"], zh: ["青橙调色", "商业大片"]}
+      - {en: ["16mm film, soft grain, halation", "Vintage cinema"], zh: ["16mm 胶片、颗粒、光晕", "复古电影"]}
+
+  - title: Sound and dialogue
+    title_zh: 声音与台词
+    text: >-
+      Models with native audio read sound notes literally. Quote the exact line, name who says it and how, and keep
+      it short enough to fit the clip (roughly two to three words per second). List ambience and effects separately,
+      and say "no music" or "no subtitles" when you mean it.
+    text_zh: >-
+      带原生声音的模型会照着声音描述做。台词写原话，点名谁说、用什么语气，长度要塞得进时长（大约每秒两三个英文词、三四个汉字）。
+      环境声和音效分开列；不要配乐或字幕就直说。
+    example: |-
+      The barista looks up and says, quietly amused: "You're early again."
+      Audio: espresso machine hiss, soft rain on the window. No music, no subtitles.
+    example_zh: |-
+      咖啡师抬头，带着笑意轻声说：“你今天又来早了。”
+      声音：咖啡机蒸汽声、窗外细雨。不要配乐，不要字幕。
+
+  - title: Keeping people and products consistent
+    title_zh: 让人物和产品前后一致
+    text: >-
+      Give a reference image when the model accepts one. In text, repeat the same short identity line (age, hair,
+      clothing, one odd detail) in every shot, and reuse the same words for the same object.
+    text_zh: >-
+      模型支持参考图就给图。纯文字时，每个镜头重复同一句身份描述（年龄、发型、衣服、一个特别细节），同一个东西始终用同一个词。
+
+  - title: When it goes wrong
+    title_zh: 翻车了怎么改
+    columns: [Symptom, Try]
+    columns_zh: [症状, 改法]
+    rows:
+      - {en: ["Everything happens at once", "Cut to one action; move the rest into a second shot"], zh: ["所有事同时发生", "只留一个动作，其余拆到下一个镜头"]}
+      - {en: ["Camera ignores you", "One move, named, with speed; put it early in the prompt"], zh: ["镜头不听话", "只写一个运镜加速度，放在提示词前面"]}
+      - {en: ["Hands, text or logos break", "Keep them large and still; add text in an editor instead"], zh: ["手、文字、Logo 崩坏", "放大、让它静止；文字后期加"]}
+      - {en: ["Looks like stock footage", "Add a specific place, hour, lens and one imperfect detail"], zh: ["像素材库画面", "加具体地点、时间、焦段和一个不完美细节"]}
+      - {en: ["Character changes face", "Use reference images or first-frame input"], zh: ["人物换脸", "用参考图或首帧输入"]}
+      - {en: ["Wrong or garbled speech", "Shorter line, quoted, with the speaker named"], zh: ["台词错乱", "缩短台词、加引号、点名说话人"]}

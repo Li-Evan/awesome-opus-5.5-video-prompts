@@ -1,0 +1,258 @@
+entries:
+- id: framer_x-565503
+  model: vidu
+  version: Q3
+  category: action
+  mode: image
+  access: none
+  title: Red-Caped Fighter Under a Crimson Sky
+  title_zh: 血色天空下的红披风战士
+  url: https://x.com/Framer_X/status/2030279570759565503
+  author: Framer_X
+  author_name: Framer 🇱🇹
+  platform: x
+  date: '2026-03-07'
+  description: Dark anime shots of a fierce fighter, forked lightning and a red wasteland, made from one input image and prompt by Vidu Q3 on top and Sora 2 below.
+  description_zh: 暗黑动画风的镜头：怒目战士、分叉闪电和赤红荒原。同一张输入图和同一条提示词，上半屏是 Vidu Q3，下半屏是 Sora 2。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2030264181828816896/img/Uj-VP9t7riACik5J.jpg
+    video: https://video.twimg.com/amplify_video/2030264181828816896/vid/avc1/320x322/mXkdcReJzLz1HLHc.mp4?tag=21
+    duration: 10
+    width: 2100
+    height: 2122
+    video_hd: https://video.twimg.com/amplify_video/2030264181828816896/vid/avc1/720x726/XwhU2Ljh1uGq2jWM.mp4?tag=21
+  metrics:
+    bookmarks: 84
+    likes: 148
+    views: 12746
+- id: korgamiai-411729
+  model: vidu
+  version: Q4
+  category: game
+  mode: text
+  access: post
+  title: Silver-Haired Anime Gunslinger Takes Aim
+  title_zh: 银发动画枪手举枪对镜头
+  url: https://x.com/Korgamiai/status/2130327419005411729
+  author: Korgamiai
+  author_name: Korgami AI
+  platform: x
+  date: '2026-12-08'
+  description: A tight shot of a silver-haired character with a skull mask levelling a pistol, used to compare Vidu Q4 Preview at 2K and 720p. The prompt is in a pinned comment, and the creator admits the gun never fired.
+  description_zh: 头戴骷髅面具的银发角色举枪对准镜头，用来对比 Vidu Q4 Preview 的 2K 与 720p。提示词在置顶评论里，作者也坦言那一枪没打出来。
+  styles:
+  - anime
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130326120276938752/img/LGhi2mW-Yruyavo9.jpg
+    video: https://video.twimg.com/amplify_video/2130326120276938752/vid/avc1/478x270/CseBHHYot7-YZ3nV.mp4?tag=29
+    duration: 10
+    width: 2556
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2130326120276938752/vid/avc1/1278x720/gyhQbgbS0B-c4Fvm.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 108
+    views: 1321
+- id: tomlikesrobots-472311
+  model: vidu
+  version: Q4
+  category: story
+  mode: text
+  access: none
+  title: Two kids and white critters under giant walkers
+  title_zh: 巨型步行机脚下的孩子和白色小兽
+  url: https://x.com/TomLikesRobots/status/2109770987319472311
+  author: TomLikesRobots
+  author_name: TomLikesRobots🤖
+  platform: x
+  date: '2026-10-12'
+  description: 'A first Vidu Q4 test: a boy and a little girl with plump white animals cross a hazy wasteland beneath towering rusted walking machines. The creator asked for jump cuts, mistyped one word in the prompt, and was still impressed by the animation.'
+  description_zh: Vidu Q4 的上手测试：男孩和小女孩带着圆滚滚的白色小兽，走过雾蒙蒙的废土，头顶是生锈的巨型步行机。作者想要跳切却打错了一个词，对动画质量仍然很满意。
+  craft: Asking for jump cuts lets one short clip move from creature close-ups to a wide establishing shot.
+  craft_zh: 在提示词里要求跳切，一段短片就能从小动物特写切到交代环境的大远景。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109769808153579520/img/laC2s9IygauX2DRw.jpg
+    video: https://video.twimg.com/amplify_video/2109769808153579520/vid/avc1/480x270/kNl6VM2aYBNgH3nb.mp4?tag=29
+    duration: 16
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2109769808153579520/vid/avc1/1280x720/3Qc_itkec8ftxsQk.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 56
+    views: 2554
+- id: bili-bv1z2g56yelp
+  model: vidu
+  version: ''
+  category: story
+  mode: text
+  access: post
+  title: 'Subway, convertible and waltz: five camera-motion setups'
+  title_zh: 地铁、敞篷车与华尔兹：五种运镜
+  url: https://www.bilibili.com/video/BV1Z2g56YELp/
+  author: Vidu-AI
+  author_name: Vidu-AI
+  platform: bilibili
+  date: '2026-08-12'
+  description: A Vidu prompt lesson on five ways camera and subject can move, from tracking alongside a running woman to a locked-off view of waltzing dancers smeared by motion blur, with prompts shown on screen.
+  description_zh: 一节 Vidu 运镜提示词课：从镜头跟着奔跑女子同速横移，到固定机位拍出舞者的拖影，五种动静关系逐一演示，画面上直接写出提示词。
+  craft: State exactly what moves and what stays frozen, such as a fixed camera and still architecture while only the dancers blur at a slow shutter.
+  craft_zh: 写清谁在动、谁完全不动，比如机位和建筑纹丝不动，只有舞者因慢快门拖出残影。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - camera
+  - onetake
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1Z2g56YELp/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/5b4cec525b265e0c311bcf377dd5e35bb2cb78ec.jpg@640w.webp
+    duration: 69
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 3994
+    likes: 1511
+    views: 26350
+- id: bili-bv1dit36setc
+  model: vidu
+  version: ''
+  category: worlds
+  mode: text
+  access: post
+  title: Traditional Chinese color pairings shot as cinematic scenes
+  title_zh: 中式色卡：雪宫、荷叶与蓝夜
+  url: https://www.bilibili.com/video/BV1Dit36sETc/
+  author: Vidu-AI
+  author_name: Vidu-AI
+  platform: bilibili
+  date: '2026-09-01'
+  description: 'Nine classic Chinese color combinations, such as snow white with cinnabar, each become a Vidu scene: palace walls in falling snow, lotus leaves seen from below, desert caravans and a blue night city, with prompts on screen.'
+  description_zh: 把九组传统中式配色各拍成一个 Vidu 镜头：宫墙落雪、仰拍荷叶、大漠驼队、雪夜宫城等，画面上附提示词。
+  craft: Build each shot around one named color pair plus a few signature props, so the palette drives the whole composition.
+  craft_zh: 每个镜头只锁定一组主色，再配几样标志物，让配色决定整张画面。
+  styles:
+  - photoreal
+  - fantasy
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1Dit36sETc/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/a5de272b5a60d498dcb695f4042111acb1bb218b.jpg@640w.webp
+    duration: 42
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 1728
+    likes: 713
+    views: 14743
+- id: bili-bv12qnm6vehi
+  model: vidu
+  version: Q4
+  category: remix
+  mode: video
+  access: post
+  title: Editing light, shadow, fog, wind and rain into shots
+  title_zh: 给现成镜头加上光影雾风雨
+  url: https://www.bilibili.com/video/BV12Qnm6vEHi/
+  author: Vidu-AI
+  author_name: Vidu-AI
+  platform: bilibili
+  date: '2026-10-22'
+  description: 'Five before-and-after edits in Vidu Q4, each adding one atmosphere element to an existing shot: evening sun on a balcony, long shadows on a palace wall, fog around a ship, wind across a meadow and rain on a window. The edit instructions appear on screen.'
+  description_zh: 用 Vidu Q4 给现成镜头做五组前后对比，每组只添一种氛围：阳台洒上夕阳、宫墙拉出长影、帆船陷进浓雾、原野起风、窗上落雨，画面上附修改指令。
+  craft: When editing an element in, say which direction it comes from, what it should touch and what must stay unchanged.
+  craft_zh: 往画面里加元素时，写清它从哪个方向来、影响到哪些东西、哪些部分保持原样。
+  styles:
+  - photoreal
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV12Qnm6vEHi/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/c7b4779a98fc561ec03bfc3b22570e9e752a08fb.jpg@640w.webp
+    duration: 37
+    width: 2558
+    height: 1440
+  metrics:
+    bookmarks: 1569
+    likes: 578
+    views: 10561
+- id: bili-bv1s8l165ets
+  model: vidu
+  version: ''
+  category: story
+  mode: image
+  access: post
+  title: Dolly zoom, whip pan and crane-out from keyframes
+  title_zh: 首尾帧做变焦、甩镜和升降拉远
+  url: https://www.bilibili.com/video/BV1s8L165ETs/
+  author: Vidu-AI
+  author_name: Vidu-AI
+  platform: bilibili
+  date: '2026-05-20'
+  description: 'Three classic moves demonstrated with first and last frames in Vidu: a space-warping dolly zoom, a whip pan that joins two places and a crane pull-back that leaves a figure behind. Scenes include a candy-pink motel and white sea cliffs.'
+  description_zh: 用 Vidu 首尾帧示范三种经典运镜：扭曲空间的希区柯克变焦、衔接两处场景的甩镜、把人物留在原处的升降拉远。画面有粉色汽车旅馆、白色海崖等。
+  craft: Supply both the first and last frame so a big move like a whip pan or dolly zoom has a fixed start and landing.
+  craft_zh: 同时给首帧和尾帧，让甩镜、变焦这类大动作有明确的起点和落点。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - camera
+  - keyframes
+  - transition
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1s8L165ETs/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/a0a7d5427eeeb07e5f8f8aae36a71b6368388ec5.jpg@640w.webp
+    duration: 39
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 1094
+    likes: 331
+    views: 12081
+- id: bili-bv14sjr6lexq
+  model: vidu
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Noir, neon, teal-orange and vintage color recipes
+  title_zh: 黑色电影到青橙调的色彩配方
+  url: https://www.bilibili.com/video/BV14SjR6LEXq/
+  author: Vidu-AI
+  author_name: Vidu-AI
+  platform: bilibili
+  date: '2026-06-24'
+  description: A Vidu mini-guide to four film looks (black-and-white noir, magenta-cyan neon, teal and orange, warm vintage), pairing sample shots with keyword lists.
+  description_zh: Vidu 的调色小课：黑色电影、洋红配青的霓虹、青橙对比、复古暖调四种风格，用示例镜头搭配关键词清单来讲。
+  craft: 'Write a look as a small recipe: keywords, visible traits such as two dominant hues or glitch, and the emotion it should carry.'
+  craft_zh: 把一种调色写成配方：关键词、画面特征（如两个主色、故障感），再加上要传达的情绪。
+  styles:
+  - photoreal
+  - retro
+  - cyber
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV14SjR6LEXq/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/c5553eeff14a373143baa18df584d8cbf93f0f05.jpg@640w.webp
+    duration: 56
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 972
+    likes: 284
+    views: 9141

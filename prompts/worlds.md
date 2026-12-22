@@ -1,14 +1,82 @@
-# 🧊 3D, Shaders and Worlds
+# 🌍 Worlds, 3D and Scenery
 
-[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/worlds.md)
+[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/worlds.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=worlds)
 
-3D scenes, flythroughs, simulations, shaders and cosmic zooms. 15 prompts, most saved first.
+Flythroughs, 3D scenes, simulations, landscapes, architecture and dreamlike places. 67 cases, most saved first.
+
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1PARxBUENH/"><img src="https://i0.hdslb.com/bfs/archive/a60b676ef6b0abdc7ee54338d43e04b669902836.jpg@640w.webp" alt="Rainy car window, storm lighthouse and lightning city" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1parxbuenh">Rainy car window, storm lighthouse and lightning city</a></b><br><sub>Kling · @何止维 · 🔖 2.7k</sub><br>Detailed Kling shots, among them a woman&#x27;s profile beside a rain-covered car window, a wave-battered lighthouse and forked lightning over a skyline, each shown with its prompt in Chinese and English.</td><td width="33%" valign="top"><a href="https://x.com/kodama_aiojisan/status/2124344622327689338"><img src="https://pbs.twimg.com/amplify_video_thumb/2124331335510810624/img/Bd-g0bS7cvDJ3yiC.jpg" alt="Blender Render Becomes a Dusk Tokyo Flight" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kodama_aiojisan-689338">Blender Render Becomes a Dusk Tokyo Flight</a></b><br><sub>Gemini Omni 1.2 · @kodama_aiojisan · 🔖 2.3k</sub><br>A flight past lit towers toward Tokyo Tower at dusk, drawn first in Blender on Colab and then regenerated with Gemini Omni 1.2 Flash, all from inside Antigravity. An on-screen credit points to Japan&#x27;s PLATEAU city model.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-009126">Ebru marbling paints a promo film for Turkey</a></b><br><sub>Kling 4.5 · @ozansihay · 🔖 2.1k</sub><br>A Turkey promo rendered as ebru marbling: the Maiden&#x27;s Tower floats on swirling blue, a comb drags red drops, and the film settles on a single tulip. One Kling 4.5 prompt made the 30 seconds, with an ElevenLabs voiceover.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/venturetwins/status/1992725268855968071"><img src="https://pbs.twimg.com/amplify_video_thumb/1992725046331371520/img/KBidKuGzUdxRcQFo.jpg" alt="Timelapse Room Makeovers Between Two Stills" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-968071">Timelapse Room Makeovers Between Two Stills</a></b><br><sub>Veo 3.1 · @venturetwins · 🔖 1.8k</sub><br>Bare rooms sprout a tree loft and other features as workers build in fast motion. Nano Banana Pro paints the finished look onto an empty-room picture, and Veo 3.1 fills in the work between those first and last frames.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Dit36sETc/"><img src="https://i0.hdslb.com/bfs/archive/a5de272b5a60d498dcb695f4042111acb1bb218b.jpg@640w.webp" alt="Traditional Chinese color pairings shot as cinematic scenes" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1dit36setc">Traditional Chinese color pairings shot as cinematic scenes</a></b><br><sub>Vidu · @Vidu-AI · 🔖 1.7k</sub><br>Nine classic Chinese color combinations, such as snow white with cinnabar, each become a Vidu scene: palace walls in falling snow, lotus leaves seen from below, desert caravans and a blue night city, with prompts on screen.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/leaf_sanren/status/2126944249136730359"><img src="https://pbs.twimg.com/amplify_video_thumb/2126733066127499264/img/LyjNITzjS6Fc_fnj.jpg" alt="Hong Kong FPV Flights From Two Agents" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-730359">Hong Kong FPV Flights From Two Agents</a></b><br><sub>Gemini Omni · @leaf_sanren · 🔖 1.4k</sub><br>Two night flights over Victoria Harbour share map data and a Colab GPU: Antigravity, able to watch a reference clip in motion, plans a low skim and steep climb, while Claude Code, working from still frames, stays flat. Gemini Omni makes the Blender previs photoreal, and camera settings and prompt are posted.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Artedeingenio/status/1953804191677170039"><img src="https://pbs.twimg.com/amplify_video_thumb/1953804044754997248/img/sEYDrPMY8kj99JD3.jpg" alt="Sketched city street blooms into painted rush hour" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-170039">Sketched city street blooms into painted rush hour</a></b><br><sub>Midjourney Video 1 · @Artedeingenio · 🔖 821</sub><br>An aerial crossroads grows from pen-like linework into a saturated painted street with moving cars. Midjourney V1 animated between a sketch as the start frame and a finished version from the Midjourney Editor as the end frame.</td><td width="33%" valign="top"><a href="https://x.com/GeekCatX/status/2091813717721940275"><img src="https://pbs.twimg.com/amplify_video_thumb/2091794659618197504/img/vhM-aDWzPHSQosES.jpg" alt="Quiet Japanese Cafe Under Cherry Blossoms" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geekcatx-940275">Quiet Japanese Cafe Under Cherry Blossoms</a></b><br><sub>Hailuo (MiniMax H3) H3 · @GeekCatX · 🔖 574</sub><br>An illustrated green cafe with a bicycle, flower pots and a blossoming tree holds nearly still for a calm, slow-living mood, made with MiniMax H3. The prompt is in the comments.</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2133494409102831873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133484563410382848/img/qWph5jva3uvDvSGr.jpg" alt="Seamless loop follows a red jet into orbit" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-831873">Seamless loop follows a red jet into orbit</a></b><br><sub>Kling 4.5 · @studio_yebisu · 🔖 397</sub><br>A 78-second seamless loop follows a small red jet through a crystalline passage and a ring of lights into orbit above Earth. The creator says it joins just three long Kling 4.5 Preview generations, packed with scene changes as a stress test, and praises the well-timed ambient sound.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/vastxie/status/2133357152974844198"><img src="https://pbs.twimg.com/amplify_video_thumb/2133356408125239296/img/3OzEI5U2VA7GyKIf.jpg" alt="Ink-wash long take with a red umbrella" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vastxie-844198">Ink-wash long take with a red umbrella</a></b><br><sub>Muse Video 2 · @vastxie · 🔖 275</sub><br>Muse Video 2 (top, 30 seconds) and Kling 4.5 (bottom, 45 seconds) paint the same unbroken ink-painting journey without any reference image, following a figure under a red umbrella past cliffs, bridges and waterfalls. The full prompt is in the replies.</td><td width="33%" valign="top"><a href="https://x.com/axsauer/status/2130715552788230307"><img src="https://pbs.twimg.com/amplify_video_thumb/2130715268858916864/img/rlWtMlLlzoHzZEiD.jpg" alt="Gray 3D blockout flight becomes photoreal Freiburg" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=axsauer-230307">Gray 3D blockout flight becomes photoreal Freiburg</a></b><br><sub>FLUX Video 3.1 · @axsauer · 🔖 84</sub><br>Side by side, a plain 3D blockout flythrough turns into a sunlit tour of Freiburg&#x27;s rooftops, gate tower and tree avenue, with a giant lynx clambering on a tower. The creator, who led the FLUX 3.1 Video project, used the model as a renderer guided by image references.</td><td width="33%" valign="top"><a href="https://x.com/KanaWorks_AI/status/1968937683415408677"><img src="https://pbs.twimg.com/amplify_video_thumb/1968935212735414273/img/lNXUMJxK8ywjqEEC.jpg" alt="Six models animate a Pegasus herd under stars" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kanaworks_ai-408677">Six models animate a Pegasus herd under stars</a></b><br><sub>Luma Ray 3 · @KanaWorks_AI · 🔖 37</sub><br>A shonen-style herd of winged horses races over a glowing sea, rendered by Seedance Pro 1, Veo 3, Ray3, Kling 2.1, Runway Gen-4 and Hailuo 02 from one prompt and one start frame. Each model&#x27;s best of five takes is shown.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1987630042185072882"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1987630022648045568/pu/img/pdAnPNmwpzWp5xBm.jpg" alt="Dusk falls over old Japanese rooftops in timelapse" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-072882">Dusk falls over old Japanese rooftops in timelapse</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 23</sub><br>A locked wide view over tiled roofs, hanging laundry and a distant train as lanterns and windows light up and the sky cools from pink to blue. A Luma Ray3 timelapse with the prompt in the post.</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1992703471368216816"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1992703452292546561/pu/img/TCbQ8jNWiqP-5iSx.jpg" alt="Color-shifting forest surrounds a man and his shadows" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-216816">Color-shifting forest surrounds a man and his shadows</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 19</sub><br>A figure in a long coat enters a misty forest of hanging roots whose leaves turn from red to blue to green while shadows ahead echo him. Luma Ray3; the prompt is in the post.</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/1985640685760823708"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1985640664831328256/pu/img/CtHE8PZUh9p1yENN.jpg" alt="Monk meditates above misty valleys at sunrise" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-823708">Monk meditates above misty valleys at sunrise</a></b><br><sub>Luma Ray 3 · @LudovicCreator · 🔖 16</sub><br>A young monk sits on a cliff beside fluttering prayer flags as birds settle nearby and fog fills the valleys below. Luma Ray3, with the prompt in the post.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/churvikv/status/2115009555364975049"><img src="https://pbs.twimg.com/amplify_video_thumb/2115009204968620032/img/7l8g1eD4AVBw3o2Q.jpg" alt="FPV river flight ending at an autumn castle" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=churvikv-975049">FPV river flight ending at an autumn castle</a></b><br><sub>Wan 3 · @churvikv · 🔖 4</sub><br>A 10-second FPV-style flight skims a turquoise river past autumn trees and rises to a storybook castle in shafts of sunlight. It was made on ImagineArt with Wan 3 and GPT Image 2.5 Flare, and the video prompt is in the post.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/double_burger_2/status/2134253834126172298"><img src="https://pbs.twimg.com/amplify_video_thumb/2134253079801245696/img/MReA5nQ8jpqDyi4t.jpg" alt="Brushstrokes erupt into a rainbow fish fantasy" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=double_burger_2-172298">Brushstrokes erupt into a rainbow fish fantasy</a></b><br><sub>Seedance 2.6 · @double_burger_2 · 🔖 4</sub><br>A boy&#x27;s brush flings red and rainbow paint that swells into a giant fish over a seaside village. The same first frame and 30-second prompt run on Seedance 2.6 (top) and Kling 4.5 (bottom) for comparison.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/aivideo/comments/1xlbsb6/i_had_a_dream_then_i_generated_it_the_backrooms/"><img src="https://external-preview.redd.it/b3Ixcjk2ZGd1MXpoMVB829uTMqccxNTBTixzfMrhfF8Hnns_0XN51mQh2ycJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=008f111db1c3f6ef99513e35599bb8dc7dfa0c2f" alt="Waterslide ride through endless backrooms corridors" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamifonly-1xlbsb6">Waterslide ride through endless backrooms corridors</a></b><br><sub>Seedance · u/IamIfOnly · ♥ 5.1k</sub><br>Two laughing riders on a raft are swept from a ball-pit hallway into dark arches and yellow office corridors, framed like a camera mounted on the raft. The creator says it began as a dream.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1rjo1ri/i_of_the_storm/"><img src="https://external-preview.redd.it/eDY2Yng4c2JxdG1nMX8fqsPYvj7JnTMbhO-Ln47KQLDg1HBOZC_7_o5E47dr.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9390f5255d1152da823d50b30673fd58224f011c" alt="A giant eye swirls from storm and sea" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dropdeadlegs84-1rjo1ri">A giant eye swirls from storm and sea</a></b><br><sub>Midjourney Video · u/Dropdeadlegs84 · ♥ 3.2k</sub><br>In a painterly coastal landscape, rolling clouds and surf curl into an enormous eye above a winding path, brought to life for five seconds with Midjourney video.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1x9h9av/driving_under_the_influence/"><img src="https://external-preview.redd.it/Mzl4YW96eXY1YndoMZ3HK8q7hzxjpmx_jNvUI2mlanto4PPwbvs1kVAZHSk6.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4811c63219a0a320d6aa1754fbee39fb593fbc31" alt="A first-person drive into impossible roads" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1x9h9av">A first-person drive into impossible roads</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 2.5k</sub><br>Hands stay on the wheel while the view through the windshield keeps folding into colonnades and tangled steel structures, in a 16-second vertical Midjourney video.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1vc2z2s/transcending_the_body/"><img src="https://external-preview.redd.it/amljMGlxcnRvbWdoMZkxrV63gi7Kvi7mt8uPnqfTG2lBJj5o88vBtoeXBZpW.png?width=320&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2fb20d6352d5473e6456da8a145f2bf6b02ccd24" alt="Floral ribcage and mirror lake in retro surrealism" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1vc2z2s">Floral ribcage and mirror lake in retro surrealism</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.6k</sub><br>A 31-second vertical art piece about leaving the body: women bending over orange blooms, a figure whose torso opens into a ribcage of flowers, then a still mountain lake.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1wi85by/for_anyone_wondering_how_i_manage_to_do_this/"><img src="https://external-preview.redd.it/OWluenowaWh1eHBoMbOEAuNyBn8r_xymiuN8dIAn5xNBzt6a6UIPaIHVEDuh.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3a8bc6b8b9f5d843a42218e28ca4118ca9e261a4" alt="Turning an AI orbit shot into a Gaussian splat" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=manyad6225-1wi85by">Turning an AI orbit shot into a Gaussian splat</a></b><br><sub>Hailuo (MiniMax H3) · u/Many-Ad-6225 · ♥ 1.5k</sub><br>MiniMax orbits a motionless character, COLMAP recovers the camera positions from the frames, and Gaussian splatting software turns them into a 3D model. The post walks through every step and includes the video prompt.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1xxxdqc/driving_on_bad_news/"><img src="https://external-preview.redd.it/Z2JnaWc2ZW9yMDJpMbnAzpy5o6G3k8kuTDFiYi7JiouxhQ9x1zo_ATt0Pjrm.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=de5d01ea0a3edcd6dcc9a2922ccaaf1235d5f905" alt="POV drive where the freeway folds overhead" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1xxxdqc">POV drive where the freeway folds overhead</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.4k</sub><br>An 18-second vertical shot from the driver&#x27;s seat where a packed freeway bends and curls upward like a folding city.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1uwx3hp/angelic_visions/"><img src="https://external-preview.redd.it/MDYzY2kwZDAyY2RoMYzmka_7xzNGZUuhwtyUMRJUdE5RIRw5MPwoyrvDbLt7.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=956c55ffd91fff7b9b8579854788d49040e6b485" alt="Angelic tableaux lit like a vintage stage show" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1uwx3hp">Angelic tableaux lit like a vintage stage show</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.3k</sub><br>A 20-second vertical vision of winged, statue-like figures gathered around a seated onlooker, ending inside glowing geometric lines.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1wwo7uu/flooded_rooms/"><img src="https://external-preview.redd.it/aG1oY25mbDZmOXRoMUATM9FunrhmRcSd3-X_eJ8933QI_c2gH-uDKSMevmfs.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9aa22184e6ab7b4e7ca98c93e3572ae9ab58c38d" alt="Palace halls and rooms flooded by ocean waves" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hauntedplayback-1wwo7uu">Palace halls and rooms flooded by ocean waves</a></b><br><sub>Midjourney Video 8.2 · u/HauntedPlayback · ♥ 1.2k</sub><br>A 93-second vertical montage of ornate halls, archways and quiet rooms filling with rolling sea and clouds. Made with Midjourney (the creator notes V8.2) and set to music the creator wrote.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1vd15nn/the_inner_ego/"><img src="https://external-preview.redd.it/a3RlOTZ5d2JldWdoMUzgDPo9FmmIIVRviULFtfYdUnDjvrQZ3fr6IGdcAQTC.png?width=320&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=836e1b9a094944cac5fe1d339a0e60f5e1fdc86b" alt="Cobalt-blue retro dream of pyramids and rituals" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1vd15nn">Cobalt-blue retro dream of pyramids and rituals</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 1.2k</sub><br>A 34-second vertical string of dream images: a cloth-like pyramid behind a sun-masked child, a face stitched like fabric and white-robed dancers under blue light.</td><td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1twcn1j/hello_is_what_a_mirror_says/"><img src="https://external-preview.redd.it/Z3hlcHRrazZ4NjVoMWuO9TyC17nT0DubhWdAuHxIJOZqSqOV4XMKgZd3xQOA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b90600ab214454f8a054e096f1fcd606bde09edd" alt="Impressionist village painting comes alive with mirrored crowds" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mueducationresearch-1twcn1j">Impressionist village painting comes alive with mirrored crowds</a></b><br><sub>Midjourney Video · u/mueducationresearch · ♥ 1.1k</sub><br>A 74-second vertical piece rendered like thick impressionist oil paint, moving from lakeside crowds and their reflections to narrow alleys and packed hillside stairs.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/midjourney/comments/1yml5zj/overwhelmed/"><img src="https://external-preview.redd.it/cG81YnpvNDJwejdpMYRGRSFiCP4MdOzqKILrs5DIzQoM1UtoEap5eP9DODPY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=69e4a7b9a4065143b826383d6418b182a12e69b9" alt="Driver&#x27;s view of overpasses stacking into a vortex" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mysticlinear-1yml5zj">Driver&#x27;s view of overpasses stacking into a vortex</a></b><br><sub>Midjourney Video · u/MysticLinear · ♥ 302</sub><br>A 20-second vertical first-person drive where ramps and overpasses multiply and wrap around the windshield until the city seems to close in.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1yndh2n/tsu/"><img src="https://external-preview.redd.it/cmJpYXZqcmJvNjhpMTqJ4FYAciGtjKlcaP3SfHJA34kLiRd_m-bnEOcXAZsb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=05c6fabdb2e08c7ef75e583cbf4baaab3b38ab48" alt="Ringed alien ship charges above a restless ocean" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sharpdress176-1yndh2n">Ringed alien ship charges above a restless ocean</a></b><br><sub>Midjourney Video · u/SharpDress176 · ♥ 160</sub><br>A 16-second shot drawn from the creator&#x27;s nightmare about tsunami-launching invaders: a giant ringed craft hovers over the sea, gathers energy and erupts in white light.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1yhu8p2/in_the_future/"><img src="https://external-preview.redd.it/d2JocnlxM2t3czZpMQkPj590OZ1EwX8iWw49ag_ozJDMc3_RLZWMm2dTehIh.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf92130cb65e6ebdaafea1feff47584fe13d56a" alt="Monochrome future of colossal ships and silhouettes" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=garywray-1yhu8p2">Monochrome future of colossal ships and silhouettes</a></b><br><sub>Midjourney Video · u/GaryWray · ♥ 121</sub><br>A 101-second black-and-white montage in which enormous craft and industrial platforms loom over tiny groups of people.</td>
+</tr>
+</table>
+
+## Code-rendered
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/anmoltukrel/status/2135147978532737435"><img src="https://pbs.twimg.com/amplify_video_thumb/2135131839073280000/img/sGPVVIlaWjJhkxY3.jpg" alt="Bike ride through a code-built Manhattan" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anmoltukrel-737435">Bike ride through a code-built Manhattan</a></b><br><sub>Claude Opus 5.6 · @anmoltukrel · 🔖 5.6k</sub><br>A rider unlocks a shared bike and pedals past brownstones and parked cars, with the Empire State Building on the skyline, in a browser world that more than 100 Opus 5.6 agents rebuilt together from code.</td><td width="33%" valign="top"><a href="https://x.com/DaLucasGonzalez/status/2135110849840972190"><img src="https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg" alt="Bubble Newton&#x27;s cradle and other impossible objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dalucasgonzalez-972190">Bubble Newton&#x27;s cradle and other impossible objects</a></b><br><sub>Claude Opus 5.6 · @DaLucasGonzalez · 🔖 896</sub><br>Photoreal vignettes of everyday things behaving impossibly, among them a Newton&#x27;s cradle of soap bubbles, scissors snipping a tap&#x27;s water and a fork looming over an egg at sunset. Opus 5.6 spent 8 to 12 hours on code and 3D software, repeatedly told to improve.</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135191531745382474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135191302245634048/img/Vv7ox29ZCx5jxMbU.jpg" alt="Kyoto&#x27;s Four Seasons as a Real-Data Title Sequence" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-382474">Kyoto&#x27;s Four Seasons as a Real-Data Title Sequence</a></b><br><sub>Claude Opus 5.6 · @studio_yebisu · 🔖 834</sub><br>A title-sequence-style 3D tour of Kyoto built from national elevation data and a map of about 470,000 buildings, with each compass direction given its own season and an original score. A five-line request to Opus 5.6 took around three and a half hours, mostly rendering.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/gabrielchua/status/2131510090822029437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg" alt="A butterfly travels from blossom to orbit" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-029437">A butterfly travels from blossom to orbit</a></b><br><sub>GPT 6.3 · @gabrielchua · 🔖 433</sub><br>Asked to greet the world, GPT-6.3 Astra follows a red butterfly from sunlit blossoms through a giant brass orrery to a swarm above Earth&#x27;s night side. The creator says it took a single attempt and posted the prompt.</td><td width="33%" valign="top"><a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" alt="Ink-wash Chinese dragon flying through misty peaks" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=j4kcdq-925694">Ink-wash Chinese dragon flying through misty peaks</a></b><br><sub>GPT 6.3 · @j4kcdq · 🔖 256</sub><br>A dark dragon with golden horns sweeps out of ink-painted mountains under a red sun, its body curling like a single thick brush stroke. The creator says GPT-6.3 Astra made it purely with code.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-109991">Neon Rube Goldberg machine with numbered stages</a></b><br><sub>Claude Fable 5.5 · @imjustnewatai · 🔖 215</sub><br>Domino slabs, a catapult and a gong fire in turn across a glowing 3D contraption, each station numbered on screen out of 13. The poster gave Claude Fable 5.5 a one-line brief for complex physics and lavish effects, then had it cut a minute-long video.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mulight/status/2132084621676630219"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083896292696065/img/1gZteBCXNKwR3Heg.jpg" alt="Suzhou drone shot rebuilt as a Blender scene" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mulight-630219">Suzhou drone shot rebuilt as a Blender scene</a></b><br><sub>GPT 6.3 · @Mulight · 🔖 208</sub><br>A split screen sets real dusk footage of Suzhou&#x27;s Gate of the Orient above a 3D version that follows the same flight path. The creator says Codex got only that clip, and GPT-6.3 rebuilt the scene and camera move in Blender in a little over ten minutes.</td><td width="33%" valign="top"><a href="https://x.com/Dimillian/status/2132850781275505054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132850451800285184/img/QDinj2zTl_0TVlhw.jpg" alt="Indoor swimming pool with convincing underwater views" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dimillian-505054">Indoor swimming pool with convincing underwater views</a></b><br><sub>GPT 6.3 · @Dimillian · 🔖 192</sub><br>A float-filled indoor pool is seen from the deck, at water level and from underwater looking up. The creator says GPT-6.3 Astra studied reference clips for movement on land and in water, and underwater photography for the shader.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-937630">Jellyfish swarm and a sea-filled glass cube</a></b><br><sub>Claude Opus 5.6 · @studio_yebisu · 🔖 147</sub><br>A ten-scene C++ demo with glowing jellyfish in deep water and a glass block of sea floating in space, about 96 million polygons and no live footage. The creator says Opus 5.6 made it in roughly six hours.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/SnooptyX/status/2134376317298810890"><img src="https://pbs.twimg.com/amplify_video_thumb/2134376198243504128/img/0dtyJ31dUmgmdiZB.jpg" alt="Floating-island sakura city built entirely in Blender" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=snooptyx-810890">Floating-island sakura city built entirely in Blender</a></b><br><sub>Claude Sonnet 5.6 · @SnooptyX · 🔖 94</sub><br>A flight over a Japanese-style city of red bridges, cherry blossoms, floating islands and a snowy peak dips to a tea setting by the water. The creator says an early-access Sonnet 5.6 built it in Blender, with the sound also written as code.</td><td width="33%" valign="top"><a href="https://x.com/EnvolDev/status/2135148353919050235"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148242258341888/img/WL9SmGqKIJfR_18H.jpg" alt="Four Models Render a Surfer in Emerald Waves" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=envoldev-050235">Four Models Render a Surfer in Emerald Waves</a></b><br><sub>Claude Opus 5.6 · @EnvolDev · 🔖 55</sub><br>A four-panel, code-only test of one surfing-wave prompt, one attempt per model at extra-high effort: Opus 5.6 cost $14.99 over about 3h06m, Sonnet 5.6 $13.37 (2h55m), GPT-6.3 Astra $6.73 (54m) and Fable 5.2 $74.26 (2h08m). The poster still ranks Astra first.</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2125246857760915944"><img src="https://pbs.twimg.com/amplify_video_thumb/2125246417220571136/img/wSkqznQNaNfq-KD6.jpg" alt="Van Gogh&#x27;s Sower rebuilt as a walkable 3D world" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-915944">Van Gogh&#x27;s Sower rebuilt as a walkable 3D world</a></b><br><sub>DeepSeek · @MinLiBuilds · 🔖 45</sub><br>The Sower becomes an interactive scene from a text prompt alone, built by an anonymous model called HungerG and by DeepSeek-Flash under one setup: HungerG&#x27;s grass sways and its crows scatter, while DeepSeek&#x27;s stay still. The runs took 142 and 101 minutes unaided.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/evgenia_vibes/status/2135107707115819052"><img src="https://pbs.twimg.com/amplify_video_thumb/2135107667831947264/img/gjMwWNNEfxrJgzeX.jpg" alt="Miniature Globe With Trains, Boats and Fireworks" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=evgenia_vibes-819052">Miniature Globe With Trains, Boats and Fireworks</a></b><br><sub>Claude Opus 5.6 · @evgenia_vibes · 🔖 17</sub><br>Given one single-sentence prompt with no fixes, Opus 5.5 spends two minutes on a globe sprinkled with houses, while Opus 5.6 takes four and adds walking residents, signals, a lighthouse by the water, a train you can board and fireworks at midnight.</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135232298434126133"><img src="https://pbs.twimg.com/amplify_video_thumb/2135231452841435136/img/VJdLhQEMjq0zv9Md.jpg" alt="One-Take Toy Worlds Built by Forty Cheap Agents" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-126133">One-Take Toy Worlds Built by Forty Cheap Agents</a></b><br><sub>Kimi 3.2 · @studio_yebisu · 🔖 16</sub><br>A single-shot, 60-second three.js ride through miniature worlds with no images, imported models or footage. Opus 5.6 directed while 40 Kimi K3.2 Flash workers (29 at peak) wrote 99% of the scene code; the whole run took about 84 minutes, and at API list prices the director cost 6,539 yen and the workers 2,363 yen.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Ericbn09/status/2135120404297687171"><img src="https://pbs.twimg.com/amplify_video_thumb/2135120326803484672/img/dHA_yrUrgjf9-qOK.jpg" alt="Snow Globe World Nested Inside a Cozy Cabin" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericbn09-687171">Snow Globe World Nested Inside a Cozy Cabin</a></b><br><sub>Claude Opus 5.6 · @Ericbn09 · 🔖 2</sub><br>A 24-second holiday piece Opus 5.6 made when asked to show off its range in a single clip: a firelit cabin, a snow globe on its table and pine woods under an aurora, with music also written in code and no 3D assets or video generator.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/leo114119/status/2135223810119127441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135218076249714689/img/itjBTgDpFQNTRdre.jpg" alt="Rainy Night Japanese Convenience Store in 3D" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leo114119-127441">Rainy Night Japanese Convenience Store in 3D</a></b><br><sub>Claude Opus 5.6 · @leo114119 · 🔖 1</sub><br>A 34-second tour of a diorama-like Japanese corner shop on a wet night, generated by Opus 5.6, moving from an overhead view down to the storefront with stocked shelves, bicycles and crossings. The poster notes that even the clutter out back and a sheltering calico cat stay sharp.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/charbs_io/status/2135222791482064911"><img src="https://pbs.twimg.com/amplify_video_thumb/2135222698062368768/img/Y2DqxSM8nsgzWgNV.jpg" alt="Lebanese Mountain Village Rendered Live in Browser" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charbs_io-064911">Lebanese Mountain Village Rendered Live in Browser</a></b><br><sub>Claude Opus 5.6 · @charbs_io · 🔖 1</sub><br>A vertical flythrough of stone houses, terraced slopes and limestone cliffs that Opus 5.6 built during an hour-long run on max effort, using three.js, WebGL 2 and its own renderer inside the browser.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1xw376f/i_built_a_swimmable_underwater_world_in_one_97_kb/"><img src="https://external-preview.redd.it/Nm81Z3FxZTc0bDFpMQsrYUxvGXUsXTj4cXcIQUahFAQPUqHpMBJtfcqWglVx.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=44116983f46d7cfb763f730b678560acdde99bbe" alt="Swimmable underwater world from one 97 KB file" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anyreputation8118-1xw376f">Swimmable underwater world from one 97 KB file</a></b><br><sub>Claude Fable 5.2 · u/Any-Reputation8118 · ♥ 16k</sub><br>Towering kelp, a shipwreck, a stone whale tail, rays and fish schools glow under light shafts, all built by code at load time with no art files or libraries. Fable 5.2 made it in Claude Code from one prompt, with menus, collisions and detail levels added later.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1x7v7gj/this_is_61_kb_html_file/"><img src="https://external-preview.redd.it/YnN3bnFsdjB5d3ZoMRJy8ktkrENMwFs2mSpDVAH5vpc3thEy2iqFXx5AN9T6.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b9f81489deb2c1414ffd9464c1d57832fe6e37d4" alt="Sunset ocean simulation inside a 61 KB page" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anyreputation8118-1x7v7gj">Sunset ocean simulation inside a 61 KB page</a></b><br><sub>Claude Opus 5.5 · u/Any-Reputation8118 · ♥ 11.7k</sub><br>A real-time WebGPU sea with waves, whitecaps, a physical sky and sun glitter that you can fly over with keyboard and mouse. Opus 5.5 in Claude Code wrote it without any engine in about 30 minutes from a short request.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1ym9n2n/i_gave_claude_a_33_second_phone_video_of_my_room/"><img src="https://external-preview.redd.it/dXE1NnhpOGNieDdpMVsAHxvV1bvWt_i3F39AjIBtKTD9WK2MXk_G0nRyphP_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=bf6082bca5f662c175445b5b1630a95a9f28cdeb" alt="Phone video of a room rebuilt in Blender" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tielixir-1ym9n2n">Phone video of a room rebuilt in Blender</a></b><br><sub>Claude Opus 5.5 · u/TiElixir · ♥ 2.8k</sub><br>Claude Code with Opus 5.5 used reference points such as screws and grout lines in a 33-second phone clip to recover the camera, then scripted the room in Blender and checked renders against the footage. The job took about two hours, and the result marks which parts were measured and which guessed.</td><td width="33%" valign="top"><a href="https://x.com/ordwxjhj/status/2135232158654726425"><img src="https://pbs.twimg.com/amplify_video_thumb/2135230663376986112/img/mGMKfQoNLJ40lZzL.jpg" alt="Shibuya Crossing Where Rain Opens Every Umbrella" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ordwxjhj-726425">Shibuya Crossing Where Rain Opens Every Umbrella</a></b><br><sub>Claude Opus 5.6 · @ordwxjhj · ♥ 8</sub><br>An interactive 3D take on Tokyo&#x27;s Shibuya scramble that Opus 5.6 built in seven minutes, with drone, street-level and pedestrian viewpoints over dense crowds; switching on rain makes everyone raise an umbrella.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mycndota-222538">One-Take Journey Into a Song Dynasty Scroll</a></b><br><sub>Claude Opus 5.6 · @mycndota · ♥ 5</sub><br>A scroll unrolls and the camera glides in a single take through blue-green peaks, villages, a sunrise over clouds and a sky of lanterns, inspired by the Song painting A Thousand Li of Rivers and Mountains. Opus 5.6 made it from one sentence as a 90 KB web page with a playable mode.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered, with full prompts
 
 ### Pixel-art Paris night diorama lofi loop
 
 <a href="https://x.com/minosdevs/status/2103112945341251920"><img src="https://pbs.twimg.com/amplify_video_thumb/2103112926575910912/img/iZVnHGYtDMTFx5O4.jpg" alt="Pixel-art Paris night diorama lofi loop" width="480"></a>
 
-[@minosdevs](https://x.com/minosdevs) · 2026-09-24 · 🔖 1.4k · ▶ 135.3k · `Spec` · Canvas · Remotion
+[@minosdevs](https://x.com/minosdevs) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1.3k · ▶ 139.9k · `Spec` · Canvas · Remotion
 
 A seamless 4-minute pixel-art loop of rainy Paris at night with the Eiffel Tower, the Seine and falling euro notes, built as a lofi background.
 
@@ -82,7 +150,7 @@ TECHNIQUE (important)
 
 <a href="https://x.com/koldo2k/status/2103129343253778767"><img src="https://pbs.twimg.com/amplify_video_thumb/2103123431558348801/img/Y0JXLfCRvHmqUs6I.jpg" alt="Infinite zoom through vintage objects" width="480"></a>
 
-[@koldo2k](https://x.com/koldo2k) · 2026-09-24 · 🔖 933 · ▶ 67.5k · `Pipeline` · Magnific · Kling
+[@koldo2k](https://x.com/koldo2k) · 2026-09-24 · **Claude Opus 5.5** · 🔖 930 · ▶ 74.5k · `Pipeline` · Magnific · Kling
 
 A 20-second seamless infinite-zoom loop that flies through vintage objects into new landscapes in a newspaper-collage look; images, Kling animation and music come via the Magnific MCP.
 
@@ -155,9 +223,7 @@ Show me screenshots before each expensive step.
 
 ### Word-seeded cosmic genesis animation
 
-<a href="https://x.com/MiaAI_lab/status/2103837519615774895"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835194968973312/img/vTWjv7AbUxDEVaTy.jpg" alt="Word-seeded cosmic genesis animation" width="480"></a>
-
-[@MiaAI_lab](https://x.com/MiaAI_lab) · 2026-09-26 · 🔖 747 · ▶ 75.3k · `One-shot` · Web Audio
+[@MiaAI_lab](https://x.com/MiaAI_lab) · 2026-09-26 · **Claude Opus 5.5** · 🔖 791 · ▶ 86.1k · `One-shot` · Web Audio
 
 A real-time audiovisual piece where a typed word seeds a universe of shader-drawn stars, galaxy and planet, with live Web Audio music and no asset files.
 
@@ -199,7 +265,7 @@ Be proud. Show your best. Don't disappoint.
 
 <a href="https://x.com/leo_xiaolei/status/2102724347446305104"><img src="https://pbs.twimg.com/amplify_video_thumb/2102724181070839808/img/tpN8vCDfQk3W-WYg.jpg" alt="Morphing journey from creature to cosmos" width="480"></a>
 
-[@leo_xiaolei](https://x.com/leo_xiaolei) · 2026-09-23 · 🔖 140 · ▶ 18.5k · `Spec` · Canvas · Three.js
+[@leo_xiaolei](https://x.com/leo_xiaolei) · 2026-09-23 · **Claude Opus 5.5** · 🔖 160 · ▶ 34k · `Spec` · Canvas · Three.js
 
 A 30-second hand-drawn-style Canvas film where each scene morphs into the next, from creature to neurons, prism, sunflower, galaxy, black hole and earthrise, following a reference video.
 
@@ -847,9 +913,7 @@ Give a light little hop
 
 ### The best water simulation it can make
 
-<a href="https://x.com/Avenoxai/status/2102500841097756743"><img src="https://pbs.twimg.com/amplify_video_thumb/2102500422355185664/img/lZxF7e1Imu3jot_Z.jpg" alt="The best water simulation it can make" width="480"></a>
-
-[@Avenoxai](https://x.com/Avenoxai) · 2026-09-22 · 🔖 124 · ▶ 39.9k · `One-shot`
+[@Avenoxai](https://x.com/Avenoxai) · 2026-09-22 · **Claude Opus 5.5** · 🔖 121 · ▶ 42.4k · `One-shot`
 
 A water simulation made live on stream from a one-line Turkish prompt; the post shows one of the three simulations Opus produced.
 
@@ -873,7 +937,7 @@ Make me the best water simulation you can
 
 <a href="https://x.com/AxtonLiu/status/2103119648271290566"><img src="https://pbs.twimg.com/amplify_video_thumb/2103119572568313856/img/vedd97bTOFX7F0Qg.jpg" alt="Ray-marched film of a pelican riding a bicycle" width="480"></a>
 
-[@AxtonLiu](https://x.com/AxtonLiu) · 2026-09-24 · 🔖 57 · ▶ 10k · `Brief`
+[@AxtonLiu](https://x.com/AxtonLiu) · 2026-09-24 · **Claude Opus 5.5** · 🔖 63 · ▶ 12.1k · `Brief`
 
 A 38-second pelican-on-a-bicycle film for which Opus wrote its own GPU ray-marching renderer; pier, sea, sky and music all come from code, 1140 frames.
 
@@ -899,7 +963,7 @@ Every time a new model comes out, everyone asks it to draw a “pelican riding a
 
 <a href="https://x.com/FornYapayZeka/status/2102888241443795431"><img src="https://pbs.twimg.com/amplify_video_thumb/2102871387123724288/img/VWZ6gVvt5QbO7k5x.jpg" alt="Real-time fireworks and light particle show" width="480"></a>
 
-[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-23 · 🔖 36 · ▶ 5.3k · `Brief`
+[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-23 · **Claude Opus 5.5** · 🔖 35 · ▶ 5.4k · `Brief`
 
 A 38-second real-time fireworks and glowing particle show built only in code, where Opus picks the setting, art direction and a replayable finale.
 
@@ -927,7 +991,7 @@ The creative choices are yours: do not squeeze the scene, art direction, camera,
 
 <a href="https://x.com/FornYapayZeka/status/2102971287224135914"><img src="https://pbs.twimg.com/amplify_video_thumb/2102873199868342272/img/XvykHznZiFho8-eo.jpg" alt="Meteor airburst flattening a forest" width="480"></a>
 
-[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-24 · 🔖 15 · ▶ 3.4k · `Brief`
+[@FornYapayZeka](https://x.com/FornYapayZeka) · 2026-09-24 · **Claude Opus 5.5** · 🔖 15 · ▶ 3.6k · `Brief`
 
 A replayable all-code simulation: a meteor explodes over a forest, a pressure model decides which of 240,000 trees fall, then a satellite damage map appears.
 
@@ -955,7 +1019,7 @@ The creative choices are yours: do not squeeze the scene, art direction, camera,
 
 <a href="https://x.com/EnvolDev/status/2103144263735562388"><img src="https://pbs.twimg.com/amplify_video_thumb/2103144186962960386/img/tmFHMZ2kO2IT-auI.jpg" alt="Rocket launch scene, four-model comparison" width="480"></a>
 
-[@EnvolDev](https://x.com/EnvolDev) · 2026-09-24 · 🔖 11 · ▶ 7.8k · `One-shot`
+[@EnvolDev](https://x.com/EnvolDev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 11 · ▶ 8k · `One-shot`
 
 A rocket launch animation from a four-word prompt, shown side by side with the GPT-6 Astra, Sol and Luna results.
 
@@ -981,7 +1045,7 @@ Build a rocket launch.
 
 <a href="https://x.com/Artless101/status/2102598487170822281"><img src="https://pbs.twimg.com/amplify_video_thumb/2102598400742924288/img/pwUVM1tgSfP1dueM.jpg" alt="Night train crossing a mountain viaduct" width="480"></a>
 
-[@Artless101](https://x.com/Artless101) · 2026-09-23 · 🔖 10 · ▶ 5.1k · `Spec` · Three.js · WebGL · Web Audio
+[@Artless101](https://x.com/Artless101) · 2026-09-23 · **Claude Opus 5.5** · 🔖 10 · ▶ 5.4k · `Spec` · Three.js · WebGL · Web Audio
 
 A procedural Three.js night scene of a burgundy train looping over a stone viaduct, with four cameras, lighting presets and Web Audio ambience.
 
@@ -1051,7 +1115,7 @@ Balance visual richness with smooth performance using instancing, geometry batch
 
 ### Pirate ship sailing a sunset ocean
 
-[@vib3coded](https://x.com/vib3coded) · 2026-09-22 · 🔖 5 · ▶ 660 · `Spec`
+[@vib3coded](https://x.com/vib3coded) · 2026-09-22 · **Claude Opus 5.5** · 🔖 8 · ▶ 1.3k · `Spec`
 
 A stylized real-time 3D scene of a pirate ship crossing a sunset ocean, with foam, wake and rigging, delivered as one HTML file the model tests itself.
 
@@ -1073,9 +1137,7 @@ Create from scratch a fully interactive 3D scene of a pirate ship sailing across
 
 ### Particle-illustration Santa Monica beach
 
-<a href="https://x.com/ishuagra02/status/2102920408743678129"><img src="https://pbs.twimg.com/amplify_video_thumb/2102920337184694272/img/7oyIS-xiio7Eiutr.jpg" alt="Particle-illustration Santa Monica beach" width="480"></a>
-
-[@ishuagra02](https://x.com/ishuagra02) · 2026-09-24 · 🔖 3 · ▶ 902 · `One-shot`
+[@ishuagra02](https://x.com/ishuagra02) · 2026-09-24 · **Claude Opus 5.5** · 🔖 4 · ▶ 1.1k · `One-shot`
 
 A 3D Santa Monica beach drawn with thousands of glowing specks and ribbon strokes that shifts with the time of day; Opus also made its promo video.
 
@@ -1101,7 +1163,7 @@ Create a stylistic 3D environment of a busy Santa Monica beach that adapts to th
 
 <a href="https://x.com/leogao25/status/2102544078927741369"><img src="https://pbs.twimg.com/amplify_video_thumb/2102543614786043904/img/4rK2k4JOTpApKivu.jpg" alt="Self-running 3D Rube Goldberg machine" width="480"></a>
 
-[@leogao25](https://x.com/leogao25) · 2026-09-22 · 🔖 2 · ▶ 1.2k · `Spec` · Three.js
+[@leogao25](https://x.com/leogao25) · 2026-09-22 · **Claude Opus 5.5** · 🔖 2 · ▶ 1.5k · `Spec` · Three.js
 
 A 15–20 second looping three.js Rube Goldberg machine with hand-written physics and a cinematic follow camera, screen-recorded at 1280×720.
 
@@ -1157,33 +1219,9 @@ Rules:
 
 ---
 
-### Voxel soccer goal animation in Three.js
-
-<a href="https://x.com/AGI_FromWalmart/status/2102739444256383089"><img src="https://pbs.twimg.com/amplify_video_thumb/2102739314178400256/img/CzvxEdPB8dkuikUB.jpg" alt="Voxel soccer goal animation in Three.js" width="480"></a>
-
-[@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 2026-09-23 · ▶ 210 · `Brief` · Three.js
-
-A short voxel-style Three.js animation in one HTML file: a blocky player dribbles past two defenders and scores, followed by celebration particles.
-
-```text
-Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-用 Three.js（CDN）写一个单 HTML 文件，做一段简单的体素风足球动画。一个方块小人带球过掉 2 名后卫，打进一记精彩进球，并伴有庆祝粒子。球场要色彩丰富。只输出完整的 HTML 代码。
-```
-
-</details>
-
-[Original post ↗](https://x.com/AGI_FromWalmart/status/2102739444256383089)
-
----
-
 ### Rocket launch from an ocean platform at dawn
 
-[@Artless101](https://x.com/Artless101) · 2026-09-25 · ▶ 128 · `Spec` · Three.js · WebGL
+[@Artless101](https://x.com/Artless101) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 358 · `Spec` · Three.js · WebGL
 
 A 46-second Three.js launch from an ocean platform through stage separation to satellite deployment, with a scrubber and a UI that hides for recording.
 
@@ -1275,4 +1313,28 @@ Test the final HTML in a desktop browser. Inspect the console and capture screen
 
 ---
 
-<sub>Last updated 2026-09-27.</sub>
+### Voxel soccer goal animation in Three.js
+
+<a href="https://x.com/AGI_FromWalmart/status/2102739444256383089"><img src="https://pbs.twimg.com/amplify_video_thumb/2102739314178400256/img/CzvxEdPB8dkuikUB.jpg" alt="Voxel soccer goal animation in Three.js" width="480"></a>
+
+[@AGI_FromWalmart](https://x.com/AGI_FromWalmart) · 2026-09-23 · **Claude Opus 5.5** · ♥ 1 · ▶ 253 · `Brief` · Three.js
+
+A short voxel-style Three.js animation in one HTML file: a blocky player dribbles past two defenders and scores, followed by celebration particles.
+
+```text
+Create a single HTML file with Three.js (CDN) for a simple voxel-style soccer animation. A blocky player dribbles past 2 defenders and scores a spectacular goal with celebration particles. Colorful stadium look. Output ONLY the full HTML code.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用 Three.js（CDN）写一个单 HTML 文件，做一段简单的体素风足球动画。一个方块小人带球过掉 2 名后卫，打进一记精彩进球，并伴有庆祝粒子。球场要色彩丰富。只输出完整的 HTML 代码。
+```
+
+</details>
+
+[Original post ↗](https://x.com/AGI_FromWalmart/status/2102739444256383089)
+
+---
+
+<sub>Last updated 2026-12-22.</sub>

@@ -1,0 +1,498 @@
+entries:
+- id: hbcoop_-568730
+  model: veo
+  version: '3.1'
+  category: action
+  mode: text
+  access: post
+  title: Meteor shower escape compared across eight video models
+  title_zh: 八个模型同拍流星雨大逃亡
+  url: https://x.com/HBCoop_/status/1997700238828568730
+  author: HBCoop_
+  author_name: Heather Cooper
+  platform: x
+  date: '2025-12-07'
+  description: A father and daughter run down a suburban street as meteors streak overhead, rendered by Seedance Pro, Veo 3.1, Kling 2.6, Sora 2 Pro, LTX-2 Pro, Wan 2.5, Ray3 and Hailuo 2.3. Each got four tries on one labelled prompt, and silent clips had audio added with Mirelo and ElevenLabs.
+  description_zh: 父女俩在郊区街道上狂奔，头顶流星划过。同一份分栏提示词分别跑 Veo 3.1、Sora 2 Pro、可灵 2.6、Ray3、Wan 2.5、Hailuo 2.3、LTX-2 Pro 和 Seedance Pro，各抽 4 次挑最好的，没声音的用 Mirelo 和 ElevenLabs 补音效。
+  craft: Split a test prompt into subject, action, scene, style, audio and technical fields so every model gets the same brief.
+  craft_zh: 把测试提示词拆成主体、动作、场景、风格、声音、技术几栏，让各模型拿到一样的任务。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - soundtrack
+  - structured
+  tools:
+  - kling
+  - seedance
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1997700182079574016/pu/img/3WgOmHUz5ujEFJiF.jpg
+    video: https://video.twimg.com/ext_tw_video/1997700182079574016/pu/vid/avc1/480x270/woTTa438LVOEezPl.mp4?tag=12
+    duration: 93
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1997700182079574016/pu/vid/avc1/1280x720/mCocznHn_9tvhEb5.mp4?tag=12
+  metrics:
+    bookmarks: 322
+    likes: 388
+    views: 24339
+- id: venturetwins-968071
+  model: veo
+  version: '3.1'
+  category: worlds
+  mode: image
+  access: post
+  title: Timelapse Room Makeovers Between Two Stills
+  title_zh: 首尾帧做出室内改造延时
+  url: https://x.com/venturetwins/status/1992725268855968071
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2025-11-23'
+  description: Bare rooms sprout a tree loft and other features as workers build in fast motion. Nano Banana Pro paints the finished look onto an empty-room picture, and Veo 3.1 fills in the work between those first and last frames.
+  description_zh: 快放画面里，工人一点点在空房间里搭起树屋阁楼等新布置。先用 Nano Banana Pro 在空房照片上画出成品，再把前后两张图交给 Veo 3.1 当首尾帧，补出施工过程。
+  craft: Prompt the in-between as a construction timelapse with workers so the change reads as real labor.
+  craft_zh: 把过渡写成工人施工的延时摄影，改造过程看起来才像真的。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - slowmo
+  - vertical
+  tools:
+  - nano-banana
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1992725046331371520/img/KBidKuGzUdxRcQFo.jpg
+    video: https://video.twimg.com/amplify_video/1992725046331371520/vid/avc1/320x568/pi0k7FyJnM6TQ-Bk.mp4?tag=21
+    duration: 15
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/1992725046331371520/vid/avc1/720x1280/TZFxo1y5HPEFVcts.mp4?tag=21
+  metrics:
+    bookmarks: 1838
+    likes: 1969
+    views: 204539
+- id: diesol-028515
+  model: veo
+  version: '3.1'
+  category: story
+  mode: image
+  access: none
+  title: A Little Robot's Short From One Image
+  title_zh: 一张图长出的小机器人短片
+  url: https://x.com/Diesol/status/1980922041131028515
+  author: Diesol
+  author_name: Dave Clark
+  platform: x
+  date: '2025-10-22'
+  description: Bloom, an animated short of nearly two minutes about a small robot, grows out of a single hero picture. Veo 3.1 shots were extended and new scenes added with Scenebuilder and the Insert feature.
+  description_zh: 动画短片《Bloom》讲一个小机器人的经历，近两分钟，全部从一张主角图长出来：作者用 Veo 3.1 配合 Scenebuilder 和插入功能续拍场景、添加新镜头。
+  craft: Anchor the film on one hero image, then extend and insert scenes so the character stays recognisable.
+  craft_zh: 用一张主角图打底，靠续拍和插入新场景让角色一直认得出来。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - flow
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1980921278333685760/img/Tch2vadqzktnj-aG.jpg
+    video: https://video.twimg.com/amplify_video/1980921278333685760/vid/avc1/480x270/PGRGdGuW3Po2fPCV.mp4?tag=21
+    duration: 110
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1980921278333685760/vid/avc1/1280x720/najIv4fe-Yk4Us0J.mp4?tag=21
+  metrics:
+    bookmarks: 1031
+    likes: 1667
+    views: 168160
+- id: geminiapp-446333
+  model: veo
+  version: '3.1'
+  category: social
+  mode: text
+  access: post
+  title: Black Bear Rides a Mountain Bike
+  title_zh: 黑熊骑山地车穿越松林
+  url: https://x.com/GeminiApp/status/1978573611293446333
+  author: GeminiApp
+  author_name: Google Gemini
+  platform: x
+  date: '2025-10-15'
+  description: A black bear pedals down a golden forest trail as the camera chases it and cuts in close. The Gemini team breaks down the prompt to show how extra detail and camera moves were added in Veo 3.1.
+  description_zh: 黑熊骑着山地车沿金色松林小道冲下来，镜头追拍又切到近景。Gemini 官方在帖子串里拆解提示词，示范怎么在 Veo 3.1 提示词里补细节和运镜。
+  craft: Layer concrete detail and named camera moves onto a one-line gag to turn it into a chase.
+  craft_zh: 给一句话笑点逐层加细节和运镜，就能拍成一段追逐戏。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1978571541538656256/img/W22ESD8frQw9BAKY.jpg
+    video: https://video.twimg.com/amplify_video/1978571541538656256/vid/avc1/480x270/RuM2SknuhI_c2Eug.mp4?tag=21
+    duration: 8
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1978571541538656256/vid/avc1/1280x720/F8UwBRX0zp_ceLT3.mp4?tag=21
+  metrics:
+    bookmarks: 384
+    likes: 1199
+    views: 4930832
+- id: hbcoop_-087487
+  model: veo
+  version: '3.1'
+  category: ugc
+  mode: image
+  access: post
+  title: Neon-Lit Game Streamer Reacts Beside Chat
+  title_zh: 霓虹房间里开播的游戏主播
+  url: https://x.com/HBCoop_/status/1995206291120087487
+  author: HBCoop_
+  author_name: Heather Cooper
+  platform: x
+  date: '2025-11-30'
+  description: A woman laughs and leans over her controller on a neon-lit stream with scrolling chat and a viewer count. The character came from Midjourney, the frame from Nano Banana Pro and the motion from Veo 3.1 in Flow, with the full prompt shared.
+  description_zh: 霓虹灯房间里，女主播握着手柄大笑、凑近镜头，旁边聊天框和在线人数一直在动。角色参考来自 Midjourney，经 Nano Banana Pro 出图，再用 Flow 里的 Veo 3.1 生成，提示词完整公开。
+  craft: Spell out handheld micro-sway, monitor glow and room sounds to make a stream feel live.
+  craft_zh: 写清手持微晃、屏幕反光和房间环境声，直播感就出来了。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  - soundtrack
+  tools:
+  - midjourney
+  - nano-banana
+  - flow
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1995206269234274304/pu/img/xmokgYtF2Uylm73e.jpg
+    video: https://video.twimg.com/ext_tw_video/1995206269234274304/pu/vid/avc1/476x270/enSKkRm_MCYDPujk.mp4?tag=12
+    duration: 8
+    width: 1904
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1995206269234274304/pu/vid/avc1/1268x720/YuPjUMa90i3y7e-1.mp4?tag=12
+  metrics:
+    bookmarks: 314
+    likes: 366
+    views: 28202
+- id: fujimoto_hina-540334
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: text
+  access: post
+  title: Potato Becomes Crisps in a Food Commercial
+  title_zh: 土豆一路变成薯片的广告
+  url: https://x.com/Fujimoto_hina/status/2094644333882540334
+  author: Fujimoto_hina
+  author_name: Aegon
+  platform: x
+  date: '2026-09-01'
+  description: A potato bursts from sunlit soil, slices itself in mid-air and ends up as golden chips in a bowl, a 10-second spot from Veo 3.1. The timecoded JSON prompt is in the post.
+  description_zh: 土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。
+  craft: Script a product's journey as timecoded JSON scenes, with one transformation per beat.
+  craft_zh: 用带时间码的 JSON 分场景写产品变身过程，一段一个变化。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - structured
+  - timeline
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY.jpg
+    video: https://video.twimg.com/amplify_video/2094644292270833664/vid/avc1/480x270/BteP2ETBNJLALosB.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2094644292270833664/vid/avc1/1280x720/qPOh8aI8X8JwR-XV.mp4?tag=29
+  metrics:
+    bookmarks: 241
+    likes: 282
+    views: 10880
+- id: xiaoying_eth-251394
+  model: veo
+  version: '3.1'
+  category: showreel
+  mode: text
+  access: post
+  title: Painted Worlds and a Street Interview Reel
+  title_zh: 油画世界和街头采访样片集
+  url: https://x.com/xiaoying_eth/status/1982730004791251394
+  author: xiaoying_eth
+  author_name: 小樱💞｜实用工具分享
+  platform: x
+  date: '2025-10-27'
+  description: A reel of Veo 3.1 tests, moving from a swimmer in a starry painted sea and a leopard in a blue jungle to a Chinese street interview. Eight examples come with prompts in the thread.
+  description_zh: 一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。
+  styles:
+  - illustration
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg
+    video: https://video.twimg.com/amplify_video/1982726234158084096/vid/avc1/480x270/bNhTlOBOQfNxINtm.mp4?tag=21
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1982726234158084096/vid/avc1/1280x720/cTekgZMojxbPEgXt.mp4?tag=21
+  metrics:
+    bookmarks: 171
+    likes: 175
+    views: 44251
+- id: songguoxiansen-422535
+  model: veo
+  version: '3.1'
+  category: remix
+  mode: image
+  access: post
+  title: One Three-Panel Photo, Three Car Shots
+  title_zh: 一张三联图拆成三个汽车镜头
+  url: https://x.com/songguoxiansen/status/1983460352248422535
+  author: songguoxiansen
+  author_name: 松果先森
+  platform: x
+  date: '2025-10-29'
+  description: A stacked picture (face in a wing mirror, man leaning on a black Mustang, rear view) is split by Veo 3.1 into separate 2-3 second shots, 8 seconds in all. The short prompt is posted; trim the opening grid frame afterwards.
+  description_zh: 上中下三联图（后视镜里的脸、倚着黑色野马的男子、车尾）被 Veo 3.1 拆成几段两三秒的镜头，总长 8 秒。帖子附简短提示词，开头那帧拼图后期剪掉即可。
+  craft: Pack extra angles into one reference image and ask for a shot per panel to get past the upload limit.
+  craft_zh: 多个视角拼进一张图，让每个分格各出一个镜头，就不受参考图张数限制。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1983460218739851264/img/HMwnJbji7ASiu5BO.jpg
+    video: https://video.twimg.com/amplify_video/1983460218739851264/vid/avc1/480x270/qh9PwG2H6FEQrKrc.mp4?tag=21
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1983460218739851264/vid/avc1/1280x720/8TiXfemyco-Z6jMV.mp4?tag=21
+  metrics:
+    bookmarks: 48
+    likes: 58
+    views: 7544
+- id: servasyy_ai-901952
+  model: veo
+  version: '3'
+  category: history
+  mode: image
+  access: partial
+  title: Ancient Travelers Journey All the Way to Chang'an
+  title_zh: 古代旅人一路走到长安
+  url: https://x.com/servasyy_ai/status/2000155538680901952
+  author: servasyy_ai
+  author_name: huangserva
+  platform: x
+  date: '2025-12-14'
+  description: A captioned journey runs from terraced waterfall gardens through India to Chang'an under the stars. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.
+  description_zh: 带字幕的远行短片：从层层瀑布花园出发，经过印度，最后在星空下抵达长安。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。
+  craft: Make the key stills first, animate each one separately and bind them with captions into one trip.
+  craft_zh: 先出关键画面，逐张做成片段，再用字幕串成一段旅程。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_.jpg
+    video: https://video.twimg.com/amplify_video/2000154975859773440/vid/avc1/490x270/cEv2mNUmFEpctk7g.mp4?tag=21
+    duration: 28
+    width: 1920
+    height: 1056
+    video_hd: https://video.twimg.com/amplify_video/2000154975859773440/vid/avc1/1308x720/36XIXkPs_LP8vYV1.mp4?tag=21
+  metrics:
+    bookmarks: 58
+    likes: 52
+    views: 8678
+- id: interestingheat866-1uokcfm
+  model: veo
+  version: ''
+  category: story
+  mode: refs
+  access: none
+  title: An android drama built from character sheets
+  title_zh: 照角色设定图拍的仿生人短剧
+  url: https://www.reddit.com/r/VEO3/comments/1uokcfm/perfect_code/
+  author: Interesting-Heat-866
+  author_name: Interesting-Heat-866
+  platform: reddit
+  date: '2026-07-06'
+  description: A three-minute sci-fi story about androids and the people around them, with characters and locations designed in ChatGPT and then generated in Veo. The post records where Veo kept drifting from the sheets.
+  description_zh: 三分多钟的仿生人科幻短片，角色和场景先在 ChatGPT 里画成设定图，再交给 Veo 生成。原帖记录了 Veo 在哪些地方不照设定图走。
+  craft: Veo drew the visor-faced androids almost identically, so give characters human faces or clearly different designs if viewers must tell them apart.
+  craft_zh: Veo 会把戴面罩的机器人画得几乎一样，想让观众分得清，就用露脸或外形差别大的设计。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  - gemini-app
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1uokcfm/perfect_code/
+  media:
+    thumb: https://external-preview.redd.it/eXc3NGtsOWJwaWJoMfFqSFnfMsK0tUGBI7DPPDFVpl-_C9Bo0ZhVv_O1uLlA.png?width=640&crop=smart&format=pjpg&auto=webp&s=cd1b7ada4f5b66df50dde08cc37b030fa51d895a
+    video: https://v.redd.it/ipb91z7bpibh1/CMAF_360.mp4
+    duration: 193
+    width: 1920
+    height: 1012
+    video_hd: https://v.redd.it/ipb91z7bpibh1/CMAF_1080.mp4
+  metrics:
+    likes: 93
+- id: vegetablesky5543-1r4jfgg
+  model: veo
+  version: '3'
+  category: music
+  mode: text
+  access: post
+  title: White-clad dance squad in hard backlight
+  title_zh: 逆光下的白衣啦啦队齐舞
+  url: https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/
+  author: Vegetable-Sky5543
+  author_name: Vegetable-Sky5543
+  platform: reddit
+  date: '2026-02-14'
+  description: Dancers in white move in formation through fast choreography against a bright haze, a test of whether Veo 3 keeps a group consistent. The one-line prompt is in the post and the music is from Suno.
+  description_zh: 一群白衣舞者在雾气逆光里快速齐舞变队形，用来测试 Veo 3 在剧烈动作下能否保持人物一致。原帖给了一句话提示词，配乐来自 Suno。
+  craft: A very short prompt naming outfit colour, backlight and synchronised movement is enough to get a clean dance-video look.
+  craft_zh: 提示词只写清服装颜色、强逆光和整齐动作，就能出干净的舞蹈 MV 质感。
+  styles:
+  - photoreal
+  techniques:
+  - soundtrack
+  tools:
+  - suno
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/
+  media:
+    thumb: https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&crop=smart&format=pjpg&auto=webp&s=038357c54696dae44adf58cd3569c4fb7fc69a77
+    video: https://v.redd.it/6ulims8ldgjg1/CMAF_360.mp4
+    duration: 75
+    width: 1280
+    height: 720
+    video_hd: https://v.redd.it/6ulims8ldgjg1/CMAF_720.mp4
+  metrics:
+    likes: 51
+- id: johnnysbacklinks-1q9w0vh
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: none
+  title: A comic rocker storms a wrestling-ring arena
+  title_zh: 漫画风摇滚手在擂台上狂弹吉他
+  url: https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/
+  author: johnnysbacklinks
+  author_name: johnnysbacklinks
+  platform: reddit
+  date: '2026-01-11'
+  description: A bandana-wearing rocker, a packed arena and guitar heroics in the ring fill this two-and-a-half-minute comic-style short, the creator's debut cartoon in Veo 3.
+  description_zh: 扎头巾的摇滚手、坐满人的场馆、擂台上的吉他炫技，约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/
+  media:
+    thumb: https://external-preview.redd.it/MmJvaGJpb3U0cGNnMbJvGQqH7EEQrEhcGFEc9EhSBLlmHLF2ZJGxhJBnlIug.png?width=640&crop=smart&format=pjpg&auto=webp&s=6cd9908da74254bc0c80aa58a2c523afd9c9be05
+    video: https://v.redd.it/dm8ugnnu4pcg1/CMAF_360.mp4
+    duration: 149
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/dm8ugnnu4pcg1/CMAF_1080.mp4
+  metrics:
+    likes: 46
+- id: wazirai-1tvscbc
+  model: veo
+  version: '3.1'
+  category: game
+  mode: image
+  access: none
+  title: Masked warrior built from one character sheet
+  title_zh: 一张设定图生出的面甲战士
+  url: https://www.reddit.com/r/VEO3/comments/1tvscbc/nano_banana_pro_veo_31_is_a_ridiculously_good/
+  author: Wazir-AI
+  author_name: Wazir-AI
+  platform: reddit
+  date: '2026-06-03'
+  description: 'A helmeted warrior with a skull-like face plate stands in cold haze. The video lays out each stage: a three-view character sheet, the first and last frames, then the Veo 3.1 result.'
+  description_zh: 戴头盔、面甲像骷髅的战士立在寒雾中。视频把每一步摆在一起：三视图角色设定、首帧尾帧，最后是 Veo 3.1 的成片。
+  craft: Draw a multi-view sheet in Nano Banana Pro, derive start and end frames from it, then let Veo 3.1 animate between them.
+  craft_zh: 先用 Nano Banana Pro 画多视角设定，从中做出首尾两帧，再让 Veo 3.1 补出中间过程。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - keyframes
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1tvscbc/nano_banana_pro_veo_31_is_a_ridiculously_good/
+  media:
+    thumb: https://external-preview.redd.it/bmFtem04MGUzMzVoMYJyBBLfqx7fn2RBn9AWUxJtR9-ZxTAYob00bKwZzx36.png?width=320&crop=smart&format=pjpg&auto=webp&s=88b569aea81380c6beac4b24bd38d31816971883
+    video: https://v.redd.it/4m5eipqe335h1/CMAF_360.mp4
+    duration: 9
+    width: 720
+    height: 1280
+    video_hd: https://v.redd.it/4m5eipqe335h1/CMAF_720.mp4
+  metrics:
+    likes: 45
+- id: gasdelicious5453-1t3e88q
+  model: veo
+  version: '3'
+  category: action
+  mode: text
+  access: none
+  title: A T-rex tears into a crashed helicopter
+  title_zh: 霸王龙撕扯雨林中的坠毁直升机
+  url: https://www.reddit.com/r/VEO3/comments/1t3e88q/the_dinosaur_i_made_using_veo3/
+  author: GasDelicious5453
+  author_name: GasDelicious5453
+  platform: reddit
+  date: '2026-05-04'
+  description: In a rain-soaked jungle, a tyrannosaur stomps and bites at a burning helicopter wreck across widescreen shots made with Veo 3.
+  description_zh: 大雨中的丛林里，霸王龙踩踏撕咬一架起火坠毁的直升机，宽银幕画面，用 Veo 3 生成。
+  craft: Rain, smoke and firelight hide seams and give the creature a convincing sense of weight.
+  craft_zh: 雨幕、浓烟和火光打底，既能遮瑕，又让巨兽显得有分量。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/VEO3/comments/1t3e88q/the_dinosaur_i_made_using_veo3/
+  media:
+    thumb: https://external-preview.redd.it/cDJmYWlrcXZwM3pnMfPiAa4u8h7oRfAx81ifqdQ2WHXxaxxi5-IEYUNV3E3f.png?width=640&crop=smart&format=pjpg&auto=webp&s=9a9e1335d2fb7618b017911618e3f175d2b1abdc
+    video: https://v.redd.it/f9tfkrpvp3zg1/CMAF_360.mp4
+    duration: 48
+    width: 1280
+    height: 546
+    video_hd: https://v.redd.it/f9tfkrpvp3zg1/CMAF_720.mp4
+  metrics:
+    likes: 42

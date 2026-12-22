@@ -1,0 +1,385 @@
+entries:
+- id: stonic_ai-862334
+  model: happyhorse
+  version: ''
+  category: action
+  mode: image
+  access: post
+  title: Carousel horse breaks loose and becomes a dragon
+  title_zh: 旋转木马脱缰而出，化身飞龙
+  url: https://x.com/Stonic_AI/status/2071462018599862334
+  author: Stonic_AI
+  author_name: Stonic AI
+  platform: x
+  date: '2026-06-29'
+  description: A wooden carousel horse jumps off the ride, gallops through lightning and reshapes into a dragon and a winged steed. Made in HappyHorse on Pollo AI as a challenge entry, with a storyboard image used only for shot order and the timed scene prompt in the post.
+  description_zh: 旋转木马上的木马跳下转台，在雷电里奔跑，化身飞龙和带翼神马。这是在 Pollo AI 上用 HappyHorse 做的挑战赛作品，分镜图只用来定镜头顺序，帖子里有按秒分段的提示词。
+  craft: Use a storyboard only to fix order and transformations, and tell the model to keep that image out of the footage.
+  craft_zh: 分镜图只当顺序和变身参考，并明确要求成片里不能出现这张图。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - timeline
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2071461251335757824/img/gvJ_dF1Va4PjE69e.jpg
+    video: https://video.twimg.com/amplify_video/2071461251335757824/vid/avc1/480x270/iHz-7d4u11Zm_V8m.mp4?tag=28
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2071461251335757824/vid/avc1/1280x720/UKGijB3hNyy7JDo3.mp4?tag=28
+  metrics:
+    bookmarks: 14
+    likes: 281
+    views: 46610
+- id: aiwithjessica-226113
+  model: happyhorse
+  version: '1.1'
+  category: story
+  mode: image
+  access: post
+  title: Stone statues wake up to play football
+  title_zh: 石像苏醒抢球，踢出一场神话大战
+  url: https://x.com/AIwithJessica/status/2079355561599226113
+  author: AIwithJessica
+  author_name: Jessica Collins
+  platform: x
+  date: '2026-07-20'
+  description: Giant stone figures come alive and fight over a ball that sails past mountains, a coastal city and a packed stadium. VivaReel's image model made the stills and HappyHorse 1.1 animated them; the creator shares the process and video prompt in replies.
+  description_zh: 沉睡的石像活过来抢球，球飞过山峦和海滨城市，球场比赛变成一场神话对决。静帧用 VivaReel 的图像模型生成，再用 HappyHorse 1.1 做动态，流程和提示词在评论区。
+  craft: Sell giant scale with low angles on stone feet kicking up turf, then cut to wide aerials that follow the ball.
+  craft_zh: 用贴地低机位拍石脚扬起草屑体现体量，再切到大远景跟着球飞。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2079355458398396416/img/IDVISZwvZ3Ujbq9c.jpg
+    video: https://video.twimg.com/amplify_video/2079355458398396416/vid/avc1/480x270/U3WInr47lO8NP9u2.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2079355458398396416/vid/avc1/1280x720/W6wRGv-LBr10_jXG.mp4?tag=29
+  metrics:
+    bookmarks: 90
+    likes: 189
+    views: 86497
+- id: just_sharon7-816844
+  model: happyhorse
+  version: '1.0'
+  category: story
+  mode: text
+  access: post
+  title: Ants thank a girl with a living heart
+  title_zh: 蚂蚁排成爱心，答谢喂糖的小女孩
+  url: https://x.com/Just_sharon7/status/2049377314664816844
+  author: Just_sharon7
+  author_name: Sharon Riley
+  platform: x
+  date: '2026-04-29'
+  description: An ant finds candy and fetches the whole colony, and when a watching girl leaves more, the ants line up into a heart. Made with HappyHorse 1.0 on HIX AI, with the shot-by-shot prompt in the post.
+  description_zh: 微距小故事：蚂蚁发现糖果，叫来整队蚁群搬运；旁边的小女孩又放下一颗，蚂蚁们排成爱心道谢。用 HIX AI 上的 HappyHorse 1.0 生成，帖子里有逐镜头提示词。
+  craft: Start in extreme macro, then pull back to reveal who left the candy, turning a tiny action into a story beat.
+  craft_zh: 先用超微距拍蚂蚁，再拉远揭示放糖的人，一个小动作就有了故事转折。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - slowmo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2049377271753113601/pu/img/bwdx736S8lQ_zOWm.jpg
+    video: https://video.twimg.com/ext_tw_video/2049377271753113601/pu/vid/avc1/480x270/l9IT9BtSeEOb4OWV.mp4?tag=19
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/2049377271753113601/pu/vid/avc1/1280x720/4pk0Z7mF9Q9gg_kE.mp4?tag=19
+  metrics:
+    bookmarks: 1
+    likes: 144
+    views: 24587
+- id: just_sharon7-436632
+  model: happyhorse
+  version: '1.1'
+  category: ugc
+  mode: image
+  access: post
+  title: 'Old-iPhone look: waiting at a seaside bus stop'
+  title_zh: 旧手机质感：海边车站等车自拍
+  url: https://x.com/Just_sharon7/status/2085703762933436632
+  author: Just_sharon7
+  author_name: Sharon Riley
+  platform: x
+  date: '2026-08-07'
+  description: At a sunny coastal bus stop a young woman checks the timetable, flips to a selfie and speaks Korean to camera. HappyHorse 1.1 was given one reference image purely for her face, plus a long posted prompt asking for the handheld look of an ageing phone camera.
+  description_zh: 阳光下的海边公交站，年轻女子看了看时刻表，切到自拍对着镜头说韩语。HappyHorse 1.1 只拿一张参考图锁脸，帖内长提示词要求做出老款 iPhone 手持拍摄的感觉。
+  craft: Tell the model to take only facial identity from the reference image and ignore its clothes, pose, background and lighting.
+  craft_zh: 让参考图只管长相，写明忽略图里的衣服、姿势、背景和光线。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085703289014820864/img/-bUctPJ8i6LxLi_P.jpg
+    video: https://video.twimg.com/amplify_video/2085703289014820864/vid/avc1/480x270/2BCuRxZYe4LqL2F-.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2085703289014820864/vid/avc1/1280x720/J40a4XGpDC3kDzZh.mp4?tag=29
+  metrics:
+    bookmarks: 29
+    likes: 143
+    views: 32435
+- id: liluocheng13-874938
+  model: happyhorse
+  version: '1.0'
+  category: action
+  mode: text
+  access: post
+  title: Wuxia heroine skims a karst river among petals
+  title_zh: 红衣女侠踏水飞掠喀斯特河谷
+  url: https://x.com/liluocheng13/status/2099025919335874938
+  author: liluocheng13
+  author_name: Zidan 子丹
+  platform: x
+  date: '2026-09-13'
+  description: A heroine in red and white robes glides over a still river between karst peaks and waterfalls while petals drift. The creator says later re-runs of this text-only prompt on Seedance, Kling and Wan all fell short of the HappyHorse 1.0 result, and posts it in full.
+  description_zh: 红白古装女侠在喀斯特群峰和瀑布之间贴着水面飞掠，花瓣飘落。作者称后来拿同一段纯文字提示词在 Seedance、可灵和万相上重跑，都不如当初 HappyHorse 1.0 这版；提示词全文在帖里。
+  craft: Split the prompt into labelled blocks for style, setting, character and action so a wuxia water-glide keeps its look.
+  craft_zh: 提示词按风格、场景、人物、动作分成带标题的几块，踏水飞掠的武侠气质更稳。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - camera
+  - structured
+  - timeline
+  tools:
+  - seedance
+  - kling
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099025799508860928/img/4M5fJkRBsKbZxZpY.jpg
+    video: https://video.twimg.com/amplify_video/2099025799508860928/vid/avc1/480x270/TRgpujUES12AnGWr.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2099025799508860928/vid/avc1/1280x720/qqFWVOmF67J5YzoI.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 77
+    views: 6288
+- id: umesh_ai-985375
+  model: happyhorse
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Sitcom scene recast with new faces and set
+  title_zh: 情景剧换掉三个角色和整个布景
+  url: https://x.com/umesh_ai/status/2081765644064985375
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-27'
+  description: A video-to-video test on a sitcom-style clip using three character images, one location image and a text prompt. HappyHorse recasts all three people and the room while aiming to keep the original motion and timing, shown against the source.
+  description_zh: 视频改视频实测：一段情景剧原片，加三张角色参考图、一张场景图和一段文字。HappyHorse 换掉三个人和整个房间，目标是保留原片的动作和节奏，上下对照可看效果。
+  craft: Give each person their own reference image and the new location another, so the edit knows who replaces whom.
+  craft_zh: 每个角色配一张参考图，新场景再配一张，模型就知道谁换成谁。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2081763647085559808/img/GdjwVUH0UwMlkovK.jpg
+    video: https://video.twimg.com/amplify_video/2081763647085559808/vid/avc1/320x426/b8M-kosWtRhau4Ab.mp4?tag=29
+    duration: 14
+    width: 1080
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2081763647085559808/vid/avc1/720x960/cRN4__N9n05VfFCb.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 37
+    views: 5632
+- id: bili-bv1yfrvbrets
+  model: happyhorse
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Fox strategist dispenses backhanded advice in period skits
+  title_zh: 狐狸军师出主意句句损人
+  url: https://www.bilibili.com/video/BV1yFRvBrEtS/
+  author: 小鸟游呆毛
+  author_name: 小鸟游呆毛
+  platform: bilibili
+  date: '2026-05-04'
+  description: A 101-second comedy staged like a classic Chinese period drama, where a fox-headed advisor in scholar robes answers villagers and lords with cheeky put-downs. Made with HappyHorse.
+  description_zh: 101 秒老国剧风喜剧：穿长袍、长着狐狸脑袋的军师给百姓和诸公支招，回回话里带刺。用 HappyHorse 制作。
+  craft: Putting an animal head on one character in otherwise realistic period staging makes the comic lead unforgettable.
+  craft_zh: 在写实古装场面里只给一个角色换上动物脑袋，喜剧主角立刻被记住。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1yFRvBrEtS/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/0b4686e317256755b09a683dc5bc239b794b523c.jpg@640w.webp
+    duration: 101
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 3379
+    likes: 47329
+    views: 366416
+- id: bili-bv1medgbje1j
+  model: happyhorse
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Absurd forum jokes staged like 90s Hong Kong cinema
+  title_zh: 网络冷笑话演成港片味小剧场
+  url: https://www.bilibili.com/video/BV1mEdgBjE1J/
+  author: 火花狐狸
+  author_name: 火花狐狸
+  platform: bilibili
+  date: '2026-05-08'
+  description: 'An 85-second reel acting out nonsense internet jokes with HappyHorse in the look of 1990s Hong Kong films: a racetrack quarrel, a woman weeping over a hamster and a startled man in sunglasses.'
+  description_zh: 85 秒合集，用 HappyHorse 把网上的无厘头段子演成九十年代港片：赛马场斗嘴、捧着仓鼠痛哭的女人、一惊一乍的墨镜大叔。
+  craft: Playing a ridiculous line completely straight under moody film-era lighting is what makes it funny.
+  craft_zh: 荒唐台词配上一本正经的港片打光和演技，反差就是笑点。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1mEdgBjE1J/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/65ab8fe8f01694561af72e24bd5bdc975abe539e.jpg@640w.webp
+    duration: 85
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 2323
+    likes: 38013
+    views: 361086
+- id: bili-bv1ek9ebcevg
+  model: happyhorse
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Deadpan tent strategist answers warlords' everyday wishes
+  title_zh: 帐中军师神回复让主公无语
+  url: https://www.bilibili.com/video/BV1Ek9eBcEvG/
+  author: 泰裤辣C总
+  author_name: 泰裤辣C总
+  platform: bilibili
+  date: '2026-04-30'
+  description: 'A 44-second HappyHorse skit styled like an old TV epic: armored leaders bring a seated strategist wishes such as living in a mansion and get deadpan answers.'
+  description_zh: 44 秒老剧风小品（HappyHorse）：披甲的将领拿住豪宅之类的愿望请教帐中军师，换来一本正经的神回复。
+  craft: Matching the lighting and blocking of an old historical series makes modern punchlines funnier.
+  craft_zh: 灯光和站位照着老版历史剧来，现代梗反而更好笑。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1Ek9eBcEvG/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/c1fdbfdc1127614649baad13e2fcacfb15c9d3ae.jpg@640w.webp
+    duration: 44
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 703
+    likes: 14311
+    views: 189488
+- id: bili-bv1uuge6vexp
+  model: happyhorse
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Father and son flee a sea gone wrong
+  title_zh: 父子逃离诡异海面的动画剧集
+  url: https://www.bilibili.com/video/BV1UUGE6vExp/
+  author: 枺枺布布
+  author_name: 枺枺布布
+  platform: bilibili
+  date: '2026-05-24'
+  description: 'Episode one of an original painterly anime series set in 2050: the sea wind dies, instruments fail and a father races his son back to port to fetch the boy''s mother. Made with HappyHorse.'
+  description_zh: 原创厚涂动画剧集第一集，设定在 2050 年：海风停了、仪器失灵，父亲带着儿子赶回码头接妈妈。用 HappyHorse 制作。
+  craft: Tying a cosmic-horror omen to a family trying to reunite gives an AI series a reason to keep watching.
+  craft_zh: 把诡异天象落到一家人想团聚这件事上，AI 剧集才让人想追下去。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1UUGE6vExp/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/ba1358eca582c9a59ed5d2f2a4d2bf6b7d66f6a6.jpg@640w.webp
+    duration: 339
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 1552
+    likes: 3269
+    views: 97703
+- id: bili-bv12vby6cekb
+  model: happyhorse
+  version: '1.1'
+  category: story
+  mode: refs
+  access: post
+  title: Seven advanced camera moves shown with HappyHorse
+  title_zh: 快乐小马演示七种高阶运镜
+  url: https://www.bilibili.com/video/BV12VbY6CEkb/
+  author: AIGC作业本NO1
+  author_name: AIGC作业本NO1
+  platform: bilibili
+  date: '2026-08-17'
+  description: A how-to for seven camera moves, including a space fly-through, hero orbit, crane reveal and FPV dive, showing the written prompts and how character reference images are uploaded to HappyHorse.
+  description_zh: 逐个讲太空穿越、英雄环绕、摇臂揭示、FPV 俯冲等七种运镜，展示对应提示词，以及在 HappyHorse 里上传角色参考图的做法。
+  craft: For a crane reveal, rise while still following the subject, clear their head and the gate beam, then open onto the vast scene behind.
+  craft_zh: 做摇臂揭示时，让镜头边跟人边抬高，越过头顶和门梁后，再一下露出背后的大场景。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - reference
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV12VbY6CEkb/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/873d0325bfe703bd85baed5d3479a772d21e5e34.jpg@640w.webp
+    duration: 104
+    width: 2160
+    height: 2880
+    dark: true
+  metrics:
+    bookmarks: 649
+    likes: 231
+    views: 2655

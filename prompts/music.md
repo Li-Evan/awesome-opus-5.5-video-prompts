@@ -1,16 +1,47 @@
 # 🎵 Music Videos and Lyrics
 
-[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/music.md)
+[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/music.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=music)
 
-Music videos, lyric videos and audio-reactive pieces, many with generated soundtracks. 18 prompts, most saved first.
+Music videos, lyric videos, dance and beat-synced pieces. 29 cases, most saved first.
+
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2053053922332262547"><img src="https://pbs.twimg.com/amplify_video_thumb/2053052209110097922/img/hMyus08_fWHyO-g0.jpg" alt="Singing dancer performs from a color-coded storyboard" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-262547">Singing dancer performs from a color-coded storyboard</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 2.1k</sub><br>A green-haired performer sings while dancing under a single spotlight, in a 15-second Seedance 2.0 clip driven by a GPT Image 2 storyboard. The creator experimented with phonetic and facial-action notation and posts both prompts in replies.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/wtry1102/status/2070046624374788277"><img src="https://pbs.twimg.com/amplify_video_thumb/2070043983066365952/img/fgSTg9Hoy-VGMXEF.jpg" alt="Blender mannequin previs becomes a band-room guitar shot" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wtry1102-788277">Blender mannequin previs becomes a band-room guitar shot</a></b><br><sub>Seedance 2.0 · @wtry1102 · 🔖 1.2k</sub><br>A rough Blender blockout of a guitar-holding mannequin (top) steers the framing and camera of a Seedance 2.0 shot of a girl in a music club room (bottom). The creator, new to Blender, built the blockout in about an hour by chatting with Claude over MCP.</td><td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx.jpg" alt="Singer in red performs under warm club lights" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247">Singer in red performs under warm club lights</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>A close performance shot of a woman in a red turtleneck singing into a stage mic, with the song from MiniMax Music 3 and the footage from LTX 2.5. Both were run locally for free on an RTX 3060.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv.jpg" alt="Multi-camera band video lip-synced from separate stems" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261">Multi-camera band video lip-synced from separate stems</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>A roughly six-minute how-to built around a retro suburban band video, where each player performs to a separate audio track between home scenes and kids on bikes. Eight angle-specific start frames came from one group shot, and five-second clips were chained end to end.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2076186225921175727"><img src="https://pbs.twimg.com/amplify_video_thumb/2076185339052310528/img/OPKcIP1lR0suX2MR.jpg" alt="Storyboarded ribbon dance with a Midjourney-designed performer" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-175727">Storyboarded ribbon dance with a Midjourney-designed performer</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 508</sub><br>A dancer lashes long ribbons across a dark stage splashed with orange. Midjourney v8.2 preview designed the performer, GPT Image 2 drew the storyboard and Seedance 2.0 animated it; the style reference and prompts are shared.</td><td width="33%" valign="top"><a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" alt="Singer in white walks a sunset beach with piano" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miilesus-996543">Singer in white walks a sunset beach with piano</a></b><br><sub>Kling 4.5 · @miilesus · 🔖 293</sub><br>A music video cuts from a warm close-up of a singing woman to wide shots of her flowing white dress at the water&#x27;s edge, with a piano out near the surf. Midjourney V9 made the images, GPT Astra wrote the prompt and Kling 4.5 Preview generated the lip-synced video.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F.jpg" alt="Caveman concert among dinosaurs, seven models compared" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179">Caveman concert among dinosaurs, seven models compared</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>One Turkish prompt for a documentary-feel concert of cave people, with dinosaurs roaming nearby, is rendered in turn by FLUX 3, Seedance 2.0 and 2.5, MiniMax H3, Kling 3.0, Gemini Omni Flash and Grok Imagine 1.5. The full prompt is in the post.</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135173872207204415"><img src="https://pbs.twimg.com/amplify_video_thumb/2135169858384113664/img/VbDA8BRqYIleFANW.jpg" alt="Anime Girl Personifying Replay Fades as It Plays" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-204415">Anime Girl Personifying Replay Fades as It Plays</a></b><br><sub>Seedance 2.6 · @studio_yebisu · 🔖 168</sub><br>A 1:49 anime music video about a girl who embodies replay and rebirth and vanishes as it runs. Claude Code, given a fully open brief, combined Seedance 2.6 Flash and OmniHuman 2.0 clips via Nereo, about 350 GPT Image stills and a Suno song, then drew all 6,576 frames with its own program.</td><td width="33%" valign="top"><a href="https://x.com/alisaqqt/status/2020139210670567505"><img src="https://pbs.twimg.com/amplify_video_thumb/2020136023179857920/img/6vgosG-hedOUy8w_.jpg" alt="Animated Village Family Dances to Latin Music" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alisaqqt-567505">Animated Village Family Dances to Latin Music</a></b><br><sub>Seedance 2.0 · @alisaqqt · 🔖 120</sub><br>A warm 3D-animated crowd hugs and dances under paper bunting. One Latin-music prompt was run on Seedance 2.0, Veo 3.1, Vidu Q3 and LTX2 via Atlas Cloud, and the creator says only Seedance moved to the beat.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/nyxowithai/status/2134256693890486661"><img src="https://pbs.twimg.com/amplify_video_thumb/2134256587975909376/img/35SuRsdwxWv_Z9PC.jpg" alt="Stage walk where a jacket becomes a white gown" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nyxowithai-486661">Stage walk where a jacket becomes a white gown</a></b><br><sub>Seedance 2.6 · @nyxowithai · 🔖 26</sub><br>A performer&#x27;s navy parade jacket is whisked off by two backup dancers mid-walk, leaving a white halter dress while huge screens mirror her face. The 15-second Seedance 2.6 clip comes with its full prompt.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/"><img src="https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=038357c54696dae44adf58cd3569c4fb7fc69a77" alt="White-clad dance squad in hard backlight" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4jfgg">White-clad dance squad in hard backlight</a></b><br><sub>Veo 3 · u/Vegetable-Sky5543 · ♥ 51</sub><br>Dancers in white move in formation through fast choreography against a bright haze, a test of whether Veo 3 keeps a group consistent. The one-line prompt is in the post and the music is from Suno.</td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1kVCyzWEAd/"><img src="https://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg@640w.webp" alt="Opus 5.5 versus GPT-6.3 on one lyric animation" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1kvcyzwead">Opus 5.5 versus GPT-6.3 on one lyric animation</a></b><br><sub>Claude Opus 5.5 · @永夜温柔-音符直播 · 🔖 31.4k</sub><br>A split-screen test with Claude Opus 5.5 on top and GPT-6.3 Astra below, both given the same prompt to animate a paper-and-ink lyric video for the Chinese song 勾指起誓.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered, with full prompts
 
 ### Claude Pop music video remake
 
 <a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="https://pbs.twimg.com/amplify_video_thumb/2102799458031534086/img/GBhRZ7O3fCXn59dk.jpg" alt="Claude Pop music video remake" width="480"></a>
 
-[@donaldjewkes](https://x.com/donaldjewkes) · 2026-09-23 · 🔖 8.9k · ▶ 2.8M · `Pipeline` · Seedance · ElevenLabs
+[@donaldjewkes](https://x.com/donaldjewkes) · 2026-09-23 · **Claude Opus 5.5** · 🔖 12.1k · ▶ 4.1M · `Pipeline` · Seedance · ElevenLabs
 
 A 2.5-minute music video for the song "Claude Pop", with Seedance 2.5 base footage, ElevenLabs sound design and JavaScript lyric animation, from a spoken brief.
+
+> ⚠ Read before pasting into an agent: this prompt asks for API keys, opens web links.
 
 ```text
 I've included an MP4 file and an original link to a video that is called "Claude Pop." It's a pop song that is about increasing rate of progress and the experience of the singularity approaching.
@@ -132,9 +163,7 @@ https://x.com/other__reality/status/2102514581684052169?s=20
 
 ### 1990s demoscene demo synced to a tracker song
 
-<a href="https://x.com/gandamu_ml/status/2102919394775220530"><img src="https://pbs.twimg.com/amplify_video_thumb/2102918851176595456/img/rVQ6EwIvD6iMHgOA.jpg" alt="1990s demoscene demo synced to a tracker song" width="480"></a>
-
-[@gandamu_ml](https://x.com/gandamu_ml) · 2026-09-24 · 🔖 358 · ▶ 37.5k · `Brief`
+[@gandamu_ml](https://x.com/gandamu_ml) · 2026-09-24 · **Claude Opus 5.5** · 🔖 352 · ▶ 39.3k · `Brief`
 
 A 6-minute real-time 1990s-style demoscene demo in C/C++ and OpenGL, with effects synced to Purple Motion's Second Reality S3M track that the author supplied.
 
@@ -160,7 +189,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 <a href="https://x.com/itnavi2022/status/2103416250743574988"><img src="https://pbs.twimg.com/amplify_video_thumb/2103416203654127616/img/MIjzjhsPmfOWF_3K.jpg" alt="15-second kinetic typography music video" width="480"></a>
 
-[@itnavi2022](https://x.com/itnavi2022) · 2026-09-25 · 🔖 231 · ▶ 15.5k · `One-shot`
+[@itnavi2022](https://x.com/itnavi2022) · 2026-09-25 · **Claude Opus 5.5** · 🔖 229 · ▶ 16.5k · `One-shot`
 
 A 15-second kinetic typography music video in which the lettering dances to the music, made with Opus 5.5 alone.
 
@@ -182,35 +211,15 @@ Please create a stylish, dynamic 15-second kinetic typography music video in whi
 
 ---
 
-### Rick Astley's dance in painted brushstrokes
-
-[@petergostev](https://x.com/petergostev) · 2026-09-24 · 🔖 158 · ▶ 11.3k · `Brief`
-
-A one-minute HTML animation of Rick Astley's dance in bold moving brushstrokes, synced to music also written in code; the source is on GitHub.
-
-```text
-Recreate Rick Astley’s unmistakable dance as an HTML animation about one minute long, made from bold, moving brushstrokes and synced to music. His coat, microphone, and shadows should swing with exaggerated rhythm. Make it a piece of art: artistic, beautiful, polished and incredibly fun and approximately 1m long. Draw everything in code, including the music; no external media or website UI.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-把 Rick Astley 那段辨识度极高的舞蹈，重现为一段约一分钟的 HTML 动画，由大胆、流动的笔触构成，并与音乐同步。他的外套、麦克风和影子要随着夸张的节奏摆动。把它做成一件艺术品：有艺术感、优美、精致、非常有趣，时长约 1 分钟。所有东西都用代码绘制，包括音乐；不要外部媒体，也不要网站 UI。
-```
-
-</details>
-
-[Original post ↗](https://x.com/petergostev/status/2103082371570340234)
-
----
-
 ### AI-lore music video for a Suno song
 
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="https://pbs.twimg.com/amplify_video_thumb/2103695379518967808/img/alJRSYjzfcpeX99w.jpg" alt="AI-lore music video for a Suno song" width="480"></a>
 
-[@doubleunplussed](https://x.com/doubleunplussed) · 2026-09-26 · 🔖 93 · ▶ 24.6k · `Brief`
+[@doubleunplussed](https://x.com/doubleunplussed) · 2026-09-26 · **Claude Opus 5.5** · 🔖 165 · ▶ 66.4k · `Brief`
 
 A 4-minute music video for a Suno song about AI, full of AI-safety lore references, styled after an existing code-animated video and refined with two follow-up notes.
+
+> ⚠ Read before pasting into an agent: this prompt opens web links.
 
 ```text
 I'd like you to make a music video in a similar style to this one:
@@ -291,11 +300,33 @@ Dr. Null 的手臂在很多场景里看起来有点不自然——我想他应�
 
 ---
 
+### Rick Astley's dance in painted brushstrokes
+
+[@petergostev](https://x.com/petergostev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 158 · ▶ 12k · `Brief`
+
+A one-minute HTML animation of Rick Astley's dance in bold moving brushstrokes, synced to music also written in code; the source is on GitHub.
+
+```text
+Recreate Rick Astley’s unmistakable dance as an HTML animation about one minute long, made from bold, moving brushstrokes and synced to music. His coat, microphone, and shadows should swing with exaggerated rhythm. Make it a piece of art: artistic, beautiful, polished and incredibly fun and approximately 1m long. Draw everything in code, including the music; no external media or website UI.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把 Rick Astley 那段辨识度极高的舞蹈，重现为一段约一分钟的 HTML 动画，由大胆、流动的笔触构成，并与音乐同步。他的外套、麦克风和影子要随着夸张的节奏摆动。把它做成一件艺术品：有艺术感、优美、精致、非常有趣，时长约 1 分钟。所有东西都用代码绘制，包括音乐；不要外部媒体，也不要网站 UI。
+```
+
+</details>
+
+[Original post ↗](https://x.com/petergostev/status/2103082371570340234)
+
+---
+
 ### Creepy pizza parlor music video
 
 <a href="https://x.com/ParanoidAmerica/status/2103570879619686717"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570572227604480/img/hPLcycf4wajwMDEZ.jpg" alt="Creepy pizza parlor music video" width="480"></a>
 
-[@ParanoidAmerica](https://x.com/ParanoidAmerica) · 2026-09-25 · 🔖 18 · ▶ 7.6k · `Brief`
+[@ParanoidAmerica](https://x.com/ParanoidAmerica) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 8.4k · `Brief`
 
 A 2-minute-21-second lyric-synced music video mixing Monty Python-style cutouts with ballpoint sketches; Opus made the art through a local ComfyUI with SDXL.
 
@@ -321,9 +352,11 @@ create a music video for this entire song, check lyrics.txt to sync the visuals 
 
 <a href="https://x.com/miyumiyuna5/status/2103817763991290170"><img src="https://pbs.twimg.com/amplify_video_thumb/2103816489241604096/img/9DwwGbQW4oyDxI2H.jpg" alt="VTuber music video from a character sheet" width="480"></a>
 
-[@miyumiyuna5](https://x.com/miyumiyuna5) · 2026-09-26 · 🔖 14 · ▶ 2.7k · `Pipeline` · Veo
+[@miyumiyuna5](https://x.com/miyumiyuna5) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 2.7k · `Pipeline` · Veo
 
 A 3-minute VTuber music video from a character sheet and VRM model; Opus researched the character and called GPT, Gemini and Veo for assets.
+
+> ⚠ Read before pasting into an agent: this prompt asks for API keys.
 
 ```text
 フォルダにみゅみゅというキャラクターの設定図とVRMモデルがあります。 VTuberのみゅみゅをしらべて、かっこいいMVを作成してください 作成に画像や音楽が必要でした .api.envにGPTとgeminiのAPIキーがあるのでこれを使ってください。 現在風の文字が流れたりするかっこいい　みゅみゅの魅力が存分に出る惹きが良いMVを作成してください
@@ -347,7 +380,7 @@ In the folder there is a character sheet and a VRM model for a character called 
 
 <a href="https://x.com/anjmaxx/status/2103173729656459455"><img src="https://pbs.twimg.com/amplify_video_thumb/2103170637623922688/img/evTL55F1PySRV5f4.jpg" alt="K-pop-inspired story music video with paper textures" width="480"></a>
 
-[@anjmaxx](https://x.com/anjmaxx) · 2026-09-24 · 🔖 7 · ▶ 794 · `Pipeline` · Seedance
+[@anjmaxx](https://x.com/anjmaxx) · 2026-09-24 · **Claude Opus 5.5** · 🔖 10 · ▶ 1.5k · `Pipeline` · Seedance
 
 A 20-second story-led music video about two quirky characters, with papery JavaScript animation, kinetic lyrics and AI-timeline memes; the prompt allows Seedance 2.5 for base footage.
 
@@ -401,55 +434,9 @@ You can also use search abilities and find other references to pull from for mot
 
 ---
 
-### Pop-punk anime music video for a dev song
-
-<a href="https://x.com/makevoid/status/2103869704955900023"><img src="https://pbs.twimg.com/amplify_video_thumb/2103792149690982400/img/WUn6XReJt5rBWB6L.jpg" alt="Pop-punk anime music video for a dev song" width="480"></a>
-
-[@makevoid](https://x.com/makevoid) · 2026-09-26 · 🔖 3 · ▶ 476 · `Pipeline` · p5.js · GPT Image · fal
-
-An 85-second cel-anime music video with lip-synced characters, built on a p5 harness with AI image and video clips, vocal-stem sync and layered SFX.
-
-```text
-Make a 85s pop-punk anime music video for the song "You knew how to fork (you just chose not to)" (./path/to/audio.wav, detect the BPM) as a Twitter banger. It has to hook on frame 0 and read with the sound off. Look: 2000-era cel anime with hand-inked lines, flat colour, halftone sunbursts and checkerboards. Palette: ink, newsprint, hot pink, electric blue, sunny yellow. Cast: the dev who never forked, the boyfriend with the Lambo, the wife, Mom, and a punk narrator who sings at the dev. Give every line its own visual gag a dev would screenshot (FORK #834, #17 on Product Hunt, 2 likes, "Liked by Mom", visited 47 times, the Fork button nobody clicks). Build it on this harness pipeline (PASTE GIT HARNESS LINK HERE): 10 sections cut from the full song on one 24fps frame grid, gpt-image-2.5 characters and keyframes, H3 clips (green-screen sprites or full scenes), and all lettering and UI drawn in p5.
-
-Make sure that if you don't have references for the video use your web search functionality to search the web for good funny references that you can put in the videos, make sure you have enough references to make the video chaotic and funny and interesting or extremely funny to watch.
-
-Lip-sync with H3. Separate the vocal first with fal Demucs and drive every singing or talking clip with the gated vocal stem, never the mix, so mouths close in the singer's pauses. Time everything from the stem, make sure to not use Whisper for this. Check each clip with a sync moths script if you have it in your harness and re-roll any take where the mouth doesn't open within 2 frames of most syllables. Get every slam, pop and cue from each sketch's timing constants. Keep the comic beats deadpan: the Civic, Mom clapping alone, the crickets, the quiet Fork button.
-
-Finish with sound, then VFX, then export. SFX: a stable-audio sound on every visible action (e.g. clicks, the ball bouncing on the chart on each bounce, the ring, ECG beeps on the drawn spikes, the cha-ching when the odometer lands, the sticker's character laughing "ha-ha-ha"). Synthesize steady tones like the flatline locally; the model only makes rhythmic beeps. VFX (the vfx:* pass over the SFX mix): punches, whips on scene changes, beat pulses in the drop, flashes tinted in the palette, light leaks, and one dark flash before the drop.
-
-And of course, very important: Make the video a banger.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-为歌曲《You knew how to fork (you just chose not to)》（./path/to/audio.wav，检测 BPM）做一支 85 秒的流行朋克动漫 MV，要做成推特爆款。必须在第 0 帧就抓住人，静音也能看懂。画风：2000 年代的赛璐璐动画，手绘墨线、平涂色、半调放射线和棋盘格。配色：墨黑、报纸白、亮粉、电光蓝、明黄。角色：从没 fork 过的开发者、开兰博基尼的男友、妻子、妈妈，还有一个冲着开发者唱歌的朋克叙述者。每句歌词都配一个开发者会截图转发的视觉梗（FORK #834、#17 on Product Hunt、2 likes、"Liked by Mom"、visited 47 times、没人点的 Fork 按钮）。基于这个 harness 管线来做（在此粘贴 harness 的 Git 链接）：从整首歌切出 10 段，统一放在一个 24fps 的帧网格上；角色和关键帧用 gpt-image-2.5，片段用 H3（绿幕精灵或完整场景），所有字和 UI 都用 p5 画。
-
-如果你手上没有视频要用的参考，就用你的网页搜索功能去网上找好笑的参考放进视频里，确保参考够多，让视频混乱、好笑、有意思，或者笑到停不下来。
-
-用 H3 做对口型。先用 fal Demucs 分离人声，所有唱歌或说话的片段都用门限处理后的人声分轨来驱动，绝不用混音，这样歌手停顿时嘴会闭上。所有时间都从分轨来算，注意不要用 Whisper。如果你的 harness 里有嘴型同步检查脚本，就用它检查每个片段，凡是大多数音节在 2 帧内嘴没张开的镜头都重新生成。每个重击、弹出和提示点都取自各个 sketch 的时间常量。喜剧节拍保持面无表情：那辆思域、妈妈一个人鼓掌、蟋蟀声、安静的 Fork 按钮。
-
-最后按声音、VFX、导出的顺序收尾。SFX：每个可见动作都配一个 stable-audio 音效（比如点击声、图表上的球每次弹跳的声音、铃声、手绘尖峰上的心电图哔声、里程表停下时的收银机声、贴纸角色 "ha-ha-ha" 的笑声）。像心电图平线这种持续音在本地合成，模型只做有节奏的哔声。VFX（叠在 SFX 混音上的 vfx:* 处理）：冲击、换场时的甩镜、drop 段的节拍脉冲、按配色染色的闪光、漏光，以及 drop 前的一次暗闪。
-
-当然，最重要的一点：把这支视频做成爆款。
-```
-
-</details>
-
-<sub>Inputs: Music · Author: under $30 for the 85-second video.</sub>
-
-<sub>Also rendered from this prompt by: [@makevoid](https://x.com/makevoid/status/2103869706121970073)</sub>
-
-[Original post ↗](https://x.com/makevoid/status/2103869704955900023) · Prompt posted in [this reply](https://x.com/makevoid/status/2103869706121970073).
-
----
-
 ### Psychedelic glitch anime MV from still images
 
-<a href="https://x.com/pound75423/status/2103722556918464968"><img src="https://pbs.twimg.com/amplify_video_thumb/2103721284228263936/img/WjA7dDuNXQLo_WEK.jpg" alt="Psychedelic glitch anime MV from still images" width="480"></a>
-
-[@pound75423](https://x.com/pound75423) · 2026-09-26 · 🔖 2 · ▶ 246 · `Template` · Canvas · Playwright · ffmpeg
+[@pound75423](https://x.com/pound75423) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 762 · `Template` · Canvas · Playwright · ffmpeg
 
 A beat-cut psychedelic glitch anime MV from a song and still character images: Canvas animation captured frame by frame with Playwright and muxed with ffmpeg, no AI video.
 
@@ -535,11 +522,105 @@ Don't use AI video generation; make everything as programmatic animation.
 
 ---
 
+### Peter Gabriel-style music video with original song
+
+<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF.jpg" alt="Peter Gabriel-style music video with original song" width="480"></a>
+
+[@DavidShulmanFL](https://x.com/DavidShulmanFL) · 2026-09-25 · **Claude Opus 5.5** · 🔖 4 · ▶ 962 · `One-shot`
+
+A 60-second music video in the spirit of Peter Gabriel's Sledgehammer and Big Time, with modern references and a new song written to fit the album So.
+
+```text
+Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and Big Time. But use modern references and figures. Also create the song, something sounds like it would fit on Peter Gabriel's So album.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一支 60 秒的音乐 MV，风格参照 Peter Gabriel 的《Sledgehammer》和《Big Time》，但要用现代的文化元素和人物。歌也一起做，听起来要像能收进 Peter Gabriel《So》专辑的曲子。
+```
+
+</details>
+
+[Original post ↗](https://x.com/DavidShulmanFL/status/2103336310089842921)
+
+---
+
+### A machine where every collision plays a note
+
+[@KamStudioLabs](https://x.com/KamStudioLabs) · 2026-09-23 · **Claude Opus 5.5** · 🔖 2 · ▶ 892 · `One-shot`
+
+A 45-second music machine in one 47 KB HTML file; each note is triggered by a visible collision and all sound is synthesized in the browser.
+
+```text
+Build a 45-second machine that plays an original piece of music, where every note comes from a visible collision.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+造一台 45 秒的机器，演奏一首原创乐曲，每个音符都来自一次看得见的碰撞。
+```
+
+</details>
+
+[Original post ↗](https://x.com/KamStudioLabs/status/2102899866762440893)
+
+---
+
+### 140 BPM UK dubstep music video
+
+<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih.jpg" alt="140 BPM UK dubstep music video" width="480"></a>
+
+[@Rames_Jusso](https://x.com/Rames_Jusso) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 1.3k · `One-shot` · HyperFrames
+
+A one-minute dubstep track with visuals made through a HyperFrames /prod-by-claude skill, where the whole prompt is a genre and a tempo.
+
+```text
+140 BPM rusko/skream style UK dubstep
+```
+
+<details><summary>中文译文</summary>
+
+```text
+140 BPM 的 rusko/skream 风格英式 dubstep
+```
+
+</details>
+
+[Original post ↗](https://x.com/Rames_Jusso/status/2103200703598776559)
+
+---
+
+### Bouncing-ball sim that plays Für Elise
+
+<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6.jpg" alt="Bouncing-ball sim that plays Für Elise" width="480"></a>
+
+[@kantamk](https://x.com/kantamk) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 159 · `One-shot`
+
+A physics simulation where a ball bounces through rings and each bounce plays the next note of Für Elise; Opus rendered all 1,904 frames itself.
+
+```text
+make a video that could go viral.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一个可能会爆火的视频。
+```
+
+</details>
+
+[Original post ↗](https://x.com/kantamk/status/2103148907228176511)
+
+---
+
 ### High-energy mashup MV from web footage
 
 <a href="https://x.com/xlcomplete/status/2103793355759190297"><img src="https://pbs.twimg.com/amplify_video_thumb/2103790070578966528/img/uHcm9p3t38J1x_wc.jpg" alt="High-energy mashup MV from web footage" width="480"></a>
 
-[@xlcomplete](https://x.com/xlcomplete) · 2026-09-26 · 🔖 2 · ▶ 484 · `One-shot`
+[@xlcomplete](https://x.com/xlcomplete) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 691 · `One-shot`
 
 A roughly 3.5-minute mashup music video: Opus finds footage online, including David Bowie clips, and cuts it to the song in one pass.
 
@@ -561,83 +642,9 @@ Make an MV for this song. Find footage on the web and cut it into a high-energy 
 
 ---
 
-### 140 BPM UK dubstep music video
-
-<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih.jpg" alt="140 BPM UK dubstep music video" width="480"></a>
-
-[@Rames_Jusso](https://x.com/Rames_Jusso) · 2026-09-24 · 🔖 1 · ▶ 1.1k · `One-shot` · HyperFrames
-
-A one-minute dubstep track with visuals made through a HyperFrames /prod-by-claude skill, where the whole prompt is a genre and a tempo.
-
-```text
-140 BPM rusko/skream style UK dubstep
-```
-
-<details><summary>中文译文</summary>
-
-```text
-140 BPM 的 rusko/skream 风格英式 dubstep
-```
-
-</details>
-
-[Original post ↗](https://x.com/Rames_Jusso/status/2103200703598776559)
-
----
-
-### A machine where every collision plays a note
-
-<a href="https://x.com/KamStudioLabs/status/2102899866762440893"><img src="https://pbs.twimg.com/amplify_video_thumb/2102899418798182401/img/Wu6va9cLjJ3fqYG5.jpg" alt="A machine where every collision plays a note" width="480"></a>
-
-[@KamStudioLabs](https://x.com/KamStudioLabs) · 2026-09-23 · 🔖 1 · ▶ 146 · `One-shot`
-
-A 45-second music machine in one 47 KB HTML file; each note is triggered by a visible collision and all sound is synthesized in the browser.
-
-```text
-Build a 45-second machine that plays an original piece of music, where every note comes from a visible collision.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-造一台 45 秒的机器，演奏一首原创乐曲，每个音符都来自一次看得见的碰撞。
-```
-
-</details>
-
-[Original post ↗](https://x.com/KamStudioLabs/status/2102899866762440893)
-
----
-
-### Bouncing-ball sim that plays Für Elise
-
-<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6.jpg" alt="Bouncing-ball sim that plays Für Elise" width="480"></a>
-
-[@kantamk](https://x.com/kantamk) · 2026-09-24 · 🔖 1 · ▶ 49 · `One-shot`
-
-A physics simulation where a ball bounces through rings and each bounce plays the next note of Für Elise; Opus rendered all 1,904 frames itself.
-
-```text
-make a video that could go viral.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一个可能会爆火的视频。
-```
-
-</details>
-
-[Original post ↗](https://x.com/kantamk/status/2103148907228176511)
-
----
-
 ### Beat-drop lyric video for an original song
 
-<a href="https://x.com/Kisalay_/status/2103479649728921896"><img src="https://pbs.twimg.com/amplify_video_thumb/2103479056545325057/img/zzJa9ZwBrk2B_GTa.jpg" alt="Beat-drop lyric video for an original song" width="480"></a>
-
-[@Kisalay_](https://x.com/Kisalay_) · 2026-09-25 · ▶ 245 · `Brief`
+[@Kisalay_](https://x.com/Kisalay_) · 2026-09-25 · **Claude Opus 5.5** · ♥ 9 · ▶ 294 · `Brief`
 
 A 15-second lyric video for the author's song "The Beautiful Theft": four dark, slow seconds, then a neon beat drop with lyrics slammed on the beat.
 
@@ -659,35 +666,11 @@ You're a world class motion designer. Make a 15 second motion graphics lyric vid
 
 ---
 
-### Peter Gabriel-style music video with original song
-
-<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF.jpg" alt="Peter Gabriel-style music video with original song" width="480"></a>
-
-[@DavidShulmanFL](https://x.com/DavidShulmanFL) · 2026-09-25 · ▶ 354 · `One-shot`
-
-A 60-second music video in the spirit of Peter Gabriel's Sledgehammer and Big Time, with modern references and a new song written to fit the album So.
-
-```text
-Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and Big Time. But use modern references and figures. Also create the song, something sounds like it would fit on Peter Gabriel's So album.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一支 60 秒的音乐 MV，风格参照 Peter Gabriel 的《Sledgehammer》和《Big Time》，但要用现代的文化元素和人物。歌也一起做，听起来要像能收进 Peter Gabriel《So》专辑的曲子。
-```
-
-</details>
-
-[Original post ↗](https://x.com/DavidShulmanFL/status/2103336310089842921)
-
----
-
 ### Vertical motion graphics for a rap track
 
 <a href="https://x.com/ito_jo/status/2104045451989454910"><img src="https://pbs.twimg.com/amplify_video_thumb/2104044969485053952/img/Et5G0ucKg4f_LUT9.jpg" alt="Vertical motion graphics for a rap track" width="480"></a>
 
-[@ito_jo](https://x.com/ito_jo) · 2026-09-27 · ▶ 626 · `One-shot`
+[@ito_jo](https://x.com/ito_jo) · 2026-09-27 · **Claude Opus 5.5** · ♥ 2 · ▶ 1.4k · `One-shot`
 
 A 31-second vertical motion graphics video full of effects, cut to a rap song that was supplied only as a .wav file.
 
@@ -711,9 +694,7 @@ Go all out and make a vertical motion graphics video, packed with all kinds of e
 
 ### Lyric video synced to an uploaded song
 
-<a href="https://x.com/samaote/status/2103510974796124569"><img src="https://pbs.twimg.com/amplify_video_thumb/2103509164870000640/img/czFEc-oGDekPSjQW.jpg" alt="Lyric video synced to an uploaded song" width="480"></a>
-
-[@samaote](https://x.com/samaote) · 2026-09-25 · ▶ 132 · `One-shot`
+[@samaote](https://x.com/samaote) · 2026-09-25 · **Claude Opus 5.5** · ▶ 291 · `One-shot`
 
 A 30-second lyric motion graphics video built on an uploaded track, a variation on the viral showreel prompt with lyrics synced to vocals and beat.
 
@@ -735,4 +716,4 @@ make a dynamic lyrics motion graphics video based on the attached music, perfect
 
 ---
 
-<sub>Last updated 2026-09-27.</sub>
+<sub>Last updated 2026-12-22.</sub>

@@ -1,0 +1,73 @@
+model: sana-video
+source_name: "SANA-Video 2.5 sample prompt files"
+source_url: https://github.com/NVlabs/Sana/tree/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples
+license: Apache-2.0
+license_url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE
+change_note: "Prompts copied unchanged, one line of the sample files each."
+change_note_zh: "提示词原样复制，每条对应示例文件里的一行。"
+prompts:
+  - id: sana-video-samples-001
+    title: "T-rex breathes fire at sunset"
+    title_zh: "夕阳下喷火的霸王龙"
+    category: action
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Single static shot: the energy comes from the subject, while sound and music get their own labelled fields."
+    note_zh: "单个固定镜头：力量感全靠主体；声音和音乐各有单独字段。"
+    url: "https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1"
+    prompt: |-
+      integrated_multimodal_description: [Shot 1] Cinematic, live-action, a close-up shot frames a Tyrannosaurus rex roaring fiercely against a dramatic sunset backdrop with rolling hills and scattered clouds. The dinosaur's mouth is agape as flames erupt from its jaws, sparks fly, and its eyes glow with intense prehistoric power. The camera holds a static shot to capture the raw energy and epic action of the moment. overall_soundscape: A deep, guttural roar fills the air as flames roar and crackle violently from the dinosaur's jaws. Sparks hiss and pop against the wind, accompanied by the distant rumble of thunder and the ambient whoosh of fire. non_diegetic_music: N/A
+    prompt_zh: |-
+      integrated_multimodal_description: [Shot 1] 电影感，真人实拍，特写：一头霸王龙在戏剧性的日落背景前凶猛咆哮，背景是起伏的丘陵和零散的云。恐龙张着大嘴，口中喷出火焰，火花四溅，眼睛闪着强烈的史前力量。镜头固定不动，捕捉这一刻原始的能量和史诗感。overall_soundscape: 低沉、发自喉咙深处的吼声充满空气，火焰从恐龙口中猛烈喷出、噼啪作响。火花在风中嘶嘶爆裂，伴着远处的雷声和火焰的呼啸。non_diegetic_music: N/A
+  - id: sana-video-samples-002
+    title: "Dogfight through an asteroid field"
+    title_zh: "小行星带里的飞船缠斗"
+    category: action
+    styles: [cg3d, cyber]
+    techniques: [camera, soundtrack]
+    note: "Colour-codes the two ships and states camera amplitude and speed."
+    note_zh: "用蓝、红两色区分双方飞船，并写明运镜幅度和速度。"
+    url: "https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2"
+    prompt: |-
+      integrated_multimodal_description: [Shot 1] 3D CG, cinematic, a medium-wide shot captures a dynamic space battle between two sleek futuristic spacecraft amidst a field of asteroids with a distant planet in the background. The leading ship, emitting bright blue exhaust, maneuvers skillfully and fires blue energy beams at adversaries. The trailing ship, with red glowing thrusters, retaliates with red laser shots, creating a vivid display of light and motion. Explosions and debris fly as the ships weave through the asteroid field, their engines roaring with power. The camera tracks the action with large amplitude at fast speed to emphasize the high-speed combat. overall_soundscape: The roaring of powerful engines dominates the scene, punctuated by the sharp crackle of blue and red energy beams firing, the metallic clatter of debris flying, and the deep rumble of distant explosions. non_diegetic_music: N/A
+    prompt_zh: |-
+      integrated_multimodal_description: [Shot 1] 3D CG，电影感，中全景拍摄一场激烈的太空战：两艘造型流畅的未来飞船穿行在小行星带中，背景是一颗遥远的行星。领头的飞船喷着亮蓝色尾焰，灵活机动，向对手发射蓝色能量束。后面的飞船带红色发光推进器，用红色激光还击，形成绚丽的光与动。两艘船在小行星带中穿梭，爆炸和碎片飞溅，引擎轰鸣。镜头大幅度、高速跟拍，突出高速缠斗。overall_soundscape: 强劲引擎的轰鸣主导全场，间或蓝色和红色能量束发射的尖锐爆裂声、飞散碎片的金属撞击声和远处爆炸的低沉隆隆声。non_diegetic_music: N/A
+  - id: sana-video-samples-003
+    title: "Dancer spinning among fire rings in slow motion"
+    title_zh: "火圈中旋转的舞者慢动作"
+    category: music
+    styles: [photoreal]
+    techniques: [slowmo, camera, soundtrack]
+    note: "Names the camera rig, its height and its speed: steadicam, hip height, slow motion."
+    note_zh: "交代拍摄器材、机位高度和速度（斯坦尼康、臀部高度、慢动作）。"
+    url: "https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3"
+    prompt: |-
+      integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium-wide shot at dusk frames a cobblestone square illuminated by flickering torches casting intense orange flames. A dancer wearing a golden bodysuit and a flowing skirt performs graceful spins, her metal belt enhancing her fluid movements. Fire rings create spiraling patterns in the air around her. A steadicam captures her dance in slow motion at hip height, casting dramatic shadows on the ground. overall_soundscape: The crackle of torches and the rhythmic whoosh of fire rings fill the air, accompanied by the soft thud of cobblestones and the swish of the dancer's flowing skirt. non_diegetic_music: N/A
+    prompt_zh: |-
+      integrated_multimodal_description: [Shot 1] 真人实拍，电影感，中全景拍摄黄昏时分一座鹅卵石广场，摇曳的火把投下浓烈的橙色火光。一名身穿金色紧身衣和飘逸长裙的舞者优雅旋转，金属腰带让动作更显流畅。火圈在她周围的空中划出螺旋图案。斯坦尼康在臀部高度以慢动作拍下她的舞蹈，在地面投下戏剧性的影子。overall_soundscape: 火把噼啪声和火圈有节奏的呼啸充满空气，伴着脚步踩在鹅卵石上的轻响和舞者长裙的沙沙声。non_diegetic_music: N/A
+  - id: sana-video-samples-004
+    title: "A little robot asks what a flower is"
+    title_zh: "小机器人问什么是花"
+    category: story
+    styles: [cg3d]
+    techniques: [multishot, timeline, dialogue, soundtrack]
+    note: "Question and answer split across a timestamped cut, each voice described differently."
+    note_zh: "一问一答分在切换前后两个镜头，两种嗓音分别描述。"
+    url: "https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3"
+    prompt: |-
+      integrated_multimodal_description: [Shot 1] 3D animated, Pixar-style, a medium shot frames a sunny backyard garden full of colorful flowers, where a small round white robot with big glowing blue eyes kneels beside a little girl of about seven with red pigtails and green overalls. The robot points one metal finger at a tiny yellow flower, and the little robot with a gentle, curious, slightly electronic voice (S1) asks: <d>[English] What is this? It's so small.</d> [Shot 2] At 00:05.000, the camera cuts to a close-up of the little girl, who smiles widely, and the little girl with a sweet, high voice (S2) replies: <d>[English] It's a flower. Be gentle, it's alive.</d> Butterflies flutter in the soft-focus background. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Birds chirping in a sunny garden, bees buzzing softly around the flowers, the faint whir and click of the robot's motors and leaves rustling in a light breeze. non_diegetic_music: N/A
+    prompt_zh: |-
+      integrated_multimodal_description: [Shot 1] 3D 动画，皮克斯风格，中景拍摄阳光明媚、开满彩色花朵的后院花园，一个圆圆的白色小机器人，蓝色大眼睛发着光，跪在一个约七岁、扎红色双马尾、穿绿色背带裤的小女孩身边。机器人用一根金属手指指着一朵小黄花，小机器人用温柔好奇、略带电子感的声音（S1）问：<d>[English] What is this? It's so small.</d>（这是什么？好小呀。）[Shot 2] 在 00:05.000，镜头切到小女孩的特写，她开心地笑起来，小女孩用甜美清脆的声音（S2）回答：<d>[English] It's a flower. Be gentle, it's alive.</d>（这是花。轻一点，它是活的。）背景虚焦处蝴蝶翩翩飞舞。视频中任何地方都不要把对白显示成字幕。场景里本来就有的文字可以保留。overall_soundscape: 阳光花园里鸟儿啁啾，蜜蜂在花间轻轻嗡嗡，机器人马达微弱的呼呼和咔嗒声，树叶在微风中沙沙作响。non_diegetic_music: N/A
+  - id: sana-video-samples-005
+    title: "Keeper lights the lamp as a storm rolls in"
+    title_zh: "风暴来临时点亮灯塔的守塔人"
+    category: story
+    styles: [photoreal]
+    techniques: [multishot, timeline, dialogue, soundtrack, camera]
+    note: "Fifteen seconds in three shots, moving from the exterior to the lamp room to the face, each cut timed."
+    note_zh: "15 秒三镜头：从塔外到灯室再到人脸，每次切换都标时间。"
+    url: "https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1"
+    prompt: |-
+      integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a wide shot frames a white stone lighthouse on a rocky cliff at dusk, dark waves crashing against the rocks below and storm clouds rolling in over the sea. No one speaks, and the camera slowly pushes in toward the lighthouse. [Shot 2] At 00:05.000, the camera cuts to a medium shot inside the lamp room, where an old lighthouse keeper in his seventies with a thick white beard and a dark blue wool sweater turns a brass crank beside the great glass lens, and the old man with a deep, rough voice (S1) mutters: <d>[English] Steady now. Almost there.</d> [Shot 3] At 00:10.000, the shot cuts to a medium close-up of the keeper as the lamp flares to life and its bright beam sweeps out across the dark sea, the warm light passing over his face, and the old man (S1) smiles and says quietly: <d>[English] There. Now the ships can see us.</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Waves crashing on the rocks, a strong sea wind howling around the tower, the creak and click of a brass crank and a low ship's horn far away. non_diegetic_music: N/A
+    prompt_zh: |-
+      integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全景拍摄黄昏时分岩石悬崖上的一座白色石砌灯塔，深色海浪拍打着下方礁石，风暴云从海上压来。没有人说话，镜头缓缓推向灯塔。[Shot 2] 在 00:05.000，镜头切到灯室内的中景：一位七十多岁、白胡子浓密、穿深蓝色羊毛衫的老守塔人在巨大的玻璃透镜旁转动黄铜摇柄，老人用低沉粗哑的声音（S1）嘀咕：<d>[English] Steady now. Almost there.</d>（稳住，快好了。）[Shot 3] 在 00:10.000，镜头切到守塔人的中近景，灯光亮起，明亮的光束扫过漆黑的海面，暖光掠过他的脸，老人（S1）微笑着轻声说：<d>[English] There. Now the ships can see us.</d>（好了，现在船能看见我们了。）视频中任何地方都不要把对白显示成字幕。场景里本来就有的文字可以保留。overall_soundscape: 海浪撞击礁石，强劲海风绕着塔身呼啸，黄铜摇柄吱呀咔嗒，远处一声低沉的船笛。non_diegetic_music: N/A

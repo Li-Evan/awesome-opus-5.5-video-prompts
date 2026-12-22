@@ -1,0 +1,131 @@
+# Atlas（Atlas）
+
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/atlas.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=atlas&lang=zh)
+
+> World Labs 的世界模型：从你的图片出发，按你设定的机位路径生成新视角、视频和 3D。文字只描述场景，运镜在工具里设。
+
+| | |
+|---|---|
+| **最新版本** | Atlas |
+| **发布时间** | 2026-11-12 |
+| **状态** | 可用 |
+| **厂商** | World Labs |
+| **哪里能用** | Atlas 网页版和开发者 API |
+| **价格** | 按积分计费（1 美元 = 1000 积分）；Frameboy 实时漫游一次最长 1 分钟，0.5 美元 |
+| **单条时长** | 单条视频最长 1 分钟 |
+| **分辨率** | API 出 720p 级尺寸；官方称最高 1440p |
+| **声音** | 无声 |
+| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+
+2026 年 12 月 21 日公布的 Martel 能从一张图生成可保存的 3D 世界，目前只是研究发布。
+
+## Atlas 提示词怎么写
+
+**公式**
+
+```text
+[地点]，[时间和光线]，[材质和物件]，[画面风格]。
+（镜头路径：在 Atlas 网页里摆机位，或在 API 里传 targetCameras。）
+```
+
+**要这样写**
+
+- 只写场景里有什么、长什么样。
+- 给清晰、互相有重叠、曝光一致的多角度照片。
+- 整段视频一次请求生成，一帧一个机位，别分批。
+- 镜头路径走空旷处，别离已有视角太远。
+- 记下返回的 promptUsed，关掉提示词增强后复用，风格更稳定。
+
+**别这样写**
+
+- 别写“绕着人转”这类运镜指令。
+- 别写“加一辆车”这类修改要求，改局部用蒙版编辑。
+- 别把人群或走动的人当主角。
+
+### 写法示例
+
+本列表按官方写法写的语法示例，效果因次而异。
+
+**只描述场景，运镜另外设置。**
+
+```text
+A narrow stone alley in an old hill town just after rain, warm lamps in the doorways, a blue evening sky, weathered ochre walls, realistic photograph.
+```
+
+[官方提示指南 ↗](https://docs.atlas.worldlabs.ai/atlas-generate) · [Atlas ↗](https://www.worldlabs.ai/blog/atlas)
+
+## 官方公开、可直接复制的提示词
+
+### 走进照片里的房间并绕桌一圈
+
+一张照片做穿越镜头：说清怎么进场、绕什么转。
+
+```text
+Make a video that moves into the room in this photo and circles the table.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段视频：镜头走进这张照片里的房间，并绕桌子环绕。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/README.md) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+### 书店里的 8 秒环绕
+
+写明时长和“一圈”，环绕的幅度就定下来了。
+
+```text
+Make an 8-second video that goes into the room in evals/files/bookshop.jpg and circles the display table once.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段 8 秒视频：走进 evals/files/bookshop.jpg 里的房间，绕陈列桌转一圈。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+### 书店自由穿越飞行
+
+开放式需求：技能先把房间补全，再挑一条结束在新视角的路线。
+
+```text
+Make a flythrough video of the room in evals/files/bookshop.jpg.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给 evals/files/bookshop.jpg 里的房间做一段穿越飞行视频。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+### 4 秒推近并略微右转
+
+说清方向、时长和“不用确认”，一次拿到短推镜。
+
+```text
+From evals/files/bookshop.jpg, make a 4-second push toward the display table with a slight turn to the right. Don't check in with me, just deliver the video.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+以 evals/files/bookshop.jpg 为起点，做一段 4 秒的推镜，朝陈列桌推近并略微右转。不用跟我确认，直接把视频交给我。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+<sub>最后更新于 2026-12-22。</sub>

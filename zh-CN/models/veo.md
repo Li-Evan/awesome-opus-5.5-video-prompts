@@ -1,0 +1,623 @@
+# Veo（Veo）
+
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/veo.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=veo&lang=zh)
+
+> 谷歌上一代主力模型：4、6 或 8 秒带同步声音的视频，最高 4K。Google Cloud 上仍正式可用，但 Gemini API 里已换成 Gemini Omni。
+
+| | |
+|---|---|
+| **最新版本** | 3.1 |
+| **发布时间** | 2025-10-15 |
+| **状态** | 可用 |
+| **厂商** | 谷歌 |
+| **哪里能用** | Google Cloud API；Flow 里有 Veo 3.1 Lite |
+| **价格** | 带声音 720p：Lite $0.05/秒，Fast $0.10，Standard $0.40 |
+| **单条时长** | 4、6 或 8 秒 |
+| **分辨率** | 720p、1080p、4K（Lite 无 4K） |
+| **声音** | 对白、音效、环境声 |
+| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+
+2025-11-17 起在 Google Cloud 正式可用，最早 2027-05-04 退役；Lite 仍是预览版。Gemini API 的 Veo 3.1 预览版已于 2026-10-22 下线。Flow 里 Veo 只剩 3.1 Lite，与 Omni Flash 1.2 并列。
+
+## Veo 提示词怎么写
+
+**公式**
+
+```text
+[景别、角度、运镜、镜头特点]：[主体]在[环境]里[动作]。[风格和氛围]。
+[说话人] says, "[台词]".
+SFX: [音效].
+Ambient noise: [环境底噪].
+（整段译成英文提交）
+```
+
+**要这样写**
+
+- 按“镜头、主体、动作、环境、风格”的顺序写。
+- 用镜头术语：dolly（推轨）、tracking（跟拍）、aerial（航拍）、POV（第一人称）、low angle（低机位）。
+- 台词放引号里，音效标 SFX:，环境声标 Ambient noise:。
+- 直接描述想要的画面，少写“不要有什么”。
+- 8 秒内可以用 [00:00-00:02] 这样的时间码逐镜安排。
+- 要控制过渡，就给首帧和尾帧，写清中间怎么运镜、听到什么。
+
+**别这样写**
+
+- 负面提示词框里别写 no、don't，直接列要排除的东西。
+- 别用英文以外的语言写提示词。
+- 别在一条里排超过 8 秒的剧情，想更长就用续写。
+
+### 写法示例
+
+本列表按官方写法写的语法示例，效果因次而异。
+
+**先写镜头，台词加引号，声音单独标注。**
+
+```text
+Low-angle tracking shot, 35mm look: a young drummer carries a snare drum down a rain-soaked alley, neon reflections in the puddles, moody blue and amber. He stops under an awning and says, "We're late again."
+SFX: one crisp rimshot.
+Ambient noise: steady rain and distant traffic.
+```
+
+**8 秒内用时间码分三镜。**
+
+```text
+[00:00-00:02] Extreme close-up: thread slips through the eye of a needle.
+[00:02-00:05] The camera pulls back to a tailor's hands stitching a navy lapel.
+[00:05-00:08] Wide shot of the small shop at night, one lamp on. SFX: scissors snip.
+```
+
+[官方提示指南 ↗](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1) · [Veo ↗](https://deepmind.google/models/veo/)
+
+## 官方公开、可直接复制的提示词
+
+### 花园小矮人唱流行歌
+
+最短的文生视频写法：一句话交代谁、发出什么声音、在哪儿（笔记本里用 16:9、6 秒、开启音频生成）。
+
+```text
+a garden gnome singing a pop song in a whimsical outdoor garden
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个花园小矮人在充满童趣的户外花园里唱流行歌
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 陶轮上做碗时的一句赞叹
+
+在 remarks 后用冒号写出台词，让动作镜头里带上一句人声；用 Veo 3.1 Fast 生成 9:16 带音频的视频。
+
+```text
+sculpting a bowl on a pottery wheel while the person sculpting remarks: wow, I love this one
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在陶轮上塑一只碗，塑碗的人一边说：哇，这个我太喜欢了
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 白色转椅旋转中变成紫色
+
+把变色绑在一次 360 度旋转上，变化有清楚的起点、过程和终点（Veo 3.1 Lite）。
+
+```text
+A sleek, modern white swivel chair begins to rotate smoothly in a full 360-degree circle. As it spins, a vibrant purple glow gradually washes over the fabric, transitioning the chair from pure white to a deep royal purple by the time it completes its rotation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一把造型流畅、现代的白色转椅开始平稳地旋转整整 360 度。旋转过程中，鲜亮的紫色光晕逐渐漫过布面，到转完一圈时，椅子已从纯白变成浓郁的皇家紫。
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 花田拉远配俏皮音乐
+
+图生视频：静帧已经给了场景，提示词只要求运镜和音乐。
+
+```text
+zoom out of the flower field, play whimsical music
+```
+
+<details><summary>中文译文</summary>
+
+```text
+从花田拉远镜头，播放俏皮的音乐
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_video_generation.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 一杯牛奶放到饼干盘旁
+
+首尾帧控制：只有饼干和饼干加牛奶两张图作为两端，文字只描述中间发生的动作。
+
+```text
+a hand reaches in and places a glass of milk next to the plate of cookies
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只手伸进画面，把一杯牛奶放在装饼干的盘子旁边
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 花栗鼠爬下树坐到兔子身边
+
+在两张森林画面之间插帧：写清角色、移动路径和最终位置。
+
+```text
+the chipmunk climbs down the tree to sit next to the rabbit
+```
+
+<details><summary>中文译文</summary>
+
+```text
+花栗鼠爬下树，坐到兔子旁边
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 蝴蝶飞来停在花上
+
+视频续写：只描述现有片段接下来发生什么（给一段红花视频续 7 秒）。
+
+```text
+a butterfly flies in and lands on the flower
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只蝴蝶飞进画面，落在花上
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_advanced_controls.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 两人边喝咖啡边聊天
+
+用两张人物参考图保持两人形象一致，文字补上场景、动作和聊天话题。
+
+```text
+a woman and a man drinking a cup of coffee in a cafe, chatting about the new restaurant around the block
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位女士和一位男士在咖啡馆里喝咖啡，聊着附近新开的那家餐厅
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 柯基跳上沙发看书
+
+只用一张场景参考图锁定客厅，文字引入新角色和一连串动作。
+
+```text
+a Corgi walks around in a living room, then jumps on the couch and starts reading a book on the coffee table
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只柯基犬在客厅里走来走去，然后跳上沙发，开始看茶几上的一本书
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 把插花花瓶放上餐桌
+
+用商品参考图让花瓶在被人端进来、放下的过程中保持一致。
+
+```text
+a person walks in carrying a vase full of flowers and places the vase on a kitchen table
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个人捧着插满鲜花的花瓶走进来，把花瓶放在厨房的餐桌上
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 女子推着蓝色行李箱穿过花田
+
+把场景、商品、人物三类参考图合在一起，再用景别把它们框进同一画面。
+
+```text
+a wide shot of a woman wheeling a blue suitcase through a flower field
+```
+
+<details><summary>中文译文</summary>
+
+```text
+全景镜头：一位女士拖着蓝色行李箱穿过花田
+```
+
+</details>
+
+<sub>[Google Cloud Veo notebooks](https://github.com/GoogleCloudPlatform/generative-ai/blob/8441a8ea38f0ea78ad185f2845ed6a38b6689ff2/vision/getting-started/veo3_reference_to_video.ipynb) · [Apache-2.0](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE) · 版权归 Google LLC；提示词从笔记本代码单元中原样摘录（仅去掉首尾空行），另附中文翻译。</sub>
+
+### 带机械猫头鹰的萨满肖像
+
+高密度主体描写：皮肤、服装、道具和随身伙伴一起把角色定得非常具体。
+
+```text
+"A hyper-realistic, cinematic portrait of a wise, androgynous shaman of
+indeterminate age. Their weathered skin is etched with intricate, bioluminescent
+circuit-like tattoos that pulse with a soft, cyan light. They are draped in
+ceremonial robes woven from dark moss and shimmering, metallic fiber-optic
+threads. In one hand, they hold a gnarled wooden staff entwined with glowing
+energy conduits and topped with a floating, crystalline artifact. Perched on
+their shoulder is a small, mechanical owl with holographic wings and camera-lens
+eyes that blink with a soft, red light. Their expression is serene and ancient,
+eyes holding a deep, knowing look"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一幅超写实、电影感的肖像：一位年龄难辨、雌雄莫辨的智慧萨满。饱经风霜的皮肤上蚀刻着繁复的、生物发光的电路状纹身，随柔和的青色光芒脉动。身披用深色苔藓和闪着微光的金属光纤丝线织成的仪式长袍。一只手握着一根盘结的木杖，杖身缠绕着发光的能量导管，顶端悬浮着一件水晶圣物。肩头栖着一只小巧的机械猫头鹰，长着全息翅膀，镜头般的眼睛闪着柔和的红光。神情宁静而古老，眼中是深邃、了然的目光”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#subject) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 戴手套的手取出藏在书脊里的芯片
+
+按顺序写动作和情绪转折：小心切开、取出芯片，再由画外一声吱呀把平静变成警觉。
+
+```text
+"A gloved hand carefully slices open the spine of an ancient, leather-bound book
+with a scalpel. The hand then delicately extracts a tiny, metallic data chip
+hidden within the binding. The character's eyes, previously focused and calm,
+widen in a flash of alarm as a floorboard creaks off-screen. They quickly palm
+the chip, their head snapping up to scan the dimly lit room, their body tense
+and listening for any other sound"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一只戴着手套的手用手术刀小心地划开一本古老皮面书的书脊，随后轻巧地取出藏在装订里的一枚微小的金属数据芯片。角色原本专注而平静的双眼，在画面外地板吱呀一响时骤然睁大，闪过惊觉。他们迅速把芯片攥进手心，猛地抬头扫视昏暗的房间，身体紧绷，侧耳听着任何别的动静”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#action) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 巨型发光蘑菇的雨夜街道
+
+一个场景搭出世界观：地点、光源、倒影，以及仅有的几种声音。
+
+```text
+"The scene is a rain-slicked, crumbling street in a forgotten city, shrouded in
+perpetual twilight. Giant, bioluminescent mushrooms have sprouted from the
+cracked asphalt, casting an eerie, pulsating green and purple glow onto the
+decaying facades of skeletal skyscrapers. A gentle, constant rain creates
+shimmering reflections in the puddles below, and the only sounds are the soft
+patter of rain and a low, otherworldly hum from the glowing fungi"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“场景是一座被遗忘之城里被雨水浸得发亮、残破崩塌的街道，笼罩在永无止境的暮色中。巨大的发光蘑菇从开裂的沥青中冒出，在骨架般摩天楼的破败外墙上投下诡异、脉动的绿紫色光芒。绵绵细雨在下方的水洼里映出粼粼倒影，唯一的声音是轻柔的雨声，和发光菌群发出的低沉、异世界般的嗡鸣”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#scene-or-context) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 俯瞰树篱迷宫
+
+开头先点明机位，再加一个跳色细节（红外套），让视线有落点。
+
+```text
+"A bird's-eye view of a vast, intricate maze made of high green hedges. A lone
+figure in a red coat is visible, moving through the labyrinthine paths below"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“鸟瞰一座由高大绿篱组成的巨大而复杂的迷宫。一个身穿红色外套的孤独身影清晰可见，正沿着下方迷宫般的小径移动”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 缓慢推近古老罗盘
+
+把变焦从起始构图写到结束构图，运镜就有明确的终点。
+
+```text
+"A slow, dramatic zoom in on a mysterious, ancient compass lying on a dusty map.
+The camera starts wide, showing the map and a flickering candle, then smoothly
+zooms in until the intricate, glowing symbols on the compass face fill the
+entire frame"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“缓慢而富有戏剧性地推近一只躺在落满灰尘的地图上的神秘古老罗盘。镜头起初是全景，展现地图和一支摇曳的蜡烛，然后平稳推近，直到罗盘表面繁复发光的符号填满整个画面”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-movements) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 从弹壳移焦到目击者
+
+移焦写法：点明前景物体、后景人物，以及焦点转移的方向。
+
+```text
+"A medium shot of a detective's hand in the foreground, holding a single, spent
+bullet casing. The camera then performs a slow rack focus, shifting from the
+casing to reveal the anxious face of a witness in the background, now in sharp
+focus"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“中景：前景中一位侦探的手，捏着一枚用过的弹壳。随后镜头缓慢移焦，焦点从弹壳转向背景中一位目击者焦虑的脸，使其清晰入焦”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 城市天际线日夜延时
+
+先声明机位固定，再列出随时间变化的东西：太阳、影子、城市灯火和车流。
+
+```text
+"A time-lapse of a bustling city skyline as day transitions to night. The camera
+is static. Watch as the sun sets, casting long shadows, and the city lights
+begin to twinkle on, with streaks of car headlights moving along the streets
+below"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“繁忙城市天际线从白昼过渡到黑夜的延时摄影。镜头固定不动。看着太阳落下、投下长长的影子，城市灯火开始点点亮起，下方街道上车灯拉出一道道光带”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#temporal-elements) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 侦探审问冒汗的线人
+
+两个角色的台词都写在冒号后，再点名仅有的环境声来营造紧张感。
+
+```text
+"A medium shot in a dimly lit interrogation room. The seasoned detective says:
+Your story has holes. The nervous informant, sweating under a single bare bulb,
+replies: I'm telling you everything I know. The only other sounds are the slow,
+rhythmic ticking of a wall clock and the faint sound of rain against the window"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“昏暗审讯室里的中景。经验丰富的侦探说：你的说法漏洞百出。紧张的线人在一盏光秃秃的灯泡下直冒汗，答道：我知道的全告诉你了。除此之外，只有墙上时钟缓慢而有节奏的滴答声，和雨打在窗上的微弱声响”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#audio) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 原地跳切换装
+
+跳切效果：写清哪些保持不变（背景、构图、光线），哪些每次切换都变。
+
+```text
+"A person sitting in the same position but wearing different outfits, with sharp
+jump cuts between each outfit change. The background should stay static and the
+person should reappear instantly in the new outfit, creating a fast-paced,
+rhythmic jump cut effect. The lighting and framing should remain consistent to
+emphasize the sudden changes"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一个人坐在同一个位置，却穿着不同的服装，每次换装之间用利落的跳切。背景应保持静止，人物应瞬间换上新装重新出现，营造快节奏、有韵律的跳切效果。打光和构图应保持一致，以突出这些突然的变化”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#cinematic-terms) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 强风中的风格化橡树
+
+配上负向提示词 urban background, man-made structures, dark, stormy, or threatening atmosphere：直接列出不想要的东西，不要写 no 或 don't。
+
+```text
+Generate a short, stylized animation of a large, solitary oak tree with leaves blowing vigorously in a strong wind. The tree should have a slightly exaggerated, whimsical form, with dynamic, flowing branches. The leaves should display a variety of autumn colors, swirling and dancing in the wind. The animation should feature a gentle, atmospheric soundtrack and use a warm, inviting color palette.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+生成一段简短的风格化动画：一棵高大孤立的橡树，树叶在强风中剧烈翻飞。树形应略带夸张、童趣，枝条灵动飘逸。树叶应呈现丰富的秋色，在风中旋转起舞。动画应配以轻柔、有氛围感的配乐，采用温暖宜人的色调。
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#negative-prompts) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 历史学者在巴黎档案馆寻找线索
+
+可复用的角色与声音描述：原样粘贴进每个场景提示词并使用同一个 seed（三场中的第 1 场）。
+
+```text
+"A medium shot, with the camera slowly dollying forward in a dimly lit, grand
+Parisian archive. Dust motes dance in a single beam of light from a high window.
+Clara, a historian in her early 30s, with observant, dark brown
+eyes that hold a quiet intensity. She has chin-length, black hair styled in a
+classic bob. She is dressed in a sophisticated, dark navy-blue
+wool coat, with a silk scarf patterned with subtle gold and cream designs tied
+around her neck. She stands before a large, ancient wooden table, carefully
+turning the fragile, yellowed page of a massive, leather-bound book. Her
+expression is one of deep concentration. In a voice that is crisp
+and clear, with a thoughtful, analytical tone and a standard American
+accent, Clara says: It has to be here"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“中景，镜头缓缓向前推进，身处一间光线昏暗、宏伟的巴黎档案馆。尘埃在高窗透下的一束光中飞舞。克拉拉，一位三十出头的历史学者，一双观察敏锐的深棕色眼睛带着沉静的力度。她留着下巴长度的黑发，剪成经典波波头。她穿着考究的深藏青色羊毛大衣，颈间系着一条带有淡雅金色与米色花纹的丝巾。她站在一张巨大的古老木桌前，小心地翻动一本厚重皮面书脆弱泛黄的书页。她的神情全神贯注。她用清脆清晰、带着思索与分析口吻的标准美式口音说道：它一定就在这里”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#achieve-character-and-voice-consistency) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 无人机式升起展现辽阔风景
+
+图生视频：首帧图（向日葵田前的蓝色皮卡）已经定好主体和风格，提示词只写运镜。
+
+```text
+"A sweeping drone-like aerial view starting from ground level and rising to
+reveal the entire landscape in epic proportions"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一段扫掠式的无人机视角航拍，从地面高度起步，不断升起，以史诗般的尺度展现整片风景”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#direct-camera-movement) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+## 社区案例（14）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY.jpg" alt="土豆一路变成薯片的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334&amp;lang=zh">土豆一路变成薯片的广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 叙事短片与电影感
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Diesol/status/1980922041131028515"><img src="https://pbs.twimg.com/amplify_video_thumb/1980921278333685760/img/Tch2vadqzktnj-aG.jpg" alt="一张图长出的小机器人短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diesol-028515&amp;lang=zh">一张图长出的小机器人短片</a></b><br><sub>Veo 3.1 · @Diesol · 🔖 1k</sub><br>动画短片《Bloom》讲一个小机器人的经历，近两分钟，全部从一张主角图长出来：作者用 Veo 3.1 配合 Scenebuilder 和插入功能续拍场景、添加新镜头。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1uokcfm/perfect_code/"><img src="https://external-preview.redd.it/eXc3NGtsOWJwaWJoMfFqSFnfMsK0tUGBI7DPPDFVpl-_C9Bo0ZhVv_O1uLlA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cd1b7ada4f5b66df50dde08cc37b030fa51d895a" alt="照角色设定图拍的仿生人短剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=interestingheat866-1uokcfm&amp;lang=zh">照角色设定图拍的仿生人短剧</a></b><br><sub>Veo · u/Interesting-Heat-866 · ♥ 93</sub><br>三分多钟的仿生人科幻短片，角色和场景先在 ChatGPT 里画成设定图，再交给 Veo 生成。原帖记录了 Veo 在哪些地方不照设定图走。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/"><img src="https://external-preview.redd.it/MmJvaGJpb3U0cGNnMbJvGQqH7EEQrEhcGFEc9EhSBLlmHLF2ZJGxhJBnlIug.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6cd9908da74254bc0c80aa58a2c523afd9c9be05" alt="漫画风摇滚手在擂台上狂弹吉他" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=johnnysbacklinks-1q9w0vh&amp;lang=zh">漫画风摇滚手在擂台上狂弹吉他</a></b><br><sub>Veo 3 · u/johnnysbacklinks · ♥ 46</sub><br>扎头巾的摇滚手、坐满人的场馆、擂台上的吉他炫技，约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。</td>
+</tr>
+</table>
+
+### ⚡ 动作与特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1t3e88q/the_dinosaur_i_made_using_veo3/"><img src="https://external-preview.redd.it/cDJmYWlrcXZwM3pnMfPiAa4u8h7oRfAx81ifqdQ2WHXxaxxi5-IEYUNV3E3f.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9a9e1335d2fb7618b017911618e3f175d2b1abdc" alt="霸王龙撕扯雨林中的坠毁直升机" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gasdelicious5453-1t3e88q&amp;lang=zh">霸王龙撕扯雨林中的坠毁直升机</a></b><br><sub>Veo 3 · u/GasDelicious5453 · ♥ 42</sub><br>大雨中的丛林里，霸王龙踩踏撕咬一架起火坠毁的直升机，宽银幕画面，用 Veo 3 生成。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1997700238828568730"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1997700182079574016/pu/img/3WgOmHUz5ujEFJiF.jpg" alt="八个模型同拍流星雨大逃亡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-568730&amp;lang=zh">八个模型同拍流星雨大逃亡</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 322</sub><br>父女俩在郊区街道上狂奔，头顶流星划过。同一份分栏提示词分别跑 Veo 3.1、Sora 2 Pro、可灵 2.6、Ray3、Wan 2.5、Hailuo 2.3、LTX-2 Pro 和 Seedance Pro，各抽 4 次挑最好的，没声音的用 Mirelo 和 ElevenLabs 补音效。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎤 口播、UGC 与 Vlog
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1995206291120087487"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1995206269234274304/pu/img/xmokgYtF2Uylm73e.jpg" alt="霓虹房间里开播的游戏主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-087487&amp;lang=zh">霓虹房间里开播的游戏主播</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 314</sub><br>霓虹灯房间里，女主播握着手柄大笑、凑近镜头，旁边聊天框和在线人数一直在动。角色参考来自 Midjourney，经 Nano Banana Pro 出图，再用 Flow 里的 Veo 3.1 生成，提示词完整公开。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ✨ 动效设计与作品集
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg" alt="油画世界和街头采访样片集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394&amp;lang=zh">油画世界和街头采访样片集</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 📜 历史与纪录
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_.jpg" alt="古代旅人一路走到长安" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952&amp;lang=zh">古代旅人一路走到长安</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>带字幕的远行短片：从层层瀑布花园出发，经过印度，最后在星空下抵达长安。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 MV 与歌词动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/"><img src="https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=038357c54696dae44adf58cd3569c4fb7fc69a77" alt="逆光下的白衣啦啦队齐舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4jfgg&amp;lang=zh">逆光下的白衣啦啦队齐舞</a></b><br><sub>Veo 3 · u/Vegetable-Sky5543 · ♥ 51</sub><br>一群白衣舞者在雾气逆光里快速齐舞变队形，用来测试 Veo 3 在剧烈动作下能否保持人物一致。原帖给了一句话提示词，配乐来自 Suno。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/venturetwins/status/1992725268855968071"><img src="https://pbs.twimg.com/amplify_video_thumb/1992725046331371520/img/KBidKuGzUdxRcQFo.jpg" alt="首尾帧做出室内改造延时" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-968071&amp;lang=zh">首尾帧做出室内改造延时</a></b><br><sub>Veo 3.1 · @venturetwins · 🔖 1.8k</sub><br>快放画面里，工人一点点在空房间里搭起树屋阁楼等新布置。先用 Nano Banana Pro 在空房照片上画出成品，再把前后两张图交给 Veo 3.1 当首尾帧，补出施工过程。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎮 游戏与角色
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.reddit.com/r/VEO3/comments/1tvscbc/nano_banana_pro_veo_31_is_a_ridiculously_good/"><img src="https://external-preview.redd.it/bmFtem04MGUzMzVoMYJyBBLfqx7fn2RBn9AWUxJtR9-ZxTAYob00bKwZzx36.png?width=320&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=88b569aea81380c6beac4b24bd38d31816971883" alt="一张设定图生出的面甲战士" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wazirai-1tvscbc&amp;lang=zh">一张设定图生出的面甲战士</a></b><br><sub>Veo 3.1 · u/Wazir-AI · ♥ 45</sub><br>戴头盔、面甲像骷髅的战士立在寒雾中。视频把每一步摆在一起：三视图角色设定、首帧尾帧，最后是 Veo 3.1 的成片。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/GeminiApp/status/1978573611293446333"><img src="https://pbs.twimg.com/amplify_video_thumb/1978571541538656256/img/W22ESD8frQw9BAKY.jpg" alt="黑熊骑山地车穿越松林" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geminiapp-446333&amp;lang=zh">黑熊骑山地车穿越松林</a></b><br><sub>Veo 3.1 · @GeminiApp · 🔖 384</sub><br>黑熊骑着山地车沿金色松林小道冲下来，镜头追拍又切到近景。Gemini 官方在帖子串里拆解提示词，示范怎么在 Veo 3.1 提示词里补细节和运镜。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🔁 改编与视频编辑
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/songguoxiansen/status/1983460352248422535"><img src="https://pbs.twimg.com/amplify_video_thumb/1983460218739851264/img/HMwnJbji7ASiu5BO.jpg" alt="一张三联图拆成三个汽车镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=songguoxiansen-422535&amp;lang=zh">一张三联图拆成三个汽车镜头</a></b><br><sub>Veo 3.1 · @songguoxiansen · 🔖 48</sub><br>上中下三联图（后视镜里的脸、倚着黑色野马的男子、车尾）被 Veo 3.1 拆成几段两三秒的镜头，总长 8 秒。帖子附简短提示词，开头那帧拼图后期剪掉即可。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+<sub>最后更新于 2026-12-22。</sub>

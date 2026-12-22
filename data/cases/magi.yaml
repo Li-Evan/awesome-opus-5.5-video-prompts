@@ -1,0 +1,146 @@
+entries:
+- id: aehyok-209479
+  model: magi
+  version: '2'
+  category: story
+  mode: refs
+  access: partial
+  title: Blender greybox drives a period street scene
+  title_zh: Blender 白模预演变古装街戏
+  url: https://x.com/aehyok/status/2129053062648209479
+  author: aehyok
+  author_name: AI少年
+  platform: x
+  date: '2026-12-05'
+  description: A stacked comparison of a crude Blender blockout and the MAGI-2 and Seedance 2.5 shots made from it, showing a black-clad heroine in a night crowd. An agent broke the story into shots and built the greybox, then box colours were mapped to characters.
+  description_zh: 三联对比：上面是 MAGI-2、下面是 Seedance 2.5，中间是两者共用的 Blender 白模，画面是黑衣女主站在挂着灯笼的夜街人群里。作者让 Agent 先拆分镜、搭白模，再告诉模型每种颜色的方块代表谁。
+  craft: Lock camera, cuts and positions in a crude 3D blockout, then tell the model which box is which character and that the shapes are not body motion.
+  craft_zh: 先用粗糙白模锁定机位、切点和站位，再告诉模型每个方块是谁、方块不代表肢体动作。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - multishot
+  - reference
+  tools:
+  - blender
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129050986446733313/img/DcWLwRR_VoE_8Tx7.jpg
+    video: https://video.twimg.com/amplify_video/2129050986446733313/vid/avc1/320x540/ZhkB0R33-V5ACllo.mp4?tag=29
+    duration: 23
+    width: 1080
+    height: 1824
+    video_hd: https://video.twimg.com/amplify_video/2129050986446733313/vid/avc1/720x1216/XtXucpQ1wtA2fiWy.mp4?tag=29
+  metrics:
+    bookmarks: 516
+    likes: 403
+    views: 44501
+- id: lb1800-449329
+  model: magi
+  version: '2'
+  category: story
+  mode: text
+  access: none
+  title: A polite Grim Reaper saves everyone on his list
+  title_zh: 绅士死神一路救下名单上的人
+  url: https://x.com/lb1800/status/2128097926417449329
+  author: lb1800
+  author_name: 吾日三省
+  platform: x
+  date: '2026-12-02'
+  description: A one-minute cartoon in which a deadpan, bespectacled reaper in a bowler hat turns up to collect the people on the day's list and keeps rescuing them instead. MAGI-2 generated both picture and sound effects.
+  description_zh: 一分钟的卡通短片：戴礼帽和眼镜、面无表情的绅士死神按当天名单去收人，结果一路把人全救了。画面和音效都由 MAGI-2 生成。
+  craft: A deadpan character whose job keeps going backwards makes an easy structure for a one-minute comedy.
+  craft_zh: 让一个面无表情的角色把本职工作越干越反，是一分钟喜剧很好用的结构。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128097758192320512/img/uhDMR1XzpnBOZqrj.jpg
+    video: https://video.twimg.com/amplify_video/2128097758192320512/vid/avc1/480x270/DJcgRONegWs2WaGi.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2128097758192320512/vid/avc1/1280x720/v6iAnRoN7uI63Cmb.mp4?tag=29
+  metrics:
+    bookmarks: 93
+    likes: 179
+    views: 34839
+- id: geekcatx-538886
+  model: magi
+  version: '2'
+  category: remix
+  mode: video
+  access: none
+  title: White stand-in performance becomes a photoreal young woman
+  title_zh: 白模表演视频换成真人女生
+  url: https://x.com/GeekCatX/status/2126273955061538886
+  author: GeekCatX
+  author_name: 知识猫
+  platform: x
+  date: '2026-11-27'
+  description: Three panels show a white mannequin-like performer on green screen, then Seedance 2.5 and MAGI-2 turning that performance into a woman in pink. Gestures and expressions carry over, and the creator rates MAGI-2's face consistency a bit higher.
+  description_zh: 三栏对比：绿幕前的白模做表情和手势，旁边是 Seedance 2.5 和 MAGI-2 把同一段表演换成粉衣女生的结果。动作表情都跟得上，作者认为 MAGI-2 的脸部一致性稍好。
+  craft: Record a plain white stand-in doing the performance, then restyle it so timing and gestures carry to the new character.
+  craft_zh: 先做一段白模替身的表演，再换成目标角色，节奏和手势都能原样带过去。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126273811813457920/img/Jv-pIg3upIn-FtKp.jpg
+    video: https://video.twimg.com/amplify_video/2126273811813457920/vid/avc1/480x270/zPDyeK4dW4qbNbxZ.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126273811813457920/vid/avc1/1280x720/yCRRFVPd8hD9_aXP.mp4?tag=29
+  metrics:
+    bookmarks: 201
+    likes: 171
+    views: 40935
+- id: fengdu2077-271793
+  model: magi
+  version: '2'
+  category: action
+  mode: refs
+  access: partial
+  title: Spear fighter hunts a giant mechanical dragon
+  title_zh: 长枪女战士猎杀机械巨龙
+  url: https://x.com/fengdu2077/status/2128364409093271793
+  author: fengdu2077
+  author_name: 风渡fengdu
+  platform: x
+  date: '2026-12-03'
+  description: A ponytailed woman with a spiral spear scales red cliffs and strikes a huge robot dragon. An agent made four 2K reference cards with Nano Banana 2, then batch-called MAGI-2 with about a cut per second and whip pans to build the 30-second piece.
+  description_zh: 扎高马尾、持螺旋长枪的女战士攀上红色岩壁，直刺巨大的机械龙。Agent 先用 Nano Banana 2 出了人物、长枪、巨龙、浅溪四张 2K 设定图，再批量调用 MAGI-2，一秒一切加甩镜，拼出 30 秒成片。
+  craft: Make separate reference cards for hero, weapon, monster and location, and feed all four into every clip.
+  craft_zh: 人物、武器、怪物、场景各出一张设定图，每段生成都带上这四张。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128362838624280576/img/yCvgEgDmJqkqDsbj.jpg
+    video: https://video.twimg.com/amplify_video/2128362838624280576/vid/avc1/480x270/xtsdnElxgUgn-ezD.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2128362838624280576/vid/avc1/1280x720/tm98aICjAI73kLiV.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 48
+    views: 7329

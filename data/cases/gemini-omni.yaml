@@ -1,0 +1,317 @@
+entries:
+- id: enepty-286905
+  model: gemini-omni
+  version: ''
+  category: explainer
+  mode: text
+  access: post
+  title: Paper-cutout time-lapse of a nasi goreng stall
+  title_zh: 剪纸风延时：炒饭摊从开火到爆满
+  url: https://x.com/enepty/status/2079459279552286905
+  author: enepty
+  author_name: enepty
+  platform: x
+  date: '2026-07-21'
+  description: On aged parchment with map lines, a sticker-style cook makes nasi goreng, a stall pops up and crowds follow dotted routes until the tables fill. The creator generated it in Gemini and shared the text prompt.
+  description_zh: 泛黄的地图纸上，贴纸风厨师炒起印尼炒饭，小摊搭好，人群顺着虚线路线涌来，很快坐满了。作者用 Gemini 生成，并公开了文字提示词。
+  craft: Asking for cutout figures with no detailed hands sidesteps the artifacts that often break AI cooking shots.
+  craft_zh: 要求只用剪纸小人、不画手部细节，避开了 AI 做饭镜头最容易穿帮的地方。
+  styles:
+  - illustration
+  techniques:
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2079459251907678208/img/IQVbiHOIrtLsSXwC.jpg
+    video: https://video.twimg.com/amplify_video/2079459251907678208/vid/avc1/480x270/VVJSL3vZwAGaGtxb.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2079459251907678208/vid/avc1/1280x720/nYvsgglsGA7vy8t4.mp4?tag=29
+  metrics:
+    bookmarks: 824
+    likes: 539
+    views: 46718
+- id: kodama_aiojisan-689338
+  model: gemini-omni
+  version: '1.2'
+  category: worlds
+  mode: video
+  access: none
+  title: Blender Render Becomes a Dusk Tokyo Flight
+  title_zh: Blender 画面变黄昏东京航拍
+  url: https://x.com/kodama_aiojisan/status/2124344622327689338
+  author: kodama_aiojisan
+  author_name: こだま | AI 使いたがりおじさん
+  platform: x
+  date: '2026-11-22'
+  description: A flight past lit towers toward Tokyo Tower at dusk, drawn first in Blender on Colab and then regenerated with Gemini Omni 1.2 Flash, all from inside Antigravity. An on-screen credit points to Japan's PLATEAU city model.
+  description_zh: 黄昏时分掠过亮灯高楼、飞向东京塔的航拍：先在 Colab 上用 Blender 渲染，再交给 Gemini Omni 1.2 Flash 生成，全程在 Antigravity 里完成。画面标注了日本 PLATEAU 城市模型。
+  craft: Render real city geometry in Blender first, then let a video model give it a photographed look.
+  craft_zh: 先用真实城市模型在 Blender 里渲出画面，再让视频模型把它变得像实拍。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124331335510810624/img/Bd-g0bS7cvDJ3yiC.jpg
+    video: https://video.twimg.com/amplify_video/2124331335510810624/vid/avc1/480x270/bAAyCDS8qPoWIH_Y.mp4?tag=29
+    duration: 27
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2124331335510810624/vid/avc1/1280x720/ORM54coZkIKPaz5r.mp4?tag=29
+  metrics:
+    bookmarks: 2295
+    likes: 1973
+    views: 192677
+- id: leaf_sanren-730359
+  model: gemini-omni
+  version: ''
+  category: worlds
+  mode: video
+  access: post
+  title: Hong Kong FPV Flights From Two Agents
+  title_zh: 维港穿越机航拍的两版对比
+  url: https://x.com/leaf_sanren/status/2126944249136730359
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-11-29'
+  description: 'Two night flights over Victoria Harbour share map data and a Colab GPU: Antigravity, able to watch a reference clip in motion, plans a low skim and steep climb, while Claude Code, working from still frames, stays flat. Gemini Omni makes the Blender previs photoreal, and camera settings and prompt are posted.'
+  description_zh: 两条维港夜景航拍用同一套地图数据和 Colab 显卡：能看参考视频动态的 Antigravity 让镜头贴水疾飞再猛然拉升，只能抽帧看图的 Claude Code 版则又平又慢。Blender 预演再由 Gemini Omni 转成实拍质感，帖子给出相机参数和提示词。
+  craft: Have the agent study a reference flight second by second and copy its lens, roll and path into the previs.
+  craft_zh: 让智能体逐秒研究参考航拍，把焦段、滚转和路线搬进预演里。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126733066127499264/img/LyjNITzjS6Fc_fnj.jpg
+    video: https://video.twimg.com/amplify_video/2126733066127499264/vid/avc1/320x360/Y0IXo4-tDiTNSYYP.mp4?tag=29
+    duration: 18
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2126733066127499264/vid/avc1/720x810/yOxAs5I3v4M1j32G.mp4?tag=29
+  metrics:
+    bookmarks: 1443
+    likes: 1133
+    views: 101471
+- id: tao100086-787945
+  model: gemini-omni
+  version: '1.2'
+  category: showreel
+  mode: image
+  access: none
+  title: Noodles Take Shape as You Scroll
+  title_zh: 滚动网页看臊子面一步步做好
+  url: https://x.com/Tao100086/status/2130630939667787945
+  author: Tao100086
+  author_name: Tao Wang
+  platform: x
+  date: '2026-12-09'
+  description: Dough whips into wide noodles and a bowl of Shanxi oil-splashed noodles comes together as the page scrolls, reworking a viral croissant site. Six same-angle Nano Banana 3 stills become five Gemini Omni 1.2 Flash morphs, replayed frame by frame on a canvas.
+  description_zh: 页面往下滚，面团甩成宽面，最后变成一碗山西油泼臊子面，思路借自一个走红的可颂网站。先让 Nano Banana 3 在同一机位画好 6 张图，Gemini Omni 1.2 Flash 接出 5 段变形视频，再拆帧绑到画布上随滚轮播放。
+  craft: Keep the camera fixed across keyframes, chain first-last-frame morphs, then tie the frames to scroll position.
+  craft_zh: 关键帧保持同一机位，首尾帧接力生成变形，再把画面帧绑到滚动位置上。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - nano-banana
+  - ffmpeg
+  - canvas
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy.jpg
+    video: https://video.twimg.com/amplify_video/2130629589085130752/vid/avc1/506x270/-wa39y64Xbsenzxs.mp4?tag=29
+    duration: 19
+    width: 2940
+    height: 1564
+    video_hd: https://video.twimg.com/amplify_video/2130629589085130752/vid/avc1/1352x720/7brCGuBxsNX4iXe0.mp4?tag=29
+  metrics:
+    bookmarks: 702
+    likes: 639
+    views: 40511
+- id: flowbygoogle-262812
+  model: gemini-omni
+  version: ''
+  category: action
+  mode: video
+  access: partial
+  title: Green-Screen Stunt Reskinned With New Character
+  title_zh: 绿幕动作戏换成新角色场景
+  url: https://x.com/FlowbyGoogle/status/2085812758726262812
+  author: FlowbyGoogle
+  author_name: Google Flow
+  platform: x
+  date: '2026-08-07'
+  description: 'A two-step action recipe from the Flow team: generate the stunt as a green-screen performance, then have Gemini Omni hold its motion and camera while swapping in a new character and hallway. An opening line for the edit prompt is given.'
+  description_zh: Google Flow 官方给的两步做法：先把动作戏当绿幕表演生成出来，再让 Gemini Omni 沿用动作和运镜，换上新角色和走廊场景。帖子里给了改片提示词的开头。
+  craft: Generate a grounded green-screen stunt first, then treat it as a strict motion reference for the restyle.
+  craft_zh: 先做一段动作扎实的绿幕镜头，再把它当作严格的动作参考去换角色和场景。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - flow
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085812238871605248/img/nCj0eSyVF1LxUWV4.jpg
+    video: https://video.twimg.com/amplify_video/2085812238871605248/vid/avc1/304x270/-l__rxf266Ww7su-.mp4?tag=29
+    duration: 6
+    width: 1216
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2085812238871605248/vid/avc1/810x720/Ci762P1c4BPoTNtS.mp4?tag=29
+  metrics:
+    bookmarks: 331
+    likes: 463
+    views: 23811
+- id: krevixai-410525
+  model: gemini-omni
+  version: ''
+  category: launch
+  mode: image
+  access: post
+  title: Auto Shop Promo From Brakes to Showroom
+  title_zh: 汽修店宣传短片：从刹车到展台
+  url: https://x.com/KrevixAi/status/2101930638022410525
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-09-21'
+  description: Gloved hands fit a brake disc and tend a white car's front before a red coupe appears on a studio turntable, a reel template for garages. A storyboard goes into Gemini Omni with the prompt shared in the thread.
+  description_zh: 戴手套的手装刹车盘、打理白车车头，最后红色轿跑在展台上亮相，是给汽修店用的短视频模板。做法是把分镜图传进 Gemini Omni，再配上帖子串里的提示词。
+  craft: Upload a drawn storyboard so the model follows a shot-by-shot plan for the service promo.
+  craft_zh: 先把分镜图传上去，让模型按镜头顺序拍服务宣传片。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2101930263722795009/img/2uKVaBLcYKHITR-W.jpg
+    video: https://video.twimg.com/amplify_video/2101930263722795009/vid/avc1/480x270/Z2pMdoLPC7QrmdWZ.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2101930263722795009/vid/avc1/1280x720/Z2eHIWyxQcWw01wp.mp4?tag=29
+  metrics:
+    bookmarks: 265
+    likes: 232
+    views: 13215
+- id: gorden_sun-991028
+  model: gemini-omni
+  version: '1.2'
+  category: story
+  mode: text
+  access: none
+  title: Anime Woman at Home as Snow Falls
+  title_zh: 下雪天的动画女子居家日常
+  url: https://x.com/Gorden_Sun/status/2118541880136991028
+  author: Gorden_Sun
+  author_name: Gorden Sun
+  platform: x
+  date: '2026-11-06'
+  description: Soft anime shots follow a woman at a snowy window, then her bare feet on a wooden floor, made with Gemini Omni 1.2. The creator rates it near 90% of Seedance 2.0, much faster and cheaper but strictly moderated.
+  description_zh: 柔和的动画镜头：下雪天女子站在窗边，又光脚踩上木地板。作者用 Gemini Omni 1.2 制作，认为有 Seedance 2.0 的九成水平，快很多也便宜很多，但审核很严。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118541472677150720/img/1FX7OzZ3ZzaaAHqZ.jpg
+    video: https://video.twimg.com/amplify_video/2118541472677150720/vid/avc1/480x270/0eNSbfkANmHWTz-s.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2118541472677150720/vid/avc1/1280x720/aBlS2SBLfWMsZDsf.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 175
+    views: 35169
+- id: krevixai-938835
+  model: gemini-omni
+  version: ''
+  category: remix
+  mode: image
+  access: post
+  title: Origami Folds Turn Concrete Shell Into Home
+  title_zh: 折纸展开，毛坯房变成客厅
+  url: https://x.com/KrevixAi/status/2094338682324938835
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-08-31'
+  description: A gloved hand sets off paper-like folds that turn a bare concrete room into a lit, furnished living room. Before and after photos go into Gemini Omni, with the prompt given in the thread.
+  description_zh: 戴手套的手一拉，墙面像折纸一样层层展开，水泥毛坯房变成亮着灯带的客厅。把改造前后两张照片传进 Gemini Omni，提示词在帖子串里。
+  craft: Supply before and after photos and describe the change as paper folding for a satisfying reveal.
+  craft_zh: 给出改造前后两张照片，把变化写成折纸展开，揭晓过程很解压。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094338550841958400/img/MW0YK48BnI2b8SHX.jpg
+    video: https://video.twimg.com/amplify_video/2094338550841958400/vid/avc1/480x270/aTPb6nvYB-JThpFn.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2094338550841958400/vid/avc1/1280x720/pLBbEmhjOlChtt5o.mp4?tag=29
+  metrics:
+    bookmarks: 187
+    likes: 137
+    views: 8562
+- id: krevixai-640919
+  model: gemini-omni
+  version: ''
+  category: launch
+  mode: image
+  access: post
+  title: Black-Gloved Hands Assemble a Coffee Midair
+  title_zh: 黑手套凌空调出一杯咖啡
+  url: https://x.com/KrevixAi/status/2098754296900640919
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-09-12'
+  description: Against pure black, gloved hands work a coffee splash, milk and a billow of foam into a cup, pitched as a cafe website clip. A storyboard goes into Gemini Omni with the prompt in the thread.
+  description_zh: 纯黑背景里，戴黑手套的双手把飞溅的咖啡、牛奶和一团奶泡收进杯中，适合放在咖啡店官网。做法是把分镜图传进 Gemini Omni，提示词在帖子串里。
+  craft: Float the ingredients against pure black and let hands assemble them for a clean product reveal.
+  craft_zh: 让食材在纯黑底上悬空，再用双手组合起来，产品展示干净利落。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2098754162821357576/img/qg_X2pd83Gs_SmAv.jpg
+    video: https://video.twimg.com/amplify_video/2098754162821357576/vid/avc1/480x270/NXPhJhVXX4ppFNcS.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2098754162821357576/vid/avc1/1280x720/NtKAejhGQGmS8CaX.mp4?tag=29
+  metrics:
+    bookmarks: 135
+    likes: 105
+    views: 5954

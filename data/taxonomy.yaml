@@ -1,0 +1,168 @@
+# The facets every case is classified by. build.py validates entries against this file.
+# `words` feed the bilingual search: typing any of them finds entries tagged with the key.
+
+categories:   # what the video is for; each has its own page under prompts/
+  - slug: launch
+    emoji: 🚀
+    title: Product Launches and Ads
+    title_zh: 产品发布与广告
+    description: Launch films, app and SaaS promos, brand spots and commercials.
+    description_zh: 发布短片、App 与 SaaS 推广、品牌片和广告。
+    words: [ad, ads, commercial, launch, product, brand, promo, 广告, 发布, 产品, 品牌, 宣传片, 带货]
+  - slug: story
+    emoji: 🎬
+    title: Stories and Short Films
+    title_zh: 叙事短片与电影感
+    description: Narrative shorts, cinematic scenes, trailers, hand-drawn and stop-motion storytelling.
+    description_zh: 叙事短片、电影感场景、预告片，以及手绘和定格动画故事。
+    words: [story, film, movie, cinematic, trailer, short, narrative, 短片, 电影, 故事, 剧情, 预告片]
+  - slug: action
+    emoji: ⚡
+    title: Action and VFX
+    title_zh: 动作与特效
+    description: Fights, chases, explosions, transformations, visual effects and high-energy shots.
+    description_zh: 打斗、追逐、爆炸、变身和高能特效镜头。
+    words: [action, fight, vfx, chase, explosion, battle, 动作, 打斗, 特效, 爆炸, 追逐, 战斗]
+  - slug: ugc
+    emoji: 🎤
+    title: Talking, UGC and Vlogs
+    title_zh: 口播、UGC 与 Vlog
+    description: People talking to camera, UGC-style ads, interviews, street vox pops and vlogs.
+    description_zh: 对着镜头说话、UGC 风格广告、采访、街访和 Vlog。
+    words: [ugc, vlog, talking, avatar, interview, selfie, podcast, 口播, 带货, 采访, 街访, 数字人, 自拍]
+  - slug: showreel
+    emoji: ✨
+    title: Motion Design and Showreels
+    title_zh: 动效设计与作品集
+    description: Motion graphics, UI animation, kinetic type, title sequences and designer showreels.
+    description_zh: 动态图形、界面动效、动态文字、片头和设计师作品集。
+    words: [motion, showreel, kinetic, typography, ui, title, 动效, 动态图形, 字体, 片头, 作品集]
+  - slug: explainer
+    emoji: 🧠
+    title: Explainers and Education
+    title_zh: 科普与讲解
+    description: Science, math, tech and how-it-works videos, often with narration or diagrams.
+    description_zh: 科学、数学、技术和原理讲解，常带旁白和图示。
+    words: [explainer, education, science, math, lesson, tutorial, infographic, 科普, 讲解, 教学, 数学, 图解]
+  - slug: history
+    emoji: 📜
+    title: History and Documentary
+    title_zh: 历史与纪录
+    description: Timelines, civilizations, period scenes, nature and documentary style.
+    description_zh: 时间线、文明、历史场景、自然和纪录片风格。
+    words: [history, documentary, timeline, war, nature, ancient, 历史, 纪录片, 时间线, 古代, 自然]
+  - slug: music
+    emoji: 🎵
+    title: Music Videos and Lyrics
+    title_zh: MV 与歌词动画
+    description: Music videos, lyric videos, dance and beat-synced pieces.
+    description_zh: MV、歌词视频、舞蹈和卡点作品。
+    words: [music, mv, lyric, song, dance, beat, concert, 音乐, 歌曲, 舞蹈, 卡点, 演唱会]
+  - slug: worlds
+    emoji: 🌍
+    title: Worlds, 3D and Scenery
+    title_zh: 世界观、3D 与风景
+    description: Flythroughs, 3D scenes, simulations, landscapes, architecture and dreamlike places.
+    description_zh: 穿越飞行、3D 场景、模拟、风景、建筑和梦境空间。
+    words: [world, landscape, 3d, flythrough, architecture, city, travel, shader, 风景, 城市, 建筑, 穿越, 旅行]
+  - slug: game
+    emoji: 🎮
+    title: Games and Characters
+    title_zh: 游戏与角色
+    description: Game footage and trailers, pixel art, creature and character animation.
+    description_zh: 游戏画面与预告、像素风、生物与角色动画。
+    words: [game, gameplay, character, creature, pixel, rpg, 游戏, 角色, 像素, 怪物]
+  - slug: social
+    emoji: 😂
+    title: Viral, Comedy and Effects
+    title_zh: 爆款、搞笑与创意特效
+    description: Meme formats, funny skits, animals, ASMR and effects made to be shared.
+    description_zh: 梗视频、搞笑短剧、萌宠、ASMR 和适合传播的创意特效。
+    words: [meme, funny, viral, comedy, animal, pet, cat, asmr, satisfying, 梗, 搞笑, 萌宠, 猫, 解压, 爆款]
+  - slug: remix
+    emoji: 🔁
+    title: Editing and Transformation
+    title_zh: 改编与视频编辑
+    description: Restyling, editing or extending existing footage, images or screenshots into something new.
+    description_zh: 把现成的视频、图片或截图改风格、重剪、续写成新作品。
+    words: [remix, edit, restyle, transform, extend, v2v, 改编, 编辑, 风格迁移, 续写, 重绘]
+  - slug: self
+    emoji: 🪞
+    title: AI on Itself
+    title_zh: 让 AI 讲自己
+    description: Videos in which a model portrays itself, its training or its inner life.
+    description_zh: 让模型讲自己、讲训练经历和内心世界的视频。
+    words: [self, claude, consciousness, identity, 自己, 自我, 意识]
+
+styles:
+  photoreal: {en: Photoreal cinema, zh: 写实电影感, words: [photorealistic, realistic, cinematic, film look, 写实, 真实感, 电影感]}
+  documentary: {en: Documentary, zh: 纪实, words: [documentary, handheld, found footage, 纪实, 手持]}
+  anime: {en: Anime, zh: 二次元动画, words: [anime, manga, cel, ghibli, 动漫, 二次元, 日漫]}
+  cg3d: {en: 3D animation, zh: 3D 动画, words: [3d, pixar, cg, render, blender, 3D, 三维]}
+  illustration: {en: Illustration, zh: 插画手绘, words: [hand-drawn, illustration, watercolor, ink, sketch, line art, 手绘, 插画, 水彩, 水墨, 线稿]}
+  stopmotion: {en: Stop-motion and clay, zh: 定格与黏土, words: [claymation, stop motion, felt, miniature, 黏土, 定格, 毛毡, 微缩]}
+  pixel: {en: Pixel art, zh: 像素风, words: [pixel, 8-bit, 16-bit, 像素]}
+  motion: {en: Flat motion, zh: 扁平动效, words: [flat, vector, motion graphics, ui, 扁平, 矢量]}
+  retro: {en: Retro film, zh: 复古胶片, words: [vintage, retro, vhs, 16mm, 复古, 胶片]}
+  surreal: {en: Surreal, zh: 超现实, words: [surreal, dream, psychedelic, 超现实, 梦幻]}
+  cyber: {en: Sci-fi and cyberpunk, zh: 科幻赛博, words: [sci-fi, cyberpunk, futuristic, neon, 科幻, 赛博, 未来, 霓虹]}
+  fantasy: {en: Fantasy and period, zh: 奇幻古风, words: [fantasy, medieval, wuxia, xianxia, 奇幻, 古风, 武侠, 仙侠]}
+
+techniques:   # how the shot or prompt is built
+  multishot: {en: Multi-shot, zh: 多镜头分镜, words: [multi-shot, shot list, storyboard, cuts, 分镜, 多镜头]}
+  onetake: {en: One take, zh: 一镜到底, words: [one take, single shot, continuous, 一镜到底, 长镜头]}
+  timeline: {en: Timeline prompting, zh: 时间轴写法, words: [timeline, timestamps, seconds, 时间轴, 按秒]}
+  structured: {en: Structured or JSON, zh: 结构化或 JSON, words: [json, structured, xml, yaml, 结构化]}
+  camera: {en: Camera moves, zh: 运镜, words: [camera, dolly, orbit, crane, zoom, tracking, fpv, 运镜, 推拉, 环绕, 跟拍, 航拍]}
+  slowmo: {en: Slow motion and macro, zh: 慢动作与微距, words: [slow motion, macro, timelapse, 慢动作, 微距, 延时]}
+  dialogue: {en: Dialogue and lip sync, zh: 对白与口型, words: [dialogue, lip sync, voice, speech, 对白, 台词, 口型, 配音]}
+  soundtrack: {en: Sound design, zh: 声音设计, words: [sound, sfx, music, audio, beat, 音效, 配乐, 声音]}
+  reference: {en: References and consistency, zh: 参考图与角色一致, words: [reference, character consistency, image to video, i2v, 参考图, 一致性, 图生视频]}
+  keyframes: {en: First and last frame, zh: 首尾帧, words: [first frame, last frame, keyframe, 首帧, 尾帧, 首尾帧]}
+  transition: {en: Morphs and transitions, zh: 变形与转场, words: [morph, transition, match cut, 转场, 变形]}
+  loop: {en: Seamless loop, zh: 无缝循环, words: [loop, seamless, 循环]}
+  vertical: {en: Vertical 9:16, zh: 竖屏, words: [vertical, 9:16, tiktok, reels, shorts, 竖屏, 抖音]}
+  compare: {en: "Same prompt, many models", zh: 同题多模型对比, words: [side by side, comparison, versus, same prompt, 对比, 同题, 横评]}
+
+modes:   # what you feed the model
+  text: {en: Text only, zh: 纯文字}
+  image: {en: Image to video, zh: 图生视频}
+  refs: {en: Multiple references, zh: 多参考素材}
+  video: {en: Video editing, zh: 视频输入与编辑}
+  code: {en: Code render, zh: 代码渲染}
+
+access:   # can you copy the prompt?
+  full: {en: Full prompt here, zh: 本库可直接复制}
+  post: {en: Prompt in the post, zh: 原帖里有提示词}
+  partial: {en: Partly shared, zh: 只公开了一部分}
+  none: {en: Not shared, zh: 未公开提示词}
+
+# Search treats the words in one row as the same thing, in either language.
+synonyms:
+  - [推镜头, 推近, push-in, "push in", "dolly in", zoom-in]
+  - [拉镜头, 拉远, pull-back, "pull back", "pull out", "dolly out", zoom-out]
+  - [环绕, orbit, "360", 环拍]
+  - [航拍, 无人机, drone, aerial, fpv]
+  - [慢动作, 升格, slow-motion, "slow motion", slow-mo, slowmo]
+  - [一镜到底, 长镜头, one-take, onetake, "one take", "long take", "single shot"]
+  - [手持, handheld, shaky]
+  - [特写, close-up, closeup, macro]
+  - [变焦, 希区柯克, "dolly zoom", vertigo]
+  - [对白, 台词, 说话, dialogue, lip-sync, lipsync]
+  - [配乐, 音乐, music, soundtrack, bgm, score]
+  - [音效, sfx, "sound effect", foley]
+  - [转场, transition, morph]
+  - [循环, loop, looping, seamless]
+  - [竖屏, vertical, "9:16", portrait]
+  - [写实, 真实, photoreal, realistic, photorealistic]
+  - [动漫, 二次元, anime, manga]
+  - [赛博朋克, cyberpunk, neon, 霓虹]
+  - [水墨, "ink wash", 国风]
+  - [黏土, clay, claymation]
+  - [定格, "stop motion", stop-motion]
+  - [像素, pixel, 8-bit, voxel]
+  - [科普, 讲解, explainer, tutorial]
+  - [广告, 宣传片, 带货, ad, commercial, promo]
+  - [发布会, 发布片, launch]
+  - [萌宠, 猫, cat, pet, animal, 动物]
+  - [时间线, timeline, history, 历史]

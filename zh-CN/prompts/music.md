@@ -1,16 +1,47 @@
 # 🎵 MV 与歌词动画
 
-[← 返回列表](../../README.zh-CN.md) · [English](../../prompts/music.md) · **简体中文**
+[← 返回首页](../../README.zh-CN.md) · [English](../../prompts/music.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=music&lang=zh)
 
-MV、歌词视频和跟着音乐律动的作品，很多连配乐都是生成的。 共 18 条，按收藏数排序。
+MV、歌词视频、舞蹈和卡点作品。 共 29 个，按收藏数排序。
+
+跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
+
+## 视频生成模型做的
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2053053922332262547"><img src="https://pbs.twimg.com/amplify_video_thumb/2053052209110097922/img/hMyus08_fWHyO-g0.jpg" alt="彩色标注分镜驱动的边唱边跳表演" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-262547&amp;lang=zh">彩色标注分镜驱动的边唱边跳表演</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 2.1k</sub><br>绿发表演者在追光下边唱边跳，15 秒画面由 GPT Image 2 分镜板驱动、Seedance 2.0 生成。作者尝试用国际音标和面部动作编码来描述表演，两段提示词都在回复里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/wtry1102/status/2070046624374788277"><img src="https://pbs.twimg.com/amplify_video_thumb/2070043983066365952/img/fgSTg9Hoy-VGMXEF.jpg" alt="Blender 假人预演变成社团室吉他手" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wtry1102-788277&amp;lang=zh">Blender 假人预演变成社团室吉他手</a></b><br><sub>Seedance 2.0 · @wtry1102 · 🔖 1.2k</sub><br>上半部分是 Blender 里抱吉他的假人预演，下半部分是 Seedance 2.0 照着它的构图和运镜生成的社团室少女。作者第一次用 Blender，靠 MCP 跟 Claude 边聊边做，约一小时就搭好了。</td><td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx.jpg" alt="红衣女歌手在暖光舞台献唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247&amp;lang=zh">红衣女歌手在暖光舞台献唱</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv.jpg" alt="按分轨演奏的多机位乐队 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261&amp;lang=zh">按分轨演奏的多机位乐队 MV</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2076186225921175727"><img src="https://pbs.twimg.com/amplify_video_thumb/2076185339052310528/img/OPKcIP1lR0suX2MR.jpg" alt="分镜板指挥的绸带现代舞" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-175727&amp;lang=zh">分镜板指挥的绸带现代舞</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 508</sub><br>舞者在泼着橙色的暗色舞台上甩动长绸。角色用 Midjourney v8.2 预览版设计，分镜板由 GPT Image 2 绘制，Seedance 2.0 生成视频，风格参考和提示词都已公开。</td><td width="33%" valign="top"><a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" alt="白衣歌手在日落海滩边走边唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miilesus-996543&amp;lang=zh">白衣歌手在日落海滩边走边唱</a></b><br><sub>Kling 4.5 · @miilesus · 🔖 293</sub><br>MV 从暖光里唱歌的女子特写，切到她身穿飘逸白裙走在海边、远处浪里摆着一架钢琴。图来自 Midjourney V9，提示词由 GPT Astra 写，再用可灵 4.5 Preview 生成对口型的视频。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F.jpg" alt="原始人恐龙演唱会：七个模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179&amp;lang=zh">原始人恐龙演唱会：七个模型对比</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135173872207204415"><img src="https://pbs.twimg.com/amplify_video_thumb/2135169858384113664/img/VbDA8BRqYIleFANW.jpg" alt="越播放越消失的“再生”少女 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-204415&amp;lang=zh">越播放越消失的“再生”少女 MV</a></b><br><sub>Seedance 2.6 · @studio_yebisu · 🔖 168</sub><br>1 分 49 秒的动画 MV：主角是化身“再生”的少女，随着播放一点点消失。Claude Code 接到完全放手的指令，经 Nereo 调用 Seedance 2.6 Flash 和 OmniHuman 2.0，配上约 350 张 GPT Image 插画和 Suno 歌曲，最后用自写程序画出全部 6576 帧。</td><td width="33%" valign="top"><a href="https://x.com/alisaqqt/status/2020139210670567505"><img src="https://pbs.twimg.com/amplify_video_thumb/2020136023179857920/img/6vgosG-hedOUy8w_.jpg" alt="小镇一大家子随拉丁乐起舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alisaqqt-567505&amp;lang=zh">小镇一大家子随拉丁乐起舞</a></b><br><sub>Seedance 2.0 · @alisaqqt · 🔖 120</sub><br>3D 动画风的小镇上，一大家子在彩旗下拥抱、跳舞。作者经 Atlas Cloud 用同一条拉丁音乐提示词跑了 Seedance 2.0、Veo 3.1、Vidu Q3 和 LTX2，认为只有 Seedance 踩上了节拍。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/nyxowithai/status/2134256693890486661"><img src="https://pbs.twimg.com/amplify_video_thumb/2134256587975909376/img/35SuRsdwxWv_Z9PC.jpg" alt="走秀途中外套秒换白色长裙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nyxowithai-486661&amp;lang=zh">走秀途中外套秒换白色长裙</a></b><br><sub>Seedance 2.6 · @nyxowithai · 🔖 26</sub><br>一名女子穿过舞台烟雾走来，两名伴舞顺势扯下她身上的藏青色军装风外套，露出白色挂脖长裙，身后大屏同步放出她的特写。整条 15 秒视频由 Seedance 2.6 生成，作者贴出了完整提示词。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/"><img src="https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=038357c54696dae44adf58cd3569c4fb7fc69a77" alt="逆光下的白衣啦啦队齐舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4jfgg&amp;lang=zh">逆光下的白衣啦啦队齐舞</a></b><br><sub>Veo 3 · u/Vegetable-Sky5543 · ♥ 51</sub><br>一群白衣舞者在雾气逆光里快速齐舞变队形，用来测试 Veo 3 在剧烈动作下能否保持人物一致。原帖给了一句话提示词，配乐来自 Suno。</td><td width="33%"></td>
+</tr>
+</table>
+
+## 代码成片
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1kVCyzWEAd/"><img src="https://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg@640w.webp" alt="同一提示词，两大模型比拼歌词动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1kvcyzwead&amp;lang=zh">同一提示词，两大模型比拼歌词动画</a></b><br><sub>Claude Opus 5.5 · @永夜温柔-音符直播 · 🔖 31.4k</sub><br>上下分屏对比：两个模型拿到一样的指令，Claude Opus 5.5 在上、GPT-6.3 Astra 在下，各自为《勾指起誓》做一版宣纸水墨风歌词动画。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## 代码成片（含完整提示词）
 
 ### Claude Pop 新版 MV
 
 <a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="https://pbs.twimg.com/amplify_video_thumb/2102799458031534086/img/GBhRZ7O3fCXn59dk.jpg" alt="Claude Pop 新版 MV" width="480"></a>
 
-[@donaldjewkes](https://x.com/donaldjewkes) · 2026-09-23 · 🔖 8.9k · ▶ 2.8M · `多工具流程` · Seedance · ElevenLabs
+[@donaldjewkes](https://x.com/donaldjewkes) · 2026-09-23 · **Claude Opus 5.5** · 🔖 12.1k · ▶ 4.1M · `多工具流程` · Seedance · ElevenLabs
 
 《Claude Pop》2.5 分钟新 MV：Seedance 打底，ElevenLabs 做音效，JS 画歌词动画。
+
+> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥、会访问网址。
 
 ```text
 I've included an MP4 file and an original link to a video that is called "Claude Pop." It's a pop song that is about increasing rate of progress and the experience of the singularity approaching.
@@ -132,9 +163,7 @@ https://x.com/other__reality/status/2102514581684052169?s=20
 
 ### 90 年代 demoscene
 
-<a href="https://x.com/gandamu_ml/status/2102919394775220530"><img src="https://pbs.twimg.com/amplify_video_thumb/2102918851176595456/img/rVQ6EwIvD6iMHgOA.jpg" alt="90 年代 demoscene" width="480"></a>
-
-[@gandamu_ml](https://x.com/gandamu_ml) · 2026-09-24 · 🔖 358 · ▶ 37.5k · `短描述`
+[@gandamu_ml](https://x.com/gandamu_ml) · 2026-09-24 · **Claude Opus 5.5** · 🔖 352 · ▶ 39.3k · `短描述`
 
 C/C++ 加 OpenGL 实时渲染的 90 年代 demoscene，约 6 分钟，特效卡着作者给的 S3M 配乐。
 
@@ -160,7 +189,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 <a href="https://x.com/itnavi2022/status/2103416250743574988"><img src="https://pbs.twimg.com/amplify_video_thumb/2103416203654127616/img/MIjzjhsPmfOWF_3K.jpg" alt="15 秒动态文字 MV" width="480"></a>
 
-[@itnavi2022](https://x.com/itnavi2022) · 2026-09-25 · 🔖 231 · ▶ 15.5k · `一句话`
+[@itnavi2022](https://x.com/itnavi2022) · 2026-09-25 · **Claude Opus 5.5** · 🔖 229 · ▶ 16.5k · `一句话`
 
 15 秒动态文字 MV，文字随音乐起舞，全程只用 Opus 5.5。
 
@@ -182,35 +211,15 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 ---
 
-### 笔触画的 Rick Astley
-
-[@petergostev](https://x.com/petergostev) · 2026-09-24 · 🔖 158 · ▶ 11.3k · `短描述`
-
-约 1 分钟的 HTML 动画，用流动的粗笔触重现 Rick Astley 的舞步，配乐也由代码生成。
-
-```text
-Recreate Rick Astley’s unmistakable dance as an HTML animation about one minute long, made from bold, moving brushstrokes and synced to music. His coat, microphone, and shadows should swing with exaggerated rhythm. Make it a piece of art: artistic, beautiful, polished and incredibly fun and approximately 1m long. Draw everything in code, including the music; no external media or website UI.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-把 Rick Astley 那段辨识度极高的舞蹈，重现为一段约一分钟的 HTML 动画，由大胆、流动的笔触构成，并与音乐同步。他的外套、麦克风和影子要随着夸张的节奏摆动。把它做成一件艺术品：有艺术感、优美、精致、非常有趣，时长约 1 分钟。所有东西都用代码绘制，包括音乐；不要外部媒体，也不要网站 UI。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/petergostev/status/2103082371570340234)
-
----
-
 ### 塞满 AI 梗的 MV
 
 <a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="https://pbs.twimg.com/amplify_video_thumb/2103695379518967808/img/alJRSYjzfcpeX99w.jpg" alt="塞满 AI 梗的 MV" width="480"></a>
 
-[@doubleunplussed](https://x.com/doubleunplussed) · 2026-09-26 · 🔖 93 · ▶ 24.6k · `短描述`
+[@doubleunplussed](https://x.com/doubleunplussed) · 2026-09-26 · **Claude Opus 5.5** · 🔖 165 · ▶ 66.4k · `短描述`
 
 4 分多钟的 MV，给一首 Suno 的 AI 主题歌配画面，塞满 AI 安全圈的梗，风格参照现成的代码动画。
+
+> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
 
 ```text
 I'd like you to make a music video in a similar style to this one:
@@ -291,11 +300,33 @@ Dr. Null 的手臂在很多场景里看起来有点不自然——我想他应�
 
 ---
 
+### 笔触画的 Rick Astley
+
+[@petergostev](https://x.com/petergostev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 158 · ▶ 12k · `短描述`
+
+约 1 分钟的 HTML 动画，用流动的粗笔触重现 Rick Astley 的舞步，配乐也由代码生成。
+
+```text
+Recreate Rick Astley’s unmistakable dance as an HTML animation about one minute long, made from bold, moving brushstrokes and synced to music. His coat, microphone, and shadows should swing with exaggerated rhythm. Make it a piece of art: artistic, beautiful, polished and incredibly fun and approximately 1m long. Draw everything in code, including the music; no external media or website UI.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把 Rick Astley 那段辨识度极高的舞蹈，重现为一段约一分钟的 HTML 动画，由大胆、流动的笔触构成，并与音乐同步。他的外套、麦克风和影子要随着夸张的节奏摆动。把它做成一件艺术品：有艺术感、优美、精致、非常有趣，时长约 1 分钟。所有东西都用代码绘制，包括音乐；不要外部媒体，也不要网站 UI。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/petergostev/status/2103082371570340234)
+
+---
+
 ### 诡异披萨店音乐 MV
 
 <a href="https://x.com/ParanoidAmerica/status/2103570879619686717"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570572227604480/img/hPLcycf4wajwMDEZ.jpg" alt="诡异披萨店音乐 MV" width="480"></a>
 
-[@ParanoidAmerica](https://x.com/ParanoidAmerica) · 2026-09-25 · 🔖 18 · ▶ 7.6k · `短描述`
+[@ParanoidAmerica](https://x.com/ParanoidAmerica) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 8.4k · `短描述`
 
 2 分 21 秒、按歌词同步的 MV，拼贴风混圆珠笔速写；画面由 Opus 调本地 ComfyUI 和 SDXL 生成。
 
@@ -321,9 +352,11 @@ create a music video for this entire song, check lyrics.txt to sync the visuals 
 
 <a href="https://x.com/miyumiyuna5/status/2103817763991290170"><img src="https://pbs.twimg.com/amplify_video_thumb/2103816489241604096/img/9DwwGbQW4oyDxI2H.jpg" alt="角色设定图做 VTuber MV" width="480"></a>
 
-[@miyumiyuna5](https://x.com/miyumiyuna5) · 2026-09-26 · 🔖 14 · ▶ 2.7k · `多工具流程` · Veo
+[@miyumiyuna5](https://x.com/miyumiyuna5) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 2.7k · `多工具流程` · Veo
 
 3 分钟 VTuber MV，基于设定图和 VRM 模型；Opus 自查资料，调 GPT、Gemini、Veo 做素材。
+
+> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥。
 
 ```text
 フォルダにみゅみゅというキャラクターの設定図とVRMモデルがあります。 VTuberのみゅみゅをしらべて、かっこいいMVを作成してください 作成に画像や音楽が必要でした .api.envにGPTとgeminiのAPIキーがあるのでこれを使ってください。 現在風の文字が流れたりするかっこいい　みゅみゅの魅力が存分に出る惹きが良いMVを作成してください
@@ -347,7 +380,7 @@ create a music video for this entire song, check lyrics.txt to sync the visuals 
 
 <a href="https://x.com/anjmaxx/status/2103173729656459455"><img src="https://pbs.twimg.com/amplify_video_thumb/2103170637623922688/img/evTL55F1PySRV5f4.jpg" alt="纸感 K-pop 风故事音乐视频" width="480"></a>
 
-[@anjmaxx](https://x.com/anjmaxx) · 2026-09-24 · 🔖 7 · ▶ 794 · `多工具流程` · Seedance
+[@anjmaxx](https://x.com/anjmaxx) · 2026-09-24 · **Claude Opus 5.5** · 🔖 10 · ▶ 1.5k · `多工具流程` · Seedance
 
 20 秒故事型 MV：两个古怪主角，纸感 JavaScript 动画配动态歌词和 AI 梗，可接 Seedance。
 
@@ -401,55 +434,9 @@ You can also use search abilities and find other references to pull from for mot
 
 ---
 
-### 程序员主题朋克动漫 MV
-
-<a href="https://x.com/makevoid/status/2103869704955900023"><img src="https://pbs.twimg.com/amplify_video_thumb/2103792149690982400/img/WUn6XReJt5rBWB6L.jpg" alt="程序员主题朋克动漫 MV" width="480"></a>
-
-[@makevoid](https://x.com/makevoid) · 2026-09-26 · 🔖 3 · ▶ 476 · `多工具流程` · p5.js · GPT Image · fal
-
-85 秒赛璐璐动漫风 MV，p5 画字和 UI，AI 生成角色和片段，用人声分轨对口型、配音效。
-
-```text
-Make a 85s pop-punk anime music video for the song "You knew how to fork (you just chose not to)" (./path/to/audio.wav, detect the BPM) as a Twitter banger. It has to hook on frame 0 and read with the sound off. Look: 2000-era cel anime with hand-inked lines, flat colour, halftone sunbursts and checkerboards. Palette: ink, newsprint, hot pink, electric blue, sunny yellow. Cast: the dev who never forked, the boyfriend with the Lambo, the wife, Mom, and a punk narrator who sings at the dev. Give every line its own visual gag a dev would screenshot (FORK #834, #17 on Product Hunt, 2 likes, "Liked by Mom", visited 47 times, the Fork button nobody clicks). Build it on this harness pipeline (PASTE GIT HARNESS LINK HERE): 10 sections cut from the full song on one 24fps frame grid, gpt-image-2.5 characters and keyframes, H3 clips (green-screen sprites or full scenes), and all lettering and UI drawn in p5.
-
-Make sure that if you don't have references for the video use your web search functionality to search the web for good funny references that you can put in the videos, make sure you have enough references to make the video chaotic and funny and interesting or extremely funny to watch.
-
-Lip-sync with H3. Separate the vocal first with fal Demucs and drive every singing or talking clip with the gated vocal stem, never the mix, so mouths close in the singer's pauses. Time everything from the stem, make sure to not use Whisper for this. Check each clip with a sync moths script if you have it in your harness and re-roll any take where the mouth doesn't open within 2 frames of most syllables. Get every slam, pop and cue from each sketch's timing constants. Keep the comic beats deadpan: the Civic, Mom clapping alone, the crickets, the quiet Fork button.
-
-Finish with sound, then VFX, then export. SFX: a stable-audio sound on every visible action (e.g. clicks, the ball bouncing on the chart on each bounce, the ring, ECG beeps on the drawn spikes, the cha-ching when the odometer lands, the sticker's character laughing "ha-ha-ha"). Synthesize steady tones like the flatline locally; the model only makes rhythmic beeps. VFX (the vfx:* pass over the SFX mix): punches, whips on scene changes, beat pulses in the drop, flashes tinted in the palette, light leaks, and one dark flash before the drop.
-
-And of course, very important: Make the video a banger.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-为歌曲《You knew how to fork (you just chose not to)》（./path/to/audio.wav，检测 BPM）做一支 85 秒的流行朋克动漫 MV，要做成推特爆款。必须在第 0 帧就抓住人，静音也能看懂。画风：2000 年代的赛璐璐动画，手绘墨线、平涂色、半调放射线和棋盘格。配色：墨黑、报纸白、亮粉、电光蓝、明黄。角色：从没 fork 过的开发者、开兰博基尼的男友、妻子、妈妈，还有一个冲着开发者唱歌的朋克叙述者。每句歌词都配一个开发者会截图转发的视觉梗（FORK #834、#17 on Product Hunt、2 likes、"Liked by Mom"、visited 47 times、没人点的 Fork 按钮）。基于这个 harness 管线来做（在此粘贴 harness 的 Git 链接）：从整首歌切出 10 段，统一放在一个 24fps 的帧网格上；角色和关键帧用 gpt-image-2.5，片段用 H3（绿幕精灵或完整场景），所有字和 UI 都用 p5 画。
-
-如果你手上没有视频要用的参考，就用你的网页搜索功能去网上找好笑的参考放进视频里，确保参考够多，让视频混乱、好笑、有意思，或者笑到停不下来。
-
-用 H3 做对口型。先用 fal Demucs 分离人声，所有唱歌或说话的片段都用门限处理后的人声分轨来驱动，绝不用混音，这样歌手停顿时嘴会闭上。所有时间都从分轨来算，注意不要用 Whisper。如果你的 harness 里有嘴型同步检查脚本，就用它检查每个片段，凡是大多数音节在 2 帧内嘴没张开的镜头都重新生成。每个重击、弹出和提示点都取自各个 sketch 的时间常量。喜剧节拍保持面无表情：那辆思域、妈妈一个人鼓掌、蟋蟀声、安静的 Fork 按钮。
-
-最后按声音、VFX、导出的顺序收尾。SFX：每个可见动作都配一个 stable-audio 音效（比如点击声、图表上的球每次弹跳的声音、铃声、手绘尖峰上的心电图哔声、里程表停下时的收银机声、贴纸角色 "ha-ha-ha" 的笑声）。像心电图平线这种持续音在本地合成，模型只做有节奏的哔声。VFX（叠在 SFX 混音上的 vfx:* 处理）：冲击、换场时的甩镜、drop 段的节拍脉冲、按配色染色的闪光、漏光，以及 drop 前的一次暗闪。
-
-当然，最重要的一点：把这支视频做成爆款。
-```
-
-</details>
-
-<sub>素材: 音乐 · 作者称这支 85 秒的视频花费不到 30 美元。</sub>
-
-<sub>用同一条提示词做过的还有: [@makevoid](https://x.com/makevoid/status/2103869706121970073)</sub>
-
-[原帖 ↗](https://x.com/makevoid/status/2103869704955900023) · 提示词发在[这条回复](https://x.com/makevoid/status/2103869706121970073)里。
-
----
-
 ### 静态图配歌曲的迷幻故障风 MV
 
-<a href="https://x.com/pound75423/status/2103722556918464968"><img src="https://pbs.twimg.com/amplify_video_thumb/2103721284228263936/img/WjA7dDuNXQLo_WEK.jpg" alt="静态图配歌曲的迷幻故障风 MV" width="480"></a>
-
-[@pound75423](https://x.com/pound75423) · 2026-09-26 · 🔖 2 · ▶ 246 · `模板` · Canvas · Playwright · ffmpeg
+[@pound75423](https://x.com/pound75423) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 762 · `模板` · Canvas · Playwright · ffmpeg
 
 角色静态图配歌曲的迷幻故障风 MV，每拍切镜，Canvas 绘制加 Playwright 逐帧导出。
 
@@ -535,11 +522,105 @@ AI 動画生成は使わず、すべてプログラムによるアニメーシ�
 
 ---
 
+### 彼得·加布里埃尔风 MV
+
+<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF.jpg" alt="彼得·加布里埃尔风 MV" width="480"></a>
+
+[@DavidShulmanFL](https://x.com/DavidShulmanFL) · 2026-09-25 · **Claude Opus 5.5** · 🔖 4 · ▶ 962 · `一句话`
+
+60 秒音乐 MV，仿彼得·加布里埃尔《Sledgehammer》的风格，换上现代元素，歌也自己写。
+
+```text
+Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and Big Time. But use modern references and figures. Also create the song, something sounds like it would fit on Peter Gabriel's So album.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一支 60 秒的音乐 MV，风格参照 Peter Gabriel 的《Sledgehammer》和《Big Time》，但要用现代的文化元素和人物。歌也一起做，听起来要像能收进 Peter Gabriel《So》专辑的曲子。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/DavidShulmanFL/status/2103336310089842921)
+
+---
+
+### 碰撞奏乐机器
+
+[@KamStudioLabs](https://x.com/KamStudioLabs) · 2026-09-23 · **Claude Opus 5.5** · 🔖 2 · ▶ 892 · `一句话`
+
+45 秒的奏乐机器，单个 47 KB 的 HTML 文件，每个音符都来自一次看得见的碰撞，声音全在浏览器里合成。
+
+```text
+Build a 45-second machine that plays an original piece of music, where every note comes from a visible collision.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+造一台 45 秒的机器，演奏一首原创乐曲，每个音符都来自一次看得见的碰撞。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/KamStudioLabs/status/2102899866762440893)
+
+---
+
+### 英式 dubstep 音乐视频
+
+<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih.jpg" alt="英式 dubstep 音乐视频" width="480"></a>
+
+[@Rames_Jusso](https://x.com/Rames_Jusso) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 1.3k · `一句话` · HyperFrames
+
+用 HyperFrames 的 /prod-by-claude 技能做的 dubstep 视频，提示词只写了曲风和速度。
+
+```text
+140 BPM rusko/skream style UK dubstep
+```
+
+<details><summary>中文译文</summary>
+
+```text
+140 BPM 的 rusko/skream 风格英式 dubstep
+```
+
+</details>
+
+[原帖 ↗](https://x.com/Rames_Jusso/status/2103200703598776559)
+
+---
+
+### 弹球模拟奏《致爱丽丝》
+
+<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6.jpg" alt="弹球模拟奏《致爱丽丝》" width="480"></a>
+
+[@kantamk](https://x.com/kantamk) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 159 · `一句话`
+
+物理模拟短片：小球在圆环间弹跳，每弹一下奏出《致爱丽丝》的下一个音，1904 帧全由 Opus 自己渲染。
+
+```text
+make a video that could go viral.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一个可能会爆火的视频。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/kantamk/status/2103148907228176511)
+
+---
+
 ### 网上找素材的高燃混剪 MV
 
 <a href="https://x.com/xlcomplete/status/2103793355759190297"><img src="https://pbs.twimg.com/amplify_video_thumb/2103790070578966528/img/uHcm9p3t38J1x_wc.jpg" alt="网上找素材的高燃混剪 MV" width="480"></a>
 
-[@xlcomplete](https://x.com/xlcomplete) · 2026-09-26 · 🔖 2 · ▶ 484 · `一句话`
+[@xlcomplete](https://x.com/xlcomplete) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 691 · `一句话`
 
 约 3 分半的混剪 MV，Opus 自己上网找素材（含 David Bowie 片段），一次剪完。
 
@@ -561,83 +642,9 @@ Make an MV for this song. Find footage on the web and cut it into a high-energy 
 
 ---
 
-### 英式 dubstep 音乐视频
-
-<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih.jpg" alt="英式 dubstep 音乐视频" width="480"></a>
-
-[@Rames_Jusso](https://x.com/Rames_Jusso) · 2026-09-24 · 🔖 1 · ▶ 1.1k · `一句话` · HyperFrames
-
-用 HyperFrames 的 /prod-by-claude 技能做的 dubstep 视频，提示词只写了曲风和速度。
-
-```text
-140 BPM rusko/skream style UK dubstep
-```
-
-<details><summary>中文译文</summary>
-
-```text
-140 BPM 的 rusko/skream 风格英式 dubstep
-```
-
-</details>
-
-[原帖 ↗](https://x.com/Rames_Jusso/status/2103200703598776559)
-
----
-
-### 碰撞奏乐机器
-
-<a href="https://x.com/KamStudioLabs/status/2102899866762440893"><img src="https://pbs.twimg.com/amplify_video_thumb/2102899418798182401/img/Wu6va9cLjJ3fqYG5.jpg" alt="碰撞奏乐机器" width="480"></a>
-
-[@KamStudioLabs](https://x.com/KamStudioLabs) · 2026-09-23 · 🔖 1 · ▶ 146 · `一句话`
-
-45 秒的奏乐机器，单个 47 KB 的 HTML 文件，每个音符都来自一次看得见的碰撞，声音全在浏览器里合成。
-
-```text
-Build a 45-second machine that plays an original piece of music, where every note comes from a visible collision.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-造一台 45 秒的机器，演奏一首原创乐曲，每个音符都来自一次看得见的碰撞。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/KamStudioLabs/status/2102899866762440893)
-
----
-
-### 弹球模拟奏《致爱丽丝》
-
-<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6.jpg" alt="弹球模拟奏《致爱丽丝》" width="480"></a>
-
-[@kantamk](https://x.com/kantamk) · 2026-09-24 · 🔖 1 · ▶ 49 · `一句话`
-
-物理模拟短片：小球在圆环间弹跳，每弹一下奏出《致爱丽丝》的下一个音，1904 帧全由 Opus 自己渲染。
-
-```text
-make a video that could go viral.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一个可能会爆火的视频。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/kantamk/status/2103148907228176511)
-
----
-
 ### 节拍骤落的歌词视频
 
-<a href="https://x.com/Kisalay_/status/2103479649728921896"><img src="https://pbs.twimg.com/amplify_video_thumb/2103479056545325057/img/zzJa9ZwBrk2B_GTa.jpg" alt="节拍骤落的歌词视频" width="480"></a>
-
-[@Kisalay_](https://x.com/Kisalay_) · 2026-09-25 · ▶ 245 · `短描述`
+[@Kisalay_](https://x.com/Kisalay_) · 2026-09-25 · **Claude Opus 5.5** · ♥ 9 · ▶ 294 · `短描述`
 
 为作者自己的歌做的 15 秒歌词视频：前 4 秒低沉缓慢，随后霓虹节拍炸开，歌词踩点砸进画面。
 
@@ -659,35 +666,11 @@ You're a world class motion designer. Make a 15 second motion graphics lyric vid
 
 ---
 
-### 彼得·加布里埃尔风 MV
-
-<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF.jpg" alt="彼得·加布里埃尔风 MV" width="480"></a>
-
-[@DavidShulmanFL](https://x.com/DavidShulmanFL) · 2026-09-25 · ▶ 354 · `一句话`
-
-60 秒音乐 MV，仿彼得·加布里埃尔《Sledgehammer》的风格，换上现代元素，歌也自己写。
-
-```text
-Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and Big Time. But use modern references and figures. Also create the song, something sounds like it would fit on Peter Gabriel's So album.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一支 60 秒的音乐 MV，风格参照 Peter Gabriel 的《Sledgehammer》和《Big Time》，但要用现代的文化元素和人物。歌也一起做，听起来要像能收进 Peter Gabriel《So》专辑的曲子。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/DavidShulmanFL/status/2103336310089842921)
-
----
-
 ### 为说唱歌曲做的竖屏动效
 
 <a href="https://x.com/ito_jo/status/2104045451989454910"><img src="https://pbs.twimg.com/amplify_video_thumb/2104044969485053952/img/Et5G0ucKg4f_LUT9.jpg" alt="为说唱歌曲做的竖屏动效" width="480"></a>
 
-[@ito_jo](https://x.com/ito_jo) · 2026-09-27 · ▶ 626 · `一句话`
+[@ito_jo](https://x.com/ito_jo) · 2026-09-27 · **Claude Opus 5.5** · ♥ 2 · ▶ 1.4k · `一句话`
 
 只给一个 .wav 说唱歌曲，让 Opus 5.5 配上 31 秒竖屏动效，特效花样很多。
 
@@ -711,9 +694,7 @@ Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and 
 
 ### 跟着上传歌曲踩点的歌词视频
 
-<a href="https://x.com/samaote/status/2103510974796124569"><img src="https://pbs.twimg.com/amplify_video_thumb/2103509164870000640/img/czFEc-oGDekPSjQW.jpg" alt="跟着上传歌曲踩点的歌词视频" width="480"></a>
-
-[@samaote](https://x.com/samaote) · 2026-09-25 · ▶ 132 · `一句话`
+[@samaote](https://x.com/samaote) · 2026-09-25 · **Claude Opus 5.5** · ▶ 291 · `一句话`
 
 根据上传的歌曲做的 30 秒歌词动态视频，由爆款作品集提示词改写而来，歌词和动画跟着人声与节拍走。
 
@@ -735,4 +716,4 @@ make a dynamic lyrics motion graphics video based on the attached music, perfect
 
 ---
 
-<sub>最后更新于 2026-09-27。</sub>
+<sub>最后更新于 2026-12-22。</sub>

@@ -1,0 +1,269 @@
+entries:
+- id: eccentrismart-165942
+  model: sora
+  version: '2'
+  category: story
+  mode: text
+  access: post
+  title: From Sci-Fi Pod Room to Anime Forest
+  title_zh: 动画少女从科幻舱室走到阳光森林
+  url: https://x.com/EccentrismArt/status/1976308338230165942
+  author: EccentrismArt
+  author_name: Jer at EccentrismArt
+  platform: x
+  date: '2025-10-09'
+  description: A Sora 2 anime piece shows a dark-haired girl among pods in a blue-lit room, then out in a sunlit forest, with shot changes set by timecodes in the prompt. The prompt sits in the comments.
+  description_zh: Sora 2 生成的动画片段，黑发女孩先在蓝光舱室里走动，随后来到阳光森林。镜头何时切换由提示词里的时间码决定，提示词放在评论区。
+  craft: Writing timecodes into the prompt lets you decide exactly when each new shot begins.
+  craft_zh: 在提示词里标时间码，就能指定每个镜头什么时候切换。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1976308088945901572/img/qC4vlOaxEK0wl6dT.jpg
+    video: https://video.twimg.com/amplify_video/1976308088945901572/vid/avc1/480x270/C2O-xnRqJhKujW8w.mp4?tag=21
+    duration: 14
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1976308088945901572/vid/avc1/1280x720/ZQ6M5FWXvKegnBh2.mp4?tag=21
+  metrics:
+    bookmarks: 1843
+    likes: 2942
+    views: 244371
+- id: framer_x-802022
+  model: sora
+  version: '2'
+  category: story
+  mode: image
+  access: post
+  title: Multi-Shot Cartoons Grown From One Collage
+  title_zh: 一张拼贴图生成多镜头卡通
+  url: https://x.com/Framer_X/status/1975945198992802022
+  author: Framer_X
+  author_name: Framer 🇱🇹
+  platform: x
+  date: '2025-10-08'
+  description: Characters and locations are packed into a single reference image, and Sora 2 expands it into multi-shot cartoon scenes, with each timed shot line captioned under the footage. The thread collects ten examples with prompts.
+  description_zh: 把角色和场景拼进一张参考图，Sora 2 就能展开成多镜头卡通段落，画面下方标着每个时间段的镜头描述。帖子串里附了 10 个例子和提示词。
+  craft: Collage every character and setting into one input image, then script the shots by time range.
+  craft_zh: 角色和场景拼成一张输入图，再按时间段逐个写镜头。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  - reference
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1975939090555052032/img/Y5WKBChQqHcN_Ed9.jpg
+    video: https://video.twimg.com/amplify_video/1975939090555052032/vid/avc1/360x270/qjVwuOGKvJZ-tZJ1.mp4?tag=21
+    duration: 21
+    width: 1664
+    height: 1248
+    video_hd: https://video.twimg.com/amplify_video/1975939090555052032/vid/avc1/960x720/AjCXXWtzLR_ZUFnV.mp4?tag=21
+  metrics:
+    bookmarks: 1270
+    likes: 873
+    views: 66014
+- id: mho_23-716753
+  model: sora
+  version: '2'
+  category: ugc
+  mode: text
+  access: none
+  title: Lifelike AI Creator Chats From Her Bedroom
+  title_zh: AI 女生在卧室自拍口播
+  url: https://x.com/Mho_23/status/2029612118664716753
+  author: Mho_23
+  author_name: Miko
+  platform: x
+  date: '2026-03-05'
+  description: A woman who looks like a real creator chats selfie-style, an earphone mic held to her lips. The clip came from Sora 2 Pro, prompted with help from Claude and the Sora guide, then upscaled in Topaz.
+  description_zh: 一个很像真人的女生在房间里自拍口播，把耳机麦克风举在嘴边说话。作者让 Claude 参照 Sora 指南写提示词，用 Sora 2 Pro 生成，再用 Topaz 放大。
+  craft: Give an LLM the video model's prompting guide and let it draft the shot prompt.
+  craft_zh: 把视频模型的提示词指南交给大模型，让它代写提示词。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - vertical
+  tools:
+  - claude-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2029611921498947584/img/a_5BY9htvZE5kh7Z.jpg
+    video: https://video.twimg.com/amplify_video/2029611921498947584/vid/avc1/320x558/YdxeTokZfFxOHClk.mp4?tag=21
+    duration: 15
+    width: 1172
+    height: 2048
+    video_hd: https://video.twimg.com/amplify_video/2029611921498947584/vid/avc1/720x1258/bsOkZQByqm71bVJ-.mp4?tag=21
+  metrics:
+    bookmarks: 505
+    likes: 359
+    views: 38272
+- id: minishou-1rips97
+  model: sora
+  version: '2'
+  category: social
+  mode: text
+  access: none
+  title: Cat on an Office Copier Prints Itself
+  title_zh: 猫坐上复印机，印出一地小猫
+  url: https://www.reddit.com/r/SoraAi/comments/1rips97/what_would_happen_if_you_put_a_cat_in_a/
+  author: minishou
+  author_name: minishou
+  platform: reddit
+  date: '2026-03-02'
+  description: A cat perches on an office copier and duplicates of it keep spilling onto the floor, staged like an everyday phone video with Sora 2.
+  description_zh: 猫蹲在办公室复印机上，一只只复制猫不断涌到地上，拍得像随手录的手机视频。Sora 2 生成。
+  craft: Shooting an impossible gag as a casual office phone video makes the punchline land.
+  craft_zh: 把离谱的梗拍成办公室里随手拍的样子，笑点更足。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1rips97/what_would_happen_if_you_put_a_cat_in_a/
+  media:
+    thumb: https://external-preview.redd.it/ZmJhN2s1a3Q0bW1nMYkDZbiz2t277WNQ-kyGDxt0tHk42thIqnC3RVrbGp1q.png?width=640&crop=smart&format=pjpg&auto=webp&s=50caf330d04828a6415c0156364b29fae336d761
+    video: https://v.redd.it/714xixjt4mmg1/CMAF_360.mp4
+    duration: 9
+    width: 470
+    height: 854
+    video_hd: https://v.redd.it/714xixjt4mmg1/CMAF_480.mp4
+  metrics:
+    likes: 650
+- id: nu_idolz-1sw7xtt
+  model: sora
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Anime Girls Play On as the U.S.S. Sora Sinks
+  title_zh: Sora 号沉没时，少女们仍在拉琴
+  url: https://www.reddit.com/r/SoraAi/comments/1sw7xtt/goodnight_sweet_content_violation/
+  author: Nu_Idolz
+  author_name: Nu_Idolz
+  platform: reddit
+  date: '2026-04-26'
+  description: 'A Titanic-style goodbye to Sora: the liner U.S.S. Sora goes down at night while lifeboats pull away and a group of anime girls keeps playing violins and cello on deck. Made with Sora 2 plus Nano Banana, Suno and ElevenLabs, then edited by hand.'
+  description_zh: 给 Sora 的泰坦尼克式告别：夜里“U.S.S. Sora”号沉入冰海，救生艇划远，几个动画少女仍在甲板上拉小提琴和大提琴。画面用 Sora 2 生成，配合 Nano Banana、Suno、ElevenLabs，再手动剪辑。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  tools:
+  - suno
+  - elevenlabs
+  - nano-banana
+  quality: 3
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1sw7xtt/goodnight_sweet_content_violation/
+  media:
+    thumb: https://external-preview.redd.it/a3E0cHpjbHpnanhnMfR_XUU17nBuoxMJ3-9TXaizaClzLcQs7QJe7nDytjs_.png?width=640&crop=smart&format=pjpg&auto=webp&s=c71f9bc06d2d1fba9c144a1f3ab1d186b990aa52
+    video: https://v.redd.it/v703x8lzgjxg1/CMAF_360.mp4
+    duration: 49
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/v703x8lzgjxg1/CMAF_1080.mp4
+  metrics:
+    likes: 339
+- id: budget_software5533-1ra357u
+  model: sora
+  version: '2'
+  category: social
+  mode: text
+  access: none
+  title: Televised Final of a Speed Cat-Petting Championship
+  title_zh: 一本正经的撸猫速度世界总决赛
+  url: https://www.reddit.com/r/SoraAi/comments/1ra357u/world_finals_speed_cat_petting_championship/
+  author: Budget_Software5533
+  author_name: Budget_Software5533
+  platform: reddit
+  date: '2026-02-20'
+  description: Two competitors stroke cats at a divided table in a packed arena while a broadcast scoreboard counts down, a Sora 2 spoof of elite sports coverage.
+  description_zh: 座无虚席的场馆里，两名选手隔着挡板飞快撸猫，下方是实时比分和倒计时。Sora 2 做的体育直播恶搞。
+  craft: Broadcast graphics, a countdown and a big crowd make an absurd sport look real.
+  craft_zh: 比分条、倒计时加满场观众，再荒唐的比赛也像真的。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1ra357u/world_finals_speed_cat_petting_championship/
+  media:
+    thumb: https://external-preview.redd.it/NG5vandtODl6b2tnMWsCIEomvh7Low4X7WVtDp--dzsds_vSkFo10Qo2L9e6.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=ee95faebb295311662e68080bac7a39f8339f190
+    video: https://v.redd.it/ztogvfb9zokg1/CMAF_360.mp4
+    duration: 10
+    width: 470
+    height: 854
+    video_hd: https://v.redd.it/ztogvfb9zokg1/CMAF_480.mp4
+  metrics:
+    likes: 324
+- id: ulfhelm-1s3apq7
+  model: sora
+  version: '2'
+  category: story
+  mode: text
+  access: partial
+  title: Wolf and Stag in a Retro Xerox-Style Cartoon
+  title_zh: 复古手绘动画：档案室里的灰狼和公鹿
+  url: https://www.reddit.com/r/SoraAi/comments/1s3apq7/farewell_sora_long_live_xerography/
+  author: ulfhelm
+  author_name: ulfhelm
+  platform: reddit
+  date: '2026-03-25'
+  description: Among rows of filing cabinets, a wolf fusses with a copier and a leaked new script, then talks with a red-shirted stag. Sora 2 made it in a 1960s xerography look, posted as a farewell to the one model the creator felt could imitate that style.
+  description_zh: 两排档案柜之间，灰狼摆弄着复印机和一份外泄的新剧本，随后和穿红衣的公鹿聊了起来。用 Sora 2 做出六十年代复印线稿手绘风，作为告别作发布：作者认为当时只有 Sora 能较好还原这种画风。
+  craft: To get a vintage look, name the production traits, such as animation on twos, visible xerox linework, flat cel colors and painted backgrounds.
+  craft_zh: 想做出复古画风，就把制作术语写清楚：一拍二、复印线稿质感、赛璐珞平涂、手绘背景。
+  styles:
+  - illustration
+  - retro
+  quality: 3
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1s3apq7/farewell_sora_long_live_xerography/
+  media:
+    thumb: https://external-preview.redd.it/NDdwM2sycm4wN3JnMeSNo-_rMlVFpHdvadB46q5-SSL6SVthZ6cYJkDZppUM.png?width=640&crop=smart&format=pjpg&auto=webp&s=f32419ad25099382d8f2909c196ef8f2ecc53fa3
+    video: https://v.redd.it/m4un9dvn07rg1/CMAF_360.mp4
+    duration: 50
+    width: 470
+    height: 854
+    video_hd: https://v.redd.it/m4un9dvn07rg1/CMAF_480.mp4
+  metrics:
+    likes: 286
+- id: trexmagic37-1q0hllu
+  model: sora
+  version: '2'
+  category: social
+  mode: text
+  access: none
+  title: Grandma Breaks Out of Jail in a Sora Sequel
+  title_zh: 暴脾气奶奶越狱记（续集）
+  url: https://www.reddit.com/r/SoraAi/comments/1q0hllu/grandma_gets_fed_up_part_2/
+  author: trexmagic37
+  author_name: trexmagic37
+  platform: reddit
+  date: '2025-12-31'
+  description: After a word with her cellmate, a fed-up granny slips out, shoves a guard down a stairwell, swipes through a lock and leaves in a tan uniform shirt, ending on a city night. It is the second part of the series, stitched in Sora 2 around a reusable character.
+  description_zh: 忍无可忍的奶奶和狱友说完话，溜出牢房，把狱警推下楼梯，刷开门禁，换上狱警的衣服脱身，最后出现在城市夜色里。这是系列第二部，作者用自己做的角色在 Sora 2 里分段生成再拼接。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1q0hllu/grandma_gets_fed_up_part_2/
+  media:
+    thumb: https://external-preview.redd.it/MGFqMWt6bW5ra2FnMWf9xxIorFW58xtqxsYnyu-BdoECEZ0sMu0g8tSaxRuC.png?width=640&crop=smart&format=pjpg&auto=webp&s=f9d3834902627b7a9a54d6f314f07a23443effd2
+    video: https://v.redd.it/4x1pnppnkkag1/CMAF_360.mp4
+    duration: 48
+    width: 470
+    height: 854
+    video_hd: https://v.redd.it/4x1pnppnkkag1/CMAF_480.mp4
+  metrics:
+    likes: 143

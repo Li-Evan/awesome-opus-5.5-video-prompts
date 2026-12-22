@@ -1,0 +1,739 @@
+entries:
+- id: artedeingenio-170039
+  model: midjourney-video
+  version: '1'
+  category: worlds
+  mode: image
+  access: post
+  title: Sketched city street blooms into painted rush hour
+  title_zh: 线稿城市长成彩色车流街景
+  url: https://x.com/Artedeingenio/status/1953804191677170039
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2025-08-08'
+  description: An aerial crossroads grows from pen-like linework into a saturated painted street with moving cars. Midjourney V1 animated between a sketch as the start frame and a finished version from the Midjourney Editor as the end frame.
+  description_zh: 俯瞰十字路口，钢笔线稿逐渐长成色彩浓烈、车流涌动的街景。用 Midjourney V1 视频功能，线稿做首帧，再用编辑器改出的成品图做尾帧。
+  craft: Make the finished end frame from the sketch itself so every building stays in place as it transforms.
+  craft_zh: 尾帧直接由线稿改出来，变化时每栋楼都能对得上位置。
+  styles:
+  - illustration
+  techniques:
+  - keyframes
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1953804044754997248/img/sEYDrPMY8kj99JD3.jpg
+    video: https://video.twimg.com/amplify_video/1953804044754997248/vid/avc1/320x320/bN5w9e8Bp6OLK5Xk.mp4?tag=21
+    duration: 5
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1953804044754997248/vid/avc1/720x720/ul3KxSNPcV-atjWp.mp4?tag=21
+  metrics:
+    bookmarks: 821
+    likes: 1147
+    views: 119332
+- id: dropdeadlegs84-1rjo1ri
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: A giant eye swirls from storm and sea
+  title_zh: 风暴与海浪汇成一只巨眼
+  url: https://www.reddit.com/r/midjourney/comments/1rjo1ri/i_of_the_storm/
+  author: Dropdeadlegs84
+  author_name: Dropdeadlegs84
+  platform: reddit
+  date: '2026-03-03'
+  description: In a painterly coastal landscape, rolling clouds and surf curl into an enormous eye above a winding path, brought to life for five seconds with Midjourney video.
+  description_zh: 油画般的海岸风景里，翻涌的云和浪卷成一只俯瞰小路的巨眼，用 Midjourney 视频让它动了 5 秒。
+  craft: Forming an eye out of weather and terrain gives one composition a second reading, and slow swirling motion is enough to animate it.
+  craft_zh: 用天气和地形拼出一只眼睛，一景两看，只要缓缓旋动就足够抓人。
+  styles:
+  - surreal
+  - illustration
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1rjo1ri/i_of_the_storm/
+  media:
+    thumb: https://external-preview.redd.it/eDY2Yng4c2JxdG1nMX8fqsPYvj7JnTMbhO-Ln47KQLDg1HBOZC_7_o5E47dr.png?width=640&crop=smart&format=pjpg&auto=webp&s=9390f5255d1152da823d50b30673fd58224f011c
+    video: https://v.redd.it/xb1jzhrbqtmg1/CMAF_360.mp4
+    duration: 5
+    width: 1080
+    height: 1080
+    video_hd: https://v.redd.it/xb1jzhrbqtmg1/CMAF_1080.mp4
+  metrics:
+    likes: 3238
+- id: mysticlinear-1x9h9av
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: A first-person drive into impossible roads
+  title_zh: 开车驶入扭曲变形的超现实公路
+  url: https://www.reddit.com/r/midjourney/comments/1x9h9av/driving_under_the_influence/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-10-18'
+  description: Hands stay on the wheel while the view through the windshield keeps folding into colonnades and tangled steel structures, in a 16-second vertical Midjourney video.
+  description_zh: 双手握着方向盘，挡风玻璃外的路不断扭成柱廊和缠绕的钢架结构。16 秒竖屏 Midjourney 视频。
+  craft: Keep the car interior steady and let only the outside world warp, giving viewers an anchor that sharpens the surrealism.
+  craft_zh: 车内保持稳定、只让窗外变形，观众有了参照，超现实感反而更强。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - camera
+  - transition
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1x9h9av/driving_under_the_influence/
+  media:
+    thumb: https://external-preview.redd.it/Mzl4YW96eXY1YndoMZ3HK8q7hzxjpmx_jNvUI2mlanto4PPwbvs1kVAZHSk6.png?width=640&crop=smart&format=pjpg&auto=webp&s=4811c63219a0a320d6aa1754fbee39fb593fbc31
+    video: https://v.redd.it/vbsq3i3w5bwh1/CMAF_360.mp4
+    duration: 16
+    width: 714
+    height: 1280
+    video_hd: https://v.redd.it/vbsq3i3w5bwh1/CMAF_720.mp4
+  metrics:
+    likes: 2517
+- id: eyetoai-1th9euy
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Found-footage zombie outbreak inside a TV newsroom
+  title_zh: 新闻编辑部里的丧尸爆发伪纪录影像
+  url: https://www.reddit.com/r/midjourney/comments/1th9euy/an_artificial_zombie_apocalypse_newsroom/
+  author: EyeToAI
+  author_name: EyeToAI
+  platform: reddit
+  date: '2026-05-19'
+  description: A two-and-a-half-minute vertical found-footage piece that tells a zombie outbreak through timestamped camcorder shots, a news anchor on an old CRT set and dim office corridors.
+  description_zh: 两分半左右的竖屏伪纪录短片，用带时间戳的家用摄像机画面、老电视里的新闻主播和昏暗走廊，讲一场丧尸爆发。
+  craft: Date stamps, a CRT screen and handheld framing make generated footage read like a recovered tape.
+  craft_zh: 靠时间戳、显像管屏幕和手持镜头，让生成画面看起来像翻出来的旧录像带。
+  styles:
+  - documentary
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1th9euy/an_artificial_zombie_apocalypse_newsroom/
+  media:
+    thumb: https://external-preview.redd.it/cGppNTZ6NXo4MDJoMfGzvtqEHWemOzxOv3SNdqj32xd69iK7xcFlwuYHI7FQ.png?width=640&crop=smart&format=pjpg&auto=webp&s=00a001512f156695d44ab9a3c8f03a55326c43e2
+    video: https://v.redd.it/mqblna4z802h1/CMAF_360.mp4
+    duration: 154
+    width: 1080
+    height: 1920
+    video_hd: https://v.redd.it/mqblna4z802h1/CMAF_1080.mp4
+  metrics:
+    likes: 2358
+- id: mysticlinear-1vc2z2s
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Floral ribcage and mirror lake in retro surrealism
+  title_zh: 花朵肋骨与镜面湖的超现实梦境
+  url: https://www.reddit.com/r/midjourney/comments/1vc2z2s/transcending_the_body/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-07-31'
+  description: 'A 31-second vertical art piece about leaving the body: women bending over orange blooms, a figure whose torso opens into a ribcage of flowers, then a still mountain lake.'
+  description_zh: 31 秒竖屏超现实短片，主题是超脱肉身：一群女子俯向橙红色花丛，一个人影的躯干化作缀满花朵的肋骨，最后落在静止的山间湖面。
+  craft: A deep-blue and warm-orange film palette ties unrelated dream images into one piece.
+  craft_zh: 用深蓝配暖橙的胶片色调，把几组不相干的梦境画面串成一体。
+  styles:
+  - surreal
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1vc2z2s/transcending_the_body/
+  media:
+    thumb: https://external-preview.redd.it/amljMGlxcnRvbWdoMZkxrV63gi7Kvi7mt8uPnqfTG2lBJj5o88vBtoeXBZpW.png?width=320&crop=smart&format=pjpg&auto=webp&s=2fb20d6352d5473e6456da8a145f2bf6b02ccd24
+    video: https://v.redd.it/l2ish24uomgh1/CMAF_360.mp4
+    duration: 31
+    width: 480
+    height: 854
+    video_hd: https://v.redd.it/l2ish24uomgh1/CMAF_480.mp4
+  metrics:
+    likes: 1646
+- id: mysticlinear-1xxxdqc
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: POV drive where the freeway folds overhead
+  title_zh: 第一视角开车，高速路卷到头顶
+  url: https://www.reddit.com/r/midjourney/comments/1xxxdqc/driving_on_bad_news/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-11-16'
+  description: An 18-second vertical shot from the driver's seat where a packed freeway bends and curls upward like a folding city.
+  description_zh: 18 秒竖屏主观镜头：坐在驾驶位上，看着挤满车的高速路向上卷曲折叠，像整座城市对折过来。
+  craft: Keeping the hands, wheel and dashboard stable while only the road warps makes impossible geometry believable.
+  craft_zh: 方向盘和双手稳稳不动，只让道路扭曲，不可能的空间反而显得可信。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - onetake
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1xxxdqc/driving_on_bad_news/
+  media:
+    thumb: https://external-preview.redd.it/Z2JnaWc2ZW9yMDJpMbnAzpy5o6G3k8kuTDFiYi7JiouxhQ9x1zo_ATt0Pjrm.png?width=640&crop=smart&format=pjpg&auto=webp&s=de5d01ea0a3edcd6dcc9a2922ccaaf1235d5f905
+    video: https://v.redd.it/g990qzhor02i1/CMAF_360.mp4
+    duration: 18
+    width: 714
+    height: 1280
+    video_hd: https://v.redd.it/g990qzhor02i1/CMAF_720.mp4
+  metrics:
+    likes: 1439
+- id: mysticlinear-1uwx3hp
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Angelic tableaux lit like a vintage stage show
+  title_zh: 复古舞台质感的天使群像幻境
+  url: https://www.reddit.com/r/midjourney/comments/1uwx3hp/angelic_visions/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-07-15'
+  description: A 20-second vertical vision of winged, statue-like figures gathered around a seated onlooker, ending inside glowing geometric lines.
+  description_zh: 20 秒竖屏幻象：长着翅膀的雕像般人影围着一个坐着的旁观者，最后被发光的几何线条框住。
+  craft: Theatrical spotlighting on a black stage keeps pale figures legible even in crowded compositions.
+  craft_zh: 黑场配舞台追光，画面再挤，白色人影也层次分明。
+  styles:
+  - surreal
+  - retro
+  techniques:
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1uwx3hp/angelic_visions/
+  media:
+    thumb: https://external-preview.redd.it/MDYzY2kwZDAyY2RoMYzmka_7xzNGZUuhwtyUMRJUdE5RIRw5MPwoyrvDbLt7.png?width=640&crop=smart&format=pjpg&auto=webp&s=956c55ffd91fff7b9b8579854788d49040e6b485
+    video: https://v.redd.it/0eb9s8i02cdh1/CMAF_360.mp4
+    duration: 20
+    width: 714
+    height: 1280
+    video_hd: https://v.redd.it/0eb9s8i02cdh1/CMAF_720.mp4
+  metrics:
+    likes: 1261
+- id: hauntedplayback-1wwo7uu
+  model: midjourney-video
+  version: '8.2'
+  category: worlds
+  mode: image
+  access: none
+  title: Palace halls and rooms flooded by ocean waves
+  title_zh: 海水灌满宫殿与房间的梦境
+  url: https://www.reddit.com/r/midjourney/comments/1wwo7uu/flooded_rooms/
+  author: HauntedPlayback
+  author_name: HauntedPlayback
+  platform: reddit
+  date: '2026-10-03'
+  description: A 93-second vertical montage of ornate halls, archways and quiet rooms filling with rolling sea and clouds. Made with Midjourney (the creator notes V8.2) and set to music the creator wrote.
+  description_zh: 93 秒竖屏超现实组画：华丽的大厅、拱门和安静的房间里涌进翻滚的海浪与云层。用 Midjourney 制作（作者标注 V8.2），配乐是作者自己写的。
+  craft: Framing an impossible sea inside doorways and arches gives the montage a shared anchor.
+  craft_zh: 用门框和拱门框住不该出现的大海，整组画面就有了统一的视觉支点。
+  styles:
+  - surreal
+  - illustration
+  techniques:
+  - soundtrack
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1wwo7uu/flooded_rooms/
+  media:
+    thumb: https://external-preview.redd.it/aG1oY25mbDZmOXRoMUATM9FunrhmRcSd3-X_eJ8933QI_c2gH-uDKSMevmfs.png?width=640&crop=smart&format=pjpg&auto=webp&s=9aa22184e6ab7b4e7ca98c93e3572ae9ab58c38d
+    video: https://v.redd.it/k423uvk6f9th1/CMAF_360.mp4
+    duration: 93
+    width: 1080
+    height: 1920
+    video_hd: https://v.redd.it/k423uvk6f9th1/CMAF_1080.mp4
+  metrics:
+    likes: 1185
+- id: mysticlinear-1vd15nn
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Cobalt-blue retro dream of pyramids and rituals
+  title_zh: 钴蓝色复古梦境里的金字塔与仪式
+  url: https://www.reddit.com/r/midjourney/comments/1vd15nn/the_inner_ego/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-08-01'
+  description: 'A 34-second vertical string of dream images: a cloth-like pyramid behind a sun-masked child, a face stitched like fabric and white-robed dancers under blue light.'
+  description_zh: 34 秒竖屏梦境短片：帆布似的金字塔前站着戴太阳面具的孩子，还有脸上像缝了线的女子和蓝光里起舞的白衣人。
+  craft: Holding one cobalt key color across unrelated scenes makes them feel like a single memory.
+  craft_zh: 不相干的场景统一压成钴蓝主色，看起来就像同一段记忆。
+  styles:
+  - surreal
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1vd15nn/the_inner_ego/
+  media:
+    thumb: https://external-preview.redd.it/a3RlOTZ5d2JldWdoMUzgDPo9FmmIIVRviULFtfYdUnDjvrQZ3fr6IGdcAQTC.png?width=320&crop=smart&format=pjpg&auto=webp&s=836e1b9a094944cac5fe1d339a0e60f5e1fdc86b
+    video: https://v.redd.it/vcm2fh1ceugh1/CMAF_360.mp4
+    duration: 34
+    width: 480
+    height: 854
+    video_hd: https://v.redd.it/vcm2fh1ceugh1/CMAF_480.mp4
+  metrics:
+    likes: 1160
+- id: metr0punk-1vqe2o2
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Office night turns to chaos in found footage
+  title_zh: 伪纪录影像里办公室突然大乱
+  url: https://www.reddit.com/r/midjourney/comments/1vqe2o2/meridian_group_742_pm/
+  author: metr0punk
+  author_name: metr0punk
+  platform: reddit
+  date: '2026-08-17'
+  description: A 13-second vertical found-footage clip in which a late evening in an open-plan office breaks into panic as paper piles up and flies.
+  description_zh: 13 秒竖屏伪纪录片段：傍晚的开放式办公室突然陷入恐慌，纸张成堆翻涌、满天乱飞。
+  craft: Flat fluorescent light and drained color sell the look of recovered camcorder footage.
+  craft_zh: 平淡的日光灯加褪掉的色彩，让画面像找回来的旧录像。
+  styles:
+  - documentary
+  - retro
+  - surreal
+  techniques:
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1vqe2o2/meridian_group_742_pm/
+  media:
+    thumb: https://external-preview.redd.it/ZGl4dTFjeGY0dWpoMabPyNlarB4_INzJFhI7A97mH4rLkIsQwgalKLNbMwML.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=28e4c84c53f577f542f9bb5c3e1369c048a94fa7
+    video: https://v.redd.it/0kvgi0zf4ujh1/CMAF_360.mp4
+    duration: 13
+    width: 1080
+    height: 1920
+    video_hd: https://v.redd.it/0kvgi0zf4ujh1/CMAF_1080.mp4
+  metrics:
+    likes: 1150
+- id: mueducationresearch-1twcn1j
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Impressionist village painting comes alive with mirrored crowds
+  title_zh: 印象派油画村庄里的镜像人群
+  url: https://www.reddit.com/r/midjourney/comments/1twcn1j/hello_is_what_a_mirror_says/
+  author: mueducationresearch
+  author_name: mueducationresearch
+  platform: reddit
+  date: '2026-06-04'
+  description: A 74-second vertical piece rendered like thick impressionist oil paint, moving from lakeside crowds and their reflections to narrow alleys and packed hillside stairs.
+  description_zh: 74 秒竖屏短片，画面像厚涂的印象派油画：从湖边人群和水中倒影，走到窄巷和挤满人的山坡石阶。
+  craft: Keeping the impasto texture consistent while the view wanders turns a painting into a place.
+  craft_zh: 镜头四处游走时始终保持厚涂笔触，油画就成了能走进去的地方。
+  styles:
+  - illustration
+  - surreal
+  techniques:
+  - multishot
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1twcn1j/hello_is_what_a_mirror_says/
+  media:
+    thumb: https://external-preview.redd.it/Z3hlcHRrazZ4NjVoMWuO9TyC17nT0DubhWdAuHxIJOZqSqOV4XMKgZd3xQOA.png?width=640&crop=smart&format=pjpg&auto=webp&s=b90600ab214454f8a054e096f1fcd606bde09edd
+    video: https://v.redd.it/0ess9c07x65h1/CMAF_360.mp4
+    duration: 74
+    width: 716
+    height: 1280
+    video_hd: https://v.redd.it/0ess9c07x65h1/CMAF_720.mp4
+  metrics:
+    likes: 1123
+- id: frontbackend-1uo146e
+  model: midjourney-video
+  version: ''
+  category: history
+  mode: image
+  access: none
+  title: Ancient Roman life presented as restored footage
+  title_zh: 像修复老影像一样看古罗马日常
+  url: https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/
+  author: frontbackend
+  author_name: frontbackend
+  platform: reddit
+  date: '2026-07-05'
+  description: 'A concept of about eight and a half minutes that treats ancient Rome like recovered film: army camps, painted street fronts and a man tending his donkey, with captions.'
+  description_zh: 约八分半的概念片，把古罗马做成像修复出来的老影像：军营、写着字的临街墙面、照料驴子的男人，还配了字幕。
+  craft: Grain, muted color and captions turn invented scenes into a convincing archive documentary.
+  craft_zh: 颗粒感、低饱和色彩再加字幕，虚构场景就像一部可信的档案纪录片。
+  styles:
+  - documentary
+  - retro
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/
+  media:
+    thumb: https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&crop=smart&format=pjpg&auto=webp&s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb
+    video: https://v.redd.it/hhxw3khcoebh1/CMAF_360.mp4
+    duration: 506
+    width: 1080
+    height: 1080
+    video_hd: https://v.redd.it/hhxw3khcoebh1/CMAF_1080.mp4
+  metrics:
+    likes: 1118
+- id: negrocollegefund-1s0as44
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Lone traveler crosses snowfields beneath giant planets
+  title_zh: 巨大行星下独行万年的旅人
+  url: https://www.reddit.com/r/midjourney/comments/1s0as44/a_10000_year_journey_to_find_you/
+  author: NegroCollegeFund
+  author_name: NegroCollegeFund
+  platform: reddit
+  date: '2026-03-22'
+  description: A two-minute animated short following a young woman in a space suit across snowy ground, under towering clouds and enormous planets.
+  description_zh: 两分钟动画短片：穿宇航服的年轻女子走过雪原，头顶是高耸的云团和大得离谱的行星。
+  craft: Placing one small lone figure against towering clouds and huge planets sells the scale.
+  craft_zh: 让一个小小的身影独自面对高耸的云团和巨大行星，尺度感一下就出来了。
+  styles:
+  - illustration
+  - anime
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1s0as44/a_10000_year_journey_to_find_you/
+  media:
+    thumb: https://external-preview.redd.it/em5jNjc5emdqaXFnMQz2NdZVPV7EPZq3LyITYY27aZLlydHWQFCizgMQu3kz.png?width=640&crop=smart&format=pjpg&auto=webp&s=0098b1c2d8686bc00dd361856182cae46956c2d1
+    video: https://v.redd.it/awvmj98niiqg1/CMAF_360.mp4
+    duration: 122
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/awvmj98niiqg1/CMAF_1080.mp4
+  metrics:
+    likes: 1082
+- id: metr0punk-1y33q7q
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Suburban disaster footage hints at an adversary
+  title_zh: 郊区灾难录像暗示神秘对手
+  url: https://www.reddit.com/r/midjourney/comments/1y33q7q/brunswick_west/
+  author: metr0punk
+  author_name: metr0punk
+  platform: reddit
+  date: '2026-11-22'
+  description: 'A 25-second vertical found-footage sequence: a crumpled sedan, a plane flying low over rooftops and a wall poster naming ''The Adversary''.'
+  description_zh: 25 秒竖屏伪纪录片段：撞扁的轿车、低空掠过屋顶的飞机，还有墙上写着 THE ADVERSARY 的海报。
+  craft: Plain snapshot framing lets a few off details carry the whole mystery.
+  craft_zh: 用随手一拍的普通构图，让几处反常细节撑起整个悬念。
+  styles:
+  - documentary
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1y33q7q/brunswick_west/
+  media:
+    thumb: https://external-preview.redd.it/bnZka25tcDE2OTNpMaS99f1CJ50mmzTquVdPmdqrjU3Y4YDcrU6IjnLpB88e.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=3dedbd0eb66df2e2e2f076decc14cc0f89f368ef
+    video: https://v.redd.it/4ht85qr1693i1/CMAF_360.mp4
+    duration: 25
+    width: 1080
+    height: 1920
+    video_hd: https://v.redd.it/4ht85qr1693i1/CMAF_1080.mp4
+  metrics:
+    likes: 930
+- id: danielwrbg-1qa5ip2
+  model: midjourney-video
+  version: ''
+  category: social
+  mode: image
+  access: none
+  title: Ruined palace bedroom restores itself over water
+  title_zh: 破败宫廷卧室自动修复如新
+  url: https://www.reddit.com/r/midjourney/comments/1qa5ip2/bedroom_restoration/
+  author: danielwrbg
+  author_name: danielwrbg
+  platform: reddit
+  date: '2026-01-11'
+  description: A 17-second vertical restoration time-lapse in which a crumbling vaulted room rebuilds into a gilded bedchamber with a glass floor over glowing water.
+  description_zh: 17 秒竖屏“修复延时”：破败的拱顶房间一步步变成金碧辉煌的寝宫，玻璃地板下透出发光的水面。
+  craft: A near-fixed viewpoint makes the before-and-after transformation instantly readable.
+  craft_zh: 机位基本锁死，前后变化一眼就能看懂。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - transition
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1qa5ip2/bedroom_restoration/
+  media:
+    thumb: https://external-preview.redd.it/cGlob2lsNHRhcmNnMa2E-4NsxqgY6PQg6K1870foDWQ44aAxCwt06Byxx-ka.png?width=640&crop=smart&format=pjpg&auto=webp&s=94072ebd818e80dccb09da639635b43164921709
+    video: https://v.redd.it/9lm2z0itarcg1/CMAF_360.mp4
+    duration: 17
+    width: 1080
+    height: 1840
+    video_hd: https://v.redd.it/9lm2z0itarcg1/CMAF_1080.mp4
+  metrics:
+    likes: 833
+- id: mysticlinear-1yml5zj
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Driver's view of overpasses stacking into a vortex
+  title_zh: 开车时立交桥层层叠成漩涡
+  url: https://www.reddit.com/r/midjourney/comments/1yml5zj/overwhelmed/
+  author: MysticLinear
+  author_name: MysticLinear
+  platform: reddit
+  date: '2026-12-16'
+  description: A 20-second vertical first-person drive where ramps and overpasses multiply and wrap around the windshield until the city seems to close in.
+  description_zh: 20 秒竖屏第一视角驾驶：匝道和高架桥不断叠加，绕着挡风玻璃往里收，整座城市像要压过来。
+  craft: Escalating the road geometry shot by shot turns one driving POV into a picture of overload.
+  craft_zh: 让道路结构一镜比一镜复杂，一个开车视角就成了“不堪重负”的画面比喻。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - vertical
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1yml5zj/overwhelmed/
+  media:
+    thumb: https://external-preview.redd.it/cG81YnpvNDJwejdpMYRGRSFiCP4MdOzqKILrs5DIzQoM1UtoEap5eP9DODPY.png?width=640&crop=smart&format=pjpg&auto=webp&s=69e4a7b9a4065143b826383d6418b182a12e69b9
+    video: https://v.redd.it/pe9w7292pz7i1/CMAF_360.mp4
+    duration: 20
+    width: 714
+    height: 1280
+    video_hd: https://v.redd.it/pe9w7292pz7i1/CMAF_720.mp4
+  metrics:
+    likes: 302
+- id: uisato-1y6zr5q
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Spacecraft drifts toward a glowing black hole
+  title_zh: 飞船驶向发光的黑洞吸积盘
+  url: https://www.reddit.com/r/midjourney/comments/1y6zr5q/look_how_far_weve_come/
+  author: uisato
+  author_name: uisato
+  platform: reddit
+  date: '2026-11-27'
+  description: A 30-second short that pairs sweeping black-hole vistas with a craft skimming through amber gas, with short lines of text on screen.
+  description_zh: 30 秒短片：壮阔的黑洞全景配上穿行在琥珀色气流中的飞行器，画面带简短字幕。
+  craft: Alternating a vast, still wonder with close passes of a small ship builds scale and tension.
+  craft_zh: 宏大静止的奇观和小飞船的近景掠过交替剪辑，尺度感和紧张感都有了。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1y6zr5q/look_how_far_weve_come/
+  media:
+    thumb: https://external-preview.redd.it/ZzFreW44YTAzNzRpMUdVC1bO4GdlCYwWtkTJEZ-AvaRMbBC_TBTmkVkDn7MU.png?width=640&crop=smart&format=pjpg&auto=webp&s=4df14ef0870fb1739acc6707d1df10ab26d55b6b
+    video: https://v.redd.it/b8xzi1fy274i1/CMAF_360.mp4
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/b8xzi1fy274i1/CMAF_1080.mp4
+  metrics:
+    likes: 252
+- id: metr0punk-1y4ci9b
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Eerie hillside gathering and hazmat crew at estate
+  title_zh: 庄园里的诡异聚会与防护服人员
+  url: https://www.reddit.com/r/midjourney/comments/1y4ci9b/warrawong_estate/
+  author: metr0punk
+  author_name: metr0punk
+  platform: reddit
+  date: '2026-11-24'
+  description: A 25-second vertical found-footage vignette of a dark-clad crowd beside rows of white chairs, then people in protective suits tending an old man in a wheelchair.
+  description_zh: 25 秒竖屏伪纪录片段：白椅子旁聚着一群穿深色衣服的人，接着穿防护服的人围着一位坐轮椅的老人。
+  craft: Never explaining the event lets faded, documentary-looking shots do the unsettling work.
+  craft_zh: 全程不解释发生了什么，单靠褪色的纪实画面制造不安。
+  styles:
+  - documentary
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1y4ci9b/warrawong_estate/
+  media:
+    thumb: https://external-preview.redd.it/dGt6dXc3bG80azNpMZxsOw7FiBfj1ocsCltWCmFnuSfo0EpvE6qseis6DqcS.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=ef55a9c75c1061e2d5a481f00fcc8028eb8d10e1
+    video: https://v.redd.it/4u0y7nmo4k3i1/CMAF_360.mp4
+    duration: 25
+    width: 1080
+    height: 1920
+    video_hd: https://v.redd.it/4u0y7nmo4k3i1/CMAF_1080.mp4
+  metrics:
+    likes: 205
+- id: protec_my_balls-1yp2bn6
+  model: midjourney-video
+  version: ''
+  category: action
+  mode: image
+  access: none
+  title: Red-coated fighter battles across a smoky rooftop
+  title_zh: 红衣战士在硝烟屋顶激战
+  url: https://www.reddit.com/r/midjourney/comments/1yp2bn6/smoke_break/
+  author: Protec_My_Balls
+  author_name: Protec_My_Balls
+  platform: reddit
+  date: '2026-12-20'
+  description: 'A one-minute anime action short: a fighter in a red hooded coat and pink lenses scraps across a burning city rooftop, then the scene turns to a dark face-off with a green-goggled man.'
+  description_zh: 一分钟动画打斗短片：戴粉色镜片的红衣人在硝烟弥漫的城市屋顶腾挪厮杀，随后切到暗处与绿光护目镜男子对峙。
+  craft: Bold signature colors (red coat, pink lenses, green optics) keep characters readable through busy action.
+  craft_zh: 给角色各配一个强对比色（红外套、粉镜片、绿光目镜），打得再乱也认得清。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1yp2bn6/smoke_break/
+  media:
+    thumb: https://external-preview.redd.it/aGswZXVqNnl5bDhpMRjAj6rBpkllKcOU4eY82z3P_YSdEUAqpylIF4Vjpqx2.png?width=640&crop=smart&format=pjpg&auto=webp&s=4dee9d292c6c9551903d03bfaac0b50a2a9cdf91
+    video: https://v.redd.it/kdha9yfyyl8i1/CMAF_360.mp4
+    duration: 59
+    width: 1280
+    height: 720
+    video_hd: https://v.redd.it/kdha9yfyyl8i1/CMAF_720.mp4
+  metrics:
+    likes: 192
+- id: sharpdress176-1yndh2n
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Ringed alien ship charges above a restless ocean
+  title_zh: 环形外星飞船悬在怒海上蓄能
+  url: https://www.reddit.com/r/midjourney/comments/1yndh2n/tsu/
+  author: SharpDress176
+  author_name: SharpDress176
+  platform: reddit
+  date: '2026-12-17'
+  description: 'A 16-second shot drawn from the creator''s nightmare about tsunami-launching invaders: a giant ringed craft hovers over the sea, gathers energy and erupts in white light.'
+  description_zh: 16 秒短镜头，取材自作者一场外星飞船放出海啸的噩梦：巨大的环形飞船悬在海面上蓄能，随后爆成一片白光。
+  craft: A steady horizon and a slow charge-up let the ship carry all the dread.
+  craft_zh: 海平线稳稳不动，只让飞船慢慢蓄能，压迫感全靠它。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - onetake
+  quality: 4
+  watch_url: https://www.reddit.com/r/midjourney/comments/1yndh2n/tsu/
+  media:
+    thumb: https://external-preview.redd.it/cmJpYXZqcmJvNjhpMTqJ4FYAciGtjKlcaP3SfHJA34kLiRd_m-bnEOcXAZsb.png?width=640&crop=smart&format=pjpg&auto=webp&s=05c6fabdb2e08c7ef75e583cbf4baaab3b38ab48
+    video: https://v.redd.it/zsoqfzqbo68i1/CMAF_360.mp4
+    duration: 16
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/zsoqfzqbo68i1/CMAF_1080.mp4
+  metrics:
+    likes: 160
+- id: garywray-1yhu8p2
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Monochrome future of colossal ships and silhouettes
+  title_zh: 黑白未来里巨型飞船下的人影
+  url: https://www.reddit.com/r/midjourney/comments/1yhu8p2/in_the_future/
+  author: GaryWray
+  author_name: GaryWray
+  platform: reddit
+  date: '2026-12-10'
+  description: A 101-second black-and-white montage in which enormous craft and industrial platforms loom over tiny groups of people.
+  description_zh: 101 秒黑白组画：庞大的飞船和工业平台，压在三三两两的小人影上方。
+  craft: Tiny human figures in high-contrast monochrome give every structure monumental scale.
+  craft_zh: 黑白高反差里放几个小人影，每座建筑都显得无比庞大。
+  styles:
+  - cyber
+  - retro
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1yhu8p2/in_the_future/
+  media:
+    thumb: https://external-preview.redd.it/d2JocnlxM2t3czZpMQkPj590OZ1EwX8iWw49ag_ozJDMc3_RLZWMm2dTehIh.png?width=640&crop=smart&format=pjpg&auto=webp&s=dcf92130cb65e6ebdaafea1feff47584fe13d56a
+    video: https://v.redd.it/68hohe3kws6i1/CMAF_360.mp4
+    duration: 101
+    width: 1080
+    height: 1080
+    video_hd: https://v.redd.it/68hohe3kws6i1/CMAF_1080.mp4
+  metrics:
+    likes: 121
+- id: slave_human-1yjlqsh
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Dark citadel and knight under a shattering sky
+  title_zh: 天空碎裂下的黑暗城堡与骑士
+  url: https://www.reddit.com/r/midjourney/comments/1yjlqsh/the_day_the_sky_shattered_226/
+  author: Slave_Human
+  author_name: Slave_Human
+  platform: reddit
+  date: '2026-12-13'
+  description: 'A 29-second vertical dark-fantasy sequence: a fortress on a cliff, an armored knight holding up a flame and lightning striking across the curve of a planet.'
+  description_zh: 29 秒竖屏暗黑奇幻片段：崖上的要塞、高举火焰的铠甲骑士，还有劈过星球弧面的闪电。
+  craft: One warm flame against cold blue storm light pulls the eye straight to the hero.
+  craft_zh: 冷蓝风暴里只留一点暖色火光，视线自然落在主角身上。
+  styles:
+  - fantasy
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/midjourney/comments/1yjlqsh/the_day_the_sky_shattered_226/
+  media:
+    thumb: https://external-preview.redd.it/MDUweTdxd2MzOTdpMTewcPAmtjetZ5t-ZRQnVH1bsiFBOjh41QKmoihuMRlu.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=6ef0892486f5b00ee2587edd77493c14068eaf3e
+    video: https://v.redd.it/4dfjva4d397i1/CMAF_360.mp4
+    duration: 29
+    width: 1080
+    height: 1440
+    video_hd: https://v.redd.it/4dfjva4d397i1/CMAF_1080.mp4
+  metrics:
+    likes: 109

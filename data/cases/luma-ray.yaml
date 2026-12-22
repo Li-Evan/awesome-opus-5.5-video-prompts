@@ -1,0 +1,412 @@
+entries:
+- id: shadelurk-120889
+  model: luma-ray
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: FPV camera chases a flying mecha through combat
+  title_zh: 穿越机视角追拍高速飞行机甲
+  url: https://x.com/ShadeLurk/status/2000998102724120889
+  author: ShadeLurk
+  author_name: ShadeLurk
+  platform: x
+  date: '2025-12-16'
+  description: A humanoid combat robot jets, twists and unloads missiles while the view chases it from behind at racing-drone speed. Luma Ray3 made it from a prompt split into camera, action, effects, atmosphere and technical lines, shared in the post.
+  description_zh: 人形战斗机器人喷射翻滚、倾泻导弹，镜头像穿越机一样从身后紧追。用 Luma Ray3 生成，帖子里给出按镜头、动作、特效、氛围、技术分项写的提示词。
+  craft: Give the camera its own block, spelling out how it chases, weaves and jumps to close-ups of hands and weapons.
+  craft_zh: 把镜头单独写一栏：怎么从后面追、怎么左右晃、什么时候切手部和武器特写。
+  styles:
+  - cyber
+  - cg3d
+  techniques:
+  - camera
+  - structured
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2000997613475434496/img/q_EP-t__iXhV4JK5.jpg
+    video: https://video.twimg.com/amplify_video/2000997613475434496/vid/avc1/480x270/UGR5jA9Mb_cehsyh.mp4?tag=21
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2000997613475434496/vid/avc1/1280x720/OfxbVKGjGScCC3hp.mp4?tag=21
+  metrics:
+    bookmarks: 75
+    likes: 346
+    views: 14373
+- id: ludoviccreator-883852
+  model: luma-ray
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Cyborg woman waits by a vending machine in rain
+  title_zh: 雨夜贩卖机旁的机械面孔女子
+  url: https://x.com/LudovicCreator/status/1990166757470883852
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-11-16'
+  description: A woman with a metallic faceplate leans beside a glowing vending machine while neon signs shine off the wet street and a figure passes in the distance. A Luma Ray3 clip with its prompt in the post.
+  description_zh: 戴金属面甲的女子倚在发光的贩卖机旁，湿漉漉的街面映着霓虹，远处有人影走过。Luma Ray3 生成，帖子里附提示词。
+  craft: Anchor a busy neon street with one still foreground silhouette so the depth reads at once.
+  craft_zh: 用一个静止的前景剪影压住繁杂的霓虹街景，层次一下就分开了。
+  styles:
+  - cyber
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1990166737090744321/pu/img/YCiVSXysX_XbNdIo.jpg
+    video: https://video.twimg.com/ext_tw_video/1990166737090744321/pu/vid/avc1/480x270/l9XY6zygGITmlI1E.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1990166737090744321/pu/vid/avc1/1280x720/VbAt50GINMX9klNy.mp4?tag=12
+  metrics:
+    bookmarks: 50
+    likes: 169
+    views: 7397
+- id: ludoviccreator-640373
+  model: luma-ray
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Motorcycle flees armored vehicles through empty city streets
+  title_zh: 黑色摩托在空城街头被装甲车追击
+  url: https://x.com/LudovicCreator/status/1997776903948640373
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-12-07'
+  description: A black bike throws sparks through a corner, an armoured convoy closes in and the view jumps to an overhead shot of the crossing. Made with Luma Ray3 from the long chase prompt in the post.
+  description_zh: 黑色摩托擦着火花过弯，装甲车队紧追不舍，随后镜头切到俯瞰路口的航拍。用 Luma Ray3 生成，帖子附完整追车提示词。
+  craft: Write a chase as a chain of camera moves, from push-in to whip arc to overhead, to get a multi-shot rhythm in one clip.
+  craft_zh: 把追车写成一串运镜：推近、甩弧、俯拍，一条片段里就有多镜头的节奏。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1997776882788417536/pu/img/ySdfXWKL7U1mqNxB.jpg
+    video: https://video.twimg.com/ext_tw_video/1997776882788417536/pu/vid/avc1/480x270/37z3bKrM9ePKCW55.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1997776882788417536/pu/vid/avc1/1280x720/MQuBXJ3cCGu8RfYP.mp4?tag=12
+  metrics:
+    bookmarks: 63
+    likes: 156
+    views: 7903
+- id: ludoviccreator-927193
+  model: luma-ray
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Lone biker reaches an abandoned desert gas station
+  title_zh: 独行骑手驶入荒漠废弃加油站
+  url: https://x.com/LudovicCreator/status/1980729576624927193
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-10-21'
+  description: A motorcyclist rides a cracked highway at golden hour, pulls up at a rusting station and ends in a close-up with the helmet off. Luma Ray3, with the drone-shot prompt in the post.
+  description_zh: 黄昏时分，骑手沿开裂的公路驶来，停在锈迹斑斑的加油站，最后摘下头盔露出脸。Luma Ray3 生成，帖子里有完整提示词。
+  craft: Move from a wide aerial approach to a held close-up so the character reveal feels earned.
+  craft_zh: 先用航拍大景交代来路，再停在脸部特写上，人物亮相更有分量。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1980729553585643520/pu/img/UZSNn04K_UtFVxFt.jpg
+    video: https://video.twimg.com/ext_tw_video/1980729553585643520/pu/vid/avc1/480x270/RSdWlNrmknVTPdVC.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1980729553585643520/pu/vid/avc1/1280x720/rfIHBNqX-KzZIotq.mp4?tag=12
+  metrics:
+    bookmarks: 61
+    likes: 149
+    views: 5971
+- id: kanaworks_ai-408677
+  model: luma-ray
+  version: '3'
+  category: worlds
+  mode: image
+  access: post
+  title: Six models animate a Pegasus herd under stars
+  title_zh: 六个模型同画星空天马群
+  url: https://x.com/KanaWorks_AI/status/1968937683415408677
+  author: KanaWorks_AI
+  author_name: KANA｜東京AI映像
+  platform: x
+  date: '2025-09-19'
+  description: A shonen-style herd of winged horses races over a glowing sea, rendered by Seedance Pro 1, Veo 3, Ray3, Kling 2.1, Runway Gen-4 and Hailuo 02 from one prompt and one start frame. Each model's best of five takes is shown.
+  description_zh: 白色天马群踏着发光的海面冲向星空，分别由 Ray3、可灵 2.1、Hailuo 02、Veo 3、Runway Gen-4 和 Seedance Pro 1 用同一提示词、同一首帧生成，各跑 5 次只放最好的一条。
+  craft: Compare models fairly by fixing both the prompt and the start frame and keeping the best of several runs.
+  craft_zh: 比模型时固定提示词和首帧，每个跑几次取最好，结果才可比。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - camera
+  - compare
+  - reference
+  tools:
+  - kling
+  - veo
+  - runway
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1968935212735414273/img/lNXUMJxK8ywjqEEC.jpg
+    video: https://video.twimg.com/amplify_video/1968935212735414273/vid/avc1/480x270/tm93_snpYdAYLoCb.mp4?tag=21
+    duration: 44
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1968935212735414273/vid/avc1/1280x720/1htSnaWervrULFSi.mp4?tag=21
+  metrics:
+    bookmarks: 37
+    likes: 140
+    views: 7750
+- id: ludoviccreator-083833
+  model: luma-ray
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Giant brush kanji slam around a lone swordsman
+  title_zh: 巨大毛笔字砸向孤身剑士
+  url: https://x.com/LudovicCreator/status/1971247091688083833
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-09-25'
+  description: A caped warrior stands on a ruined field with a sword planted while ink lines burst outward and huge brush characters crash across the frame like a manga finishing move. Luma Ray3, prompt in the post.
+  description_zh: 披风剑士拄剑立于残破战场，墨色速度线向外炸开，大号毛笔字轰然拍进画面，像漫画放大招。Luma Ray3 生成，帖子里有提示词。
+  craft: Ask for manga devices such as speed lines and slamming lettering to stage an ultimate-attack reveal.
+  craft_zh: 直接要漫画速度线和砸屏大字，就能做出放大招的气势。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1971247071282794497/pu/img/QJZMltKAmMQlxyMB.jpg
+    video: https://video.twimg.com/ext_tw_video/1971247071282794497/pu/vid/avc1/480x270/oFTkJqbVsK7WBFv1.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1971247071282794497/pu/vid/avc1/1280x720/kcjV0u8UkNzqc9sB.mp4?tag=12
+  metrics:
+    bookmarks: 46
+    likes: 108
+    views: 4879
+- id: ludoviccreator-682967
+  model: luma-ray
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Ice palace shatters around the word FRACTURE
+  title_zh: 冰宫崩裂中浮现 FRACTURE 大字
+  url: https://x.com/LudovicCreator/status/1986365462217682967
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-11-06'
+  description: A crystalline ice palace breaks apart in floating shards while the word FRACTURE forms in the mist and swells toward the viewer. Made with Luma Ray3; the prompt is in the post.
+  description_zh: 晶莹的冰宫缓缓崩塌，冰屑四溅，雾气里浮现出 FRACTURE 字样并向镜头逼近。Luma Ray3 生成，帖子里附提示词。
+  craft: Make on-screen text part of the action, letting cracks and debris shape and break the letters.
+  craft_zh: 让画面文字参与动作，由裂纹和碎冰塑出字形再打碎。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - slowmo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1986365439811698688/pu/img/mGxNPZxCKcbU1qYO.jpg
+    video: https://video.twimg.com/ext_tw_video/1986365439811698688/pu/vid/avc1/480x270/sCvwkHIaoVrwMyB5.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1986365439811698688/pu/vid/avc1/1280x720/bacw7MHwDE032p7c.mp4?tag=12
+  metrics:
+    bookmarks: 43
+    likes: 108
+    views: 5049
+- id: ludoviccreator-014659
+  model: luma-ray
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Rooftop swordswoman overlooks a neon city under red sky
+  title_zh: 天台上的佩刀少女俯瞰霓虹之城
+  url: https://x.com/LudovicCreator/status/1995602579452014659
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-12-01'
+  description: Seen from behind, a long-haired girl with a glowing katana on her back watches drones and giant screens fill a future Tokyo beneath a crimson sky as the view creeps closer. Luma Ray3, prompt in the post.
+  description_zh: 长发少女背着发光的刀站在天台边，镜头从背后缓缓推近，绯红天空下是布满无人机和巨幅屏幕的未来东京。Luma Ray3 生成，帖子里有提示词。
+  craft: Frame the hero from behind and push in slowly so the city does the storytelling.
+  craft_zh: 从背后拍主角、镜头慢推，让城市替你讲故事。
+  styles:
+  - cyber
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1995602555728977920/pu/img/grZx-b0TsK8xkzja.jpg
+    video: https://video.twimg.com/ext_tw_video/1995602555728977920/pu/vid/avc1/480x270/Hn2YFJNtscpjjcnF.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1995602555728977920/pu/vid/avc1/1280x720/3b-CcgJycoNc9B8E.mp4?tag=12
+  metrics:
+    bookmarks: 22
+    likes: 86
+    views: 4927
+- id: ludoviccreator-072882
+  model: luma-ray
+  version: '3'
+  category: worlds
+  mode: text
+  access: post
+  title: Dusk falls over old Japanese rooftops in timelapse
+  title_zh: 日本老街屋顶从黄昏到入夜
+  url: https://x.com/LudovicCreator/status/1987630042185072882
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-11-09'
+  description: A locked wide view over tiled roofs, hanging laundry and a distant train as lanterns and windows light up and the sky cools from pink to blue. A Luma Ray3 timelapse with the prompt in the post.
+  description_zh: 固定大景俯看瓦顶、晾晒的衣物和远处电车，天色由粉转蓝，灯笼和窗户一盏盏亮起。Luma Ray3 做的延时片段，帖子里附提示词。
+  craft: Hold the camera still and ask for a timelapse so all the change comes from the light.
+  craft_zh: 镜头固定不动、要延时效果，让变化全部来自光线。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1987630022648045568/pu/img/pdAnPNmwpzWp5xBm.jpg
+    video: https://video.twimg.com/ext_tw_video/1987630022648045568/pu/vid/avc1/480x270/TgbkcMGb6IL2uzg0.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1987630022648045568/pu/vid/avc1/1280x720/9yxNTAT3WQFmdOrW.mp4?tag=12
+  metrics:
+    bookmarks: 23
+    likes: 70
+    views: 5511
+- id: ludoviccreator-216816
+  model: luma-ray
+  version: '3'
+  category: worlds
+  mode: text
+  access: post
+  title: Color-shifting forest surrounds a man and his shadows
+  title_zh: 变色森林里与影子同行
+  url: https://x.com/LudovicCreator/status/1992703471368216816
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-11-23'
+  description: A figure in a long coat enters a misty forest of hanging roots whose leaves turn from red to blue to green while shadows ahead echo him. Luma Ray3; the prompt is in the post.
+  description_zh: 男子走进雾气弥漫、藤根倒垂的森林，树叶由红变蓝再变绿，前方有像他的影子在游走。Luma Ray3 生成，帖子里有提示词。
+  craft: Tie a palette change to each step so a single shot still feels like it progresses.
+  craft_zh: 让颜色随脚步变化，单个镜头也有推进感。
+  styles:
+  - surreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1992703452292546561/pu/img/TCbQ8jNWiqP-5iSx.jpg
+    video: https://video.twimg.com/ext_tw_video/1992703452292546561/pu/vid/avc1/480x270/VHtFdU4jLRF6AeRi.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1992703452292546561/pu/vid/avc1/1280x720/EKStlqjUEXbw6i19.mp4?tag=12
+  metrics:
+    bookmarks: 19
+    likes: 66
+    views: 2981
+- id: ludoviccreator-823708
+  model: luma-ray
+  version: '3'
+  category: worlds
+  mode: text
+  access: post
+  title: Monk meditates above misty valleys at sunrise
+  title_zh: 日出云海边打坐的年轻僧人
+  url: https://x.com/LudovicCreator/status/1985640685760823708
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-11-04'
+  description: A young monk sits on a cliff beside fluttering prayer flags as birds settle nearby and fog fills the valleys below. Luma Ray3, with the prompt in the post.
+  description_zh: 年轻僧人盘坐在崖边，经幡在身旁飘动，小鸟落在附近，脚下云雾填满山谷。Luma Ray3 生成，帖子附提示词。
+  craft: Low warm sun over layered mist gives a simple, still scene real depth.
+  craft_zh: 低角度暖阳配层层薄雾，静态场景也很有纵深。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1985640664831328256/pu/img/CtHE8PZUh9p1yENN.jpg
+    video: https://video.twimg.com/ext_tw_video/1985640664831328256/pu/vid/avc1/480x270/Fxo0jO56Ns4auONm.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1985640664831328256/pu/vid/avc1/1280x720/WxFBJd8bM7gUd5Re.mp4?tag=12
+  metrics:
+    bookmarks: 16
+    likes: 60
+    views: 2542
+- id: ludoviccreator-595244
+  model: luma-ray
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Two students stand among drifting petals at sunset
+  title_zh: 夕阳天台花瓣中的少年少女
+  url: https://x.com/LudovicCreator/status/1976203498409595244
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2025-10-09'
+  description: A soft watercolor rooftop moment with a boy and girl in profile as petals float past, lens flares bloom and the view eases closer. Made with Luma Ray3 from the prompt in the post.
+  description_zh: 水彩质感的天台上，少年少女侧身而立，花瓣飘过、光斑闪烁，镜头轻轻推近。用 Luma Ray3 按帖子里的提示词生成。
+  craft: A pale pink-gold palette and a very slow push keep a quiet moment alive.
+  craft_zh: 粉金淡色调配极慢推镜，安静的瞬间也有情绪。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1976203479849816064/pu/img/jzetLVAasXxlDnta.jpg
+    video: https://video.twimg.com/ext_tw_video/1976203479849816064/pu/vid/avc1/480x270/c0OghdvpAhbKwd8T.mp4?tag=12
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1976203479849816064/pu/vid/avc1/1280x720/PLfGufsjq9-BMMXQ.mp4?tag=12
+  metrics:
+    bookmarks: 16
+    likes: 59
+    views: 2712

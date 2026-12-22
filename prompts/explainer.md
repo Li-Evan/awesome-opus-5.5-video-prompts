@@ -1,14 +1,50 @@
 # 🧠 Explainers and Education
 
-[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/explainer.md)
+[← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/explainer.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=explainer)
 
-Science, math, tech and how-it-works videos, often with Manim or narration. 31 prompts, most saved first.
+Science, math, tech and how-it-works videos, often with narration or diagrams. 50 cases, most saved first.
+
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1djz9bwejw">Kling 3.0 and Seedance 2.0 compared with prompts</a></b><br><sub>Kling 3.0 · @赛博聊AI · 🔖 3.7k</sub><br>A vertical stacked comparison that prints each prompt above the Kling 3.0 and Seedance 2.0 results, covering a palace ruler, a blazing monkey deity and a suited gunman.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV15BXHBHEU9/"><img src="https://i2.hdslb.com/bfs/archive/a4f93499cc201441fa58c507f40ba4d31dea59a5.jpg@640w.webp" alt="Pool-float raccoon illustrates six Kling 3.0 tips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv15bxhbheu9">Pool-float raccoon illustrates six Kling 3.0 tips</a></b><br><sub>Kling 3.0 · @AI导演Henry · 🔖 2k</sub><br>A raccoon in a straw hat and sunglasses, lounging on a swim ring with a drink, is the running demo for six hands-on lessons about making AI video with Kling 3.0.</td><td width="33%" valign="top"><a href="https://x.com/enepty/status/2079459279552286905"><img src="https://pbs.twimg.com/amplify_video_thumb/2079459251907678208/img/IQVbiHOIrtLsSXwC.jpg" alt="Paper-cutout time-lapse of a nasi goreng stall" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=enepty-286905">Paper-cutout time-lapse of a nasi goreng stall</a></b><br><sub>Gemini Omni · @enepty · 🔖 824</sub><br>On aged parchment with map lines, a sticker-style cook makes nasi goreng, a stall pops up and crowds follow dotted routes until the tables fill. The creator generated it in Gemini and shared the text prompt.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2084227244533411987"><img src="https://pbs.twimg.com/amplify_video_thumb/2084226947924819968/img/fuXdL1m6LgGMDr4V.jpg" alt="Chunky 3D alphabet lesson with toys and animals" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-411987">Chunky 3D alphabet lesson with toys and animals</a></b><br><sub>Hailuo (MiniMax H3) H3 · @umesh_ai · 🔖 527</sub><br>Glossy 3D letters take turns on a clean studio backdrop; an object such as a beach ball or a walking duckling takes the capital&#x27;s spot, with the word spelled underneath. Made with MiniMax H3, and the prompt is shared with the post.</td><td width="33%" valign="top"><a href="https://x.com/AmbitiousXU/status/1934534276953116942"><img src="https://pbs.twimg.com/amplify_video_thumb/1934533584511279104/img/t4i2Jkql0Nm6aWVt.jpg" alt="Jimeng Camera Moves Shown Beside Each Shot" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ambitiousxu-116942">Jimeng Camera Moves Shown Beside Each Shot</a></b><br><sub>Seedance 3.0 · @AmbitiousXU · 🔖 308</sub><br>Stills of a handbag, a juice bottle and a paper-style doll become five-second Jimeng 3.0 clips with several setups each, the camera wording printed alongside. The creator argues quick cuts beat a single long take.</td><td width="33%" valign="top"><a href="https://x.com/BennyDaBall_OG/status/2124643039654093293"><img src="https://pbs.twimg.com/amplify_video_thumb/2124642242371403777/img/XUxywl9sf3aQmUt2.jpg" alt="MiniMax H3 speed-ups compared with on-screen timings" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bennydaball_og-093293">MiniMax H3 speed-ups compared with on-screen timings</a></b><br><sub>Hailuo (MiniMax H3) H3 · @BennyDaBall_OG · 🔖 170</sub><br>Diner and bakery clips play beside their render timings as the distilled pi-H3 goes up against other MiniMax H3 accelerators. On a single RTX 5090 its 2-step mode made a 5-second 1344x768 clip with audio in 13.3 seconds, against 131.8 for stock H3.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ItsmeAjayKV/status/2116238764695810400"><img src="https://pbs.twimg.com/amplify_video_thumb/2116236229369032704/img/LE2suDHUnhPNiuFS.jpg" alt="Slider comparison of two MiniMax H3 speed-ups" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itsmeajaykv-810400">Slider comparison of two MiniMax H3 speed-ups</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ItsmeAjayKV · 🔖 105</sub><br>A misty valley village plays under a sliding split that compares two acceleration add-ons for MiniMax H3. On an RTX 3090 with 64 GB of RAM, the 6-step Pika H3 Flex finished in 666 seconds, ahead of the 8-step VDN-H3, though the creator liked VDN&#x27;s sound better.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/JoelKwartler/status/1995530996960391612"><img src="https://pbs.twimg.com/amplify_video_thumb/1995530243277533184/img/dYA5H-DY4ILAQdc9.jpg" alt="Same prompts on Runway Gen-2 and Gen-4.5" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=joelkwartler-391612">Same prompts on Runway Gen-2 and Gen-4.5</a></b><br><sub>Runway 4.5 · @JoelKwartler · 🔖 78</sub><br>Stacked clips of a bird, a jogger with an apple and a passing train set Runway&#x27;s 2023 model against Gen-4.5. Both generations ran identical short text prompts, printed on screen.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/nijokestu/status/2133577962238726408"><img src="https://pbs.twimg.com/amplify_video_thumb/2133577165253849088/img/dIyDTpdtGraFHnXs.jpg" alt="Collage first-frame trick, explained visually" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nijokestu-726408">Collage first-frame trick, explained visually</a></b><br><sub>Kling 4.5 · @nijokestu · 🔖 32</sub><br>A vertical explainer sets shot panels beside character and prop sheets on one landscape board used as the first frame in Kling 4.5 Preview. It then shows which film excerpt each panel produced.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/FellMentKE/status/2133581730405908549"><img src="https://pbs.twimg.com/amplify_video_thumb/2133581697128206336/img/jyzqxbI4mWB7szQ5.jpg" alt="One reference board used as Kling&#x27;s first frame" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fellmentke-908549">One reference board used as Kling&#x27;s first frame</a></b><br><sub>Kling 4.5 · @FellMentKE · 🔖 4</sub><br>A captioned walkthrough with its anime sword-fight result. The left half of one sheet holds the character and expressions, the right half the setting, and Kling 4.5 Preview takes the whole sheet as its opening image.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## Code-rendered
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/deedydas/status/2104957026199900220"><img src="https://pbs.twimg.com/amplify_video_thumb/2104956923028402176/img/lBEfj6AOLy3EcRSu.jpg" alt="Four-minute animated explainer on the neocloud business" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deedydas-900220">Four-minute animated explainer on the neocloud business</a></b><br><sub>Claude Opus 5.5 · @deedydas · 🔖 4.4k</sub><br>Soft-gradient slides explain how GPU cloud companies such as CoreWeave make money, from cost layers to internal rate of return. It was built with Opus 5.5 in Claude Code and shared with a workflow covering voice, motion libraries, keyframes and a critic step.</td><td width="33%" valign="top"><a href="https://x.com/xikhar/status/2127886539103609325"><img src="https://pbs.twimg.com/amplify_video_thumb/2127885329940283392/img/BHKj2pdn3uuNLjjv.jpg" alt="Breaking down an AI-built pixel Metroidvania" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xikhar-609325">Breaking down an AI-built pixel Metroidvania</a></b><br><sub>Claude Fable 5.2 · @xikhar · 🔖 3.9k</sub><br>An AI-made explainer walks through the highlighted master prompt, locked reference sheets for characters and rooms, and rounds where builder agents work while critic agents check the result. The game was built with Fable 5.2 and the fal MCP, and the linked full prompt is the one that built the game.</td><td width="33%" valign="top"><a href="https://x.com/claudeai/status/2135097194029949001"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg" alt="Unbroken Dive From Redwood Forest to Single Atoms" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=claudeai-949001">Unbroken Dive From Redwood Forest to Single Atoms</a></b><br><sub>Claude Opus 5.6 · @claudeai · 🔖 1.9k</sub><br>Anthropic&#x27;s demo: Opus 5.6 wrote code for an uninterrupted 98-second magnification that begins among giant redwoods and ends at individual atoms, with an on-screen scale bar tracking each level.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/nickfloats/status/2127906640082948231"><img src="https://pbs.twimg.com/amplify_video_thumb/2127904412240576512/img/P8f9Hh-ZZbcBrqaT.jpg" alt="Claude reverse-engineers a Midjourney look into code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nickfloats-948231">Claude reverse-engineers a Midjourney look into code</a></b><br><sub>Claude Fable · @nickfloats · 🔖 1.5k</sub><br>Given a folder of Midjourney images, Claude Fable hunted for the rules behind their style and filmed the process, from colour analysis through reaction-diffusion rings to a patterned 3D world. The full brief is in the post.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1VxhD6jE5V/"><img src="https://i1.hdslb.com/bfs/archive/592e6c4d16c7faa9a3c3b1ca995f7cdc9258ee8f.jpg@640w.webp" alt="Starship launch and tower catch explainer in code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vxhd6je5v">Starship launch and tower catch explainer in code</a></b><br><sub>Claude Opus 5.5 · @风之谷AI · 🔖 586</sub><br>A one-minute narrated explainer on SpaceX&#x27;s Starship, from the pad at dusk to the tower catch, with visuals and sound coded by Claude Opus 5.5 (Blender, Remotion) and text-to-speech narration. The creator reports about five hours and 18% of a $200 plan&#x27;s weekly limit.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-179741">Animated guide to directing code-made videos</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 473</sub><br>A four-minute animated follow-up to the creator&#x27;s style reel that explains how the pieces were made with Opus 5.5 over several rounds of feedback, sharing prompts and tips such as letting a separate subagent score each draft.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/afrog692245/status/2105355591095108035"><img src="https://pbs.twimg.com/amplify_video_thumb/2105353018103459840/img/QKuLLVuoULrGIONP.jpg" alt="Animated lesson on how AI generates video" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=afrog692245-108035">Animated lesson on how AI generates video</a></b><br><sub>Claude Opus 5.5 · @afrog692245 · 🔖 306</sub><br>A nearly six-minute animated lesson on noise, latent compression and flow matching, with diagrams and Chinese subtitles. The creator says Opus 5.5 made it from a one-sentence request, posted in the replies.</td><td width="33%" valign="top"><a href="https://x.com/CrazyKaomei/status/2132311549654229183"><img src="https://pbs.twimg.com/amplify_video_thumb/2132311014675013632/img/fCpllU9ATmAB4L6D.jpg" alt="Code-only montage in popular explainer channel styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=crazykaomei-229183">Code-only montage in popular explainer channel styles</a></b><br><sub>GPT 6.3 · @CrazyKaomei · 🔖 270</sub><br>A quick mix jumps from an electric motor diagram to a fleet of ancient ships and a sci-fi cargo craft, each drawn like a different explainer channel. It demos the creator&#x27;s open-source explainer skill, rendered purely with code by GPT-6.3 Astra.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agentchengfeng-927525">Fifteen explainer animation styles shown with prompts</a></b><br><sub>Claude Opus 5.5 · @agentchengfeng · 🔖 246</sub><br>A code-rendered sampler of fifteen knowledge-video looks, such as shadow puppetry, picture-book drawing and beat-cut typography, each displayed next to its prompt. Opus 5.5 wrote the animation, while the music comes from stock found online.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=akokoi1-904322">Physics film from double slit to black hole</a></b><br><sub>Claude Opus 5.5 · @akokoi1 · 🔖 125</sub><br>A 76-second film glides from electron interference through the five-petal pattern woven by the line between Earth and Venus to a glowing black hole, with Chinese captions and scale readouts. Opus 5.5 built it in code from a one-line request quoted in the post.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/exitcode0dev/status/2129798514855260301"><img src="https://pbs.twimg.com/amplify_video_thumb/2129751715817893888/img/-alz90gcxrsi-qlt.jpg" alt="One unbroken zoom from silicon atom to orbit" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=exitcode0dev-260301">One unbroken zoom from silicon atom to orbit</a></b><br><sub>Claude Sonnet 5.6 · @exitcode0dev · 🔖 19</sub><br>A single 58-second shot pulls back from chip circuitry to a laptop on a desk, a city and finally Earth, with a scale readout throughout. Claude Sonnet 5.6 wrote all visuals and sound as code, rendered on the creator&#x27;s laptop GPU.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1azsnzkekp">Tiny Glyphs Teach Foreigners Basic Chinese Characters</a></b><br><sub>Claude Opus 5.6 · @逗比国国王</sub><br>A 24-second, 720-frame primer in English for friends abroad, showing how a person with arms spread reads as &#x27;big&#x27; and one more stroke on top makes &#x27;sky&#x27;. Opus 5.6 coded the visuals and synthesised the music; sound effects come from Pixabay.</td>
+</tr>
+</table>
+
+## Code-rendered, with full prompts
 
 ### What is a Transformer, a 12-minute explainer
 
-<a href="https://x.com/dotey/status/2103683057689522564"><img src="https://pbs.twimg.com/amplify_video_thumb/2103682805754388480/img/3sFzGvr0YiE5sXKC.jpg" alt="What is a Transformer, a 12-minute explainer" width="480"></a>
-
-[@dotey](https://x.com/dotey) · 2026-09-26 · 🔖 1.6k · ▶ 165.6k · `Brief` · Remotion · TTS
+[@dotey](https://x.com/dotey) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1.7k · ▶ 195.9k · `Brief` · Remotion · TTS
 
 A 12-minute explainer on Transformers and attention for high school students, one-shot on xhigh; Opus found free Edge TTS for narration and used Remotion with KaTeX.
 
@@ -40,9 +76,7 @@ Surprise me
 
 ### Cocktail recipe motion graphic from one photo
 
-<a href="https://x.com/Ror_Fly/status/2102853258582880547"><img src="https://pbs.twimg.com/amplify_video_thumb/2102853041246347264/img/R5bqQTGaMotWD0xk.jpg" alt="Cocktail recipe motion graphic from one photo" width="480"></a>
-
-[@Ror_Fly](https://x.com/Ror_Fly) · 2026-09-23 · 🔖 1.4k · ▶ 73.6k · `Brief`
+[@Ror_Fly](https://x.com/Ror_Fly) · 2026-09-23 · **Claude Opus 5.5** · 🔖 1.5k · ▶ 82.7k · `Brief`
 
 A 30-second explainer-style recipe animation built in HTML from a single image, pouring each ingredient and measurement from empty glass to finished cocktail.
 
@@ -66,11 +100,11 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 ### Atmospheric circulation lesson in line art
 
-<a href="https://x.com/akokoi1/status/2102606609574941028"><img src="https://pbs.twimg.com/amplify_video_thumb/2102600725981446144/img/CLPpa3fm0WFkm7U1.jpg" alt="Atmospheric circulation lesson in line art" width="480"></a>
-
-[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · 🔖 808 · ▶ 134.5k · `Brief` · TTS · SVG
+[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 821 · ▶ 153.8k · `Brief` · TTS · SVG
 
 A nearly 5-minute line-art lesson on atmospheric circulation for high school geography, with bilingual subtitles, music and TTS narration wired in through a TTS.md doc and .env keys.
+
+> ⚠ Read before pasting into an agent: this prompt asks for API keys.
 
 ```text
 做一个动画，讲解高中地理知识点“大气环流”。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜，字幕用中英双语，解说用TTS，如果 TTS 接口有关闭水印的参数就关掉，文档在TTS.md，API KEY 和音色分别是 .env 里的 APIKEY 和 VOICE，最终视频要能直接导出。
@@ -92,9 +126,7 @@ Make an animation explaining the high school geography topic "atmospheric circul
 
 ### How encryption secures file transfers
 
-<a href="https://x.com/SyntaxDiffusion/status/2103182358635532377"><img src="https://pbs.twimg.com/amplify_video_thumb/2103182219124584448/img/9RnsxPVGgQ_wetiS.jpg" alt="How encryption secures file transfers" width="480"></a>
-
-[@SyntaxDiffusion](https://x.com/SyntaxDiffusion) · 2026-09-24 · 🔖 567 · ▶ 35.5k · `One-shot` · Python · ffmpeg
+[@SyntaxDiffusion](https://x.com/SyntaxDiffusion) · 2026-09-24 · **Claude Opus 5.5** · 🔖 551 · ▶ 36.4k · `One-shot` · Python · ffmpeg
 
 A 96-second visual explainer of encryption in secure file transfers, built in the Sentinel agent environment, with all audio synthesized in Python and mixed with ffmpeg.
 
@@ -116,9 +148,7 @@ create an insightful, yet state of the art visualization for how encryption work
 
 ### Manim lesson on derivatives
 
-<a href="https://x.com/LinearUncle/status/2103128559174971663"><img src="https://pbs.twimg.com/amplify_video_thumb/2103128124305309696/img/xFafXqUq1tPUkuVE.jpg" alt="Manim lesson on derivatives" width="480"></a>
-
-[@LinearUncle](https://x.com/LinearUncle) · 2026-09-24 · 🔖 360 · ▶ 22k · `One-shot` · Manim · TTS
+[@LinearUncle](https://x.com/LinearUncle) · 2026-09-24 · **Claude Opus 5.5** · 🔖 355 · ▶ 23.8k · `One-shot` · Manim · TTS
 
 A 7.5-minute Manim lesson on the concept of the derivative, with worked examples and edge-tts voice-over.
 
@@ -142,7 +172,7 @@ Please use Manim to make me a video for learning the concept of the derivative. 
 
 <a href="https://x.com/emollick/status/2103688362960019567"><img src="https://pbs.twimg.com/amplify_video_thumb/2103687838420131840/img/HC_R1rLMlIn0SvvN.jpg" alt="Recursion explained in nine video styles" width="480"></a>
 
-[@emollick](https://x.com/emollick) · 2026-09-26 · 🔖 275 · ▶ 61.1k · `One-shot` · SVG · Python
+[@emollick](https://x.com/emollick) · 2026-09-26 · **Claude Opus 5.5** · 🔖 292 · ▶ 72.1k · `One-shot` · SVG · Python
 
 A 75-second self-referential explainer of recursion that switches video style nine times; scenes drawn in React and SVG, music and effects synthesized in Python.
 
@@ -166,7 +196,7 @@ A video explaining recursion, where every explanation about recursion has a radi
 
 <a href="https://x.com/joaoli13/status/2102805376466891137"><img src="https://pbs.twimg.com/amplify_video_thumb/2102800964352614400/img/a3E7qhdV9rLzgFSk.jpg" alt="How an LLM context window fills up" width="480"></a>
 
-[@joaoli13](https://x.com/joaoli13) · 2026-09-23 · 🔖 179 · ▶ 30.9k · `Brief`
+[@joaoli13](https://x.com/joaoli13) · 2026-09-23 · **Claude Opus 5.5** · 🔖 174 · ▶ 31.5k · `Brief`
 
 A 100-second explainer with Portuguese labels showing user questions and model answers stacking up in the context window, built in JavaScript then exported to MP4.
 
@@ -200,7 +230,7 @@ generate the animation in MP4 format for download
 
 <a href="https://x.com/Frenchie_/status/2103731959918948730"><img src="https://pbs.twimg.com/amplify_video_thumb/2103731855941865472/img/bSU-nf2mfunSje6t.jpg" alt="Explainer on free-electron lasers" width="480"></a>
 
-[@Frenchie_](https://x.com/Frenchie_) · 2026-09-26 · 🔖 172 · ▶ 68.6k · `One-shot`
+[@Frenchie_](https://x.com/Frenchie_) · 2026-09-26 · **Claude Opus 5.5** · 🔖 167 · ▶ 73.6k · `One-shot`
 
 A 3-minute educational video on free-electron lasers with diagrams, ambient music and sound effects, made from a three-line prompt in the Claude app.
 
@@ -230,11 +260,39 @@ Calibrate ambient music and sound effects
 
 ---
 
+### What is Git: a beginner video explainer
+
+[@Yunn260414](https://x.com/Yunn260414) · 2026-09-27 · **Claude Opus 5.5** · 🔖 45 · ▶ 4.4k · `Brief`
+
+A nearly 7-minute Chinese-narrated explainer on Git and its common commands for total beginners, built in JavaScript with web search allowed.
+
+```text
+帮我用js制作一个视频，主题是：什么是Git
+要深入浅出，让一个计算机0基础的人也能看得懂，然后要介绍一些常用指令的意思等等
+要有声音的，然后是中文讲的
+你可以用任何工具或者安装工具，可以联网检索
+```
+
+<details><summary>English translation</summary>
+
+```text
+Help me make a video with js. The topic: What is Git
+Explain it in simple terms so that someone with zero computer background can understand it, and also explain what some common commands mean, etc.
+It should have sound, narrated in Chinese
+You can use any tools or install tools, and you can search the web
+```
+
+</details>
+
+[Original post ↗](https://x.com/Yunn260414/status/2104044910769016888)
+
+---
+
 ### 3D film inside an AI data centre
 
 <a href="https://x.com/Sayan_shanky/status/2103736579449868515"><img src="https://pbs.twimg.com/amplify_video_thumb/2103736171977461760/img/8B_zzyArcz6ZYJdr.jpg" alt="3D film inside an AI data centre" width="480"></a>
 
-[@Sayan_shanky](https://x.com/Sayan_shanky) · 2026-09-26 · 🔖 38 · ▶ 3.8k · `One-shot`
+[@Sayan_shanky](https://x.com/Sayan_shanky) · 2026-09-26 · **Claude Opus 5.5** · 🔖 40 · ▶ 4.3k · `One-shot`
 
 A 2.5-minute 3D film that goes from the power grid down to Blackwell silicon, built as one HTML file with no 3D assets.
 
@@ -258,41 +316,11 @@ show me what goes on inside an AI data centre.
 
 ---
 
-### SEO vs GEO animated explainer
-
-<a href="https://x.com/oscarmartin/status/2102731669853573582"><img src="https://pbs.twimg.com/amplify_video_thumb/2102731541998678016/img/oyiUs_BKBJ-aH-SA.jpg" alt="SEO vs GEO animated explainer" width="480"></a>
-
-[@oscarmartin](https://x.com/oscarmartin) · 2026-09-23 · 🔖 22 · ▶ 2.8k · `Pipeline`
-
-A 33-second all-code animation explaining SEO versus GEO, built over three short chat prompts; the last one added effects and music.
-
-```text
-1. Te puedo pedir a ti una animación de ese tipo?
-2. Puedes explicar el concepto de SEO VS GEO
-3. puedes añadirle efectos y audio?
-```
-
-<details><summary>English translation</summary>
-
-```text
-1. Can I ask you for an animation like that?
-2. Can you explain the concept of SEO VS GEO
-3. can you add effects and audio to it?
-```
-
-</details>
-
-<sub>Inputs: Reference video · Author: three rough prompts.</sub>
-
-[Original post ↗](https://x.com/oscarmartin/status/2102731669853573582)
-
----
-
 ### Cute creatures explain how LLMs work
 
 <a href="https://x.com/eyishazyer/status/2103454597641891922"><img src="https://pbs.twimg.com/amplify_video_thumb/2103453312842711040/img/CJ3ytFsmeoDcoeIA.jpg" alt="Cute creatures explain how LLMs work" width="480"></a>
 
-[@eyishazyer](https://x.com/eyishazyer) · 2026-09-25 · 🔖 16 · ▶ 4.6k · `Spec` · Remotion · SVG · Canvas · TTS
+[@eyishazyer](https://x.com/eyishazyer) · 2026-09-25 · **Claude Opus 5.5** · 🔖 25 · ▶ 7.1k · `Spec` · Remotion · SVG · Canvas · TTS
 
 A 40-second 1080x1080 Remotion explainer where blob creatures walk through tokens, embeddings, attention and prediction, with TTS narration and a Python-made score.
 
@@ -494,7 +522,7 @@ TTS 旁白：温暖、友好、略带好奇的语气
 
 <a href="https://x.com/koldo2k/status/2104114329322704965"><img src="https://pbs.twimg.com/amplify_video_thumb/2104114275564318720/img/xXOUKEj1VKLtWNtE.jpg" alt="Color wheel harmonies explainer" width="480"></a>
 
-[@koldo2k](https://x.com/koldo2k) · 2026-09-27 · 🔖 12 · ▶ 1.2k · `Brief`
+[@koldo2k](https://x.com/koldo2k) · 2026-09-27 · **Claude Opus 5.5** · 🔖 22 · ▶ 2.7k · `Brief`
 
 A 22-second explainer of eight color harmonies on a spinning 12-hue wheel, each opening into a full-screen world, with sound designed in code.
 
@@ -518,79 +546,33 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 
 ---
 
-### Riemann hypothesis explainer in 30 seconds
+### SEO vs GEO animated explainer
 
-<a href="https://x.com/hyuki/status/2102899830951731601"><img src="https://pbs.twimg.com/amplify_video_thumb/2102899579859632128/img/Idf12uDtuY4rmE6_.jpg" alt="Riemann hypothesis explainer in 30 seconds" width="480"></a>
+<a href="https://x.com/oscarmartin/status/2102731669853573582"><img src="https://pbs.twimg.com/amplify_video_thumb/2102731541998678016/img/oyiUs_BKBJ-aH-SA.jpg" alt="SEO vs GEO animated explainer" width="480"></a>
 
-[@hyuki](https://x.com/hyuki) · 2026-09-23 · 🔖 10 · ▶ 6.4k · `One-shot`
+[@oscarmartin](https://x.com/oscarmartin) · 2026-09-23 · **Claude Opus 5.5** · 🔖 22 · ▶ 2.9k · `Pipeline`
 
-A roughly 30-second JavaScript explainer of the Riemann hypothesis; the author later had GPT-6 Astra add a calm female narration and soft jingles.
+A 33-second all-code animation explaining SEO versus GEO, built over three short chat prompts; the last one added effects and music.
 
 ```text
-30秒くらいのリーマン予想の解説動画をJavaScriptで作って（数学的な誤りは入れないこと）
+1. Te puedo pedir a ti una animación de ese tipo?
+2. Puedes explicar el concepto de SEO VS GEO
+3. puedes añadirle efectos y audio?
 ```
 
 <details><summary>English translation</summary>
 
 ```text
-Make a roughly 30-second explainer video on the Riemann hypothesis in JavaScript (don't include any mathematical errors).
+1. Can I ask you for an animation like that?
+2. Can you explain the concept of SEO VS GEO
+3. can you add effects and audio to it?
 ```
 
 </details>
 
-[Original post ↗](https://x.com/hyuki/status/2102899830951731601) · Prompt posted in [this reply](https://x.com/hyuki/status/2102842569940181357).
+<sub>Inputs: Reference video · Author: three rough prompts.</sub>
 
----
-
-### Whiteboard explainer of replica symmetry breaking
-
-<a href="https://x.com/tak3sh8/status/2103667481139441895"><img src="https://pbs.twimg.com/amplify_video_thumb/2103667426126921728/img/_KptIiR-oF8fZ70T.jpg" alt="Whiteboard explainer of replica symmetry breaking" width="480"></a>
-
-[@tak3sh8](https://x.com/tak3sh8) · 2026-09-26 · 🔖 10 · ▶ 1k · `Pipeline`
-
-A five-minute hand-drawn whiteboard explainer of replica symmetry breaking in the SK spin-glass model; a second prompt turned it into a narrated MP4.
-
-```text
-Prompt 1: "Do a quick hand-drawn whiteboard animations explaining what is replica symmetry breaking in the SK model"
-
-Prompt 2: "build the mp4 version with narration"
-```
-
-<details><summary>中文译文</summary>
-
-```text
-提示词 1：“快速做一段手绘白板动画，讲解 SK 模型中的复本对称破缺是什么”
-
-提示词 2：“做出带旁白的 mp4 版本”
-```
-
-</details>
-
-[Original post ↗](https://x.com/tak3sh8/status/2103667481139441895)
-
----
-
-### LLM progress in 2026, voice-prompted
-
-<a href="https://x.com/nummanali/status/2103565570310340931"><img src="https://pbs.twimg.com/amplify_video_thumb/2103565492971507712/img/oDkmySKbgILBXkN6.jpg" alt="LLM progress in 2026, voice-prompted" width="480"></a>
-
-[@nummanali](https://x.com/nummanali) · 2026-09-25 · 🔖 7 · ▶ 862 · `Brief`
-
-A one-minute recap of 2026 model releases and capabilities, dictated by voice to Opus 5.5 in Cowork from a phone.
-
-```text
-Can you make me a video of LLM progression, like models that is from January of this year up until now, and what the trajectory is looking like, the capabilities and models as well? Like the capabilities of models too? I want to make it really like bang, bang, boom, whoa, here we go, kind of amazing innovation. Are you ready for this kind of thing? I think you'd use vMotion, 3GS, a bunch of stuff you've got. Use whatever you want.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你能给我做一个关于大模型进展的视频吗？就是从今年一月到现在的那些模型，以及发展轨迹是什么样的，还有能力和模型？就是模型的能力也要讲？我想让它真的像那种砰、砰、轰、哇、来了，那种惊人创新的感觉。你准备好做这种东西了吗？我觉得你可以用 vMotion、3GS，你手头那一堆工具。想用什么都行。
-```
-
-</details>
-
-[Original post ↗](https://x.com/nummanali/status/2103565570310340931) · Prompt posted in [this reply](https://x.com/nummanali/status/2103565847335969115).
+[Original post ↗](https://x.com/oscarmartin/status/2102731669853573582)
 
 ---
 
@@ -598,7 +580,7 @@ Can you make me a video of LLM progression, like models that is from January of 
 
 <a href="https://x.com/lemomo_ai/status/2104070024575242622"><img src="https://pbs.twimg.com/amplify_video_thumb/2104056361764216832/img/-M4LLJ0IjWLnB2g4.jpg" alt="Whiteboard tutorial for the Lemo-Opuscar skill" width="480"></a>
 
-[@lemomo_ai](https://x.com/lemomo_ai) · 2026-09-27 · 🔖 7 · ▶ 2k · `One-shot`
+[@lemomo_ai](https://x.com/lemomo_ai) · 2026-09-27 · **Claude Opus 5.5** · 🔖 20 · ▶ 6.3k · `One-shot`
 
 A 71-second whiteboard-style tutorial on making videos with Lemo-Opuscar, an open-source skill of 39 Opus 5.5 video styles.
 
@@ -622,9 +604,7 @@ Create a tutorial video explaining how to create videos using Lemo-Opuscar skill
 
 ### Journey of a photon, storybook explainer
 
-<a href="https://x.com/AstroTheWizard/status/2103629247751618782"><img src="https://pbs.twimg.com/amplify_video_thumb/2103628961095839744/img/-P_Xzhz7sXvYtXdF.jpg" alt="Journey of a photon, storybook explainer" width="480"></a>
-
-[@AstroTheWizard](https://x.com/AstroTheWizard) · 2026-09-25 · 🔖 6 · ▶ 1.3k · `Spec` · TTS
+[@AstroTheWizard](https://x.com/AstroTheWizard) · 2026-09-25 · **Claude Opus 5.5** · 🔖 13 · ▶ 4.1k · `Spec` · TTS
 
 A 60-second storybook-style science explainer following a photon out of the Sun, with a real random-walk simulation, TTS narration, captions and an original score.
 
@@ -680,11 +660,31 @@ Quality is paramount. Build verification loops: render stills of every scene and
 
 ---
 
+### Riemann hypothesis explainer in 30 seconds
+
+[@hyuki](https://x.com/hyuki) · 2026-09-23 · **Claude Opus 5.5** · 🔖 11 · ▶ 8.9k · `One-shot`
+
+A roughly 30-second JavaScript explainer of the Riemann hypothesis; the author later had GPT-6 Astra add a calm female narration and soft jingles.
+
+```text
+30秒くらいのリーマン予想の解説動画をJavaScriptで作って（数学的な誤りは入れないこと）
+```
+
+<details><summary>English translation</summary>
+
+```text
+Make a roughly 30-second explainer video on the Riemann hypothesis in JavaScript (don't include any mathematical errors).
+```
+
+</details>
+
+[Original post ↗](https://x.com/hyuki/status/2102899830951731601) · Prompt posted in [this reply](https://x.com/hyuki/status/2102842569940181357).
+
+---
+
 ### Educational video from an article
 
-<a href="https://x.com/henkvaness/status/2103801351993975279"><img src="https://pbs.twimg.com/amplify_video_thumb/2103801214924132352/img/d-L3O7TLgQTFRLtK.jpg" alt="Educational video from an article" width="480"></a>
-
-[@henkvaness](https://x.com/henkvaness) · 2026-09-26 · 🔖 5 · ▶ 1.3k · `One-shot`
+[@henkvaness](https://x.com/henkvaness) · 2026-09-26 · **Claude Opus 5.5** · 🔖 11 · ▶ 2.1k · `One-shot`
 
 A 5-minute-37-second tutorial generated from the author's own article with a one-line prompt, done on a phone; the author notes a few errors.
 
@@ -706,69 +706,31 @@ make educational video out of article.
 
 ---
 
-### What is Git: a beginner video explainer
+### LLM progress in 2026, voice-prompted
 
-<a href="https://x.com/Yunn260414/status/2104044910769016888"><img src="https://pbs.twimg.com/amplify_video_thumb/2104044617662652416/img/L8IZxcKoxQuVF4KA.jpg" alt="What is Git: a beginner video explainer" width="480"></a>
+[@nummanali](https://x.com/nummanali) · 2026-09-25 · **Claude Opus 5.5** · 🔖 7 · ▶ 982 · `Brief`
 
-[@Yunn260414](https://x.com/Yunn260414) · 2026-09-27 · 🔖 4 · ▶ 698 · `Brief`
-
-A nearly 7-minute Chinese-narrated explainer on Git and its common commands for total beginners, built in JavaScript with web search allowed.
+A one-minute recap of 2026 model releases and capabilities, dictated by voice to Opus 5.5 in Cowork from a phone.
 
 ```text
-帮我用js制作一个视频，主题是：什么是Git
-要深入浅出，让一个计算机0基础的人也能看得懂，然后要介绍一些常用指令的意思等等
-要有声音的，然后是中文讲的
-你可以用任何工具或者安装工具，可以联网检索
-```
-
-<details><summary>English translation</summary>
-
-```text
-Help me make a video with js. The topic: What is Git
-Explain it in simple terms so that someone with zero computer background can understand it, and also explain what some common commands mean, etc.
-It should have sound, narrated in Chinese
-You can use any tools or install tools, and you can search the web
-```
-
-</details>
-
-[Original post ↗](https://x.com/Yunn260414/status/2104044910769016888)
-
----
-
-### Hand-drawn photosynthesis lesson for kids
-
-<a href="https://x.com/rainwishyt/status/2102605736002150408"><img src="https://pbs.twimg.com/amplify_video_thumb/2102604366108844032/img/8VB-YZ5opJXkL3yE.jpg" alt="Hand-drawn photosynthesis lesson for kids" width="480"></a>
-
-[@rainwishyt](https://x.com/rainwishyt) · 2026-09-23 · 🔖 4 · ▶ 294 · `Brief` · HyperFrames · TTS · ffmpeg
-
-A roughly 2-minute hand-drawn style explainer on photosynthesis for an 11-year-old, with voiceover; Opus picked HyperFrames, Kokoro TTS and FFmpeg on its own.
-
-```text
-create me hand drawn style animation explaining photosynthesis to a 11 years old kid. i want landscape fully rendered video animation that i can download. remember use JS for animation. Remember to make the animation visually engaging for a kid.
+Can you make me a video of LLM progression, like models that is from January of this year up until now, and what the trajectory is looking like, the capabilities and models as well? Like the capabilities of models too? I want to make it really like bang, bang, boom, whoa, here we go, kind of amazing innovation. Are you ready for this kind of thing? I think you'd use vMotion, 3GS, a bunch of stuff you've got. Use whatever you want.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-给我做一个手绘风格的动画，给 11 岁的孩子讲解光合作用。我要横屏、完整渲染好、可以下载的视频动画。记得用 JS 做动画。记得让动画对孩子来说足够吸引人。
+你能给我做一个关于大模型进展的视频吗？就是从今年一月到现在的那些模型，以及发展轨迹是什么样的，还有能力和模型？就是模型的能力也要讲？我想让它真的像那种砰、砰、轰、哇、来了，那种惊人创新的感觉。你准备好做这种东西了吗？我觉得你可以用 vMotion、3GS，你手头那一堆工具。想用什么都行。
 ```
 
 </details>
 
-<sub>Author: free, on a Claude Code Pro subscription.</sub>
-
-<sub>Also rendered from this prompt by: [@rainwishyt](https://x.com/rainwishyt/status/2102605921025462283)</sub>
-
-[Original post ↗](https://x.com/rainwishyt/status/2102605736002150408) · Prompt posted in [this reply](https://x.com/rainwishyt/status/2102605921025462283).
+[Original post ↗](https://x.com/nummanali/status/2103565570310340931) · Prompt posted in [this reply](https://x.com/nummanali/status/2103565847335969115).
 
 ---
 
 ### Steam new-release news roundup
 
-<a href="https://x.com/gigabit_million/status/2104068536041959719"><img src="https://pbs.twimg.com/amplify_video_thumb/2104067824255913984/img/kHW2KYfr1uMdhM-E.jpg" alt="Steam new-release news roundup" width="480"></a>
-
-[@gigabit_million](https://x.com/gigabit_million) · 2026-09-27 · 🔖 3 · ▶ 971 · `One-shot`
+[@gigabit_million](https://x.com/gigabit_million) · 2026-09-27 · **Claude Opus 5.5** · 🔖 6 · ▶ 1.6k · `One-shot`
 
 A 60-second motion-graphics news roundup of games released on Steam over two days; the author set it to run automatically every morning.
 
@@ -792,7 +754,7 @@ Make an easy-to-watch motion graphics video of about 60 seconds that introduces,
 
 <a href="https://x.com/Sarut0biSasuke/status/2103418429248069973"><img src="https://pbs.twimg.com/amplify_video_thumb/2103418324017156096/img/--H01siR-2EJvhd7.jpg" alt="White Russian cocktail recipe animation" width="480"></a>
 
-[@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 2026-09-25 · 🔖 1 · ▶ 867 · `Brief` · SVG · ffmpeg
+[@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.4k · `Brief` · SVG · ffmpeg
 
 A 30-second 1080p recipe explainer that builds a White Russian from empty glass to finished drink; SVG frames stepped in a headless browser and piped into ffmpeg.
 
@@ -816,9 +778,7 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 
 ### Japan's 2026 heat as a pencil-drawn data story
 
-<a href="https://x.com/GroundControl/status/2103678647777230877"><img src="https://pbs.twimg.com/amplify_video_thumb/2103677581761368064/img/yYwSzw639tJ7a9lK.jpg" alt="Japan&#x27;s 2026 heat as a pencil-drawn data story" width="480"></a>
-
-[@GroundControl](https://x.com/GroundControl) · 2026-09-26 · 🔖 1 · ▶ 399 · `Brief` · Canvas · WebGL
+[@GroundControl](https://x.com/GroundControl) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 628 · `Brief` · Canvas · WebGL
 
 A 3-minute animated data story on Japan's hot 2026 summer, drawn in shimmering pencil strokes over real JMA data, with a browser-synthesized koto score.
 
@@ -838,11 +798,35 @@ All right, this is an empty repo. Make me a 3-minute animated visualization usin
 
 ---
 
+### Gradient descent 3D explainer
+
+<a href="https://x.com/anirockshady/status/2103195903012032809"><img src="https://pbs.twimg.com/amplify_video_thumb/2103195784065765376/img/QXIEJjv_V3CL50yh.jpg" alt="Gradient descent 3D explainer" width="480"></a>
+
+[@anirockshady](https://x.com/anirockshady) · 2026-09-24 · **Claude Opus 5.5** · 🔖 2 · ▶ 100 · `Brief`
+
+A one-minute 3D gradient descent explainer: a ball rolls from crest to trough, then the algorithm type and use cases, in orange, cyan and grey.
+
+```text
+Create a 3D animation of a Path Points in this case  ball reaching approximation from crest to trough. Discuss the type of ML algorithm gradient descent is. Also list major use cases.And trasition can be fade in fade out. Colour theory Volcanic Orange, Cyan and gradient of grey
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一个 3D 动画，展示路径点（这里是一个小球）从波峰逐步逼近到波谷。讲讲梯度下降属于哪类机器学习算法。再列出主要应用场景。转场可以用淡入淡出。配色：火山橙、青色和灰色渐变
+```
+
+</details>
+
+<sub>Author: 8% of the session limit, without Blender MCP.</sub>
+
+[Original post ↗](https://x.com/anirockshady/status/2103195903012032809) · Prompt posted in [this reply](https://x.com/anirockshady/status/2103195906895929576).
+
+---
+
 ### Motion graphics essay on democracy and corruption
 
-<a href="https://x.com/chrisjdimarco/status/2103606498928808196"><img src="https://pbs.twimg.com/amplify_video_thumb/2103606067586375680/img/PgmvHT7YZ7uJGxCA.jpg" alt="Motion graphics essay on democracy and corruption" width="480"></a>
-
-[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-25 · ▶ 366 · `Brief`
+[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 521 · `Brief`
 
 A 60-second motion graphics piece on an informed public, corruption, Adam Smith's responsible capitalism and fascism, from a rambling prompt Opus was invited to tighten.
 
@@ -866,7 +850,7 @@ make a dynamic 60-second motion graphics video that shows what an incredible mot
 
 <a href="https://x.com/gamemangaanime/status/2104043852684259802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103982838379155456/img/ZrzbADGvTvjWh961.jpg" alt="3D avatar explains Next.js 16 with TTS" width="480"></a>
 
-[@gamemangaanime](https://x.com/gamemangaanime) · 2026-09-27 · ▶ 144 · `One-shot` · TTS
+[@gamemangaanime](https://x.com/gamemangaanime) · 2026-09-27 · **Claude Opus 5.5** · ♥ 1 · ▶ 270 · `One-shot` · TTS
 
 A roughly 3.5-minute talk in which a Tripo-made 3D character explains why to keep using Next.js 16 in the AI era, voiced by Gemini TTS with lip-sync.
 
@@ -888,37 +872,35 @@ Make a video, about 3 minutes long, that uses a 3D model and gemini 3.8 flash TT
 
 ---
 
-### How SEO backlinks work, visualized
+### Blog article turned into an explainer video
 
-<a href="https://x.com/stewchan2/status/2103542568361369810"><img src="https://pbs.twimg.com/amplify_video_thumb/2103542046715772928/img/PWlPQD-Hy5KEb7Qy.jpg" alt="How SEO backlinks work, visualized" width="480"></a>
+[@Oscar_sanmillan](https://x.com/Oscar_sanmillan) · 2026-09-24 · **Claude Opus 5.5** · ♥ 1 · ▶ 55 · `Template` · Remotion
 
-[@stewchan2](https://x.com/stewchan2) · 2026-09-25 · ▶ 39 · `One-shot`
-
-A nearly two-minute instructional animation on how backlinks work and why they matter for SEO.
+A 46-second Remotion video, vertical and horizontal, from a web-design article, with Spanish voice-over and the logo's asterisk as a reacting mascot.
 
 ```text
-create an insightful, yet state of the art video visualization for how backlinks work for SEO
+Lee este artículo [URL] y conviértelo en un vídeo vertical y horizontal con Remotion. Escribe tú el guion, pon voz en off en español y música. Estilo ilustrado, fondo de papel, sin cortes, y el asterisco del logo como mascota que reacciona a lo que dice la voz.
 ```
 
-<details><summary>中文译文</summary>
+<details><summary>English translation</summary>
 
 ```text
-做一个有洞见、同时又是顶尖水准的视频可视化，讲解外链（backlinks）在 SEO 中是怎么起作用的
+Read this article [URL] and turn it into a vertical and a horizontal video with Remotion. Write the script yourself, add a Spanish voice-over and music. Illustrated style, paper background, no cuts, and the asterisk from the logo as a mascot that reacts to what the voice says.
 ```
 
 </details>
 
-<sub>Author: one-shot, then one follow-up prompt to add video at the end.</sub>
+<sub>Inputs: Script, Logo · Author: Claude Code built the video engine in one morning from a couple of reference tweets.</sub>
 
-[Original post ↗](https://x.com/stewchan2/status/2103542568361369810) · Prompt posted in [this reply](https://x.com/stewchan2/status/2103542706018615556).
+<sub>Also rendered from this prompt by: [@Oscar_sanmillan](https://x.com/Oscar_sanmillan/status/2103114701785952659)</sub>
+
+[Original post ↗](https://x.com/Oscar_sanmillan/status/2103114698610683964) · Prompt posted in [this reply](https://x.com/Oscar_sanmillan/status/2103114701785952659).
 
 ---
 
 ### BBC-style explainer from four textbook pages
 
-<a href="https://x.com/howlemont/status/2104023028481077357"><img src="https://pbs.twimg.com/amplify_video_thumb/2104021832940859393/img/moQb34wYvsqxy1gh.jpg" alt="BBC-style explainer from four textbook pages" width="480"></a>
-
-[@howlemont](https://x.com/howlemont) · 2026-09-27 · ▶ 588 · `Brief`
+[@howlemont](https://x.com/howlemont) · 2026-09-27 · **Claude Opus 5.5** · ▶ 803 · `Brief`
 
 An 8.5-minute 2D animated explainer on deep learning made from four pages of Gilbert Strang's book, with BBC-style English narration and subtitles.
 
@@ -948,7 +930,7 @@ regarding video effects / script completeness / voice matching / music and sound
 
 <a href="https://x.com/ParkerRex/status/2103206747846701462"><img src="https://pbs.twimg.com/amplify_video_thumb/2103205278728474624/img/D6ih3lsu4WkYEIfK.jpg" alt="Token bucket rate limiter animated diagram" width="480"></a>
 
-[@ParkerRex](https://x.com/ParkerRex) · 2026-09-24 · ▶ 67 · `One-shot` · Canvas
+[@ParkerRex](https://x.com/ParkerRex) · 2026-09-24 · **Claude Opus 5.5** · ▶ 149 · `One-shot` · Canvas
 
 An 18-second canvas-only animated diagram of a token bucket rate limiter; every frame is a pure function of time so a renderer can capture it.
 
@@ -970,37 +952,11 @@ explain a token bucket rate limiter, canvas only, no libraries, every frame a pu
 
 ---
 
-### Gradient descent 3D explainer
-
-<a href="https://x.com/anirockshady/status/2103195903012032809"><img src="https://pbs.twimg.com/amplify_video_thumb/2103195784065765376/img/QXIEJjv_V3CL50yh.jpg" alt="Gradient descent 3D explainer" width="480"></a>
-
-[@anirockshady](https://x.com/anirockshady) · 2026-09-24 · ▶ 41 · `Brief`
-
-A one-minute 3D gradient descent explainer: a ball rolls from crest to trough, then the algorithm type and use cases, in orange, cyan and grey.
-
-```text
-Create a 3D animation of a Path Points in this case  ball reaching approximation from crest to trough. Discuss the type of ML algorithm gradient descent is. Also list major use cases.And trasition can be fade in fade out. Colour theory Volcanic Orange, Cyan and gradient of grey
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一个 3D 动画，展示路径点（这里是一个小球）从波峰逐步逼近到波谷。讲讲梯度下降属于哪类机器学习算法。再列出主要应用场景。转场可以用淡入淡出。配色：火山橙、青色和灰色渐变
-```
-
-</details>
-
-<sub>Author: 8% of the session limit, without Blender MCP.</sub>
-
-[Original post ↗](https://x.com/anirockshady/status/2103195903012032809) · Prompt posted in [this reply](https://x.com/anirockshady/status/2103195906895929576).
-
----
-
 ### Stop-motion comic of "Attention Is All You Need"
 
 <a href="https://x.com/Jhoni_Ceron/status/2103996925527924910"><img src="https://pbs.twimg.com/amplify_video_thumb/2103995482355744768/img/83r5eZ_zbzP4Nhei.jpg" alt="Stop-motion comic of &quot;Attention Is All You Need&quot;" width="480"></a>
 
-[@Jhoni_Ceron](https://x.com/Jhoni_Ceron) · 2026-09-26 · ▶ 41 · `Pipeline` · ElevenLabs
+[@Jhoni_Ceron](https://x.com/Jhoni_Ceron) · 2026-09-26 · **Claude Opus 5.5** · ▶ 105 · `Pipeline` · ElevenLabs
 
 A 7-minute comic-style, stop-motion telling of the Transformer paper, with OpenAI-generated images and several ElevenLabs voices.
 
@@ -1028,32 +984,4 @@ Re-engineer this video, make it unique, unforgettable, simply brilliant.
 
 ---
 
-### Blog article turned into an explainer video
-
-<a href="https://x.com/Oscar_sanmillan/status/2103114698610683964"><img src="https://pbs.twimg.com/amplify_video_thumb/2103113316310605824/img/x6kY6OGvLfQIWkiY.jpg" alt="Blog article turned into an explainer video" width="480"></a>
-
-[@Oscar_sanmillan](https://x.com/Oscar_sanmillan) · 2026-09-24 · ▶ 20 · `Template` · Remotion
-
-A 46-second Remotion video, vertical and horizontal, from a web-design article, with Spanish voice-over and the logo's asterisk as a reacting mascot.
-
-```text
-Lee este artículo [URL] y conviértelo en un vídeo vertical y horizontal con Remotion. Escribe tú el guion, pon voz en off en español y música. Estilo ilustrado, fondo de papel, sin cortes, y el asterisco del logo como mascota que reacciona a lo que dice la voz.
-```
-
-<details><summary>English translation</summary>
-
-```text
-Read this article [URL] and turn it into a vertical and a horizontal video with Remotion. Write the script yourself, add a Spanish voice-over and music. Illustrated style, paper background, no cuts, and the asterisk from the logo as a mascot that reacts to what the voice says.
-```
-
-</details>
-
-<sub>Inputs: Script, Logo · Author: Claude Code built the video engine in one morning from a couple of reference tweets.</sub>
-
-<sub>Also rendered from this prompt by: [@Oscar_sanmillan](https://x.com/Oscar_sanmillan/status/2103114701785952659)</sub>
-
-[Original post ↗](https://x.com/Oscar_sanmillan/status/2103114698610683964) · Prompt posted in [this reply](https://x.com/Oscar_sanmillan/status/2103114701785952659).
-
----
-
-<sub>Last updated 2026-09-27.</sub>
+<sub>Last updated 2026-12-22.</sub>

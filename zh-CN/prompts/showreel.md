@@ -1,14 +1,58 @@
-# 🎬 动效与作品集
+# ✨ 动效设计与作品集
 
-[← 返回列表](../../README.zh-CN.md) · [English](../../prompts/showreel.md) · **简体中文**
+[← 返回首页](../../README.zh-CN.md) · [English](../../prompts/showreel.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=showreel&lang=zh)
 
-作品集、抽象动效、界面动效和动态文字。整个风潮就是从这里开始的。 共 48 条，按收藏数排序。
+动态图形、界面动效、动态文字、片头和设计师作品集。 共 71 个，按收藏数排序。
+
+跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
+
+## 视频生成模型做的
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy.jpg" alt="滚动网页看臊子面一步步做好" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945&amp;lang=zh">滚动网页看臊子面一步步做好</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>页面往下滚，面团甩成宽面，最后变成一碗山西油泼臊子面，思路借自一个走红的可颂网站。先让 Nano Banana 3 在同一机位画好 6 张图，Gemini Omni 1.2 Flash 接出 5 段变形视频，再拆帧绑到画布上随滚轮播放。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0.jpg" alt="用 AI 视频做转场的汽车选配网页" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090&amp;lang=zh">用 AI 视频做转场的汽车选配网页</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>汽车展示网页里，换车漆、开前盖、剥开看底盘电池都是顺滑的视频过渡。作者让编程助手接入 LTX API 生成转场，车色和轮毂用 GPT Images 2.5 做，全程没建 3D 模型，并附上代码仓库和建站提示词。</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl.jpg" alt="人事劳务事务所扁平动效片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849&amp;lang=zh">人事劳务事务所扁平动效片</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ponzponz15 · 🔖 176</sub><br>大号日文标题配矢量办公场景，讲雇人之后要守的规矩越来越多，角上挂着事务所标识。这段 15 秒视频由 MiniMax H3 在 Runway 无限套餐里生成，提示词在帖串里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg" alt="油画世界和街头采访样片集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394&amp;lang=zh">油画世界和街头采访样片集</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502&amp;lang=zh">分格漫画风黑色电影片头</a></b><br><sub>Hailuo (MiniMax H3) H3 · @Stellakjbk · 🔖 166</sub><br>剪影、地铁、手表和大桥在分割画格中切换，配大号字体和虚构的演员名。用 MiniMax H3 生成；作者认为它光影和运镜出色，但提示词写得太细反而容易跑偏。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487&amp;lang=zh">镜头、虹膜与光的连续片头</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>ORIGIN、MATTER、LIGHT 等字样居中出现，背后的圆形从相机镜头过渡到虹膜，再化成一束光。这条 30 秒片头由 Runway 上的 Seedance 2.5 生成，提示词在帖串里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg" alt="一个滑板少年连换九种画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226&amp;lang=zh">一个滑板少年连换九种画风</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## 代码成片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q.jpg" alt="橙色圆点串起的动效设计自荐片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305&amp;lang=zh">橙色圆点串起的动效设计自荐片</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>15 秒动态图形：一颗橙色圆点在大号黑字间弹跳穿梭，最后定格出“Opus 5.5，动效设计师”。发帖的设计工作室创始人说只用了三轮提示。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116&amp;lang=zh">纯代码做出的十五种动画风格合集</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>三分钟合集展示十五种可商用水准的风格，扁平矢量、赛博朋克雷达界面、像素游戏都有，画面、配乐和音效全由 Opus 5.5 写代码生成。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg" alt="捏海绵弹小球，带动文字变形" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129&amp;lang=zh">捏海绵弹小球，带动文字变形</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>画面一边是捏海绵、弹小球的实拍，另一边是跟着同步变形的大字，还能在自制面板里调参数。作者指导 Opus 5.6 完成，思路来自经典动画法则。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619&amp;lang=zh">一句提示把网页做成暗调电影感动效</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。</td><td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg" alt="三个模型按同一提示词做引导动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013&amp;lang=zh">三个模型按同一提示词做引导动画</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>三台手机样机并排，对比 Fable 5.2、GPT 6.3 Astra 和 Opus 5.6 按同一提示词做的开屏和引导页动画，小物件纷纷落入画面，全部由代码生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Xrpj6ZEkk/"><img src="https://i0.hdslb.com/bfs/archive/31226dfe0bd4c76b344f80ed1ec0560fb096a715.jpg@640w.webp" alt="代码做出的24种视频风格合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xrpj6zekk&amp;lang=zh">代码做出的24种视频风格合集</a></b><br><sub>Claude Opus 5.5 · @哈库那玛塔塔AI · 🔖 337</sub><br>用 Claude Opus 5.5 做的 24 种风格样片，从黏土定格、水墨到地铁线路图动画、综艺花字厨房小剧场，每段标着风格名。提示词要私信作者索取。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996&amp;lang=zh">动态文字配粒子光环的宣传短片</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi.jpg" alt="立体方块字配超大标题快切" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999&amp;lang=zh">立体方块字配超大标题快切</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>15 秒动效：方块拼成的立体字、点阵和超大窄体标题在高饱和底色上快速切换。作者称把之前给 GPT 6.3 的同一份提示词交给 Opus 5.6，不到五分钟一次出片。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012&amp;lang=zh">杂志排版风的动效原理演示短片</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647&amp;lang=zh">Gemini 内测版纯代码动效作品集</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298&amp;lang=zh">天使油画与战机混剪的迷幻快闪</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>26 秒高速拼贴快剪：油画天使、红色天空里成群的战机、像涡轮的瞳孔和巨型字幕。Opus 5.6 Max 按作者写得很细的要求做了 4 个多小时，提示词贴在回复里；作者认为还是能看出是 AI 做的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600&amp;lang=zh">四个模型同题做演示的四宫格对比</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>两分钟四宫格：Sonnet 5.6、Opus 5.6、Opus 5.5 和 GPT-6.3 Astra 用相同提示词做“黎明前的高速公路”动画、3D 格斗游戏、网游官网、寿司店等演示，发帖人认为 Opus 5.6 明显最强。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867&amp;lang=zh">霓虹字和多米诺向对手模型叫板</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>让 Opus 5.6 做一支动效片，秀自己怎么碾压 GPT-6.3 Astra，它交出 34 秒作品：玻璃质感的霓虹字、光滑小球和倒下的多米诺，顺手调侃了一把对手。</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN.jpg" alt="一个圆串起瞳孔、月球和黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023&amp;lang=zh">一个圆串起瞳孔、月球和黑洞</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 和 5.5 拿同一提示词各做 15 秒纯代码动画：靠一个圆在眼睛、黑胶、月亮、咖啡杯、空间站和黑洞间不断变身。作者认为 5.6 越切越快、用推镜过渡，还自己添了时钟、日食和橙子。</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM.jpg" alt="齿轮、鸟居与火鸟的全 3D 视觉秀" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054&amp;lang=zh">齿轮、鸟居与火鸟的全 3D 视觉秀</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>让 Opus 5.6（中档）认真做一支现代版全 3D megademo，20 分钟出头就交出约两分半：齿轮转动、水上鸟居、火焰化作火鸟，连音乐也自带。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1vbSKzHEkw/"><img src="https://i1.hdslb.com/bfs/archive/83d20928992c149370d004e4fec63179de093224.jpg@640w.webp" alt="四模型同题：天文钟、瓶中海、纸鹤" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vbskzhekw&amp;lang=zh">四模型同题：天文钟、瓶中海、纸鹤</a></b><br><sub>Claude Opus 5.6 · @是科学吖 · 🔖 3</sub><br>两分钟纯代码对决：Opus 5.6、Opus 5.5、Fable 5.2 和 GPT-6.3 Astra 按 max 档分别写单文件离线网页，题目是宋代水运天文钟、瓶中风暴和自己折成的纸鹤。出题和剪辑的也是 Opus 5.6；片中列出用时与花费（它三题约 81 分钟、估算 25.9 美元）。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1osSPzLE5F/"><img src="https://i1.hdslb.com/bfs/archive/b803e8053f81a25a48c48f70b5e0d2d5dd69f26b.jpg@640w.webp" alt="诗词汉字化作冬至山河" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1osspzle5f&amp;lang=zh">诗词汉字化作冬至山河</a></b><br><sub>Claude Opus 5.6 · @Ai咖啡因 · 🔖 2</sub><br>59 秒冬至主题国风动画：古诗词里的字重组成日轮、寒梅、驿站孤灯、归雁、飞雪和朝阳，由作者与 Claude Opus 5.6 合作完成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tcballard-576395&amp;lang=zh">三个模型比拼像素 Logo 动画</a></b><br><sub>Claude Opus 5.6 · @tcballard · 🔖 1</sub><br>非官方小测试：Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 用同一提示词各做一条 30 秒的 Omarchy Logo 动画，复古海报色块、线框立体字和像素字标轮番上场。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="一匹奔马穿越走马灯里的艺术史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22&amp;lang=zh">一匹奔马穿越走马灯里的艺术史</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>指令完全放开、只强调审美，Opus 5.6（Extra）做出 70 秒走马灯：同一匹奔马依次化作石刻浮雕、梵高笔触、彩色玻璃等风格。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+## 代码成片（含完整提示词）
 
 ### 单个形状变形的 UI 动效循环
 
 <a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA.jpg" alt="单个形状变形的 UI 动效循环" width="480"></a>
 
-[@twoclipping](https://x.com/twoclipping) · 2026-09-24 · 🔖 19.4k · ▶ 933.8k · `模板` · Playwright · ffmpeg · Python
+[@twoclipping](https://x.com/twoclipping) · 2026-09-24 · **Claude Opus 5.5** · 🔖 21.3k · ▶ 1.2M · `模板` · Playwright · ffmpeg · Python
 
 同一个形状踩着 120 BPM 变成按钮、播放器、滑块、图表等，首尾无缝循环的方形 UI 动效。
 
@@ -94,9 +138,7 @@ Dribbble 水准的 UI 动效。只有一个形状，全程不切镜：每个状�
 
 ### 带 3D 段落和自制配乐的作品集
 
-<a href="https://x.com/shneural/status/2103151003272962130"><img src="https://pbs.twimg.com/amplify_video_thumb/2103149570440024064/img/QKgvRP_unggJVH6M.jpg" alt="带 3D 段落和自制配乐的作品集" width="480"></a>
-
-[@shneural](https://x.com/shneural) · 2026-09-24 · 🔖 6.2k · ▶ 1.7M · `一句话` · Blender · Python
+[@shneural](https://x.com/shneural) · 2026-09-24 · **Claude Opus 5.5** · 🔖 6.5k · ▶ 1.9M · `一句话` · Blender · Python
 
 同一句作品集提示词，max 档；Opus 自己加了一段 Blender 3D，还写了 128 BPM 配乐。
 
@@ -120,37 +162,11 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### max 档的动效简历短片
-
-<a href="https://x.com/darel023/status/2103424524297420829"><img src="https://pbs.twimg.com/amplify_video_thumb/2103424396299845632/img/rGis5XitfBgZGtnY.jpg" alt="max 档的动效简历短片" width="480"></a>
-
-[@darel023](https://x.com/darel023) · 2026-09-25 · 🔖 1.1k · ▶ 66k · `短描述`
-
-max 档做的 15 秒动效简历短片：第一秒给钩子，接着是字体、形状、镜头运动和色彩变化，节奏像卡着音乐剪。
-
-```text
-You're a world-class motion designer, and this is your 15-second résumé reel. Make it dynamic and confident: open with a striking hook in the first second, build through a sequence of distinct techniques (typography, shape play, camera moves, colour shifts), and land on a clean, memorable final frame. Pacing should feel like it's cut to music. Go crazy.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你是世界级的动效设计师，这是你的 15 秒简历作品集。要有动感、有自信：第一秒就用一个抓人的钩子开场，接着依次展示一系列不同的技法（字体排印、形状玩法、镜头运动、色彩变化），最后落在一个干净、令人难忘的结束画面上。节奏要像是卡着音乐剪出来的。放开了做。
-```
-
-</details>
-
-<sub>Effort: max · 作者称 max 档跑了约 1 小时。</sub>
-
-[原帖 ↗](https://x.com/darel023/status/2103424524297420829)
-
----
-
 ### 手游高光时刻动效模板
 
 <a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb.jpg" alt="手游高光时刻动效模板" width="480"></a>
 
-[@op7418](https://x.com/op7418) · 2026-09-27 · 🔖 899 · ▶ 65.1k · `模板` · Three.js · GSAP · Canvas · Web Audio
+[@op7418](https://x.com/op7418) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1.6k · ▶ 142.1k · `模板` · Three.js · GSAP · Canvas · Web Audio
 
 手游「高光时刻」动效模板，如开宝箱、段位晋升：Three.js 卡通 3D 主体、五段式演出、GSAP 编排。
 
@@ -322,11 +338,35 @@ Finally tell me: how long each stage lasts, and which parameters adjust the inte
 
 ---
 
+### max 档的动效简历短片
+
+[@darel023](https://x.com/darel023) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `短描述`
+
+max 档做的 15 秒动效简历短片：第一秒给钩子，接着是字体、形状、镜头运动和色彩变化，节奏像卡着音乐剪。
+
+```text
+You're a world-class motion designer, and this is your 15-second résumé reel. Make it dynamic and confident: open with a striking hook in the first second, build through a sequence of distinct techniques (typography, shape play, camera moves, colour shifts), and land on a clean, memorable final frame. Pacing should feel like it's cut to music. Go crazy.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+你是世界级的动效设计师，这是你的 15 秒简历作品集。要有动感、有自信：第一秒就用一个抓人的钩子开场，接着依次展示一系列不同的技法（字体排印、形状玩法、镜头运动、色彩变化），最后落在一个干净、令人难忘的结束画面上。节奏要像是卡着音乐剪出来的。放开了做。
+```
+
+</details>
+
+<sub>Effort: max · 作者称 max 档跑了约 1 小时。</sub>
+
+[原帖 ↗](https://x.com/darel023/status/2103424524297420829)
+
+---
+
 ### 创作者品牌动态文字片头
 
 <a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X.jpg" alt="创作者品牌动态文字片头" width="480"></a>
 
-[@techhalla](https://x.com/techhalla) · 2026-09-25 · 🔖 329 · ▶ 30.4k · `详细规格`
+[@techhalla](https://x.com/techhalla) · 2026-09-25 · **Claude Opus 5.5** · 🔖 332 · ▶ 33.9k · `详细规格`
 
 20 秒可循环的 1080×1080 动态文字片头，黑底配洋红和荧光绿，逐字弹簧、蒙版擦除、套印错位。
 
@@ -442,11 +482,35 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 ---
 
+### 高阶动效技法作品集
+
+<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="高阶动效技法作品集" width="480"></a>
+
+[@lukasersil](https://x.com/lukasersil) · 2026-09-26 · **Claude Opus 5.5** · 🔖 111 · ▶ 8.9k · `短描述`
+
+15 秒动效作品集，涵盖动态文字、3D、流体模拟和粒子，max effort 生成；帖子里还有一版套用了作者的品牌素材。
+
+```text
+Create a bold, dynamic 15-second motion graphics showreel that feels like the ultimate portfolio piece of an exceptionally talented motion designer. Showcase a wide range of advanced techniques: kinetic typography, smooth transitions, 2D and 3D animation, abstract geometry, fluid simulations, particles, distortion, creative masking, compositing, lighting, depth, and seamless camera movement. Keep the pacing fast, confident, and visually surprising, with every shot transitioning naturally into the next. Make it feel meticulously art-directed rather than like a random collection of effects. Push the creativity, polish, timing, and visual impact as far as possible. This should feel like the opening reel that gets a motion designer hired.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段大胆、动感的 15 秒动态图形作品集，让人感觉这是一位极其出色的动效设计师的终极代表作。展示多种高阶技法：动态文字排版、流畅转场、2D 与 3D 动画、抽象几何、流体模拟、粒子、扭曲变形、创意遮罩、合成、光照、景深，以及无缝的镜头运动。节奏要快、自信、视觉上出人意料，每个镜头都自然过渡到下一个。要让它看起来经过精心的美术指导，而不是一堆特效的随意拼凑。把创意、打磨、节奏把控和视觉冲击力推到极限。它应该像一支能让动效设计师拿到工作的开场作品集。
+```
+
+</details>
+
+<sub>Effort: max</sub>
+
+[原帖 ↗](https://x.com/lukasersil/status/2103742861971726495)
+
+---
+
 ### 配乐代码合成的动效作品集
 
-<a href="https://x.com/prasenx/status/2103538744695693512"><img src="https://pbs.twimg.com/amplify_video_thumb/2103537567853666304/img/0aV5KGQ8E6aPmgLx.jpg" alt="配乐代码合成的动效作品集" width="480"></a>
-
-[@prasenx](https://x.com/prasenx) · 2026-09-25 · 🔖 100 · ▶ 13k · `短描述`
+[@prasenx](https://x.com/prasenx) · 2026-09-25 · **Claude Opus 5.5** · 🔖 110 · ▶ 15.2k · `短描述`
 
 「动效作品集」提示词加强版：配乐全用代码合成、剪辑踩拍、输出 1080p 60fps MP4，在 Cursor 里完成。
 
@@ -476,37 +540,11 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 ---
 
-### 高阶动效技法作品集
-
-<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="高阶动效技法作品集" width="480"></a>
-
-[@lukasersil](https://x.com/lukasersil) · 2026-09-26 · 🔖 99 · ▶ 7.8k · `短描述`
-
-15 秒动效作品集，涵盖动态文字、3D、流体模拟和粒子，max effort 生成；帖子里还有一版套用了作者的品牌素材。
-
-```text
-Create a bold, dynamic 15-second motion graphics showreel that feels like the ultimate portfolio piece of an exceptionally talented motion designer. Showcase a wide range of advanced techniques: kinetic typography, smooth transitions, 2D and 3D animation, abstract geometry, fluid simulations, particles, distortion, creative masking, compositing, lighting, depth, and seamless camera movement. Keep the pacing fast, confident, and visually surprising, with every shot transitioning naturally into the next. Make it feel meticulously art-directed rather than like a random collection of effects. Push the creativity, polish, timing, and visual impact as far as possible. This should feel like the opening reel that gets a motion designer hired.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段大胆、动感的 15 秒动态图形作品集，让人感觉这是一位极其出色的动效设计师的终极代表作。展示多种高阶技法：动态文字排版、流畅转场、2D 与 3D 动画、抽象几何、流体模拟、粒子、扭曲变形、创意遮罩、合成、光照、景深，以及无缝的镜头运动。节奏要快、自信、视觉上出人意料，每个镜头都自然过渡到下一个。要让它看起来经过精心的美术指导，而不是一堆特效的随意拼凑。把创意、打磨、节奏把控和视觉冲击力推到极限。它应该像一支能让动效设计师拿到工作的开场作品集。
-```
-
-</details>
-
-<sub>Effort: max</sub>
-
-[原帖 ↗](https://x.com/lukasersil/status/2103742861971726495)
-
----
-
 ### 自带钢琴配乐的 90 秒作品集
 
 <a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA.jpg" alt="自带钢琴配乐的 90 秒作品集" width="480"></a>
 
-[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · 🔖 72 · ▶ 43.9k · `短描述`
+[@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 75 · ▶ 46.2k · `短描述`
 
 90 秒 16:9 动效作品集，音效和钢琴配乐都由 Opus 自己完成，导出 1080p MP4。
 
@@ -530,7 +568,7 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 
 <a href="https://x.com/ChatGptAstra/status/2103834787647807540"><img src="https://pbs.twimg.com/amplify_video_thumb/2103834731167264768/img/cHxyp922JQDILh2G.jpg" alt="高级审美的 15 秒动效视频" width="480"></a>
 
-[@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · 🔖 60 · ▶ 9k · `一句话`
+[@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · **Claude Opus 5.5** · 🔖 63 · ▶ 10.2k · `一句话`
 
 一句中文提示词生成的 15 秒动态图形视频，只要求「动态设计师的高级审美」。
 
@@ -554,7 +592,7 @@ With the refined taste of a motion designer, make a dynamic 15-second motion gra
 
 <a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR.jpg" alt="应聘动效设计师的作品集" width="480"></a>
 
-[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · 🔖 51 · ▶ 4.6k · `一句话`
+[@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · **Claude Opus 5.5** · 🔖 56 · ▶ 5.2k · `一句话`
 
 以「应聘动效设计师」为设定的 15 秒作品集视频，直接在 Claude 里生成。
 
@@ -576,9 +614,7 @@ You are applying as a motion designer in my agency. Make 15s video to showcase y
 
 ### 「过度思考」概念短片
 
-<a href="https://x.com/gizakdag/status/2103566030916239768"><img src="https://pbs.twimg.com/amplify_video_thumb/2103565216839602176/img/57KPQXjy3tJoHg0n.jpg" alt="「过度思考」概念短片" width="480"></a>
-
-[@gizakdag](https://x.com/gizakdag) · 2026-09-25 · 🔖 48 · ▶ 9k · `一句话`
+[@gizakdag](https://x.com/gizakdag) · 2026-09-25 · **Claude Opus 5.5** · 🔖 52 · ▶ 11.3k · `一句话`
 
 以「过度思考」为主题的 15 秒抽象动效短片，风格参考来自作者附上的图形。
 
@@ -600,37 +636,9 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### 呼应个人作品集的动效短片
-
-<a href="https://x.com/monokern/status/2103489794143613142"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489704490385409/img/t2fbfQ5hJS6eRo97.jpg" alt="呼应个人作品集的动效短片" width="480"></a>
-
-[@monokern](https://x.com/monokern) · 2026-09-25 · 🔖 42 · ▶ 4.7k · `一句话`
-
-和作者个人作品集概念呼应的 15 秒动效短片，含声音设计，在 Claude Code 云端会话里读作品集仓库完成。
-
-```text
-make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. make it conceptually connected to my portfolio at http://monokern.design
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。让它在概念上和我在 http://monokern.design 的作品集呼应
-```
-
-</details>
-
-<sub>素材: 品牌素材 · Effort: xhigh · 作者称花费约 13 美元，从提示词到最终 MP4 约 1 小时，其中渲染约 20 分钟。</sub>
-
-[原帖 ↗](https://x.com/monokern/status/2103489794143613142) · 提示词发在[这条回复](https://x.com/monokern/status/2103491467402493975)里。
-
----
-
 ### 迷幻风动效作品集
 
-<a href="https://x.com/monokern/status/2103563538828832979"><img src="https://pbs.twimg.com/amplify_video_thumb/2103563440631476224/img/DjAROE6KswcU3o4s.jpg" alt="迷幻风动效作品集" width="480"></a>
-
-[@monokern](https://x.com/monokern) · 2026-09-25 · 🔖 34 · ▶ 3.3k · `一句话`
+[@monokern](https://x.com/monokern) · 2026-09-25 · **Claude Opus 5.5** · 🔖 38 · ▶ 4.2k · `一句话`
 
 一句提示词在 xhigh 档生成的 20 秒迷幻、催眠风作品集，音效也由 Opus 5.5 一并完成。
 
@@ -656,7 +664,7 @@ make a dynamic 20-second motion graphics video that shows what an incredible mot
 
 <a href="https://x.com/polydao/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS.jpg" alt="可换主题和品牌色的作品集模板" width="480"></a>
 
-[@polydao](https://x.com/polydao) · 2026-09-26 · 🔖 19 · ▶ 3.4k · `模板`
+[@polydao](https://x.com/polydao) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `模板`
 
 简历作品集提示词的填空版，可填时长、主题和品牌色，声音卡剪辑点；在 Claude Code 里用 max 档跑。
 
@@ -686,7 +694,7 @@ Only about [TOPIC]. Style: [BRAND COLORS], sound synced to the cuts.
 
 <a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34.jpg" alt="一句问候生成的动效作品集" width="480"></a>
 
-[@zheke](https://x.com/zheke) · 2026-09-25 · 🔖 19 · ▶ 6.2k · `一句话`
+[@zheke](https://x.com/zheke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 23 · ▶ 7.7k · `一句话`
 
 一行提示词生成的 15 秒动效作品，只是让 Opus 5.5 展示自己的动效设计本事。
 
@@ -708,9 +716,7 @@ Hello Opus 5.5 show me what an incredible motion designer you are.
 
 ### 冲出画框的海报
 
-<a href="https://x.com/pankajkumar_dev/status/2103502614134718609"><img src="https://pbs.twimg.com/amplify_video_thumb/2103501360423649280/img/eGvjdiAFv9ygWCj2.jpg" alt="冲出画框的海报" width="480"></a>
-
-[@pankajkumar_dev](https://x.com/pankajkumar_dev) · 2026-09-25 · 🔖 16 · ▶ 3.6k · `一句话`
+[@pankajkumar_dev](https://x.com/pankajkumar_dev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 4.6k · `一句话`
 
 30 秒动效短片，一张海报冲出自己的画框，有镜头运动，配乐由模型自己作曲并踩点。
 
@@ -732,89 +738,15 @@ create a motion design video of a poster breaking out of its own frame.
 
 ---
 
-### 求职作品集式动效短片
-
-<a href="https://x.com/AIStockSavvy/status/2103482258774483320"><img src="https://pbs.twimg.com/amplify_video_thumb/2103482178684272640/img/KS8d_HOuDfWMzpEB.jpg" alt="求职作品集式动效短片" width="480"></a>
-
-[@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · 🔖 13 · ▶ 5.5k · `一句话`
-
-15 秒动效短片，定位成求职作品集里的压轴作品；作者还给了 Opus 几张网站截图。
-
-```text
-Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段大胆、有冲击力的 15 秒动态图形视频，展示你最好的动效设计功力，就像它是你为梦想工作准备的作品集里的压轴之作。要有利落的节奏、流畅的转场和抢眼的画面。把创意推到极限，让每一秒都有价值。
-```
-
-</details>
-
-<sub>素材: 截图</sub>
-
-[原帖 ↗](https://x.com/AIStockSavvy/status/2103482258774483320)
-
----
-
-### 未来感粒子与动态文字短片
-
-<a href="https://x.com/kopert0x/status/2103872213812158914"><img src="https://pbs.twimg.com/amplify_video_thumb/2103870430138277888/img/25Ch3D6Ck8-uA9er.jpg" alt="未来感粒子与动态文字短片" width="480"></a>
-
-[@kopert0x](https://x.com/kopert0x) · 2026-09-26 · 🔖 12 · ▶ 549 · `一句话`
-
-15 秒、60fps 的动效短片，有 3D 粒子场、动态文字和卡点剪辑。
-
-```text
-Make this even more insane and futuristic, with such intricate details that when I watch it, it feels like 'damn, what have they done, it's like we had Adobe do it'
-```
-
-<details><summary>中文译文</summary>
-
-```text
-把它做得更疯狂、更有未来感，细节要精细到我看的时候会觉得“天哪，他们这是做了什么，简直像请 Adobe 做的”
-```
-
-</details>
-
-<sub>作者称推理了 31 分钟，花费 4.20 美元 token。</sub>
-
-[原帖 ↗](https://x.com/kopert0x/status/2103872213812158914) · 提示词发在[这条回复](https://x.com/kopert0x/status/2103872310675439629)里。
-
----
-
-### 最高档推理的动效作品集
-
-<a href="https://x.com/rendesr/status/2103395846578676116"><img src="https://pbs.twimg.com/amplify_video_thumb/2103395348689670144/img/oKCJi4CPL3rwwgaw.jpg" alt="最高档推理的动效作品集" width="480"></a>
-
-[@rendesr](https://x.com/rendesr) · 2026-09-25 · 🔖 12 · ▶ 1.1k · `一句话`
-
-用 Opus 5.5 最高档（Max）生成的 15 秒简历式动效作品集，提示词是爆火作品集提示词的改写版。
-
-```text
-Make a dynamic 15 second motion graphics video that shows off what an incredible motion designer you are. Imagine it's your showreel for a resume!
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段 15 秒的动态图形视频，秀一秀你是多么厉害的动效设计师。想象这是你简历里附的作品集！
-```
-
-</details>
-
-[原帖 ↗](https://x.com/rendesr/status/2103395846578676116)
-
----
-
 ### 卡点变形 UI 动效模板
 
 <a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW.jpg" alt="卡点变形 UI 动效模板" width="480"></a>
 
-[@diamai_](https://x.com/diamai_) · 2026-09-27 · 🔖 11 · ▶ 314 · `模板` · Python · Playwright · ffmpeg
+[@diamai_](https://x.com/diamai_) · 2026-09-27 · **Claude Opus 5.5** · 🔖 14 · ▶ 1k · `模板` · Python · Playwright · ffmpeg
 
 30 秒方形视频，一个 UI 元素踩着节拍在 8–12 个状态间变形，用 Playwright 子帧渲染出运动模糊。
+
+> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
 
 ```text
 Make me a 30-second motion design video in code, 1080x1080, 60 fps. The music is [path to your track].
@@ -872,7 +804,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 <a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi.jpg" alt="作品集压轴动效短片" width="480"></a>
 
-[@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · 🔖 10 · ▶ 1.5k · `一句话`
+[@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.9k · `一句话`
 
 Opus 5.5 为自己做的 15 秒精彩集锦，提示词是爆火作品集提示词的改写版。
 
@@ -892,11 +824,128 @@ Create a motion graphics video that feels like the centerpiece of a world-class 
 
 ---
 
+### 求职作品集式动效短片
+
+[@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 6k · `一句话`
+
+15 秒动效短片，定位成求职作品集里的压轴作品；作者还给了 Opus 几张网站截图。
+
+```text
+Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段大胆、有冲击力的 15 秒动态图形视频，展示你最好的动效设计功力，就像它是你为梦想工作准备的作品集里的压轴之作。要有利落的节奏、流畅的转场和抢眼的画面。把创意推到极限，让每一秒都有价值。
+```
+
+</details>
+
+<sub>素材: 截图</sub>
+
+[原帖 ↗](https://x.com/AIStockSavvy/status/2103482258774483320)
+
+---
+
+### 3D 徽章解锁界面动效
+
+<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D 徽章解锁界面动效" width="480"></a>
+
+[@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.1k · `短描述` · Figma
+
+基于 Figma 设计稿的徽章解锁界面动效：3D 徽章按物理规律跟随光标倾斜，再迸出金色粒子。
+
+```text
+Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the
+cursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用链接里的 Figma 画框做一个徽章解锁界面。严格还原设计稿。沿用文件里的素材、光影、字体和布局，只加动效。让徽章的动画显得高级、有庆祝感。先搭好它的场景，再用金色粒子庆祝。把徽章当作一个实心 3D 物体，让它按物理规律朝光标倾斜。要快、要顺滑，不要有弹跳感。
+```
+
+</details>
+
+<sub>素材: 图片</sub>
+
+[原帖 ↗](https://x.com/BThreeAgency/status/2103739079745827092)
+
+---
+
+### 最高档推理的动效作品集
+
+[@rendesr](https://x.com/rendesr) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.3k · `一句话`
+
+用 Opus 5.5 最高档（Max）生成的 15 秒简历式动效作品集，提示词是爆火作品集提示词的改写版。
+
+```text
+Make a dynamic 15 second motion graphics video that shows off what an incredible motion designer you are. Imagine it's your showreel for a resume!
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段 15 秒的动态图形视频，秀一秀你是多么厉害的动效设计师。想象这是你简历里附的作品集！
+```
+
+</details>
+
+[原帖 ↗](https://x.com/rendesr/status/2103395846578676116)
+
+---
+
+### 未来感粒子与动态文字短片
+
+[@kopert0x](https://x.com/kopert0x) · 2026-09-26 · **Claude Opus 5.5** · 🔖 12 · ▶ 704 · `一句话`
+
+15 秒、60fps 的动效短片，有 3D 粒子场、动态文字和卡点剪辑。
+
+```text
+Make this even more insane and futuristic, with such intricate details that when I watch it, it feels like 'damn, what have they done, it's like we had Adobe do it'
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把它做得更疯狂、更有未来感，细节要精细到我看的时候会觉得“天哪，他们这是做了什么，简直像请 Adobe 做的”
+```
+
+</details>
+
+<sub>作者称推理了 31 分钟，花费 4.20 美元 token。</sub>
+
+[原帖 ↗](https://x.com/kopert0x/status/2103872213812158914) · 提示词发在[这条回复](https://x.com/kopert0x/status/2103872310675439629)里。
+
+---
+
+### 竖屏动效设计师作品集
+
+[@ndhabarde11](https://x.com/ndhabarde11) · 2026-09-26 · **Claude Opus 5.5** · 🔖 9 · ▶ 1.4k · `一句话`
+
+在流传很广的作品集提示词里加上「竖屏」，做出 15 秒竖版动效作品集。
+
+```text
+make a dynamic 15-second motion graphics video in portrait mode that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的竖屏动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/ndhabarde11/status/2103832593355686104)
+
+---
+
 ### Python 手写 3D 方块动效
 
-<a href="https://x.com/Dannnnnok/status/2103846630088716687"><img src="https://pbs.twimg.com/amplify_video_thumb/2103781198417788928/img/wGOsQjt4SWpmNrE4.jpg" alt="Python 手写 3D 方块动效" width="480"></a>
-
-[@Dannnnnok](https://x.com/Dannnnnok) · 2026-09-26 · 🔖 9 · ▶ 232 · `短描述` · Python
+[@Dannnnnok](https://x.com/Dannnnnok) · 2026-09-26 · **Claude Opus 5.5** · 🔖 9 · ▶ 504 · `短描述` · Python
 
 20 秒、60fps 动效片，画面和配乐全用 Python 写：自写 3D 渲染器、784 个方块、字重渐变字体。
 
@@ -918,53 +967,27 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 ---
 
-### 竖屏动效设计师作品集
+### 人生循环动效作品集
 
-<a href="https://x.com/ndhabarde11/status/2103832593355686104"><img src="https://pbs.twimg.com/amplify_video_thumb/2103832375251857408/img/POE7BUc-Fyjb1Rml.jpg" alt="竖屏动效设计师作品集" width="480"></a>
+<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="人生循环动效作品集" width="480"></a>
 
-[@ndhabarde11](https://x.com/ndhabarde11) · 2026-09-26 · 🔖 4 · ▶ 339 · `一句话`
+[@loicRambo](https://x.com/loicRambo) · 2026-09-25 · **Claude Opus 5.5** · 🔖 7 · ▶ 392 · `短描述`
 
-在流传很广的作品集提示词里加上「竖屏」，做出 15 秒竖版动效作品集。
+20 秒可循环的动效作品集，跟着同一个人从童年、青春期、朝九晚五、成家到老去和离世，再接回开头。
 
 ```text
-make a dynamic 15-second motion graphics video in portrait mode that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+make a dynamic 20-second motion graphics and animation video that shows what an incredible motion designer and animator you are, like it's your showreel for a résumé. make it about the cycle of life showing the same individual going from childhood to adolescence to the 9-5 cycle, to family life to elder life and death, then cutting ready to loop to the beginning.  go all out , use whatever you need.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段 15 秒的竖屏动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。
+做一段 20 秒、有活力的动态图形与动画视频，展示你是多么出色的动效设计师和动画师，就像简历里的作品集一样。主题是生命的循环：同一个人从童年到青春期，到朝九晚五的循环，到家庭生活，再到晚年和死亡，然后剪回开头，可以循环播放。拿出全部本事，需要什么就用什么。
 ```
 
 </details>
 
-[原帖 ↗](https://x.com/ndhabarde11/status/2103832593355686104)
-
----
-
-### 日语版作品集提示词
-
-<a href="https://x.com/uroborosu_ai/status/2103763635424407915"><img src="https://pbs.twimg.com/amplify_video_thumb/2103763023878135808/img/Ta8u-9BUEmzxUVHD.jpg" alt="日语版作品集提示词" width="480"></a>
-
-[@uroborosu_ai](https://x.com/uroborosu_ai) · 2026-09-26 · 🔖 2 · ▶ 405 · `一句话`
-
-日语版的 15 秒作品集提示词；作者得到的是一支幕府主题视频，但分享的提示词没提主题。
-
-```text
-あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段充满动感的 15 秒动态图形视频，展示你是多么出色的动效设计师。感觉就像简历用的作品集一样，拿出全部本事。
-```
-
-</details>
-
-<sub>用同一条提示词做过的还有: [@_topi_003](https://x.com/_topi_003/status/2104086342204592443)</sub>
-
-[原帖 ↗](https://x.com/uroborosu_ai/status/2103763635424407915) · 提示词发在[这条回复](https://x.com/uroborosu_ai/status/2103774050644607142)里。
+[原帖 ↗](https://x.com/loicRambo/status/2103428454355980558)
 
 ---
 
@@ -972,7 +995,7 @@ make a dynamic 15-second motion graphics video in portrait mode that shows what 
 
 <a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW.jpg" alt="文字搭成平台的演讲短片" width="480"></a>
 
-[@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · 🔖 2 · ▶ 631 · `详细规格` · SVG · Canvas
+[@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.9k · `详细规格` · SVG · Canvas
 
 20 秒 1080×1080 动态文字短片，五句演讲的字变成门楣、支柱和平台，SVG/Canvas 单文件无缝循环。
 
@@ -1015,30 +1038,25 @@ Create a 20.00-second kinetic spoken-word film titled “BUILD THE FLOOR.”  Tr
 
 ---
 
-### 3D 徽章解锁界面动效
+### 给招聘官的 15 秒自我介绍
 
-<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D 徽章解锁界面动效" width="480"></a>
+[@blushpetal795](https://x.com/blushpetal795) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 171 · `一句话`
 
-[@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · 🔖 1 · ▶ 302 · `短描述` · Figma
-
-基于 Figma 设计稿的徽章解锁界面动效：3D 徽章按物理规律跟随光标倾斜，再迸出金色粒子。
+面向招聘官的 15 秒动态自我介绍，改自流行的简历作品集提示词。
 
 ```text
-Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the
-cursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.
+Make a dynamic 15-second motion graphics video of me introducing myself to a recruiter. Use all the motion design skills you have, like it's your showreel for a resume. Go all out.
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-用链接里的 Figma 画框做一个徽章解锁界面。严格还原设计稿。沿用文件里的素材、光影、字体和布局，只加动效。让徽章的动画显得高级、有庆祝感。先搭好它的场景，再用金色粒子庆祝。把徽章当作一个实心 3D 物体，让它按物理规律朝光标倾斜。要快、要顺滑，不要有弹跳感。
+制作一段 15 秒的动态图形视频，内容是我向招聘官介绍自己。用上你所有的动效设计本事，就像简历里的作品集一样。拿出全部本事。
 ```
 
 </details>
 
-<sub>素材: 图片</sub>
-
-[原帖 ↗](https://x.com/BThreeAgency/status/2103739079745827092)
+[原帖 ↗](https://x.com/blushpetal795/status/2103744870041170220)
 
 ---
 
@@ -1046,7 +1064,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 
 <a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ.jpg" alt="不许提问的 15 秒作品集" width="480"></a>
 
-[@levabashidze](https://x.com/levabashidze) · 2026-09-26 · 🔖 1 · ▶ 46 · `一句话`
+[@levabashidze](https://x.com/levabashidze) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 181 · `一句话`
 
 走红的作品集提示词加上一句“别问，直接做”，用 max 档生成 15 秒动效短片。
 
@@ -1066,107 +1084,33 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### 纯代码 15 秒动效作品集
+### 日语版作品集提示词
 
-<a href="https://x.com/johnsavage_ai/status/2103600308010041677"><img src="https://pbs.twimg.com/amplify_video_thumb/2103600085913235456/img/0J2hUhiaTZIPSLbJ.jpg" alt="纯代码 15 秒动效作品集" width="480"></a>
+[@uroborosu_ai](https://x.com/uroborosu_ai) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 437 · `一句话`
 
-[@johnsavage_ai](https://x.com/johnsavage_ai) · 2026-09-25 · 🔖 1 · ▶ 468 · `一句话`
-
-走红的作品集提示词多加了一句“只用代码”，生成 15 秒动态图形作品集。
+日语版的 15 秒作品集提示词；作者得到的是一支幕府主题视频，但分享的提示词没提主题。
 
 ```text
-make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. go all out. use only code
+あなたがどれほど素晴らしいモーションデザイナーかを示す、ダイナミックな15秒のモーショングラフィックスビデオを作成してください。履歴書用のショーリールのような感じで、全力でやって。
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。只用代码。
+制作一段充满动感的 15 秒动态图形视频，展示你是多么出色的动效设计师。感觉就像简历用的作品集一样，拿出全部本事。
 ```
 
 </details>
 
-[原帖 ↗](https://x.com/johnsavage_ai/status/2103600308010041677)
+<sub>用同一条提示词做过的还有: [@_topi_003](https://x.com/_topi_003/status/2104086342204592443)</sub>
 
----
-
-### 人生循环动效作品集
-
-<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="人生循环动效作品集" width="480"></a>
-
-[@loicRambo](https://x.com/loicRambo) · 2026-09-25 · 🔖 1 · ▶ 147 · `短描述`
-
-20 秒可循环的动效作品集，跟着同一个人从童年、青春期、朝九晚五、成家到老去和离世，再接回开头。
-
-```text
-make a dynamic 20-second motion graphics and animation video that shows what an incredible motion designer and animator you are, like it's your showreel for a résumé. make it about the cycle of life showing the same individual going from childhood to adolescence to the 9-5 cycle, to family life to elder life and death, then cutting ready to loop to the beginning.  go all out , use whatever you need.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段 20 秒、有活力的动态图形与动画视频，展示你是多么出色的动效设计师和动画师，就像简历里的作品集一样。主题是生命的循环：同一个人从童年到青春期，到朝九晚五的循环，到家庭生活，再到晚年和死亡，然后剪回开头，可以循环播放。拿出全部本事，需要什么就用什么。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/loicRambo/status/2103428454355980558)
-
----
-
-### 10 秒动效设计师作品集
-
-<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10 秒动效设计师作品集" width="480"></a>
-
-[@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · 🔖 1 · ▶ 52 · `一句话`
-
-10 秒版本的简历作品集提示词，作者从推特上拿来，只改了时长就直接跑。
-
-```text
-make a dynamic 10-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事
-```
-
-</details>
-
-[原帖 ↗](https://x.com/bhanujraj/status/2103496403544928454) · 提示词发在[这条回复](https://x.com/bhanujraj/status/2103496503419613231)里。
-
----
-
-### 火焰中的武士演武
-
-<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="火焰中的武士演武" width="480"></a>
-
-[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · ▶ 353 · `一句话`
-
-纯 JavaScript 做的 18 秒动画，武士在原地演武，一招一式配着火焰特效。
-
-```text
-make a samurai dude in only javascript and have him doing a routine in a single spot going through various seriously impressive poses and motions and positions in a fiery awesome display
-```
-
-<details><summary>中文译文</summary>
-
-```text
-只用 JavaScript 做一个武士小哥，让他在原地打一套动作，摆出各种非常厉害的姿势、动作和架势，呈现一场火光四射的酷炫表演
-```
-
-</details>
-
-[原帖 ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
+[原帖 ↗](https://x.com/uroborosu_ai/status/2103763635424407915) · 提示词发在[这条回复](https://x.com/uroborosu_ai/status/2103774050644607142)里。
 
 ---
 
 ### 代码驱动动画的渲染配方
 
-<a href="https://x.com/xelandre__/status/2103473030160687413"><img src="https://pbs.twimg.com/amplify_video_thumb/2103471876106272768/img/oiQSyZ1k6Cpf6nPd.jpg" alt="代码驱动动画的渲染配方" width="480"></a>
-
-[@xelandre__](https://x.com/xelandre__) · 2026-09-25 · ▶ 138 · `一句话` · Playwright · ffmpeg
+[@xelandre__](https://x.com/xelandre__) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `一句话` · Playwright · ffmpeg
 
 渲染配方：HTML/JS 按时间逐帧计算，Playwright 截帧，ffmpeg 合成带运动模糊和音效的 MP4。
 
@@ -1186,13 +1130,97 @@ Code-driven animation: an HTML/JS page where every frame is calculated from the 
 
 ---
 
+### 纯代码 15 秒动效作品集
+
+[@johnsavage_ai](https://x.com/johnsavage_ai) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 562 · `一句话`
+
+走红的作品集提示词多加了一句“只用代码”，生成 15 秒动态图形作品集。
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. go all out. use only code
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事。只用代码。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/johnsavage_ai/status/2103600308010041677)
+
+---
+
+### 放手让它自由发挥的动效片
+
+<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="放手让它自由发挥的动效片" width="480"></a>
+
+[@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 456 · `短描述`
+
+不给方向、不许调用记忆和技能，让 Opus 5.5 自选风格和主题，做出 45 秒动效片。
+
+```text
+Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+请不要参考任何之前的记忆或技能。我在 X 上看到很多人用 opus 5.5 做出很酷的动态图形视频。所以——我希望你尽情给我炫一下技。设计风格、视觉、主题等都由你来选。我只想被你做的动态图形视频狠狠惊艳到。我希望你在动态图形视频上碾压 GPT 6——因为 astra 只会给我一个愚蠢的、美化过的 powerpoint 演示。
+```
+
+</details>
+
+<sub>Effort: high</sub>
+
+[原帖 ↗](https://x.com/nolkeeg/status/2103841917603635633)
+
+---
+
+### 附带渲染方法的作品集提示词
+
+<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="附带渲染方法的作品集提示词" width="480"></a>
+
+[@aichrislee](https://x.com/aichrislee) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 238 · `短描述` · Playwright · ffmpeg
+
+作品集提示词加上 1080p、30 fps 和渲染方法：单个 HTML、Playwright 截帧、ffmpeg 合成。
+
+```text
+Make a dynamic 15-second motion graphics video that shows off everything you can do as a motion designer. Treat it like the showreel for a job you really want. Go all out: something moves every second, big type, bold color, real camera moves, no slow fades.
+
+16:9, 1920x1080, 30 fps. Build it as one HTML file where every frame is a pure function of time, then render every frame with Playwright and stitch them into an MP4 with ffmpeg.
+
+Do not ask me any questions. Just build it and give me the MP4.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你作为动效设计师能做的一切。把它当作你非常想要的一份工作的作品集。拿出全部本事：每一秒都有东西在动，大字号，大胆的颜色，真实的镜头运动，不要慢吞吞的淡入淡出。
+
+16:9，1920x1080，30 fps。做成一个 HTML 文件，每一帧都是时间的纯函数，然后用 Playwright 渲染每一帧，再用 ffmpeg 拼接成 MP4。
+
+不要问我任何问题。直接做出来，把 MP4 给我。
+```
+
+</details>
+
+<sub>作者称用时 36 分钟。</sub>
+
+[原帖 ↗](https://x.com/aichrislee/status/2103878567540961335)
+
+---
+
 ### 精灵球变形的图鉴 UI 动效
 
 <a href="https://x.com/TheGrootDev/status/2103516567824966114"><img src="https://pbs.twimg.com/amplify_video_thumb/2103516534241120256/img/la4WoyATEbAUArza.jpg" alt="精灵球变形的图鉴 UI 动效" width="480"></a>
 
-[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · ▶ 131 · `详细规格` · Playwright · ffmpeg
+[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `详细规格` · Playwright · ffmpeg
 
 14 秒方形 UI 循环：精灵球随 120 BPM 节拍变成图鉴各界面，Playwright 渲染出运动模糊。
+
+> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
 
 ```text
 <inputs>
@@ -1380,327 +1408,33 @@ Ask me for the inputs, then show me the proposed Pokémon state list on the 28-b
 
 ---
 
-### 对标好莱坞的 30 秒动效作品集
+### 火焰中的武士演武
 
-<a href="https://x.com/kraithz/status/2103537329306546252"><img src="https://pbs.twimg.com/amplify_video_thumb/2103536987957346304/img/_VxjT1uGcLrEaheH.jpg" alt="对标好莱坞的 30 秒动效作品集" width="480"></a>
+<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="火焰中的武士演武" width="480"></a>
 
-[@kraithz](https://x.com/kraithz) · 2026-09-25 · ▶ 74 · `一句话`
+[@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · **Claude Opus 5.5** · ♥ 6 · ▶ 511 · `一句话`
 
-30 秒动效作品集，音效也自己设计，全程只写代码，没用 MCP 或额外的 skill。
+纯 JavaScript 做的 18 秒动画，武士在原地演武，一招一式配着火焰特效。
 
 ```text
-Make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like a showreel for your resume to show dominance among top Hollywood motion designers.
-
-You also come up with your own sound design.
-
-Go all out, don't hold back, and show me how incredible you can be at the peak of your creativity and design perspective.
+make a samurai dude in only javascript and have him doing a routine in a single spot going through various seriously impressive poses and motions and positions in a fiery awesome display
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-制作一段 30 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，要在好莱坞顶级动效设计师中力压群雄。
-
-音效设计也由你自己来想。
-
-拿出全部本事，别保留，让我看看你在创意和设计眼光的巅峰状态能有多厉害。
+只用 JavaScript 做一个武士小哥，让他在原地打一套动作，摆出各种非常厉害的姿势、动作和架势，呈现一场火光四射的酷炫表演
 ```
 
 </details>
 
-[原帖 ↗](https://x.com/kraithz/status/2103537329306546252) · 提示词发在[这条回复](https://x.com/kraithz/status/2103537545262850430)里。
-
----
-
-### 九个词做出的 15 秒动效短片
-
-<a href="https://x.com/ghinaiya_nirmal/status/2103540656182308943"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539852624977920/img/gk61oC7kXA7am_rG.jpg" alt="九个词做出的 15 秒动效短片" width="480"></a>
-
-[@ghinaiya_nirmal](https://x.com/ghinaiya_nirmal) · 2026-09-25 · ▶ 70 · `一句话`
-
-九个词的提示词，Opus 5.5 自己设计、做动画、配乐，做出 15 秒动效短片，没用 After Effects。
-
-```text
-make your own 15-second motion reel. go all out
-```
-
-<details><summary>中文译文</summary>
-
-```text
-做一段属于你自己的 15 秒动效短片。拿出全部本事
-```
-
-</details>
-
-[原帖 ↗](https://x.com/ghinaiya_nirmal/status/2103540656182308943)
-
----
-
-### 10 秒动效作品集
-
-<a href="https://x.com/VanshWTFFF/status/2103644352794992798"><img src="https://pbs.twimg.com/amplify_video_thumb/2103644169562710016/img/iNpSJDw0xBCmXHYm.jpg" alt="10 秒动效作品集" width="480"></a>
-
-[@VanshWTFFF](https://x.com/VanshWTFFF) · 2026-09-26 · ▶ 22 · `一句话`
-
-爆款作品集提示词的 10 秒版本，去掉了「go all out」，用 max 档位运行。
-
-```text
-make a dynamic 10 second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。
-```
-
-</details>
-
-<sub>作者称耗时 1 小时 12 分钟。</sub>
-
-[原帖 ↗](https://x.com/VanshWTFFF/status/2103644352794992798)
-
----
-
-### 附带渲染方法的作品集提示词
-
-<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="附带渲染方法的作品集提示词" width="480"></a>
-
-[@aichrislee](https://x.com/aichrislee) · 2026-09-26 · ▶ 115 · `短描述` · Playwright · ffmpeg
-
-作品集提示词加上 1080p、30 fps 和渲染方法：单个 HTML、Playwright 截帧、ffmpeg 合成。
-
-```text
-Make a dynamic 15-second motion graphics video that shows off everything you can do as a motion designer. Treat it like the showreel for a job you really want. Go all out: something moves every second, big type, bold color, real camera moves, no slow fades.
-
-16:9, 1920x1080, 30 fps. Build it as one HTML file where every frame is a pure function of time, then render every frame with Playwright and stitch them into an MP4 with ffmpeg.
-
-Do not ask me any questions. Just build it and give me the MP4.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你作为动效设计师能做的一切。把它当作你非常想要的一份工作的作品集。拿出全部本事：每一秒都有东西在动，大字号，大胆的颜色，真实的镜头运动，不要慢吞吞的淡入淡出。
-
-16:9，1920x1080，30 fps。做成一个 HTML 文件，每一帧都是时间的纯函数，然后用 Playwright 渲染每一帧，再用 ffmpeg 拼接成 MP4。
-
-不要问我任何问题。直接做出来，把 MP4 给我。
-```
-
-</details>
-
-<sub>作者称用时 36 分钟。</sub>
-
-[原帖 ↗](https://x.com/aichrislee/status/2103878567540961335)
-
----
-
-### 印度与板球主题动效作品集
-
-<a href="https://x.com/mango0_s/status/2103612491922293019"><img src="https://pbs.twimg.com/amplify_video_thumb/2103612228834324480/img/UfvMlHB7mHfkhjqB.jpg" alt="印度与板球主题动效作品集" width="480"></a>
-
-[@mango0_s](https://x.com/mango0_s) · 2026-09-25 · ▶ 111 · `一句话`
-
-在爆款动效作品集提示词里加上「印度和板球」，做出 20 秒的主题作品集。
-
-```text
-make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, indian and cricket . make it feel like a showreel piece. go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 20 秒的动态图形视频，展示你是多么出色的动效设计师，主题是印度和板球。让它像一件作品集作品。拿出全部本事。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/mango0_s/status/2103612491922293019)
-
----
-
-### 放手让它自由发挥的动效片
-
-<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="放手让它自由发挥的动效片" width="480"></a>
-
-[@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · ▶ 96 · `短描述`
-
-不给方向、不许调用记忆和技能，让 Opus 5.5 自选风格和主题，做出 45 秒动效片。
-
-```text
-Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-请不要参考任何之前的记忆或技能。我在 X 上看到很多人用 opus 5.5 做出很酷的动态图形视频。所以——我希望你尽情给我炫一下技。设计风格、视觉、主题等都由你来选。我只想被你做的动态图形视频狠狠惊艳到。我希望你在动态图形视频上碾压 GPT 6——因为 astra 只会给我一个愚蠢的、美化过的 powerpoint 演示。
-```
-
-</details>
-
-<sub>Effort: high</sub>
-
-[原帖 ↗](https://x.com/nolkeeg/status/2103841917603635633)
-
----
-
-### 读作品集做的工程师短片
-
-<a href="https://x.com/TomWebwalker/status/2103875264815964468"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103875243869659136/pu/img/wRcOl6VKOy8hmTWh.jpg" alt="读作品集做的工程师短片" width="480"></a>
-
-[@TomWebwalker](https://x.com/TomWebwalker) · 2026-09-26 · ▶ 55 · `一句话` · Canvas · ffmpeg · Python
-
-读作者作品集网站做的 15 秒工程师作品集，Canvas 逐帧绘制，渲染 1080p60，卡 128 BPM。
-
-```text
-make a dynamic 15-second motion graphics video that shows what an incredible software engineer you are, like it's your showreel for a résumé. go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的软件工程师，就像简历里的作品集一样。拿出全部本事。
-```
-
-</details>
-
-<sub>素材: 品牌素材</sub>
-
-[原帖 ↗](https://x.com/TomWebwalker/status/2103875264815964468) · 提示词发在[这条回复](https://x.com/TomWebwalker/status/2103875265898184709)里。
-
----
-
-### 给招聘官的 15 秒自我介绍
-
-<a href="https://x.com/blushpetal795/status/2103744870041170220"><img src="https://pbs.twimg.com/amplify_video_thumb/2103744827301220352/img/_M_R6GNGd-5fbI1o.jpg" alt="给招聘官的 15 秒自我介绍" width="480"></a>
-
-[@blushpetal795](https://x.com/blushpetal795) · 2026-09-26 · ▶ 53 · `一句话`
-
-面向招聘官的 15 秒动态自我介绍，改自流行的简历作品集提示词。
-
-```text
-Make a dynamic 15-second motion graphics video of me introducing myself to a recruiter. Use all the motion design skills you have, like it's your showreel for a resume. Go all out.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，内容是我向招聘官介绍自己。用上你所有的动效设计本事，就像简历里的作品集一样。拿出全部本事。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/blushpetal795/status/2103744870041170220)
-
----
-
-### 虚构惊悚剧的片头
-
-<a href="https://x.com/abhinayguptha/status/2103565090721259981"><img src="https://pbs.twimg.com/amplify_video_thumb/2103564849188069376/img/w4D7_UKSw3SlXVJB.jpg" alt="虚构惊悚剧的片头" width="480"></a>
-
-[@abhinayguptha](https://x.com/abhinayguptha) · 2026-09-25 · ▶ 46 · `一句话`
-
-为一部不存在的 Netflix 惊悚剧做的 20 秒片头，概念、演职员表、动画、音乐和音效全由 Opus 用代码完成。
-
-```text
-Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. Make it feel like it won an Emmy for main title design.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-为一部还不存在的 Netflix 惊悚剧做一段 20 秒的片头。要让它看起来像拿过艾美奖最佳片头设计。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/abhinayguptha/status/2103565090721259981) · 提示词发在[这条回复](https://x.com/abhinayguptha/status/2103565092940108214)里。
-
----
-
-### 15 秒动效设计师作品集
-
-<a href="https://x.com/Shinskinakamoto/status/2103580532852589043"><img src="https://pbs.twimg.com/amplify_video_thumb/2103580286726656000/img/i47FU523zhRtWrEB.jpg" alt="15 秒动效设计师作品集" width="480"></a>
-
-[@Shinskinakamoto](https://x.com/Shinskinakamoto) · 2026-09-25 · ▶ 37 · `一句话`
-
-社区复现爆款作品集提示词（措辞略有改动），产出 15 秒动效短片。
-
-```text
-Make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume, go all out!
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，拿出全部本事！
-```
-
-</details>
-
-<sub>用同一条提示词做过的还有: [@codeSTACKr](https://x.com/codeSTACKr/status/2103656229717328129), [@motiondsgnr](https://x.com/motiondsgnr/status/2103692944771313960)</sub>
-
-[原帖 ↗](https://x.com/Shinskinakamoto/status/2103580532852589043)
-
----
-
-### 机构品牌版动效作品集
-
-<a href="https://x.com/dansushik/status/2103547478482289121"><img src="https://pbs.twimg.com/amplify_video_thumb/2103547336722989056/img/weExtcRRny0a6U-P.jpg" alt="机构品牌版动效作品集" width="480"></a>
-
-[@dansushik](https://x.com/dansushik) · 2026-09-25 · ▶ 31 · `一句话`
-
-在爆款 15 秒作品集提示词后加一句，整段短片套上 Based Agency 的品牌。
-
-```text
-make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume. go all out, and brand it for Based Agency.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事，并把它做成 Based Agency 的品牌风格。
-```
-
-</details>
-
-<sub>素材: 品牌素材</sub>
-
-[原帖 ↗](https://x.com/dansushik/status/2103547478482289121) · 提示词发在[这条回复](https://x.com/dansushik/status/2103547616055492702)里。
-
----
-
-### UI 动效设计师 15 秒作品集
-
-<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI 动效设计师 15 秒作品集" width="480"></a>
-
-[@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · ▶ 26 · `短描述`
-
-15 秒 UI 动效作品集，按音乐节奏剪：开场即抓人，字体、图形、镜头、色彩轮番切换，干净收尾。
-
-```text
-You're a world-class UI motion designer, and this is your 15-second showreel. Go wild with a confident, music-driven edit: open with an instant hook, cycle through diverse techniques (typography, shapes, camera, colors), and land on a clean, memorable finale.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你是世界级的 UI 动效设计师，这是你的 15 秒作品集。放开手脚，用自信、跟着音乐走的剪辑：开场立刻抓人，轮番使用多种技法（字体排版、图形、镜头、色彩），最后落在一个干净、令人难忘的结尾。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/michael_uxe/status/2103577403138429016) · 提示词发在[这条回复](https://x.com/michael_uxe/status/2103580274911236119)里。
+[原帖 ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
 
 ---
 
 ### 根据简历做的 30 秒作品集
 
-<a href="https://x.com/soroucsh/status/2103986528527765885"><img src="https://pbs.twimg.com/amplify_video_thumb/2103986329868550144/img/d2UTgencL-Sfv5uX.jpg" alt="根据简历做的 30 秒作品集" width="480"></a>
-
-[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · ▶ 26 · `一句话`
+[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · **Claude Opus 5.5** · ♥ 2 · ▶ 66 · `一句话`
 
 把流行的作品集提示词改一改，根据作者简历生成 30 秒个人技能短片。
 
@@ -1722,11 +1456,103 @@ make a dynamic 30-second motion graphics video that shows what an incredible mot
 
 ---
 
+### 九个词做出的 15 秒动效短片
+
+[@ghinaiya_nirmal](https://x.com/ghinaiya_nirmal) · 2026-09-25 · **Claude Opus 5.5** · ♥ 1 · ▶ 195 · `一句话`
+
+九个词的提示词，Opus 5.5 自己设计、做动画、配乐，做出 15 秒动效短片，没用 After Effects。
+
+```text
+make your own 15-second motion reel. go all out
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一段属于你自己的 15 秒动效短片。拿出全部本事
+```
+
+</details>
+
+[原帖 ↗](https://x.com/ghinaiya_nirmal/status/2103540656182308943)
+
+---
+
+### 读作品集做的工程师短片
+
+[@TomWebwalker](https://x.com/TomWebwalker) · 2026-09-26 · **Claude Opus 5.5** · ♥ 1 · ▶ 110 · `一句话` · Canvas · ffmpeg · Python
+
+读作者作品集网站做的 15 秒工程师作品集，Canvas 逐帧绘制，渲染 1080p60，卡 128 BPM。
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible software engineer you are, like it's your showreel for a résumé. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的软件工程师，就像简历里的作品集一样。拿出全部本事。
+```
+
+</details>
+
+<sub>素材: 品牌素材</sub>
+
+[原帖 ↗](https://x.com/TomWebwalker/status/2103875264815964468) · 提示词发在[这条回复](https://x.com/TomWebwalker/status/2103875265898184709)里。
+
+---
+
+### 印度与板球主题动效作品集
+
+[@mango0_s](https://x.com/mango0_s) · 2026-09-25 · **Claude Opus 5.5** · ▶ 128 · `一句话`
+
+在爆款动效作品集提示词里加上「印度和板球」，做出 20 秒的主题作品集。
+
+```text
+make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, indian and cricket . make it feel like a showreel piece. go all out.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 20 秒的动态图形视频，展示你是多么出色的动效设计师，主题是印度和板球。让它像一件作品集作品。拿出全部本事。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/mango0_s/status/2103612491922293019)
+
+---
+
+### 机构品牌版动效作品集
+
+[@dansushik](https://x.com/dansushik) · 2026-09-25 · **Claude Opus 5.5** · ▶ 126 · `一句话`
+
+在爆款 15 秒作品集提示词后加一句，整段短片套上 Based Agency 的品牌。
+
+```text
+make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume. go all out, and brand it for Based Agency.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事，并把它做成 Based Agency 的品牌风格。
+```
+
+</details>
+
+<sub>素材: 品牌素材</sub>
+
+[原帖 ↗](https://x.com/dansushik/status/2103547478482289121) · 提示词发在[这条回复](https://x.com/dansushik/status/2103547616055492702)里。
+
+---
+
 ### 只用作品集素材的 20 秒视频
 
 <a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX.jpg" alt="只用作品集素材的 20 秒视频" width="480"></a>
 
-[@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · ▶ 20 · `一句话`
+[@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · **Claude Opus 5.5** · ▶ 106 · `一句话`
 
 为设计师个人作品集做的 20 秒视频，从零开始，只用作品集自带的素材。
 
@@ -1748,11 +1574,57 @@ Make a 20 second video about my portfolio from scratch, using only the portfolio
 
 ---
 
+### 15 秒动效设计师作品集
+
+[@Shinskinakamoto](https://x.com/Shinskinakamoto) · 2026-09-25 · **Claude Opus 5.5** · ▶ 104 · `一句话`
+
+社区复现爆款作品集提示词（措辞略有改动），产出 15 秒动效短片。
+
+```text
+Make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, like its your showreel for a resume, go all out!
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 15 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集，拿出全部本事！
+```
+
+</details>
+
+<sub>用同一条提示词做过的还有: [@codeSTACKr](https://x.com/codeSTACKr/status/2103656229717328129), [@motiondsgnr](https://x.com/motiondsgnr/status/2103692944771313960)</sub>
+
+[原帖 ↗](https://x.com/Shinskinakamoto/status/2103580532852589043)
+
+---
+
+### 虚构惊悚剧的片头
+
+[@abhinayguptha](https://x.com/abhinayguptha) · 2026-09-25 · **Claude Opus 5.5** · ▶ 96 · `一句话`
+
+为一部不存在的 Netflix 惊悚剧做的 20 秒片头，概念、演职员表、动画、音乐和音效全由 Opus 用代码完成。
+
+```text
+Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. Make it feel like it won an Emmy for main title design.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+为一部还不存在的 Netflix 惊悚剧做一段 20 秒的片头。要让它看起来像拿过艾美奖最佳片头设计。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/abhinayguptha/status/2103565090721259981) · 提示词发在[这条回复](https://x.com/abhinayguptha/status/2103565092940108214)里。
+
+---
+
 ### 给挑剔评委看的动效广告
 
 <a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL.jpg" alt="给挑剔评委看的动效广告" width="480"></a>
 
-[@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · ▶ 6 · `一句话`
+[@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · **Claude Opus 5.5** · ▶ 76 · `一句话`
 
 把简历作品集提示词改成「评委很挑剔」的版本，生成 15 秒动效广告。
 
@@ -1772,4 +1644,52 @@ Create a dynamic 15-second motion graphics ad that showcases the full extent of 
 
 ---
 
-<sub>最后更新于 2026-09-27。</sub>
+### 10 秒动效设计师作品集
+
+<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10 秒动效设计师作品集" width="480"></a>
+
+[@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · **Claude Opus 5.5** · ▶ 70 · `一句话`
+
+10 秒版本的简历作品集提示词，作者从推特上拿来，只改了时长就直接跑。
+
+```text
+make a dynamic 10-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段 10 秒的动态图形视频，展示你是多么出色的动效设计师，就像简历里的作品集一样。拿出全部本事
+```
+
+</details>
+
+[原帖 ↗](https://x.com/bhanujraj/status/2103496403544928454) · 提示词发在[这条回复](https://x.com/bhanujraj/status/2103496503419613231)里。
+
+---
+
+### UI 动效设计师 15 秒作品集
+
+<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI 动效设计师 15 秒作品集" width="480"></a>
+
+[@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · **Claude Opus 5.5** · ▶ 45 · `短描述`
+
+15 秒 UI 动效作品集，按音乐节奏剪：开场即抓人，字体、图形、镜头、色彩轮番切换，干净收尾。
+
+```text
+You're a world-class UI motion designer, and this is your 15-second showreel. Go wild with a confident, music-driven edit: open with an instant hook, cycle through diverse techniques (typography, shapes, camera, colors), and land on a clean, memorable finale.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+你是世界级的 UI 动效设计师，这是你的 15 秒作品集。放开手脚，用自信、跟着音乐走的剪辑：开场立刻抓人，轮番使用多种技法（字体排版、图形、镜头、色彩），最后落在一个干净、令人难忘的结尾。
+```
+
+</details>
+
+[原帖 ↗](https://x.com/michael_uxe/status/2103577403138429016) · 提示词发在[这条回复](https://x.com/michael_uxe/status/2103580274911236119)里。
+
+---
+
+<sub>最后更新于 2026-12-22。</sub>

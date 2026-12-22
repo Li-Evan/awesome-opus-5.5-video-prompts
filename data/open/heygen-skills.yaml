@@ -1,0 +1,142 @@
+model: heygen
+source_name: "HeyGen skills"
+source_url: https://github.com/heygen-com/skills/tree/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video
+license: MIT
+license_url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/LICENSE
+change_note: "© 2026 HeyGen (MIT). Prompts copied unchanged (surrounding quote marks and code fences removed); Chinese translations added."
+change_note_zh: "版权归 HeyGen（MIT）；提示词原样摘录（仅去掉外层引号和代码框），另附中文翻译。"
+prompts:
+  - id: heygen-skills-001
+    title: "Voice-over explainer about camera aperture"
+    title_zh: "光圈原理旁白讲解"
+    category: explainer
+    styles: [motion]
+    techniques: [dialogue, transition]
+    note: "Voice-over only: say no avatar, then give palette, line weight, motion feel and a concept sequence."
+    note_zh: "纯旁白：声明不要数字人，再给配色、线条、动效气质和概念顺序。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/references/official-prompt-guide.md
+    prompt: |-
+      Create a 1-minute video about camera aperture. Use minimal science diagrams and visualizations. No avatar needed, only voice-over. Cool neutrals (navy, cyan), thin-line diagrams, and slow elegant motion. B-roll is abstract scientific illustrations. Sequencing: definition → diagram expansion → conceptual layering, with fade-through transitions.
+    prompt_zh: |-
+      做一条 1 分钟的相机光圈讲解视频。使用极简的科学示意图和可视化。不要数字人，只要旁白。冷调中性色（藏青、青色）、细线图解、缓慢优雅的动效。B-roll 用抽象的科学插图。顺序：定义 → 图解展开 → 概念层层叠加，用淡入淡出过渡。
+  - id: heygen-skills-002
+    title: "Avatar-led phishing compliance training"
+    title_zh: "数字人反钓鱼合规培训"
+    category: explainer
+    styles: [motion]
+    techniques: [dialogue]
+    note: "Presenter, topic, required content and how motion graphics should support it, in four sentences."
+    note_zh: "四句话交代主讲人、主题、必讲内容和动效图形怎么配合。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/references/official-prompt-guide.md
+    prompt: |-
+      Use a professional female avatar. Make a compliance training video explaining phishing in detail. Use examples and list top watch-outs. Leverage motion graphics as A-roll overlay and B-roll to help explain core concepts.
+    prompt_zh: |-
+      使用一位专业的女性数字人。做一条合规培训视频，详细讲解网络钓鱼。用实例并列出最需要警惕的要点。用动态图形做 A-roll（主画面）叠加层和 B-roll，帮助解释核心概念。
+  - id: heygen-skills-003
+    title: "Five-layer data B-roll scene"
+    title_zh: "五层结构的数据 B-roll"
+    category: showreel
+    styles: [motion]
+    techniques: [structured, dialogue]
+    note: "Stack background, hero number, cards, ticker and effects, each with a motion verb (SLAMS, CASCADE, COUNTS UP)."
+    note_zh: "背景、主数字、卡片、滚动条、特效五层叠加，每层都配一个运动动词（砸入、级联、滚数）。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/references/motion-vocabulary.md
+    prompt: |-
+      SCENE 2 — FULL SCREEN B-ROLL (12s)
+      [NO AVATAR — motion graphic only]
+      VOICEOVER: "One-point-eight-five million signups. Twenty-eight percent month over month."
+      LAYER 1: Dark #1a1a1a background with thin grid lines pulsing at 8% opacity.
+      LAYER 2: "1.85M" SLAMS in from left, white Bold 140pt. "+28% MoM" appears in amber.
+      LAYER 3: Three stat cards CASCADE from top-right, staggered 0.3s.
+               Each number COUNTS UP from 0.
+      LAYER 4: Bottom ticker scrolls: "Non-brand search +36% • Brand impressions 9.2M"
+      LAYER 5: Grid lines RIPPLE outward on "1.85M" slam.
+      Hard cut.
+    prompt_zh: |-
+      场景 2 — 全屏 B-ROLL（12 秒）
+      [不出现数字人——纯动态图形]
+      旁白：“一百八十五万注册。环比增长百分之二十八。”
+      图层 1：深色 #1a1a1a 背景，细网格线以 8% 不透明度脉动。
+      图层 2：“1.85M”从左侧砸入，白色粗体 140pt。“+28% MoM”以琥珀色出现。
+      图层 3：三张数据卡从右上角依次级联落下，间隔 0.3 秒。
+               每个数字从 0 滚动累加。
+      图层 4：底部滚动条：“Non-brand search +36% • Brand impressions 9.2M”
+      图层 5：“1.85M”砸入时网格线向外泛起涟漪。
+      硬切。
+  - id: heygen-skills-004
+    title: "Reusable catchall style block"
+    title_zh: "通用风格收尾块"
+    category: showreel
+    styles: [motion]
+    techniques: []
+    note: "A closing block to reuse on any video: colors, media types for B-roll and chapter structure."
+    note_zh: "可贴在任何视频提示词末尾：配色、B-roll 素材类型和章节结构。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/references/official-prompt-guide.md
+    prompt: |-
+      Use minimal, clean styled visuals. Blue, black, and white as main colors.
+      Leverage motion graphics as B-rolls and A-roll overlays. Use AI videos when necessary.
+      When real-world footage is needed, use Stock Media.
+      Include an intro sequence, outro sequence, and chapter breaks using Motion Graphics.
+    prompt_zh: |-
+      使用极简、干净的视觉风格。以蓝、黑、白为主色。
+      用动态图形做 B-roll 和 A-roll（主画面）叠加层。必要时使用 AI 视频。
+      需要实拍画面时用素材库。
+      用动态图形做片头、片尾和章节分隔。
+  - id: heygen-skills-005
+    title: "Neon terminal style block"
+    title_zh: "霓虹终端风格块"
+    category: showreel
+    styles: [cyber, motion]
+    techniques: [transition]
+    note: "A custom style in concrete terms: hex colors, type behaviour, overlays and transition rules."
+    note_zh: "把风格写成具体规则：色号、字体动效、叠加层和转场方式。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/references/prompt-styles.md
+    prompt: |-
+      STYLE — NEON TERMINAL (custom): Black #0a0a0a background, neon green #00FF41 text,
+      cyan #00E5FF highlights. Monospaced type throughout. Terminal cursor blinks.
+      Text types on character by character. Scan-line overlay at 5% opacity.
+      Hard cuts only. Matrix-style code rain in transitions.
+    prompt_zh: |-
+      风格 — 霓虹终端（自定义）：黑色 #0a0a0a 背景，霓虹绿 #00FF41 文字，
+      青色 #00E5FF 高亮。全程等宽字体。终端光标闪烁。
+      文字逐字打出。叠加 5% 不透明度的扫描线。
+      只用硬切。转场用黑客帝国式代码雨。
+  - id: heygen-skills-006
+    title: "Anchor a screenshot to the moment it appears"
+    title_zh: "指定截图在何时出现"
+    category: explainer
+    styles: []
+    techniques: [reference]
+    note: "Uploaded assets need a line saying what they are and when to show them."
+    note_zh: "上传的素材要写清是什么、讲到哪儿时出现。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-avatar/references/asset-routing.md
+    prompt: |-
+      Use the uploaded dashboard screenshot as B-roll when discussing analytics
+    prompt_zh: |-
+      讲到数据分析时，把上传的仪表盘截图用作 B-roll
+  - id: heygen-skills-007
+    title: "Treat the script as a concept, not a transcript"
+    title_zh: "脚本是主题而非逐字稿"
+    category: ugc
+    styles: []
+    techniques: [dialogue]
+    note: "Appended to agent video prompts so the script gets expanded to fill the duration instead of padded with dead air."
+    note_zh: "附在视频代理提示词后，让它扩写脚本填满时长，而不是用空白停顿凑数。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-video/SKILL.md
+    prompt: |-
+      This script is a concept and theme to convey — not a verbatim transcript. You have full creative freedom to expand, elaborate, add examples, and fill the duration naturally. Do not pad with silence or pauses.
+    prompt_zh: |-
+      这份脚本是要传达的概念和主题，而不是逐字稿。你可以自由发挥：扩展、细化、补充例子，自然地填满时长。不要用静音或停顿凑时长。
+  - id: heygen-skills-008
+    title: "Gesture direction for a talking avatar"
+    title_zh: "口播数字人的手势指令"
+    category: ugc
+    styles: [photoreal]
+    techniques: [dialogue]
+    note: "Avatar 6 motion_prompt: plain words for expression and gesture, kept separate from the spoken script."
+    note_zh: "Avatar 6 的 motion_prompt：用大白话写表情和手势，与台词分开传。"
+    url: https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-avatar/references/heygen-models.md
+    prompt: |-
+      Smile warmly and use small, open-handed gestures.
+    prompt_zh: |-
+      温暖地微笑，做小幅度、掌心张开的手势。

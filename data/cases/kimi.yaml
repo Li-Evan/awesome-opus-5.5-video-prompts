@@ -1,0 +1,73 @@
+entries:
+- id: liu8in-776664
+  model: kimi
+  version: '3'
+  category: launch
+  mode: code
+  access: none
+  title: Minimal black launch teaser recreated by Kimi K3
+  title_zh: K3 复刻的黑底极简发布动效
+  url: https://x.com/liu8in/status/2080075081959776664
+  author: liu8in
+  author_name: Bin Liu
+  platform: x
+  date: '2026-07-22'
+  description: White type, grid squares and waveform sticks on black announce long context, many input types and that K3 is open. The poster had Kimi K3 recreate a leomeethewoo motion piece in HyperFrames with light prompting and left the result untuned.
+  description_zh: 黑底上的白字、方格和线条波形依次亮出长上下文、多模态和“K3 现已开放”。作者让 Kimi K3 用 HyperFrames 复刻设计师 leomeethewoo 的动效，几乎没怎么提示，也没有再手动调整。
+  craft: Giving the model an existing motion piece to copy supplies pacing and layout, so the prompt can stay short.
+  craft_zh: 给模型一段现成动效做样板，节奏和版式有了参照，提示词就能写得很短。
+  styles:
+  - motion
+  techniques:
+  - reference
+  tools:
+  - hyperframes
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080074870587805696/img/IbgrK6RfooPbV0u9.jpg
+    video: https://video.twimg.com/amplify_video/2080074870587805696/vid/avc1/480x270/7nBjcCGQaZbdTcl9.mp4?tag=29
+    duration: 17
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2080074870587805696/vid/avc1/1280x720/INJh05i0yt1Q4Y_c.mp4?tag=29
+  metrics:
+    bookmarks: 877
+    likes: 1200
+    views: 231540
+- id: studio_yebisu-126133
+  model: kimi
+  version: '3.2'
+  category: worlds
+  mode: code
+  access: none
+  title: One-Take Toy Worlds Built by Forty Cheap Agents
+  title_zh: 40 个平价智能体拼出的一镜到底
+  url: https://x.com/studio_yebisu/status/2135232298434126133
+  author: studio_yebisu
+  author_name: StudioYebisu
+  platform: x
+  date: '2026-12-22'
+  description: A single-shot, 60-second three.js ride through miniature worlds with no images, imported models or footage. Opus 5.6 directed while 40 Kimi K3.2 Flash workers (29 at peak) wrote 99% of the scene code; the whole run took about 84 minutes, and at API list prices the director cost 6,539 yen and the workers 2,363 yen.
+  description_zh: 60 秒一镜到底的 three.js 微缩世界漫游，零图片、零模型、零实拍。Opus 5.6 当导演，40 个 Kimi K3.2 Flash（最多 29 个同时干活）写出 99% 的场景代码，全程约 1 小时 24 分；按 API 标价，导演花 6539 日元，工人合计 2363 日元。
+  craft: Give a strong model the design, camera, lighting and shared scaffolding, then fan scene code out to many fast, inexpensive workers.
+  craft_zh: 强模型管设计、镜头、灯光和公共底座，场景代码分给一批又快又便宜的模型并行写。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - onetake
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135231452841435136/img/VJdLhQEMjq0zv9Md.jpg
+    video: https://video.twimg.com/amplify_video/2135231452841435136/vid/avc1/480x270/BjCW-VVeTnJk3Ior.mp4?tag=29
+    duration: 60
+    width: 640
+    height: 360
+    video_hd: https://video.twimg.com/amplify_video/2135231452841435136/vid/avc1/640x360/oCo5NuZEcKaGhS1T.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 48
+    views: 3803

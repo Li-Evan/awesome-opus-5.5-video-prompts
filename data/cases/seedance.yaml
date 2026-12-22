@@ -1,0 +1,2693 @@
+entries:
+- id: just_sharon7-930610
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: text
+  access: post
+  title: Grandma and a giant tanuki shop for fish
+  title_zh: 老奶奶和巨型狸猫逛鱼市
+  url: https://x.com/Just_sharon7/status/2103503970815930610
+  author: Just_sharon7
+  author_name: Sharon Riley
+  platform: x
+  date: '2026-09-25'
+  description: A 50-second comedy in which an elderly Japanese woman with a sparrow on her shoulder visits a crowded fish market alongside a man-sized tanuki in an apron. Made with Seedance 2.5 on Flova from a timed script that asks for Japanese dialogue and English subtitles.
+  description_zh: 50 秒喜剧短片：肩上站着麻雀的日本老奶奶，带着一只穿围裙、比人还高的狸猫逛热闹的鱼市。在 Flova 上用 Seedance 2.5 生成，提示词是按时间分段的长脚本，要求日语对白、英文字幕。
+  craft: Give each recurring character a fixed description and have the model reuse it word for word whenever they appear.
+  craft_zh: 给每个反复出场的角色写一段固定描述，要求每次出场都照搬，人物才不走样。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2103502427110674432/img/Ky8Vt6-8P_IRKiik.jpg
+    video: https://video.twimg.com/amplify_video/2103502427110674432/vid/avc1/480x270/eUd12Ozc3P7EQxlt.mp4?tag=29
+    duration: 50
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2103502427110674432/vid/avc1/1280x720/Xh1CGjUWJgDe16TW.mp4?tag=29
+  metrics:
+    bookmarks: 111
+    likes: 1017
+    views: 1065060
+- id: ozansihay-649179
+  model: seedance
+  version: '2.5'
+  category: music
+  mode: text
+  access: post
+  title: Caveman concert among dinosaurs, seven models compared
+  title_zh: 原始人恐龙演唱会：七个模型对比
+  url: https://x.com/ozansihay/status/2085420070952649179
+  author: ozansihay
+  author_name: Ozan Sihay
+  platform: x
+  date: '2026-08-06'
+  description: One Turkish prompt for a documentary-feel concert of cave people, with dinosaurs roaming nearby, is rendered in turn by FLUX 3, Seedance 2.0 and 2.5, MiniMax H3, Kling 3.0, Gemini Omni Flash and Grok Imagine 1.5. The full prompt is in the post.
+  description_zh: 用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。
+  craft: Run one identical multi-shot brief across models to see which handles crowds, creatures and camera feel best.
+  craft_zh: 同一条多镜头提示词跑遍多个模型，谁更会处理人群、生物和纪实镜头一目了然。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  tools:
+  - kling
+  - flux
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F.jpg
+    video: https://video.twimg.com/amplify_video/2085419634270851072/vid/avc1/480x270/dSFpIAAypiB4Pxzt.mp4?tag=29
+    duration: 110
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2085419634270851072/vid/avc1/1280x720/jOx-CtjM6QZZ_LkF.mp4?tag=29
+  metrics:
+    bookmarks: 178
+    likes: 233
+    views: 31553
+- id: hauntedanime-057924
+  model: seedance
+  version: '2.5'
+  category: remix
+  mode: video
+  access: none
+  title: Anime potion mishap continued in a second model
+  title_zh: 动漫熬魔药翻车，换模型续到30秒
+  url: https://x.com/HauntedAnime/status/2129352001272057924
+  author: HauntedAnime
+  author_name: Haunted Anime
+  platform: x
+  date: '2026-12-05'
+  description: A 15-second Grok Imagine clip is taken to 30 seconds by Seedance 2.5 with a longer prompt. The split screen shows Seedance redrawing the opening too, with a depth map between the two versions.
+  description_zh: 两个动漫女生熬魔药翻车：先用 Grok Imagine 做 15 秒，再把提示词写长，交给 Seedance 2.5 做到 30 秒。分屏能看到开头部分 Seedance 也重画了一遍，中间那栏是深度图。
+  craft: To continue a clip in another model, keep its prompt and add the next story beats instead of starting over.
+  craft_zh: 换模型续写时，在原提示词后面接着写后续情节，不必另起炉灶。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129351960071421952/img/ayJc8rWMkiHrh3Hn.jpg
+    video: https://video.twimg.com/amplify_video/2129351960071421952/vid/avc1/320x540/XESCzikC1qSYpION.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2129351960071421952/vid/avc1/720x1214/EQq55ZyJFNGuLacb.mp4?tag=29
+  metrics:
+    bookmarks: 174
+    likes: 219
+    views: 30878
+- id: buraktuyan-084363
+  model: seedance
+  version: '2.5'
+  category: launch
+  mode: refs
+  access: none
+  title: WinRAR's endless trial told as family drama
+  title_zh: 把 WinRAR 试用期拍成家庭温情剧
+  url: https://x.com/buraktuyan/status/2092008235075084363
+  author: buraktuyan
+  author_name: Burak Tuyan
+  platform: x
+  date: '2026-08-24'
+  description: A 30-second spec ad turns the joke of WinRAR's never-ending free trial into a quiet family story spanning decades. The creator wrote the script, had ChatGPT expand it to a prompt of about 14,000 characters, added image and voice references, and ran over 20 tests at 480p before 720p finals in Seedance 2.5.
+  description_zh: 30 秒自制概念广告，把 WinRAR 永远用不完的试用期拍成跨越几十年的家庭故事。作者自己写剧本，用 ChatGPT 扩成约 1.4 万字符的提示词并配图片、配音参考，480p 试了 20 多次后用 Seedance 2.5 出 720p 版本，剪辑后放大到 1080p。
+  craft: Write the script yourself, have a chat model expand it into a detailed prompt, and iterate at 480p before final renders.
+  craft_zh: 剧本自己写，让聊天模型扩成超长提示词，先用 480p 反复试，定稿再出高清。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  - soundtrack
+  tools:
+  - gpt-image
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092006069383950336/img/2xfU9Xwto45-XKik.jpg
+    video: https://video.twimg.com/amplify_video/2092006069383950336/vid/avc1/480x270/VFN2wE-ll-Evpqlp.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2092006069383950336/vid/avc1/1280x720/PEhtD9UvOfGbqdda.mp4?tag=29
+  metrics:
+    bookmarks: 526
+    likes: 2010
+    views: 682347
+- id: liluocheng13-731732
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: image
+  access: post
+  title: Girl skateboards at speed through a futuristic city
+  title_zh: 女孩踩滑板穿梭在未来都市
+  url: https://x.com/liluocheng13/status/2106922065240731732
+  author: liluocheng13
+  author_name: Zidan 子丹
+  platform: x
+  date: '2026-10-05'
+  description: A girl carves and hops along a sunlit, traffic-filled city street as low tracking shots chase her. A still made in Hailuo was animated with Seedance 2.0 for 15 seconds at 1080p, using a short prompt included in the post.
+  description_zh: 女孩在阳光下车流穿梭的城市街道上滑行、腾跃，镜头低角度跟拍。先用 Hailuo 出图，再用 Seedance 2.0 生成 15 秒 1080p 视频，简短提示词就在帖子里。
+  craft: One plain sentence naming speed, obstacles and a shaky follow camera is enough for a lively street run.
+  craft_zh: 一句话点明速度、障碍和跟拍抖动感，就能出一段带劲的穿街镜头。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106921938576883712/img/9S6CRhiy0KGRQiZh.jpg
+    video: https://video.twimg.com/amplify_video/2106921938576883712/vid/avc1/480x270/QRSoSIjJV0CNrF4Q.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2106921938576883712/vid/avc1/1280x720/gM7ebiZyWXBpMXxI.mp4?tag=29
+  metrics:
+    bookmarks: 40
+    likes: 98
+    views: 4411
+- id: muku_sns-842379
+  model: seedance
+  version: '2.6'
+  category: action
+  mode: refs
+  access: partial
+  title: Same basketball anime prompt on Seedance and Kling
+  title_zh: 同一份按秒脚本做两版篮球动画
+  url: https://x.com/muku_sns/status/2134456165379842379
+  author: muku_sns
+  author_name: むく | AIアートのプロ
+  platform: x
+  date: '2026-12-20'
+  description: A side-by-side 15-second basketball anime from one second-by-second prompt, Kling 4.5 on the left and Seedance 2.6 on the right. The Seedance take used only a Midjourney-made character sheet as reference, after adding a storyboard had turned it into flipping still panels.
+  description_zh: 15 秒篮球动画左右对比，两边用同一份按秒拆分的提示词，左边可灵 4.5、右边 Seedance 2.6。Seedance 版只拿一张 Midjourney 角色设定图做参考，作者发现一加分镜稿画面就变成一张张切换的静帧。
+  craft: 'With Seedance, skip storyboard panels: give it a single character sheet and spell out the action second by second.'
+  craft_zh: 用 Seedance 做动画时别喂分镜画格，只给一张角色设定图，把动作按秒写进提示词。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - multishot
+  - reference
+  - timeline
+  tools:
+  - midjourney
+  - kling
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134456145549172736/img/ojG9T158a176vOWl.jpg
+    video: https://video.twimg.com/amplify_video/2134456145549172736/vid/avc1/480x270/D4Nju_ptp-Q-o73N.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2134456145549172736/vid/avc1/1280x720/zQsdEQcXBh0d_ZAT.mp4?tag=29
+  metrics:
+    bookmarks: 78
+    likes: 81
+    views: 24190
+- id: aimikoda-919483
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: refs
+  access: post
+  title: Hacker girl bolts as the alarm hits, storyboard below
+  title_zh: 警报一响黑客少女出逃，下方附分镜表
+  url: https://x.com/aimikoda/status/2062097934468919483
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-06-03'
+  description: A pink-haired hacker leaves her desk and flees down fire stairs into a burning night street, with the storyboard sheet that guided it underneath. A Midjourney v8.1 character became a character sheet and storyboard, both used as Seedance 2.0 references, with prompts shared.
+  description_zh: 粉发黑客少女从防火梯逃进起火的夜街，画面下方就是对应的分镜表。流程是 Midjourney v8.1 出角色，再做设定图和分镜，两张一起给 Seedance 2.0 当参考，提示词都公开了。
+  craft: Build the character sheet first, draw the storyboard from it, then hand both to the video model.
+  craft_zh: 先做角色设定图，用它画分镜，再把两张一起交给视频模型。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - midjourney
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2062096072931971072/img/lg77Z-7uaTvV7SNC.jpg
+    video: https://video.twimg.com/amplify_video/2062096072931971072/vid/avc1/320x360/SnREY-HAi3ovNM2_.mp4?tag=27
+    duration: 15
+    width: 1920
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2062096072931971072/vid/avc1/720x810/0_vkzPdEg6KIRQFQ.mp4?tag=27
+  metrics:
+    bookmarks: 769
+    likes: 796
+    views: 43450
+- id: techiebysa-860767
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: image
+  access: post
+  title: WW1 soldier holds a foggy trench against zombies
+  title_zh: 一战士兵在雾中战壕迎战丧尸
+  url: https://x.com/TechieBySA/status/2133926806499860767
+  author: TechieBySA
+  author_name: TechieSA
+  platform: x
+  date: '2026-12-18'
+  description: A helmeted soldier with a shotgun fends off uniformed undead between mud trenches and barbed wire, in a smooth stylised 3D look. Made with Seedance 2.5 and Midjourney, with the prompt shared under the post.
+  description_zh: 戴钢盔的士兵端着霰弹枪，在泥泞战壕和铁丝网间对付穿军装的丧尸，画面是风格化 3D 动画。用 Seedance 2.5 和 Midjourney 制作，提示词贴在帖子下。
+  craft: Thick fog strips back the background so the lone soldier and looming shapes read clearly.
+  craft_zh: 用浓雾把背景简化，士兵和逼近的黑影才更突出。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HZ07FRoWEAA-skA.jpg
+    video: https://video.twimg.com/amplify_video/2133926760295153664/vid/avc1/480x270/Bjgp-AM3WdvbxE9Z.mp4?tag=29
+    duration: 25
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133926760295153664/vid/avc1/1280x720/En83so224Ws2UN64.mp4?tag=29
+  metrics:
+    bookmarks: 305
+    likes: 735
+    views: 76517
+- id: aimikoda-069606
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: refs
+  access: post
+  title: Monkey and serpent kung fu masters duel in 2D
+  title_zh: 猴拳宗师对决蛇拳宗师的二维打斗
+  url: https://x.com/aimikoda/status/2059582790841069606
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-05-27'
+  description: A monkey fighter in an orange jacket and a black serpent master trade blows in a ruined stone courtyard, shown as flat 2D animation above its storyboard sheet. One Midjourney environment image set the look for a generic storyboard-to-video prompt on Seedance 2.0, with prompts in the comments.
+  description_zh: 橙色外套的猴拳高手和黑色蛇拳高手在残破石院里过招，二维平涂动画风格，下方附分镜表。作者沿用通用的分镜转视频提示词跑 Seedance 2.0，只多给一张 Midjourney 环境图定画风，提示词在评论区。
+  craft: Add one environment image to set the art style; without it the same storyboard prompt came out as stylised 3D.
+  craft_zh: 加一张环境参考图来定画风；同样的分镜提示词不加它会出成 3D。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - midjourney
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2059582330302271491/img/RMcLZAQ4HohXGtUM.jpg
+    video: https://video.twimg.com/amplify_video/2059582330302271491/vid/avc1/320x360/axjc1RTcrKuwQ3Nj.mp4?tag=27
+    duration: 15
+    width: 1706
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2059582330302271491/vid/avc1/720x810/kdNPFk1xbZ2xjMj5.mp4?tag=27
+  metrics:
+    bookmarks: 540
+    likes: 630
+    views: 40743
+- id: ror_fly-032524
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: refs
+  access: post
+  title: Brownstone windows wake up, guided by an animatic
+  title_zh: 红砖公寓亮灯与动态预演对照
+  url: https://x.com/Ror_Fly/status/2127213299549032524
+  author: Ror_Fly
+  author_name: Rory Flynn
+  platform: x
+  date: '2026-11-30'
+  description: A head-on brick building comes to life as windows light and residents appear, shown above the grey animatic that timed it. Figma built the scene, Midjourney the setting and characters, Fable 5.2 the storyboard and animatic and Seedance 2.5 the video, with the full prompt in the thread.
+  description_zh: 正面拍一栋红砖公寓，窗户陆续亮起、住户出现，下方是控制节奏的灰色动态预演。场景用 Figma 搭，底图和角色用 Midjourney，Fable 5.2 做分镜和预演，Seedance 2.5 出片，完整提示词在帖子下。
+  craft: Mock up timing and positions as a grey animatic first and let the video model follow it.
+  craft_zh: 先做一版灰度动态预演定好时间和位置，再让视频模型照着生成。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - reference
+  tools:
+  - figma
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127212907851055104/img/ef4l04rNNbuBD85a.jpg
+    video: https://video.twimg.com/amplify_video/2127212907851055104/vid/avc1/320x360/60DK9RdqeqQFMnVb.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2127212907851055104/vid/avc1/720x810/-LT3RMdXjmanQrYk.mp4?tag=29
+  metrics:
+    bookmarks: 234
+    likes: 217
+    views: 12464
+- id: ytjessie_-873282
+  model: seedance
+  version: ''
+  category: remix
+  mode: video
+  access: post
+  title: Parking lot clip turned into a skyscraper flag stunt
+  title_zh: 停车场实拍变成楼顶挥旗
+  url: https://x.com/ytjessie_/status/2076743980721873282
+  author: ytjessie_
+  author_name: Jessie_Ma
+  platform: x
+  date: '2026-07-13'
+  description: Footage of two people in an office car park becomes a flag-waving moment high above a city, stacked against the original. It was edited in Claude Code with Pika's 4K VFX skill, which runs on Seedance.
+  description_zh: 两个人在公司停车场拍的素材，被改成了站在摩天楼顶、脚下是整座城市的挥旗画面，并和原片上下对照。整个后期在 Claude Code 里完成，用的是 Pika 的 4K 特效技能，底层是 Seedance。
+  craft: Film the performance somewhere easy, then let the model swap location, outfits and props while gestures and camera moves carry over.
+  craft_zh: 先在方便的地方把动作实拍好，再让模型换掉场景、服装和道具，动作和运镜沿用原片。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  tools:
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2076741405410828288/img/gDMwLFioHe4wKLAE.jpg
+    video: https://video.twimg.com/amplify_video/2076741405410828288/vid/avc1/320x358/IGpQ01N1ovUyyLPc.mp4?tag=28
+    duration: 15
+    width: 1080
+    height: 1214
+    video_hd: https://video.twimg.com/amplify_video/2076741405410828288/vid/avc1/720x808/9aF3Mu7rPzAxofey.mp4?tag=28
+  metrics:
+    bookmarks: 776
+    likes: 957
+    views: 217431
+- id: cia0_exe-375745
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: post
+  title: Cracked-crystal eye and floating gem in fantasy close-ups
+  title_zh: 碎裂瞳孔与悬浮晶石的奇幻特写
+  url: https://x.com/Cia0_exe/status/2105509736393375745
+  author: Cia0_exe
+  author_name: Cia0
+  platform: x
+  date: '2026-10-01'
+  description: Tight shots of a fractured, glowing iris, a gem hovering over a long-nailed hand and a crystal blade build an ornate fantasy sequence. It was generated on PixVerse with Seedance 2.5, and the Chinese-language prompt sits in the comments.
+  description_zh: 发光开裂的瞳孔、指尖上方悬浮的晶石、冰晶般的长剑，一组特写拼出华丽的仙侠场面。作者在 PixVerse 上用 Seedance 2.5 生成，中文提示词放在评论区。
+  craft: Build a fantasy scene from extreme close-ups of an eye, a hand and a blade, letting each detail carry the mood.
+  craft_zh: 用眼睛、手和兵刃的大特写搭起奇幻场面，让细节本身撑起氛围。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - multishot
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105508914402086912/img/epVXuKq3cTJYuxwb.jpg
+    video: https://video.twimg.com/amplify_video/2105508914402086912/vid/avc1/480x270/wAcdYQR7cRMcDhQA.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2105508914402086912/vid/avc1/1280x720/HmrBg1v5rg-qIdcC.mp4?tag=29
+  metrics:
+    bookmarks: 67
+    likes: 128
+    views: 10187
+- id: umesh_ai-104085
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: refs
+  access: post
+  title: Paper-craft journey home that begins with a tag
+  title_zh: 从一张小纸牌开始的纸艺回家路
+  url: https://x.com/umesh_ai/status/2086049974241104085
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-08-08'
+  description: A hand-lettered tag asking to be taken home leads to a faceted paper figure cycling up a winding hill road and on to a child's drawing. Seedance 2.5 on Runway generated all 30 seconds in one go from a single prompt plus reference images.
+  description_zh: 开场是一张手写小纸牌，请人带它回家；接着棱角分明的纸偶骑车沿蜿蜒山路出发，最后停在一幅儿童画前。整条 30 秒短片由 Runway 上的 Seedance 2.5 凭一段提示词加参考图一次生成。
+  craft: Supply image references for the handmade materials so one prompt holds a tactile miniature style across every shot.
+  craft_zh: 用参考图锁定手工材质，一条提示词也能让每个镜头保持同一套微缩纸艺质感。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - runway
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086049287734226944/img/BW7LMmqeRnw0WBKr.jpg
+    video: https://video.twimg.com/amplify_video/2086049287734226944/vid/avc1/480x270/JfU538ujxbXzMoVD.mp4?tag=29
+    duration: 30
+    width: 4096
+    height: 2304
+    video_hd: https://video.twimg.com/amplify_video/2086049287734226944/vid/avc1/1280x720/seRx8U6OCl8xvny6.mp4?tag=29
+  metrics:
+    bookmarks: 576
+    likes: 631
+    views: 37084
+- id: strength04_x-194482
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: post
+  title: Red race car duels a jet down a runway
+  title_zh: 红色赛车与战机跑道竞速
+  url: https://x.com/Strength04_X/status/2121498278198194482
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-11-14'
+  description: A formula-style car and a grey fighter jet line up and then race as the plane lifts off, with announcer and driver lines. The 30-second Seedance 2.5 generation on Dreamina follows a timed script published in the post.
+  description_zh: 一辆红色方程式赛车和一架灰色战机并排起步，一路较劲直到战机腾空，还配了解说和车手台词。作者用 Dreamina 上的 Seedance 2.5 生成 30 秒成片，分时间段写的脚本就公开在帖子里。
+  craft: Script the clip in timed blocks with camera, audio and spoken lines for each, and state that both vehicle designs never change.
+  craft_zh: 按时间段写脚本，每段都给镜头、声音和台词，再单独声明两台载具的造型全程不变。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - dialogue
+  - multishot
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121496615144009728/img/dQH4yFZ-MxacNLk7.jpg
+    video: https://video.twimg.com/amplify_video/2121496615144009728/vid/avc1/480x270/JjwhZBSwKgDUYezn.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2121496615144009728/vid/avc1/1280x720/ZAX2ru87u5r1zOmD.mp4?tag=29
+  metrics:
+    bookmarks: 35
+    likes: 296
+    views: 111774
+- id: nyxowithai-486661
+  model: seedance
+  version: '2.6'
+  category: music
+  mode: text
+  access: post
+  title: Stage walk where a jacket becomes a white gown
+  title_zh: 走秀途中外套秒换白色长裙
+  url: https://x.com/nyxowithai/status/2134256693890486661
+  author: nyxowithai
+  author_name: Nyxo | Ai
+  platform: x
+  date: '2026-12-19'
+  description: A performer's navy parade jacket is whisked off by two backup dancers mid-walk, leaving a white halter dress while huge screens mirror her face. The 15-second Seedance 2.6 clip comes with its full prompt.
+  description_zh: 一名女子穿过舞台烟雾走来，两名伴舞顺势扯下她身上的藏青色军装风外套，露出白色挂脖长裙，身后大屏同步放出她的特写。整条 15 秒视频由 Seedance 2.6 生成，作者贴出了完整提示词。
+  craft: Hide an outfit change inside a physical action, such as dancers pulling a jacket away, so the swap feels continuous.
+  craft_zh: 把换装藏进一个实在的动作里，比如让伴舞扯下外套，过渡就不会断。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - slowmo
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134256587975909376/img/35SuRsdwxWv_Z9PC.jpg
+    video: https://video.twimg.com/amplify_video/2134256587975909376/vid/avc1/480x270/QirQzWzOpKHvSWFm.mp4?tag=29
+    duration: 15
+    width: 852
+    height: 478
+    video_hd: https://video.twimg.com/amplify_video/2134256587975909376/vid/avc1/852x478/Na0WzdBnzEMCJ6TC.mp4?tag=29
+  metrics:
+    bookmarks: 26
+    likes: 159
+    views: 10012
+- id: umesh_ai-256487
+  model: seedance
+  version: '2.5'
+  category: showreel
+  mode: text
+  access: post
+  title: Title sequence morphing from lens to iris to light
+  title_zh: 镜头、虹膜与光的连续片头
+  url: https://x.com/umesh_ai/status/2095129568529256487
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-09-02'
+  description: Centred words such as ORIGIN, MATTER and LIGHT sit over round forms that flow from a camera lens to an eye's iris to a flare. The 30-second sequence is a Seedance 2.5 generation run on Runway, with its prompt in the thread.
+  description_zh: ORIGIN、MATTER、LIGHT 等字样居中出现，背后的圆形从相机镜头过渡到虹膜，再化成一束光。这条 30 秒片头由 Runway 上的 Seedance 2.5 生成，提示词在帖串里。
+  craft: Carry one shape, here a centred circle, from shot to shot so each title change feels like one continuous move.
+  craft_zh: 让同一个形状（这里是居中的圆）贯穿各个镜头，换标题就像一气呵成。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - transition
+  tools:
+  - runway
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095129182250606592/img/HxrDhD-5B835wwGG.jpg
+    video: https://video.twimg.com/amplify_video/2095129182250606592/vid/avc1/480x270/7YGQpEwCtisbQDZy.mp4?tag=29
+    duration: 30
+    width: 4096
+    height: 2304
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2095129182250606592/vid/avc1/1280x720/HYGxhCQgAXi5XzNw.mp4?tag=29
+  metrics:
+    bookmarks: 101
+    likes: 118
+    views: 6660
+- id: john_my07-789557
+  model: seedance
+  version: '2.0'
+  category: ugc
+  mode: text
+  access: post
+  title: Early-2000s camcorder footage of a Korean neighbourhood morning
+  title_zh: 千禧年 DV 风的韩国街巷日常
+  url: https://x.com/john_my07/status/2071977017474789557
+  author: john_my07
+  author_name: Johnn
+  platform: x
+  date: '2026-06-30'
+  description: A young woman moves through a narrow alley with a cat nearby, hangs laundry and grins at the friend filming her, all with shaky framing and washed-out colour. Seedance 2.0 on OpenArt made it from a long, sectioned prompt published in full.
+  description_zh: 年轻女子走过有猫出没的小巷、晾衣服、冲着拍她的朋友笑，画面手持晃动、颜色发灰。作者在 OpenArt 上用 Seedance 2.0 生成，分段写的长提示词全部公开。
+  craft: Split the prompt into subject, place, look and camera sections, then ask for camcorder flaws such as focus hunting and exposure pumping to sell the realism.
+  craft_zh: 提示词分成主体、地点、画风、镜头几段，再主动要求对焦来回拉、曝光忽明忽暗这类 DV 毛病，真实感立刻上来。
+  styles:
+  - documentary
+  - retro
+  - photoreal
+  techniques:
+  - camera
+  - structured
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2071976939594588160/img/2K5hzLPmb0GnDMoo.jpg
+    video: https://video.twimg.com/amplify_video/2071976939594588160/vid/avc1/480x270/54-dEk_dPTI7cma9.mp4?tag=28
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2071976939594588160/vid/avc1/1280x720/CoOTjxaCSJgAGBlU.mp4?tag=28
+  metrics:
+    bookmarks: 20999
+    likes: 15913
+    views: 12951486
+- id: leo_xiaolei-533995
+  model: seedance
+  version: '2.0'
+  category: social
+  mode: text
+  access: post
+  title: Cartoon mascot reacts as a photoreal stir-fry fails
+  title_zh: 卡通小胖子看炒菜当场崩溃
+  url: https://x.com/leo_xiaolei/status/2079914885488533995
+  author: leo_xiaolei
+  author_name: 刘老板
+  platform: x
+  date: '2026-07-22'
+  description: A drawn character on a tiny stool tips seasoning into a lifelike wok, sobs as the white heap grows and ends up with crossed-out eyes. It was made with Seedance 2, and the prompt is in the comments.
+  description_zh: 卡通小角色坐在小板凳上往逼真的炒锅里倒调料，眼看白花花的一堆越积越高，当场大哭，最后两眼打叉、彻底傻了。用 Seedance 2 生成，提示词在评论区。
+  craft: Lay a flat cartoon character with exaggerated reactions over photoreal footage to turn an ordinary chore into comedy.
+  craft_zh: 在写实画面上叠一个扁平卡通角色做夸张反应，日常小事就有了笑点。
+  styles:
+  - photoreal
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2079914704395288576/img/vTev1jwYUiM0cRCU.jpg
+    video: https://video.twimg.com/amplify_video/2079914704395288576/vid/avc1/320x320/uo-aYKqAh2LLpoDz.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2079914704395288576/vid/avc1/720x720/NpYKXixY-bR69_wt.mp4?tag=29
+  metrics:
+    bookmarks: 2649
+    likes: 4099
+    views: 755925
+- id: 0xbisc-085926
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: refs
+  access: post
+  title: White-haired fighter drills Wing Chun on a wooden dummy
+  title_zh: 白发少年打咏春木人桩
+  url: https://x.com/0xbisc/status/2055622749348085926
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-05-16'
+  description: A stylised young man flows through strikes against a wooden dummy in a bamboo courtyard, shown above the character sheet that defines him. The design came from GPT Image 2 and the animation from Seedance 2, with the prompt shared.
+  description_zh: 动画风格的白发少年在竹影小院里对着木人桩连续出招，画面下方附着他的角色设定图。先用 GPT Image 2 做设定，再用 Seedance 2 生成动画，提示词一并公开。
+  craft: Design a full character sheet first and keep it as the reference so fast martial-arts moves don't change the face or outfit.
+  craft_zh: 先做一张完整的角色设定图当参考，动作再快，脸和衣服也不会变。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2055621688805801985/img/Ub7-DOq93oAfpsQ8.jpg
+    video: https://video.twimg.com/amplify_video/2055621688805801985/vid/avc1/320x320/MQwPG8t46i6wzM9s.mp4?tag=27
+    duration: 15
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2055621688805801985/vid/avc1/720x720/bO-AHcWKI_PiCRb-.mp4?tag=27
+  metrics:
+    bookmarks: 2339
+    likes: 3496
+    views: 190811
+- id: scenario_gg-899695
+  model: seedance
+  version: '2.5'
+  category: remix
+  mode: video
+  access: post
+  title: One desk recording re-shot from new camera angles
+  title_zh: 一段普通实拍换出多个机位
+  url: https://x.com/Scenario_gg/status/2102365054389899695
+  author: Scenario_gg
+  author_name: Scenario
+  platform: x
+  date: '2026-09-22'
+  description: A plain clip of a man typing and snacking at a laptop turns into a keyboard-level close-up, a distant wide view and a tight shot of his mouth, each shown against the original. It was done with Seedance 2.5, with the prompt in the post.
+  description_zh: 男子坐着敲电脑、吃东西的一段普通实拍，经 Seedance 2.5 重新生成出键盘视角、远景全貌和嘴部大特写，每个机位都和原片上下对照。帖子里附了提示词。
+  craft: Hand the model one locked-off take and ask only for new viewpoints, turning a single recording into a multi-camera edit.
+  craft_zh: 给模型一个固定机位的实拍，只让它换视角，一条素材就能剪出多机位效果。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102364937355923456/img/6Zj_tkPWGn0K1EFh.jpg
+    video: https://video.twimg.com/amplify_video/2102364937355923456/vid/avc1/320x360/t3EvHyLsudqXJNQv.mp4?tag=29
+    duration: 19
+    width: 2160
+    height: 2434
+    video_hd: https://video.twimg.com/amplify_video/2102364937355923456/vid/avc1/720x810/DtmI38y6VcqLzGAy.mp4?tag=29
+  metrics:
+    bookmarks: 3106
+    likes: 3278
+    views: 294732
+- id: 0xbisc-287143
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: refs
+  access: post
+  title: Young baker chases a smug cockroach around the kitchen
+  title_zh: 小厨师追打一只嚣张蟑螂
+  url: https://x.com/0xbisc/status/2050154597340287143
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-05-01'
+  description: A boy in a chef's hat battles a grinning cockroach among bowls and ingredients, with both characters' design sheets shown underneath. GPT Image 2 was used for the designs and Seedance 2.0 for the motion, and the prompt is shared.
+  description_zh: 戴厨师帽的小男孩在瓶瓶罐罐间追打一只坏笑的蟑螂，画面下方是两个角色的设定图。角色用 GPT Image 2 设计，动画用 Seedance 2.0 生成，提示词公开。
+  craft: Give each rival its own named character sheet so a chase keeps both designs stable through every cut.
+  craft_zh: 给对手双方各做一张带名字的设定图，追逐戏切多少镜头，两个角色都不走样。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2050150455599316992/img/-_0R_1gYgTpcpzTi.jpg
+    video: https://video.twimg.com/amplify_video/2050150455599316992/vid/avc1/320x320/EMaK9W-FfV-8z6dq.mp4?tag=27
+    duration: 18
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2050150455599316992/vid/avc1/720x720/eyc5Q4l0GneQkvjT.mp4?tag=27
+  metrics:
+    bookmarks: 3995
+    likes: 3184
+    views: 311267
+- id: 0xbisc-094014
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: text
+  access: post
+  title: Stylised chef pulls noodles and works a flaming wok
+  title_zh: 拉面大师颠锅喷火做面
+  url: https://x.com/0xbisc/status/2036407484836094014
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-03-24'
+  description: A muscular animated cook stretches long strands of dough, sends flames roaring from the wok and finishes with a steaming bowl of shrimp noodles. The 15-second Seedance 2.0 clip was posted with its prompt.
+  description_zh: 动画里的精壮厨师把面越拉越细，锅里火焰腾起，最后端出一碗热气腾腾的虾仁面。这条 15 秒视频由 Seedance 2.0 生成，提示词随帖公开。
+  craft: End a cooking sequence on a calm beauty shot of the finished dish to give all the action a payoff.
+  craft_zh: 做菜片段最后停在成品特写上，前面的忙活才有个漂亮的收尾。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2036407377067716608/img/nQQPC7exObUt22QZ.jpg
+    video: https://video.twimg.com/amplify_video/2036407377067716608/vid/avc1/480x270/nEli3U5Ql86yPC-q.mp4?tag=21
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2036407377067716608/vid/avc1/1280x720/sVQRjxIf9IVYC3S1.mp4?tag=21
+  metrics:
+    bookmarks: 2161
+    likes: 3111
+    views: 371711
+- id: oxbairan-812224
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: image
+  access: partial
+  title: Flying supercar keeps one design through every stunt
+  title_zh: 飞行超跑翻腾爬墙，车型始终一致
+  url: https://x.com/OxBairan/status/2112883329783812224
+  author: OxBairan
+  author_name: Bairan
+  platform: x
+  date: '2026-10-21'
+  description: A silver concept car drives up walls, flips, hovers and flies between towers without its shape drifting. Seedance 2.5 built it from one multi-view image of the car and a long prompt pinning down its look, which scrolls under the footage.
+  description_zh: 一辆银色概念车爬墙、翻转、悬停、在高楼间飞行，造型始终没走样。用 Seedance 2.5 生成，靠一张多角度车辆参考图加一段长提示词锁住外形，提示词就滚动显示在画面下方。
+  craft: Give the model a multi-view sheet of the hero object and spell out which details must stay fixed through every stunt.
+  craft_zh: 给主角物体做一张多角度参考图，再写明哪些细节在任何动作里都不许变。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112882758389207040/img/JawgCLwJVxnNZ1z5.jpg
+    video: https://video.twimg.com/amplify_video/2112882758389207040/vid/avc1/320x566/e_4Ug11_o9XKkzCN.mp4?tag=29
+    duration: 30
+    width: 1080
+    height: 1916
+    video_hd: https://video.twimg.com/amplify_video/2112882758389207040/vid/avc1/720x1276/-YVb-IQTUmViyYfx.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 3070
+    views: 517771
+- id: techhalla-433787
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: text
+  access: post
+  title: Chase camera trails a man skimming over dunes
+  title_zh: 跟拍镜头追着人贴地飞过海边沙丘
+  url: https://x.com/techhalla/status/2038698494970433787
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-03-30'
+  description: A follow camera stays behind a man in grey as he leaps off a coastal ridge and skims face-down over rippled sand. Generated with Seedance 2.0, with the whole prompt posted beneath the video.
+  description_zh: 镜头紧跟一个灰衣男子，看他从海边沙脊跃起，俯身贴着起伏的沙丘滑飞。用 Seedance 2.0 生成，完整提示词发在视频下方。
+  craft: Lock the camera just behind and above the subject so speed reads from the ground rushing past.
+  craft_zh: 把镜头固定在主体身后上方，用脚下飞掠的地面传达速度感。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2038697772690599936/img/0AA8sLYMW9Firfzs.jpg
+    video: https://video.twimg.com/amplify_video/2038697772690599936/vid/avc1/320x426/cmnybL-uzWj31Hsm.mp4?tag=21
+    duration: 11
+    width: 900
+    height: 1200
+    video_hd: https://video.twimg.com/amplify_video/2038697772690599936/vid/avc1/720x960/nI9bOj-RAj5mcpfs.mp4?tag=21
+  metrics:
+    bookmarks: 2276
+    likes: 3029
+    views: 4548108
+- id: aimikoda-262547
+  model: seedance
+  version: '2.0'
+  category: music
+  mode: image
+  access: post
+  title: Singing dancer performs from a color-coded storyboard
+  title_zh: 彩色标注分镜驱动的边唱边跳表演
+  url: https://x.com/aimikoda/status/2053053922332262547
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-05-09'
+  description: A green-haired performer sings while dancing under a single spotlight, in a 15-second Seedance 2.0 clip driven by a GPT Image 2 storyboard. The creator experimented with phonetic and facial-action notation and posts both prompts in replies.
+  description_zh: 绿发表演者在追光下边唱边跳，15 秒画面由 GPT Image 2 分镜板驱动、Seedance 2.0 生成。作者尝试用国际音标和面部动作编码来描述表演，两段提示词都在回复里。
+  craft: Color-code storyboard notes for body, camera, framing and light so the model does not read them as part of the drawing.
+  craft_zh: 分镜板上用不同颜色区分动作、运镜、构图和灯光标注，免得模型把批注当画面。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2053052209110097922/img/hMyus08_fWHyO-g0.jpg
+    video: https://video.twimg.com/amplify_video/2053052209110097922/vid/avc1/320x360/tpoShcSHbtOYQvWn.mp4?tag=27
+    duration: 15
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2053052209110097922/vid/avc1/720x810/NijJlwpm2MZj3XLb.mp4?tag=27
+  metrics:
+    bookmarks: 2108
+    likes: 2115
+    views: 153526
+- id: hss1128_-802172
+  model: seedance
+  version: '2.5'
+  category: launch
+  mode: text
+  access: none
+  title: Exploded-view keyboard commercial straight from Seedance
+  title_zh: 机械键盘爆炸拆解广告一次直出
+  url: https://x.com/Hss1128_/status/2083509466725802172
+  author: Hss1128_
+  author_name: 黄白
+  platform: x
+  date: '2026-08-01'
+  description: A product spot pulls a mechanical keyboard's switch and internal layers apart in mid-air, each captioned in Japanese. The creator says Seedance 2.5 output it directly from an enormously long prompt.
+  description_zh: 一支机械键盘广告：轴体和内部结构层层拆开悬浮展示，配日文说明。作者称由 Seedance 2.5 直接生成，提示词长得夸张。
+  craft: Give each shot one assembly to pull apart and label, so a product spot explains the build without voiceover.
+  craft_zh: 每个镜头只拆一个部件并配字幕，不用旁白也能讲清产品结构。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083509099078246400/img/epOoxMYWXuH6tV8U.jpg
+    video: https://video.twimg.com/amplify_video/2083509099078246400/vid/avc1/480x270/lY4gHlRTYDAke4_B.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2083509099078246400/vid/avc1/1280x720/ZpY_p0C_7MLaFNN2.mp4?tag=29
+  metrics:
+    bookmarks: 1037
+    likes: 1805
+    views: 256870
+- id: aimikoda-191748
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: post
+  title: Anime sword fighter kicks past the letterbox bars
+  title_zh: 动漫剑客踢破黑边的出框特效
+  url: https://x.com/aimikoda/status/2106044483863191748
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-10-02'
+  description: A sword-wielding anime character lunges and kicks against a flat blue backdrop, limbs and blade spilling across the letterbox bars as if leaving the screen. Made with Seedance 2.5; the creator shares prompts and admits bar size still varies between runs.
+  description_zh: 纯蓝背景前，动漫剑客挥刀飞踢，肢体和刀刃越过上下黑边，像要冲出屏幕。用 Seedance 2.5 制作，作者公开了提示词，并坦言黑边大小每次生成仍有差异。
+  craft: Treat the black bars as part of the picture and have the subject cross them; forcing the bars to stay rigid can kill the pop-out.
+  craft_zh: 把黑边当作画面元素让主体跨过去；硬性要求黑边纹丝不动，反而可能让出框效果失效。
+  styles:
+  - anime
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106044251872067585/img/bMdFPshq7sNHiuNj.jpg
+    video: https://video.twimg.com/amplify_video/2106044251872067585/vid/avc1/480x270/EwHUgVFflKWjZ3mn.mp4?tag=29
+    duration: 30
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2106044251872067585/vid/avc1/1280x720/Ue0y_A5oPJfd_dyI.mp4?tag=29
+  metrics:
+    bookmarks: 1621
+    likes: 1672
+    views: 149202
+- id: maxprokopp-515933
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: refs
+  access: none
+  title: iPhone-tracked previs drives a Seedance western scene
+  title_zh: 用手机走位录运镜，生成西部片
+  url: https://x.com/maxprokopp/status/2071658167453515933
+  author: maxprokopp
+  author_name: Max Prokopp
+  platform: x
+  date: '2026-06-29'
+  description: 'A western-town shot gets real handheld movement: the creator blocks it in 3D on an iPhone, records the camera path with ARKit, then feeds that video and a start frame to Seedance 2.0. The blocking app, built with Claude Code, is open source.'
+  description_zh: 西部小镇镜头带着真实的手持晃动感：作者先在 iPhone 上用 3D 摆好走位、用 ARKit 录下运镜，再把这段视频和首帧图交给 Seedance 2.0。走位工具是用 Claude Code 做的，已开源。
+  craft: Walk a phone through a rough 3D blockout and use that recording as the motion reference instead of describing shake in words.
+  craft_zh: 拿着手机在粗糙的 3D 走位场景里实际走一遍，录下运镜当参考，比用文字描述手持晃动靠谱。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2071658102727041024/img/dujpCQ09t1A0hUwN.jpg
+    video: https://video.twimg.com/amplify_video/2071658102727041024/vid/avc1/320x320/-Tp1vFg_pZ8h0K0e.mp4?tag=28
+    duration: 19
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2071658102727041024/vid/avc1/720x720/KAufua8J-XSqrswp.mp4?tag=28
+  metrics:
+    bookmarks: 1605
+    likes: 1495
+    views: 281031
+- id: wtry1102-788277
+  model: seedance
+  version: '2.0'
+  category: music
+  mode: refs
+  access: none
+  title: Blender mannequin previs becomes a band-room guitar shot
+  title_zh: Blender 假人预演变成社团室吉他手
+  url: https://x.com/wtry1102/status/2070046624374788277
+  author: wtry1102
+  author_name: WTR
+  platform: x
+  date: '2026-06-25'
+  description: A rough Blender blockout of a guitar-holding mannequin (top) steers the framing and camera of a Seedance 2.0 shot of a girl in a music club room (bottom). The creator, new to Blender, built the blockout in about an hour by chatting with Claude over MCP.
+  description_zh: 上半部分是 Blender 里抱吉他的假人预演，下半部分是 Seedance 2.0 照着它的构图和运镜生成的社团室少女。作者第一次用 Blender，靠 MCP 跟 Claude 边聊边做，约一小时就搭好了。
+  craft: Feed a crude 3D previs as a reference video to pin down framing and camera moves that prompts struggle to control.
+  craft_zh: 构图和运镜靠提示词难控制时，先做个简陋的 3D 预演当参考视频锁住它。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  - claude-app
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2070043983066365952/img/fgSTg9Hoy-VGMXEF.jpg
+    video: https://video.twimg.com/amplify_video/2070043983066365952/vid/avc1/320x400/BFD85-gYE9t67WFq.mp4?tag=28
+    duration: 5
+    width: 1024
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2070043983066365952/vid/avc1/720x900/YY41phoTJjUbtgZI.mp4?tag=28
+  metrics:
+    bookmarks: 1192
+    likes: 1376
+    views: 126639
+- id: davidrunsads-784238
+  model: seedance
+  version: '2.5'
+  category: ugc
+  mode: refs
+  access: none
+  title: 'AI selfie creator: Seedance 2.5 versus Magi-2'
+  title_zh: AI 口播主播：两款模型同题对比
+  url: https://x.com/DavidRunsAds/status/2127121737569784238
+  author: DavidRunsAds
+  author_name: David
+  platform: x
+  date: '2026-11-29'
+  description: A selfie-style woman talks to camera in vertical video, generated on both Seedance 2.5 and Magi-2 from identical references and prompt, then interpolated to 60fps. The creator says Magi costs a seventh as much but Seedance feels more alive.
+  description_zh: 竖屏自拍风格的女生对着镜头说话，同样的参考图和提示词分别交给 Seedance 2.5 和 Magi-2，再插帧到 60fps。作者认为 Magi 便宜 7 倍，但 Seedance 更自然鲜活。
+  craft: Compare models with identical references, prompt and frame rate before judging which moves more naturally.
+  craft_zh: 对比模型时让参考图、提示词和帧率都一致，再评判谁的动作更自然。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - dialogue
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127118683264655360/img/hHmPxHh1iBHY-zNE.jpg
+    video: https://video.twimg.com/amplify_video/2127118683264655360/vid/avc1/320x568/2j3TQ419ZpG3Cyp6.mp4?tag=29
+    duration: 15
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2127118683264655360/vid/avc1/720x1280/1m7MViUyQcHTt7_1.mp4?tag=29
+  metrics:
+    bookmarks: 1583
+    likes: 1303
+    views: 143879
+- id: aiwithsarah_-184312
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: text
+  access: post
+  title: Phone call, temple incense and misty sandstone pillars
+  title_zh: 一通电话、寺庙香火与云雾石峰
+  url: https://x.com/AIwithSarah_/status/2094336391396184312
+  author: AIwithSarah_
+  author_name: Sarah
+  platform: x
+  date: '2026-08-31'
+  description: A 30-second mood piece cuts from a young woman in a red track jacket on her phone to incense standing in ash and fog-wrapped stone pillars. Made with Seedance 2.5 on Higgsfield, with the prompt posted in the comments.
+  description_zh: 30 秒的氛围短片：穿红色运动外套的年轻女子打着电话，接着切到香灰里的线香和云雾缭绕的石峰。用 Seedance 2.5 在 Higgsfield 上生成，提示词发在评论区。
+  craft: Intercut a modern character with close-up incense and wide misty peaks to set a mood through contrast.
+  craft_zh: 把现代人物、香灰里的线香特写和云雾峰林交叉剪辑，靠反差营造氛围。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094336339709960192/img/hHspqGnY7Rp7DnqJ.jpg
+    video: https://video.twimg.com/amplify_video/2094336339709960192/vid/avc1/360x270/aMITCZ6aRrkAB5cm.mp4?tag=29
+    duration: 30
+    width: 1664
+    height: 1248
+    video_hd: https://video.twimg.com/amplify_video/2094336339709960192/vid/avc1/960x720/VLPB-cIgrPDfK08H.mp4?tag=29
+  metrics:
+    bookmarks: 1263
+    likes: 1238
+    views: 144960
+- id: aimikoda-776772
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: image
+  access: partial
+  title: Storyboard guides a rainy medieval street sequence
+  title_zh: 分镜图引导的雨中中世纪街景
+  url: https://x.com/aimikoda/status/2051930972803776772
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-05-06'
+  description: The camera follows action down a rain-soaked medieval street into a candlelit tavern. After text-only tries fell short, the creator drew the same prompt as a GPT Image 2 storyboard, and Seedance 2.0 got nearly every detail on its first attempt.
+  description_zh: 镜头沿着下雨的中世纪街道一路推进到烛光酒馆。作者把同一段提示词先做成 GPT Image 2 分镜图再交给 Seedance 2.0，第一次就拍出了纯文字屡屡漏掉的细节。
+  craft: Turn the prompt into a storyboard image first and feed both to the video model so details stop getting dropped.
+  craft_zh: 先把提示词画成分镜图，连图带文一起交给视频模型，细节就不容易丢。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2051929223795806208/img/NI31OqZl0LEXWr40.jpg
+    video: https://video.twimg.com/amplify_video/2051929223795806208/vid/avc1/320x360/n3PuwGJWwLv25NTG.mp4?tag=27
+    duration: 15
+    width: 1672
+    height: 1882
+    video_hd: https://video.twimg.com/amplify_video/2051929223795806208/vid/avc1/720x810/Gn2FB10YRBp5nP46.mp4?tag=27
+  metrics:
+    bookmarks: 1361
+    likes: 1236
+    views: 127719
+- id: techhalla-127903
+  model: seedance
+  version: '2.5'
+  category: social
+  mode: text
+  access: post
+  title: Elderly couple flees a shark onto the beach
+  title_zh: 老夫妻被鲨鱼一路追上沙滩
+  url: https://x.com/techhalla/status/2096328694818127903
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-09-05'
+  description: 'A deadpan beach comedy: an elderly couple paddles away from a shark, sprawls on the sand as it lunges ashore, then hoists cans beside a yellow robot. Made with Seedance 2.5, with the prompt shared in the post thread.'
+  description_zh: 一段冷面喜剧：老夫妻划着小船躲鲨鱼，瘫倒在沙滩上，鲨鱼跟着冲上岸，随后两人在一台黄色机器人旁举起易拉罐。用 Seedance 2.5 生成，提示词在帖子下方。
+  craft: Shoot absurd events like flat, sunlit vacation footage; the plain camera makes the joke land.
+  craft_zh: 用平淡的日光度假录像风格拍荒诞事件，镜头越朴素笑点越足。
+  styles:
+  - documentary
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2096327077200891904/img/1UWpZ3k0xH6kfStd.jpg
+    video: https://video.twimg.com/amplify_video/2096327077200891904/vid/avc1/480x270/G4w9roBfUact-qcE.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2096327077200891904/vid/avc1/1280x720/6vl4DstF7WfrAC7A.mp4?tag=29
+  metrics:
+    bookmarks: 340
+    likes: 1002
+    views: 457897
+- id: tanluai-830842
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: refs
+  access: post
+  title: Blender previs becomes an eleven-shot student street scene
+  title_zh: Blender 白模生成十一镜学生街头戏
+  url: https://x.com/TanLuAI/status/2099456658988830842
+  author: TanLuAI
+  author_name: 探路AI
+  platform: x
+  date: '2026-09-14'
+  description: A 22-second, 11-shot street scene with over 20 characters, rendered by Seedance 2.5 to follow a grey-box Blender video that Codex built with GPT 6. The creator reports it came out in a single generation and posts instructions and prompts in replies.
+  description_zh: 22 秒、11 个分镜、20 多个角色的街头戏：Codex 用 GPT 6 在 Blender 里搭出白模视频，Seedance 2.5 照着渲染成片。作者称一次生成就成，指令和提示词都放在评论里。
+  craft: Let a coding agent turn your script into a grey-box previs, then hand it and character sheets to the video model.
+  craft_zh: 让编程助手把分镜脚本做成白模预演，再连同角色图一起交给视频模型渲染。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  - reference
+  tools:
+  - codex
+  - blender
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099450446259929088/img/sM5YbHqFgUCTPkZ_.jpg
+    video: https://video.twimg.com/amplify_video/2099450446259929088/vid/avc1/320x426/ENdd29Ol1blxfbyi.mp4?tag=29
+    duration: 22
+    width: 1080
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2099450446259929088/vid/avc1/720x960/ruw9selUWbuToc_k.mp4?tag=29
+  metrics:
+    bookmarks: 1161
+    likes: 996
+    views: 236246
+- id: techhalla-942916
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: text
+  access: post
+  title: Red-robed fighter blasts a mountain-sized stone giant
+  title_zh: 红袍人光束轰击如山的石头巨人
+  url: https://x.com/techhalla/status/2075877600077942916
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-07-11'
+  description: A lone figure in red faces a skull-faced stone colossus looming over a desert plain and fires a blazing beam that throws up walls of dust. Made with Seedance 2.0; the full prompt is posted beneath.
+  description_zh: 荒漠上，一个红袍身影直面高耸如山的骷髅脸石巨人，射出炽热光束，掀起漫天沙尘。用 Seedance 2.0 生成，完整提示词在帖子下方。
+  craft: Keep the hero tiny and still in the frame so the enemy's scale does the storytelling.
+  craft_zh: 让主角在画面里又小又静，巨物的体量自然就把故事讲了。
+  styles:
+  - fantasy
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2075876342520745984/img/jqz5wEUKq8iy42Vs.jpg
+    video: https://video.twimg.com/amplify_video/2075876342520745984/vid/avc1/480x270/S0y7q1WTwCRmqbpA.mp4?tag=28
+    duration: 38
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2075876342520745984/vid/avc1/1280x720/-A0RXd5sgNazZnJ4.mp4?tag=28
+  metrics:
+    bookmarks: 898
+    likes: 991
+    views: 247438
+- id: techhalla-334006
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: text
+  access: post
+  title: Cinéma vérité portrait of a woman crossing a square
+  title_zh: 纪实电影风：穿过广场的女子
+  url: https://x.com/techhalla/status/2081333381401334006
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-07-26'
+  description: Observational street shots follow a young woman past red shopfronts and running children in a sunlit European square, with a grainy vintage look. Generated with Seedance 2.0; the creator posts the prompt.
+  description_zh: 镜头像街头纪录片一样跟着一位年轻女子，经过红色店面和奔跑的孩子，走过阳光下的欧洲广场，带着胶片颗粒感。用 Seedance 2.0 生成，作者公开了提示词。
+  craft: Name the cinéma vérité style and let bystanders move on their own, so a generated street feels observed rather than staged.
+  craft_zh: 指定纪实电影风格，让路人各走各的，画面才像偶然拍到而不是摆拍。
+  styles:
+  - documentary
+  - retro
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2081333309888401408/img/VsA7r4691-z6OWWp.jpg
+    video: https://video.twimg.com/amplify_video/2081333309888401408/vid/avc1/360x270/cby-KGZLJvqNqzGz.mp4?tag=29
+    duration: 15
+    width: 1664
+    height: 1248
+    video_hd: https://video.twimg.com/amplify_video/2081333309888401408/vid/avc1/960x720/203S4vi9M7ifvSU1.mp4?tag=29
+  metrics:
+    bookmarks: 1066
+    likes: 982
+    views: 114222
+- id: tanabe_fragm-607042
+  model: seedance
+  version: '2.5'
+  category: launch
+  mode: text
+  access: post
+  title: Summer soft-drink ad prompted through Claude Code
+  title_zh: Claude Code 写提示词的夏日饮料广告
+  url: https://x.com/tanabe_fragm/status/2087426195583607042
+  author: tanabe_fragm
+  author_name: タナベ | AI動画 × マーケティング
+  platform: x
+  date: '2026-08-12'
+  description: 'An ad for a made-up drink, AOI WATER: a fictional young actress runs along a white seawall and drinks under a blue sky. A Claude Code skill built from official prompt guides wrote the Seedance 2.5 text-to-video prompt, shared in replies.'
+  description_zh: 虚构饮料 AOI WATER 的广告：一位虚构的年轻女演员在海边白色堤岸上奔跑、畅饮。提示词由 Claude Code 按官方指南做成的 Skill 撰写（回复里公开），再用 Seedance 2.5 文生视频。
+  craft: Load the model's official prompting guides into a coding-agent skill once, then just describe each new ad.
+  craft_zh: 把官方提示词指南一次性做进编程助手的 Skill，以后只需描述想要的广告。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  tools:
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087425574579118080/img/c6yeTgui_RrnvRQP.jpg
+    video: https://video.twimg.com/amplify_video/2087425574579118080/vid/avc1/480x270/4LZ3lh-mX01UALPx.mp4?tag=29
+    duration: 15
+    width: 854
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2087425574579118080/vid/avc1/854x480/EiGwhErlNI0foKXr.mp4?tag=29
+  metrics:
+    bookmarks: 1376
+    likes: 977
+    views: 149579
+- id: techhalla-416162
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: post
+  title: Giant turtle rises from a Manhattan sidewalk
+  title_zh: 纽约人行道下钻出一只巨龟
+  url: https://x.com/techhalla/status/2094476485977416162
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-08-31'
+  description: 'A man stands on a manhole as the street erupts: a taxi smashes into a shopfront and he ends up atop an enormous turtle shell pushing out of the pavement. Made with Seedance 2.5, prompt posted below.'
+  description_zh: 男子刚站上井盖，街面就炸了锅：出租车撞进店铺，最后他站在从地下顶出的巨大龟壳上。用 Seedance 2.5 生成，提示词在帖子下方。
+  craft: Hold a locked-off street view so each impossible event stacks up in one readable frame.
+  craft_zh: 用固定机位拍街景，让一连串不可能的事件在同一画面里层层叠加。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094475691832033280/img/BjMYmRd62V2-GWCn.jpg
+    video: https://video.twimg.com/amplify_video/2094475691832033280/vid/avc1/480x270/w-SwRGwlnsHr_f2W.mp4?tag=29
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2094475691832033280/vid/avc1/1280x720/Rd_iGyUSqoCKpl-y.mp4?tag=29
+  metrics:
+    bookmarks: 661
+    likes: 878
+    views: 89576
+- id: aimikoda-175727
+  model: seedance
+  version: '2.0'
+  category: music
+  mode: refs
+  access: post
+  title: Storyboarded ribbon dance with a Midjourney-designed performer
+  title_zh: 分镜板指挥的绸带现代舞
+  url: https://x.com/aimikoda/status/2076186225921175727
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-07-12'
+  description: A dancer lashes long ribbons across a dark stage splashed with orange. Midjourney v8.2 preview designed the performer, GPT Image 2 drew the storyboard and Seedance 2.0 animated it; the style reference and prompts are shared.
+  description_zh: 舞者在泼着橙色的暗色舞台上甩动长绸。角色用 Midjourney v8.2 预览版设计，分镜板由 GPT Image 2 绘制，Seedance 2.0 生成视频，风格参考和提示词都已公开。
+  craft: Draw each pose as a numbered line-art panel to choreograph the dance beat by beat for the model.
+  craft_zh: 用带编号的线稿分镜画出每个姿态，让模型按节拍完成编舞。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - multishot
+  - reference
+  tools:
+  - midjourney
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2076185339052310528/img/OPKcIP1lR0suX2MR.jpg
+    video: https://video.twimg.com/amplify_video/2076185339052310528/vid/avc1/320x360/VnSGqdyjkT9E5HyZ.mp4?tag=28
+    duration: 15
+    width: 1706
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2076185339052310528/vid/avc1/720x810/EoQbC6rpn5cfOt65.mp4?tag=28
+  metrics:
+    bookmarks: 508
+    likes: 724
+    views: 47695
+- id: kloufrenx-572685
+  model: seedance
+  version: '2.5'
+  category: social
+  mode: text
+  access: none
+  title: Treasure-hunting fox tests three models' comic timing
+  title_zh: 寻宝小狐狸：三个模型比笑点
+  url: https://x.com/kloufrenx/status/2114507770661572685
+  author: kloufrenx
+  author_name: dante ia
+  platform: x
+  date: '2026-10-26'
+  description: An animated fox adventurer goes after a golden treasure and things go wrong. One prompt is rendered by Kling 4.0 and two Seedance versions, 2.0 and 2.5, stacked on screen to compare how each lands the joke.
+  description_zh: 动画小狐狸去抢金色宝藏结果翻车。同一段提示词分别交给 Seedance 2.0、Seedance 2.5 和 Kling 4.0，上下拼在一起比谁的喜剧节奏更好。
+  craft: Judge comedy beat by beat (setup, mishap, payoff) with the model outputs stacked side by side.
+  craft_zh: 比较喜剧效果时，按铺垫、翻车、收尾三个节拍对照着看。
+  styles:
+  - cg3d
+  tools:
+  - kling
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114507440444026880/img/3Y9GDZUb1LR9d-iY.jpg
+    video: https://video.twimg.com/amplify_video/2114507440444026880/vid/avc1/320x544/kpvDdst_OofFq9IA.mp4?tag=29
+    duration: 15
+    width: 1080
+    height: 1838
+    video_hd: https://video.twimg.com/amplify_video/2114507440444026880/vid/avc1/720x1224/_ITnoUOucMWr8_AM.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 433
+    views: 121518
+  techniques:
+  - compare
+- id: naonekozamurai-855503
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: text
+  access: none
+  title: Child actor crying test across three video models
+  title_zh: 三个模型比拼小演员哭戏
+  url: https://x.com/Naonekozamurai/status/2090195218817855503
+  author: Naonekozamurai
+  author_name: なお｜AI動画・AI音楽
+  platform: x
+  date: '2026-08-19'
+  description: One tearful-acting prompt runs on Seedance 2.5, MiniMax H3 and Kling 3.0, cut together with model labels. The creator rates Seedance 2.5 well ahead on expression, tear texture and prompt following.
+  description_zh: 同一段哭戏提示词分别交给 Seedance 2.5、MiniMax H3 和 Kling 3.0，标上模型名剪在一起。作者认为 Seedance 2.5 在表现力、泪水质感和听话程度上明显领先。
+  craft: Test acting with a single emotional close-up, where tears and micro-expressions expose model differences fast.
+  craft_zh: 用一个情绪特写测演技，泪水和微表情最容易看出模型差距。
+  styles:
+  - photoreal
+  tools:
+  - kling
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090194116617613312/img/X4Tvet1p36v-Qt0d.jpg
+    video: https://video.twimg.com/amplify_video/2090194116617613312/vid/avc1/480x270/74sHevRmBConXx6u.mp4?tag=29
+    duration: 66
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2090194116617613312/vid/avc1/1280x720/IMBzQaEo7blHNElw.mp4?tag=29
+  metrics:
+    bookmarks: 241
+    likes: 428
+    views: 81300
+- id: tokyo_valentine-078750
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: post
+  title: Soldier becomes an armored giant as Manhattan burns
+  title_zh: 纽约沦陷之日，士兵化身装甲巨兵
+  url: https://x.com/tokyo_Valentine/status/2116732578850078750
+  author: tokyo_Valentine
+  author_name: とすくん
+  platform: x
+  date: '2026-11-01'
+  description: Smoke rolls across the Manhattan skyline and towers burn before a soldier turns into a hulking fighter in black-and-white plated armor with a glowing red core. A 30-second Seedance 2.5 piece with the prompt in the replies.
+  description_zh: 曼哈顿天际线浓烟滚滚、高楼起火，一名士兵随后变成身披黑白装甲、胸口泛红光的巨型战士。30 秒短片用 Seedance 2.5 生成，提示词在回复里。
+  craft: Open on a wide, recognizable skyline under attack before the transformation, so the stakes land first.
+  craft_zh: 先给熟悉的城市天际线遇袭全景，再切到变身，代价感先立住。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116730305033928704/img/yQmpXJb5WohfYzLe.jpg
+    video: https://video.twimg.com/amplify_video/2116730305033928704/vid/avc1/480x270/67MnZBbnJ1MR33Ns.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2116730305033928704/vid/avc1/1280x720/53zUk1Ntgm8fbURy.mp4?tag=29
+  metrics:
+    bookmarks: 144
+    likes: 324
+    views: 48705
+- id: op7418-927427
+  model: seedance
+  version: '2.0'
+  category: launch
+  mode: image
+  access: partial
+  title: Glass panels assemble into an app's promo spot
+  title_zh: 玻璃质感面板拼出应用宣传片
+  url: https://x.com/op7418/status/2043716532463927427
+  author: op7418
+  author_name: 歸藏(guizang.ai)
+  platform: x
+  date: '2026-04-13'
+  description: App windows and glassy feature cards tilt, float and fan out before the CodePilot logo appears. The creator made it with Seedance 2.0 and turned the approach into a skill that asks for product details and screenshots.
+  description_zh: 应用窗口和玻璃质感的功能卡片翻转、悬浮、展开，最后亮出 CodePilot 的 Logo。作者用 Seedance 2.0 制作，还把方法做成了 Skill：先问产品信息、要截图，再写提示词。
+  craft: Have a skill collect product facts and real screenshots before it writes the animation prompt.
+  craft_zh: 让 Skill 先收集产品信息和真实截图，再动手写动画提示词。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - camera
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2043716084503818240/img/G27QoT-MLaZKWMPo.jpg
+    video: https://video.twimg.com/amplify_video/2043716084503818240/vid/avc1/480x270/X6AZUDQCbcs5kQs6.mp4?tag=21
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2043716084503818240/vid/avc1/1280x720/pzamA5hwha6BP5Lk.mp4?tag=21
+    dark: true
+  metrics:
+    bookmarks: 365
+    likes: 321
+    views: 49096
+- id: liyue_ai-428493
+  model: seedance
+  version: '2.5'
+  category: action
+  mode: text
+  access: partial
+  title: Flaming swordswoman battles an ice-wielding rival
+  title_zh: 火焰女剑客对决冰系对手
+  url: https://x.com/liyue_ai/status/2106679469180428493
+  author: liyue_ai
+  author_name: 李岳
+  platform: x
+  date: '2026-10-04'
+  description: 'A xianxia duel among giant bronze rings and chains: a swordswoman trailing fire trades blows with a rival wielding icy blades until he is floored. It showcases the creator''s open-source fight-choreography skill for Seedance 2.5.'
+  description_zh: 巨大铜环与铁链之间的仙侠对决：周身火焰的女剑客与使冰刃的对手过招，直到对方倒地。用来展示作者开源的 Seedance 2.5 打斗提示词 Skill。
+  craft: Spell out who attacks, blocks and gets hit, and where the fight travels, so fast action stays readable.
+  craft_zh: 写清谁进攻、谁格挡、打中了谁、战斗往哪推进，快节奏打斗才看得明白。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106639314704855040/img/gQRrEKqIqoaH5k4z.jpg
+    video: https://video.twimg.com/amplify_video/2106639314704855040/vid/avc1/480x270/VfoS4vPhq4Woji73.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106639314704855040/vid/avc1/1280x720/4h6e0mHzKMf29I4Q.mp4?tag=29
+  metrics:
+    bookmarks: 299
+    likes: 289
+    views: 30204
+- id: aikangarooking-918282
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: image
+  access: none
+  title: Ink-wash swordsmen clash in a bamboo forest
+  title_zh: 水墨风竹林双雄对决
+  url: https://x.com/aikangarooking/status/2021185877439918282
+  author: aikangarooking
+  author_name: 袋鼠帝
+  platform: x
+  date: '2026-02-10'
+  description: Two fighters leap and strike among bamboo and shafts of light in a monochrome ink style. The creator got it in one go from Seedance 2.0, using prompts written with Gemini.
+  description_zh: 黑白水墨风格里，两名武者在竹林和光束间腾跃交锋。作者让 Gemini 帮写提示词，Seedance 2.0 一次生成。
+  craft: A monochrome ink look keeps fighters' silhouettes legible against mist and bamboo.
+  craft_zh: 黑白水墨让人物剪影在雾气和竹林前依然清清楚楚。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  tools:
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2021185796825546754/img/zCFZqj11iPYxfZYp.jpg
+    video: https://video.twimg.com/amplify_video/2021185796825546754/vid/avc1/480x270/YjTvPCH00A-1rwWX.mp4?tag=21
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2021185796825546754/vid/avc1/1280x720/eb8ang1x-t12IoYm.mp4?tag=21
+  metrics:
+    bookmarks: 111
+    likes: 175
+    views: 49819
+- id: tuyetloanp81840-595523
+  model: seedance
+  version: '2.6'
+  category: story
+  mode: image
+  access: none
+  title: Desert sci-fi epic of monoliths and dust storms
+  title_zh: 一人制作的荒漠科幻短片
+  url: https://x.com/TuyetloanP81840/status/2135001938693595523
+  author: TuyetloanP81840
+  author_name: Miller
+  platform: x
+  date: '2026-12-21'
+  description: Hooded travellers, swept-wing craft and colossal structures move through amber dunes in a 144-second trailer-style film. One person made it in 72 hours from 1,232 stills, 108 Seedance 2.6 generations and 26 edit drafts.
+  description_zh: 兜帽旅人、后掠翼飞行器和巨型构筑物出没在琥珀色沙丘间，一支 144 秒的荒漠科幻短片。作者一个人闭关 72 小时，用 1232 张底图、108 次 Seedance 2.6 生成、26 稿精剪完成。
+  craft: Build a large library of stills first, animate only the strongest frames, then keep reworking the edit.
+  craft_zh: 先做大量底图，只挑最好的画面生成视频，再反复打磨剪辑。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - reference
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134996562455732224/img/Yr5qa0oey-iMVSYW.jpg
+    video: https://video.twimg.com/amplify_video/2134996562455732224/vid/avc1/480x270/RkMd7Jsof3vHc2li.mp4?tag=29
+    duration: 144
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2134996562455732224/vid/avc1/1280x720/O5V2k623yvf0JYCm.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 93
+    views: 22544
+- id: yourself_life-411404
+  model: seedance
+  version: '2.6'
+  category: action
+  mode: image
+  access: partial
+  title: Anime swordswoman duels a giant mech over skyscrapers
+  title_zh: 二次元持剑少女大战写实城市里的机甲
+  url: https://x.com/yourself_life/status/2133941392531411404
+  author: yourself_life
+  author_name: エル（Eru）
+  platform: x
+  date: '2026-12-18'
+  description: A 30-second native-4K duel pits a hand-drawn-style sword girl against a glowing mech among realistic skyscrapers. Made with Seedance 2.6 in CapCut; the creator documents fixing costume exposure, flat camerawork and weightless hits, and shares a shortened prompt.
+  description_zh: 30 秒原生 4K 对决：二次元画风的持剑少女在写实高楼间迎战发光机甲。用 CapCut 里的 Seedance 2.6 制作，作者记录了如何解决走光、运镜平淡和打击没分量的问题，并公开了精简版提示词。
+  craft: Describe the camera's own flight path and the sword's mass and recoil, not just a dynamic fight.
+  craft_zh: 把镜头自身的飞行路线、剑的重量和反作用力写清楚，别只写打得很激烈。
+  styles:
+  - anime
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  - timeline
+  tools:
+  - capcut
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133940661233778688/img/LaxckBpbx4ZUVtsh.jpg
+    video: https://video.twimg.com/amplify_video/2133940661233778688/vid/avc1/480x270/ChslQ_YkLv6oHmUQ.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2133940661233778688/vid/avc1/1280x720/Prrc-yfU7696cBOz.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 84
+    views: 10823
+- id: double_burger_2-172298
+  model: seedance
+  version: '2.6'
+  category: worlds
+  mode: image
+  access: none
+  title: Brushstrokes erupt into a rainbow fish fantasy
+  title_zh: 彩墨炸开变成彩虹巨鱼
+  url: https://x.com/double_burger_2/status/2134253834126172298
+  author: double_burger_2
+  author_name: Leo
+  platform: x
+  date: '2026-12-19'
+  description: A boy's brush flings red and rainbow paint that swells into a giant fish over a seaside village. The same first frame and 30-second prompt run on Seedance 2.6 (top) and Kling 4.5 (bottom) for comparison.
+  description_zh: 少年挥笔甩出红色与彩虹色颜料，最后在海边村庄上空化成一条巨鱼。同一张首帧和 30 秒提示词分别交给 Seedance 2.6（上）和 Kling 4.5（下）对比。
+  craft: Share one first frame and prompt so differences in motion and imagination belong to the model.
+  craft_zh: 两个模型用同一张首帧和同一段提示词，动作和想象力的差别才能算在模型头上。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - keyframes
+  tools:
+  - kling
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134253079801245696/img/MReA5nQ8jpqDyi4t.jpg
+    video: https://video.twimg.com/amplify_video/2134253079801245696/vid/avc1/320x362/j_M9cUfcg29S3uGZ.mp4?tag=29
+    duration: 30
+    width: 1796
+    height: 2040
+    video_hd: https://video.twimg.com/amplify_video/2134253079801245696/vid/avc1/720x816/czw4R_TBhHq_hPwJ.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 31
+    views: 5141
+- id: framer_x-261393
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: text
+  access: none
+  title: Anime Temple Elder, Seedance Versus Sora
+  title_zh: 古寺白须老人的双模型对比
+  url: https://x.com/Framer_X/status/2032106929410261393
+  author: Framer_X
+  author_name: Framer 🇱🇹
+  platform: x
+  date: '2026-03-12'
+  description: Stacked panels run one Ghibli-styled prompt, a white-bearded elder at an overgrown temple, through Seedance 2.0 on top and Sora 2 below, making framing and close-up detail easy to compare.
+  description_zh: 同一条吉卜力风提示词的上下分屏对比：藤蔓缠绕的古寺前坐着一位白胡子老人。上面是 Seedance 2.0，下面是 Sora 2，构图和特写细节一眼就能比出来。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2032106845347983360/img/RjIUX5pqXm7u3Zd4.jpg
+    video: https://video.twimg.com/amplify_video/2032106845347983360/vid/avc1/320x320/M4_NY4TAokueyZBc.mp4?tag=14
+    duration: 14
+    width: 2160
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2032106845347983360/vid/avc1/720x720/0kBInCcsZvRGgje5.mp4?tag=14
+  metrics:
+    bookmarks: 440
+    likes: 742
+    views: 104319
+- id: dheepanratnam-420073
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: text
+  access: post
+  title: Chasing a Golf Ball Through Coastal Storm
+  title_zh: 追拍高尔夫球穿越海岸风雨
+  url: https://x.com/Dheepanratnam/status/2032810971140420073
+  author: Dheepanratnam
+  author_name: Dheepan Ratnam
+  platform: x
+  date: '2026-03-14'
+  description: The camera chases a golf ball over cliffs and heaving surf toward a rain-swept green, a prompt built to strain weather, physics and tracking at once. The creator found only Seedance 2.0 held together against Sora 2 and Veo 3.1.
+  description_zh: 镜头追着一颗高尔夫球掠过悬崖和翻涌的海浪，飞向风雨中的果岭，专门考验天气、物理和跟拍。作者说同题对比下，Sora 2 和 Veo 3.1 都没扛住，只有 Seedance 2.0 撑了下来。
+  craft: Stack storm, ball physics and a chasing camera into one prompt to expose which model copes.
+  craft_zh: 把风雨、物理和追拍塞进同一条提示词，最能试出模型的短板。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - compare
+  - onetake
+  tools:
+  - veo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2032810482483019776/img/kepBw2VhrBcrBO_R.jpg
+    video: https://video.twimg.com/amplify_video/2032810482483019776/vid/avc1/480x270/4HLJ1ncfpsOCZ4sZ.mp4?tag=21
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2032810482483019776/vid/avc1/1280x720/_LzVD4f2iZqj9JjU.mp4?tag=21
+  metrics:
+    bookmarks: 510
+    likes: 662
+    views: 129311
+- id: underwoodxie96-708042
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: text
+  access: none
+  title: Gala Confrontation on Seedance and Sora
+  title_zh: 宴会对峙短剧的双模型对比
+  url: https://x.com/underwoodxie96/status/2020819034426708042
+  author: underwoodxie96
+  author_name: underwood
+  platform: x
+  date: '2026-02-09'
+  description: 'A tense gala scene between an older woman in jewels and a young man in a suit, made from one prompt: Seedance 2.0 on the left, Sora 2 on the right. The creator finds Seedance splits shots and paces better, while Sora''s automatic music adds instant polish.'
+  description_zh: 同一提示词生成的宴会对峙戏：戴珠宝的年长女士和西装青年，左边是 Seedance 2.0，右边是 Sora 2。作者觉得 Seedance 分镜和节奏更好，Sora 自动配的音乐则让成片一下子更精致。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2020818466299858944/img/UzCORvhxBWQLyiB0.jpg
+    video: https://video.twimg.com/amplify_video/2020818466299858944/vid/avc1/358x270/iP4k6vkxBg66H6pp.mp4?tag=21
+    duration: 30
+    width: 1706
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2020818466299858944/vid/avc1/958x720/uXndLk37AJr9tjYb.mp4?tag=21
+  metrics:
+    bookmarks: 126
+    likes: 241
+    views: 14491
+- id: ambitiousxu-116942
+  model: seedance
+  version: '3.0'
+  category: explainer
+  mode: image
+  access: partial
+  title: Jimeng Camera Moves Shown Beside Each Shot
+  title_zh: 多分镜运镜写法对照演示
+  url: https://x.com/AmbitiousXU/status/1934534276953116942
+  author: AmbitiousXU
+  author_name: 逐梦带你玩AI
+  platform: x
+  date: '2025-06-16'
+  description: Stills of a handbag, a juice bottle and a paper-style doll become five-second Jimeng 3.0 clips with several setups each, the camera wording printed alongside. The creator argues quick cuts beat a single long take.
+  description_zh: 手袋、果汁瓶和折纸风人偶的图片，被即梦 3.0 做成五秒左右的多镜头短片，旁边直接写出对应的运镜描述。作者认为快速切分镜比一镜到底更有看头。
+  craft: Chain several shot-size-plus-move steps in one short prompt, such as close-up, orbit, then rise.
+  craft_zh: 一条提示词里按顺序写几组景别加运镜，比如特写、环绕、再上升。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1934533584511279104/img/t4i2Jkql0Nm6aWVt.jpg
+    video: https://video.twimg.com/amplify_video/1934533584511279104/vid/avc1/480x270/N1RIddB6YdyVmUnT.mp4?tag=21
+    duration: 40
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/1934533584511279104/vid/avc1/1280x720/vDh3QjZ3JrNCble3.mp4?tag=21
+  metrics:
+    bookmarks: 308
+    likes: 335
+    views: 31704
+- id: maxxmalist-578776
+  model: seedance
+  version: '2.5'
+  category: ugc
+  mode: text
+  access: partial
+  title: One Talking-Head Brief, Two Video Models
+  title_zh: 同一口播提示词的双模型对比
+  url: https://x.com/maxxmalist/status/2120604734981578776
+  author: maxxmalist
+  author_name: MAX
+  platform: x
+  date: '2026-11-11'
+  description: A casual to-camera monologue made from a highly detailed, second-by-second JSON prompt, run on Seedance 2.5 and Gemini Omni 1.2 at roughly $3.5 and $1. The post includes a blank version of the template.
+  description_zh: 一段对着镜头聊天的自然口播。作者用一份逐秒写细节的 JSON 提示词分别生成，Seedance 2.5 花了约 3.5 美元，Gemini Omni 1.2 约 1 美元；帖子里附了空白模板。
+  craft: Describe each gesture and expression by time range in JSON to get believable speech without motion transfer.
+  craft_zh: 用 JSON 按时间段写清手势和表情，不靠动作迁移也能做出自然口播。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - structured
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120604530756710400/img/dwzMdo9zF-dPBpgF.jpg
+    video: https://video.twimg.com/amplify_video/2120604530756710400/vid/avc1/320x568/hDdDqTPgjrufcxGW.mp4?tag=29
+    duration: 14
+    width: 2160
+    height: 3840
+    video_hd: https://video.twimg.com/amplify_video/2120604530756710400/vid/avc1/720x1280/omiFO0ZMi77xPdPh.mp4?tag=29
+  metrics:
+    bookmarks: 342
+    likes: 188
+    views: 16169
+- id: liluocheng13-738177
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: image
+  access: none
+  title: Woman Waits at a Snowbound Rural Station
+  title_zh: 雪中小站的红衣女子
+  url: https://x.com/liluocheng13/status/2120485342050738177
+  author: liluocheng13
+  author_name: Zidan 子丹
+  platform: x
+  date: '2026-11-11'
+  description: The view closes in on a woman in a rust coat and plaid scarf beside a train on a snowy platform. A Midjourney 8.2 still built from the creator's own palette and sketch became a 15-second native 4K Seedance 2.0 clip.
+  description_zh: 积雪的月台上，穿铁锈红大衣、围格纹围巾的女子站在列车旁，镜头逐渐推近。原图由 Midjourney 8.2 结合作者自制配色和铅笔草图生成，再用 Seedance 2.0 做成 15 秒原生 4K。
+  craft: Invest in the still, using your own palette and sketch, because the video inherits its quality.
+  craft_zh: 先用自己的配色和草图把静帧做扎实，视频质感自然跟着上去。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120484665614299136/img/YKGyWnT3qSyQRJyj.jpg
+    video: https://video.twimg.com/amplify_video/2120484665614299136/vid/avc1/480x270/uzF52XY1mT0A3B7_.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2120484665614299136/vid/avc1/1280x720/_3bssX8McBmzUWPK.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 113
+    views: 3273
+- id: alisaqqt-567505
+  model: seedance
+  version: '2.0'
+  category: music
+  mode: text
+  access: post
+  title: Animated Village Family Dances to Latin Music
+  title_zh: 小镇一大家子随拉丁乐起舞
+  url: https://x.com/alisaqqt/status/2020139210670567505
+  author: alisaqqt
+  author_name: Alisa Qian
+  platform: x
+  date: '2026-02-07'
+  description: A warm 3D-animated crowd hugs and dances under paper bunting. One Latin-music prompt was run on Seedance 2.0, Veo 3.1, Vidu Q3 and LTX2 via Atlas Cloud, and the creator says only Seedance moved to the beat.
+  description_zh: 3D 动画风的小镇上，一大家子在彩旗下拥抱、跳舞。作者经 Atlas Cloud 用同一条拉丁音乐提示词跑了 Seedance 2.0、Veo 3.1、Vidu Q3 和 LTX2，认为只有 Seedance 踩上了节拍。
+  craft: Name a music style in the prompt and check which model actually moves its characters to it.
+  craft_zh: 在提示词里指定音乐风格，再看哪个模型能让人物真的踩着节拍动。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - veo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2020136023179857920/img/6vgosG-hedOUy8w_.jpg
+    video: https://video.twimg.com/amplify_video/2020136023179857920/vid/avc1/480x270/yaSP0FP-YK1mhspH.mp4?tag=21
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2020136023179857920/vid/avc1/1280x720/ldn-wWfUjN-NJJQN.mp4?tag=21
+  metrics:
+    bookmarks: 120
+    likes: 187
+    views: 24170
+- id: 88probs-149001
+  model: seedance
+  version: '2.0'
+  category: social
+  mode: image
+  access: none
+  title: Masked anime rebel enthroned beneath AI-shaming signs
+  title_zh: 面具动漫角色瘫坐在霓虹标语墙前
+  url: https://x.com/88probs/status/2046507765544149001
+  author: 88probs
+  author_name: Eights
+  platform: x
+  date: '2026-04-21'
+  description: A masked anime character slouches on a throne ringed by glowing signs that sarcastically call AI use evil, animated from a NovelAI image lettered in Nano Banana Pro. The creator ran one prompt on Seedance 2.0, Wan 2.7 and Grok, finding Seedance priciest but most faithful.
+  description_zh: 戴麻布面具的动漫角色瘫坐在宝座上，四周发光标语自嘲“用 AI 就是坏人”。底图用 NovelAI 生成，标语用 Nano Banana Pro 添加；同一提示词跑了三个模型，Seedance 2.0 最贵但最听话。
+  craft: Put the sign text into the still with an image model before animating, then compare how each video model handles glitches and smoke.
+  craft_zh: 先用图像模型把标语写进首帧再做动画，然后比较各家模型怎么处理屏幕故障和烟雾。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2046503432345812992/img/cKtkzkR3eJwdw2jC.jpg
+    video: https://video.twimg.com/amplify_video/2046503432345812992/vid/avc1/320x426/C9TLtcJA2UYJiSd6.mp4?tag=21
+    duration: 15
+    width: 834
+    height: 1112
+    video_hd: https://video.twimg.com/amplify_video/2046503432345812992/vid/avc1/720x958/uQM2tj0bbTNHwcHz.mp4?tag=21
+  metrics:
+    bookmarks: 2
+    likes: 58
+    views: 1804
+- id: caravfxaigc-134469
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: refs
+  access: none
+  title: One cinematic script tested on four video models
+  title_zh: 同一套电影分镜，四款模型横评
+  url: https://x.com/caravfxaigc/status/2125872332745134469
+  author: caravfxaigc
+  author_name: Cara卡拉
+  platform: x
+  date: '2026-11-26'
+  description: The creator reruns PJ Accetturo's shared 30-second scene prompt and references on Seedance 2.5, Wan 3, Seedance 2.5 Flash and MAGI-2, with on-screen notes and the original shown as a baseline. Reported API prices per 30 seconds run from about $15.3 down to $2.4.
+  description_zh: 作者拿 PJ Accetturo 公开的 30 秒分镜提示词和参考图，分别在 Seedance 2.5、Wan 3、Seedance 2.5 Flash、MAGI-2 上复跑并附点评，还放了原版当对照。30 秒的 API 价格从约 15.3 美元到 2.4 美元不等。
+  craft: Reproduce a shared prompt first to confirm it really works, then run cheaper models on identical inputs and log specific failures.
+  craft_zh: 先照搬别人的提示词确认真能跑出来，再用同样素材测便宜模型，把台词复读、擅自配乐这类翻车记下来。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - dialogue
+  - multishot
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125869767735279616/img/mOjaG4qP8otu6lpD.jpg
+    video: https://video.twimg.com/amplify_video/2125869767735279616/vid/avc1/480x270/FRqPcMY6rbIuJsB0.mp4?tag=29
+    duration: 108
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125869767735279616/vid/avc1/1280x720/dBbTt0-YKeI5tRqN.mp4?tag=29
+  metrics:
+    bookmarks: 51
+    likes: 51
+    views: 3523
+- id: damdamus-1rxc9fq
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: refs
+  access: none
+  title: Faux One-Take Gunfight in an Elevator Lobby
+  title_zh: 电梯厅里的伪一镜到底枪战
+  url: https://www.reddit.com/r/Seedance_AI/comments/1rxc9fq/escape_from_berlin_teaser/
+  author: damdamus
+  author_name: damdamus
+  platform: reddit
+  date: '2026-03-18'
+  description: A heroine kicks and shoots through suited gunmen and glowing blue figures in a teaser for a hybrid AI film series, made mainly with Seedance 2.0 plus some Kling 3.0. Hand-done camera tracking and one composited background keep it feeling unbroken.
+  description_zh: AI 混合电影系列的预告：女主在电梯厅里和西装枪手、发光的蓝色人影打成一团。主力是 Seedance 2.0，Kling 3.0 辅助，作者手动做运镜跟踪，有一处背景靠合成修补，保住连贯感。
+  craft: Manual camera tracking plus a composited background can stitch a faux one-take together where generations fail to match.
+  craft_zh: 模型老是对不上场景时，靠手动运镜跟踪加背景合成，把伪一镜到底缝起来。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  - onetake
+  tools:
+  - kling
+  - after-effects
+  quality: 4
+  watch_url: https://www.reddit.com/r/Seedance_AI/comments/1rxc9fq/escape_from_berlin_teaser/
+  media:
+    thumb: https://external-preview.redd.it/ZjcxMzdjbmxsdXBnMQq92OoSLbe0qQ6B7IMGDukQed3I_sct1p8sK7GKygW-.png?width=640&crop=smart&format=pjpg&auto=webp&s=99d5feaf06b362ce1426020cc5a48b156a8cb2a8
+    video: https://v.redd.it/btgxpmlllupg1/CMAF_360.mp4
+    duration: 82
+    width: 1920
+    height: 900
+    video_hd: https://v.redd.it/btgxpmlllupg1/CMAF_1080.mp4
+  metrics:
+    likes: 201
+- id: theoreticallymedia-1s46u5v
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: refs
+  access: none
+  title: Short Film With a Shoji-Screen Sword Duel
+  title_zh: 纸门剪影对决的三分钟短片
+  url: https://www.reddit.com/r/Seedance_AI/comments/1s46u5v/two_days_with_seedance_20_and_i_broke_hollywood/
+  author: TheoreticallyMedia
+  author_name: TheoreticallyMedia
+  platform: reddit
+  date: '2026-03-26'
+  description: A blonde swordswoman fights past oni-masked guards to a noodle-eating boss in this roughly three-minute short from the Theoretically Media channel, with one duel shown as shadows on paper screens. Made within two days of trying Seedance 2.0, using a character first designed in Midjourney.
+  description_zh: 约三分钟的真人质感短片：金发女剑士一路砍翻戴鬼面的守卫，去找书房里吃面的老大，中间有一场打斗用纸门上的剪影来呈现。出自 Theoretically Media 频道，角色早先用 Midjourney 设计，上手 Seedance 2.0 两天做成。
+  craft: Staging a duel as backlit silhouettes behind paper screens gets big drama out of simple shapes.
+  craft_zh: 把打斗拍成纸门后的逆光剪影，形状简单，张力却很足。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  quality: 4
+  watch_url: https://www.reddit.com/r/Seedance_AI/comments/1s46u5v/two_days_with_seedance_20_and_i_broke_hollywood/
+  media:
+    thumb: https://external-preview.redd.it/bDVrN205MXowZXJnMSNXDXBIGfbidYZFh64McpUjDSxlcLUErCZzEH_0qMXS.png?width=640&crop=smart&format=pjpg&auto=webp&s=d61794dbae720349456229c1fcb2ea09deb5da38
+    video: https://v.redd.it/i522yv0z0erg1/CMAF_360.mp4
+    duration: 210
+    width: 1920
+    height: 822
+    dark: true
+    video_hd: https://v.redd.it/i522yv0z0erg1/CMAF_1080.mp4
+  metrics:
+    likes: 189
+- id: uerwol-1vumie7
+  model: seedance
+  version: ''
+  category: action
+  mode: refs
+  access: none
+  title: Superhero and His Hound Fight a Lava Demon
+  title_zh: 超级英雄带着爱犬大战熔岩恶魔
+  url: https://www.reddit.com/r/Seedance_AI/comments/1vumie7/made_my_own_superhero_short_using_seedance_9/
+  author: Uerwol
+  author_name: Uerwol
+  platform: reddit
+  date: '2026-08-21'
+  description: Ember is a nine-minute superhero short in which the creator casts his own face as the hero and turns his dog into a giant white hound that helps him fight a magma demon. Seedance generated every frame; he wrote, storyboarded, edited, graded and sound-designed it himself.
+  description_zh: 9 分钟超级英雄短片《Ember》：作者用自己的脸当主角，把爱犬变成白色巨兽，一起大战熔岩恶魔。画面全部用 Seedance 生成，编剧、分镜、剪辑、调色和声音都是作者自己完成的。
+  craft: Giving the two fighters opposite colors and textures keeps a chaotic monster brawl easy to follow.
+  craft_zh: 两个对手用相反的颜色和质感，怪兽混战也看得清谁打谁。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/Seedance_AI/comments/1vumie7/made_my_own_superhero_short_using_seedance_9/
+  media:
+    thumb: https://external-preview.redd.it/ZHl5dGN4MGpocmtoMVlXa5xI4L8SCu1QAKu8lFgRslkDU1laNg9_tv24kYd8.png?width=640&crop=smart&format=pjpg&auto=webp&s=06925bdf8be80b803541aebb4e8ed24c64b28472
+    video: https://v.redd.it/0fvz92b1hrkh1/CMAF_360.mp4
+    duration: 554
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/0fvz92b1hrkh1/CMAF_1080.mp4
+  metrics:
+    likes: 134
+- id: riot87-1skfi57
+  model: seedance
+  version: ''
+  category: action
+  mode: refs
+  access: none
+  title: One ruined-city brawl rendered by Veo and Seedance
+  title_zh: 废墟肉搏：Veo 对 Seedance
+  url: https://www.reddit.com/r/VEO3/comments/1skfi57/i_thought_veo_was_pretty_decent_until_trying/
+  author: Riot87
+  author_name: Riot87
+  platform: reddit
+  date: '2026-04-13'
+  description: A woman fights a man among collapsed buildings, generated by Veo and then by Seedance from identical reference images and prompt. The creator judged Seedance far better at combat.
+  description_zh: 女人在倒塌的楼群间和男人缠斗，同一套参考图和提示词分别交给 Veo 和 Seedance 生成。作者认为打戏上 Seedance 明显更强。
+  craft: Before committing to a model for fight choreography, run one identical brief through several and compare the contact.
+  craft_zh: 拍打戏前，先用一模一样的素材在几个模型上各跑一版，比一比拳脚接触的效果。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - veo
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1skfi57/i_thought_veo_was_pretty_decent_until_trying/
+  media:
+    thumb: https://external-preview.redd.it/djAwenRrY2pmenVnMQTykbF6te9Mq1D3P2djVnK-A3XBStQ1j5mSHEtWAlKY.png?width=640&crop=smart&format=pjpg&auto=webp&s=8a1d5e4869753fb0782f3aea7d775a8fd24f7383
+    video: https://v.redd.it/y8nxc8cjfzug1/CMAF_360.mp4
+    duration: 23
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/y8nxc8cjfzug1/CMAF_1080.mp4
+  metrics:
+    likes: 185
+- id: vaigueman-1v5lfa1
+  model: seedance
+  version: ''
+  category: story
+  mode: refs
+  access: none
+  title: Numbered climbers inch through snow-filled glass tubes
+  title_zh: 带编号的人在玻璃雪管里攀爬
+  url: https://www.reddit.com/r/aivideo/comments/1v5lfa1/they_call_it_the_tubes/
+  author: VaigueMan
+  author_name: VaigueMan
+  platform: reddit
+  date: '2026-07-24'
+  description: Climbers with large numbers on their backs crawl through snow inside giant transparent tubes while formally dressed guests and a young swimmer watch. The roughly 90-second Seedance short also cuts to a frost-bearded man in goggles and a rooftop laced with pipes.
+  description_zh: 背上印着大号码的人在灌满积雪的巨型透明管道里爬行，管外有盛装宾客和泳池里的小孩看着。约一分半的 Seedance 短片，还切到胡子结霜、戴护目镜的男人和布满管道的楼顶。
+  craft: Seal the harsh environment inside a glass tube that runs through comfortable spaces, so a single shot carries the whole premise.
+  craft_zh: 把冰天雪地装进一根穿过舒适场所的玻璃管，一个镜头就能交代清整个设定。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/aivideo/comments/1v5lfa1/they_call_it_the_tubes/
+  media:
+    thumb: https://external-preview.redd.it/aTZhMWg3M21iOGZoMXDPHXKVMbEt2Hz1x1k-dmMS4gbzNB0eh9aXkwahxx0k.png?width=640&crop=smart&format=pjpg&auto=webp&s=2c16b83d0aee6db1c3db920bd5413487526b6af4
+    video: https://v.redd.it/xcq36j1mb8fh1/CMAF_360.mp4
+    duration: 89
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/xcq36j1mb8fh1/CMAF_1080.mp4
+  metrics:
+    likes: 6534
+- id: iamifonly-1xlbsb6
+  model: seedance
+  version: ''
+  category: worlds
+  mode: text
+  access: none
+  title: Waterslide ride through endless backrooms corridors
+  title_zh: 水上滑梯漂进无尽的后室走廊
+  url: https://www.reddit.com/r/aivideo/comments/1xlbsb6/i_had_a_dream_then_i_generated_it_the_backrooms/
+  author: IamIfOnly
+  author_name: IamIfOnly
+  platform: reddit
+  date: '2026-11-01'
+  description: Two laughing riders on a raft are swept from a ball-pit hallway into dark arches and yellow office corridors, framed like a camera mounted on the raft. The creator says it began as a dream.
+  description_zh: 两个人坐着皮筏大笑，水道把他们从彩球走廊冲进黑暗拱洞，再冲进黄色办公走廊，像是筏头的运动相机拍的。作者说灵感来自一个梦。
+  craft: Hold riders and camera fixed in frame and change only the world ahead, so one ride can pass through impossible places.
+  craft_zh: 人物和机位固定不动，只换背后的环境，一次滑行就能穿过各种不可能的空间。
+  styles:
+  - surreal
+  - documentary
+  techniques:
+  - onetake
+  quality: 4
+  watch_url: https://www.reddit.com/r/aivideo/comments/1xlbsb6/i_had_a_dream_then_i_generated_it_the_backrooms/
+  media:
+    thumb: https://external-preview.redd.it/b3Ixcjk2ZGd1MXpoMVB829uTMqccxNTBTixzfMrhfF8Hnns_0XN51mQh2ycJ.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=008f111db1c3f6ef99513e35599bb8dc7dfa0c2f
+    video: https://v.redd.it/7qkqsuggu1zh1/CMAF_360.mp4
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/7qkqsuggu1zh1/CMAF_1080.mp4
+  metrics:
+    likes: 5114
+- id: nightsradiant-1ukmq3x
+  model: seedance
+  version: ''
+  category: action
+  mode: refs
+  access: none
+  title: Desert race blazing into a packed colosseum
+  title_zh: 沙漠竞速一路杀进古代斗兽场
+  url: https://www.reddit.com/r/aivideo/comments/1ukmq3x/seedance_4k_is_insanely_expensive_this_was_6000/
+  author: NightsRadiant
+  author_name: NightsRadiant
+  platform: reddit
+  date: '2026-07-01'
+  description: 'Episode two of the creator''s Nexus series: racers streak across an obelisk-dotted desert, a crowned ruler presides over a full arena and fire rushes past the cockpit. The 4K Seedance generation cost about $6,000 in credits.'
+  description_zh: 作者的 Nexus 系列第二集：赛车在方尖碑林立的沙漠里拖着火光狂飙，头戴王冠的统治者俯视坐满人的斗兽场，驾驶舱外火焰飞掠。用 Seedance 4K 生成，花了约 6000 美元积分。
+  craft: Cutting between wide racing shots, a ruler's close reaction and a cockpit view keeps a long race readable and tense.
+  craft_zh: 远景竞速、统治者反应和驾驶舱视角交替剪辑，长段追逐也能看得清、绷得住。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - multishot
+  quality: 5
+  pick: true
+  watch_url: https://www.reddit.com/r/aivideo/comments/1ukmq3x/seedance_4k_is_insanely_expensive_this_was_6000/
+  media:
+    thumb: https://external-preview.redd.it/bDBnemFrMDFsbWFoMcqcDWq62DHJ-I3U5qhhHgW3lzgJ_GCAtyeSo-8mknul.png?width=640&crop=smart&format=pjpg&auto=webp&s=f90feb7c93f925dbbf6000a5938d43e488ac65a0
+    video: https://v.redd.it/ue0lzzz0lmah1/CMAF_360.mp4
+    duration: 151
+    width: 1280
+    height: 550
+    video_hd: https://v.redd.it/ue0lzzz0lmah1/CMAF_720.mp4
+  metrics:
+    likes: 4682
+- id: waterarttrkgl-1t4iqrr
+  model: seedance
+  version: '2'
+  category: action
+  mode: refs
+  access: none
+  title: Blender previs turned into a photoreal car chase
+  title_zh: Blender 预演变身写实追车
+  url: https://www.reddit.com/r/comfyui/comments/1t4iqrr/i_used_blender_as_a_layout_tool_for_ai_video/
+  author: waterarttrkgl
+  author_name: waterarttrkgl
+  platform: reddit
+  date: '2026-05-05'
+  description: A rough Blender blockout sets the moves of a car, a helicopter and the cameras; frames from it become photoreal stills, then stills and animation go into Seedance 2 together. The clip stacks the result above the Blender viewport.
+  description_zh: 先用 Blender 搭个简单场景，定好汽车、直升机和镜头的运动，抽帧生成写实图，再连同 3D 动画一起交给 Seedance 2。画面上下对照成片和 Blender 视窗。
+  craft: Use Blender as a director's previs to fix layout and timing, and let the video model supply materials and light.
+  craft_zh: 把 Blender 当导演预演：构图和节奏自己定，材质和光影交给视频模型。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  quality: 4
+  pick: true
+  watch_url: https://www.reddit.com/r/comfyui/comments/1t4iqrr/i_used_blender_as_a_layout_tool_for_ai_video/
+  media:
+    thumb: https://external-preview.redd.it/YnBzMndmczc3Y3pnMZ8SxsedAvdPiVmB6s3lhChu6zUaDjdD2p5Dv4I3FcPN.png?width=640&crop=smart&format=pjpg&auto=webp&s=676d16054252113b0cd76d0b8ea9afd876fb1a36
+    video: https://v.redd.it/rqgpvvr77czg1/CMAF_360.mp4
+    duration: 13
+    width: 1080
+    height: 1620
+    video_hd: https://v.redd.it/rqgpvvr77czg1/CMAF_1080.mp4
+  metrics:
+    likes: 459
+- id: slizerthechosen-1x9y399
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: image
+  access: none
+  title: Man's hands bloom into glowing butterfly wings
+  title_zh: 男人的双手化作蝴蝶翅膀
+  url: https://www.reddit.com/r/runwayml/comments/1x9y399/weekly_challenge_the_butterfly_effect/
+  author: SlizerTheChosen
+  author_name: SlizerTheChosen
+  platform: reddit
+  date: '2026-10-19'
+  description: A 30-second 'Butterfly Effect' challenge entry that cuts from a glowing face to a monarch-wing macro and hands turned into stained-glass wings. The creator worked in Runway's agent, pairing Seedream and Nano Banana Pro stills with Seedance 2.0 Fast motion and a Lyria 3 Pro score.
+  description_zh: “蝴蝶效应”挑战参赛作品，30 秒：从发光的脸切到帝王蝶翅膀微距，再到双手化作彩窗般的翅膀。在 Runway 智能体里用 Seedream 和 Nano Banana Pro 出图，Seedance 2.0 Fast 生成视频，Lyria 3 Pro 配乐。
+  craft: Cutting from a wing's macro texture to skin carrying the same pattern turns a visual rhyme into a transformation.
+  craft_zh: 先给蝶翼纹理特写，再让皮肤长出同样的花纹，靠图案呼应完成变身。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - slowmo
+  - transition
+  tools:
+  - runway
+  - seedream
+  - nano-banana
+  - lyria
+  quality: 3
+  watch_url: https://www.reddit.com/r/runwayml/comments/1x9y399/weekly_challenge_the_butterfly_effect/
+  media:
+    thumb: https://external-preview.redd.it/NWx6dWttNXptZndoMW6D98LMF5zi3esjl-5iim4-bb86pCTQ7ay80SZ7Y68a.png?width=640&crop=smart&format=pjpg&auto=webp&s=5b2af72a3fcbb1d1a3d4033c302d93473eb2a5cd
+    video: https://v.redd.it/l9xvj34zmfwh1/CMAF_360.mp4
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://v.redd.it/l9xvj34zmfwh1/CMAF_1080.mp4
+  metrics:
+    likes: 41
+- id: bili-bv1mwu86defh
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: text
+  access: none
+  title: Emperor's New Clothes retold as lavish fantasy comedy
+  title_zh: 《皇帝的新衣》魔幻喜剧重拍版
+  url: https://www.bilibili.com/video/BV1Mwu86dEfh/
+  author: 抽象仔XEIIZO
+  author_name: 抽象仔XEIIZO
+  platform: bilibili
+  date: '2026-08-09'
+  description: A four-minute comic remake of Andersen's tale, with a tailor facing the executioner, a spinning top that turns the story around and a fireworks-filled royal spectacle. Made with Seedance 2.5.
+  description_zh: 安徒生童话的喜剧重拍，约四分钟：裁缝被押上刑场，一只陀螺让局面翻盘，还有烟花漫天的皇家大场面。用 Seedance 2.5 制作。
+  craft: Shooting a familiar fairy tale with blockbuster lighting and production design makes the punchlines land harder.
+  craft_zh: 拿大片级的打光和美术去拍熟悉的童话，笑点反而更炸。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1Mwu86dEfh/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/3f9e34904d64740d2b1503e8d3980679f02b8b6a.jpg@640w.webp
+    duration: 259
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 17745
+    likes: 89079
+    views: 1735759
+- id: bili-bv1guzobfefy
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: refs
+  access: none
+  title: Tied-up storytellers pitch ideas that jump genres
+  title_zh: 被绑的人轮流讲故事的脑洞短片
+  url: https://www.bilibili.com/video/BV1GUZoBFEfY/
+  author: 塔塔here
+  author_name: 塔塔here
+  platform: bilibili
+  date: '2026-02-22'
+  description: In the short Brainstorm, captives in a paper-strewn office trade story ideas that play out on screen, including an ink-style duel under the moon. The creator made it in one day with Seedance 2.0 from just five images, skipping character and set sheets.
+  description_zh: 短片《头脑风暴》：堆满书稿的房间里，被绑着的几个人轮流讲故事，想法直接变成画面，比如月下水墨对决。作者称用 Seedance 2.0 和 5 张图一天做完，没做人物和场景设定图。
+  craft: Framing genre shifts as pitches told by captive characters lets wildly different styles live in one coherent film.
+  craft_zh: 用“角色讲故事”当外壳，风格差很远的片段也能装进同一部片子。
+  styles:
+  - photoreal
+  - illustration
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1GUZoBFEfY/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/d6db4ed95b665b61eee03014b13768554617d4a4.jpg@640w.webp
+    duration: 270
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 8962
+    likes: 83228
+    views: 1227398
+- id: bili-bv1a9dzboeyi
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: text
+  access: none
+  title: A life of farewells seen in first person
+  title_zh: 第一人称看一代代人的告别
+  url: https://www.bilibili.com/video/BV1a9dZBoEyi/
+  author: 闲人剪辑师
+  author_name: 闲人剪辑师
+  platform: bilibili
+  date: '2026-04-19'
+  description: An 84-second first-person short about goodbyes and what each generation hands down, passing through a school corridor, a construction site and a child repeating what her teacher said about stars. Made with Seedance 2.0.
+  description_zh: 84 秒第一人称短片，讲一代代人的离别与传承：学校走廊、建筑工地，还有孩子转述老师关于星星的话。用 Seedance 2.0 制作。
+  craft: Making the camera the protagonist's eyes lets years pass through the changing faces that speak to you.
+  craft_zh: 镜头就是主角的眼睛，对你说话的人一个个换掉，时间就这么过去了。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - dialogue
+  - multishot
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1a9dZBoEyi/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/b682b5f5bbedd5973f21cddc5a770179df57964e.jpg@640w.webp
+    duration: 84
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 77675
+    likes: 79447
+    views: 5005861
+- id: bili-bv1jvf4bneav
+  model: seedance
+  version: '2.0'
+  category: story
+  mode: image
+  access: none
+  title: Tiny alien with sky-high ambitions in lush animation
+  title_zh: 小小外星人想要够到苍穹
+  url: https://www.bilibili.com/video/BV1jvf4BnEaV/
+  author: 粉墨
+  author_name: 粉墨
+  platform: bilibili
+  date: '2026-02-25'
+  description: A seven-minute animated short from Fenmo studio's IF series about a small alien nobody who wants far more than its station, drifting through sunlit jungle and blazing sunset seas. Made with Seedance 2.0.
+  description_zh: 粉墨工作室“IF”系列动画短片，约七分钟：一个不起眼的外星小家伙偏要往天上闯，穿过光影斑驳的丛林和烧红的海上落日。用 Seedance 2.0 制作。
+  craft: A simple cartoon lead against richly painted backgrounds stays readable in every lush setting.
+  craft_zh: 主角保持简单的卡通造型，背景画得浓郁厚重，再繁复的场景也能一眼认出它。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  - nano-banana
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1jvf4BnEaV/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/44e81f7f64aada554e7b9c2084553b3aee7dfa9d.jpg@640w.webp
+    duration: 416
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 9618
+    likes: 67911
+    views: 1181331
+- id: bili-bv1nd8x6feda
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: text
+  access: none
+  title: Short drama about a schoolmate who keeps returning
+  title_zh: AI 漫剧里学姐又找上门了
+  url: https://www.bilibili.com/video/BV1ND8x6FEDA/
+  author: 栀夏漫
+  author_name: 栀夏漫
+  platform: bilibili
+  date: '2026-08-23'
+  description: 'A three-and-a-half-minute original drama mixing 3D-styled and realistic characters: a young man who says he remembers nothing, an angry phone call and an older schoolmate who keeps turning up. Made with Seedance 2.5 through Flova.'
+  description_zh: 约三分半的原创剧情短片，3D 风和写实人物混搭：自称什么都忘了的男生、火气冲冲的电话、三番五次出现的学姐。用 Flova 里的 Seedance 2.5 生成。
+  craft: Tight close-ups with burned-in dialogue carry the plot even when settings stay simple.
+  craft_zh: 靠近景特写和台词字幕推剧情，场景简单也不拖节奏。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1ND8x6FEDA/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/639797a75e7b2cf9240ec3c74d17c48fc7bd2a73.jpg@640w.webp
+    duration: 215
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 69616
+    likes: 49146
+    views: 3648108
+- id: bili-bv13ecyzae6a
+  model: seedance
+  version: '2.0'
+  category: launch
+  mode: image
+  access: post
+  title: Sixteen-panel storyboard grids turned into product ads
+  title_zh: 16 宫格分镜图直接生成广告片
+  url: https://www.bilibili.com/video/BV13ecYzAE6a/
+  author: 料到Ai
+  author_name: 料到Ai
+  platform: bilibili
+  date: '2026-02-12'
+  description: Five ad examples, such as a family meal, a street fashion walk and nail polish, each shown with its 16-panel storyboard image and prompt for Seedance 2.0.
+  description_zh: 五个广告案例，比如聚餐、街头时装走秀和指甲油，每个都同屏展示 16 宫格分镜图和给 Seedance 2.0 的提示词。
+  craft: Generating a 4x4 storyboard image before animating locks shot order and art direction before spending video credits.
+  craft_zh: 先出一张 4×4 分镜大图再生成视频，花视频额度之前就把镜头顺序和美术定下来。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - vertical
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV13ecYzAE6a/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/ed51ec8210f50417fa92a1ac2c712662aac1f6cc.jpg@640w.webp
+    duration: 51
+    width: 1080
+    height: 1920
+    dark: true
+  metrics:
+    bookmarks: 6094
+    likes: 4324
+    views: 54676
+- id: bili-bv1rzwyzueyv
+  model: seedance
+  version: '2.0'
+  category: action
+  mode: image
+  access: post
+  title: Sand-table figurine comes alive in a seamless morph
+  title_zh: 沙盘小模型无缝活过来的转场
+  url: https://www.bilibili.com/video/BV1RZwyzuEyv/
+  author: 李智Lee1
+  author_name: 李智Lee1
+  platform: bilibili
+  date: '2026-03-19'
+  description: 'A shared Seedance 2.0 prompt set for seamless transitions: the camera circles a figurine placed on a war-room sand table until the room darkens, the terrain becomes a moonlit desert and the figure walks off alive. The creator posts the full prompts.'
+  description_zh: 无缝转场提示词分享（Seedance 2.0）：镜头绕着放上作战室沙盘的小模型转，房间暗下来、沙盘变成月夜沙漠，小模型活过来往前走。完整提示词已公开。
+  craft: Spelling out each stage of the morph (light dimming, toy green turning to real color, the table edge dissolving) keeps the transition continuous.
+  craft_zh: 把变身拆成步骤写清楚：环境变暗、玩具绿变成真实色、沙盘边界消失，转场才连得住。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  - transition
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1RZwyzuEyv/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/b63aa06e851ccdd53c97069624eca0932bb5cf24.jpg@640w.webp
+    duration: 64
+    width: 2560
+    height: 1440
+  metrics:
+    bookmarks: 6325
+    likes: 3004
+    views: 47278
+- id: bili-bv1wnb16betx
+  model: seedance
+  version: '2.5'
+  category: remix
+  mode: image
+  access: post
+  title: Drawn camera path flies into an ancient painting
+  title_zh: 画条线让镜头飞进千年古画
+  url: https://www.bilibili.com/video/BV1wNb16BEtX/
+  author: AIGC-菠萝
+  author_name: AIGC-菠萝
+  platform: bilibili
+  date: '2026-08-15'
+  description: An old painting is first rebuilt as a photoreal scene, a route is drawn over it and Seedance 2.5 swoops and circles along the line in one continuous shot. The full prompt and workflow are shown in the video.
+  description_zh: 先让古画变成实景质感，再在图上描一条运镜路线，Seedance 2.5 照着线俯冲环绕，一个长镜头走进画里；视频里给出完整提示词和做法。
+  craft: Drawing the camera path straight onto the input image controls movement far more precisely than words.
+  craft_zh: 直接在输入图上画出运镜轨迹，比用文字描述走位准得多。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - onetake
+  - reference
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1wNb16BEtX/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/516e010e77269b9df77d876ec4da703f1a4caf7b.jpg@640w.webp
+    duration: 67
+    width: 1440
+    height: 1920
+  metrics:
+    bookmarks: 3822
+    likes: 2343
+    views: 51980
+- id: bili-bv1jwgp6zes7
+  model: seedance
+  version: '2.5'
+  category: story
+  mode: image
+  access: partial
+  title: Tang-style court women and palaces above clouds
+  title_zh: 两位唐风女子与云海之上的宫阙
+  url: https://www.bilibili.com/video/BV1JWgP6zES7/
+  author: KishenArt
+  author_name: KishenArt
+  platform: bilibili
+  date: '2026-08-14'
+  description: Warm close-ups of two women in red court dress alternate with ancient palaces floating in cloud. The portraits were made in Midjourney 8.2 and brought to video with Seedance 2.5, and the portrait image prompt is posted in full.
+  description_zh: 两位红衣宫装女子的暖调特写，和云雾中的古代楼阁交替出现。人像用 Midjourney 8.2 出图，再由 Seedance 2.5 生成视频，人像那部分的提示词整段公开。
+  craft: Lock the portrait in an image model first, naming the camera body, lens and film look, then animate it.
+  craft_zh: 出人像图时就写明摄影机、焦段和胶片质感，定稿后再让视频模型把它动起来。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1JWgP6zES7/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/84676a11f5f1da5accfbee02854fa2f9e122d0b3.jpg@640w.webp
+    duration: 27
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 2180
+    likes: 1613
+    views: 32425
+- id: studio_yebisu-204415
+  model: seedance
+  version: '2.6'
+  category: music
+  mode: image
+  access: post
+  title: Anime Girl Personifying Replay Fades as It Plays
+  title_zh: 越播放越消失的“再生”少女 MV
+  url: https://x.com/studio_yebisu/status/2135173872207204415
+  author: studio_yebisu
+  author_name: StudioYebisu
+  platform: x
+  date: '2026-12-22'
+  description: A 1:49 anime music video about a girl who embodies replay and rebirth and vanishes as it runs. Claude Code, given a fully open brief, combined Seedance 2.6 Flash and OmniHuman 2.0 clips via Nereo, about 350 GPT Image stills and a Suno song, then drew all 6,576 frames with its own program.
+  description_zh: 1 分 49 秒的动画 MV：主角是化身“再生”的少女，随着播放一点点消失。Claude Code 接到完全放手的指令，经 Nereo 调用 Seedance 2.6 Flash 和 OmniHuman 2.0，配上约 350 张 GPT Image 插画和 Suno 歌曲，最后用自写程序画出全部 6576 帧。
+  craft: Hand an agent one theme with a built-in rule, such as a heroine who fades as the video plays, and let it pick tools over MCP.
+  craft_zh: 给智能体一个自带规则的主题（比如越播放主角越消失），再接上 MCP 让它自己挑工具。
+  styles:
+  - anime
+  techniques:
+  - dialogue
+  - reference
+  - soundtrack
+  tools:
+  - claude-code
+  - suno
+  - gpt-image
+  - codex
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135169858384113664/img/VbDA8BRqYIleFANW.jpg
+    video: https://video.twimg.com/amplify_video/2135169858384113664/vid/avc1/480x270/_5FBKBoa1IRBH2Vq.mp4?tag=29
+    duration: 110
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135169858384113664/vid/avc1/1280x720/iXerEyv-48ghQYtd.mp4?tag=29
+  metrics:
+    bookmarks: 168
+    likes: 160
+    views: 17788
