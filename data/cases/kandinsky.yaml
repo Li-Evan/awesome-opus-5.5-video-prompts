@@ -138,3 +138,35 @@ entries:
     bookmarks: 1
     likes: 8
     views: 232
+- id: kandinskylab_ai-276088
+  model: kandinsky
+  version: 5.0 Pro
+  category: launch
+  mode: text
+  access: none
+  title: Desert bike ride and folk dress in Kandinsky reel
+  title_zh: 沙漠单车与民族服装：Kandinsky 开源混剪
+  url: https://x.com/kandinskylab_ai/status/1991572214383276088
+  author: kandinskylab_ai
+  author_name: KandinskyLab.AI
+  platform: x
+  date: '2025-11-20'
+  description: A desert mountain-bike ride, a smiling woman in folk dress and other clips alternate with cards about physics and prompt understanding. Kandinsky Lab released the reel while open-sourcing the 19B model, which makes 10-second HD video from text or images.
+  description_zh: 沙漠里的山地车、穿民族服装微笑的女子等片段，和介绍物理表现、提示词理解的文字卡交替出现。这是 Kandinsky Lab 开源 19B 模型时放出的片子，该模型支持文生和图生 10 秒高清视频。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1991571935377915904/img/7513YvyusH6DggC1.jpg
+    video: https://video.twimg.com/amplify_video/1991571935377915904/vid/avc1/480x270/bCDRIDjgvKHXFROr.mp4?tag=14
+    duration: 104
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/1991571935377915904/vid/avc1/1280x720/kkKs7iXzYPhNPari.mp4?tag=14
+  metrics:
+    bookmarks: 5
+    likes: 21
+    views: 6768

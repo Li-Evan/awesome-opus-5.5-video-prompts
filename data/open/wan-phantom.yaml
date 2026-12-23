@@ -1,0 +1,48 @@
+model: wan
+source_name: Phantom subject-to-video examples
+source_url: https://github.com/Phantom-video/Phantom/tree/bd84b602dcc949e23c89cbbf266b6f5975f2f025
+license: Apache-2.0
+license_url: https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/LICENSE.txt
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-phantom-001
+  title: Girl photographs her dog among daisies
+  title_zh: 雏菊旁给狗狗拍照
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: A subject-to-video prompt that restates the reference images' colours and details so the model can match them.
+  note_zh: 主体参考生视频：把参考图里的颜色和细节在文字里再写一遍，方便模型对上。
+  url: https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L6
+  prompt: 暖阳漫过草地，扎着双马尾、头戴绿色蝴蝶结、身穿浅绿色连衣裙的小女孩蹲在盛开的雏菊旁。她身旁一只棕白相间的狗狗吐着舌头，毛茸茸尾巴欢快摇晃。小女孩笑着举起黄红配色、带有蓝色按钮的玩具相机，将和狗狗的欢乐瞬间定格。
+  prompt_en: Warm sunlight washes over the grass; a little girl with twin ponytails, a green bow and a light green dress crouches beside blooming daisies. Next to her, a brown-and-white dog hangs out its tongue, its fluffy tail wagging happily. Smiling, the girl raises a yellow-and-red toy camera with blue buttons to freeze the joyful moment with the dog.
+- id: wan-phantom-002
+  title: Old man and girl stroll past snowy cottage
+  title_zh: 老人牵小女孩走过雪中小屋
+  category: story
+  styles:
+  - fantasy
+  techniques:
+  - reference
+  note: Scene, elder and child from three reference images are each described distinctly, then joined by one simple action.
+  note_zh: 场景、老人、女孩三张参考图分别描述清楚，再用一个简单动作连起来。
+  url: https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L18
+  prompt: 在被冰雪覆盖，周围盛开着粉色花朵，有蝴蝶飞舞，屋内透出暖黄色灯光的梦幻小屋场景下，一位头发灰白、穿着深绿色上衣的老人牵着梳着双丸子头、身着中式传统服饰、外披白色毛绒衣物的小女孩的手，缓缓前行，画面温馨宁静。
+  prompt_en: In a dreamlike scene of a snow-covered cottage with pink flowers blooming around it, butterflies fluttering and warm yellow light glowing from inside, a grey-haired old man in a dark green top holds the hand of a little girl with double buns, traditional Chinese clothes and a white fluffy wrap, and they walk slowly forward; the mood is warm and peaceful.
+- id: wan-phantom-003
+  title: Cartoon grandpa lifts a steaming cup
+  title_zh: 卡通爷爷端起热咖啡
+  category: story
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - reference
+  note: Names every referenced item with its colour and ends by restating the cartoon style.
+  note_zh: 每个参考物都带颜色写出来，结尾再重申卡通画风。
+  url: https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L46
+  prompt: 一位戴着黄色帽子、身穿黄色上衣配棕色背带的卡通老爷爷，在装饰有粉色和蓝色桌椅、悬挂着彩色吊灯且摆满彩色圆球装饰的清新卡通风格咖啡馆里，端起一只蓝色且冒着热气的咖啡杯，画面风格卡通、清新。
+  prompt_en: A cartoon grandpa in a yellow hat and a yellow top with brown suspenders, in a fresh cartoon-style café with pink and blue tables and chairs, colorful hanging lamps and colorful ball decorations, picks up a steaming blue coffee cup; the visual style is cartoon and fresh.

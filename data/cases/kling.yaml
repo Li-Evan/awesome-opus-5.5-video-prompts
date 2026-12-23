@@ -260,8 +260,8 @@ entries:
   author_name: SujiPop
   platform: x
   date: '2026-12-15'
-  description: A pink-haired girl in neon sneakers crashes through rubble across labelled drafts that show what broke and what changed. The creator had GPT-6.3 Astra review the Higgsfield Kling 4.5 takes and rewrite the direction to cut smeared frames during big moves.
-  description_zh: 粉发少女踩着荧光鞋在废墟里冲撞翻飞，几版画面依次标出哪里崩了、改了什么。作者让 GPT-6.3 Astra 分析 Higgsfield 可灵 4.5 的成片，重写分镜指令，减少大动作时糊掉的中间帧。
+  description: A pink-haired girl in neon sneakers fights a giant spiked monster in an overgrown ruined city, across labelled drafts that show what broke and what changed. The creator had GPT-6.3 Astra review the Higgsfield Kling 4.5 takes and rewrite the direction to cut smeared frames during big moves.
+  description_zh: 粉发少女踩着荧光鞋，在长满植被的废墟城市里大战带尖刺的巨兽，几版画面依次标出哪里崩了、改了什么。作者让 GPT-6.3 Astra 分析 Higgsfield 可灵 4.5 的成片，重写分镜指令，减少大动作时糊掉的中间帧。
   craft: During big actions ask for held poses and a steady camera, and save sweeps for moments when the poses are simple.
   craft_zh: 大动作时让角色定住姿势、镜头放稳，姿势简单的时候才让镜头大幅扫动。
   styles:
@@ -3626,3 +3626,368 @@ entries:
     bookmarks: 3
     likes: 52
     views: 1510
+- id: antibokeh_-636795
+  model: kling
+  version: '4.0'
+  category: remix
+  mode: video
+  access: partial
+  title: Cheap Drafts Upscaled by Reshooting in Kling
+  title_zh: 先出低清，再让可灵重出高清版
+  url: https://x.com/antibokeh_/status/2122009890436636795
+  author: antibokeh_
+  author_name: AntiBokeh
+  platform: x
+  date: '2026-11-15'
+  description: A wipe slider compares a 480p Seedance 2.5 take of a steampunk city with the same shot regenerated at 1080p. The creator hands the chosen take to Kling 4.0 as reference video, spending under half the credits of a native 1080p render.
+  description_zh: 滑动对比同一镜头：Seedance 2.5 出的 480p 蒸汽朋克城市，和重做出来的 1080p 版本。作者把满意的那条当参考视频丢给可灵 4.0，花的积分不到直接出 1080p 的一半。
+  craft: Iterate at 480p, then pass the winning take into Kling 4.0 as a video input and ask for the identical shot in 1080p.
+  craft_zh: 先用 480p 反复试，挑中一条后当作视频输入丢给可灵 4.0，要求原样出 1080p。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2122009862317989888/pu/img/gmM3bAc-2zCJ6dWT.jpg
+    video: https://video.twimg.com/ext_tw_video/2122009862317989888/pu/vid/avc1/480x270/X5hYmBI6we2jePbG.mp4?tag=12
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2122009862317989888/pu/vid/avc1/1280x720/mwhx49a0TqS9gEhi.mp4?tag=12
+  metrics:
+    bookmarks: 1190
+    likes: 838
+    views: 55993
+- id: lettyvesper-477615
+  model: kling
+  version: '4.0'
+  category: action
+  mode: text
+  access: post
+  title: Silver-Haired Mage Shields Her Village From a Colossus
+  title_zh: 银发少女为村庄挡下巨型怪物
+  url: https://x.com/LettyVesper/status/2120077374012477615
+  author: LettyVesper
+  author_name: Letty
+  platform: x
+  date: '2026-11-10'
+  description: 'A 30-second Kling 4.0 fantasy film: a giant dark creature marches on a mountain village, and a young woman throws up a glowing dome and rises into the sky to stop it.'
+  description_zh: Kling 4.0 生成的 30 秒奇幻短片：黑色巨兽逼近山村，银发少女撑起发光护罩，升到半空迎战。
+  craft: Splitting the half minute into short timed scenes gives the model a clear escalation from calm village to showdown.
+  craft_zh: 把 30 秒拆成带时间段的几场戏，模型能按从平静到决战的节奏层层推进。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - timeline
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120076831097532416/img/2gwwksc3vznMSIRw.jpg
+    video: https://video.twimg.com/amplify_video/2120076831097532416/vid/avc1/480x270/IHkXp03GMu7lNOTA.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2120076831097532416/vid/avc1/1280x720/7sORErp3_Gi-t_yk.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 217
+    views: 25982
+- id: rizwanaly07-348958
+  model: kling
+  version: '4.0'
+  category: action
+  mode: refs
+  access: post
+  title: Lightning warrior against a demon horde in a storm
+  title_zh: 风暴原野上引雷战群魔
+  url: https://x.com/RizwanAly07/status/2112516449080348958
+  author: RizwanAly07
+  author_name: Maverick | AI
+  platform: x
+  date: '2026-10-20'
+  description: A fighter hurls golden talismans and lightning at monsters and giant demons across a ruined battlefield under navy storm clouds. Made with Kling 4.0 on SJinn from two reference images and a timed, beat-by-beat prompt.
+  description_zh: 主角在废墟战场上掷出金色符咒、引下闪电，迎战怪物群和巨大的恶魔。用 SJinn 上的 Kling 4.0，以两张参考图加分段时间轴提示词生成。
+  craft: Give each reference image one job (hero or enemies) and state that the battlefield must never look empty.
+  craft_zh: 每张参考图只管一件事（主角或敌人），并写明战场任何时候都不能空。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - timeline
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112514991815540736/img/DLOyKQFIGpyruPiV.jpg
+    video: https://video.twimg.com/amplify_video/2112514991815540736/vid/avc1/480x270/dOP0Yif4ikFC-dVI.mp4?tag=29
+    duration: 29
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2112514991815540736/vid/avc1/1280x720/53HuficfwUYM5KWm.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 110
+    views: 3609
+- id: ludoviccreator-771583
+  model: kling
+  version: '3.0'
+  category: action
+  mode: text
+  access: post
+  title: Sailor seals doors inside a flooding submarine
+  title_zh: 进水潜艇里水兵拼命封舱门
+  url: https://x.com/LudovicCreator/status/2023695236371771583
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2026-02-17'
+  description: The camera rushes down a flooding corridor after a sailor who fights torrents and sparks to shut bulkheads and reach an emergency valve. Made with Kling 3.0.
+  description_zh: 镜头紧追水兵冲过进水的通道，他顶着激流和火花关水密门、抢开应急阀。用 Kling 3.0 生成。
+  craft: Open on a forward camera plunge, then hand the character one clear task after another to keep a short clip urgent.
+  craft_zh: 开头镜头向前猛冲，再给角色一个接一个的明确任务，短片紧迫感十足。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2023695068620877824/img/9-YwkYrLNZQm25w4.jpg
+    video: https://video.twimg.com/amplify_video/2023695068620877824/vid/avc1/480x270/He6pOeudMXPnDpIu.mp4?tag=21
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2023695068620877824/vid/avc1/1280x720/VJ48emjYdc-daBs7.mp4?tag=21
+  metrics:
+    bookmarks: 261
+    likes: 477
+    views: 39059
+- id: onofumi_ai-029634
+  model: kling
+  version: '4.0'
+  category: worlds
+  mode: image
+  access: none
+  title: Consistent café cast shot from four chosen angles
+  title_zh: 3D 咖啡馆里四机位拍同一群人
+  url: https://x.com/onofumi_AI/status/2118254309595029634
+  author: onofumi_AI
+  author_name: おのふみ| 3D×動画生成×個人開発
+  platform: x
+  date: '2026-11-05'
+  description: Four people chat in a wood-paneled coffee shop whose layout holds from front, back, window and counter views. Opus 5.5 built the room in Blender, Gaussian-splat people were placed inside, and the rendered stills were animated with Kling 4.0.
+  description_zh: 四个人在木质咖啡馆里交谈，正面、背面、窗边、吧台四个机位下空间始终一致。房间由 Opus 5.5 在 Blender 里搭建，放入 3D 高斯泼溅人物，渲染静帧后交给 Kling 4.0 动起来。
+  craft: Build the set once in 3D, render each camera angle as a still, then animate the stills to keep space and cast consistent.
+  craft_zh: 场景只在 3D 里搭一次，按机位渲染静帧再做图生视频，空间和人物就能保持一致。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - camera
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118254291677057024/img/BRYxGJCvQZLqLqIN.jpg
+    video: https://video.twimg.com/amplify_video/2118254291677057024/vid/avc1/480x270/Cm4I11FZDaS6lmrt.mp4?tag=29
+    duration: 16
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2118254291677057024/vid/avc1/1280x720/Qpc1Xr9YNkYlpIxo.mp4?tag=29
+  metrics:
+    bookmarks: 247
+    likes: 251
+    views: 23096
+- id: ludoviccreator-072750
+  model: kling
+  version: '3.0'
+  category: worlds
+  mode: text
+  access: post
+  title: Scavenger climbs a rusted robot head before sandstorm
+  title_zh: 沙暴逼近时拾荒者爬过锈蚀机器人头
+  url: https://x.com/LudovicCreator/status/2024778580845072750
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2026-02-20'
+  description: Among dead machines and tangled cables in the desert, a goggled scavenger hauls up into a giant corroded robot skull while lightning reveals an incoming sandstorm. Kling 3.0 made it from a short prompt that ends with a list of effects.
+  description_zh: 报废机甲和缠绕线缆铺满荒漠，戴护目镜的拾荒者钻进巨大的锈蚀机器人头部，远处闪电照亮正在逼近的沙暴。一段简短提示词交给 Kling 3.0，末尾还单列了特效项。
+  craft: Close the prompt with a short effects list (wind, sand particles, metal texture, lightning) to steer the atmosphere.
+  craft_zh: 在提示词末尾单列特效清单（风、沙尘粒子、金属质感、闪电），气氛更可控。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2024778553816956928/pu/img/hikptruBIT4_L3bZ.jpg
+    video: https://video.twimg.com/ext_tw_video/2024778553816956928/pu/vid/avc1/480x270/1co0WlauuhD32av0.mp4?tag=12
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2024778553816956928/pu/vid/avc1/1280x720/6t4sv7z_fPT4g9H5.mp4?tag=12
+  metrics:
+    bookmarks: 340
+    likes: 745
+    views: 51065
+- id: tapehead_lab-514002
+  model: kling
+  version: '4.0'
+  category: music
+  mode: video
+  access: none
+  title: Water figures rise by city towers and sea
+  title_zh: 城市海面涌起人形水柱的 MV
+  url: https://x.com/tapehead_Lab/status/2111421646674514002
+  author: tapehead_Lab
+  author_name: tapehead.lab
+  platform: x
+  date: '2026-10-17'
+  description: The music video ripple moves from dark water seen overhead to tall plumes shaped like figures before a lit high-rise, then a sunset harbour. Kling 4.0 rendered it, guided by an Opus 5.5 previs, with music from Suno.
+  description_zh: MV《ripple》从俯拍的深色水面，到亮灯高楼前涌起的人形水柱，再到海湾落日。画面用 Kling 4.0 生成，先由 Opus 5.5 做预演视频当参考，音乐来自 Suno。
+  craft: Feed a code-built previs in as the video reference and use the prompt to set how closely the model should follow it.
+  craft_zh: 用代码做的预演当视频参考，再靠提示词调节模型跟随的松紧。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - reference
+  tools:
+  - suno
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111418551034916865/img/CP9PwHTANEOGH3PK.jpg
+    video: https://video.twimg.com/amplify_video/2111418551034916865/vid/avc1/480x270/TqSx90OZ_XyIzrij.mp4?tag=29
+    duration: 90
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111418551034916865/vid/avc1/1280x720/3yEijov0JF1JMbph.mp4?tag=29
+  metrics:
+    bookmarks: 122
+    likes: 434
+    views: 27126
+- id: zarairahh-867206
+  model: kling
+  version: '3.0'
+  category: launch
+  mode: image
+  access: post
+  title: Studio fashion film with rapid-fire varied poses
+  title_zh: 硬光影棚里的快切时装大片
+  url: https://x.com/ZaraIrahh/status/2097615157421867206
+  author: ZaraIrahh
+  author_name: Zara
+  platform: x
+  date: '2026-09-09'
+  description: A woman in a dark gown runs through sharply different poses on a glossy studio floor under hard light and camera flashes. Made with Kling 3.0 from a character reference, with the shots written out pose by pose.
+  description_zh: 穿深色礼服的模特在反光地面的影棚里，伴着硬光和闪光灯接连摆出差别很大的姿势。用 Kling 3.0 加一张角色参考图生成，提示词把每个姿势和机位逐条写清。
+  craft: Numbering each pose with its own silhouette and camera angle keeps a fashion montage from repeating itself.
+  craft_zh: 给每个姿势编号并指定轮廓和机位，时装蒙太奇就不会翻来覆去一个样。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2097612929902546944/img/-tBOOIGP2-V2nTxH.jpg
+    video: https://video.twimg.com/amplify_video/2097612929902546944/vid/avc1/480x270/THJCBxCHqr-KIXgd.mp4?tag=29
+    duration: 16
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2097612929902546944/vid/avc1/1280x720/wlkwS8b6S4qcIzgU.mp4?tag=29
+  metrics:
+    bookmarks: 155
+    likes: 222
+    views: 20199
+- id: ugogofx-359380
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Vertical storybook fable with kings, maps and watermills
+  title_zh: 竖屏童话寓言：国王、地图与水车
+  url: https://x.com/ugogofx/status/2117951332447359380
+  author: ugogofx
+  author_name: Ugo | Youtube
+  platform: x
+  date: '2026-11-04'
+  description: A French-captioned animated tale moves from a lantern-lit council to a painted map and a watermill island. Given one reference video, Opus 5.5 wrote the story and used fal.ai to call Nano Banana for images, Kling for animation and ElevenLabs for music.
+  description_zh: 配法语字幕的竖屏寓言动画，从灯笼下的议事场面一路讲到手绘地图和水车小岛。作者只给了一条参考视频，Opus 5.5 自己写故事，再通过 fal.ai 调 Nano Banana 出图、Kling 做动画、ElevenLabs 配乐。
+  craft: Hand an agent one reference clip and generation access, and let it split story, stills, animation and music across models.
+  craft_zh: 给 Agent 一条参考片和一个生成接口，让它把故事、静帧、动画、配乐分给不同模型完成。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - multishot
+  - reference
+  - vertical
+  tools:
+  - nano-banana
+  - elevenlabs
+  - fal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117950723652521985/img/oeU5XNmgJaRgxyMw.jpg
+    video: https://video.twimg.com/amplify_video/2117950723652521985/vid/avc1/320x568/LcrrJcT-ejo-5vAM.mp4?tag=29
+    duration: 45
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2117950723652521985/vid/avc1/720x1280/3AD1d4mXSVnfVUc6.mp4?tag=29
+  metrics:
+    bookmarks: 197
+    likes: 104
+    views: 14743
+- id: seiiiiiiiiiiru-105704
+  model: kling
+  version: ''
+  category: launch
+  mode: image
+  access: none
+  title: Shampoo ad jumps from manga pages to photoreal footage
+  title_zh: 洗发水广告从漫画页跳进写实画面
+  url: https://x.com/seiiiiiiiiiiru/status/2106310907899105704
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2026-10-03'
+  description: A green-haired man in 3D glasses flips between a spot-color manga spread and a photoreal bathroom in a made-up shampoo commercial. Nano Banana Pro and Kling made the photoreal shots, Python turned frames into comics and Claude Code with Opus 5.5 ran the pipeline.
+  description_zh: 一支虚构的洗发水广告：戴红蓝眼镜的绿发男子，在局部上色的漫画页和写实浴室画面之间来回穿梭。Nano Banana Pro 加 Kling 生成写实镜头，Python 把画面转成漫画，Claude Code 配 Opus 5.5 全程串联。
+  craft: Turn photoreal frames into manga but keep color only on hair, glasses and product, so the key elements stay readable.
+  craft_zh: 写实画面转漫画时只给头发、眼镜和产品保留颜色，重点一眼就能看到。
+  styles:
+  - photoreal
+  - illustration
+  techniques:
+  - transition
+  - reference
+  tools:
+  - claude-code
+  - nano-banana
+  - python
+  - higgsfield
+  - after-effects
+  - tts
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106307280161636352/img/xPuiGfqs7u-Wgv81.jpg
+    video: https://video.twimg.com/amplify_video/2106307280161636352/vid/avc1/480x270/KZgzOEcCO3dXGJw9.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2106307280161636352/vid/avc1/1280x720/oJj5OC1irOqzHBMu.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 222
+    views: 20255

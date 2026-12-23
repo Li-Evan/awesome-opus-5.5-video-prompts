@@ -1,0 +1,131 @@
+model: gemini-omni
+source_name: Gemini Skills Omni guide
+source_url: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-omni-flash-api
+license: Apache-2.0
+license_url: https://github.com/google-gemini/gemini-skills/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gemini-omni-gemini-skills-001
+  title: Timecoded runner from stretch to aerial reveal
+  title_zh: 时间码编排：热身、冲刺到航拍
+  category: story
+  styles: []
+  techniques:
+  - timeline
+  - multishot
+  - camera
+  note: Three timecoded beats end on a wide aerial shot, so the timeline doubles as a shot list.
+  note_zh: 三个时间段最后切到航拍全景，时间轴同时就是分镜表。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L362-L364
+  prompt: |-
+    [0-5s] A runner stretches at the starting line in early morning mist
+    [5-10s] They sprint forward along the wet coastal road
+    [10-15s] Wide aerial shot as the sun breaks over the cliffs
+  prompt_zh: |-
+    [0-5s] 清晨薄雾中，一名跑者在起跑线上拉伸
+    [5-10s] 跑者沿着湿漉漉的海岸公路向前冲刺
+    [10-15s] 太阳越过悬崖升起时的航拍全景
+- id: gemini-omni-gemini-skills-002
+  title: Cyber warrior in a painterly reference style
+  title_zh: 参考图画风下的赛博战士
+  category: game
+  styles:
+  - cyber
+  - illustration
+  techniques:
+  - reference
+  note: Borrows only the painterly look from the image and describes the new subject and action in words.
+  note_zh: 只从参考图借画风，新的主体和动作用文字描述。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L118
+  prompt: A cybernetic warrior walking through a rain-soaked street in the painterly style of the reference image
+  prompt_zh: 一名赛博改造战士走过雨水浸透的街道，采用参考图的绘画风格
+- id: gemini-omni-gemini-skills-003
+  title: Cellist shot with a reference video's camera
+  title_zh: 沿用参考视频运镜打光的大提琴手
+  category: music
+  styles: []
+  techniques:
+  - reference
+  - camera
+  note: A reference video supplies camera movement and lighting, while the text supplies the new performer.
+  note_zh: 参考视频提供运镜和打光，文字提供新的表演者。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L126
+  prompt: A cellist performing on stage with the expressive camera movement and lighting style of the reference video
+  prompt_zh: 一位大提琴手在舞台上演奏，沿用参考视频富有表现力的运镜和打光风格
+- id: gemini-omni-gemini-skills-004
+  title: Crystal orb spins in a seamless loop
+  title_zh: 水晶球无缝循环旋转
+  category: showreel
+  styles: []
+  techniques:
+  - loop
+  - keyframes
+  note: 'Loop trick: pass the same image as first and last frame, then describe a continuous motion.'
+  note_zh: 循环技巧：首尾帧传同一张图，再写一个持续进行的动作。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L110
+  prompt: A crystal orb spinning continuously in place
+  prompt_zh: 一颗水晶球在原地持续旋转
+- id: gemini-omni-gemini-skills-005
+  title: Day turns to night between two frames
+  title_zh: 两帧之间从白天过渡到黑夜
+  category: worlds
+  styles: []
+  techniques:
+  - keyframes
+  - transition
+  note: Tells the model each uploaded image's job in plain words instead of using control tags.
+  note_zh: 用大白话说明每张图的角色，而不是用控制标签。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L413
+  prompt: Use the first image as the starting frame and the second image as the final frame, smoothly transitioning from day to night.
+  prompt_zh: 以第一张图为起始帧、第二张图为结束帧，从白天平滑过渡到夜晚。
+- id: gemini-omni-gemini-skills-006
+  title: Studio fashion walk built from three references
+  title_zh: 三张参考图合成的棚拍走秀
+  category: launch
+  styles: []
+  techniques:
+  - reference
+  note: Assigns each reference by order (woman, bag, set) and states they are not starting frames.
+  note_zh: 按顺序分配参考图角色（人物、皮包、布景），并声明它们不是起始帧。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L414
+  prompt: 'A studio fashion sequence: the woman from the first image holds the leather bag from the second image while walking across the set shown in the third image. Use the given images as character, prop, and environment references rather than literal starting frames.'
+  prompt_zh: 一段棚拍时装片段：第一张图中的女子拿着第二张图中的皮包，走过第三张图所示的布景。把这些图片当作角色、道具和环境参考，而不是直接用作起始帧。
+- id: gemini-omni-gemini-skills-007
+  title: Violinist borrows bowing and framing from video
+  title_zh: 小提琴手借用视频的运弓与构图
+  category: music
+  styles: []
+  techniques:
+  - reference
+  - camera
+  note: 'Splits roles across media: the image gives identity and the video gives motion and framing.'
+  note_zh: 按素材分工：图片定人物，视频定动作和构图。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L415
+  prompt: The violinist shown in the reference image performs on a dimly lit stage using the bow movement and camera framing from the reference video.
+  prompt_zh: 参考图中的小提琴手在昏暗的舞台上演奏，沿用参考视频中的运弓动作和镜头构图。
+- id: gemini-omni-gemini-skills-008
+  title: Swap in a red coat from a reference
+  title_zh: 按参考图把外套换成红色大衣
+  category: remix
+  styles: []
+  techniques:
+  - reference
+  note: An object-swap edit that points to the reference item and freezes everything else.
+  note_zh: 局部替换编辑：指向参考图里的物品，其余一律锁定。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L149
+  prompt: Replace the coat with the red coat from the reference image. Keep everything else the same.
+  prompt_zh: 把外套换成参考图中的红色外套。其他一切保持不变。
+- id: gemini-omni-gemini-skills-009
+  title: Extension cuts wide as two enter a station
+  title_zh: 续写切到两人进站的全景
+  category: remix
+  styles: []
+  techniques:
+  - multishot
+  - transition
+  note: In an extension, say whether the shot continues or cuts, and name the same characters to keep them.
+  note_zh: 续写时说清是延续还是切镜，并点明仍是那两个角色。
+  url: https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/gemini-omni-flash-api/SKILL.md?plain=1#L395
+  prompt: Cut to a wide shot showing the same two characters entering the station
+  prompt_zh: 切到广角镜头：还是那两个角色，走进车站

@@ -123,8 +123,8 @@ entries:
   date: '2026-10-23'
   description: A museum-style page titled Apis Mechanica presents a glass-and-brass mechanical bee with labelled anatomy and moving wings. The creator says Kimi K3.1 Pro finished it in 31 minutes, spawning subagents along the way.
   description_zh: 一个叫 Apis Mechanica 的博物馆风网页，展示玻璃加黄铜质感的机械蜜蜂，部位带标注、翅膀会动。作者说 Kimi K3.1 Pro 用 31 分钟做完，途中还开了子代理。
-  craft: Present a procedural model as a labelled museum specimen, with a pale backdrop and restrained type, so fine parts read clearly.
-  craft_zh: 把程序生成的模型做成带标注的博物馆标本，浅底色配克制的字体，精细部件看得很清楚。
+  craft: 'Present a procedural model as a labelled museum specimen with restrained type: a dark stage lets brass and glass catch the light, and a pale drawing view shows the structure.'
+  craft_zh: 把程序生成的模型做成带标注的博物馆标本，字体克制：深色展台让黄铜和玻璃反光出彩，再配一个浅底线稿视图看清结构。
   styles:
   - cg3d
   techniques:

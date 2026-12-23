@@ -62,7 +62,49 @@ Re-light the scene as late evening: the street lamps switch on and the sky turns
 
 [Official guide ↗](https://help.runwayml.com/hc/en-us/articles/47313737321107-Text-to-Video-Prompting-Guide) · [Runway ↗](https://runway.com/research/introducing-runway-gen-4.5)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
+
+### Foggy coastal lighthouse on 35mm film
+
+Ending a scene sentence with a film gauge (35mm) sets the image's texture.
+
+```text
+A lighthouse in coastal fog as waves crash against the rocks, 35mm film
+```
+
+<sub>[Runway CLI](https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/README.md?plain=1#L105) · [Apache-2.0](https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Easter makeover for a cat video
+
+A video edit paired with a keyframe image: the text only names what to add.
+
+```text
+Add the easter elements to the cat video
+```
+
+<sub>[Runway API spec (runwayml/openapi)](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L31732) · [Apache-2.0](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Astronaut finds a glowing alien forest
+
+A single story sentence is the whole input to Runway's multi-shot video recipe.
+
+```text
+A lone astronaut discovers a glowing forest on a distant planet
+```
+
+<sub>[Runway API spec (runwayml/openapi)](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L33572) · [Apache-2.0](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Zoom out while the product sparkles
+
+Image-to-video for ads (run on Seedance 2): one camera move plus one small effect on the product.
+
+```text
+Camera slowly zooms out, product sparkles
+```
+
+<sub>[Runway skills](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-generate-video/SKILL.md?plain=1#L83) · [MIT](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ### Golden retriever in a wildflower field at sunset
 
@@ -113,6 +155,76 @@ Smooth transition from day to night in a cozy mountain cabin
 ```
 
 <sub>[Runway skills](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md) · [MIT](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE) · © 2026 RunwayML, Inc. (MIT). Prompt strings copied unchanged from code samples in the rw-integrate-video skill at commit 16353db (since replaced); Chinese translations added.</sub>
+
+### Orbiting product reveal for a vertical ad
+
+With the product photo as reference (Seedance 2), the text describes motion and light and lets the background change mid-shot.
+
+```text
+Smooth camera orbit around the product, soft studio lighting, clean white background fading to lifestyle setting, elegant product reveal
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L41) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Golden-hour push-in ending on product detail
+
+Ends the camera move on a named close-up, so the clip has a clear final frame.
+
+```text
+Slow dolly push-in on the product, warm golden hour lighting, premium feel, camera settles on a close-up of the product details
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L52) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Product turning on a marble pedestal
+
+A square product shot: the subject rotates on a pedestal while light and background stay calm.
+
+```text
+Product slowly rotating on a marble pedestal, soft ambient light, clean minimal background, studio photography feel
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L63) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Lifestyle product shot with natural interaction
+
+A lifestyle preset asks for natural use of the product rather than a studio orbit.
+
+```text
+Product in a real-world setting, natural lighting, person interacting with the product naturally, warm and inviting atmosphere
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L105) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Dark tech reveal with accent lighting
+
+A gadget preset pairs a dark background and accent light with a slow push-in.
+
+```text
+Dramatic lighting on the product, slow camera push-in revealing details, dark background with accent lighting, futuristic feel
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L108) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Dewy skincare close-up with soft bokeh
+
+Texture cues such as dewdrops and soft bokeh carry the premium skincare feel.
+
+```text
+Close-up of the product with soft bokeh background, dewdrops on the surface, gentle camera movement, spa-like atmosphere, luxurious
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L111) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Steaming food on a styled table
+
+Writes steam or condensation into the shot as the sensory cue that makes food look appetising.
+
+```text
+Product on a styled table setting, steam or condensation visible, warm ambient lighting, appetizing presentation, slow camera dolly
+```
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L114) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ## Community cases (22)
 

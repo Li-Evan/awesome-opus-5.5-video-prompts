@@ -30,3 +30,93 @@ entries:
     height: 1080
   metrics:
     views: 54
+- id: seiiiiiiiiiiru-099190
+  model: skyreels
+  version: '1'
+  category: story
+  mode: image
+  access: none
+  title: Anime cyclist pedals along a summer field path
+  title_zh: 夏日稻田小路上的动漫骑行
+  url: https://x.com/seiiiiiiiiiiru/status/1894618859099099190
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2025-02-26'
+  description: A bright anime countryside shot follows a rider with a backpack down a dirt lane between green fields under towering clouds, a test of the SkyReels V1 web app.
+  description_zh: 明亮的动漫田园里，背着背包的骑行者沿土路穿过绿色稻田，头顶是高耸的积云，是作者试用 SkyReels V1 网页版做的样片。
+  styles:
+  - anime
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1894618661274750976/pu/img/BAN23A9WX2XfcFtv.jpg
+    video: https://video.twimg.com/ext_tw_video/1894618661274750976/pu/vid/avc1/480x270/MOOfdLWcbBgbJRyj.mp4?tag=12
+    duration: 5
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1894618661274750976/pu/vid/avc1/1280x720/9rpfxSYNieKNo65j.mp4?tag=12
+  metrics:
+    bookmarks: 53
+    likes: 102
+    views: 21222
+- id: artificialanlys-897941
+  model: skyreels
+  version: '4'
+  category: worlds
+  mode: text
+  access: none
+  title: Newton's cradle swinging beside a potted plant
+  title_zh: 盆栽旁来回撞击的牛顿摆
+  url: https://x.com/ArtificialAnlys/status/2034149355540897941
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-03-18'
+  description: Steel balls swing on a tabletop cradle next to a small plant in soft studio light, a SkyReels V4 sample shared by Artificial Analysis.
+  description_zh: 钢珠在桌面牛顿摆上来回撞击，旁边摆着小盆栽，光线柔和。这是 Artificial Analysis 放出的 SkyReels V4 样片。
+  styles:
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2034147258342772740/img/rEAF0BDqYYXiJx2u.jpg
+    video: https://video.twimg.com/amplify_video/2034147258342772740/vid/avc1/476x270/GO6YdMnvRDXcPMIL.mp4?tag=21
+    duration: 10
+    width: 1920
+    height: 1088
+    video_hd: https://video.twimg.com/amplify_video/2034147258342772740/vid/avc1/1270x720/Yh8s5V7I4K1U9zGM.mp4?tag=21
+  metrics:
+    bookmarks: 6
+    likes: 18
+    views: 7602
+- id: skyreels-376867
+  model: skyreels
+  version: '2'
+  category: history
+  mode: text
+  access: none
+  title: Sea turtle glides beneath a rippling blue surface
+  title_zh: 碧蓝水面下悠游的海龟长镜头
+  url: https://x.com/SkyReels/status/1914154092324376867
+  author: SkyReels
+  author_name: SkyReels
+  platform: x
+  date: '2025-04-21'
+  description: The view stays with one turtle swimming just under the surface for half a minute, a sample SkyReels posted to show long-form generation with its V2 model.
+  description_zh: 整整半分钟，镜头一直跟着一只贴着水面下方游动的海龟。SkyReels 用它展示 V2 模型的长视频生成能力。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - onetake
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1914153315203747841/img/aSSS1K0ryT1rkuX7.jpg
+    video: https://video.twimg.com/amplify_video/1914153315203747841/vid/avc1/474x270/DtX5vtfpdkxrRGfR.mp4?tag=14
+    duration: 31
+    width: 1902
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1914153315203747841/vid/avc1/1268x720/4ikfWRDbxDZgHBbp.mp4?tag=14
+  metrics:
+    bookmarks: 4
+    likes: 11
+    views: 3632

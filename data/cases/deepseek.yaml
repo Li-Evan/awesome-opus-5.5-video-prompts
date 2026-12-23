@@ -180,8 +180,8 @@ entries:
   author_name: Loktar 🇺🇸
   platform: x
   date: '2026-10-17'
-  description: Macro shots follow a honeybee over a sunflower's seed disc before the camera pulls back to the whole bloom against a soft sky. DeepSeek V4.1 Flash built the 3D scene in a single turn with DeepSeek Harness.
-  description_zh: 微距镜头跟着蜜蜂在花盘上爬动，随后拉远，露出整朵向日葵和柔和的天空。这个 3D 场景是 DeepSeek V4.1 Flash 在 DeepSeek Harness 里一轮做完的。
+  description: Macro shots follow a honeybee over a sunflower's seed disc before the camera pulls back to the whole bloom against a soft sky. The creator says DeepSeek V4.1 Flash built it in one turn with DeepSeek Harness; the on-screen label reads V4 Flash.
+  description_zh: 微距镜头跟着蜜蜂在花盘上爬动，随后拉远，露出整朵向日葵和柔和的天空。作者称这是 DeepSeek V4.1 Flash 在 DeepSeek Harness 里一轮做完的，画面上的标签写的是 V4 Flash。
   craft: Stay close on one tiny creature, then pull wide to show the whole flower it lives on.
   craft_zh: 先用微距盯住一只小虫，最后拉远交代它身处的整朵花。
   styles:
@@ -233,3 +233,445 @@ entries:
     bookmarks: 6
     likes: 41
     views: 4854
+- id: bili-bv18rnw61eaa
+  model: deepseek
+  version: '4.1'
+  category: explainer
+  mode: code
+  access: none
+  title: Chibi-guided explainer on coding AI motion graphics
+  title_zh: 代码做动效视频的原理讲解动画
+  url: https://www.bilibili.com/video/BV18rnw61EaA/
+  author: 能工智人永不为奴
+  author_name: 能工智人永不为奴
+  platform: bilibili
+  date: '2026-10-20'
+  description: An animated explainer with flat motion graphics and chibi mascots on how code-driven AI motion videos work. Claude Opus 5.5 set the storyboard and look, while DeepSeek V4.1 Flash wrote and rendered the whole video for 14.69 yuan in about 30 minutes.
+  description_zh: 用扁平动效和 Q 版吉祥物讲解如何靠代码生成动效视频。分镜与审美由 Claude Opus 5.5 把关，代码编写和渲染交给 DeepSeek V4.1 Flash，整片花费 14.69 元、约 30 分钟。
+  craft: Have a stronger model break a liked reference into easing, transitions, colour and pacing, then let a cheaper model code from that storyboard.
+  craft_zh: 把喜欢的参考片交给强模型拆解运动曲线、过场、色彩和节拍，再让便宜模型照分镜写代码。
+  styles:
+  - motion
+  - illustration
+  tools:
+  - remotion
+  - hyperframes
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV18rnw61EaA/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/5793347342f009692d86fa29267f3f9c6e693dd1.jpg@640w.webp
+    duration: 185
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 3552
+    likes: 3093
+    views: 113051
+- id: bili-bv1bh4b6deey
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: X-ray 3D V12 engine built by DeepSeek
+  title_zh: 能透视内部的 3D V12 发动机
+  url: https://www.bilibili.com/video/BV1bH4B6dEEy/
+  author: 清风自如
+  author_name: 清风自如
+  platform: bilibili
+  date: '2026-11-06'
+  description: A 3D V12 engine in the browser whose casing turns see-through to show the parts inside, set on a dark studio stage. DeepSeek V4.1 Flash built it for a few yuan, using about 59 million tokens at a 99.6% cache hit rate.
+  description_zh: 深色展台上的浏览器版 V12 发动机模型，外壳能变透明露出内部零件。DeepSeek V4.1 Flash 花几块钱做成，用掉约 5900 万 token，缓存命中率 99.6%。
+  styles:
+  - cg3d
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1bH4B6dEEy/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/569e41e1607f0f016ff68db5fcdc3f492e45990b.jpg@640w.webp
+    duration: 65
+    width: 3840
+    height: 2160
+    dark: true
+  metrics:
+    bookmarks: 2910
+    likes: 3042
+    views: 183562
+- id: bili-bv1qmuczie5p
+  model: deepseek
+  version: '4.1'
+  category: game
+  mode: code
+  access: none
+  title: Drivable polar expedition scene rendered live in WebGL
+  title_zh: 点开照片驶入冰原的 WebGL 游戏
+  url: https://www.bilibili.com/video/BV1qMUcziE5P/
+  author: 一万亿美元
+  author_name: 一万亿美元
+  platform: bilibili
+  date: '2026-12-14'
+  description: A click on a polar photo sends the camera into it, behind a six-wheeled truck that passes six landmarks in one continuous run until aurora fills the night sky. DeepSeek-4.1-Flash made and edited it in DSH over six turns for 8 yuan, rendering live with Three.js.
+  description_zh: 点开一张极地照片，镜头钻进画面跟上冰原里的六驱车，一路不剪辑地经过六处地标，最后迎来极夜和极光。DeepSeek-4.1-Flash 在 DSH 里聊了六轮就做完制作和剪辑，花费 8 元，画面靠 Three.js 实时渲染。
+  craft: Open on a still photo the camera dives into, then stay in one continuous take and let pop-up cards mark each landmark as you pass it.
+  craft_zh: 先用静态照片开场让镜头穿入，之后一镜到底，经过地标时弹卡片来分段。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - onetake
+  - transition
+  tools:
+  - threejs
+  - webgl
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1qMUcziE5P/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/84b6a51b5ecdbc4f02252f807730690c14882373.jpg@640w.webp
+    duration: 195
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 544
+    likes: 1038
+    views: 44387
+- id: bili-bv17exk61e5j
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Steampunk street and rain-soaked machine in 3D
+  title_zh: 蒸汽朋克街区与雨中机械 3D 动画
+  url: https://www.bilibili.com/video/BV17ExK61E5j/
+  author: 某科学的最终之作20001
+  author_name: 某科学的最终之作20001
+  platform: bilibili
+  date: '2026-10-27'
+  description: A steampunk district of brick buildings with a bulbous machine standing in the rain, modeled and animated with DeepSeek V4.1 Flash. The maker is an engineering student with no modeling experience who used free credits.
+  description_zh: 砖楼林立的蒸汽朋克街区，雨里停着一台圆鼓鼓的机器，建模和动画由 DeepSeek V4.1 Flash 完成。作者是没有建模基础的工科学生，用的是领来的免费额度。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV17ExK61E5j/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/c2ffb48a9c4566d387446fcd4b69dfb40ba56683.jpg@640w.webp
+    duration: 28
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 442
+    likes: 370
+    views: 27764
+- id: bili-bv1mlje6fe8i
+  model: deepseek
+  version: '4.1'
+  category: showreel
+  mode: code
+  access: post
+  title: Chrome-lettered motion-design showreel from one open brief
+  title_zh: 一段提示词生成的动效作品集
+  url: https://www.bilibili.com/video/BV1mLJe6fE8i/
+  author: comboxx
+  author_name: comboxx
+  platform: bilibili
+  date: '2026-10-17'
+  description: A 15-second motion graphics reel with chrome lettering and an original score, running 900 frames at 60fps. DeepSeek V4.1 Flash built it in DeepSeek Harness (High mode) from a single open-ended brief.
+  description_zh: 15 秒动效作品集，金属质感大字配原创音乐，60fps 共 900 帧。DeepSeek V4.1 Flash 在 DeepSeek Harness 的 High 模式下，只凭一段开放式要求就做了出来。
+  craft: Frame the task as a job-winning highlight reel with total freedom, so the model chooses its own art direction.
+  craft_zh: 把任务设定成求职代表作并完全放开，让模型自己定美术方向。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1mLJe6fE8i/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/fb0bd629a63364edfa8c4cc88821665090e9b03c.jpg@640w.webp
+    duration: 16
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 19
+    likes: 53
+    views: 2584
+- id: deepseek_ai-125495
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Gilded pelican cyclist staged as a glowing exhibit
+  title_zh: 鎏金鹈鹕骑单车的 3D 展示页
+  url: https://x.com/deepseek_ai/status/2132452701372125495
+  author: deepseek_ai
+  author_name: DeepSeek
+  platform: x
+  date: '2026-12-14'
+  description: 'DeepSeek''s demo has V4.1-Flash-1214 rebuild a moving scene in code from a few video references: a metallic pelican on a bicycle, staged like a museum piece with Chinese captions.'
+  description_zh: DeepSeek 演示 V4.1-Flash-1214 照着少量参考用代码复现动态场景：金属质感的鹈鹕骑着自行车，像展品一样陈列，配着中文标题。
+  craft: Staging one hero object like an exhibit, with rim light, a floor ring and a caption per camera angle, makes a code-built model look premium.
+  craft_zh: 像展品一样给单个主角打轮廓光、加地面光环、每个机位配一句标题，代码搭的模型也显得高级。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132451561867767809/img/HTD29DG4hKewj25z.jpg
+    video: https://video.twimg.com/amplify_video/2132451561867767809/vid/avc1/514x270/gVrOmMu9vto7xjxQ.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1006
+    video_hd: https://video.twimg.com/amplify_video/2132451561867767809/vid/avc1/1374x720/6ICx6eqeU8H4msdu.mp4?tag=29
+  metrics:
+    bookmarks: 219
+    likes: 2758
+    views: 434067
+- id: deepseek_ai-933650
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Code-built Forbidden City toured from above
+  title_zh: 代码搭出的故宫建筑群漫游
+  url: https://x.com/deepseek_ai/status/2111375646223933650
+  author: deepseek_ai
+  author_name: DeepSeek
+  platform: x
+  date: '2026-10-17'
+  description: Red walls, tiled roofs and broad courtyards of a 3D Forbidden City pass under a cloudy sky as the camera moves. DeepSeek posts it as a V4.1-Flash-1017 example of building a whole project.
+  description_zh: 红墙黄瓦的故宫建筑群铺在云天之下，镜头掠过屋脊和广场，角落标着神武门。DeepSeek 用它展示 V4.1-Flash-1017 从零做完整 3D 项目。
+  craft: On-screen place names turn a large procedural model into a guided tour that viewers can follow.
+  craft_zh: 在画面上标出地点名称，大场景模型就变成了看得懂的导览。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/tweet_video_thumb/HU0b9EFawAA1w0R.jpg
+    video: https://video.twimg.com/tweet_video/HU0b9EFawAA1w0R.mp4
+    width: 480
+    height: 206
+    video_hd: https://video.twimg.com/tweet_video/HU0b9EFawAA1w0R.mp4
+  metrics:
+    bookmarks: 289
+    likes: 2517
+    views: 647869
+- id: miaai_lab-278036
+  model: deepseek
+  version: '4.1'
+  category: explainer
+  mode: code
+  access: none
+  title: Sunlight to aurora told entirely in shaders
+  title_zh: 纯着色器讲述阳光到极光的旅程
+  url: https://x.com/MiaAI_lab/status/2133919984791278036
+  author: MiaAI_lab
+  author_name: Mia
+  platform: x
+  date: '2026-12-18'
+  description: An 84-second science film follows light from the Sun to Earth's magnetic shield and an aurora over a lake. GLSL code draws all the imagery, the audio is synthesised, and it was rendered in 4K on the creator's own hardware.
+  description_zh: 84 秒科普短片：从太阳发出的光讲起，经过地球磁场，最后落在湖面上空的极光。画面全由 GLSL 着色器算出，声音用正弦波和噪声合成，在本地机器上渲染成 4K。
+  craft: One short narration line per scene gives abstract procedural visuals a clear documentary story.
+  craft_zh: 每个场景只配一句短字幕旁白，抽象的程序画面就有了纪录片式的故事线。
+  styles:
+  - documentary
+  - surreal
+  techniques:
+  - soundtrack
+  - transition
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133919195985276928/img/DM520avsihyE9Vpp.jpg
+    video: https://video.twimg.com/amplify_video/2133919195985276928/vid/avc1/480x270/DDqvNiaKaJbquM2H.mp4?tag=29
+    duration: 84
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2133919195985276928/vid/avc1/1280x720/bUnhQUDVGAkrDY_a.mp4?tag=29
+  metrics:
+    bookmarks: 78
+    likes: 298
+    views: 18497
+- id: itsmeajaykv-126427
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: post
+  title: Floating island pagoda from a one-line prompt
+  title_zh: 一句话做出浮空岛上的佛塔
+  url: https://x.com/ItsmeAjayKV/status/2097671374693126427
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-09-09'
+  description: 'DeepSeek-V4.1-Flash answered a one-sentence request with a Three.js diorama: a hovering rock isle carrying a tiered red pagoda, stone steps and dark pines, slowly turning while tiny islets hang in the haze.'
+  description_zh: 只给一句话，DeepSeek-V4.1-Flash 就用 Three.js 搭出一座悬空小岛：红色佛塔、石阶和松树，小岛缓缓转动，远处雾里还飘着几座小浮岛。
+  craft: For small scenic dioramas, naming a few concrete landmarks in one sentence is often enough; the model fills in layout and light.
+  craft_zh: 做小型场景时，一句话点名几样具体景物往往就够了，布局和光线交给模型。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2097661142407766016/img/Qc_RpgDZzsFr42ZV.jpg
+    video: https://video.twimg.com/amplify_video/2097661142407766016/vid/avc1/480x270/lVkz8U9EzwaO6x4C.mp4?tag=29
+    duration: 22
+    width: 2560
+    height: 1436
+    video_hd: https://video.twimg.com/amplify_video/2097661142407766016/vid/avc1/1282x720/7PQrXo1tvYfSnPvN.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 102
+    views: 4437
+- id: itsmeajaykv-907105
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: One-shot Three.js monstera with lifelike leaves
+  title_zh: 一次生成的龟背竹三维盆栽
+  url: https://x.com/ItsmeAjayKV/status/2111434381323907105
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-10-17'
+  description: A potted monstera with split glossy leaves is viewed from several angles beside a control panel. The creator says it came from a single attempt in pure Three.js with no outside assets.
+  description_zh: 裂叶龟背竹盆栽摆在展示台上，镜头换着角度看，旁边有控制面板。作者称一次就做成，只用 Three.js，没有任何外部素材。
+  craft: A neutral studio backdrop and turntable view let procedural leaf shapes and shading carry the whole piece.
+  craft_zh: 干净的浅色背景加转台视角，让程序生成的叶形和光影自己撑起画面。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111433186886737920/img/ENPV2DjRkof03cSv.jpg
+    video: https://video.twimg.com/amplify_video/2111433186886737920/vid/avc1/480x270/9vi6wvaHbO4JJ7Di.mp4?tag=29
+    duration: 36
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111433186886737920/vid/avc1/1280x720/IWGzOfTD6sXaSiif.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 62
+    views: 9968
+- id: ivanfioravanti-456374
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: post
+  title: Reference photo rebuilt as lantern-lit Blender night
+  title_zh: 照着一张图复刻 Blender 灯火夜景
+  url: https://x.com/ivanfioravanti/status/2119810955219456374
+  author: ivanfioravanti
+  author_name: Ivan Fioravanti
+  platform: x
+  date: '2026-11-09'
+  description: From one reference picture, DeepSeek wrote Python that builds lakeside pavilions, lanterns, trees and rippling water procedurally in Blender and renders a 12-second aerial move, using no textures or downloaded models.
+  description_zh: 只给一张参考图，DeepSeek 写 Python 在 Blender 里程序化搭出水边楼阁、灯笼、树和水波，渲染出 12 秒航拍镜头，没用贴图和现成模型。
+  craft: Hand over a reference image, let the model choose the engine and ask for a drone move, which forces it to build real depth rather than a matching still.
+  craft_zh: 给一张参考图、让模型自己挑工具，再要求无人机运镜，逼它把场景做出纵深，而不是只凑出一张看着像的静图。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  tools:
+  - blender
+  - python
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119810931509055488/img/8PM0fmjkzyS75LQS.jpg
+    video: https://video.twimg.com/amplify_video/2119810931509055488/vid/avc1/480x270/dDujSLJC4ygNHjGq.mp4?tag=29
+    duration: 12
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119810931509055488/vid/avc1/1280x720/AVnYIQuVN6khe1MX.mp4?tag=29
+  metrics:
+    bookmarks: 28
+    likes: 61
+    views: 10804
+- id: itsmeajaykv-718958
+  model: deepseek
+  version: '4.1'
+  category: showreel
+  mode: code
+  access: none
+  title: Mock product ads animated entirely with web code
+  title_zh: 纯网页代码做的产品动效广告
+  url: https://x.com/ItsmeAjayKV/status/2113197787986718958
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-10-22'
+  description: Animated spots for made-up products, a gem-matching game, an AI planner and a streaming service, built by DeepSeek-V4.1-Flash-1017 using only SVG, CSS and HTML.
+  description_zh: 给虚构产品做的几支动效广告：消宝石游戏、AI 规划助手和流媒体片单，全部用 SVG、CSS 和 HTML 写成。
+  craft: Let each product's own interface, a game board, a chat card or a poster row, be the thing that animates, so no footage or 3D is needed.
+  craft_zh: 直接拿产品界面当动画主角，比如游戏棋盘、对话卡片、海报墙，不用素材和 3D 也能成片。
+  styles:
+  - motion
+  techniques:
+  - transition
+  - multishot
+  tools:
+  - svg
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2113195721948303360/img/lgEqB-IuKf_tSx-K.jpg
+    video: https://video.twimg.com/amplify_video/2113195721948303360/vid/avc1/480x270/OEVo1yb3_v4mIE8a.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2113195721948303360/vid/avc1/1280x720/XmIhsho7CPUMVJFQ.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 14
+    views: 2280
+- id: mediocrity_alex-318921
+  model: deepseek
+  version: '4.1'
+  category: game
+  mode: code
+  access: partial
+  title: Animated pelican cycles along a busy beach
+  title_zh: 鹈鹕骑车穿过热闹的海滩
+  url: https://x.com/Mediocrity_Alex/status/2116354536684318921
+  author: Mediocrity_Alex
+  author_name: Alex
+  platform: x
+  date: '2026-10-31'
+  description: A pelican in a scarf pedals past a lighthouse, sailboats and a crab, with a fish sitting in its bike basket. It came from a single attempt on a local DeepSeek V4.1 Flash setup in about 20 minutes.
+  description_zh: 戴围巾的鹈鹕骑车经过灯塔、帆船和螃蟹，车篮里还坐着一条鱼。作者在本地跑 DeepSeek V4.1 Flash，一次生成，约 20 分钟。
+  styles:
+  - illustration
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116354403183771648/img/BFLGmf086D2UtaM4.jpg
+    video: https://video.twimg.com/amplify_video/2116354403183771648/vid/avc1/408x270/xbQtE5hpggDA32P5.mp4?tag=29
+    duration: 13
+    width: 1596
+    height: 1056
+    video_hd: https://video.twimg.com/amplify_video/2116354403183771648/vid/avc1/1088x720/gve9DVnal-EqANsb.mp4?tag=29
+  metrics:
+    likes: 2
+    views: 265
+    bookmarks: 0

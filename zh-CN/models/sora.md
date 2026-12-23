@@ -21,6 +21,8 @@
 
 [官方提示指南 ↗](https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide) · [Sora ↗](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 纪录片式采访里的一句台词
@@ -405,7 +407,405 @@ Natural ambience only: faint wind, fabric flutter, street noise, muffled music. 
 
 <sub>[OpenAI Cookbook Sora 2 prompting guide](https://github.com/openai/openai-cookbook/blob/4daef606756d479637819cfabd4fe913684fcadd/examples/sora/sora2_prompting_guide.ipynb) · [MIT](https://github.com/openai/openai-cookbook/blob/4daef606756d479637819cfabd4fe913684fcadd/LICENSE) · 版权归 OpenAI（MIT）；提示词从笔记本中原样摘录，另附中文翻译。</sub>
 
-## 社区案例（20）
+### 哑光音箱缓慢环绕预热片
+
+分字段写：一件产品、一次 20 度环绕、一个焦段，最后单列要避免的问题。
+
+```text
+Use case: product teaser
+Primary request: close-up of a matte black wireless speaker on a stone pedestal
+Scene/background: dark studio cyclorama, subtle haze
+Subject: compact speaker with soft fabric texture
+Action: slow 20-degree orbit over 4 seconds
+Camera: 85mm, shallow depth of field, steady dolly
+Lighting/mood: soft key, gentle rim, premium studio feel
+Color palette: charcoal, slate, warm amber accents
+Constraints: no logos, no text
+Avoid: harsh bloom; oversharpening; clutter
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：产品预热短片
+主要需求：石质底座上一只哑光黑无线音箱的特写
+场景/背景：暗色影棚弧形背景，淡淡的薄雾
+主体：带柔软织物质感的小巧音箱
+动作：4 秒内缓慢环绕 20 度
+镜头：85mm，浅景深，平稳移动拍摄
+光线/氛围：柔和主光、轻柔轮廓光，高级影棚质感
+配色：炭黑、石板灰、暖琥珀色点缀
+限制：不要 logo，不要文字
+避免：刺眼的光晕；过度锐化；杂乱
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L20-L29) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 记账 App 界面操作演示
+
+做界面演示要锁定机位、按顺序写清点击步骤，并逐字列出屏幕上的文字。
+
+```text
+Use case: UI product demo
+Primary request: a clean mobile budgeting app demo showing a weekly spend chart
+Scene/background: neutral gradient backdrop
+Subject: smartphone UI, centered, screen content crisp and legible
+Action: tap the "Add expense" button, modal opens, amount typed, save
+Camera: locked-off, straight-on, no tilt
+Lighting/mood: soft studio light, minimal reflections
+Color palette: off-white, slate, mint accent
+Text (verbatim): "Add expense", "$24.50", "Groceries"
+Constraints: no brand logos; keep UI text readable; avoid motion blur
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：界面产品演示
+主要需求：一个简洁的手机记账 App 演示，展示每周支出图表
+场景/背景：中性渐变背景
+主体：居中的智能手机界面，屏幕内容清晰可读
+动作：点击“Add expense”按钮，弹窗打开，输入金额，保存
+镜头：固定机位，正对拍摄，不倾斜
+光线/氛围：柔和影棚光，尽量少反光
+配色：米白、石板灰、薄荷绿点缀
+文字（逐字照用）：“Add expense”、“$24.50”、“Groceries”
+限制：不要品牌 logo；界面文字保持可读；避免运动模糊
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L34-L43) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 引擎盖上滑落的雨滴微距
+
+高反光微距镜头的写法：写明 100mm 焦段和一次缓推，再列出要避免的瑕疵。
+
+```text
+Use case: cinematic product detail
+Primary request: macro shot of raindrops sliding across a car hood
+Scene/background: night city bokeh, soft rain mist
+Subject: glossy hood surface with water beads
+Action: slow push-in over 4 seconds
+Camera: 100mm macro, shallow depth of field
+Lighting/mood: moody, high-contrast reflections, soft speculars
+Color palette: deep navy, teal, silver highlights
+Constraints: no logos, no text
+Avoid: flicker; unstable reflections; excessive noise
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：电影感产品细节
+主要需求：雨滴沿汽车引擎盖滑落的微距镜头
+场景/背景：城市夜景虚化光斑，细密雨雾
+主体：挂着水珠的亮面引擎盖
+动作：4 秒内缓慢推近
+镜头：100mm 微距，浅景深
+光线/氛围：情绪浓郁，高反差反射，柔和高光
+配色：深海军蓝、青色、银色高光
+限制：不要 logo，不要文字
+避免：闪烁；反射不稳定；噪点过多
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L48-L57) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 六秒三拍的咖啡订阅广告
+
+把 6 秒切成三个带时间的节拍，并指定两句短文字分别放在哪个角。
+
+```text
+Use case: social ad
+Primary request: minimal coffee subscription ad with three quick beats
+Scene/background: warm kitchen counter, morning light
+Subject: ceramic mug, coffee bag, steam
+Action: beat 1 (0-2s) pour coffee; beat 2 (2-4s) steam rises; beat 3 (4-6s) mug slides to center
+Camera: 50mm, gentle handheld drift
+Lighting/mood: warm, cozy, natural light
+Text (verbatim): "Fresh roast" (top-left), "Weekly delivery" (bottom-right)
+Constraints: no logos; text must be legible; avoid fast motion
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：社交媒体广告
+主要需求：三个快节拍的极简咖啡订阅广告
+场景/背景：温暖的厨房台面，晨光
+主体：陶瓷杯、咖啡袋、热气
+动作：节拍 1（0–2 秒）倒咖啡；节拍 2（2–4 秒）热气升起；节拍 3（4–6 秒）杯子滑到画面中央
+镜头：50mm，轻微手持漂移
+光线/氛围：温暖舒适的自然光
+文字（逐字照用）：“Fresh roast”（左上角）、“Weekly delivery”（右下角）
+限制：不要 logo；文字必须清晰可读；避免快速运动
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L62-L70) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 茶壶吉祥物穿过灯笼集市
+
+给吉祥物起名字，并写明哪些特征不能走样，从而保持角色一致。
+
+```text
+Use case: mascot continuity
+Primary request: Mossy, a moss-covered teapot mascot, rushes through a lantern-lit market at dusk
+Scene/background: narrow alley, hanging lanterns, light haze
+Subject: Mossy the moss-covered teapot mascot
+Action: quick jog through the alley, glances toward camera near the end
+Camera: 35mm, shoulder-height tracking shot, smooth lateral move
+Lighting/mood: warm dusk practicals, cinematic glow
+Color palette: moss green, warm amber, charcoal
+Constraints: keep Mossy's silhouette, moss texture, and teapot proportions consistent
+Avoid: flicker; warped limbs; identity drift
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：吉祥物角色一致性
+主要需求：长满青苔的茶壶吉祥物 Mossy 在黄昏时分挂着灯笼的集市里匆匆穿行
+场景/背景：窄巷、悬挂的灯笼、淡淡薄雾
+主体：长青苔的茶壶吉祥物 Mossy
+动作：在巷子里快步小跑，临近结尾时瞥一眼镜头
+镜头：35mm，肩高跟拍，平稳横移
+光线/氛围：黄昏的暖色实景灯光，电影感光晕
+配色：苔绿、暖琥珀、炭黑
+限制：保持 Mossy 的轮廓、青苔质感和茶壶比例一致
+避免：闪烁；肢体扭曲；形象漂移
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L75-L84) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 只换配色、镜头保持不变
+
+编辑提示词只写一处改动，再列出要保持什么、不能出现什么。
+
+```text
+Primary request: same shot and camera move; change only the palette to teal, sand, and rust with a warmer backlight
+Constraints: keep the subject, framing, and motion unchanged
+Avoid: new objects; reframing; speed changes
+```
+
+<details><summary>中文译文</summary>
+
+```text
+主要需求：同一镜头、同样的运镜；只把配色改成青色、沙色和铁锈色，并换成更暖的逆光
+限制：主体、构图和运动保持不变
+避免：新增物体；重新构图；速度变化
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L89-L91) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 续拍上升，揭示城市日出
+
+续写视频时，写清原有运镜怎么延续，以及哪些连贯性要保住。
+
+```text
+Primary request: continue the same shot as the camera rises above the rooftops and reveals sunrise over the city
+Action: maintain the existing motion, then gently tilt upward into the skyline reveal
+Lighting/mood: dawn light growing warmer through the extension
+Constraints: preserve scene continuity, camera direction, and overall pacing
+Avoid: abrupt cuts; jumpy motion; sudden subject changes
+```
+
+<details><summary>中文译文</summary>
+
+```text
+主要需求：延续同一镜头，摄影机升到屋顶上方，展现城市日出
+动作：保持现有运动，再缓缓向上仰起，揭示天际线
+光线/氛围：黎明光线在延长段中逐渐变暖
+限制：保持场景连贯、运镜方向和整体节奏
+避免：突兀切换；画面跳动；主体突然变化
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L96-L100) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 数据涌入仪表盘的动态图形
+
+动态图形要把主体简化为基本形状，并要求固定、扁平、无景深的镜头。
+
+```text
+Use case: explainer clip
+Primary request: clean motion-graphics animation showing data flowing into a dashboard
+Scene/background: soft gradient background
+Subject: abstract nodes and lines, simple dashboard cards
+Action: nodes connect, data pulses, cards fill with charts
+Camera: locked-off, no depth, flat design
+Lighting/mood: minimal, modern
+Color palette: off-white, graphite, teal, coral accents
+Constraints: no logos; keep shapes simple; avoid heavy texture
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：讲解短片
+主要需求：干净的动态图形动画，展示数据流入仪表盘
+场景/背景：柔和渐变背景
+主体：抽象的节点和连线，简单的仪表盘卡片
+动作：节点相连，数据脉冲流动，卡片逐渐填满图表
+镜头：固定机位，无景深，扁平设计
+光线/氛围：极简、现代
+配色：米白、石墨色、青色、珊瑚色点缀
+限制：不要 logo；形状保持简单；避免厚重纹理
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L105-L113) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 松林晨雾氛围循环
+
+做氛围循环只要缓慢漂移和细微光线变化，并禁掉快速运动和光线突变。
+
+```text
+Use case: ambient background loop
+Primary request: fog drifting through a pine forest at dawn
+Scene/background: tall pines, soft fog layers, distant hills
+Subject: drifting fog and light rays
+Action: slow lateral drift, subtle light change
+Camera: wide, locked-off, no tilt
+Lighting/mood: calm, soft dawn light
+Color palette: muted greens, cool gray, pale gold
+Constraints: no text, no logos, no people
+Avoid: fast motion; flicker; abrupt lighting shifts
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：氛围背景循环
+主要需求：黎明时分薄雾飘过松林
+场景/背景：高大松树、层层柔雾、远处山丘
+主体：飘动的雾气和光束
+动作：缓慢横向漂移，光线细微变化
+镜头：广角，固定机位，不俯仰
+光线/氛围：宁静柔和的晨光
+配色：灰绿、冷灰、淡金
+限制：不要文字、logo 和人物
+避免：快速运动；闪烁；光线突变
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L118-L127) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 晨雾中的悬崖孤屋
+
+一个主体、一个小动作（雾气滚过）、一个运镜，就能做出情绪镜头。
+
+```text
+Use case: cinematic shot
+Primary request: a lone cabin on a cliff above the sea
+Scene/background: foggy coastline at dawn, drifting mist
+Subject: small wooden cabin with warm window glow
+Action: light fog rolls past the cabin
+Camera: slow dolly-in, 35mm, steady
+Lighting/mood: moody, soft dawn light, subtle contrast
+Color palette: deep blue, slate, warm amber
+Constraints: no logos, no text, no people
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：电影感镜头
+主要需求：海边悬崖上一座孤零零的小屋
+场景/背景：黎明时分雾气弥漫的海岸，薄雾飘移
+主体：窗里透出暖光的小木屋
+动作：轻雾从小屋旁滚过
+镜头：缓慢推近，35mm，稳定
+光线/氛围：有情绪的柔和晨光，细微反差
+配色：深蓝、石板灰、暖琥珀
+限制：不要 logo、文字和人物
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/cinematic-shots.md?plain=1#L31-L39) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 暖灯下旋转的黑胶唱片
+
+固定机位的微距，让唱片旋转这样的小动作撑起整个镜头。
+
+```text
+Use case: cinematic detail
+Primary request: close-up of a vinyl record spinning
+Scene/background: dim room, soft lamp glow
+Subject: record grooves and stylus
+Action: slow rotation, subtle dust motes
+Camera: macro, locked-off
+Lighting/mood: warm, low-key, soft highlights
+Color palette: warm amber, deep brown, charcoal
+Constraints: no logos, no text
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：电影感细节
+主要需求：旋转中的黑胶唱片特写
+场景/背景：昏暗房间，柔和的台灯光晕
+主体：唱片纹路和唱针
+动作：缓慢旋转，细小浮尘
+镜头：微距，固定机位
+光线/氛围：温暖、低调、柔和高光
+配色：暖琥珀、深棕、炭黑
+限制：不要 logo，不要文字
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/cinematic-shots.md?plain=1#L44-L52) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 书桌整理前后对比广告
+
+用三个计时节拍和固定俯拍机位，6 秒做完“整理前后对比”广告。
+
+```text
+Use case: social ad
+Primary request: before/after of a cluttered desk becoming tidy
+Scene/background: home office desk, neutral wall
+Subject: desk surface, organizer tray
+Action: beat 1 (0-2s) cluttered desk; beat 2 (2-4s) quick tidy motion; beat 3 (4-6s) clean desk with organizer
+Camera: top-down, locked-off
+Lighting/mood: soft daylight
+Text (verbatim): "Before", "After"
+Constraints: no logos; keep motion minimal; avoid blur
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用途：社交媒体广告
+主要需求：凌乱书桌变整洁的前后对比
+场景/背景：居家办公桌，素色墙面
+主体：桌面、收纳托盘
+动作：节拍 1（0–2 秒）凌乱的书桌；节拍 2（2–4 秒）快速收拾；节拍 3（4–6 秒）放着收纳盘的整洁桌面
+镜头：俯拍，固定机位
+光线/氛围：柔和日光
+文字（逐字照用）：“Before”、“After”
+限制：不要 logo；动作尽量少；避免模糊
+```
+
+</details>
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/social-ads.md?plain=1#L33-L41) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（19）
 
 ### 🚀 产品发布与广告
 
@@ -444,7 +844,7 @@ Natural ambience only: faint wind, fabric flutter, street noise, muffled music. 
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mho_23/status/2029612118664716753"><img src="https://pbs.twimg.com/amplify_video_thumb/2029611921498947584/img/a_5BY9htvZE5kh7Z?format=webp&amp;name=small" alt="AI 女生在卧室自拍口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mho_23-716753&amp;lang=zh">AI 女生在卧室自拍口播</a></b><br><sub>Sora 2 · @Mho_23 · 🔖 505</sub><br>一个很像真人的女生在房间里自拍口播，把耳机麦克风举在嘴边说话。作者让 Claude 参照 Sora 指南写提示词，用 Sora 2 Pro 生成，再用 Topaz 放大。</td><td width="33%" valign="top"><a href="https://x.com/hellorob/status/1974867680617451748"><img src="https://pbs.twimg.com/amplify_video_thumb/1974867604293525505/img/BLZG7VEcbLf27UIM?format=webp&amp;name=small" alt="产品口播换固定面孔的并排对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hellorob-451748&amp;lang=zh">产品口播换固定面孔的并排对比</a></b><br><sub>Wan · @hellorob · 🔖 1.7k</sub><br>画面并排对比：Sora 2 先把产品图做成达人口播，再用 Wan Animate 换成选定的 AI 面孔，让同一个出镜人可以反复使用。步骤写在帖子串里。</td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mho_23/status/2029612118664716753"><img src="https://pbs.twimg.com/amplify_video_thumb/2029611921498947584/img/a_5BY9htvZE5kh7Z?format=webp&amp;name=small" alt="AI 女生在卧室自拍口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mho_23-716753&amp;lang=zh">AI 女生在卧室自拍口播</a></b><br><sub>Sora 2 · @Mho_23 · 🔖 505</sub><br>一个很像真人的女生在房间里自拍口播，把耳机麦克风举在嘴边说话。作者让 Claude 参照 Sora 指南写提示词，用 Sora 2 Pro 生成，再用 Topaz 放大。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

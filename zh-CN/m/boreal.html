@@ -34,16 +34,20 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>Boreal</h1>
 <p class="sum">Creatify 主打广告的视频模型，在 MiniMax H3 上做后训练。按文字、首尾帧或参考素材生成 1–15 秒有声视频。</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=boreal&amp;lang=zh">在画廊里看全部 2 个案例</a><a href="https://docs.creatify.ai/api-documentation/boreal/model-boreal-h3" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://labs.creatify.ai/models/boreal-h3" target="_blank" rel="noopener">Boreal ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=boreal&amp;lang=zh">在画廊里看全部：3 个案例 + 2 条官方示例</a><a href="https://docs.creatify.ai/api-documentation/boreal/model-boreal-h3" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://labs.creatify.ai/models/boreal-h3" target="_blank" rel="noopener">Boreal ↗</a></div>
 <table><tr><td>最新版本</td><td>H3</td></tr><tr><td>发布时间</td><td>2026-09-28</td></tr><tr><td>哪里能用</td><td>Creatify 平台和 API</td></tr><tr><td>价格</td><td>每秒 $0.04 / $0.12 / $0.26（768p/1088p/2K）</td></tr><tr><td>单条时长</td><td>1–15 秒（默认 10 秒）</td></tr><tr><td>分辨率</td><td>768p、1088p、2K</td></tr><tr><td>声音</td><td>有对白和音效</td></tr><tr><td>输入方式</td><td>纯文字、图生视频、多参考素材</td></tr></table>
 <p class="sum">旧版 Boreal 在 720p 下最长 60 秒，每秒约 1 美分。走 API 时，只要带参考图或参考视频，价格约为原来的 4 倍。</p>
 <h2>Boreal 提示词怎么写</h2>
 <div class="pre"><button type="button">复制</button><span>[主体][动作]。镜头：[运镜]。[说话人]说“[台词]”。声音：[音效]。</span></div>
 <h3>要这样写</h3><ul><li>写清主体、动作、镜头，以及台词和声音。</li><li>用参考素材时按类型和顺序称呼：Image 1、Video 1、Audio 1。</li><li>默认按广告风格改写提示词；做别的内容，把 prompt_enhancement 设成 general 或 none。</li></ul>
-<h2>社区案例（2）</h2>
+<h2>官方公开、可直接复制的提示词</h2>
+<details><summary>让网页画面完全静止</summary><div class="pre"><button type="button">复制</button><span>flat, perfectly static screen capture of this exact page; nothing moves or changes; no people, no room, no reflections, no added graphics, no cursor, no typing</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>原样呈现本页面的平面录屏，画面完全静止；没有任何东西移动或变化；没有人、没有房间、没有反光、没有额外添加的图形、没有光标、没有打字</span></div></details><p><small>Creatify ad agent skill · MIT · <a href="https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/product-fidelity.md?plain=1#L13" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>只推镜头、产品不动</summary><div class="pre"><button type="button">复制</button><span>Smooth continuous dolly push-in toward &lt;detail&gt;, visible parallax, the product itself does not move or change</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>镜头朝&lt;detail&gt;平滑连续地推近，视差明显，产品本身不移动也不变化</span></div></details><p><small>Creatify ad agent skill · MIT · <a href="https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/dynamism.md?plain=1#L17" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>社区案例（3）</h2>
 <div class="g">
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-030741&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v?format=webp&amp;name=small" alt="" loading="lazy"><b>穿翼装跳崖，落地吃热狗</b><small>@Creatify_Labs · <span style="white-space:nowrap">2026-09-30</span> · 厂商演示</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-644058&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="" loading="lazy"><b>Creatify 用广告助手做的 Boreal-H3 发布片</b><small>@Creatify_Labs · <span style="white-space:nowrap">2026-09-30</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-433875&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2100365724044943360/img/pKhDS3iRP3YQMh61?format=webp&amp;name=small" alt="" loading="lazy"><b>穿蓝外套的小鸭子出门闯世界</b><small>@Creatify_Labs · <span style="white-space:nowrap">2026-09-16</span> · 厂商演示</small></a>
 </div>
 <footer>提示词、视频和封面归原作者所有，这里引用并附原帖链接。最后更新于 2026-12-22。</footer>
 </main>

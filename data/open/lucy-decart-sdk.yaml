@@ -1,0 +1,44 @@
+model: lucy
+source_name: Decart JavaScript SDK
+source_url: https://github.com/DecartAI/sdk/tree/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277
+license: MIT
+license_url: https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: lucy-decart-sdk-001
+  title: Put the reference hat on the person
+  title_zh: 把参考图的帽子戴到人物头上
+  category: remix
+  styles: []
+  techniques:
+  - reference
+  note: With a reference image, the text only points at it and says where the item goes.
+  note_zh: 有参考图时，文字只需指向它并说明放在哪里。
+  url: https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/video/video-to-video.ts#L28
+  prompt: Add the hat from the reference image to the person
+  prompt_zh: 把参考图里的帽子戴到人物头上
+- id: lucy-decart-sdk-002
+  title: Superhero outfit guided by a reference image
+  title_zh: 参考图引导的超级英雄装
+  category: remix
+  styles: []
+  techniques:
+  - reference
+  note: Describes the person you want to see rather than the edit action, paired with a reference image in real time.
+  note_zh: 直接描述想看到的人物而非编辑动作，并搭配参考图实时生效。
+  url: https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/realtime/lucy-2.1.ts#L41
+  prompt: A person wearing a superhero costume
+  prompt_zh: 一个穿着超级英雄服装的人
+- id: lucy-decart-sdk-003
+  title: Renaissance oil painting restyle
+  title_zh: 改成文艺复兴油画风
+  category: remix
+  styles:
+  - illustration
+  techniques: []
+  note: A real-time restyle prompt can be just a medium and a period.
+  note_zh: 实时风格迁移只写媒介和时代就够了。
+  url: https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/realtime/lucy-restyle-basic.ts#L42
+  prompt: Oil painting, renaissance style
+  prompt_zh: 油画，文艺复兴风格

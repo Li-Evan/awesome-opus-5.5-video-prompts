@@ -74,7 +74,193 @@ Shot 3 (0:14–0:20): he sighs, hands over a fish and mutters, "Fine. You win."
 
 [官方提示指南 ↗](https://www.alibabacloud.com/help/en/model-studio/happywan-video-generation-prompt-guide) · [Wan ↗](https://www.happywan.cn/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 穿制服套装的虎斑小猫
+
+动作迁移的写法：动作来自驱动视频，文字只写新角色长相和纯色背景。
+
+```text
+人物外观描述：一只银灰色虎斑纹的小猫，拥有圆润的脸庞、竖立的耳朵和巨大的圆形眼睛。它身穿一套深蓝色的制服套装，包括一件带有金色纽扣的西装外套和一条百褶裙。外套里面搭配着白色衬衫，领口处系着一个红色的蝴蝶结，袖口露出白色的衬衫边缘。背景描述：背景为纯白色，光线均匀明亮，无其他杂物或装饰。
+```
+
+<sub>[Wan-Animate 2 repository](https://github.com/Wan-Video/Wan-Animate-2/blob/3ad2fef7d61d6200c9c653e0fe47be7616b323f3/examples/demo1/prompt.txt#L1) · [Apache-2.0](https://github.com/Wan-Video/Wan-Animate-2/blob/3ad2fef7d61d6200c9c653e0fe47be7616b323f3/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 带动作幅度标签的古典舞
+
+舞蹈模型的提示词像打标签：舞种、清晰度、动作平均和最大幅度，节奏交给音乐。
+
+```text
+一个人正在跳舞，舞蹈种类是古典舞,图像清晰程度高,人物动作平均幅度中等,人物动作最大幅度中等。
+```
+
+<sub>[Wan-Dancer repository](https://github.com/Wan-Video/Wan-Dancer/blob/e6c87a94ec733230dac15b924c015f6e6501e618/gen_video/prompt/%E5%8F%A4%E5%85%B8%E8%88%9E_local.txt#L1) · [Apache-2.0](https://github.com/Wan-Video/Wan-Dancer/blob/e6c87a94ec733230dac15b924c015f6e6501e618/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 戴墨镜的小狗草地狂奔
+
+视频生视频示例：在上一步的小狗提示词里加上黑色墨镜，用第一段视频做底再生成（重绘强度 0.7）。
+
+```text
+纪实摄影风格画面，一只活泼的小狗戴着黑色墨镜在绿茵茵的草地上迅速奔跑。小狗毛色棕黄，戴着黑色墨镜，两只耳朵立起，神情专注而欢快。阳光洒在它身上，使得毛发看上去格外柔软而闪亮。背景是一片开阔的草地，偶尔点缀着几朵野花，远处隐约可见蓝天和几片白云。透视感鲜明，捕捉小狗奔跑时的动感和四周草地的生机。中景侧面移动视角。
+```
+
+<sub>[DiffSynth-Studio (ModelScope)](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-T2V-1.3B.py#L29) · [Apache-2.0](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 宇航员在火星上骑机械马
+
+先说骑手面朝镜头，再一层层加地表、步伐细节、天空和情绪。
+
+```text
+一名宇航员身穿太空服，面朝镜头骑着一匹机械马在火星表面驰骋。红色的荒凉地表延伸至远方，点缀着巨大的陨石坑和奇特的岩石结构。机械马的步伐稳健，扬起微弱的尘埃，展现出未来科技与原始探索的完美结合。宇航员手持操控装置，目光坚定，仿佛正在开辟人类的新疆域。背景是深邃的宇宙和蔚蓝的地球，画面既科幻又充满希望，让人不禁畅想未来的星际生活。
+```
+
+<sub>[DiffSynth-Studio (ModelScope)](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-T2V-14B.py#L20) · [Apache-2.0](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 从枯花拉远到整座花园
+
+首尾帧已给定，一句话只需说明两帧之间怎么走：镜头慢慢拉远。
+
+```text
+写实风格，一个女生手持枯萎的花站在花园中，镜头逐渐拉远，记录下花园的全貌。
+```
+
+<sub>[DiffSynth-Studio (ModelScope)](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-FLF2V-14B-720P.py#L28) · [Apache-2.0](https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 手舞足蹈讲话的数字人
+
+音频驱动数字人：台词来自音频，文字只管说话时身体动得多大。
+
+```text
+The person is speaking enthusiastically, with their hands continuously waving.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+这个人热情洋溢地说着话，双手不停挥动。
+```
+
+</details>
+
+<sub>[FantasyTalking (Fantasy-AMAP, Alibaba)](https://github.com/Fantasy-AMAP/fantasy-talking/blob/8c2d0c9ce2441eb02b5cf1c10d23dbab5ce06677/README.md?plain=1#L61) · [Apache-2.0](https://github.com/Fantasy-AMAP/fantasy-talking/blob/8c2d0c9ce2441eb02b5cf1c10d23dbab5ce06677/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 六段式母子养蜂初体验
+
+凡是有人物的片段都完整重复人物描述，切换提示词后角色不走样；第五段是没有人物的微距插入镜头。
+
+```text
+{"prompts": ["A beekeeper in her 40s, with a calm and gentle demeanor, is working in a sunny meadow filled with wildflowers. She is wearing a full protective white bee suit with a mesh hood, which obscures her face. She is holding a wooden frame covered with a teeming, buzzing mass of honeybees, examining the health of the hive. The air is filled with the low, constant hum of the bees and the sweet, waxy smell of honey. Her movements are slow and deliberate, a peaceful dance with thousands of tiny creatures.", "A beekeeper in her 40s, with a calm demeanor and wearing a full protective white bee suit with a mesh hood, is inspecting a hive. A young boy, about 8 years old, wearing a full protective white bee suit with a mesh hood, which obscures his face, is standing at a safe distance. He is clearly terrified of the buzzing insects. He is the beekeeper's son, and today is his first, very reluctant, lesson in the family business.", "The beekeeper in her 40s, with a calm demeanor and wearing a full protective white bee suit with a mesh hood, sees her son, a young boy about 8 years old, wearing a full protective white bee suit with a mesh hood. She puts the bee-covered frame carefully back in the hive and walks over to him. She kneels down and speaks to him in a calm, reassuring voice through her veil, telling him that the bees can sense his fear and that the suit will protect him. She tries to soothe his panic with her gentle confidence.", "The beekeeper in her 40s, with a calm demeanor and wearing a full protective white bee suit with a mesh hood, takes her son, a young boy about 8 years old, wearing a full protective white bee suit with a mesh hood, by his gloved hand. She leads him slowly towards the hive. She takes out a frame that has only a few bees on it and holds it up for him to see. She points out the queen bee, and the boy, his fear momentarily replaced by curiosity, leans in for a closer, still-hesitant look.", "The camera moves in for an extreme close-up, macro shot of the honeycomb. The shot focuses on the perfect, hexagonal wax cells. Some cells are filled with glistening, golden honey, while others contain the small, white larvae of baby bees. A few worker bees are visible in sharp detail, their fuzzy bodies covered in yellow pollen. The shot is a mesmerizing look at the intricate, beautiful, and highly organized world of the bee colony. The beekeepers are not in the frame.", "The camera pulls back to a medium shot. The beekeeper in her 40s, with a calm demeanor and wearing a full protective white bee suit with a mesh hood, is showing her son, a young boy about 8 years old, wearing a full protective white bee suit with a mesh hood, how to use the smoker to puff cool smoke and calm the bees. The boy's terror has subsided, and he is now watching with focused, if still slightly nervous, attention. The first, difficult step in overcoming his fear has been taken."]}
+```
+
+<details><summary>中文译文</summary>
+
+```text
+{"prompts": ["一位四十多岁、气质沉静温和的养蜂人，在开满野花、阳光明媚的草地上劳作。她穿着带网纱兜帽的全套白色防蜂服，兜帽遮住了她的脸。她捧着一个爬满嗡嗡蜜蜂的木质巢框，检查蜂群的健康状况。空气里满是蜜蜂持续的低鸣和蜂蜜甜润的蜡香。她的动作缓慢而从容，像是在与成千上万的小生命跳一支宁静的舞。", "一位四十多岁、神情沉静、身穿带网纱兜帽全套白色防蜂服的养蜂人正在检查蜂箱。一个约八岁的小男孩穿着带网纱兜帽的全套白色防蜂服，兜帽遮住了他的脸，站在安全距离之外。他显然很怕这些嗡嗡叫的虫子。他是养蜂人的儿子，今天是他第一次、极不情愿地学这门家传手艺。", "那位四十多岁、神情沉静、身穿带网纱兜帽全套白色防蜂服的养蜂人看见了儿子，一个约八岁、同样穿着带网纱兜帽全套白色防蜂服的小男孩。她把爬满蜜蜂的巢框小心放回蜂箱，走到他身边。她蹲下来，隔着面纱用平静安抚的声音对他说，蜜蜂能感觉到他的害怕，防蜂服会保护他。她想用温柔的自信抚平他的慌张。", "那位四十多岁、神情沉静、身穿带网纱兜帽全套白色防蜂服的养蜂人，牵起儿子（约八岁、同样穿着带网纱兜帽全套白色防蜂服的小男孩）戴手套的手，慢慢把他带向蜂箱。她抽出一个只有几只蜜蜂的巢框举给他看。她指出蜂王，男孩的恐惧一时被好奇取代，带着一丝迟疑凑近细看。", "镜头推近到蜂巢的大特写微距画面。焦点落在完美的六边形蜂蜡巢房上。有些巢房里盛满晶亮的金色蜂蜜，另一些里面是细小的白色蜜蜂幼虫。几只工蜂清晰可见，毛茸茸的身体沾着黄色花粉。这个镜头让人着迷地看到蜂群精巧、美丽、高度有序的世界。画面里没有养蜂人。", "镜头拉回中景。那位四十多岁、神情沉静、身穿带网纱兜帽全套白色防蜂服的养蜂人，正在教儿子（约八岁、同样穿着带网纱兜帽全套白色防蜂服的小男孩）用喷烟器喷出凉烟让蜜蜂平静下来。男孩的恐惧已经消退，他正专注地看着，虽然仍有一点紧张。克服恐惧艰难的第一步已经迈出。"]}
+```
+
+</details>
+
+<sub>[MemFlow (Kling Team research, built on Wan 2.1)](https://github.com/KlingAIResearch/MemFlow/blob/7ed514771f5add2af7cc60889e8310ce2b70ab1e/prompts/interactive_example.jsonl?plain=1#L1) · [Apache-2.0](https://github.com/KlingAIResearch/MemFlow/blob/7ed514771f5add2af7cc60889e8310ce2b70ab1e/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 卡通老鼠与猫的奶酪城堡
+
+六段讲完一个小喜剧：铺垫、闯入、对峙、高潮、反转、温情收尾，每段都重申场景和角色。
+
+```text
+{"prompts": ["A cartoon mouse with large ears and overalls is carefully stacking cheese blocks to build a castle on a kitchen floor. The kitchen is brightly colored and stylized. The castle is almost complete.", "The cartoon mouse building a cheese castle on the kitchen floor is interrupted by a sleek cartoon cat with a mischievous grin, who peeks around the corner of the kitchen counter. The cheese castle looks delicious.", "The cartoon mouse and the cartoon cat are on the kitchen floor. The mouse stands defensively in front of his cheese castle as the cat slowly saunters closer, licking its lips. The kitchen is bright.", "The cartoon mouse on the kitchen floor bravely squeaks at the cartoon cat, who is now towering over the cheese castle. The cat simply smirks and raises a paw.", "The cartoon mouse on the kitchen floor closes its eyes, expecting the worst, but the cartoon cat gently places a final, tiny block of cheese on the very top of the castle, completing it. The mouse opens its eyes in shock.", "The cartoon mouse and the cartoon cat sit side-by-side on the kitchen floor, admiring the now-complete cheese castle. The cat gives the mouse a friendly wink, and the mouse offers the cat a piece of cheese."]}
+```
+
+<details><summary>中文译文</summary>
+
+```text
+{"prompts": ["一只长着大耳朵、穿背带裤的卡通老鼠，正在厨房地板上小心地用奶酪块搭城堡。厨房色彩明快、风格化。城堡快要搭好了。", "正在厨房地板上搭奶酪城堡的卡通老鼠被打断了：一只身形修长、咧嘴坏笑的卡通猫从厨房台面拐角探出头来。奶酪城堡看起来很好吃。", "卡通老鼠和卡通猫在厨房地板上。猫慢悠悠地凑近、舔着嘴唇，老鼠挡在奶酪城堡前严阵以待。厨房很明亮。", "厨房地板上的卡通老鼠鼓起勇气对卡通猫吱吱叫，猫此刻已高高俯视着奶酪城堡。猫只是得意一笑，抬起了爪子。", "厨房地板上的卡通老鼠闭上眼睛，做好了最坏的打算，卡通猫却轻轻把最后一小块奶酪放到城堡最顶上，替它完工。老鼠睁开眼，大吃一惊。", "卡通老鼠和卡通猫并排坐在厨房地板上，欣赏终于完工的奶酪城堡。猫友好地朝老鼠眨眨眼，老鼠递给猫一块奶酪。"]}
+```
+
+</details>
+
+<sub>[MemFlow (Kling Team research, built on Wan 2.1)](https://github.com/KlingAIResearch/MemFlow/blob/7ed514771f5add2af7cc60889e8310ce2b70ab1e/prompts/interactive_benchmark.jsonl?plain=1#L8) · [Apache-2.0](https://github.com/KlingAIResearch/MemFlow/blob/7ed514771f5add2af7cc60889e8310ce2b70ab1e/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 五镜头城堡巫师仪式
+
+改写前的用户简版输入：先给全局场景和风格，再让每个编号镜头只写一个动作。
+
+```text
+Global scene: Medieval Castle Magic Ritual. Global style: Moonlit magic, medieval gothic. Shot 1: The wizard stands in the moonlit castle courtyard, surrounded by ancient oil lamps. Shot 2: The wizard raises the staff, its crystal tip emitting blue light. Shot 3: The crystal's light intensifies, forming a complex magical circle. Shot 4: The wizard plants the staff, cracks spreading across the ground. Shot 5: An energy vortex forms above as the staff illuminates the entire courtyard.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+全局场景：中世纪城堡的魔法仪式。整体风格：月光下的魔法、中世纪哥特。镜头 1：巫师站在月光照耀的城堡庭院里，周围摆着古老的油灯。镜头 2：巫师举起法杖，杖顶水晶发出蓝光。镜头 3：水晶的光越来越强，形成复杂的魔法阵。镜头 4：巫师将法杖插入地面，裂纹向四周蔓延。镜头 5：上空形成能量漩涡，法杖照亮整个庭院。
+```
+
+</details>
+
+<sub>[MultiShotMaster (Kling Team research, built on Wan 2.1)](https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/infer_multishot_with_recaption_example.py#L66) · [Apache-2.0](https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 厨房里的女子与橘猫五镜头
+
+全局描述里把主体编号定义一次，之后每个镜头都用同一编号写动作、背景和机位。
+
+```text
+{
+    "global_caption": "Subject 1: A woman with shoulder-length brown hair wears a red, white, and black horizontally striped shirt and a dark skirt. Subject 2: A fluffy orange tabby cat with bright amber eyes, pink nose, and distinctive dark stripes across its round, chubby face. The whole scene takes place in a retro-style kitchen with patterned wallpaper and white cabinets. The visual style is modern television production, featuring clear imagery and naturalistic representation.",
+    "shot0": "Subject 1 walks into the kitchen from the left, holding plates. She places a plate on the counter by the sink, then picks up food from it with a focused expression. The retro-style kitchen background includes a stove with pots, a sink with dishes, and patterned wallpaper. The camera is static, capturing Subject 1 from a side angle as she performs her actions.",
+    "shot1": "Subject 1 is standing and moving slightly in a retro-style kitchen, holding a plate and appearing to be washing or handling dishes near the sink. She then moves towards a counter by the window, placing an item down. The background features patterned wallpaper, white cabinets, and a window revealing an outdoor fire escape. The camera remains static, providing a medium shot of Subject 1 and the kitchen.",
+    "shot2": "Subject 1 is looking down with a focused and slightly smile expression. The background reveals a retro-style kitchen featuring white cabinets and patterned wallpaper. The camera remains static, capturing Subject 1 in a medium close-up shot.",
+    "shot3": "Subject 2 is sitting on the ground, looking up at the camera. The camera is static, providing a close-up, overhead view of Subject 2. The background shows a patterned floor and the base of a white cabinet, consistent with a retro-style kitchen.",
+    "shot4": "Subject 1 is crouching on the ground and petting Subject 2. Subject 1 is looking at Subject 2 and smiling. The background shows the body of a white cabinet, consistent with a retro-style kitchen. The camera remains static, providing a close-up view of Subject 1 and Subject 2."
+}
+```
+
+<details><summary>中文译文</summary>
+
+```text
+{
+    "global_caption": "主体 1：一位齐肩棕发的女子，穿红白黑横条纹上衣和深色裙子。主体 2：一只毛茸茸的橘色虎斑猫，琥珀色眼睛明亮，粉鼻子，圆胖的脸上有醒目的深色条纹。整个场景发生在一间复古风格的厨房，有花纹壁纸和白色橱柜。视觉风格是现代电视制作，画面清晰，呈现自然写实。",
+    "shot0": "主体 1 端着盘子从左侧走进厨房。她把一个盘子放在水槽边的台面上，然后神情专注地从盘里拿起食物。复古厨房的背景里有放着锅的炉灶、堆着碗碟的水槽和花纹壁纸。镜头固定，从侧面拍下主体 1 的动作。",
+    "shot1": "主体 1 站在复古厨房里微微走动，手里拿着盘子，像是在水槽边洗碗或收拾碗碟。接着她走向窗边的台面，把一样东西放下。背景是花纹壁纸、白色橱柜，以及一扇能看到室外防火梯的窗户。镜头保持固定，给出主体 1 与厨房的中景。",
+    "shot2": "主体 1 低头，神情专注、略带笑意。背景是有白色橱柜和花纹壁纸的复古厨房。镜头保持固定，以中近景拍摄主体 1。",
+    "shot3": "主体 2 坐在地上，抬头看着镜头。镜头固定，俯拍主体 2 的特写。背景是花纹地板和白色橱柜的底部，与复古厨房一致。",
+    "shot4": "主体 1 蹲在地上抚摸主体 2。主体 1 看着主体 2 微笑。背景是白色橱柜的柜身，与复古厨房一致。镜头保持固定，给出主体 1 和主体 2 的特写。"
+}
+```
+
+</details>
+
+<sub>[MultiShotMaster (Kling Team research, built on Wan 2.1)](https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/toy_cases/toy_captions/test_case_4.json#L1-L8) · [Apache-2.0](https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 雏菊旁给狗狗拍照
+
+主体参考生视频：把参考图里的颜色和细节在文字里再写一遍，方便模型对上。
+
+```text
+暖阳漫过草地，扎着双马尾、头戴绿色蝴蝶结、身穿浅绿色连衣裙的小女孩蹲在盛开的雏菊旁。她身旁一只棕白相间的狗狗吐着舌头，毛茸茸尾巴欢快摇晃。小女孩笑着举起黄红配色、带有蓝色按钮的玩具相机，将和狗狗的欢乐瞬间定格。
+```
+
+<sub>[Phantom subject-to-video examples](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L6) · [Apache-2.0](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 老人牵小女孩走过雪中小屋
+
+场景、老人、女孩三张参考图分别描述清楚，再用一个简单动作连起来。
+
+```text
+在被冰雪覆盖，周围盛开着粉色花朵，有蝴蝶飞舞，屋内透出暖黄色灯光的梦幻小屋场景下，一位头发灰白、穿着深绿色上衣的老人牵着梳着双丸子头、身着中式传统服饰、外披白色毛绒衣物的小女孩的手，缓缓前行，画面温馨宁静。
+```
+
+<sub>[Phantom subject-to-video examples](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L18) · [Apache-2.0](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 卡通爷爷端起热咖啡
+
+每个参考物都带颜色写出来，结尾再重申卡通画风。
+
+```text
+一位戴着黄色帽子、身穿黄色上衣配棕色背带的卡通老爷爷，在装饰有粉色和蓝色桌椅、悬挂着彩色吊灯且摆满彩色圆球装饰的清新卡通风格咖啡馆里，端起一只蓝色且冒着热气的咖啡杯，画面风格卡通、清新。
+```
+
+<sub>[Phantom subject-to-video examples](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/infer.sh#L46) · [Apache-2.0](https://github.com/Phantom-video/Phantom/blob/bd84b602dcc949e23c89cbbf266b6f5975f2f025/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 怒海里挣扎的小帆船
 
@@ -186,6 +372,66 @@ Shot 3 (0:14–0:20): he sighs, hands over a fish and mutters, "Fine. You win."
 
 <sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L48) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/expand_anything/out_video.mp4)</sub>
 
+### 天空之城里的合影
+
+深度控制改画面：构图由原视频深度图锁定，文字给出新世界、氛围和拉远运镜。
+
+```text
+一群年轻人在天空之城拍摄集体照。画面中，一对年轻情侣手牵手，轻声细语，相视而笑，周围是飞翔的彩色热气球和闪烁的星星，营造出浪漫的氛围。天空中，暖阳透过飘浮的云朵，洒下斑驳的光影。镜头以近景特写开始，随着情侣间的亲密互动，缓缓拉远。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L18) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。</sub>
+
+### 荧光无人机掠过西安城墙
+
+线稿控制视频：颜色、超现实画风和切到砖纹的特写，都靠文字补上线稿给不了的信息。
+
+```text
+画面中荧光色彩的无人机从极低空高速掠过超现实主义风格的西安古城墙，尘埃反射着阳光。镜头快速切换至城墙上的砖石特写，阳光温暖地洒落，勾勒出每一块砖块的细腻纹理。整体画质清晰华丽，运镜流畅如水。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L30) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。</sub>
+
+### 沙发上摇头的棕色小狗
+
+图生视频写法：主体只给一个动作，再交代身后已有的陈设和灯光。
+
+```text
+一只棕色的狗摇着头，坐在舒适房间里的浅色沙发上。在狗的后面，架子上有一幅镶框的画，周围是粉红色的花朵。房间里柔和温暖的灯光营造出舒适的氛围。
+```
+
+<sub>[VideoX-Fun (Alibaba PAI)](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.1_fun/predict_i2v.py#L113) · [Apache-2.0](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 用蒙版把小狗换成兔子
+
+蒙版替换：场景句子和小狗版一样，只换主体和动作，新动物就能融进原房间。
+
+```text
+一只棕色的兔子舔了一下它的舌头，坐在舒适房间里的浅色沙发上。在兔子的后面，架子上有一幅镶框的画，周围是粉红色的花朵。房间里柔和温暖的灯光营造出舒适的氛围。
+```
+
+<sub>[VideoX-Fun (Alibaba PAI)](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.2_vace_fun/predict_v2v_mask.py#L127) · [Apache-2.0](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 花园里白裙旋舞
+
+控制视频跳舞：步子由控制视频决定，文字负责给人物穿衣、把花园填满。
+
+```text
+在这个阳光明媚的户外花园里，美女身穿一袭及膝的白色无袖连衣裙，裙摆在她轻盈的舞姿中轻柔地摆动，宛如一只翩翩起舞的蝴蝶。阳光透过树叶间洒下斑驳的光影，映衬出她柔和的脸庞和清澈的眼眸，显得格外优雅。仿佛每一个动作都在诉说着青春与活力，她在草地上旋转，裙摆随之飞扬，仿佛整个花园都因她的舞动而欢愉。周围五彩缤纷的花朵在微风中摇曳，玫瑰、菊花、百合，各自释放出阵阵香气，营造出一种轻松而愉快的氛围。
+```
+
+<sub>[VideoX-Fun (Alibaba PAI)](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.1_fun/predict_v2v_control.py#L116) · [Apache-2.0](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 海边举相机的诗意舞步
+
+主体参考生视频（脚本名里的 s2v 指 subject-to-video，没有音频输入）：传两张参考图，文字像散文诗一样按顺序写清拿相机的每个动作。
+
+```text
+海风作曲，浪花打拍。她握着一台亮黄色相机，双臂如翼般舒展流转。双手托举相机，在胸前划出轻柔的圆弧，时而高举过肩，迎向天际的光晕，时而缓缓贴近心口，倾听快门低语般的节奏。紫色长发在风中扬起，拂过肩头，仿佛与镜头共舞。她的目光随取景框游走，每一次微倾与回旋，都让镜头掠过海天相接的边际、摇曳的花丛。最后，呼吸一凝，稳稳对准水中倒影，轻轻按下快门——将风、光与心动，悄然收藏。
+```
+
+<sub>[VideoX-Fun (Alibaba PAI)](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.2_vace_fun/predict_s2v.py#L127) · [Apache-2.0](https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ### 小蓝鸟起飞（首尾帧）
 
 首尾两帧已经给定，文字只写中间怎么飞和仰拍机位。
@@ -213,6 +459,24 @@ CG 动画风格，一只蓝色小鸟从地面起飞，扇动翅膀。小鸟羽�
 ```
 
 <sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L518) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · 提示词原样取自 README 里的命令；和 Wan 2.2 重复的示例不再收录。© Wan 团队（阿里巴巴），Apache-2.0。</sub>
+
+### 猫狗搭档一起烤蛋糕
+
+给两个角色各分一件活儿，最后一句交代房间和光线。
+
+```text
+A cat and a dog baking a cake together in a kitchen. The cat is carefully measuring flour, while the dog is stirring the batter with a wooden spoon. The kitchen is cozy, with sunlight streaming through the window.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+厨房里，一只猫和一只狗一起烤蛋糕。猫仔细地量着面粉，狗用木勺搅拌面糊。厨房很温馨，阳光从窗户照进来。
+```
+
+</details>
+
+<sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L248) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · 提示词原样取自 README 里的命令；和 Wan 2.2 重复的示例不再收录。© Wan 团队（阿里巴巴），Apache-2.0。</sub>
 
 ### 聚光灯下的拳击猫
 
@@ -422,7 +686,35 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 
 <sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L100) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。</sub>
 
-## 社区案例（59）
+### 拿文件夹的不高兴猫耳娘
+
+先定二次元画风、不套电影打光词，再写服装、名牌上的确切字样、背景和景别。
+
+```text
+二次元厚涂动漫插画，一个猫耳兽耳白人少女手持文件夹摇晃，神情略带不满。她深紫色长发，红色眼睛，身穿深灰色短裙和浅灰色上衣，腰间系着白色系带，胸前佩戴名牌，上面写着黑体中文"紫阳"。淡黄色调室内背景，隐约可见一些家具轮廓。少女头顶有一个粉色光圈。线条流畅的日系赛璐璐风格。近景半身略俯视视角。
+```
+
+<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L28) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。</sub>
+
+### 木桌上的笔记本和移动硬盘
+
+轨迹控制视频：什么怎么动由画的轨迹决定，文字只写物体、连接关系和镜头。
+
+```text
+A laptop is placed on a wooden table. The silver laptop is connected to a small grey external hard drive and transfers data through a white USB-C cable. The video is shot with a downward close-up lens.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一台笔记本电脑放在木桌上。银色笔记本连着一个灰色小移动硬盘，通过一根白色 USB-C 线传输数据。视频用俯拍特写镜头拍摄。
+```
+
+</details>
+
+<sub>[Wan-Move repository](https://github.com/ali-vilab/Wan-Move/blob/80c58a7d2ad175fa82a4d57f79f2a1415317dcfa/README.md?plain=1#L173) · [Apache-2.0](https://github.com/ali-vilab/Wan-Move/blob/80c58a7d2ad175fa82a4d57f79f2a1415317dcfa/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（71）
 
 ### 🎬 故事与短片
 
@@ -431,17 +723,17 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 <td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2131705089270100352"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704849204985857/img/dJajNILsbSv2nu-o?format=webp&amp;name=small" alt="八十年代土耳其情景剧：外星室友" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-100352&amp;lang=zh">八十年代土耳其情景剧：外星室友</a></b><br><sub>Wan HappyWan · @ozansihay · 🔖 1.8k</sub><br>八十年代的学生出租屋里，小胡子男生和绿皮肤外星室友就着红茶斗嘴，片头、配乐、观众笑声一样不缺。作者只给了设定，让 Astra 6.3 自己写剧本，用 GPT Image 做角色和场景，再经 fal 用 HappyWan 生成视频。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanluai-258070&amp;lang=zh">白模预演驱动的 75 秒古风一镜到底</a></b><br><sub>Wan HappyWan · @TanLuAI · 🔖 1.3k</sub><br>先让 GPT-6.3 Astra 在 Blender 里用方块小人做预演，再把预演和 8 张角色图交给 HappyWan，从雪中庭院一镜走进山洞。分 45 秒和 30 秒两段生成，调速后约 81 秒。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/TanLuAI/status/2133475248846884999"><img src="https://pbs.twimg.com/amplify_video_thumb/2133473853666103296/img/BHyD4Z2dyMxbDYFk?format=webp&amp;name=small" alt="韩屋晚宴长镜头，穿过满堂宾客" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanluai-884999&amp;lang=zh">韩屋晚宴长镜头，穿过满堂宾客</a></b><br><sub>Wan HappyWan · @TanLuAI · 🔖 661</sub><br>45 秒和 37 秒两段拼成的 82 秒长镜头：白衣女子下楼穿过传统韩屋里的古装晚宴，一路走进洗手间。GPT-6.3 Astra 做白模预演，连同 17 份参考素材交给 HappyWan 生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/VictorInFocus/status/2088029679341261198"><img src="https://pbs.twimg.com/amplify_video_thumb/2088023528402526208/img/ttNfGUjGbw9aVzSG?format=webp&amp;name=small" alt="四个彩色西装男的沙漠对峙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=victorinfocus-261198&amp;lang=zh">四个彩色西装男的沙漠对峙</a></b><br><sub>Wan 3.0 · @VictorInFocus · 🔖 163</sub><br>开阔蓝天下，四个穿粉色、米白、铁锈色衣服的中老年男人举枪互指，像晒褪了色的七十年代电影。用 Wan 3.0 生成，人物来自作者此前用 Midjourney V8.2 出的图，提示词在下一条帖子里。</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2130234591671910774"><img src="https://pbs.twimg.com/amplify_video_thumb/2130234475292565504/img/HOX-dw0EIRoK1WEC?format=webp&amp;name=small" alt="稻田变成水下世界，男孩潜入" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-910774&amp;lang=zh">稻田变成水下世界，男孩潜入</a></b><br><sub>Wan HappyWan · @leaf_sanren · 🔖 130</sub><br>稻田变成满是金鱼的清水世界，男孩潜入水中，老农把一条金鱼装进鱼篓；创意改编自另一位作者分享的提示词。36 秒画面由 HappyWan 按 480p 生成，再用 Google Colab 超分到 1080p，只花 0.32 个算力单元。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=henrydaubrez-892597&amp;lang=zh">红发女孩遇上背着发光瓶子的鸟面人</a></b><br><sub>Wan HappyWan · @henrydaubrez · 🔖 85</sub><br>红卷发女孩遇上背着一笼发光瓶子的鸟面怪人，这段 45 秒动画是作者拿自己的素材让 HappyWan 生成的。原帖夸它动作和表演很有生气，但角色设定比 Seedance 2.5 容易走样。</td>
+<td width="33%" valign="top"><a href="https://x.com/VictorInFocus/status/2088029679341261198"><img src="https://pbs.twimg.com/amplify_video_thumb/2088023528402526208/img/ttNfGUjGbw9aVzSG?format=webp&amp;name=small" alt="四个彩色西装男的沙漠对峙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=victorinfocus-261198&amp;lang=zh">四个彩色西装男的沙漠对峙</a></b><br><sub>Wan 3.0 · @VictorInFocus · 🔖 163</sub><br>开阔蓝天下，四个穿粉色、米白、铁锈色衣服的中老年男人举枪互指，像晒褪了色的七十年代电影。用 Wan 3.0 生成，人物来自作者此前用 Midjourney V8.2 出的图，提示词在下一条帖子里。</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2130234591671910774"><img src="https://pbs.twimg.com/amplify_video_thumb/2130234475292565504/img/HOX-dw0EIRoK1WEC?format=webp&amp;name=small" alt="稻田变成水下世界，男孩潜入" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-910774&amp;lang=zh">稻田变成水下世界，男孩潜入</a></b><br><sub>Wan HappyWan · @leaf_sanren · 🔖 130</sub><br>稻田变成满是金鱼的清水世界，男孩潜入水中，老农把一条金鱼装进鱼篓；创意改编自另一位作者分享的提示词。36 秒画面由 HappyWan 按 480p 生成，再用 Google Colab 超分到 1080p，只花 0.32 个算力单元。</td><td width="33%" valign="top"><a href="https://x.com/wtry1102/status/2130866509480395151"><img src="https://pbs.twimg.com/amplify_video_thumb/2130864743212879873/img/hYwTd-3nUrvE_YGk?format=webp&amp;name=small" alt="雪天街头两个女孩的动画对话" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wtry1102-395151&amp;lang=zh">雪天街头两个女孩的动画对话</a></b><br><sub>Wan HappyWan · @wtry1102 · 🔖 114</sub><br>两个裹着冬装的女孩在 45 秒动画里聊天，有表情特写，也有贴地拍脚步的镜头。剧本、分镜和声音用 Claude Code 里的 Opus 5.5 设计，画面由 CapCut 里的 HappyWan 生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2004484855925481899"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2004484833477525504/pu/img/25tAl81Yocfd78Ck?format=webp&amp;name=small" alt="带疤朝圣者走向废墟大教堂" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-481899&amp;lang=zh">带疤朝圣者走向废墟大教堂</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 50</sub><br>在 Krea 上用 WAN 2.6 生成的 15 秒哥特短片：斗篷朝圣者穿过大雾里的枯树林，兜帽下露出一张带伤疤的脸，最后镜头升高俯瞰残破的大教堂。分镜提示词在原帖。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=budget_stop9989-1qi6mzz&amp;lang=zh">机器人、月球路牌与火星极光</a></b><br><sub>Wan 2.2 · u/Budget_Stop9989 · ♥ 1.4k</sub><br>98 秒科幻短片，从家用机器人到月球上的路牌，再到火星上空的极光。在一张 5070 Ti 上完成：Z-Image 和 Qwen Image Edit 出图改图，Wan 2.2 做动画，MMAudio 配音效，SeedVR2 超分。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/double_burger_2/status/2132734877330296964"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727858015481856/img/bgX7TmevY8PViQqa?format=webp&amp;name=small" alt="挥舞彩色颜料的孩子与白色巨狮" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=double_burger_2-296964&amp;lang=zh">挥舞彩色颜料的孩子与白色巨狮</a></b><br><sub>Wan HappyWan · @double_burger_2 · 🔖 204</sub><br>45 秒上下对比，Kling 4.5 和 HappyWan 演同一个场面：手持长杆的孩子面对巨大的白狮，彩色颜料像绸带和海浪一样扫过沙漠。作者认为两者差距很大，但没公开提示词。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=henrydaubrez-892597&amp;lang=zh">红发女孩遇上背着发光瓶子的鸟面人</a></b><br><sub>Wan HappyWan · @henrydaubrez · 🔖 85</sub><br>红卷发女孩遇上背着一笼发光瓶子的鸟面怪人，这段 45 秒动画是作者拿自己的素材让 HappyWan 生成的。原帖夸它动作和表演很有生气，但角色设定比 Seedance 2.5 容易走样。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2004484855925481899"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2004484833477525504/pu/img/25tAl81Yocfd78Ck?format=webp&amp;name=small" alt="带疤朝圣者走向废墟大教堂" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-481899&amp;lang=zh">带疤朝圣者走向废墟大教堂</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 50</sub><br>在 Krea 上用 WAN 2.6 生成的 15 秒哥特短片：斗篷朝圣者穿过大雾里的枯树林，兜帽下露出一张带伤疤的脸，最后镜头升高俯瞰残破的大教堂。分镜提示词在原帖。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=budget_stop9989-1qi6mzz&amp;lang=zh">机器人、月球路牌与火星极光</a></b><br><sub>Wan 2.2 · u/Budget_Stop9989 · ♥ 1.4k</sub><br>98 秒科幻短片，从家用机器人到月球上的路牌，再到火星上空的极光。在一张 5070 Ti 上完成：Z-Image 和 Qwen Image Edit 出图改图，Wan 2.2 做动画，MMAudio 配音效，SeedVR2 超分。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/socialwithaayan/status/2092581849650593830"><img src="https://pbs.twimg.com/amplify_video_thumb/2092581821540380672/img/6pRIYTz9ReW5dzse?format=webp&amp;name=small" alt="雾气与黄铜里的蒸汽朋克侦探" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=socialwithaayan-593830&amp;lang=zh">雾气与黄铜里的蒸汽朋克侦探</a></b><br><sub>Wan 3.0 · @socialwithaayan · 🔖 187</sub><br>蒸汽朋克悬疑短片：从雾气弥漫的煤气灯街道出发，经过大钟表盘、锅炉房、蒸汽机车和一块怀表，最后走进秘密实验室，一个小胡子男人直盯镜头。作者在 Qwen Create 上用 wan3.0 生成，提示词在回复里。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2001948141038293226"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2001948118305136640/pu/img/HboqV-SoC7ndOPXp?format=webp&amp;name=small" alt="荒漠独行者走向远处的古城废墟" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-293226&amp;lang=zh">荒漠独行者走向远处的古城废墟</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 143</sub><br>一条提示词让 Wan 2.6 拍出 15 秒多镜头：披斗篷的旅人踩着沙丘前行，仰拍兜帽下带泪的脸，最后镜头升起，黄昏里露出废墟。完整提示词就在原帖。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2005689044789801061"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2005689017644306432/pu/img/9jZddvVHn4ZsibTz?format=webp&amp;name=small" alt="夕阳向日葵田里旋转奔跑的女孩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-801061&amp;lang=zh">夕阳向日葵田里旋转奔跑的女孩</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 24</sub><br>一条提示词让 Wan 2.6 拍出三段：白裙女孩在夕阳下转圈，手持镜头跟着她穿过高高的向日葵，最后她靠着木栅栏喘口气，镜头慢慢推近。提示词在原帖。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/double_burger_2/status/2132734877330296964"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727858015481856/img/bgX7TmevY8PViQqa?format=webp&amp;name=small" alt="挥舞彩色颜料的孩子与白色巨狮" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=double_burger_2-296964&amp;lang=zh">挥舞彩色颜料的孩子与白色巨狮</a></b><br><sub>Wan HappyWan · @double_burger_2 · 🔖 204</sub><br>45 秒上下对比，Kling 4.5 和 HappyWan 演同一个场面：手持长杆的孩子面对巨大的白狮，彩色颜料像绸带和海浪一样扫过沙漠。作者认为两者差距很大，但没公开提示词。</td><td width="33%" valign="top"><a href="https://x.com/socialwithaayan/status/2092581849650593830"><img src="https://pbs.twimg.com/amplify_video_thumb/2092581821540380672/img/6pRIYTz9ReW5dzse?format=webp&amp;name=small" alt="雾气与黄铜里的蒸汽朋克侦探" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=socialwithaayan-593830&amp;lang=zh">雾气与黄铜里的蒸汽朋克侦探</a></b><br><sub>Wan 3.0 · @socialwithaayan · 🔖 187</sub><br>蒸汽朋克悬疑短片：从雾气弥漫的煤气灯街道出发，经过大钟表盘、锅炉房、蒸汽机车和一块怀表，最后走进秘密实验室，一个小胡子男人直盯镜头。作者在 Qwen Create 上用 wan3.0 生成，提示词在回复里。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2001948141038293226"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2001948118305136640/pu/img/HboqV-SoC7ndOPXp?format=webp&amp;name=small" alt="荒漠独行者走向远处的古城废墟" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-293226&amp;lang=zh">荒漠独行者走向远处的古城废墟</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 143</sub><br>一条提示词让 Wan 2.6 拍出 15 秒多镜头：披斗篷的旅人踩着沙丘前行，仰拍兜帽下带泪的脸，最后镜头升起，黄昏里露出废墟。完整提示词就在原帖。</td>
 </tr>
 </table>
 
-[故事与短片全部：19 个案例 + 8 条官方示例 →](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=wan&c=story&lang=zh)
+[故事与短片全部：22 个案例 + 15 条官方示例 →](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=wan&c=story&lang=zh)
 
 ### ⚡ 动作与特效
 
@@ -450,26 +742,29 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 <td width="33%" valign="top"><p align="center"><a href="https://x.com/mattshumer_/status/2130384945474335173"><img src="https://pbs.twimg.com/amplify_video_thumb/2130384718663237632/img/FCeTNllbs5PdUPoS?format=webp&amp;name=small" alt="Blender 白模生成怪兽大战特效" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mattshumer_-335173&amp;lang=zh">Blender 白模生成怪兽大战特效</a></b><br><sub>Wan HappyWan · @mattshumer_ · 🔖 1.4k</sub><br>成片里有带翼巨眼怪、持剑骷髅和城市上空的触手巨兽，下方对照各自的 Blender 白模。作者让 Fable 5.2 通过 Higgsfield MCP 在 Blender 里排镜头、用 HappyWan 生成，跑几个小时攒够十条满意的版本，再亲自挑一条。</td><td width="33%" valign="top"><a href="https://x.com/caravfxaigc/status/2129198755140468867"><img src="https://pbs.twimg.com/amplify_video_thumb/2129197614478577665/img/Ew2d2bxjEDCZXDPO?format=webp&amp;name=small" alt="火海中的尖刺巨兽与闪电巨人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caravfxaigc-468867&amp;lang=zh">火海中的尖刺巨兽与闪电巨人</a></b><br><sub>Wan HappyWan · @caravfxaigc · 🔖 200</sub><br>宽银幕画面里，火海中的带刺巨兽、飞石四溅的爆炸和缠着闪电的巨人轮番出场。作者在 Renoise 上试用当时代号 Black Falcon 的 HappyWan，称第一次生成就很惊艳，提示词放在评论区。</td><td width="33%" valign="top"><a href="https://x.com/Dani__oros/status/2084474998459396477"><img src="https://pbs.twimg.com/amplify_video_thumb/2084474303987474432/img/2GZ8LBxzIzHzoroJ?format=webp&amp;name=small" alt="长枪少女战巨汉的三模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dani__oros-396477&amp;lang=zh">长枪少女战巨汉的三模型对比</a></b><br><sub>Wan 3.0 · @Dani__oros · 🔖 151</sub><br>手绘动画风的竞技场打斗：持长枪的少女迎战能掀起地砖石板的巨汉。作者把同一份七镜头提示词分别交给抢先体验的 Wan 3.0、Seedance 2.0 和 2.5，提示词在评论里。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fellmentke-504970&amp;lang=zh">小剪刀化作巨剪横扫木偶刺客</a></b><br><sub>Wan 3.0 · @FellMentKE · 🔖 48</sub><br>烛光戏台四周挂着皮影幕布，女主角对着黑铁小剪刀吹一口气，剪刀变成巨剪，随即斩向成群的木偶刺客。用 Qwen Create 上的 Wan 3.0 生成，提示词按时间写了五个镜头，还配了角色参考图。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=finiyang-424853&amp;lang=zh">雨夜竹林白衣枪客独战刺客</a></b><br><sub>Wan HappyWan · @FiniYang · 🔖 30</sub><br>暴雨竹林中，白衣枪客独自迎战一群戴斗笠的刺客，25 秒 21:9 武侠打戏。用当时代号 Black Falcon 的 HappyWan 纯文字生成，提示词按秒写了 10 个机位。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1971230761173828065"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1971230737773805568/pu/img/olicNY9HCjE-UHiJ?format=webp&amp;name=small" alt="八个视频模型比拼山路飙车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-828065&amp;lang=zh">八个视频模型比拼山路飙车</a></b><br><sub>Wan 2.5 · @HBCoop_ · 🔖 466</sub><br>九宫格里是同一句第一视角飙车提示词跑出的摩托画面（Seedance 那格变成了跟拍视角），分别来自 Wan 2.5、可灵 2.5、Luma Ray3、Veo 3、Seedance Pro、Hailuo 02、Runway Gen-4 和 PixVerse 5，每个最多跑 4 次。提示词就印在画面正中。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fellmentke-504970&amp;lang=zh">小剪刀化作巨剪横扫木偶刺客</a></b><br><sub>Wan 3.0 · @FellMentKE · 🔖 48</sub><br>烛光戏台四周挂着皮影幕布，女主角对着黑铁小剪刀吹一口气，剪刀变成巨剪，随即斩向成群的木偶刺客。用 Qwen Create 上的 Wan 3.0 生成，提示词按时间写了五个镜头，还配了角色参考图。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=finiyang-424853&amp;lang=zh">雨夜竹林白衣枪客独战刺客</a></b><br><sub>Wan HappyWan · @FiniYang · 🔖 30</sub><br>暴雨竹林中，白衣枪客独自迎战一群戴斗笠的刺客，25 秒 21:9 武侠打戏。用当时代号 Black Falcon 的 HappyWan 纯文字生成，提示词按秒写了 10 个机位。</td><td width="33%" valign="top"><a href="https://x.com/ZaraIrahh/status/2112051914213032430"><img src="https://pbs.twimg.com/amplify_video_thumb/2112051012680683521/img/eAplsmHk5emOwDEk?format=webp&amp;name=small" alt="午夜雨竹林里的火雷决斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zarairahh-032430&amp;lang=zh">午夜雨竹林里的火雷决斗</a></b><br><sub>Wan 3.0 · @ZaraIrahh · 🔖 22</sub><br>暴雨中的竹林里，周身烈焰的剑客对上满身紫电的带角对手。提示词按时间段逐段写分镜，并要求不出现角色名和台词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2016083608503525801"><img src="https://pbs.twimg.com/amplify_video_thumb/2016083529617088513/img/_-vY30DOul7jtYEJ?format=webp&amp;name=small" alt="单板滑手冲下雪脊跃向金色云海" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-525801&amp;lang=zh">单板滑手冲下雪脊跃向金色云海</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 24</sub><br>Wan 2.6 的五镜头滑雪短片：雪脊上立着的滑板、冲开粉雪、板刃切过冰面的特写、跳崖空中转体，最后在暮色林间停下喘气。分镜提示词在原帖。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2046684194504351864"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2046684145896583168/pu/img/pbYuGpEOQbACdYNN?format=webp&amp;name=small" alt="巨型机器人在废墟城市对轰坦克群" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-351864&amp;lang=zh">巨型机器人在废墟城市对轰坦克群</a></b><br><sub>Wan 2.7 · @LudovicCreator · 🔖 21</sub><br>15 秒的 Wan 2.7 大场面：巨大机器人顶着坦克炮火走过残破城区，发射导弹还击，最后镜头升空拉远，俯瞰燃烧的街道。分项提示词在原帖。</td><td width="33%" valign="top"><a href="https://x.com/Goodmanprotocol/status/2134716332751135159"><img src="https://pbs.twimg.com/amplify_video_thumb/2134715996439244800/img/RvkLU7kxEIJYcMcd?format=webp&amp;name=small" alt="90 年代动画风红蓝机甲雨夜对决" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=goodmanprotocol-135159&amp;lang=zh">90 年代动画风红蓝机甲雨夜对决</a></b><br><sub>Wan HappyWan · @Goodmanprotocol · 🔖 12</sub><br>带角的暗红机甲和披着披风的蓝白机甲在满月下的雨城里对砍，交锋之间切到驾驶员特写。作者在 Runway 里用 HappyWan 跑一份分场写好的 45 秒提示词。</td>
+<td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1971230761173828065"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1971230737773805568/pu/img/olicNY9HCjE-UHiJ?format=webp&amp;name=small" alt="八个视频模型比拼山路飙车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-828065&amp;lang=zh">八个视频模型比拼山路飙车</a></b><br><sub>Wan 2.5 · @HBCoop_ · 🔖 466</sub><br>九宫格里是同一句第一视角飙车提示词跑出的摩托画面（Seedance 那格变成了跟拍视角），分别来自 Wan 2.5、可灵 2.5、Luma Ray3、Veo 3、Seedance Pro、Hailuo 02、Runway Gen-4 和 PixVerse 5，每个最多跑 4 次。提示词就印在画面正中。</td><td width="33%" valign="top"><a href="https://x.com/ZaraIrahh/status/2096103896553001298"><img src="https://pbs.twimg.com/amplify_video_thumb/2096102696063549440/img/IIyrHveAnyQzBOJ1?format=webp&amp;name=small" alt="水晶吊灯下的宴会厅长镜头打斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zarairahh-001298&amp;lang=zh">水晶吊灯下的宴会厅长镜头打斗</a></b><br><sub>Wan 3.0 · @ZaraIrahh · 🔖 31</sub><br>粉色开衫女子在能望见霓虹夜景的酒店宴会厅里，和穿战术背心的壮汉贴身缠斗，桌翻杯碎。用 OpenArt 上的 Wan 3.0 按分段时间轴生成，20 秒一镜到底。</td><td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2016083608503525801"><img src="https://pbs.twimg.com/amplify_video_thumb/2016083529617088513/img/_-vY30DOul7jtYEJ?format=webp&amp;name=small" alt="单板滑手冲下雪脊跃向金色云海" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-525801&amp;lang=zh">单板滑手冲下雪脊跃向金色云海</a></b><br><sub>Wan 2.6 · @LudovicCreator · 🔖 24</sub><br>Wan 2.6 的五镜头滑雪短片：雪脊上立着的滑板、冲开粉雪、板刃切过冰面的特写、跳崖空中转体，最后在暮色林间停下喘气。分镜提示词在原帖。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/AllaAisling/status/2093509473277006226"><img src="https://pbs.twimg.com/amplify_video_thumb/2093509418264498176/img/SEvIsSZjd8AUizLV?format=webp&amp;name=small" alt="沙漠极速赛车冲出音爆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=allaaisling-006226&amp;lang=zh">沙漠极速赛车冲出音爆</a></b><br><sub>Wan 3.0 · @AllaAisling · 🔖 12</sub><br>试验赛车在沙漠里不断提速，直到车身四周炸开冲击波，镜头在贴地车轮和高空航拍间切换。用 OpenArt 里的 Wan 3.0 生成，长提示词在原帖。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/iam_mian7/status/2095007196258124056"><img src="https://pbs.twimg.com/amplify_video_thumb/2095007126985015296/img/VDdRCv04xWHE9hIp?format=webp&amp;name=small" alt="杂技演员飞身穿火圈落上马背" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iam_mian7-124056&amp;lang=zh">杂技演员飞身穿火圈落上马背</a></b><br><sub>Wan 3.0 · @iam_mian7 · 🔖 8</sub><br>座无虚席的昏暗马戏场里，红衣女杂技演员飞身穿过燃烧的圆环，落到白马背上。用 Wan 3.0 Prime 生成，竖屏提示词写清了镜头、光线和物理要求。</td><td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2051369789504012382"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2051369562906775552/pu/img/xdvLDjLp0M4AiT-k?format=webp&amp;name=small" alt="异星天空下的战士与黑色巨狼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-012382&amp;lang=zh">异星天空下的战士与黑色巨狼</a></b><br><sub>Wan 2.7 · @Just_sharon7 · 🔖 6</sub><br>约 40 秒的 Wan 2.7 科幻奇幻片段：长发铠甲战士和黑色巨狼聚在翻涌的异星天空下，长矛插进地面迸出电光。原帖提示词按秒安排了每一段。</td>
+<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2046684194504351864"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2046684145896583168/pu/img/pbYuGpEOQbACdYNN?format=webp&amp;name=small" alt="巨型机器人在废墟城市对轰坦克群" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-351864&amp;lang=zh">巨型机器人在废墟城市对轰坦克群</a></b><br><sub>Wan 2.7 · @LudovicCreator · 🔖 21</sub><br>15 秒的 Wan 2.7 大场面：巨大机器人顶着坦克炮火走过残破城区，发射导弹还击，最后镜头升空拉远，俯瞰燃烧的街道。分项提示词在原帖。</td><td width="33%" valign="top"><a href="https://x.com/Goodmanprotocol/status/2134716332751135159"><img src="https://pbs.twimg.com/amplify_video_thumb/2134715996439244800/img/RvkLU7kxEIJYcMcd?format=webp&amp;name=small" alt="90 年代动画风红蓝机甲雨夜对决" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=goodmanprotocol-135159&amp;lang=zh">90 年代动画风红蓝机甲雨夜对决</a></b><br><sub>Wan HappyWan · @Goodmanprotocol · 🔖 12</sub><br>带角的暗红机甲和披着披风的蓝白机甲在满月下的雨城里对砍，交锋之间切到驾驶员特写。作者在 Runway 里用 HappyWan 跑一份分场写好的 45 秒提示词。</td><td width="33%" valign="top"><a href="https://x.com/AllaAisling/status/2093509473277006226"><img src="https://pbs.twimg.com/amplify_video_thumb/2093509418264498176/img/SEvIsSZjd8AUizLV?format=webp&amp;name=small" alt="沙漠极速赛车冲出音爆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=allaaisling-006226&amp;lang=zh">沙漠极速赛车冲出音爆</a></b><br><sub>Wan 3.0 · @AllaAisling · 🔖 12</sub><br>试验赛车在沙漠里不断提速，直到车身四周炸开冲击波，镜头在贴地车轮和高空航拍间切换。用 OpenArt 里的 Wan 3.0 生成，长提示词在原帖。</td>
 </tr>
 </table>
 
-[动作与特效全部：14 个案例 + 1 条官方示例 →](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=wan&c=action&lang=zh)
+[动作与特效全部：18 个案例 + 2 条官方示例 →](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=wan&c=action&lang=zh)
 
 ### 🎤 口播、UGC 与 Vlog
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/AITalesNBH/status/2092352446676845016"><img src="https://pbs.twimg.com/amplify_video_thumb/2092352395539853312/img/iHj-5_6fcO_CjyWG?format=webp&amp;name=small" alt="英国游客在孟买吃街头小吃" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aitalesnbh-845016&amp;lang=zh">英国游客在孟买吃街头小吃</a></b><br><sub>Wan 3.0 · @AITalesNBH · 🔖 140</sub><br>手持拍摄的美食 Vlog：一个英国游客在孟买街头看摊主现做 pav bhaji（蔬菜咖喱配黄油面包），边吃边聊。用 Wan 3.0 生成，提示词分两条发在回复里，游客、城市和菜品都能换。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/simonecanciello/status/2127898999416045731"><img src="https://pbs.twimg.com/amplify_video_thumb/2127898973893533696/img/baUFDpr71bLKJRc9?format=webp&amp;name=small" alt="捏着耳机麦闲聊的竖屏口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=simonecanciello-045731&amp;lang=zh">捏着耳机麦闲聊的竖屏口播</a></b><br><sub>Wan 3.0 · @simonecanciello · 🔖 4.6k</sub><br>穿针织衫的女生窝在扶手椅里，捏着耳机麦对镜头聊天，是一条 15 秒的自拍口播。用一张参考图加 Wan 3.0 Prime 生成，花费约 1 美元，完整提示词就在帖子里。</td><td width="33%" valign="top"><a href="https://x.com/hellorob/status/1974867680617451748"><img src="https://pbs.twimg.com/amplify_video_thumb/1974867604293525505/img/BLZG7VEcbLf27UIM?format=webp&amp;name=small" alt="产品口播换固定面孔的并排对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hellorob-451748&amp;lang=zh">产品口播换固定面孔的并排对比</a></b><br><sub>Wan · @hellorob · 🔖 1.7k</sub><br>画面并排对比：Sora 2 先把产品图做成达人口播，再用 Wan Animate 换成选定的 AI 面孔，让同一个出镜人可以反复使用。步骤写在帖子串里。</td>
+<td width="33%" valign="top"><a href="https://x.com/AITalesNBH/status/2092352446676845016"><img src="https://pbs.twimg.com/amplify_video_thumb/2092352395539853312/img/iHj-5_6fcO_CjyWG?format=webp&amp;name=small" alt="英国游客在孟买吃街头小吃" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aitalesnbh-845016&amp;lang=zh">英国游客在孟买吃街头小吃</a></b><br><sub>Wan 3.0 · @AITalesNBH · 🔖 140</sub><br>手持拍摄的美食 Vlog：一个英国游客在孟买街头看摊主现做 pav bhaji（蔬菜咖喱配黄油面包），边吃边聊。用 Wan 3.0 生成，提示词分两条发在回复里，游客、城市和菜品都能换。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/simonecanciello/status/2127898999416045731"><img src="https://pbs.twimg.com/amplify_video_thumb/2127898973893533696/img/baUFDpr71bLKJRc9?format=webp&amp;name=small" alt="捏着耳机麦闲聊的竖屏口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=simonecanciello-045731&amp;lang=zh">捏着耳机麦闲聊的竖屏口播</a></b><br><sub>Wan 3.0 · @simonecanciello · 🔖 4.6k</sub><br>穿针织衫的女生窝在扶手椅里，捏着耳机麦对镜头聊天，是一条 15 秒的自拍口播。用一张参考图加 Wan 3.0 Prime 生成，花费约 1 美元，完整提示词就在帖子里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/twoclipping/status/2124837689786552462"><img src="https://pbs.twimg.com/amplify_video_thumb/2124837586149560320/img/5LFfvXb5a_DoHNqY?format=webp&amp;name=small" alt="一张设定图做出厨房自拍口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-552462&amp;lang=zh">一张设定图做出厨房自拍口播</a></b><br><sub>Wan 3.0 · @twoclipping · 🔖 540</sub><br>11 秒视频通话风口播：女子在厨房对着镜头聊天。先用 GPT Image 2 做角色设定图，再连脚本交给 Wan 3.0 Prime，总价不到 2 美元。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/twoclipping/status/2124837689786552462"><img src="https://pbs.twimg.com/amplify_video_thumb/2124837586149560320/img/5LFfvXb5a_DoHNqY?format=webp&amp;name=small" alt="一张设定图做出厨房自拍口播" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-552462&amp;lang=zh">一张设定图做出厨房自拍口播</a></b><br><sub>Wan 3.0 · @twoclipping · 🔖 540</sub><br>11 秒视频通话风口播：女子在厨房对着镜头聊天。先用 GPT Image 2 做角色设定图，再连脚本交给 Wan 3.0 Prime，总价不到 2 美元。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/Seedance_AI/comments/1vwymax/wan_30_head_to_head_comparison_on_prompt_with/"><img src="https://external-preview.redd.it/N2tma2hjZnZyYWxoMct-5mI15moaGJLoCrzFCsvH9SupiFhRRIJ9UmWZGuJU.png?format=pjpg&amp;auto=webp&amp;s=243274bd02da0be4aee089b33b3f03ec8fb19969" alt="首尔夏日随手拍，两个模型同题对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mementomori2344323-1vwymax&amp;lang=zh">首尔夏日随手拍，两个模型同题对比</a></b><br><sub>Wan 3.0 · u/mementomori2344323 · ♥ 81</sub><br>左右对照：首尔老街区里一个年轻人平常的夏日，窄巷、小卖部、篮球框。Wan 3.0 和 Seedance 2.5 用同一段长提示词生成，提示词就在原帖里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/PrometheanAIX/status/2114378955180458476"><img src="https://pbs.twimg.com/amplify_video_thumb/2114372891852537856/img/JEUyIhj0vtdNrers?format=webp&amp;name=small" alt="手持跟拍曼哈顿夜游，终点是天台" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=prometheanaix-458476&amp;lang=zh">手持跟拍曼哈顿夜游，终点是天台</a></b><br><sub>Wan 3.0 · @PrometheanAIX · 🔖 1</sub><br>15 秒五场景的 Wan 3 夜游短片：一对男女穿过曼哈顿热闹的街头，上天台和朋友碰杯，以指定图片做首帧。原帖长提示词锁定了长相和穿搭，还要求不配乐。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/brestho/status/2130967099887796440"><img src="https://pbs.twimg.com/amplify_video_thumb/2130946638466441216/img/KdfAo-F_3z24yAzc?format=webp&amp;name=small" alt="换入 AI 角色的原生感手机自拍" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=brestho-796440&amp;lang=zh">换入 AI 角色的原生感手机自拍</a></b><br><sub>Wan 4 · @brestho · 🔖 300</sub><br>长雀斑的女生低头看着从下往上拍的前置镜头，背后是天花板灯，像一段没修过的手机自拍。先用 Nano Banana 3 按角色参考图做首帧，再用 Wan 4（HappyWan）把这个角色换进一段源视频的表演里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/seiiiiiiiiiiru/status/2130090319459016714"><img src="https://pbs.twimg.com/amplify_video_thumb/2130089295411281921/img/2gISwmGKjHh5f1PX?format=webp&amp;name=small" alt="先生成语音再驱动的自拍视频" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-016714&amp;lang=zh">先生成语音再驱动的自拍视频</a></b><br><sub>Wan · @seiiiiiiiiiiru · 🔖 75</sub><br>竖屏自拍里，年轻女子在洒满阳光的房间出镜，屋里插着一枝黄色郁金香。作者先用 SeedAudio 1.5 生成语音，再让 HappyWan 照着音频出视频，脚本到成片的流程交给 Claude Opus 5.5 和 Pika。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/Seedance_AI/comments/1vwymax/wan_30_head_to_head_comparison_on_prompt_with/"><img src="https://external-preview.redd.it/N2tma2hjZnZyYWxoMct-5mI15moaGJLoCrzFCsvH9SupiFhRRIJ9UmWZGuJU.png?format=pjpg&amp;auto=webp&amp;s=243274bd02da0be4aee089b33b3f03ec8fb19969" alt="首尔夏日随手拍，两个模型同题对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mementomori2344323-1vwymax&amp;lang=zh">首尔夏日随手拍，两个模型同题对比</a></b><br><sub>Wan 3.0 · u/mementomori2344323 · ♥ 81</sub><br>左右对照：首尔老街区里一个年轻人平常的夏日，有窄巷、小卖部和一个篮球。Wan 3.0 和 Seedance 2.5 用同一段长提示词生成，提示词就在原帖里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Diplomeme/status/2092662950633123914"><img src="https://pbs.twimg.com/amplify_video_thumb/2092661168750133248/img/weBM5s0lpXS-gNA3?format=webp&amp;name=small" alt="爆火餐厅里的自拍探店全程" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diplomeme-123914&amp;lang=zh">爆火餐厅里的自拍探店全程</a></b><br><sub>Wan 3.0 · @Diplomeme · 🔖 21</sub><br>半分钟手机自拍风探店：年轻博主从门口人群拍到落座，把端上来的菜推到镜头前点评。用 Wan 3.0（1080P）生成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/PrometheanAIX/status/2114378955180458476"><img src="https://pbs.twimg.com/amplify_video_thumb/2114372891852537856/img/JEUyIhj0vtdNrers?format=webp&amp;name=small" alt="手持跟拍曼哈顿夜游，终点是天台" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=prometheanaix-458476&amp;lang=zh">手持跟拍曼哈顿夜游，终点是天台</a></b><br><sub>Wan 3.0 · @PrometheanAIX · 🔖 1</sub><br>15 秒五场景的 Wan 3 夜游短片：一对男女穿过曼哈顿热闹的街头，上天台和朋友碰杯，以指定图片做首帧。原帖长提示词锁定了长相和穿搭，还要求不配乐。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -485,10 +780,10 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ai_lifehack55/status/2117450061915578482"><img src="https://pbs.twimg.com/amplify_video_thumb/2117449754674417664/img/ego2_NDdp_fx5cE3?format=webp&amp;name=small" alt="脚步唤醒黑白古城里的色彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_lifehack55-578482&amp;lang=zh">脚步唤醒黑白古城里的色彩</a></b><br><sub>Wan 3.0 · @ai_lifehack55 · 🔖 34</sub><br>女人每走一步，和裙子同色的三道色带就从脚下铺开，给黑白古城上色。同一套提示词放了两遍，前半段是调过的 Wan 3.0，后半段是没调过的 Seedance。</td><td width="33%" valign="top"><a href="https://x.com/churvikv/status/2115009555364975049"><img src="https://pbs.twimg.com/amplify_video_thumb/2115009204968620032/img/7l8g1eD4AVBw3o2Q?format=webp&amp;name=small" alt="贴着河面穿越到秋色中的城堡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=churvikv-975049&amp;lang=zh">贴着河面穿越到秋色中的城堡</a></b><br><sub>Wan 3.0 · @churvikv · 🔖 4</sub><br>10 秒穿越机视角：贴着碧绿河水掠过秋天的树林，再抬升到洒满阳光的童话城堡。用 Wan 3 和 GPT Image 2.5 Flare 在 ImagineArt 上制作，视频提示词在原帖里。</td><td width="33%" valign="top"><a href="https://x.com/MrDasCreates/status/2102339127123550354"><img src="https://pbs.twimg.com/amplify_video_thumb/2102337842068471808/img/J7Gj01VmzUu-WzOu?format=webp&amp;name=small" alt="夕阳海崖上的动画少女" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mrdascreates-550354&amp;lang=zh">夕阳海崖上的动画少女</a></b><br><sub>Wan 3.0 · @MrDasCreates · 🔖 4</sub><br>白裙少女迎风站在俯瞰海边村庄的山崖上，随后沿小路奔跑，镜头环绕跟拍，最后停在夕阳铺满海面的大远景。用 PixVerse 上的 Wan 3.0 生成，提示词在回复里。</td>
+<td width="33%" valign="top"><a href="https://x.com/ai_lifehack55/status/2117450061915578482"><img src="https://pbs.twimg.com/amplify_video_thumb/2117449754674417664/img/ego2_NDdp_fx5cE3?format=webp&amp;name=small" alt="脚步唤醒黑白古城里的色彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_lifehack55-578482&amp;lang=zh">脚步唤醒黑白古城里的色彩</a></b><br><sub>Wan 3.0 · @ai_lifehack55 · 🔖 34</sub><br>女人每走一步，和裙子同色的三道色带就从脚下铺开，给黑白古城上色。同一套提示词放了两遍，前半段是调过的 Wan 3.0，后半段是没调过的 Seedance。</td><td width="33%" valign="top"><a href="https://x.com/Rosey_watson/status/2125577915182301537"><img src="https://pbs.twimg.com/amplify_video_thumb/2125577722063720448/img/hnchp699PKFgPJL5?format=webp&amp;name=small" alt="骑扫帚飞越韩国宫殿与山湖" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rosey_watson-301537&amp;lang=zh">骑扫帚飞越韩国宫殿与山湖</a></b><br><sub>Wan 3.0 · @Rosey_watson · 🔖 6</sub><br>粉发黄裙的女子从宫殿庭院起飞，掠过瓦顶、奇峰和清澈山湖。Wan 3.0 生成，提示词按每 5 秒一段安排。</td><td width="33%" valign="top"><a href="https://x.com/churvikv/status/2115009555364975049"><img src="https://pbs.twimg.com/amplify_video_thumb/2115009204968620032/img/7l8g1eD4AVBw3o2Q?format=webp&amp;name=small" alt="贴着河面穿越到秋色中的城堡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=churvikv-975049&amp;lang=zh">贴着河面穿越到秋色中的城堡</a></b><br><sub>Wan 3.0 · @churvikv · 🔖 4</sub><br>10 秒穿越机视角：贴着碧绿河水掠过秋天的树林，再抬升到洒满阳光的童话城堡。用 Wan 3 和 GPT Image 2.5 Flare 在 ImagineArt 上制作，视频提示词在原帖里。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/MrDasCreates/status/2102339127123550354"><img src="https://pbs.twimg.com/amplify_video_thumb/2102337842068471808/img/J7Gj01VmzUu-WzOu?format=webp&amp;name=small" alt="夕阳海崖上的动画少女" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mrdascreates-550354&amp;lang=zh">夕阳海崖上的动画少女</a></b><br><sub>Wan 3.0 · @MrDasCreates · 🔖 4</sub><br>白裙少女迎风站在俯瞰海边村庄的山崖上，随后沿小路奔跑，镜头环绕跟拍，最后停在夕阳铺满海面的大远景。用 PixVerse 上的 Wan 3.0 生成，提示词在回复里。</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -507,10 +802,13 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 <td width="33%" valign="top"><a href="https://x.com/1littlecoder/status/2000914574338613316"><img src="https://pbs.twimg.com/amplify_video_thumb/2000914387566215168/img/5zNBJo3Qc8z_r_XC?format=webp&amp;name=small" alt="针织刀切开毛线汉堡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=1littlecoder-613316&amp;lang=zh">针织刀切开毛线汉堡</a></b><br><sub>Wan 2.6 · @1littlecoder · 🔖 330</sub><br>针织刀切开毛线汉堡，肉饼、番茄、生菜一层层露出来。这是 Wan 2.6 纯文字生成的 ASMR 小片，提示词在回复里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/TaliaAariz/status/2093213718540636649"><img src="https://pbs.twimg.com/amplify_video_thumb/2093213500445265920/img/-1mTooxT_lWPlWnR?format=webp&amp;name=small" alt="珠宝小动物一踩就变高跟鞋" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taliaaariz-636649&amp;lang=zh">珠宝小动物一踩就变高跟鞋</a></b><br><sub>Wan 3.0 · @TaliaAariz · 🔖 39</sub><br>大理石宫殿里，红宝石蜗牛、蓝宝石蜻蜓和祖母绿甲虫被脚一踩，依次变成同色系的珠宝高跟鞋。用 Wan 3.0 生成的时装 CG 短片。</td><td width="33%" valign="top"><a href="https://x.com/iam_mian7/status/2111024524313706753"><img src="https://pbs.twimg.com/amplify_video_thumb/2111023309156716544/img/0y3UarWUoRpcBSVK?format=webp&amp;name=small" alt="念力女生把踢椅背男扔进丧尸片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iam_mian7-706753&amp;lang=zh">念力女生把踢椅背男扔进丧尸片</a></b><br><sub>Wan 3.0 · @iam_mian7 · 🔖 32</sub><br>电影院里男人把鞋搭在前排椅背上，提醒了也不收，被前排女生用念力甩进银幕上的丧尸片。用 Wan 3.0 从一张首帧图往下生成，分镜按秒写。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/TanLuAI/status/2096214239815823822"><img src="https://pbs.twimg.com/amplify_video_thumb/2096209593684938752/img/zMn3it9cI-tYG8ko?format=webp&amp;name=small" alt="25 张静图剪出的定格换装" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanluai-823822&amp;lang=zh">25 张静图剪出的定格换装</a></b><br><sub>Wan 3.0 · @TanLuAI · 🔖 39</sub><br>女生踩着节拍不断换装，每套单品排在画面上方。只有开头 4 秒用 Wan 3.0 首尾帧生成视频，后面是 Codex 生成的静图按节奏剪成的定格效果。</td><td width="33%" valign="top"><a href="https://x.com/Rosey_watson/status/2122208493793153103"><img src="https://pbs.twimg.com/amplify_video_thumb/2122208408929529856/img/2L-VT1kwUhpueCgb?format=webp&amp;name=small" alt="电视里爬出个鬼，只为抢口冰淇淋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rosey_watson-153103&amp;lang=zh">电视里爬出个鬼，只为抢口冰淇淋</a></b><br><sub>Wan 3.0 · @Rosey_watson · 🔖 36</sub><br>女孩和白色波斯猫窝在沙发上吃冰淇淋，电视里突然爬出个骷髅鬼，不是来吓人的，而是来抢甜点，最后还钻回剧情里吃得很香。用 BudgetPixel 上的 Wan 3.0 生成。</td><td width="33%" valign="top"><a href="https://x.com/iam_mian7/status/2112484546734346612"><img src="https://pbs.twimg.com/amplify_video_thumb/2112484369197572096/img/YwCwmWOxuOq-sXei?format=webp&amp;name=small" alt="哥特女王在漫天南瓜灯中变身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iam_mian7-346612&amp;lang=zh">哥特女王在漫天南瓜灯中变身</a></b><br><sub>Wan 3.0 · @iam_mian7 · 🔖 33</sub><br>女巫从紫色烟雾中现身古堡，黑色长裙化作熔岩纹羽衣，漫天南瓜灯和火焰将她环绕。用 BudgetPixel 上的 Wan 3.0 按时间段分场提示词生成。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/johnAGI168/status/2092858002193707473"><img src="https://pbs.twimg.com/amplify_video_thumb/2092857812128825344/img/5CD0vIkytHOA8rIp?format=webp&amp;name=small" alt="工位卡点变装，脸始终是同一张" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=johnagi168-707473&amp;lang=zh">工位卡点变装，脸始终是同一张</a></b><br><sub>Wan 3.0 · @johnAGI168 · 🔖 155</sub><br>女生一直在工位上敲键盘，发型、眼镜、上衣和配饰跟着节拍不断切换，机位纹丝不动。Wan 3.0 只用一张参考图，靠长提示词把剪辑点藏进手部动作。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/TanLuAI/status/2096214239815823822"><img src="https://pbs.twimg.com/amplify_video_thumb/2096209593684938752/img/zMn3it9cI-tYG8ko?format=webp&amp;name=small" alt="25 张静图剪出的定格换装" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanluai-823822&amp;lang=zh">25 张静图剪出的定格换装</a></b><br><sub>Wan 3.0 · @TanLuAI · 🔖 39</sub><br>女生踩着节拍不断换装，每套单品排在画面上方。只有开头 4 秒用 Wan 3.0 首尾帧生成视频，后面是 Codex 生成的静图按节奏剪成的定格效果。</td><td width="33%" valign="top"><a href="https://x.com/Rosey_watson/status/2122208493793153103"><img src="https://pbs.twimg.com/amplify_video_thumb/2122208408929529856/img/2L-VT1kwUhpueCgb?format=webp&amp;name=small" alt="电视里爬出个鬼，只为抢口冰淇淋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rosey_watson-153103&amp;lang=zh">电视里爬出个鬼，只为抢口冰淇淋</a></b><br><sub>Wan 3.0 · @Rosey_watson · 🔖 36</sub><br>女孩和白色波斯猫窝在沙发上吃冰淇淋，电视里突然爬出个骷髅鬼，不是来吓人的，而是来抢甜点，最后还钻回剧情里吃得很香。用 BudgetPixel 上的 Wan 3.0 生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2049137646191137137"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2049137278908502016/pu/img/kAETTHLS3LcPSxRP?format=webp&amp;name=small" alt="红衣女子施法让虎斑猫飘起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-137137&amp;lang=zh">红衣女子施法让虎斑猫飘起来</a></b><br><sub>Wan 2.7 · @Just_sharon7 · 🔖 8</sub><br>约 40 秒的 Wan 2.7 挑战作品：穿红皮衣的女子掌心凝出光球，把一脸不屑的虎斑猫慢动作托到半空。分镜头提示词写在原帖里。</td><td width="33%" valign="top"><a href="https://x.com/riotboy2024/status/2092217560788000816"><img src="https://pbs.twimg.com/amplify_video_thumb/2092215626962190336/img/VSOTkTNsv8yUxFfS?format=webp&amp;name=small" alt="四款模型同题做手绘巧克力面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=riotboy2024-000816&amp;lang=zh">四款模型同题做手绘巧克力面包</a></b><br><sub>Seedance 2.5 · @riotboy2024 · 🔖 1.7k</sub><br>同一段只拍双手的六镜头烘焙提示词，分别交给 Grok、MiniMax H3、Seedance 2.5 和 Wan 3.0。作者认为 Seedance 最好，并指出 H3 跑成了实拍、Wan 擅自加了配乐。</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2108689815399281035"><img src="https://pbs.twimg.com/amplify_video_thumb/2108689245472964608/img/ZWbzEVcPE8c7yNCq?format=webp&amp;name=small" alt="玻璃碗里的草莓冰淇淋融化（四模型对比）" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-281035&amp;lang=zh">玻璃碗里的草莓冰淇淋融化（四模型对比）</a></b><br><sub>HiDream-O1-Video 1.0 · @ArtificialAnlys · ♥ 6</sub><br>从一张带薄荷叶的草莓冰淇淋照片开始，冰淇淋球像延时拍摄一样化开，变成一碗发亮的粉色液体，草莓碎块露在里面。先放 HiDream 的结果，后面是 Wan 3.0、MiniMax H3 Max 和 Dreamina Seedance 2.0。由 Artificial Analysis 发布。</td>
+<td width="33%" valign="top"><a href="https://x.com/iam_mian7/status/2112484546734346612"><img src="https://pbs.twimg.com/amplify_video_thumb/2112484369197572096/img/YwCwmWOxuOq-sXei?format=webp&amp;name=small" alt="哥特女王在漫天南瓜灯中变身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iam_mian7-346612&amp;lang=zh">哥特女王在漫天南瓜灯中变身</a></b><br><sub>Wan 3.0 · @iam_mian7 · 🔖 33</sub><br>女巫从紫色烟雾中现身古堡，黑色长裙化作熔岩纹羽衣，漫天南瓜灯和火焰将她环绕。用 BudgetPixel 上的 Wan 3.0 按时间段分场提示词生成。</td><td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2049137646191137137"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2049137278908502016/pu/img/kAETTHLS3LcPSxRP?format=webp&amp;name=small" alt="红衣女子施法让虎斑猫飘起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-137137&amp;lang=zh">红衣女子施法让虎斑猫飘起来</a></b><br><sub>Wan 2.7 · @Just_sharon7 · 🔖 8</sub><br>约 40 秒的 Wan 2.7 挑战作品：穿红皮衣的女子掌心凝出光球，把一脸不屑的虎斑猫慢动作托到半空。分镜头提示词写在原帖里。</td><td width="33%" valign="top"><a href="https://x.com/riotboy2024/status/2092217560788000816"><img src="https://pbs.twimg.com/amplify_video_thumb/2092215626962190336/img/VSOTkTNsv8yUxFfS?format=webp&amp;name=small" alt="四款模型同题做手绘巧克力面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=riotboy2024-000816&amp;lang=zh">四款模型同题做手绘巧克力面包</a></b><br><sub>Seedance 2.5 · @riotboy2024 · 🔖 1.7k</sub><br>同一段只拍双手的六镜头烘焙提示词，分别交给 Grok、MiniMax H3、Seedance 2.5 和 Wan 3.0。作者认为 Seedance 最好，并指出 H3 跑成了实拍、Wan 擅自加了配乐。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2108689815399281035"><img src="https://pbs.twimg.com/amplify_video_thumb/2108689245472964608/img/ZWbzEVcPE8c7yNCq?format=webp&amp;name=small" alt="玻璃碗里的草莓冰淇淋融化（四模型对比）" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-281035&amp;lang=zh">玻璃碗里的草莓冰淇淋融化（四模型对比）</a></b><br><sub>HiDream-O1-Video 1.0 · @ArtificialAnlys · ♥ 6</sub><br>从一张带薄荷叶的草莓冰淇淋照片开始，冰淇淋球像延时拍摄一样化开，变成一碗发亮的粉色液体，草莓碎块露在里面。先放 HiDream 的结果，后面是 Wan 3.0、MiniMax H3 Max 和 Dreamina Seedance 2.0。由 Artificial Analysis 发布。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -518,10 +816,10 @@ The camera moves left, then pushes forward to capture a person sitting on a brea
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Framer_X/status/2101324357108658433"><img src="https://pbs.twimg.com/amplify_video_thumb/2101323459963875328/img/YR5BGhcX9PjuAhLD?format=webp&amp;name=small" alt="同一段动作换机位重拍" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=framer_x-658433&amp;lang=zh">同一段动作换机位重拍</a></b><br><sub>Wan 3.0 · @Framer_X · 🔖 876</sub><br>用 Wan 3.0 的视频编辑功能，给一段拟人狼的街头动画换上近景、侧面、俯视等新机位，动作保持不变，并和原片上下对照。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/simonecanciello/status/2125999824369528973"><img src="https://pbs.twimg.com/amplify_video_thumb/2125999509339611137/img/faaVxkQ6lVSdOIB1?format=webp&amp;name=small" alt="惊讶自拍反应片段，主角可替换" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=simonecanciello-528973&amp;lang=zh">惊讶自拍反应片段，主角可替换</a></b><br><sub>Wan 3.0 · @simonecanciello · 🔖 1.1k</sub><br>戴眼镜的女生对着自拍镜头一脸惊讶。配套做法是先用 GPT Image 2.6 画角色设定图，再让 Wan 3.0 Prime 把视频里的人换成自己的 AI 角色，作者说花费约 0.2 美元。</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2132460613477789805"><img src="https://pbs.twimg.com/amplify_video_thumb/2132455861369126912/img/MWPdqE-ZVLX0ns97?format=webp&amp;name=small" alt="爆款猫咪视频原样换成另一只猫" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-789805&amp;lang=zh">爆款猫咪视频原样换成另一只猫</a></b><br><sub>Wan HappyWan · @leaf_sanren · 🔖 331</sub><br>左边是爆款原片，右边换成一只白猫，动作、运镜和剪辑点照搬。用 Codex 里的 GPT-6.3 拆解原片、按猫照做两张定妆照，再调 HappyWan 编辑模式出片，保留原声。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Framer_X/status/2101324357108658433"><img src="https://pbs.twimg.com/amplify_video_thumb/2101323459963875328/img/YR5BGhcX9PjuAhLD?format=webp&amp;name=small" alt="同一段动作换机位重拍" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=framer_x-658433&amp;lang=zh">同一段动作换机位重拍</a></b><br><sub>Wan 3.0 · @Framer_X · 🔖 876</sub><br>用 Wan 3.0 的视频编辑功能，给一段拟人狼的街头动画换上近景、侧面、俯视等新机位，动作保持不变，并和原片上下对照。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/3DVR3/status/2130308922707997087"><img src="https://pbs.twimg.com/amplify_video_thumb/2130307674533449728/img/G-i8aXL7SUfWi8gS?format=webp&amp;name=small" alt="Blender 灰模预演重绘成写实科幻" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=3dvr3-997087&amp;lang=zh">Blender 灰模预演重绘成写实科幻</a></b><br><sub>Wan 4.0 · @3DVR3 · 🔖 255</sub><br>上下分屏对照，上面是 Blender 粗模预演，下面是写实版：巨型机器人冲出机库，飞过空间站和黑洞，最后画面落到小卧室里一个戴 VR 头显的人身上。预演由 Claude Opus 5.5 做，再用 Wan 4.0 视频转视频重绘。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/simonecanciello/status/2125999824369528973"><img src="https://pbs.twimg.com/amplify_video_thumb/2125999509339611137/img/faaVxkQ6lVSdOIB1?format=webp&amp;name=small" alt="惊讶自拍反应片段，主角可替换" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=simonecanciello-528973&amp;lang=zh">惊讶自拍反应片段，主角可替换</a></b><br><sub>Wan 3.0 · @simonecanciello · 🔖 1.1k</sub><br>戴眼镜的女生对着自拍镜头一脸惊讶。配套做法是先用 GPT Image 2.6 画角色设定图，再让 Wan 3.0 Prime 把视频里的人换成自己的 AI 角色，作者说花费约 0.2 美元。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/hulipanpan1/status/2133088103388631281"><img src="https://pbs.twimg.com/amplify_video_thumb/2133087344467337216/img/MrOrbgmFEGbpBLxR?format=webp&amp;name=small" alt="用自家橘猫翻拍爆款视频" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hulipanpan1-631281&amp;lang=zh">用自家橘猫翻拍爆款视频</a></b><br><sub>Wan HappyWan · @hulipanpan1 · 🔖 188</sub><br>自家橘猫连同分身在白底上翻拍一条抖音爆款，动作、运镜和原声都照搬。用 GPT-6.3 Astra 根据生活照做两张定妆照，再调 HappyWan 编辑模式生成，花了约 2 美元，完整提示词在帖里。</td><td width="33%" valign="top"><a href="https://x.com/op7418/status/1949831628244525088"><img src="https://pbs.twimg.com/amplify_video_thumb/1949830554029080576/img/cFWJC69nl9UMLxgI?format=webp&amp;name=small" alt="图上写指令，牛群边牧照着动" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-525088&amp;lang=zh">图上写指令，牛群边牧照着动</a></b><br><sub>Wan 2.2 · @op7418 · 🔖 93</sub><br>先是一段粉色背景的卡通示例，接着是写了编号指令和箭头的雾中牧场图，Wan 2.2 照着让牛往前走、边牧跑出来。作者是在试 Veo 3 刚流行起来的图上标注玩法。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2132460613477789805"><img src="https://pbs.twimg.com/amplify_video_thumb/2132455861369126912/img/MWPdqE-ZVLX0ns97?format=webp&amp;name=small" alt="爆款猫咪视频原样换成另一只猫" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-789805&amp;lang=zh">爆款猫咪视频原样换成另一只猫</a></b><br><sub>Wan HappyWan · @leaf_sanren · 🔖 331</sub><br>左边是爆款原片，右边换成一只白猫，动作、运镜和剪辑点照搬。用 Codex 里的 GPT-6.3 拆解原片、按猫照做两张定妆照，再调 HappyWan 编辑模式出片，保留原声。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/hulipanpan1/status/2133088103388631281"><img src="https://pbs.twimg.com/amplify_video_thumb/2133087344467337216/img/MrOrbgmFEGbpBLxR?format=webp&amp;name=small" alt="用自家橘猫翻拍爆款视频" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hulipanpan1-631281&amp;lang=zh">用自家橘猫翻拍爆款视频</a></b><br><sub>Wan HappyWan · @hulipanpan1 · 🔖 188</sub><br>自家橘猫连同分身在白底上翻拍一条抖音爆款，动作、运镜和原声都照搬。用 GPT-6.3 Astra 根据生活照做两张定妆照，再调 HappyWan 编辑模式生成，花了约 2 美元，完整提示词在帖里。</td><td width="33%" valign="top"><a href="https://x.com/op7418/status/1949831628244525088"><img src="https://pbs.twimg.com/amplify_video_thumb/1949830554029080576/img/cFWJC69nl9UMLxgI?format=webp&amp;name=small" alt="图上写指令，牛群边牧照着动" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-525088&amp;lang=zh">图上写指令，牛群边牧照着动</a></b><br><sub>Wan 2.2 · @op7418 · 🔖 93</sub><br>先是一段粉色背景的卡通示例，接着是写了编号指令和箭头的雾中牧场图，Wan 2.2 照着让牛往前走、边牧跑出来。作者是在试 Veo 3 刚流行起来的图上标注玩法。</td>
 </tr>
 </table>
 

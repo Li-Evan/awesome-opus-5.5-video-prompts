@@ -1,0 +1,37 @@
+model: ltx
+source_name: Hugging Face Diffusers LTX-2 docs
+source_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md
+license: Apache-2.0
+license_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: ltx-diffusers-001
+  title: Astronaut hatching from an egg on the Moon
+  title_zh: 宇航员在月球上破壳而出
+  category: story
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - camera
+  - onetake
+  note: Low-gravity dust, parallax between foreground and stars and a slow push-in are all spelled out, so a surreal subject still reads as film.
+  note_zh: 低重力扬尘、前景与星空的视差、缓慢推镜都写清楚，超现实题材也有电影质感。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L390
+  prompt: An astronaut hatches from a fragile egg on the surface of the Moon, the shell cracking and peeling apart in gentle low-gravity motion. Fine lunar dust lifts and drifts outward with each movement, floating in slow arcs before settling back onto the ground. The astronaut pushes free in a deliberate, weightless motion, small fragments of the egg tumbling and spinning through the air. In the background, the deep darkness of space subtly shifts as stars glide with the camera's movement, emphasizing vast depth and scale. The camera performs a smooth, cinematic slow push-in, with natural parallax between the foreground dust, the astronaut, and the distant starfield. Ultra-realistic detail, physically accurate low-gravity motion, cinematic lighting, and a breath-taking, movie-like shot.
+  prompt_zh: 月球表面，一名宇航员从一枚易碎的蛋中破壳而出，蛋壳在低重力下缓缓裂开、剥落。每个动作都扬起细细的月尘，向外飘散，划出缓慢的弧线后落回地面。宇航员以从容的失重动作挣脱出来，细小的蛋壳碎片在空中翻滚旋转。背景里，随着镜头移动，深邃的太空微微变化，星星随之滑动，凸显出辽阔的纵深与尺度。镜头做一个平滑的电影感慢推，前景的尘埃、宇航员和远处星野之间有自然的视差。超写实细节、符合物理的低重力运动、电影级布光，如大片般令人屏息的一镜。
+- id: ltx-diffusers-002
+  title: Sunny highway cuts to a snowy mountain road
+  title_zh: 晴天公路切到雪中山路
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - transition
+  note: Chains two descriptions with "And then the camera switch to", a plain way to ask for a hard change of scene inside one clip.
+  note_zh: 用 “And then the camera switch to” 串起两段描述，直白地要求片中切换场景。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L314
+  prompt: The video depicts a long, straight highway stretching into the distance, flanked by metal guardrails. The road is divided into multiple lanes, with a few vehicles visible in the far distance. The surrounding landscape features dry, grassy fields on one side and rolling hills on the other. The sky is mostly clear with a few scattered clouds, suggesting a bright, sunny day. And then the camera switch to a winding mountain road covered in snow, with a single vehicle traveling along it. The road is flanked by steep, rocky cliffs and sparse vegetation. The landscape is characterized by rugged terrain and a river visible in the distance. The scene captures the solitude and beauty of a winter drive through a mountainous region.
+  prompt_zh: 画面是一条笔直的长公路伸向远方，两侧是金属护栏。路面分为多条车道，远处能看到几辆车。周围的地貌，一侧是干燥的草地，另一侧是起伏的丘陵。天空基本晴朗，飘着几朵云，看得出是个阳光明媚的日子。然后镜头切换到一条被雪覆盖的蜿蜒山路，只有一辆车在行驶。道路两侧是陡峭的岩壁和稀疏的植被。地形崎岖，远处能看到一条河。画面呈现出冬日穿行山区的孤寂与壮美。

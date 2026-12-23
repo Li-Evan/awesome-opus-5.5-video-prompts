@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- X serves video previews only to requests without a third-party referrer; nothing is re-hosted. -->
 <meta name="referrer" content="no-referrer">
-<title>Awesome AI Video Prompts · 1869 cases, 70 models</title>
-<meta name="description" content="1869 real AI video cases, each linked to the creator's own post, with notes on how it was made; profiles of 70 video and code models; 561 copy-ready prompts.">
+<title>Awesome AI Video Prompts · 3921 cases, 70 models</title>
+<meta name="description" content="3921 real AI video cases, each linked to the creator's own post, with notes on how it was made; profiles of 70 video and code models; 870 copy-ready prompts.">
 <link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/">
 <link rel="alternate" type="application/atom+xml" title="Awesome AI Video Prompts" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Awesome AI Video Prompts">
-<meta property="og:description" content="1869 real cases, 70 models. Every model, every frame.">
+<meta property="og:description" content="3921 real cases, 70 models. Every model, every frame.">
 <meta property="og:url" content="https://li-evan.github.io/awesome-opus-5.5-video-prompts/">
 <meta property="og:image" content="https://li-evan.github.io/awesome-opus-5.5-video-prompts/site/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://pbs.twimg.com">
+<link rel="preload" href="site/data.json" as="fetch" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -82,36 +83,38 @@ nav.jump a,.tc,.langs button{white-space:nowrap}
 .strip::before,.strip::after{content:"";display:block;height:14px;background:radial-gradient(circle at 9px 7px,var(--ink) 2.8px,transparent 3.2px) 0 0/20px 14px}
 .reel-track{display:flex;width:max-content;animation:drift 140s linear infinite}
 .strip:hover .reel-track,.strip:focus-within .reel-track{animation-play-state:paused}
-.reel-track button{position:relative;flex:none;width:192px;aspect-ratio:16/9;margin-right:6px;padding:0;border:0;border-radius:4px;overflow:hidden;background:var(--panel-2);cursor:pointer}
+.reel-track button{position:relative;flex:none;width:168px;aspect-ratio:16/9;margin-right:6px;padding:0;border:0;border-radius:4px;overflow:hidden;background:var(--panel-2);cursor:pointer}
+/* a second row runs the other way, so the first screen shows a good spread of real work */
+.reel-track.rev{margin-top:6px;animation-direction:reverse;animation-duration:170s}
 .reel-track img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.82);transition:filter .2s}
 .reel-track button:hover img,.reel-track button:focus-visible img{filter:none}
 .reel-track b{position:absolute;left:6px;bottom:6px;max-width:calc(100% - 12px);font:500 10px/1 var(--mono);letter-spacing:.04em;color:var(--text);background:rgba(11,10,9,.72);padding:3px 6px;border-radius:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @keyframes drift{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.reel-track{animation:none}.strip{overflow-x:auto}}
-#strip .reel-track{min-height:108px}.cast-row{min-height:102px}.seg:empty{visibility:hidden}.viewfinder:has(#vf-title:empty) .cap{visibility:hidden}
-@media (max-width:640px){#strip .reel-track{min-height:83px}}
+#strip .reel-track{min-height:95px}.cast-row{min-height:102px}.seg:empty{visibility:hidden}.viewfinder:has(#vf-title:empty) .cap{visibility:hidden}
+@media (max-width:640px){#strip .reel-track{min-height:83px}.reel-track.rev{display:none}}
 @media (max-width:640px){.reel-track button{width:148px}}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);grid-template-areas:"head reel" "body reel";grid-template-rows:auto auto;column-gap:56px;align-content:center;align-items:start;padding-top:64px;padding-bottom:52px}
+.hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);grid-template-areas:"head reel" "body reel";grid-template-rows:auto auto;column-gap:56px;align-content:center;align-items:start;padding-top:clamp(20px,3.6vh,64px);padding-bottom:clamp(18px,3vh,52px)}
 .hero>*{min-width:0}.h-head{grid-area:head;align-self:end}.h-body{grid-area:body}.h-reel{grid-area:reel;align-self:center}
 @media (max-width:900px){.hero{grid-template-columns:1fr;grid-template-areas:"head" "body" "reel";row-gap:24px;padding-top:40px}}
 @media (max-width:640px){.hero{grid-template-areas:"head" "reel" "body";row-gap:18px;padding-top:24px}.h-head h1.title{margin:14px 0 0}}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .eyebrow i{display:inline-block;width:34px;height:1px;background:var(--tally)}
-h1.title{font-family:var(--display);font-weight:500;font-size:clamp(46px,6.2vw,88px);line-height:.98;letter-spacing:-.02em;margin:22px 0 24px;font-variation-settings:"opsz" 24}
+h1.title{font-family:var(--display);font-weight:500;font-size:clamp(46px,min(6.2vw,8.2vh),88px);line-height:.98;letter-spacing:-.02em;margin:clamp(12px,1.8vh,22px) 0 clamp(14px,2vh,24px);font-variation-settings:"opsz" 24}
 h1.title em{font-style:italic;color:var(--tally);font-weight:500}
-html[lang="zh"] h1.title{font-weight:700;letter-spacing:.01em;line-height:1.14;font-size:clamp(42px,5.8vw,80px)}
+html[lang="zh"] h1.title{font-weight:700;letter-spacing:.01em;line-height:1.14;font-size:clamp(42px,min(5.8vw,7.6vh),80px)}
 html[lang="zh"] h1.title em{font-style:normal}
 h1.title .l2{display:block;margin-top:.3em;font-variation-settings:"opsz" 12;font-size:.42em;line-height:1.2;font-style:italic;font-weight:400;color:var(--cream)}
 html[lang="zh"] h1.title .l2{font-style:normal;font-weight:500;font-size:.44em;letter-spacing:.02em}
-.lede{font-size:17px;color:var(--text-2);max-width:600px;margin:0 0 28px}
+.lede{font-size:17px;color:var(--text-2);max-width:600px;margin:0 0 clamp(14px,2.2vh,28px)}
 .lede b{color:var(--text)}
 .slate{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;border:1px solid var(--line-2);border-radius:12px;overflow:hidden;max-width:max-content}
 .slate>*{padding:12px 22px;border-right:1px solid var(--line-2);text-decoration:none;color:inherit}
 .slate>:last-child{border-right:0}
 .slate a:hover{background:var(--panel)}.slate a:hover span{color:var(--text)}
-.hsearch{display:flex;align-items:center;gap:10px;max-width:600px;margin-top:22px;padding:5px 5px 5px 16px;border:1px solid var(--line-2);border-radius:999px;background:var(--panel)}
+.hsearch{display:flex;align-items:center;gap:10px;max-width:600px;margin-top:clamp(12px,1.8vh,22px);padding:5px 5px 5px 16px;border:1px solid var(--line-2);border-radius:999px;background:var(--panel)}
 .hsearch:focus-within{border-color:var(--text-2)}
 .hsearch svg{width:17px;height:17px;flex:none;stroke:var(--muted);fill:none;stroke-width:2}
 .hsearch input{flex:1;min-width:0;background:none;border:0;outline:0;font-size:15.5px}
@@ -195,6 +198,9 @@ select.sel{height:44px;background:var(--panel);border:1px solid var(--line-2);bo
 .fbtn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2}
 .fbtn b{min-width:18px;height:18px;border-radius:9px;background:var(--tally);color:#170904;font-size:11px;display:grid;place-items:center;font-family:var(--mono)}
 .fbtn[aria-expanded="true"]{border-color:var(--text)}
+.fbtn.auto svg{fill:currentColor;stroke:none}.fbtn.auto[aria-pressed="true"] .play,.fbtn.auto[aria-pressed="false"] .pause{display:none}
+.fbtn.auto[aria-pressed="false"]{color:var(--muted)}
+@media (hover:none),(prefers-reduced-motion:reduce){.fbtn.auto{display:none}}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .cast-row.fade-r,.chips.fade-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent)}
@@ -584,10 +590,10 @@ dialog .toast{bottom:28px}
     <div class="h-body">
       <p class="lede" data-i-html="lede"></p>
       <div class="slate" aria-label="Stats" data-i-aria="aria_stats">
-        <a href="#gallery"><b>1869</b><span data-i="s_cases">cases</span></a>
+        <a href="#gallery"><b>3921</b><span data-i="s_cases">cases</span></a>
         <a href="#models"><b>70</b><span data-i="s_models">models</span></a>
-        <div><b>1177</b><span data-i="s_creators">creators</span></div>
-        <a href="?a=full#gallery" data-full><b>561</b><span data-i="s_prompts">copy-ready</span></a>
+        <div><b>2018</b><span data-i="s_creators">creators</span></div>
+        <a href="?a=full#gallery" data-full><b>870</b><span data-i="s_prompts">copy-ready</span></a>
       </div>
       <form class="hsearch" id="hsearch" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -608,7 +614,7 @@ dialog .toast{bottom:28px}
     </div>
   </div>
 
-  <div class="strip" id="strip"><div class="reel-track"></div></div>
+  <div class="strip" id="strip"><div class="reel-track"></div><div class="reel-track rev"></div></div>
 
   <div class="wrap cast">
     <div class="cast-head"><h2 data-i="cast">Cast: pick a model</h2><span class="cast-tools"><button type="button" class="arrow" data-cast="-1" aria-label="Previous models" data-i-aria="aria_prev_models">‹</button><button type="button" class="arrow" data-cast="1" aria-label="Next models" data-i-aria="aria_next_models">›</button><a href="#models" data-i="compare">Compare specs →</a></span></div>
@@ -631,6 +637,7 @@ dialog .toast{bottom:28px}
           <option value="random" data-i="sort_random">Shuffle</option>
         </select>
         <button class="fbtn" id="fbtn" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span data-i="filters">Filters</span><b id="fcount" hidden>0</b></button>
+        <button class="fbtn auto" id="autobtn" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M8 5.5v13l10-6.5z"/><path class="pause" d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg><span data-i="autoplay">Autoplay</span></button>
       </div>
       <div class="chips" id="cats" role="group" aria-label="Category" data-i-aria="aria_category"></div>
       <div class="drawer" id="drawer" hidden></div>
@@ -722,7 +729,7 @@ dialog .toast{bottom:28px}
     </div>
     <div class="stage">
       <div class="player" id="d-player"></div>
-      <div class="strip"><span id="d-by"></span><span><button id="d-save" type="button" aria-pressed="false"></button> &nbsp; <button id="d-share" data-i="share">Copy link</button> &nbsp; <a id="d-watch" target="_blank" rel="noopener" data-i="watch" hidden>Watch the video ↗</a> &nbsp; <a id="d-link" target="_blank" rel="noopener"></a></span></div>
+      <div class="strip"><span id="d-by"></span><span><button id="d-save" type="button" aria-pressed="false"></button> &nbsp; <button id="d-share" data-i="share">Copy link</button> &nbsp; <a id="d-watch" target="_blank" rel="noopener" data-i="watch" hidden>Watch the video ↗</a> &nbsp; <a id="d-code" target="_blank" rel="noopener" data-i="src_code" hidden>Source code ↗</a> &nbsp; <a id="d-demo" target="_blank" rel="noopener" data-i="live_demo" hidden>Live demo ↗</a> &nbsp; <a id="d-link" target="_blank" rel="noopener"></a></span></div>
     </div>
     <div class="script">
       <header>
@@ -759,12 +766,12 @@ const I18N = {
     star:"Star on GitHub", hsearch:"A model, a style or a scene…", go:"Search", tries:"opus 5.6|anime fight|product ad|ink wash|one take|claude copy-ready", cast_count:"{c} cases · {o} official samples", no_full:"Video-model posts rarely include the full prompt", tp_hit:"Template", aria_sections:"Sections", aria_language:"Language", aria_stats:"Stats", aria_search:"Search", aria_prev_models:"Previous models", aria_next_models:"Next models", aria_engine:"Engine", aria_sort:"Sort", aria_category:"Category", aria_templates:"Templates", aria_move_families:"Camera move families", aria_prev:"Previous", aria_next:"Next", aria_close:"Close", aria_clip:"Clip {n}", hsearch_short:"Model, style or scene…", show_n:"Show {n} results", mat_more:"All {n} models", nav_gallery:"Gallery", nav_models:"Models", nav_craft:"Craft", nav_tools:"Tools",
     eyebrow:"Awesome list · AI video prompts",
     title:'Every model.<br><em>Every frame.</em><span class="l2">See how they were really made.</span>',
-    lede:'<b>{n} real cases</b> and profiles of <b>{all} models</b>. Each case links to the creator\'s own post and says how it was made, nearly always with a preview; {pc} creator prompts and {po} official examples are ready to copy, plus {r} labelled rewrites written from the footage. From video models like Veo, Kling and Seedance to Claude writing every frame as code.',
+    lede:'Every case links the creator\'s own post and says how it was made, nearly always with a preview. Creator prompts, official examples and {r} labelled rewrites are ready to copy: from Veo, Kling and Seedance to Claude writing every frame as code.',
     s_cases:"cases", s_models:"models", s_creators:"creators", s_prompts:"prompts to copy",
     view:"View case", cast:"Cast · pick a model", compare:"Compare specs →",
     search:"Search: model, look, camera move, creator…", filters:"Filters",
-    sort_featured:"Featured", sort_saves:"Most saved", sort_views:"Most viewed", sort_likes:"Most liked", sort_new:"Newest", sort_random:"Shuffle", sort_match:"Best match",
-    f_ver:"Version", f_tool:"Made with", f_plat:"Source", plat_official:"Official examples", by_more:"More by {a}",
+    sort_featured:"Featured", sort_saves:"Most saved", sort_views:"Most viewed", sort_likes:"Most liked", sort_new:"Newest", sort_random:"Shuffle", sort_match:"Best match", autoplay:"Autoplay",
+    f_ver:"Version", f_link:"Also open", link_code:"Source code", link_demo:"Live demo", src_code:"Source code ↗", live_demo:"Live demo ↗", f_tool:"Made with", f_plat:"Source", plat_official:"Official examples", by_more:"More by {a}",
     eng_all:"All", eng_generate:"Video models", eng_code:"Code-rendered",
     f_model:"Model", f_style:"Look", f_tech:"Technique", f_mode:"Input", f_access:"Prompt", f_kind:"Prompt style", f_lang:"Language", f_len:"Length", f_ratio:"Shape",
     all:"All", more:"Show more", shown:"Showing {a} of {b}", results_all:"Cases and official examples", results_f:"{n} matching cases",
@@ -795,12 +802,12 @@ const I18N = {
     star:"去 GitHub 点星", hsearch:"搜模型、画风、场景……", go:"搜索", tries:"opus 5.6|雨夜打斗|产品广告|水墨|一镜到底|claude 可复制", cast_count:"{c} 个案例 · {o} 条官方示例", no_full:"视频模型的帖子很少附完整提示词", tp_hit:"模板", aria_sections:"栏目", aria_language:"语言", aria_stats:"数据", aria_search:"搜索", aria_prev_models:"上一批模型", aria_next_models:"下一批模型", aria_engine:"引擎", aria_sort:"排序", aria_category:"分类", aria_templates:"模板", aria_move_families:"运镜类别", aria_prev:"上一个", aria_next:"下一个", aria_close:"关闭", aria_clip:"第 {n} 段", hsearch_short:"搜模型、画风、场景……", show_n:"查看 {n} 个结果", mat_more:"全部 {n} 个模型", nav_gallery:"画廊", nav_models:"模型", nav_craft:"手法", nav_tools:"工具",
     eyebrow:"Awesome 列表 · AI 视频提示词",
     title:'每个模型，<br><em>每一帧。</em><span class="l2">看看别人到底是怎么做出来的。</span>',
-    lede:'<b>{n} 个真实案例，{all} 个模型档案</b>。每个案例都链到作者本人的原帖、写明做法，绝大多数还配预览；{pc} 条作者原提示词、{po} 条官方示例可以直接复制，另有 {r} 条本站看片仿写（已标明）。从 Veo、可灵、Seedance 这些视频模型，到写代码画出每一帧的 Claude。',
+    lede:'每个案例都链到作者原帖、写明做法，绝大多数带预览。作者原提示词、官方示例和 {r} 条本站看片仿写（已标明）都能直接复制。从 Veo、可灵、Seedance，到写代码画出每一帧的 Claude。',
     s_cases:"个案例", s_models:"个模型", s_creators:"位创作者", s_prompts:"条可复制提示词",
     view:"看这个案例", cast:"演员表 · 挑一个模型", compare:"对比规格 →",
     search:"搜模型、画风、运镜、作者…", filters:"筛选",
-    sort_featured:"精选优先", sort_saves:"收藏最多", sort_views:"浏览最多", sort_likes:"点赞最多", sort_new:"最新", sort_random:"随机看看", sort_match:"最相关",
-    f_ver:"版本", f_tool:"用到的工具", f_plat:"来源", plat_official:"官方示例", by_more:"{a} 的全部作品",
+    sort_featured:"精选优先", sort_saves:"收藏最多", sort_views:"浏览最多", sort_likes:"点赞最多", sort_new:"最新", sort_random:"随机看看", sort_match:"最相关", autoplay:"自动播放",
+    f_ver:"版本", f_link:"还能打开", link_code:"有源码", link_demo:"能在线玩", src_code:"源码 ↗", live_demo:"在线体验 ↗", f_tool:"用到的工具", f_plat:"来源", plat_official:"官方示例", by_more:"{a} 的全部作品",
     eng_all:"全部", eng_generate:"视频模型", eng_code:"代码成片",
     f_model:"模型", f_style:"画风", f_tech:"手法", f_mode:"输入", f_access:"提示词", f_kind:"写法", f_lang:"语言", f_len:"时长", f_ratio:"画幅",
     all:"全部", more:"加载更多", shown:"显示 {a} / {b}", results_all:"案例与官方示例", results_f:"找到 {n} 个",
@@ -834,8 +841,8 @@ const $ = s => document.querySelector(s);
 const store = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const params = new URLSearchParams(location.search);
 const REPO_URL = "https://github.com/Li-Evan/awesome-opus-5.5-video-prompts";
-const KEYS = {q:"q", m:"model", v:"ver", c:"cat", s:"style", t:"tech", tl:"tool", md:"mode", a:"access", k:"kind", pl:"plang", d:"len", r:"ratio", e:"engine", pf:"plat", u:"by", mv:"mv", tp:"tpl"};
-const FILTER_KEYS = ["model","ver","style","tech","tool","mode","access","kind","plang","len","ratio","plat","by","mv","tpl"];
+const KEYS = {q:"q", m:"model", v:"ver", c:"cat", s:"style", t:"tech", tl:"tool", md:"mode", ln:"link", a:"access", k:"kind", pl:"plang", d:"len", r:"ratio", e:"engine", pf:"plat", u:"by", mv:"mv", tp:"tpl"};
+const FILTER_KEYS = ["model","ver","style","tech","tool","link","mode","access","kind","plang","len","ratio","plat","by","mv","tpl"];
 let SEED = (Math.random() * 1e9) | 0;
 const LEN = {s10: {en: "Up to 10 s", zh: "10 秒内"}, s30: {en: "10–30 s", zh: "10–30 秒"}, s60: {en: "30–60 s", zh: "30–60 秒"}, long: {en: "Over 1 min", zh: "1 分钟以上"}};
 const RATIO = {wide: {en: "Landscape", zh: "横屏"}, tall: {en: "Vertical", zh: "竖屏"}, square: {en: "Square", zh: "方形"}};
@@ -949,7 +956,8 @@ function haystack(e){
     m.name, m.name_zh, m.vendor, m.vendor_zh, e.version ? `${m.name} ${e.version}` : "", e.model, ...(e.tools || []).map(k => DATA.tools[k] || k),
     c.title, c.title_zh, ...(c.words || []), ...facet(DATA.styles, e.styles), ...facet(DATA.techniques, e.techniques),
     DATA.modes[e.mode]?.en, DATA.modes[e.mode]?.zh, (e.tools || []).join(" "), e.platform, e.handle, ...nameAlso(e), vertical(e.media) ? "vertical 竖屏" : "",
-    e.maker ? "maker demo official demo 厂商演示 官方演示" : "", e.open ? "official sample 官方示例" : ""].filter(Boolean).join(" ")));
+    e.maker ? "maker demo official demo 厂商演示 官方演示" : "", e.open ? "official sample 官方示例" : "",
+    e.code_url ? "source code github 源码 开源代码" : "", e.demo_url ? "live demo playable 在线体验 在线玩" : ""].filter(Boolean).join(" ")));
 }
 // What is on screen, without model or vendor names (a model called PAN is not a pan shot): camera moves and templates match on this.
 function matter(e){
@@ -994,6 +1002,7 @@ const match = {
   // a version belongs to the case's own model, not to the others it was compared with
   ver: (e, v) => e.version === v && (!state.model || e.model === state.model), tool: (e, v) => (e.tools || []).includes(v), plat: (e, v) => platOf(e) === v, by: (e, v) => authorOf(e) === v,
   style: (e, v) => (e.styles || []).includes(v), tech: (e, v) => (e.techniques || []).includes(v),
+  link: (e, v) => v === "code" ? !!e.code_url : !!e.demo_url,
   mode: (e, v) => e.mode === v, access: (e, v) => v === "remix" ? !!e.remix : e.access === v, kind: (e, v) => e.kind === v,
   len: (e, v) => lenOf(e) === v, ratio: (e, v) => ratioOf(e) === v,
   plang: (e, v) => v === "other" ? !["en","zh"].includes(e.prompt_lang) && !!e.prompt_lang : e.prompt_lang === v,
@@ -1351,7 +1360,7 @@ function syncURL(){
 }
 function applyI18n(){
   document.documentElement.lang = state.lang;
-  const stats = DATA ? DATA.stats : {n:"1869", all:"70", p:"561", pc:"314", po:"247", r:"916"};
+  const stats = DATA ? DATA.stats : {n:"3921", all:"70", p:"870", pc:"313", po:"557", r:"2788"};
   document.querySelectorAll("[data-i]").forEach(el => el.textContent = t(el.dataset.i));
   document.querySelectorAll("[data-i-html]").forEach(el => el.innerHTML = t(el.dataset.iHtml, {...stats, d: DATA ? DATA.updated : "2026-12-22"}));
   document.querySelectorAll("[data-i-ph]").forEach(el => {
@@ -1396,6 +1405,8 @@ function renderFilters(){
   groups.push([t("f_plat"), Object.keys(pc).sort((a,b) => pc[b]-pc[a]).map(k => chip("plat", k, esc(platName(k)), pc[k], state.plat === k))]);
   const [tc] = counts("tool", e => e.tools);
   groups.push([t("f_tool"), Object.keys(tc).filter(k => tc[k] > 2 || state.tool === k).sort((a,b) => tc[b]-tc[a]).slice(0, 24).map(k => chip("tool", k, esc(DATA.tools[k] || k), tc[k], state.tool === k))]);
+  const [kc] = counts("link", e => [e.code_url && "code", e.demo_url && "demo"].filter(Boolean));
+  groups.push([t("f_link"), ["code", "demo"].filter(k => kc[k] || state.link === k).map(k => chip("link", k, t("link_" + k), kc[k] || 0, state.link === k))]);
   const [mc] = counts("model", modelsOf), first = [];
   first.push([t("f_model"), DATA.models.filter(m => mc[m.slug]).sort((a,b) => mc[b.slug]-mc[a.slug]).map(m => chip("model", m.slug, esc(mname(m)), mc[m.slug], state.model === m.slug, m.color))]);
   if (state.model) {
@@ -1436,6 +1447,7 @@ function renderActive(){
   if (state.plang) add("plang", state.plang === "other" ? (state.lang === "zh" ? "其他语言" : "Other languages") : lab(DATA.langs[state.plang]));
   if (state.ver) add("ver", `${t("f_ver")} ${state.ver}`);
   if (state.tool) add("tool", DATA.tools[state.tool] || state.tool);
+  if (state.link) add("link", t("link_" + state.link));
   if (state.plat) add("plat", platName(state.plat));
   if (state.by) add("by", t("by_more", {a: state.by}));
   if (state.mv) add("mv", `${t("mv_f")}${t("colon")}${L(moveById(state.mv) || {name: state.mv}, "name")}`);
@@ -1495,6 +1507,7 @@ function renderGrid(){
   $("#grid").innerHTML = shown.length ? shown.map((e, i) => (i === firstNear && i ? `<div class="near-sep">${t("near_h")}</div>` : "") + card(e, i)).join("") : emptyState();
   $("#more").hidden = shown.length >= LIST.length;
   $("#grid").querySelectorAll("[data-still]").forEach(f => stills.observe(f));
+  watchGrid();
   renderTemplateHits();
   renderActive();
   syncURL();
@@ -1553,9 +1566,25 @@ function playPreview(frame){
   v.play().then(() => frame.classList.add("playing")).catch(() => {});
 }
 function startPreview(frame){ if (!matchMedia("(hover:none)").matches) playPreview(frame); }
+// Desktop: the cards mostly on screen play muted, a few at a time; the button turns this off and is remembered.
+let autoOn = store.get("aovp-autoplay") !== "0", autoTimer = 0, rolling = new Set();
+const inView = new Set();
+const autoAllowed = () => autoOn && !document.hidden && !$("#dlg").open && !$("#mdl").open && !navigator.connection?.saveData
+  && !matchMedia("(hover:none)").matches && !matchMedia("(prefers-reduced-motion:reduce)").matches;
+const autoSeen = new IntersectionObserver(es => { es.forEach(x => x.intersectionRatio >= .6 ? inView.add(x.target) : inView.delete(x.target)); scheduleAuto(); }, {threshold: [0, .6]});
+function scheduleAuto(){ clearTimeout(autoTimer); autoTimer = setTimeout(syncAuto, 220); }
+function syncAuto(){
+  const next = new Set(autoAllowed() ? [...inView].filter(f => f.isConnected)
+    .map(f => [f.getBoundingClientRect(), f]).sort((a, b) => a[0].top - b[0].top || a[0].left - b[0].left).slice(0, 9).map(x => x[1]) : []);
+  for (const f of rolling) if (!next.has(f) && !f.closest(".card")?.matches(":hover")) stopPreview(f);
+  for (const f of next) playPreview(f);
+  rolling = next;
+}
+function watchGrid(){ autoSeen.disconnect(); inView.clear(); rolling.clear(); $("#grid").querySelectorAll(".frame[data-v]:not([data-v=''])").forEach(f => autoSeen.observe(f)); scheduleAuto(); }
+document.addEventListener("visibilitychange", scheduleAuto);
 function stopPreview(frame){ const v = frame.querySelector("video"); if (v) v.pause(); frame.classList.remove("playing"); }
 $("#grid").addEventListener("pointerover", ev => { const c = ev.target.closest(".card"); if (!c) return; clearTimeout(hoverTimer); hoverTimer = setTimeout(() => startPreview(c.querySelector(".frame")), 140); });
-$("#grid").addEventListener("pointerout", ev => { const c = ev.target.closest(".card"); if (!c || c.contains(ev.relatedTarget)) return; clearTimeout(hoverTimer); stopPreview(c.querySelector(".frame")); });
+$("#grid").addEventListener("pointerout", ev => { const c = ev.target.closest(".card"); if (!c || c.contains(ev.relatedTarget)) return; clearTimeout(hoverTimer); const f = c.querySelector(".frame"); if (!rolling.has(f)) stopPreview(f); });
 $("#grid").addEventListener("click", ev => {
   const g = ev.target.closest("[data-suggest]"); if (g) { state.q = g.dataset.suggest; $("#q").value = state.q; refresh(); return; }
   const c = ev.target.closest(".card"); if (c) { VIEW = LIST; openEntry(+c.dataset.i); }
@@ -1672,6 +1701,7 @@ function openEntry(i){
   const plat = e.open ? "" : ({reddit:"Reddit", linuxdo:"LINUX DO", bilibili:state.lang === "zh" ? "B 站" : "Bilibili", youtube:"YouTube", xhs:"小红书", web:""})[e.platform];
   $("#d-link").textContent = e.open ? `${e.source} ↗` : plat ? t("open_on", {p: plat}) : t("open_post");
   $("#d-watch").hidden = !e.watch_url; if (e.watch_url) $("#d-watch").href = e.watch_url;
+  for (const [id, url] of [["#d-code", e.code_url], ["#d-demo", e.demo_url]]) { $(id).hidden = !url; if (url) $(id).href = url; }
   const src = m.video_hd || m.video, bvid = e.platform === "bilibili" && (e.url.match(/BV[0-9A-Za-z]{10}/) || [])[0];
   const ytid = e.platform === "youtube" && (e.url.match(/(?:[?&]v=|youtu\.be\/|\/shorts\/|\/live\/|\/embed\/)([\w-]{11})/) || [])[1];
   dlg.querySelector(".sheet").classList.toggle("textonly", !!e.open && !src);
@@ -1695,7 +1725,7 @@ function openEntry(i){
   const rel = related(e);
   $("#d-related").innerHTML = rel.length ? `<h4>${t("related")}</h4><div class="row">${rel.map(r => `<button data-id="${esc(r.id)}"><img src="${esc(sized(r.media.thumb))}" alt="" loading="lazy"><span>${esc(mshort(r))} · ${esc(L(r,"title"))}</span></button>`).join("")}</div>` : "";
   $("#d-prev").disabled = i === 0; $("#d-next").disabled = i === VIEW.length - 1;
-  if (!dlg.open) { history.pushState({dlg: 1}, ""); dlg.showModal(); dlg.querySelector(".sheet").focus({preventScroll:true}); }
+  if (!dlg.open) { history.pushState({dlg: 1}, ""); dlg.showModal(); dlg.querySelector(".sheet").focus({preventScroll:true}); scheduleAuto(); }
   dlg.querySelector(".body").scrollTop = 0; dlg.querySelector(".sheet").scrollTop = 0;
   watchBar();
   syncURL();
@@ -1707,7 +1737,7 @@ function openById(id){
   if (i < 0) { const e = ITEMS.find(x => x.id === id); if (!e) return; VIEW = [e, ...LIST]; i = 0; }
   openEntry(i);
 }
-function closeEntry(popped){ const v = $("#d-player video"); if (v) v.pause(); $("#d-player").innerHTML = ""; dlg.close(); OPEN = -1; syncURL(); if (popped !== true && history.state?.dlg) history.back(); }
+function closeEntry(popped){ const v = $("#d-player video"); if (v) v.pause(); $("#d-player").innerHTML = ""; dlg.close(); OPEN = -1; syncURL(); if (popped !== true && history.state?.dlg) history.back(); scheduleAuto(); }
 history.scrollRestoration = "manual";
 addEventListener("popstate", () => { if (dlg.open) closeEntry(true); else if (mdl.open) mdl.close(); else setDrawer(false, true); syncURL(); });
 $("#d-facts").addEventListener("click", ev => { const b = ev.target.closest("[data-facet]"); if (!b) return; closeEntry(); const k = b.dataset.facet;
@@ -1808,13 +1838,13 @@ function openModel(slug){
     ${L(g,"formula") ? `<h3>${t("formula")}</h3>${pre(L(g,"formula"))}` : ""}
     ${g.tips ? `<h3>${t("do")}</h3>${list(g.tips)}` : ""}${g.avoid ? `<h3>${t("avoid")}</h3>${list(g.avoid)}` : ""}
     ${g.examples ? `<h3>${t("examples")}</h3>${g.examples.map(x => `${L(x,"note") ? `<p class="note">${esc(L(x,"note"))}</p>` : ""}${pre(x.prompt)}`).join("")}` : ""}`;
-  if (!mdl.open) { history.pushState({mdl: 1}, ""); mdl.showModal(); }
+  if (!mdl.open) { history.pushState({mdl: 1}, ""); mdl.showModal(); scheduleAuto(); }
   mdl.querySelector(".sheet").scrollTop = 0; mdl.querySelector(".sheet").focus({preventScroll:true});
 }
 $("#matrix").addEventListener("click", ev => { const o = ev.target.closest("[data-open]"); if (o) { matrixOpen.add(o.dataset.open); renderMatrix(); return; } const s = ev.target.closest("[data-sort]"); if (s) { matrixSort = s.dataset.sort; renderMatrix(); return; } const r = ev.target.closest("tr[data-model]"); if (r) openModel(r.dataset.model); });
 $("#matrix").addEventListener("keydown", ev => { const r = ev.target.closest("tr[data-model]"); if (r && ev.key === "Enter") openModel(r.dataset.model); });
 $("#mdl-close").onclick = () => mdl.close();
-mdl.addEventListener("close", () => { if (history.state?.mdl) history.back(); });
+mdl.addEventListener("close", () => { if (history.state?.mdl) history.back(); scheduleAuto(); });
 mdl.addEventListener("click", async ev => {
   if (ev.target === mdl) return mdl.close();
   const cp = ev.target.closest("[data-copy]"); if (cp && await copy(cp.nextElementSibling.textContent)) toast(t("copied"));
@@ -2152,6 +2182,8 @@ function setDrawer(open, popped){
   if (open) history.pushState({drawer: 1}, ""); else if (!popped && history.state?.drawer) history.back();
 }
 $("#fbtn").addEventListener("click", () => setDrawer($("#drawer").hidden));
+$("#autobtn").setAttribute("aria-pressed", String(autoOn));
+$("#autobtn").addEventListener("click", () => { autoOn = !autoOn; store.set("aovp-autoplay", autoOn ? "1" : "0"); $("#autobtn").setAttribute("aria-pressed", String(autoOn)); syncAuto(); });
 $("#cast").addEventListener("click", ev => { const b = ev.target.closest("[data-model]"); if (!b) return; state.ver = ""; setFacet("model", b.dataset.model); if (state.model) { state.engine = ""; refresh(); toGallery(); } });
 $("#active").addEventListener("click", ev => { const b = ev.target.closest("[data-rm]"); if (!b) return; if (b.dataset.rm === "*") FACETS.forEach(k => state[k] = ""); else state[b.dataset.rm] = ""; $("#q").value = state.q; refresh(); });
 $("#more").addEventListener("click", () => { state.shown += PAGE; renderGrid(); });
@@ -2169,10 +2201,12 @@ function renderStrip(){
   ITEMS.filter(e => !e.open && e.media?.thumb && !e.media.dark && !vertical(e.media)).sort((a,b) => cover(a) - cover(b) || taste(a,b))
     .forEach(e => (groups.get(e.model) || groups.set(e.model, []).get(e.model)).push(e));
   const frames = [];
-  for (let i = 0; frames.length < 28 && [...groups.values()].some(g => g[i]); i++)
-    for (const g of groups.values()) if (g[i] && frames.length < 28) frames.push(g[i]);
-  const html = (hidden) => frames.map(e => `<button data-id="${esc(e.id)}" ${hidden ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${esc(L(e,"title"))}"`}><img src="${esc(sized(e.media.thumb))}" alt="" decoding="async" fetchpriority="low"><b>${esc(mshort(e))}</b></button>`).join("");
-  $("#strip .reel-track").innerHTML = html(false) + html(true);
+  for (let i = 0; frames.length < 44 && [...groups.values()].some(g => g[i]); i++)
+    for (const g of groups.values()) if (g[i] && frames.length < 44) frames.push(g[i]);
+  // the lower row is hidden on phones, and lazy images there are never fetched
+  const html = (list, hidden, lazy) => list.map(e => `<button data-id="${esc(e.id)}" ${hidden ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${esc(L(e,"title"))}"`}><img src="${esc(sized(e.media.thumb))}" alt="" decoding="async" ${lazy ? 'loading="lazy"' : 'fetchpriority="low"'}><b>${esc(mshort(e))}</b></button>`).join("");
+  const rows = document.querySelectorAll("#strip .reel-track");
+  [frames.slice(0, 22), frames.slice(22)].forEach((list, k) => rows[k].innerHTML = html(list, false, k) + html(list, true, k));
 }
 $("#strip").addEventListener("click", ev => { const b = ev.target.closest("[data-id]"); if (b) openById(b.dataset.id); });
 

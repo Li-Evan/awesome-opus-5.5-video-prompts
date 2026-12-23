@@ -63,6 +63,30 @@ A 1970s diner painted in thick gouache: teal booths, cream tile, amber ceiling l
 
 [Official guide ↗](https://lumalabs.ai/learning-center/articles/ray-3-2-video-to-video) · [Luma Ray ↗](https://lumalabs.ai/ray)
 
+<a id="official-prompts"></a>
+
+## Copy-ready prompts from official sources
+
+### Worried young sailor in a rainstorm close-up
+
+Shot size, subject, emotion and weather in one line make a tense close-up.
+
+```text
+Extreme closeup footage of a young sailor woman with a concerned expression during a rainstorm.
+```
+
+<sub>[Luma ComfyUI nodes](https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/workflows/Text2Video.json#L79) · [MIT](https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Rock-star teddy bear by a jungle waterfall
+
+Stacks subject, accessory, actions and a backdrop into one playful sentence for a Ray 2 clip.
+
+```text
+A teddy bear in sunglasses playing electric guitar, dancing and headbanging in the jungle in front of a large beautiful waterfall
+```
+
+<sub>[Luma Python SDK](https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/README.md?plain=1#L37) · [Apache-2.0](https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
 ## Community cases (16)
 
 ### 🎬 Stories and Short Films
@@ -110,7 +134,7 @@ A 1970s diner painted in thick gouache: teal booths, cream tile, amber ceiling l
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/ring_hyacinth/status/2002959587432136962"><img src="https://pbs.twimg.com/amplify_video_thumb/2002953372220235776/img/5HPxaPO1A-uw8-YS?format=webp&amp;name=small" alt="PowerPoint mock-ups rendered into Christmas shots" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ring_hyacinth-136962">PowerPoint mock-ups rendered into Christmas shots</a></b><br><sub>Luma Ray 3 · @ring_hyacinth · 🔖 197</sub><br>Stacked comparisons show crude inputs, from a sleigh sliding across PowerPoint bars to simple live blocking, turned into detailed holiday scenes by Luma Ray3 Modify with Nano Banana first frames.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/ring_hyacinth/status/2002959587432136962"><img src="https://pbs.twimg.com/amplify_video_thumb/2002953372220235776/img/5HPxaPO1A-uw8-YS?format=webp&amp;name=small" alt="PowerPoint mock-ups rendered into Christmas shots" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ring_hyacinth-136962">PowerPoint mock-ups rendered into Christmas shots</a></b><br><sub>Luma Ray 3 · @ring_hyacinth · 🔖 197</sub><br>Stacked comparisons show crude inputs, from a sleigh sliding past a tower built from PowerPoint shapes to simple live blocking, turned into detailed holiday scenes by Luma Ray3 Modify with Nano Banana first frames.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

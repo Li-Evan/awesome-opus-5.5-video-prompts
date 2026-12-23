@@ -1,0 +1,57 @@
+model: wan
+source_name: VideoX-Fun (Alibaba PAI)
+source_url: https://github.com/aigc-apps/VideoX-Fun
+license: Apache-2.0
+license_url: https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-videox-fun-001
+  title: Brown dog shaking its head on sofa
+  title_zh: 沙发上摇头的棕色小狗
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  note: 'Image-to-video writing: one action for the subject, then what is already behind it and the light.'
+  note_zh: 图生视频写法：主体只给一个动作，再交代身后已有的陈设和灯光。
+  url: https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.1_fun/predict_i2v.py#L113
+  prompt: 一只棕色的狗摇着头，坐在舒适房间里的浅色沙发上。在狗的后面，架子上有一幅镶框的画，周围是粉红色的花朵。房间里柔和温暖的灯光营造出舒适的氛围。
+  prompt_en: A brown dog shakes its head while sitting on a light-colored sofa in a cozy room. Behind the dog there is a framed picture on a shelf, surrounded by pink flowers. Soft, warm lighting in the room creates a comfortable mood.
+- id: wan-videox-fun-002
+  title: Swap the dog for a rabbit
+  title_zh: 用蒙版把小狗换成兔子
+  category: remix
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Mask editing: the scene sentences match the dog example and only the subject and its action change, so the new animal fits the same room.'
+  note_zh: 蒙版替换：场景句子和小狗版一样，只换主体和动作，新动物就能融进原房间。
+  url: https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.2_vace_fun/predict_v2v_mask.py#L127
+  prompt: 一只棕色的兔子舔了一下它的舌头，坐在舒适房间里的浅色沙发上。在兔子的后面，架子上有一幅镶框的画，周围是粉红色的花朵。房间里柔和温暖的灯光营造出舒适的氛围。
+  prompt_en: A brown rabbit gives a lick with its tongue while sitting on a light-colored sofa in a cozy room. Behind the rabbit there is a framed picture on a shelf, surrounded by pink flowers. Soft, warm lighting in the room creates a comfortable mood.
+- id: wan-videox-fun-003
+  title: White dress twirling in a garden
+  title_zh: 花园里白裙旋舞
+  category: music
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: 'Control-video dance: the driving clip sets the steps while the text dresses the dancer and fills the garden around her.'
+  note_zh: 控制视频跳舞：步子由控制视频决定，文字负责给人物穿衣、把花园填满。
+  url: https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.1_fun/predict_v2v_control.py#L116
+  prompt: 在这个阳光明媚的户外花园里，美女身穿一袭及膝的白色无袖连衣裙，裙摆在她轻盈的舞姿中轻柔地摆动，宛如一只翩翩起舞的蝴蝶。阳光透过树叶间洒下斑驳的光影，映衬出她柔和的脸庞和清澈的眼眸，显得格外优雅。仿佛每一个动作都在诉说着青春与活力，她在草地上旋转，裙摆随之飞扬，仿佛整个花园都因她的舞动而欢愉。周围五彩缤纷的花朵在微风中摇曳，玫瑰、菊花、百合，各自释放出阵阵香气，营造出一种轻松而愉快的氛围。
+  prompt_en: In this sunny outdoor garden, a beautiful woman wears a knee-length white sleeveless dress whose hem sways gently with her light dance steps, like a fluttering butterfly. Sunlight filters through the leaves in dappled patches, setting off her soft face and clear eyes and making her look especially elegant. As if every movement spoke of youth and vitality, she spins on the grass, her skirt flying, as though the whole garden rejoices in her dance. Colorful flowers around her sway in the breeze, roses, chrysanthemums and lilies each giving off waves of fragrance, creating a relaxed and cheerful mood.
+- id: wan-videox-fun-004
+  title: Poetic camera dance by the sea
+  title_zh: 海边举相机的诗意舞步
+  category: story
+  styles: []
+  techniques: []
+  note: 'Subject-to-video prompt written like a prose poem, with no audio input: two reference images are passed in and the text walks through each gesture with the camera in order.'
+  note_zh: 主体参考生视频（脚本名里的 s2v 指 subject-to-video，没有音频输入）：传两张参考图，文字像散文诗一样按顺序写清拿相机的每个动作。
+  url: https://github.com/aigc-apps/VideoX-Fun/blob/dca3c6db1c70bf3fda48064534695d6a4c6d11f7/examples/wan2.2_vace_fun/predict_s2v.py#L127
+  prompt: 海风作曲，浪花打拍。她握着一台亮黄色相机，双臂如翼般舒展流转。双手托举相机，在胸前划出轻柔的圆弧，时而高举过肩，迎向天际的光晕，时而缓缓贴近心口，倾听快门低语般的节奏。紫色长发在风中扬起，拂过肩头，仿佛与镜头共舞。她的目光随取景框游走，每一次微倾与回旋，都让镜头掠过海天相接的边际、摇曳的花丛。最后，呼吸一凝，稳稳对准水中倒影，轻轻按下快门——将风、光与心动，悄然收藏。
+  prompt_en: The sea breeze composes, the waves keep time. Holding a bright yellow camera, she sweeps her arms open like wings. Cradling the camera in both hands, she traces soft arcs in front of her chest, now raising it above her shoulder toward the glow on the horizon, now drawing it slowly close to her heart to hear the shutter's whispered rhythm. Long purple hair lifts in the wind and brushes her shoulders, as if dancing with the lens. Her gaze drifts with the viewfinder; each slight tilt and turn sends the lens across the line where sea meets sky and over the swaying flowers. At last she holds her breath, aims steadily at the reflection in the water and gently presses the shutter, quietly keeping the wind, the light and the flutter of her heart.

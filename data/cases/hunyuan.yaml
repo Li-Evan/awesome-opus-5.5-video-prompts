@@ -91,3 +91,101 @@ entries:
     height: 1080
   metrics:
     views: 3255
+- id: kk_design_dev-144512
+  model: hunyuan
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Snowy portrait from a homemade video LoRA
+  title_zh: 自制视频 LoRA 生成的雪景人像
+  url: https://x.com/kk_design_dev/status/1903855327508144512
+  author: kk_design_dev
+  author_name: kk@study
+  platform: x
+  date: '2025-03-23'
+  description: A woman with a short bob in a white coat turns and smiles at the camera against a hazy winter scene. The creator trained a HunyuanVideo LoRA on fal for about $5, using screenshots of a clip animated from a Flux still.
+  description_zh: 白外套的短发女子在朦胧的冬日背景前转头对镜头微笑。作者先用 Flux 出底图做成视频，再截图在 fal 上训练 HunyuanVideo LoRA，花费约 5 美元。
+  craft: For a character LoRA, grab about ten frames from an image-to-video clip; the creator found it truer than newly generated angles.
+  craft_zh: 做角色 LoRA 时从图生视频里截十来张当素材，作者觉得比另外生成角度更准。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - flux
+  - fal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1903855099505688576/pu/img/qOzydOUSZ2Tw3Coi.jpg
+    video: https://video.twimg.com/ext_tw_video/1903855099505688576/pu/vid/avc1/480x270/hkM1pCIXX0CU8H0C.mp4?tag=12
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1903855099505688576/pu/vid/avc1/1280x720/TAOwg6Y5vDPXZRYW.mp4?tag=12
+  metrics:
+    bookmarks: 23
+    likes: 72
+    views: 8431
+- id: kohya_tech-484559
+  model: hunyuan
+  version: '1.5'
+  category: music
+  mode: text
+  access: none
+  title: Anime singer from a stills-trained video LoRA
+  title_zh: 静图训练的 LoRA 让动画歌手开唱
+  url: https://x.com/kohya_tech/status/1996429707198484559
+  author: kohya_tech
+  author_name: Kohya Tech
+  platform: x
+  date: '2025-12-04'
+  description: An anime girl with black and blue hair sings into a microphone while confetti falls. The creator reports getting text-to-video LoRA training to work on HunyuanVideo 1.5 using still images only.
+  description_zh: 黑发带蓝色挑染的动画女孩握着话筒唱歌，彩纸纷飞。作者说 HunyuanVideo 1.5 文生视频的 LoRA 训练跑通了，训练素材只用静态图。
+  craft: Still images alone can train a character LoRA for a text-to-video model.
+  craft_zh: 只靠静态图就能给文生视频模型训出角色 LoRA。
+  styles:
+  - anime
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1996429613611012096/img/3eQuzy9noIgeV5Bc.jpg
+    video: https://video.twimg.com/amplify_video/1996429613611012096/vid/avc1/474x270/asAGrp3HIayRN4rG.mp4?tag=21
+    duration: 3
+    width: 1264
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1996429613611012096/vid/avc1/1264x720/I3-uucIpqFgq1eTn.mp4?tag=21
+  metrics:
+    bookmarks: 5
+    likes: 38
+    views: 6744
+- id: kiyoshi_shin-347855
+  model: hunyuan
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Local RTX 4090 animates a street portrait
+  title_zh: 本地 4090 让街头人像动起来
+  url: https://x.com/kiyoshi_shin/status/1897685561181347855
+  author: kiyoshi_shin
+  author_name: 新清士@AIコンテンツ開発者
+  platform: x
+  date: '2025-03-06'
+  description: A woman in a scarf on a narrow Japanese shopping street turns and raises her hand as people pass behind. It is a local HunyuanVideo image-to-video test at 960x720 that took 6–7 minutes per 2-second clip on an RTX 4090.
+  description_zh: 日式小商店街上，围着围巾的女子转身抬手，身后有路人经过。这是本地跑的 HunyuanVideo 图生视频测试，960x720，RTX 4090 每生成 2 秒要 6–7 分钟。
+  craft: 'Watch the background as well as the subject: passersby may end up walking backwards.'
+  craft_zh: 别只盯着主角，背景里的路人可能会倒着走。
+  styles:
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1897684771775614976/pu/img/1Z6Q2MIEL4Uc3vWr.jpg
+    video: https://video.twimg.com/ext_tw_video/1897684771775614976/pu/vid/avc1/360x270/DRvkdqMOyjoJ-sVy.mp4?tag=12
+    duration: 4
+    width: 960
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1897684771775614976/pu/vid/avc1/960x720/goMNmKadReakVLyG.mp4?tag=12
+  metrics:
+    bookmarks: 4
+    likes: 27
+    views: 2758

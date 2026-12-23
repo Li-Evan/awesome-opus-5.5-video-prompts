@@ -63,7 +63,209 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 [官方提示指南 ↗](https://docs.x.ai/developers/model-capabilities/video/overview) · [Grok Imagine ↗](https://x.ai/news/grok-imagine-video-1-5)
 
-## 社区案例（21）
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 镜头轻推，风拂发丝
+
+轻推镜头加风吹发丝，是让人像静图活起来的简单办法。
+
+```text
+gentle camera push-in with wind moving the hair
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头轻轻推近，风吹动发丝
+```
+
+</details>
+
+<sub>[xAI Grok Build](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1173) · [Apache-2.0](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 用标签指定人物和音色
+
+在文字里用 &lt;IMAGE_i>、&lt;AUDIO_i> 标签指代参考图和预设音色。
+
+```text
+The person from <IMAGE_1> walks toward the camera, speaking with the voice from <AUDIO_0>
+```
+
+<details><summary>中文译文</summary>
+
+```text
+<IMAGE_1> 中的人朝镜头走来，用 <AUDIO_0> 的声音说话
+```
+
+</details>
+
+<sub>[xAI Grok Build](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1281) · [Apache-2.0](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 日出薄雾湖面
+
+文生视频基本款：一句话写清场景、时间和一个缓慢的动态。
+
+```text
+A serene lake at sunrise with mist rolling over the water
+```
+
+<details><summary>中文译文</summary>
+
+```text
+日出时分宁静的湖面，薄雾在水上缓缓翻涌
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L186) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 缓慢推近让静图活起来
+
+图生视频时，提示词只需写运镜，让画面动起来。
+
+```text
+The camera slowly zooms in as the scene comes to life
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头缓缓推近，画面活了起来
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L200) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 参考图控制的未来城市漫步
+
+风格和内容交给参考图，文字只写谁在哪里做什么。
+
+```text
+A person walking through a futuristic city
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个人走过一座未来都市
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L212) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 给现成视频加一道彩虹
+
+视频编辑可以只用一句祈使句写清要加什么。
+
+```text
+Add a rainbow in the sky
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在天空中加一道彩虹
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L230) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 续写拉远露出城市天际线
+
+续写提示词只写接下来发生什么，这里是拉远揭示天际线。
+
+```text
+The camera slowly zooms out to reveal the city skyline
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头缓缓拉远，露出城市天际线
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L243) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 关键帧串起一棵橡树的四季
+
+首帧、关键帧和尾帧都钉住后，文字只描述中间的变化，并锁定机位。
+
+```text
+A locked-off time-lapse of a single oak across a year: buds burst into blossom, the canopy thickens through summer, then blazes orange in autumn while clouds race overhead
+```
+
+<details><summary>中文译文</summary>
+
+```text
+固定机位延时拍摄同一棵橡树走过一年：花苞绽放，树冠在夏天日渐浓密，秋天燃成橙红，云朵在头顶飞掠
+```
+
+</details>
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/examples/sync/video_keyframes.py#L41-L42) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 雨中街道上漂流的纸船
+
+一个小物体加上雨天场景，运动路径一目了然。
+
+```text
+A paper boat drifting down a rain-soaked street
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只纸船顺着被雨浸透的街道漂去
+```
+
+</details>
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L869) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 瀑布倾泻，镜头缓缓拉远
+
+图生视频时，一句话写清哪个元素要动、镜头怎么动。
+
+```text
+Make the water crash down and slowly pan out the camera
+```
+
+<details><summary>中文译文</summary>
+
+```text
+让水轰然倾泻而下，同时镜头缓缓拉远
+```
+
+</details>
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L895) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 给视频中的女士戴上银项链
+
+单物件编辑只写加什么、给谁，别的不提。
+
+```text
+Give the woman a silver necklace
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给这位女士戴上一条银项链
+```
+
+</details>
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L909) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（23）
 
 ### 🎬 故事与短片
 
@@ -99,7 +301,7 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/yunta_tsai/status/2091397023484576069"><img src="https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT?format=webp&amp;name=small" alt="一束光怎么变成手机里的照片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yunta_tsai-576069&amp;lang=zh">一束光怎么变成手机里的照片</a></b><br><sub>Grok Imagine · @yunta_tsai · 🔖 325</sub><br>8 分钟两段式科普，讲清从光子到照片的全过程，全靠在手机上聊天做出来：Grok Imagine 出素材，Grok Voice 配音，Grok 机器人做原理图示。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/yunta_tsai/status/2091397023484576069"><img src="https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT?format=webp&amp;name=small" alt="一束光怎么变成手机里的照片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yunta_tsai-576069&amp;lang=zh">一束光怎么变成手机里的照片</a></b><br><sub>Grok Imagine · @yunta_tsai · 🔖 325</sub><br>8 分钟两段式科普，讲清从光子到照片的全过程，全靠在手机上聊天做出来：Grok Imagine 出素材，Grok Voice 配音，Grok 机器人做原理图示。</td><td width="33%" valign="top"><a href="https://x.com/old_pgmrs_will/status/2108908117874635170"><img src="https://pbs.twimg.com/amplify_video_thumb/2108904710912827392/img/rjuMnpWl2gJT9jv6?format=webp&amp;name=small" alt="糖果色布景里的自动 AI 新闻播报" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=old_pgmrs_will-635170&amp;lang=zh">糖果色布景里的自动 AI 新闻播报</a></b><br><sub>Grok Imagine · @old_pgmrs_will · 🔖 157</sub><br>糖果色 3D 背景上，一张张日文资讯卡配字幕播报当天 AI 新闻。Grok Bot 搭配 Opus 5.5 从 X 热点里自己选题，画面用 Grok Imagine，旁白用 Eleven V4。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -107,7 +309,10 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2119341048367665201"><img src="https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr?format=webp&amp;name=small" alt="哥特剧院里唱懂 Transformer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-665201&amp;lang=zh">哥特剧院里唱懂 Transformer</a></b><br><sub>Grok Imagine 1.5 · @tetsuoai · 🔖 874</sub><br>五分多钟的音乐视频，在烛光歌剧院里把 Transformer 那篇论文唱了一遍，画面叠着 GPT-2 XL 的注意力数据和逐句歌词。作者让 AgenC 的一群 Agent 花约 27 小时完成，混用了 Grok Imagine、Seedance 2.5、MiniMax H3 和 Blender。</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2131253757338173780"><img src="https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU?format=webp&amp;name=small" alt="满地电视眼与沉睡巨像的歌词 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-173780&amp;lang=zh">满地电视眼与沉睡巨像的歌词 MV</a></b><br><sub>Grok Imagine · @tetsuoai · 🔖 81</sub><br>一大片播放着眼睛的老电视、水面小船旁的巨大石像头，超现实画面叠着歌词字幕，跟着一首舞曲推进。画面用 Grok Imagine 生成。</td><td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F?format=webp&amp;name=small" alt="原始人恐龙演唱会：七个模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179&amp;lang=zh">原始人恐龙演唱会：七个模型对比</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。</td>
+<td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2119341048367665201"><img src="https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr?format=webp&amp;name=small" alt="哥特剧院里唱懂 Transformer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-665201&amp;lang=zh">哥特剧院里唱懂 Transformer</a></b><br><sub>Grok Imagine 1.5 · @tetsuoai · 🔖 874</sub><br>五分多钟的音乐视频，在烛光歌剧院里把 Transformer 那篇论文唱了一遍，画面叠着 GPT-2 XL 的注意力数据和逐句歌词。作者让 AgenC 的一群 Agent 花约 27 小时完成，混用了 Grok Imagine、Seedance 2.5、MiniMax H3 和 Blender。</td><td width="33%" valign="top"><a href="https://x.com/kallistosiii/status/2122494506566390205"><img src="https://pbs.twimg.com/media/HXSdXm2akAAactH?format=webp&amp;name=small" alt="跟着年份时间轴穿越时代的歌者" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kallistosiii-390205&amp;lang=zh">跟着年份时间轴穿越时代的歌者</a></b><br><sub>Grok Imagine · @kallistosiii · 🔖 529</sub><br>留黑色波波头的虚构歌者唱着歌穿行在不同年代，年份计数器和进度时间轴标出每次跳转，中间穿插剪报和大字排版。画面由 Grok Imagine 生成，音乐来自 Suno，作者还注明用了 Opus 5.5。</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2131253757338173780"><img src="https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU?format=webp&amp;name=small" alt="满地电视眼与沉睡巨像的歌词 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-173780&amp;lang=zh">满地电视眼与沉睡巨像的歌词 MV</a></b><br><sub>Grok Imagine · @tetsuoai · 🔖 81</sub><br>一大片播放着眼睛的老电视、水面小船旁的巨大石像头，超现实画面叠着歌词字幕，跟着一首舞曲推进。画面用 Grok Imagine 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F?format=webp&amp;name=small" alt="原始人恐龙演唱会：七个模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179&amp;lang=zh">原始人恐龙演唱会：七个模型对比</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

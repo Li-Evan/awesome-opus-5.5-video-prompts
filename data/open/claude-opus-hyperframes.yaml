@@ -6,392 +6,569 @@ license_url: https://github.com/heygen-com/hyperframes/blob/main/LICENSE
 change_note: Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.
 change_note_zh: 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。
 prompts:
-  - id: claude-opus-hyperframes-001
-    title: One-take launch film riding a single timeline line
-    title_zh: 沿一条时间线一镜到底的产品宣传片
-    category: launch
-    styles: [motion, cg3d]
-    techniques: [onetake, camera, timeline, soundtrack, dialogue]
-    note: "Film-scale prompting: a camera contract (sweep, rest, no cuts) and three persistent elements bind many effects into one film."
-    note_zh: 长片写法：用运镜约定（扫过、停住、不切镜）和三个常驻元素，把一堆效果串成一部片子。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/capstone.mdx?plain=1#L57-L110"
-    prompt: |-
-      Make a ~60-second 1920x1080 promo film for HyperFrames — the open-source framework that turns hand-authored HTML and GSAP animation into deterministic, frame-accurate video. The film's concept IS the product: the viewer travels along one literal timeline — the thing HyperFrames is built on — from the first typed character to the finished MP4. Everything true, nothing invented: real catalog counts, real cloud regions, real product surfaces.
+- id: claude-opus-hyperframes-001
+  title: One-take launch film riding a single timeline line
+  title_zh: 沿一条时间线一镜到底的产品宣传片
+  category: launch
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - onetake
+  - camera
+  - timeline
+  - soundtrack
+  - dialogue
+  note: 'Film-scale prompting: a camera contract (sweep, rest, no cuts) and three persistent elements bind many effects into one film.'
+  note_zh: 长片写法：用运镜约定（扫过、停住、不切镜）和三个常驻元素，把一堆效果串成一部片子。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/capstone.mdx?plain=1#L57-L110
+  prompt: |-
+    Make a ~60-second 1920x1080 promo film for HyperFrames — the open-source framework that turns hand-authored HTML and GSAP animation into deterministic, frame-accurate video. The film's concept IS the product: the viewer travels along one literal timeline — the thing HyperFrames is built on — from the first typed character to the finished MP4. Everything true, nothing invented: real catalog counts, real cloud regions, real product surfaces.
 
-      **Design system: the provided `frame.md` is the single source of brand truth — read it first and obey it exactly.** It is the real HyperFrames brand (by HeyGen), dark-first: flat near-black ground (`--page-bg` `#0a0a0a`), greyscale text hierarchy (`#fafafa` / `#a1a1aa` / `#71717a`), and **mint `#3CE6AC` used sparingly as the single accent — mint means go / primary / active**. The mint→cyan gradient (`#3CE6AC → #00E3FF`) appears in exactly one place in the whole film: the final CTA lockup. Typography from the file: **ABC Solar Display 700** for the display lockups ("WRITE HTML." / "WRITE HTML. RENDER VIDEO."), **TT Norms Pro** for everything else, **TT Norms Pro Mono** for all machine-flavored text (code, commands, timecodes, counts, region labels) with `tabular-nums`. Sentence case everywhere except small uppercase letter-spaced eyebrows. Glass surfaces use the file's `--glass-*` tokens with real backdrop blur. Radii, borders, shadows, and easing curves come from the file's tokens (`--ease-out-quint` entrances, `--ease-spring` count-bumps). Font files are provided as woff2 assets — bundle them, don't fetch from the network.
+    **Design system: the provided `frame.md` is the single source of brand truth — read it first and obey it exactly.** It is the real HyperFrames brand (by HeyGen), dark-first: flat near-black ground (`--page-bg` `#0a0a0a`), greyscale text hierarchy (`#fafafa` / `#a1a1aa` / `#71717a`), and **mint `#3CE6AC` used sparingly as the single accent — mint means go / primary / active**. The mint→cyan gradient (`#3CE6AC → #00E3FF`) appears in exactly one place in the whole film: the final CTA lockup. Typography from the file: **ABC Solar Display 700** for the display lockups ("WRITE HTML." / "WRITE HTML. RENDER VIDEO."), **TT Norms Pro** for everything else, **TT Norms Pro Mono** for all machine-flavored text (code, commands, timecodes, counts, region labels) with `tabular-nums`. Sentence case everywhere except small uppercase letter-spaced eyebrows. Glass surfaces use the file's `--glass-*` tokens with real backdrop blur. Radii, borders, shadows, and easing curves come from the file's tokens (`--ease-out-quint` entrances, `--ease-spring` count-bumps). Font files are provided as woff2 assets — bundle them, don't fetch from the network.
 
-      **Cinematography contract (the most important section — this is what the film lives or dies on):**
-      - ONE continuous camera journey with a dwell-and-sweep rhythm. The whole film is a single wide world (one large scene space) that the camera dollies across — left to right, with occasional push-ins and one descent — in one unbroken move with NO hard cuts anywhere except inside the two sanctioned seam moments named below. The rhythm: the camera SWEEPS between regions, then eases to a genuine REST at each region's hero moment — a full stop of roughly 1.5–2.5 seconds while the main point lands (the hero count completing, the kicker stamping, the spoken caption line, the check completing) — then accelerates away. The dwell is what gives the sweep meaning: without the rest, emphasis dies mid-motion. During a dwell the WORLD keeps resolving (counters tick, labels stamp, secondary motion continues) — the camera rests, the film never freezes.
-      - Scene changes happen by ARRIVING, not cutting. The next region is already visible at the edge of frame before the camera reaches it; the previous region exits by parallax, not by fade-out.
-      - NO slideshow tells: no element cluster that fades in centered, sits, and fades out; no region that reads as a static slide while the camera happens to pass; no motion that is just shaking or idling in place. Motion = the camera's travel + elements entering along the direction of travel + elements the camera hands off between regions.
-      - Three persistent elements thread the ENTIRE film and are never absent:
-        1. **The wire** — a 3px ink-colored horizontal line, the literal timeline. It is the film's spine: every region hangs off it, the camera follows it, and it visibly continues into the next region at all times. It may bend, split into tracks, become a waveform, arc across a map, spiral into 3D — but it is always the same continuous line.
-        2. **The ruler** — a thin frame-ruler chrome strip across the top: tick marks, a running timecode, and a playhead marker that advances in sync with the film's actual playback time (at t=30s the playhead is at 30s). The ruler is the product's own UI language and it never leaves.
-        3. **The clip card** — the `<div class="clip">` typed in the opening travels the whole journey: it slides onto the wire as a clip chip after being typed, rides ahead of the camera between regions (handing itself off — visible leaving one region and arriving in the next), and is the thing that finally renders at the end. It is the protagonist. **The chip sits ON the wire at every moment: bind its position to the wire's actual path geometry (sample the drawn path, seek-safe), never keyframe it independently — through every bend, arc, waveform, and dive, the chip visibly hugs the line. A chip floating off-path breaks the story.**
+    **Cinematography contract (the most important section — this is what the film lives or dies on):**
+    - ONE continuous camera journey with a dwell-and-sweep rhythm. The whole film is a single wide world (one large scene space) that the camera dollies across — left to right, with occasional push-ins and one descent — in one unbroken move with NO hard cuts anywhere except inside the two sanctioned seam moments named below. The rhythm: the camera SWEEPS between regions, then eases to a genuine REST at each region's hero moment — a full stop of roughly 1.5–2.5 seconds while the main point lands (the hero count completing, the kicker stamping, the spoken caption line, the check completing) — then accelerates away. The dwell is what gives the sweep meaning: without the rest, emphasis dies mid-motion. During a dwell the WORLD keeps resolving (counters tick, labels stamp, secondary motion continues) — the camera rests, the film never freezes.
+    - Scene changes happen by ARRIVING, not cutting. The next region is already visible at the edge of frame before the camera reaches it; the previous region exits by parallax, not by fade-out.
+    - NO slideshow tells: no element cluster that fades in centered, sits, and fades out; no region that reads as a static slide while the camera happens to pass; no motion that is just shaking or idling in place. Motion = the camera's travel + elements entering along the direction of travel + elements the camera hands off between regions.
+    - Three persistent elements thread the ENTIRE film and are never absent:
+      1. **The wire** — a 3px ink-colored horizontal line, the literal timeline. It is the film's spine: every region hangs off it, the camera follows it, and it visibly continues into the next region at all times. It may bend, split into tracks, become a waveform, arc across a map, spiral into 3D — but it is always the same continuous line.
+      2. **The ruler** — a thin frame-ruler chrome strip across the top: tick marks, a running timecode, and a playhead marker that advances in sync with the film's actual playback time (at t=30s the playhead is at 30s). The ruler is the product's own UI language and it never leaves.
+      3. **The clip card** — the `<div class="clip">` typed in the opening travels the whole journey: it slides onto the wire as a clip chip after being typed, rides ahead of the camera between regions (handing itself off — visible leaving one region and arriving in the next), and is the thing that finally renders at the end. It is the protagonist. **The chip sits ON the wire at every moment: bind its position to the wire's actual path geometry (sample the drawn path, seek-safe), never keyframe it independently — through every bend, arc, waveform, and dive, the chip visibly hugs the line. A chip floating off-path breaks the story.**
 
-      **Message, stated once:** "Write HTML. Render video." — opening hook and closing lockup. Arc: Type → Mount → Measure → Everywhere → Material → Surface → Rhythm → Depth → Render. Audience: developers evaluating a programmable video tool. Mood: focused build-up that keeps accelerating, resolving confident and warm at the render.
+    **Message, stated once:** "Write HTML. Render video." — opening hook and closing lockup. Arc: Type → Mount → Measure → Everywhere → Material → Surface → Rhythm → Depth → Render. Audience: developers evaluating a programmable video tool. Mood: focused build-up that keeps accelerating, resolving confident and warm at the render.
 
-      **Direction (every region obeys it):**
-      - Brand restraint per `frame.md`: the world is greyscale-on-near-black; `ground` `#0a0a0a` and mint `ink` `#3CE6AC` are declared as the two composition variables. The wire, the playhead, active chips, and each region's single hero accent are mint; everything else is the greyscale text/border hierarchy. No other hue anywhere — except cyan `#00E3FF`, which exists only inside the one sanctioned mint→cyan gradient on the final CTA.
-      - VO-paced reveals: each region's elements land on their spoken cues as the camera arrives; secondary elements keep resolving while the camera is present; the region is complete just as the camera accelerates away.
-      - Permanent chrome: the ruler (persistent element 2) plus a faint ink grid at ~8% opacity over the ground, everywhere in the world.
-      - Density: every region fills three roles — one focal element at display scale, at least two supporting elements on their own cues, and the chrome/wire. Asymmetric compositions; display type ~a tenth of frame width; three depth layers with parallax between them (foreground elements slide past faster than the wire plane, backdrop slower — the parallax is what sells the continuous travel).
-      - Negative list: no purple-blue AI gradients, no bokeh, no real browser/OS chrome screenshots, no stock photography, no third hue, no unseeded randomness, no static holds mid-film (the only near-still moment is the final lockup breath).
-      - SFX from the media pipeline's library on the visual hits: keystrokes at the opening, a soft whoosh at each region handoff, ticks on counters and beat cuts, one riser into the render moment, one stamp on the lockup. All under the VO.
+    **Direction (every region obeys it):**
+    - Brand restraint per `frame.md`: the world is greyscale-on-near-black; `ground` `#0a0a0a` and mint `ink` `#3CE6AC` are declared as the two composition variables. The wire, the playhead, active chips, and each region's single hero accent are mint; everything else is the greyscale text/border hierarchy. No other hue anywhere — except cyan `#00E3FF`, which exists only inside the one sanctioned mint→cyan gradient on the final CTA.
+    - VO-paced reveals: each region's elements land on their spoken cues as the camera arrives; secondary elements keep resolving while the camera is present; the region is complete just as the camera accelerates away.
+    - Permanent chrome: the ruler (persistent element 2) plus a faint ink grid at ~8% opacity over the ground, everywhere in the world.
+    - Density: every region fills three roles — one focal element at display scale, at least two supporting elements on their own cues, and the chrome/wire. Asymmetric compositions; display type ~a tenth of frame width; three depth layers with parallax between them (foreground elements slide past faster than the wire plane, backdrop slower — the parallax is what sells the continuous travel).
+    - Negative list: no purple-blue AI gradients, no bokeh, no real browser/OS chrome screenshots, no stock photography, no third hue, no unseeded randomness, no static holds mid-film (the only near-still moment is the final lockup breath).
+    - SFX from the media pipeline's library on the visual hits: keystrokes at the opening, a soft whoosh at each region handoff, ticks on counters and beat cuts, one riser into the render moment, one stamp on the lockup. All under the VO.
 
-      **The journey (regions along the wire, ~timings; the camera flows through these, they are NOT cuts):**
+    **The journey (regions along the wire, ~timings; the camera flows through these, they are NOT cuts):**
 
-      **Type (0–7s).** Black-on-charcoal close-up: a cursor types real HyperFrames markup character by character — `<div class="clip" data-start="0" data-duration="4">` and a `gsap.timeline({ paused: true })` line. As the typed line completes, the text's baseline extends and becomes **the wire** — the underline literally grows into the timeline and the camera begins its dolly along it. The typed div folds into a compact clip chip (persistent element 3) that drops onto the wire. Kinetic display type states "WRITE HTML." as the travel begins.
+    **Type (0–7s).** Black-on-charcoal close-up: a cursor types real HyperFrames markup character by character — `<div class="clip" data-start="0" data-duration="4">` and a `gsap.timeline({ paused: true })` line. As the typed line completes, the text's baseline extends and becomes **the wire** — the underline literally grows into the timeline and the camera begins its dolly along it. The typed div folds into a compact clip chip (persistent element 3) that drops onto the wire. Kinetic display type states "WRITE HTML." as the travel begins.
 
-      **Mount (7–14s).** Traveling along the wire: it splits into three parallel track lanes; clip chips slide in along the direction of travel and seat onto the lanes on their spoken cues (audio track chip, video track chip, our protagonist chip among them). Small mono labels (`data-start`, `data-track-index`) tag themselves onto chips as the camera passes. The lanes merge back to one wire as the camera accelerates out.
+    **Mount (7–14s).** Traveling along the wire: it splits into three parallel track lanes; clip chips slide in along the direction of travel and seat onto the lanes on their spoken cues (audio track chip, video track chip, our protagonist chip among them). Small mono labels (`data-start`, `data-track-index`) tag themselves onto chips as the camera passes. The lanes merge back to one wire as the camera accelerates out.
 
-      **Measure (14–21s).** The wire becomes a chart baseline (same line, same thickness — no cut): adapt the **`data-chart` registry block** — six labeled bars rise from the wire itself on spoken cues while a hero numeral counts up beside them in huge tabular mono: **50+ CATALOG BLOCKS** (the real registry count; supporting chips: 19 AGENT SKILLS · 7 RUNTIME ADAPTERS — also real). The bars recede by parallax as the camera moves on; the tallest bar's top edge hands off into the next region's horizon.
+    **Measure (14–21s).** The wire becomes a chart baseline (same line, same thickness — no cut): adapt the **`data-chart` registry block** — six labeled bars rise from the wire itself on spoken cues while a hero numeral counts up beside them in huge tabular mono: **50+ CATALOG BLOCKS** (the real registry count; supporting chips: 19 AGENT SKILLS · 7 RUNTIME ADAPTERS — also real). The bars recede by parallax as the camera moves on; the tallest bar's top edge hands off into the next region's horizon.
 
-      **Everywhere (21–28s).** The wire arcs and the ground falls away: adapt the **`world-map` registry block** — the dotted world map scrolls beneath while the wire becomes a great-circle route arcing across it. Real render infrastructure, truthfully labeled: pulses light up at AWS and Google Cloud regions (US-EAST-1 · EU-WEST-1 · AP-SOUTH-1) with a "CLOUD RENDER · LAMBDA + CLOUD RUN" kicker — HyperFrames' actual deploy targets. The map fades away as the wire descends into the next region — the pulses hold their size until the fade; nothing on the map ever shrinks.
+    **Everywhere (21–28s).** The wire arcs and the ground falls away: adapt the **`world-map` registry block** — the dotted world map scrolls beneath while the wire becomes a great-circle route arcing across it. Real render infrastructure, truthfully labeled: pulses light up at AWS and Google Cloud regions (US-EAST-1 · EU-WEST-1 · AP-SOUTH-1) with a "CLOUD RENDER · LAMBDA + CLOUD RUN" kicker — HyperFrames' actual deploy targets. The map fades away as the wire descends into the next region — the pulses hold their size until the fade; nothing on the map ever shrinks.
 
-      **Material (28–39s).** The wire threads into a working canvas where footage is the material on the timeline: a real talking-head clip (generate a short clip of a person speaking one neutral line via the media pipeline's avatar video generation — it is material being processed, not a testimonial; **transcode it to HEVC `hvc1`** so the automatic proxy subsystem carries preview) sits as a clip on the wire. The order of operations IS the story: as the camera arrives and BEFORE the person speaks, the framework mattes the footage — **the background peels away via background removal**, sliding off along the travel direction and leaving the cutout standing alone on the brand ground. THEN they speak, and the main **keywords of their own line — derived from the clip's transcription — land word-synced as huge display text BEHIND the cutout**, each keyword slamming in on its spoken moment with the subject's silhouette occluding it (the two-layer text-behind-subject plate); style the keyword type by adapting a bold **catalog caption component** (`caption-kinetic-slam` or similar) at display scale. A designed lower-third chip renders behind the subject. The clip's own audio ducks the BGM briefly; the VO resumes as the camera pulls away and the worked footage recedes by parallax.
+    **Material (28–39s).** The wire threads into a working canvas where footage is the material on the timeline: a real talking-head clip (generate a short clip of a person speaking one neutral line via the media pipeline's avatar video generation — it is material being processed, not a testimonial; **transcode it to HEVC `hvc1`** so the automatic proxy subsystem carries preview) sits as a clip on the wire. The order of operations IS the story: as the camera arrives and BEFORE the person speaks, the framework mattes the footage — **the background peels away via background removal**, sliding off along the travel direction and leaving the cutout standing alone on the brand ground. THEN they speak, and the main **keywords of their own line — derived from the clip's transcription — land word-synced as huge display text BEHIND the cutout**, each keyword slamming in on its spoken moment with the subject's silhouette occluding it (the two-layer text-behind-subject plate); style the keyword type by adapting a bold **catalog caption component** (`caption-kinetic-slam` or similar) at display scale. A designed lower-third chip renders behind the subject. The clip's own audio ducks the BGM briefly; the VO resumes as the camera pulls away and the worked footage recedes by parallax.
 
-      **Surface (39–45s).** SANCTIONED SEAM #1: the camera pushes through an **`sdf-iris` shader transition** — the iris opens ONTO the continuation of the same wire (the wire is visible through the iris throughout; this is a lens the journey passes through, not a cut). Inside: frosted-glass inspector panels (real translucency — blur over what's behind; the product's Studio design language) hover above the wire carrying live values (`ease: power3.out`, a color token, an fps readout), over a **generated-artwork backdrop** — a flat abstract mural evoking motion trails, generated **palette-neutral (grayscale) and duotoned live by CSS** from the two variables so it re-skins with everything else. **The mural is a full-frame, screen-fixed backdrop: it never moves on screen — the widening iris circle alone reveals it already in place at full frame, it holds dead still while the wire, glass, and chip travel in front of it, and it exits by fading out. It must never slide, and the iris lens itself must render only its glowing ring — fully transparent outside the circle, no visible container.** Drifting `data-*` tags ride between mural and glass, clear of all text.
+    **Surface (39–45s).** SANCTIONED SEAM #1: the camera pushes through an **`sdf-iris` shader transition** — the iris opens ONTO the continuation of the same wire (the wire is visible through the iris throughout; this is a lens the journey passes through, not a cut). Inside: frosted-glass inspector panels (real translucency — blur over what's behind; the product's Studio design language) hover above the wire carrying live values (`ease: power3.out`, a color token, an fps readout), over a **generated-artwork backdrop** — a flat abstract mural evoking motion trails, generated **palette-neutral (grayscale) and duotoned live by CSS** from the two variables so it re-skins with everything else. **The mural is a full-frame, screen-fixed backdrop: it never moves on screen — the widening iris circle alone reveals it already in place at full frame, it holds dead still while the wire, glass, and chip travel in front of it, and it exits by fading out. It must never slide, and the iris lens itself must render only its glowing ring — fully transparent outside the circle, no visible container.** Drifting `data-*` tags ride between mural and glass, clear of all text.
 
-      **Rhythm (45–52s).** The wire becomes a waveform: **resolve the BGM first, run `hyperframes beats` on it, and drive this region on the detected grid** — the waveform pulses and compact media cards (a lyric line, a photo card, a chart flash) snap onto the wire on real analyzed beats while the camera keeps traveling; each snap gets a tick SFX. At least six beat-hits. SANCTIONED SEAM #2: the beat-hits may hard-cut card content ON the beat — the sanctioned exception, because the camera itself never stops moving through them.
+    **Rhythm (45–52s).** The wire becomes a waveform: **resolve the BGM first, run `hyperframes beats` on it, and drive this region on the detected grid** — the waveform pulses and compact media cards (a lyric line, a photo card, a chart flash) snap onto the wire on real analyzed beats while the camera keeps traveling; each snap gets a tick SFX. At least six beat-hits. SANCTIONED SEAM #2: the beat-hits may hard-cut card content ON the beat — the sanctioned exception, because the camera itself never stops moving through them.
 
-      **Depth (52–56s).** The wire spirals off the flat plane into real 3D — a **Three.js scene via the frame adapter** (never CSS fake-3D): the camera descends following the wire as it coils around a rim-lit faceted form (ink material on charcoal), mono axis readouts landing on cue, then rises back to the plane with the wire leading the way out. The coil winds up out of the wire and collapses back onto it — its ends never float cut off in mid-air — and the protagonist chip joins the 3D scene for the crossing: it rides the wire straight through the coil's loops and passes behind the form with true depth occlusion, never floating over the geometry as a flat overlay.
+    **Depth (52–56s).** The wire spirals off the flat plane into real 3D — a **Three.js scene via the frame adapter** (never CSS fake-3D): the camera descends following the wire as it coils around a rim-lit faceted form (ink material on charcoal), mono axis readouts landing on cue, then rises back to the plane with the wire leading the way out. The coil winds up out of the wire and collapses back onto it — its ends never float cut off in mid-air — and the protagonist chip joins the 3D scene for the crossing: it rides the wire straight through the coil's loops and passes behind the form with true depth occlusion, never floating over the geometry as a flat overlay.
 
-      **Render (56–60s).** The wire's end plugs into a render chip; the protagonist clip card from the opening arrives (callback — same chip, having traveled the whole film) and snaps into it. A **seeded confetti burst** fires — mulberry32, **seed 42, each piece holding position for exactly two frames before stepping** (stop-motion feel) — and the VO lands the honest punchline: identical on every render, because determinism is the whole point. "WRITE HTML. RENDER VIDEO." locks up with the install line `npx skills add heygen-com/hyperframes`. The camera finally eases to rest — the film's only true stillness, one breath before the end.
+    **Render (56–60s).** The wire's end plugs into a render chip; the protagonist clip card from the opening arrives (callback — same chip, having traveled the whole film) and snaps into it. A **seeded confetti burst** fires — mulberry32, **seed 42, each piece holding position for exactly two frames before stepping** (stop-motion feel) — and the VO lands the honest punchline: identical on every render, because determinism is the whole point. "WRITE HTML. RENDER VIDEO." locks up with the install line `npx skills add heygen-com/hyperframes`. The camera finally eases to rest — the film's only true stillness, one breath before the end.
 
-      **Copy, quoted exactly:** opening "WRITE HTML." · stats "50+ CATALOG BLOCKS", "19 AGENT SKILLS", "7 RUNTIME ADAPTERS" · map kicker "CLOUD RENDER · LAMBDA + CLOUD RUN" · closing "WRITE HTML. RENDER VIDEO." + `npx skills add heygen-com/hyperframes`. The Material region's spoken line and typed code are yours to make real and legible — no lorem ipsum, no invented product claims anywhere.
+    **Copy, quoted exactly:** opening "WRITE HTML." · stats "50+ CATALOG BLOCKS", "19 AGENT SKILLS", "7 RUNTIME ADAPTERS" · map kicker "CLOUD RENDER · LAMBDA + CLOUD RUN" · closing "WRITE HTML. RENDER VIDEO." + `npx skills add heygen-com/hyperframes`. The Material region's spoken line and typed code are yours to make real and legible — no lorem ipsum, no invented product claims anywhere.
 
-      **Technique, pinned:** continuous world-camera via GSAP transforms (the dolly is the film); parallax layers in every region; `data-chart`, `world-map`, `sdf-iris`, and a caption component adapted from the registry; per-character typing at the open; matched-motion handoffs at every region boundary (the wire IS the match); full footage pipeline (generated clip → HEVC → auto-proxy → background removal → lower-third → word-synced captions); real beat grid from `hyperframes beats`; real Three.js via the frame adapter; seeded two-frame-hold confetti; SFX on hits; VO-paced reveals throughout.
+    **Technique, pinned:** continuous world-camera via GSAP transforms (the dolly is the film); parallax layers in every region; `data-chart`, `world-map`, `sdf-iris`, and a caption component adapted from the registry; per-character typing at the open; matched-motion handoffs at every region boundary (the wire IS the match); full footage pipeline (generated clip → HEVC → auto-proxy → background removal → lower-third → word-synced captions); real beat grid from `hyperframes beats`; real Three.js via the frame adapter; seeded two-frame-hold confetti; SFX on hits; VO-paced reveals throughout.
 
-      **Variables:** expose `ground` (default `#0a0a0a`) and `ink` (default `#3CE6AC`) as composition variables on the single root file, bound via CSS custom properties everywhere (including the duotoned mural), so one `--variables` call re-skins the entire journey. It will be rendered twice: the default brand palette, and a second full render with `{"ground":"#0d1420","ink":"#c8ff3d"}`.
+    **Variables:** expose `ground` (default `#0a0a0a`) and `ink` (default `#3CE6AC`) as composition variables on the single root file, bound via CSS custom properties everywhere (including the duotoned mural), so one `--variables` call re-skins the entire journey. It will be rendered twice: the default brand palette, and a second full render with `{"ground":"#0d1420","ink":"#c8ff3d"}`.
 
-      **Architecture constraint (technical):** single composition file — one `index.html`, one variable scope. The world is one wide scene space traversed by a camera transform; regions may still be timed `class="clip"` sections synchronized to the camera's arrival (so capture stays efficient), but their positions form one continuous world and the wire + ruler + protagonist chip layers persist across 100% of the film. No `data-composition-src` sub-files.
+    **Architecture constraint (technical):** single composition file — one `index.html`, one variable scope. The world is one wide scene space traversed by a camera transform; regions may still be timed `class="clip"` sections synchronized to the camera's arrival (so capture stays efficient), but their positions form one continuous world and the wire + ruler + protagonist chip layers persist across 100% of the film. No `data-composition-src` sub-files.
 
-      **Voice & music:** confident, energetic female narration — Kokoro `af_sky`, passed explicitly via `--voice` — riding the journey's momentum (the VO never waits for the camera; the camera arrives on the VO). Driving, beat-forward electronic BGM from the catalog at the engine's default narration-bed volume; the same track feeds the Rhythm region's beat analysis.
+    **Voice & music:** confident, energetic female narration — Kokoro `af_sky`, passed explicitly via `--voice` — riding the journey's momentum (the VO never waits for the camera; the camera arrives on the VO). Driving, beat-forward electronic BGM from the catalog at the engine's default narration-bed volume; the same track feeds the Rhythm region's beat analysis.
 
-      **Negatives:** no hard cuts outside the two sanctioned seams; no static regions; no shaking or idle-in-place motion passed off as energy; no hue beyond mint (cyan only inside the one CTA gradient) — and per the brand file, no purple-blue SaaS gradients ever; no stock footage or photography; no fictional stats, projects, or testimonials — every number and label must be true of HyperFrames today; no real OS/browser chrome; no unseeded randomness; none of the film is silent.
-    prompt_zh: |-
-      为 HyperFrames 做一支约 60 秒、1920x1080 的宣传片。HyperFrames 是一个开源框架，能把手写的 HTML 和 GSAP 动画变成确定性的、逐帧精确的视频。这支片子的概念就是产品本身：观众沿着一条实实在在的时间线前进（HyperFrames 正是建立在这条时间线之上），从敲下的第一个字符一直走到最终导出的 MP4。全部是真的，不许编造：真实的组件目录数量、真实的云区域、真实的产品界面。
+    **Negatives:** no hard cuts outside the two sanctioned seams; no static regions; no shaking or idle-in-place motion passed off as energy; no hue beyond mint (cyan only inside the one CTA gradient) — and per the brand file, no purple-blue SaaS gradients ever; no stock footage or photography; no fictional stats, projects, or testimonials — every number and label must be true of HyperFrames today; no real OS/browser chrome; no unseeded randomness; none of the film is silent.
+  prompt_zh: |-
+    为 HyperFrames 做一支约 60 秒、1920x1080 的宣传片。HyperFrames 是一个开源框架，能把手写的 HTML 和 GSAP 动画变成确定性的、逐帧精确的视频。这支片子的概念就是产品本身：观众沿着一条实实在在的时间线前进（HyperFrames 正是建立在这条时间线之上），从敲下的第一个字符一直走到最终导出的 MP4。全部是真的，不许编造：真实的组件目录数量、真实的云区域、真实的产品界面。
 
-      **设计系统：提供的 `frame.md` 是品牌信息的唯一依据，先读它，并严格照做。** 它是真实的 HyperFrames 品牌（出自 HeyGen），深色优先：平整的近黑底色（`--page-bg` `#0a0a0a`），灰阶的文字层级（`#fafafa` / `#a1a1aa` / `#71717a`），以及**薄荷绿 `#3CE6AC` 作为唯一强调色、克制使用（薄荷绿代表通行 / 主要 / 激活）**。薄荷绿到青色的渐变（`#3CE6AC → #00E3FF`）全片只出现在一个地方：最后的行动号召定版。字体按文件来：定版大标题用 **ABC Solar Display 700**（"WRITE HTML." / "WRITE HTML. RENDER VIDEO."），其他一律用 **TT Norms Pro**，所有机器味的文字（代码、命令、时间码、计数、区域标签）用 **TT Norms Pro Mono** 并开启 `tabular-nums`。除了小号大写、加宽字距的眉题之外，全部只在句首大写。玻璃质感的面用文件里的 `--glass-*` 变量，带真实的背景模糊。圆角、边框、阴影和缓动曲线都取自文件里的变量（入场用 `--ease-out-quint`，计数跳动用 `--ease-spring`）。字体文件以 woff2 素材提供，打包进来，不要从网络拉取。
+    **设计系统：提供的 `frame.md` 是品牌信息的唯一依据，先读它，并严格照做。** 它是真实的 HyperFrames 品牌（出自 HeyGen），深色优先：平整的近黑底色（`--page-bg` `#0a0a0a`），灰阶的文字层级（`#fafafa` / `#a1a1aa` / `#71717a`），以及**薄荷绿 `#3CE6AC` 作为唯一强调色、克制使用（薄荷绿代表通行 / 主要 / 激活）**。薄荷绿到青色的渐变（`#3CE6AC → #00E3FF`）全片只出现在一个地方：最后的行动号召定版。字体按文件来：定版大标题用 **ABC Solar Display 700**（"WRITE HTML." / "WRITE HTML. RENDER VIDEO."），其他一律用 **TT Norms Pro**，所有机器味的文字（代码、命令、时间码、计数、区域标签）用 **TT Norms Pro Mono** 并开启 `tabular-nums`。除了小号大写、加宽字距的眉题之外，全部只在句首大写。玻璃质感的面用文件里的 `--glass-*` 变量，带真实的背景模糊。圆角、边框、阴影和缓动曲线都取自文件里的变量（入场用 `--ease-out-quint`，计数跳动用 `--ease-spring`）。字体文件以 woff2 素材提供，打包进来，不要从网络拉取。
 
-      **运镜约定（最重要的一节，片子成败全看它）：**
-      - 一镜到底的连续运镜，节奏是「扫过、停驻」。整部片子是一个很宽的世界（一个大场景空间），摄影机在里面推轨前进：从左到右，偶尔推近，有一次下降，一气呵成。除下面点名允许的两处接缝外，任何地方都不许硬切。节奏是：摄影机在区域之间快速扫过，到每个区域的高光时刻缓缓停下、真正静止，大约停 1.5–2.5 秒，让要点落地（主计数数完、眉题盖章、旁白那句字幕、对勾打完），然后加速离开。停驻让扫动有了意义：没有停顿，重点会在运动中途丢掉。停驻时世界仍在继续推进（计数器跳动、标签盖上、次要动作继续）：停的是摄影机，画面从不冻住。
-      - 换场靠「抵达」，不靠切镜。摄影机到达之前，下一个区域已经在画面边缘露出来；上一个区域靠视差退场，而不是淡出。
-      - 不许有幻灯片的痕迹：不要一组元素在正中淡入、停着、再淡出；不要某个区域看起来像一张静止幻灯片、摄影机只是碰巧经过；不要原地抖动或空转的动作。运动 = 摄影机的行进 + 沿行进方向进场的元素 + 摄影机在区域之间传递的元素。
-      - 三个常驻元素贯穿全片，从不缺席：
-        1. **那根线**：一条 3px、墨色的水平线，就是字面意义上的时间线。它是全片的脊梁：每个区域都挂在它上面，摄影机跟着它走，任何时候都能看到它延续到下一个区域。它可以弯曲、分成多轨、变成波形、在地图上划出弧线、盘旋进 3D，但始终是同一条连续的线。
-        2. **标尺**：顶部一条细细的帧标尺界面条，有刻度、走动的时间码，以及一个与影片实际播放时间同步前进的播放头（t=30s 时播放头就在 30s 处）。标尺是产品自己的界面语言，从不离场。
-        3. **片段卡**：开场打出来的 `<div class="clip">` 走完整段旅程：打完后变成一张片段小卡滑到线上，在区域之间跑在摄影机前面（自己完成交接：看得到它离开一个区域、到达下一个区域），最后被渲染出来的也是它。它是主角。**这张小卡任何时刻都坐在线上：把它的位置绑定到线的实际路径几何上（对画出来的路径取样，支持任意跳帧），绝不单独给它打关键帧。经过每一次弯曲、弧线、波形和俯冲，小卡都明显贴着线走。小卡一旦飘离路径，故事就断了。**
+    **运镜约定（最重要的一节，片子成败全看它）：**
+    - 一镜到底的连续运镜，节奏是「扫过、停驻」。整部片子是一个很宽的世界（一个大场景空间），摄影机在里面推轨前进：从左到右，偶尔推近，有一次下降，一气呵成。除下面点名允许的两处接缝外，任何地方都不许硬切。节奏是：摄影机在区域之间快速扫过，到每个区域的高光时刻缓缓停下、真正静止，大约停 1.5–2.5 秒，让要点落地（主计数数完、眉题盖章、旁白那句字幕、对勾打完），然后加速离开。停驻让扫动有了意义：没有停顿，重点会在运动中途丢掉。停驻时世界仍在继续推进（计数器跳动、标签盖上、次要动作继续）：停的是摄影机，画面从不冻住。
+    - 换场靠「抵达」，不靠切镜。摄影机到达之前，下一个区域已经在画面边缘露出来；上一个区域靠视差退场，而不是淡出。
+    - 不许有幻灯片的痕迹：不要一组元素在正中淡入、停着、再淡出；不要某个区域看起来像一张静止幻灯片、摄影机只是碰巧经过；不要原地抖动或空转的动作。运动 = 摄影机的行进 + 沿行进方向进场的元素 + 摄影机在区域之间传递的元素。
+    - 三个常驻元素贯穿全片，从不缺席：
+      1. **那根线**：一条 3px、墨色的水平线，就是字面意义上的时间线。它是全片的脊梁：每个区域都挂在它上面，摄影机跟着它走，任何时候都能看到它延续到下一个区域。它可以弯曲、分成多轨、变成波形、在地图上划出弧线、盘旋进 3D，但始终是同一条连续的线。
+      2. **标尺**：顶部一条细细的帧标尺界面条，有刻度、走动的时间码，以及一个与影片实际播放时间同步前进的播放头（t=30s 时播放头就在 30s 处）。标尺是产品自己的界面语言，从不离场。
+      3. **片段卡**：开场打出来的 `<div class="clip">` 走完整段旅程：打完后变成一张片段小卡滑到线上，在区域之间跑在摄影机前面（自己完成交接：看得到它离开一个区域、到达下一个区域），最后被渲染出来的也是它。它是主角。**这张小卡任何时刻都坐在线上：把它的位置绑定到线的实际路径几何上（对画出来的路径取样，支持任意跳帧），绝不单独给它打关键帧。经过每一次弯曲、弧线、波形和俯冲，小卡都明显贴着线走。小卡一旦飘离路径，故事就断了。**
 
-      **核心信息，只说一次：** "Write HTML. Render video."，用作开场钩子和结尾定版。叙事弧线：Type → Mount → Measure → Everywhere → Material → Surface → Rhythm → Depth → Render（打字 → 挂载 → 度量 → 无处不在 → 素材 → 表层 → 节奏 → 纵深 → 渲染）。受众：正在评估可编程视频工具的开发者。情绪：专注地层层推高、不断加速，最后在渲染时刻落在自信而温暖的收束上。
+    **核心信息，只说一次：** "Write HTML. Render video."，用作开场钩子和结尾定版。叙事弧线：Type → Mount → Measure → Everywhere → Material → Surface → Rhythm → Depth → Render（打字 → 挂载 → 度量 → 无处不在 → 素材 → 表层 → 节奏 → 纵深 → 渲染）。受众：正在评估可编程视频工具的开发者。情绪：专注地层层推高、不断加速，最后在渲染时刻落在自信而温暖的收束上。
 
-      **导演要求（每个区域都要遵守）：**
-      - 按 `frame.md` 保持品牌克制：整个世界是近黑底上的灰阶；`ground` `#0a0a0a` 和薄荷绿 `ink` `#3CE6AC` 声明为两个合成变量。线、播放头、激活中的小卡、每个区域唯一的主强调点用薄荷绿；其余全部是灰阶的文字和边框层级。任何地方都不许出现其他颜色，唯一例外是青色 `#00E3FF`，它只存在于结尾行动号召那一处被允许的薄荷绿到青色渐变里。
-      - 跟着旁白节奏揭示：每个区域的元素在摄影机到达时按旁白点位落位；摄影机停留期间次要元素继续推进；摄影机加速离开时，这个区域正好完成。
-      - 常驻界面元素：标尺（常驻元素 2），再加一层覆盖整个世界的、约 8% 不透明度的淡墨色网格。
-      - 密度：每个区域都填满三个角色：一个展示级大小的焦点元素、至少两个按各自点位出现的辅助元素，以及界面条和那根线。不对称构图；展示字约为画面宽度的十分之一；三层纵深，层间有视差（前景元素滑得比线所在平面快，背景更慢，正是视差让连续行进可信）。
-      - 禁用清单：不要蓝紫色的 AI 渐变、不要散景光斑、不要真实浏览器或系统界面的截图、不要图库照片、不要第三种颜色、不要没有种子的随机、片子中段不许静止画面（唯一接近静止的时刻是结尾定版的那一口气）。
-      - 在视觉重点上用素材管线音效库里的音效：开场的按键声、每次区域交接一声轻柔的呼啸、计数器和节拍切换的嘀嗒、进入渲染时刻的一段上升音、定版时一声盖章。全部压在旁白之下。
+    **导演要求（每个区域都要遵守）：**
+    - 按 `frame.md` 保持品牌克制：整个世界是近黑底上的灰阶；`ground` `#0a0a0a` 和薄荷绿 `ink` `#3CE6AC` 声明为两个合成变量。线、播放头、激活中的小卡、每个区域唯一的主强调点用薄荷绿；其余全部是灰阶的文字和边框层级。任何地方都不许出现其他颜色，唯一例外是青色 `#00E3FF`，它只存在于结尾行动号召那一处被允许的薄荷绿到青色渐变里。
+    - 跟着旁白节奏揭示：每个区域的元素在摄影机到达时按旁白点位落位；摄影机停留期间次要元素继续推进；摄影机加速离开时，这个区域正好完成。
+    - 常驻界面元素：标尺（常驻元素 2），再加一层覆盖整个世界的、约 8% 不透明度的淡墨色网格。
+    - 密度：每个区域都填满三个角色：一个展示级大小的焦点元素、至少两个按各自点位出现的辅助元素，以及界面条和那根线。不对称构图；展示字约为画面宽度的十分之一；三层纵深，层间有视差（前景元素滑得比线所在平面快，背景更慢，正是视差让连续行进可信）。
+    - 禁用清单：不要蓝紫色的 AI 渐变、不要散景光斑、不要真实浏览器或系统界面的截图、不要图库照片、不要第三种颜色、不要没有种子的随机、片子中段不许静止画面（唯一接近静止的时刻是结尾定版的那一口气）。
+    - 在视觉重点上用素材管线音效库里的音效：开场的按键声、每次区域交接一声轻柔的呼啸、计数器和节拍切换的嘀嗒、进入渲染时刻的一段上升音、定版时一声盖章。全部压在旁白之下。
 
-      **旅程（沿线分布的区域和大致时间；摄影机流畅地穿过它们，它们不是切镜）：**
+    **旅程（沿线分布的区域和大致时间；摄影机流畅地穿过它们，它们不是切镜）：**
 
-      **打字（0–7s）。** 炭灰底上的黑色特写：光标逐个字符敲出真实的 HyperFrames 标记：`<div class="clip" data-start="0" data-duration="4">` 和一行 `gsap.timeline({ paused: true })`。这一行打完时，文字的基线向外延伸，变成**那根线**：下划线真的长成了时间线，摄影机开始沿着它推进。打出的 div 收拢成一张紧凑的片段小卡（常驻元素 3），落到线上。行进开始时，动态大字打出 "WRITE HTML."。
+    **打字（0–7s）。** 炭灰底上的黑色特写：光标逐个字符敲出真实的 HyperFrames 标记：`<div class="clip" data-start="0" data-duration="4">` 和一行 `gsap.timeline({ paused: true })`。这一行打完时，文字的基线向外延伸，变成**那根线**：下划线真的长成了时间线，摄影机开始沿着它推进。打出的 div 收拢成一张紧凑的片段小卡（常驻元素 3），落到线上。行进开始时，动态大字打出 "WRITE HTML."。
 
-      **挂载（7–14s）。** 沿线行进：线分成三条平行轨道；片段小卡沿行进方向滑入，在各自的旁白点位坐到轨道上（音频轨小卡、视频轨小卡，其中还有我们的主角小卡）。摄影机经过时，小号等宽标签（`data-start`、`data-track-index`）自己贴到小卡上。摄影机加速离开时，几条轨道合回一根线。
+    **挂载（7–14s）。** 沿线行进：线分成三条平行轨道；片段小卡沿行进方向滑入，在各自的旁白点位坐到轨道上（音频轨小卡、视频轨小卡，其中还有我们的主角小卡）。摄影机经过时，小号等宽标签（`data-start`、`data-track-index`）自己贴到小卡上。摄影机加速离开时，几条轨道合回一根线。
 
-      **度量（14–21s）。** 线变成图表基线（同一条线、同样粗细，不切镜）：改造使用 **`data-chart` 组件库模块**，六根带标签的柱子按旁白点位直接从线上长起来，旁边一个主数字用超大等宽字往上跳：**50+ CATALOG BLOCKS**（组件库的真实数量；辅助小卡：19 AGENT SKILLS · 7 RUNTIME ADAPTERS，也都是真的）。摄影机前进时柱子按视差后退；最高那根柱子的顶边接力变成下一区域的地平线。
+    **度量（14–21s）。** 线变成图表基线（同一条线、同样粗细，不切镜）：改造使用 **`data-chart` 组件库模块**，六根带标签的柱子按旁白点位直接从线上长起来，旁边一个主数字用超大等宽字往上跳：**50+ CATALOG BLOCKS**（组件库的真实数量；辅助小卡：19 AGENT SKILLS · 7 RUNTIME ADAPTERS，也都是真的）。摄影机前进时柱子按视差后退；最高那根柱子的顶边接力变成下一区域的地平线。
 
-      **无处不在（21–28s）。** 线拱起，地面沉下去：改造使用 **`world-map` 组件库模块**，点阵世界地图在下方滚动，线变成横跨地图的大圆航线弧。真实的渲染基础设施，如实标注：AWS 和 Google Cloud 区域（US-EAST-1 · EU-WEST-1 · AP-SOUTH-1）亮起脉冲，配眉题 "CLOUD RENDER · LAMBDA + CLOUD RUN"，这是 HyperFrames 实际支持的部署目标。线下降进入下一区域时地图淡出；脉冲在淡出前保持大小不变，地图上任何东西都不缩小。
+    **无处不在（21–28s）。** 线拱起，地面沉下去：改造使用 **`world-map` 组件库模块**，点阵世界地图在下方滚动，线变成横跨地图的大圆航线弧。真实的渲染基础设施，如实标注：AWS 和 Google Cloud 区域（US-EAST-1 · EU-WEST-1 · AP-SOUTH-1）亮起脉冲，配眉题 "CLOUD RENDER · LAMBDA + CLOUD RUN"，这是 HyperFrames 实际支持的部署目标。线下降进入下一区域时地图淡出；脉冲在淡出前保持大小不变，地图上任何东西都不缩小。
 
-      **素材（28–39s）。** 线穿进一块工作画布，实拍素材就是时间线上的材料：一段真实的口播人像片段（用素材管线的数字人视频生成，做一段某人说一句中性台词的短片；它是被加工的素材，不是用户证言；**转码为 HEVC `hvc1`**，让自动代理子系统负责预览）作为一个片段坐在线上。操作顺序本身就是故事：摄影机到达时、在人开口之前，框架先给素材抠像：**背景通过去背景处理剥离**，沿行进方向滑走，只留抠出的人物独自站在品牌底色上。然后人物开口，他台词里的主要**关键词（从片段的转写文本中提取）逐词同步，以超大展示字落在抠像后面**，每个关键词在说到它的瞬间砸进来，被人物轮廓挡住一部分（双层的「字在人后」结构）；关键词字体通过改造一个醒目的**组件库字幕组件**（`caption-kinetic-slam` 或类似）做到展示级大小。一张设计过的下三分之一信息条渲染在人物身后。片段自带的声音短暂压低背景音乐；摄影机拉走、加工完的素材按视差后退时，旁白恢复。
+    **素材（28–39s）。** 线穿进一块工作画布，实拍素材就是时间线上的材料：一段真实的口播人像片段（用素材管线的数字人视频生成，做一段某人说一句中性台词的短片；它是被加工的素材，不是用户证言；**转码为 HEVC `hvc1`**，让自动代理子系统负责预览）作为一个片段坐在线上。操作顺序本身就是故事：摄影机到达时、在人开口之前，框架先给素材抠像：**背景通过去背景处理剥离**，沿行进方向滑走，只留抠出的人物独自站在品牌底色上。然后人物开口，他台词里的主要**关键词（从片段的转写文本中提取）逐词同步，以超大展示字落在抠像后面**，每个关键词在说到它的瞬间砸进来，被人物轮廓挡住一部分（双层的「字在人后」结构）；关键词字体通过改造一个醒目的**组件库字幕组件**（`caption-kinetic-slam` 或类似）做到展示级大小。一张设计过的下三分之一信息条渲染在人物身后。片段自带的声音短暂压低背景音乐；摄影机拉走、加工完的素材按视差后退时，旁白恢复。
 
-      **表层（39–45s）。** 许可接缝 #1：摄影机穿过一个 **`sdf-iris` 着色器转场**，光圈打开后接的就是同一根线的延续（整个过程中都能透过光圈看到线；这是旅程穿过的一枚镜片，不是切镜）。里面：磨砂玻璃检查面板（真实透光，模糊其后的内容；用产品 Studio 的设计语言）悬在线上方，显示实时数值（`ease: power3.out`、一个颜色变量、一个 fps 读数），背后是一块**生成的插画背景**：表现运动轨迹的扁平抽象壁画，生成时**不带颜色（灰度），再由 CSS 用那两个变量实时做双色调**，这样它能跟着其他元素一起换皮。**壁画是铺满画面、固定在屏幕上的背景：它在屏幕上从不移动，只靠扩大的光圈把早已铺满画面的它露出来；线、玻璃和小卡在它前面移动时它纹丝不动，最后淡出退场。它绝不能滑动；光圈本身只渲染发光的环，圆圈之外完全透明，看不到任何容器。** 飘动的 `data-*` 标签走在壁画和玻璃之间，避开所有文字。
-
-      **节奏（45–52s）。** 线变成波形：**先确定背景音乐，对它运行 `hyperframes beats`，用检测出的节拍网格驱动这一区域**。摄影机持续行进，波形跳动，小巧的媒体卡片（一行歌词、一张照片卡、一个图表闪现）踩着真实分析出的节拍吸附到线上；每次吸附配一声嘀嗒。至少六个节拍点。许可接缝 #2：节拍点可以在拍子上硬切卡片内容。之所以允许，是因为摄影机穿过它们时本身从未停下。
-
-      **纵深（52–56s）。** 线从平面上盘旋进入真 3D：一个通过帧适配器接入的 **Three.js 场景**（绝不用 CSS 假 3D）。线缠绕着一个带轮廓光的多面体（炭灰底上的墨色材质），摄影机跟着线下降，等宽字体的坐标读数按点位出现，再由线引路升回平面。线圈从这根线上绕起来、再收回到线上（两端绝不悬空断开），主角小卡也进入 3D 场景一起穿越：它骑着线直穿线圈的每一环，从多面体背后经过时有真实的深度遮挡，绝不像扁平贴层一样浮在模型上面。
-
-      **渲染（56–60s）。** 线的末端插进一个渲染芯片；开场那张主角片段卡到达（呼应：同一张小卡，走完了整部片子）并扣进去。**带种子的彩纸爆开**：mulberry32，**种子 42，每片纸屑在跳到下一步之前精确保持两帧**（定格动画感）。旁白说出实在的包袱：每次渲染一模一样，因为确定性就是全部意义。"WRITE HTML. RENDER VIDEO." 与安装命令 `npx skills add heygen-com/hyperframes` 一起定版。摄影机终于缓缓停下：全片唯一真正的静止，结束前的一口气。
-
-      **文案，逐字照用：** 开场 "WRITE HTML." · 数据 "50+ CATALOG BLOCKS"、"19 AGENT SKILLS"、"7 RUNTIME ADAPTERS" · 地图眉题 "CLOUD RENDER · LAMBDA + CLOUD RUN" · 结尾 "WRITE HTML. RENDER VIDEO." + `npx skills add heygen-com/hyperframes`。素材区域的台词和打出的代码由你来写，要真实、看得清；任何地方都不要 lorem ipsum 占位文字，不要编造产品宣称。
-
-      **指定手法：** 用 GSAP 变换做连续的世界摄影机（推轨本身就是影片）；每个区域都有视差层；改造使用组件库里的 `data-chart`、`world-map`、`sdf-iris` 和一个字幕组件；开场逐字打字；每个区域边界做动作匹配交接（那根线就是匹配点）；完整的素材管线（生成片段 → HEVC → 自动代理 → 去背景 → 下三分之一 → 逐词同步字幕）；来自 `hyperframes beats` 的真实节拍网格；通过帧适配器接入真 Three.js；带种子、两帧一停的彩纸；重点处配音效；全程跟旁白节奏揭示。
-
-      **变量：** 在唯一的根文件上暴露 `ground`（默认 `#0a0a0a`）和 `ink`（默认 `#3CE6AC`）两个合成变量，处处通过 CSS 自定义属性绑定（包括双色调壁画），让一次 `--variables` 调用就能给整段旅程换皮。它会渲染两次：默认品牌配色一次，再用 `{"ground":"#0d1420","ink":"#c8ff3d"}` 完整渲染第二次。
-
-      **架构约束（技术）：** 单个合成文件：一个 `index.html`、一个变量作用域。整个世界是一个由摄影机变换穿行的宽场景；各区域仍可以是按摄影机到达时刻同步的 `class="clip"` 时间段（这样截帧效率高），但它们的位置连成一个连续的世界，线、标尺、主角小卡这几层在全片 100% 的时间里常驻。不要 `data-composition-src` 子文件。
-
-      **配音与音乐：** 自信、有劲的女声旁白（Kokoro 的 `af_sky`，用 `--voice` 显式指定），顺着旅程的势头走（旁白从不等摄影机；是摄影机踩着旁白到达）。组件库里节拍鲜明、有推进感的电子背景音乐，用引擎默认的旁白垫乐音量；同一条音轨也供节奏区域做节拍分析。
-
-      **禁止事项：** 两处许可接缝之外不许硬切；不许静止区域；不许把抖动或原地空转的动作当成能量感；除薄荷绿外不许其他颜色（青色只在那一处行动号召渐变里），并且按品牌文件，永远不用蓝紫色的 SaaS 渐变；不用图库视频或照片；不编造数据、项目或用户评价，每个数字和标签今天对 HyperFrames 都必须属实；不要真实的系统或浏览器界面；不要没有种子的随机；全片任何部分都不许没声音。
-  - id: claude-opus-hyperframes-002
-    title: Dotted hologram globe with popping orbs
-    title_zh: 弹出光球的点阵全息地球
-    category: worlds
-    styles: [cg3d, motion]
-    techniques: [onetake, camera, structured, timeline]
-    note: To recreate a look, spell out colors, sizes, timings and the camera path as numbers distilled from earlier iterations.
-    note_zh: 想复刻一个画面，就把颜色、尺寸、时间点和镜头路径写成具体数值，这些数值来自前几轮反复修改。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/recreate-globe-oneshot.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L109", "license": "not stated"}
-    prompt: |-
-      1.8-second 1920x1080 video, Three.js via the adapter (seek-driven, no rAF). One continuous shot. Every element is still moving on the final frame.
-
-      **FIELD**
-
-      - blue-violet background, linear #2a24a8 → #12105e top-to-bottom, with a soft radial lift at center
-      - faint blurred vertical cyan light-streaks (#5ee0e8 at ~10% opacity, ~340px spacing) drifting 70px left across the piece
-      - deep corner vignette
-      - soft-light film grain at ~6% (seeded noise)
-
-      **GLOBE**
-
-      - royal-blue sphere (#4348f2), lit from upper-left with a 0.58 ambient floor
-      - a broad subtle satin band (#6470ff, very wide falloff, ~30% mix) sweeping the upper curve
-      - a strong cyan rim-light line (#5ee8f0) tracing only the top edge
-      - continents in TWO layers:
-        - (a) a heavily-blurred darker-blue silhouette (#3439c2, 80% opacity) just under the surface, reading as a soft shadow shape
-        - (b) a dot-matrix just above the surface on an equal-area grid (0.9° latitude rows, longitude step widening with latitude)
-      - dot radius = 24–28% of row spacing — clear blue gaps between dots — growing slightly toward the equator, 85% dot opacity
-      - two color populations: cyan-aqua #5ee0e8 north, spring-green #7ce97a from latitude ~32° southward, with seeded ±30% per-dot brightness variance
-      - dots dimmed to 40% in the view-space lower-right shadow zone
-      - continents read as distinct dotted landmasses covering ~30–35% of the visible hemisphere, with royal-blue ocean dominating the rest
-
-      **CAMERA**
-
-      - open EXTREMELY close: the sphere's curve fills the entire frame, horizon exiting the upper corners
-      - then one continuous pull-back + crane (fov 52°→40°)
-      - end with the dome filling the lower half edge-to-edge, its silhouette touching both frame edges, horizon at ~45%
-      - ease power1.inOut computed over a 2.0s window while rendering 1.8s, so the move never settles on-screen
-      - the globe rotates 28° about its vertical axis, linear, continents drifting right-to-left, never stopping
-
-      **ORBS** — 12 across three depth planes, world-anchored on the upper hemisphere so stems stay vertical
-
-      - popping at staggered starts 0.45s→1.15s (0.06–0.13s apart)
-      - each rising 0.44–0.56s with back.out overshoot (vary 1.7–2.6 per orb), then bobbing ±8px on phase-offset sines forever
-      - **5 midground** (~90–110px at end framing): soft mint body #a7ecc4, a darker-green under-shade #3f9b5e at lower-left, a pale rim #d6ffe8 top-right, no white core
-        - each wrapped in a soft additive bloom sprite ~3.5x its diameter, whose texture is HOLLOW-centered, peaking ~35% just outside the orb edge. A bright-cored additive glow over the opaque orb blows the mint to lime.
-        - plus a thin soft halo ring ~4.2x radius at 60% opacity, always subtler than the orb itself, with a slow 5% scale pulse
-      - **4 background** — ~30px, sharp, tighter bloom
-      - **3 foreground near-lens bokeh** — ~160–190px, dense mint radial-gradient sprites riding the camera at center-left / lower-center / upper-right, ~70% opacity, drifting ±30px laterally, no stems
-      - **stems** — 2–3px additive cyan cylinders fading to transparent at the surface
-      - tag canvas-generated sprite textures sRGB, or the mints wash out pale
-
-      **CAPTION** — "Across 82 Countries"
-
-      - Inter 300, 34px, 0.06em tracking, white at 90%, top-center 12% from the top
-      - left-to-right per-letter fade starting t=1.0s, completing ~1.45s
-      - then a slow 6px upward drift, still easing at the final frame
-
-      No audio.
-    prompt_zh: |-
-      1.8 秒、1920x1080 视频，通过适配器使用 Three.js（由跳帧驱动，不用 rAF）。一个连续镜头。到最后一帧时每个元素仍在运动。
-
-      **背景场**
-
-      - 蓝紫色背景，线性渐变 #2a24a8 → #12105e 从上到下，中心带柔和的径向提亮
-      - 淡淡的模糊竖向青色光束（#5ee0e8，约 10% 不透明度，间距约 340px），整段向左漂移 70px
-      - 四角深暗角
-      - 柔光模式的胶片颗粒，约 6%（带种子的噪点）
-
-      **地球**
-
-      - 宝蓝色球体（#4348f2），从左上方打光，环境光下限 0.58
-      - 一条宽而含蓄的缎面光带（#6470ff，衰减极宽，约 30% 混合）扫过上方弧面
-      - 一条强烈的青色轮廓光线（#5ee8f0），只勾勒顶部边缘
-      - 大陆分两层：
-        - (a) 紧贴表面之下、重度模糊的深蓝剪影（#3439c2，80% 不透明度），读作一块柔和的阴影形状
-        - (b) 紧贴表面之上的点阵，采用等面积网格（纬度行距 0.9°，经度步长随纬度增大）
-      - 点半径 = 行距的 24–28%（点与点之间露出清晰的蓝色间隙），向赤道略微变大，点不透明度 85%
-      - 两组颜色：北部青绿 #5ee0e8，纬度约 32° 以南春绿 #7ce97a，每个点的亮度带种子地浮动 ±30%
-      - 在视角空间右下方的阴影区，点调暗到 40%
-      - 大陆要读作分明的点状陆块，覆盖可见半球约 30–35%，其余以宝蓝色海洋为主
-
-      **镜头**
-
-      - 开场极近：球面弧线充满整个画面，地平线从上方两角出画
-      - 然后一次连续的后拉 + 升降（fov 52°→40°）
-      - 结束时穹顶铺满下半画面、左右贴边，轮廓碰到画面两侧边缘，地平线约在 45% 处
-      - 缓动 power1.inOut 按 2.0 秒的窗口计算而只渲染 1.8 秒，所以镜头在画面上永远不会停稳
-      - 地球绕竖轴匀速转 28°，大陆从右向左漂移，从不停下
-
-      **光球**：共 12 个，分布在三个纵深层，锚定在上半球的世界坐标上，让立杆保持竖直
-
-      - 在 0.45s→1.15s 之间错开弹出（间隔 0.06–0.13s）
-      - 每个用 0.44–0.56s 升起，带 back.out 过冲（每球在 1.7–2.6 之间变化），之后按错开相位的正弦一直 ±8px 上下浮动
-      - **5 个中景**（结束构图时约 90–110px）：柔和的薄荷色球体 #a7ecc4，左下方深一些的绿色暗面 #3f9b5e，右上方淡色边缘 #d6ffe8，没有白色高光核心
-        - 每个外面包一层柔和的叠加发光贴片，约为直径的 3.5 倍，贴图中心是空的，在球体边缘外侧达到约 35% 的峰值。在不透明球体上叠一个中心很亮的发光，会把薄荷色冲成黄绿色。
-        - 再加一个约 4.2 倍半径、60% 不透明度的细柔光环，永远比球体本身含蓄，带缓慢的 5% 缩放脉动
-      - **4 个背景**：约 30px，清晰，发光更收
-      - **3 个前景近镜头散景**：约 160–190px，浓密的薄荷色径向渐变贴片，跟着镜头待在中左 / 中下 / 右上，约 70% 不透明度，左右漂移 ±30px，没有立杆
-      - **立杆**：2–3px 的叠加青色圆柱，向地表方向渐隐为透明
-      - 把 canvas 生成的贴图标记为 sRGB，否则薄荷色会发白
-
-      **字幕**："Across 82 Countries"
-
-      - Inter 300，34px，字距 0.06em，90% 白色，顶部居中、距顶 12%
-      - 从 t=1.0s 开始从左到右逐字母淡入，约 1.45s 完成
-      - 然后缓慢上移 6px，到最后一帧仍在缓动
-
-      无音频。
-  - id: claude-opus-hyperframes-003
-    title: Silent three-frame storyboard with a callback
-    title_zh: 首尾呼应的无声三帧分镜
-    category: launch
-    styles: [motion]
-    techniques: [multishot, timeline, transition]
-    note: State message, arc, audience and mood once, give each frame one job, and plant a motif that returns at the end.
-    note_zh: 核心信息、结构、受众、情绪只说一次，每帧只干一件事，开头埋的小元素在结尾回收。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/storyboard-mini.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L421", "license": "not stated"}
-    prompt: |-
-      Storyboard a 3-frame, ~15-second, 1920x1080 piece. Silent — no narration, no VO track. Message: "Fernwell gives you back the hours other tools take." Arc: Hook → Substance → Landing. Audience: small-team operators evaluating a new tool. Mood: tense synth pulse resolving to warm.
-
-      Direction for every frame: ground color deep navy `#0b1220`, ink color warm off-white `#f4efe6`. Nothing else gets a hue — emphasis is inversion, scale, or density only. Reveals stage on internal timestamps, since the piece is silent and there's no spoken cue. At each frame's t=0 only its first element is on screen. The rest arrive on the timestamps below. Holds stay fully still, no drift or breathing. No purple-blue AI gradients, no bokeh, no browser chrome, no drop-shadow cards, no infinite loops or randomness.
-
-      Frame 1 — Hook (0.0–4.0s), type: hook, persuasion: counterexample, beat: recognition + tension, focal: the headline. At 0.0s: bold ink headline "Most tools slow you down." slams in, centered. At 1.5s: a single thin accent dot (ink color, small, low weight) fades in top-right — the motif, planted quietly. Hold from 3.0–4.0s.
-
-      Frame 2 — Substance, **the breather** (4.0–10.0s), type: benefit_highlight, persuasion: numbered enumeration, beat: aha, focal: the stat. This is the one deliberately calmer, more static frame in the piece. Everything else develops continuously. This one mostly holds. At 4.0s: the accent dot from frame 1 carries over, now larger, sitting quietly left-of-center. At 5.0s: a big stat "3.2 hrs / week" fades in beside it, no motion after it lands. Static hold 6.0–10.0s.
-
-      Frame 3 — Landing (10.0–15.0s), type: cta, persuasion: callback + distillation, beat: resolve + inevitability, focal: the completed motif. At 10.0s: the accent dot from frames 1–2 expands and fills into the full Fernwell wordmark lockup — same motif, now complete, denser and larger. At 12.0s: tagline "Fernwell. Built for flow." stamps in below it. Hold 13.5–15.0s.
-    prompt_zh: |-
-      做一个 3 帧、约 15 秒、1920x1080 的分镜短片。无声：没有旁白，没有配音轨。核心信息："Fernwell 把别的工具占掉的时间还给你。"叙事弧线：钩子 → 主体 → 落点。受众：正在评估新工具的小团队经营者。情绪：紧绷的合成器脉冲，最后转暖。
-
-      每一帧的统一要求：底色深海军蓝 `#0b1220`，墨色暖米白 `#f4efe6`。其他任何东西都不上色，强调只靠反相、放大或加密。因为片子无声、没有旁白点位，内容按内部时间点逐步揭示。每帧 t=0 时屏幕上只有第一个元素，其余按下面的时间点出现。停留时完全静止，不漂移、不「呼吸」。不要蓝紫色的 AI 渐变、不要散景、不要浏览器外框、不要带投影的卡片、不要无限循环或随机。
-
-      第 1 帧：钩子（0.0–4.0s），类型：hook，说服手法：反例，情绪节拍：认出问题 + 紧张，焦点：标题。0.0s：粗体墨色标题 "Most tools slow you down." 居中砸入。1.5s：右上角淡入一个细小、很轻的强调点（墨色），这个母题就这样悄悄埋下。3.0–4.0s 停住。
-
-      第 2 帧：主体，**喘息帧**（4.0–10.0s），类型：benefit_highlight，说服手法：编号列举，情绪节拍：恍然大悟，焦点：数据。这是全片刻意更平静、更静态的一帧。其他帧持续发展，这一帧基本停着。4.0s：第 1 帧的强调点延续过来，变大一些，安静地停在中心偏左。5.0s：旁边淡入大数字 "3.2 hrs / week"，落定后不再运动。6.0–10.0s 静止保持。
-
-      第 3 帧：落点（10.0–15.0s），类型：cta，说服手法：呼应 + 提炼，情绪节拍：尘埃落定 + 理所当然，焦点：补全后的母题。10.0s：第 1–2 帧的强调点膨胀、填充成完整的 Fernwell 字标组合：同一个母题，现在完整了，更密、更大。12.0s：标语 "Fernwell. Built for flow." 在下方盖章般出现。13.5–15.0s 停住。
-  - id: claude-opus-hyperframes-004
-    title: Typing terminal shatters into kinetic titles
-    title_zh: 终端打字、碎裂、接动态大字
-    category: showreel
-    styles: [motion]
-    techniques: [multishot, timeline, transition]
-    note: "The basic skeleton: length and size, timestamped beats, quoted on-screen text, named effects, and what to leave out."
-    note_zh: 一条提示词的基本骨架：时长和尺寸、带时间的节拍、加引号的屏幕文字、点名特效、说清不要什么。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/validate-anatomy-terminal.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86-L94", "license": "not stated"}
-    prompt: |-
-      Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx skills add heygen-com/hyperframes" character by character, then hold on the blinking cursor. Beat 2 (4-5s): the terminal shatters into fragments. Beat 3 (5-8s): bold white kinetic text on black slams in word by word, snappy: "YOU JUST MADE THIS / WITH HYPERFRAMES." Adapt the `code-typing` and `vfx-shatter` registry blocks; hand-author the kinetic text. No narration, no image or media files.
-    prompt_zh: |-
-      做一个 8 秒、1920x1080 的视频。节拍 1（0-4s）：深色 macOS 终端逐字敲出 "npx skills add heygen-com/hyperframes"，然后停在闪烁的光标上。节拍 2（4-5s）：终端碎成碎片。节拍 3（5-8s）：黑底上的白色粗体动态大字逐词砸入，干脆利落："YOU JUST MADE THIS / WITH HYPERFRAMES." 改造使用组件库的 `code-typing` 和 `vfx-shatter` 模块；动态文字手写实现。不要旁白，不要图片或媒体文件。
-  - id: claude-opus-hyperframes-005
-    title: Night mountain title card written as a spec
-    title_zh: 按规格书写法做的夜山片头
-    category: showreel
-    styles: [illustration, motion]
-    techniques: [camera, timeline]
-    note: "Turn a vague mood into a spec: every layer from back to front, with color, size, position and timing."
-    note_zh: 把模糊的氛围描述改成规格书：从后到前逐层写清颜色、大小、位置和出现时间。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/spec-showreel.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225-L232", "license": "not stated"}
-    prompt: |-
-      8-second 1920x1080 title card. Scene, back to front: #0a0e2a night sky with faint grain; an orange radial glow (#ff6a2b core ~150px, falling off to transparent by ~430px) igniting at the mountain peak's right shoulder from 2s, positioned so its upper falloff reaches the wordmark's baseline; over it a huge concentric ring system (5 rings, 1px strokes at 8% white opacity, innermost ring glowing #4a5fd9) centered 40% from the top; a low-poly mountain (6-8 dark navy facets, #141a3d–#1e2650) filling the lower third with its apex left of center, a white road S-curving up its face with a soft glow; thin horizontal cloud streaks (white, 6% opacity) drifting right at two heights; a man's silhouette, pure black, ~90px tall, bottom-right, fading in at 2.5s. At 3.5s "SHOWREEL" — thin geometric sans, ~140px, 0.35em tracking, white at 90% — fades in per letter across the ring center, the glow bleeding up through the letterforms above the peak. Slow 4% push-in across the full 8s. No audio.
-    prompt_zh: |-
-      8 秒、1920x1080 的片头标题卡。场景从后到前：#0a0e2a 的夜空带淡淡颗粒；一团橙色径向辉光（#ff6a2b 核心约 150px，到约 430px 处衰减为透明）从 2 秒起在山峰右肩处亮起，位置要让它的上部衰减恰好够到字标基线；辉光之上是一组巨大的同心圆环（5 环，1px 描边、白色 8% 不透明度，最内环发 #4a5fd9 的光），圆心距顶 40%；一座低多边形山（6-8 个深海军蓝切面，#141a3d–#1e2650）占满下方三分之一，山顶偏左，一条白色道路呈 S 形蜿蜒上山、带柔光；细长的水平云带（白色、6% 不透明度）在两个高度向右飘；右下角一个纯黑的男子剪影，高约 90px，2.5s 淡入。3.5s 时 "SHOWREEL"（细几何无衬线体，约 140px，字距 0.35em，90% 白）在圆环中心逐字母淡入，山峰上方的辉光透过字母往上渗。全 8 秒缓慢推近 4%。无音频。
-  - id: claude-opus-hyperframes-006
-    title: Old CRT television look on existing footage
-    title_zh: 把现有画面做成老式 CRT 电视质感
-    category: remix
-    styles: [retro]
-    techniques: []
-    note: "A look is several settings: say which go near maximum, which stay modest, and pick footage that lets the effect show."
-    note_zh: 一种画风由好几个参数组成：哪些拉高、哪些收着要写清，素材也要能让效果看得出来。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-crt-broadcast-b64dc1a8.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176-L185", "license": "not stated"}
-    prompt: |-
-      Make this look like it is being displayed on an old CRT television, not like it came off a worn tape. Bow the geometry with barrel curvature so the straight lines curve and the corners pull inward, lay scanlines across it at a fairly fine pitch, add phosphor bleed and enough chromatic aberration to give visible RGB fringing at the edges. Bleed and scanlines want to sit near the top of their range — bleed is subtle even at 0.9. Curvature and chromatic aberration are the exceptions: both read strongly, so hold curvature around half and keep the aberration modest, or the tube turns into a fisheye novelty. Grade the tone as well as the geometry: crush the shadows and blacks, lift the highlights and whites, nudge saturation up, and add a restrained bloom — a CRT has no true black and lets its top end halate. Add grain and a vignette. Use a test card or something with dead-straight lines: curvature is invisible on organic subject matter.
-    prompt_zh: |-
-      让画面看起来像是在一台老式 CRT 电视上播放的，而不是从一盘磨损的录像带里出来的。用桶形曲率把几何弯起来，让直线弯曲、四角向内收；铺上间距较细的扫描线；加上荧光粉渗色，以及足够在边缘看到 RGB 色边的色差。渗色和扫描线要调到接近量程上限：渗色即使到 0.9 也很含蓄。曲率和色差是例外：两者都很显眼，所以曲率控制在一半左右、色差保持适度，否则显像管就变成鱼眼噱头。除了几何形状，色调也要调：压暗阴影和黑位，提亮高光和白位，饱和度略微上提，再加克制的辉光（CRT 没有纯黑，高光会泛出光晕）。加颗粒和暗角。用测试卡或带笔直线条的素材：在有机形态的拍摄对象上，曲率根本看不出来。
-  - id: claude-opus-hyperframes-007
-    title: Grade the room, keep the speaker natural
-    title_zh: 只给背景调色，口播人物保持自然
-    category: remix
-    styles: [photoreal]
-    techniques: []
-    note: "Direct two layers differently: a light touch on the person, animated halftone and bloom on the background only."
-    note_zh: 人和背景分两层指挥：人物只做轻微修饰，网点和辉光只加在背景上，并从零渐入。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-matte-separation-b0ef8e73.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51-L60", "license": "not stated"}
-    prompt: |-
-      Take the talking-head clip and separate the subject from the room. Leave the person photographic — a gentle skin-softening pass and about a third of a stop of extra exposure, nothing that reads as an effect on skin. Grade the room behind them instead: across the four seconds bring up a halftone screen so the space resolves into small colored dots, and let a restrained bloom build alongside it so the windows lift. Both start at zero so the shot opens ungraded.
-    prompt_zh: |-
-      拿这段口播人像片段，把人物和房间分开处理。人物保持照片质感：轻微磨皮，曝光加约三分之一档，皮肤上看不出任何特效。改为给身后的房间调色：在这四秒里逐渐浮现半调网屏，让空间分解成细小的彩色圆点，同时让克制的辉光一起长起来，把窗户提亮。两者都从零开始，让镜头开场时没有任何调色。
-  - id: claude-opus-hyperframes-008
-    title: Beat-synced slideshow of generated concrete art
-    title_zh: 踩点切换的生成混凝土图集
-    category: music
-    styles: [motion]
-    techniques: [multishot, soundtrack, transition]
-    note: Cut to the analyzed beat grid, keep generated images consistent, and save one exaggerated hit for the loudest downbeat.
-    note_zh: 按分析出的节拍来切图，生成的图保持一套风格，只在最响的强拍做一次夸张冲击。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L97"
-    prompt: |-
-      20-second 1080x1080 video. Resolve a dark, driving electronic track and cut to its analyzed beat grid — one image per bar, punch-in on downbeats, whip-pan transitions on phrase changes. Generate the eight images rather than using stock: brutalist concrete details as high-contrast monochrome abstracts, one consistent visual language across all eight, each carrying a single cyan light thread. Chrome: a `PLATE 0N/08` counter. End card "CAST IN PLACE" in condensed caps over a hard-edged opaque scrim, with the sub-line "EIGHT SURFACES · ONE HUNDRED BPM". No TTS. **Spectacle beat:** On the loudest downbeat, one image punches to 1.25× with an RGB channel split that snaps back on the next beat. The other cuts stay clean.
-    prompt_zh: |-
-      20 秒、1080x1080 视频。选一首暗色、有推进感的电子曲，按分析出的节拍网格来剪：每小节一张图，强拍做冲击推近，乐句变化处用甩镜转场。八张图自己生成，不用图库：粗野主义混凝土细节，做成高反差黑白抽象画面，八张保持统一的视觉语言，每张带一条青色光线。界面元素：一个 `PLATE 0N/08` 计数器。结尾卡：在硬边的不透明底板上用窄体大写写 "CAST IN PLACE"，副标题 "EIGHT SURFACES · ONE HUNDRED BPM"。不要 TTS 配音。**高光时刻：** 在最响的那个强拍，一张图冲到 1.25×，伴随 RGB 通道分离，下一拍弹回。其他切换保持干净。
-  - id: claude-opus-hyperframes-009
-    title: Animated bar chart from pasted data
-    title_zh: 贴上数据生成动态柱状图
-    category: explainer
-    styles: [motion]
-    techniques: []
-    note: Paste small datasets straight into the prompt and name the chart block instead of only saying 'animate this'.
-    note_zh: 小数据直接贴进提示词，并点名用哪个图表组件，别只说一句「做成动画」。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26"
-    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L34", "license": "not stated"}
-    prompt: |-
-      12-second 1920x1080 video. Title "Most-used languages" with the subtitle "share of respondents, 2026 survey". Turn this into an animated bar chart with a staggered reveal and value labels counting up on each bar, each label suffixed `%`:
-      ```
-      Python 41, TypeScript 33, Rust 19, Go 14, Java 9
-      ```
-      Use the `data-chart` registry block. No audio.
-    prompt_zh: |-
-      12 秒、1920x1080 视频。标题 "Most-used languages"，副标题 "share of respondents, 2026 survey"。把下面的数据做成动画柱状图，柱子错开揭示，每根柱子上的数值标签往上跳，每个标签带后缀 `%`：
-      ```
-      Python 41, TypeScript 33, Rust 19, Go 14, Java 9
-      ```
-      使用组件库的 `data-chart` 模块。无音频。
-  - id: claude-opus-hyperframes-010
-    title: Narrated vertical explainer from your own text
-    title_zh: 把一段文字做成竖屏讲解视频
-    category: explainer
-    styles: [motion]
-    techniques: [vertical, multishot, dialogue]
-    note: One idea per scene and one spectacle moment; ask for about 60 seconds because the narration sets the real length.
-    note_zh: 一个场景只讲一个点、只留一个高潮；时长写「约 60 秒」，实际长度由配音决定。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L75"
-    prompt: |-
-      Turn this into a ~60-second 1080x1920 vertical explainer: [paste your text]. One idea per scene, big typography, diagrams over stock footage, brand color #FF5533 on off-black. Male TTS voice, calm. Embedded captions, keywords highlighted in the brand color. **Spectacle beat:** One exaggerated moment: the final CTA's key phrase slams in at 1.5× with a chromatic split that resolves in 0.2s. Every other scene stays typographically calm.
-    prompt_zh: |-
-      把这段内容做成约 60 秒、1080x1920 的竖屏讲解视频：[粘贴你的文字]。每个场景只讲一个点，大号排版，用图解代替图库素材，近黑底色配品牌色 #FF5533。男声 TTS，语气平静。内嵌字幕，关键词用品牌色高亮。**高光时刻：** 只做一个夸张瞬间：结尾行动号召的关键短语以 1.5× 砸入，带一个 0.2s 内收住的色差分离。其他场景的排版一律保持冷静。
-  - id: claude-opus-hyperframes-011
-    title: Text-only vertical social hook
-    title_zh: 纯文字的竖屏开头钩子
-    category: social
-    styles: [motion]
-    techniques: [vertical, timeline, multishot]
-    note: "A scroll-stopper from type alone: quoted lines, a hard cut every 1.5 s, and the payoff line hits hardest."
-    note_zh: 只靠文字留住观众：每句话加引号、每 1.5 秒硬切一次、最后一句冲击最强。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L202"
-    prompt: |-
-      9-second 1080x1920 vertical video, charcoal background. Social-style hook: "nobody talks about this" types on center in bold white, then each following phrase replaces it on a hard cut every 1.5s — "it's not your code", "it's your prompts", "here's the fix" — with yellow highlight bars behind key words, alternating tilt. Last phrase holds with an arrow-down bounce. No audio. **Spectacle beat:** The final phrase is the payoff — it slams in at 1.35× with a three-frame shake and a chromatic split that resolves fast.
-    prompt_zh: |-
-      9 秒、1080x1920 竖屏视频，炭灰背景。社交风格的开头钩子："nobody talks about this" 在中央用白色粗体打出来，之后每 1.5s 硬切一次、由下一句替换："it's not your code"、"it's your prompts"、"here's the fix"，关键词后面垫黄色高亮条，倾斜方向交替。最后一句停住，配一个向下箭头弹动。无音频。**高光时刻：** 最后一句是包袱：以 1.35× 砸入，带三帧抖动和快速收住的色差分离。
-  - id: claude-opus-hyperframes-012
-    title: Stop-motion paper cutouts on visible wires
-    title_zh: 吊线纸偶的定格动画感
-    category: showreel
-    styles: [stopmotion]
-    techniques: []
-    note: For a handmade feel, hold positions for a number of frames (not seconds) and seed the randomness so renders match.
-    note_zh: 要手工定格感，按帧数而不是秒数说停多久；随机要带种子，每次渲染才一样。
-    url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/motion.mdx?plain=1#L105"
-    prompt: |-
-      Paper-cutout shapes on visible wires, like stop-motion. Seed a random offset per element (same seed every render) and hold each position for exactly two frames, quantized on the frame index.
-    prompt_zh: |-
-      剪纸形状吊在看得见的线上，像定格动画。给每个元素按种子加一个随机偏移（每次渲染用同一个种子），每个位置精确保持两帧，按帧序号量化。
+    **表层（39–45s）。** 许可接缝 #1：摄影机穿过一个 **`sdf-iris` 着色器转场**，光圈打开后接的就是同一根线的延续（整个过程中都能透过光圈看到线；这是旅程穿过的一枚镜片，不是切镜）。里面：磨砂玻璃检查面板（真实透光，模糊其后的内容；用产品 Studio 的设计语言）悬在线上方，显示实时数值（`ease: power3.out`、一个颜色变量、一个 fps 读数），背后是一块**生成的插画背景**：表现运动轨迹的扁平抽象壁画，生成时**不带颜色（灰度），再由 CSS 用那两个变量实时做双色调**，这样它能跟着其他元素一起换皮。**壁画是铺满画面、固定在屏幕上的背景：它在屏幕上从不移动，只靠扩大的光圈把早已铺满画面的它露出来；线、玻璃和小卡在它前面移动时它纹丝不动，最后淡出退场。它绝不能滑动；光圈本身只渲染发光的环，圆圈之外完全透明，看不到任何容器。** 飘动的 `data-*` 标签走在壁画和玻璃之间，避开所有文字。
+
+    **节奏（45–52s）。** 线变成波形：**先确定背景音乐，对它运行 `hyperframes beats`，用检测出的节拍网格驱动这一区域**。摄影机持续行进，波形跳动，小巧的媒体卡片（一行歌词、一张照片卡、一个图表闪现）踩着真实分析出的节拍吸附到线上；每次吸附配一声嘀嗒。至少六个节拍点。许可接缝 #2：节拍点可以在拍子上硬切卡片内容。之所以允许，是因为摄影机穿过它们时本身从未停下。
+
+    **纵深（52–56s）。** 线从平面上盘旋进入真 3D：一个通过帧适配器接入的 **Three.js 场景**（绝不用 CSS 假 3D）。线缠绕着一个带轮廓光的多面体（炭灰底上的墨色材质），摄影机跟着线下降，等宽字体的坐标读数按点位出现，再由线引路升回平面。线圈从这根线上绕起来、再收回到线上（两端绝不悬空断开），主角小卡也进入 3D 场景一起穿越：它骑着线直穿线圈的每一环，从多面体背后经过时有真实的深度遮挡，绝不像扁平贴层一样浮在模型上面。
+
+    **渲染（56–60s）。** 线的末端插进一个渲染芯片；开场那张主角片段卡到达（呼应：同一张小卡，走完了整部片子）并扣进去。**带种子的彩纸爆开**：mulberry32，**种子 42，每片纸屑在跳到下一步之前精确保持两帧**（定格动画感）。旁白说出实在的包袱：每次渲染一模一样，因为确定性就是全部意义。"WRITE HTML. RENDER VIDEO." 与安装命令 `npx skills add heygen-com/hyperframes` 一起定版。摄影机终于缓缓停下：全片唯一真正的静止，结束前的一口气。
+
+    **文案，逐字照用：** 开场 "WRITE HTML." · 数据 "50+ CATALOG BLOCKS"、"19 AGENT SKILLS"、"7 RUNTIME ADAPTERS" · 地图眉题 "CLOUD RENDER · LAMBDA + CLOUD RUN" · 结尾 "WRITE HTML. RENDER VIDEO." + `npx skills add heygen-com/hyperframes`。素材区域的台词和打出的代码由你来写，要真实、看得清；任何地方都不要 lorem ipsum 占位文字，不要编造产品宣称。
+
+    **指定手法：** 用 GSAP 变换做连续的世界摄影机（推轨本身就是影片）；每个区域都有视差层；改造使用组件库里的 `data-chart`、`world-map`、`sdf-iris` 和一个字幕组件；开场逐字打字；每个区域边界做动作匹配交接（那根线就是匹配点）；完整的素材管线（生成片段 → HEVC → 自动代理 → 去背景 → 下三分之一 → 逐词同步字幕）；来自 `hyperframes beats` 的真实节拍网格；通过帧适配器接入真 Three.js；带种子、两帧一停的彩纸；重点处配音效；全程跟旁白节奏揭示。
+
+    **变量：** 在唯一的根文件上暴露 `ground`（默认 `#0a0a0a`）和 `ink`（默认 `#3CE6AC`）两个合成变量，处处通过 CSS 自定义属性绑定（包括双色调壁画），让一次 `--variables` 调用就能给整段旅程换皮。它会渲染两次：默认品牌配色一次，再用 `{"ground":"#0d1420","ink":"#c8ff3d"}` 完整渲染第二次。
+
+    **架构约束（技术）：** 单个合成文件：一个 `index.html`、一个变量作用域。整个世界是一个由摄影机变换穿行的宽场景；各区域仍可以是按摄影机到达时刻同步的 `class="clip"` 时间段（这样截帧效率高），但它们的位置连成一个连续的世界，线、标尺、主角小卡这几层在全片 100% 的时间里常驻。不要 `data-composition-src` 子文件。
+
+    **配音与音乐：** 自信、有劲的女声旁白（Kokoro 的 `af_sky`，用 `--voice` 显式指定），顺着旅程的势头走（旁白从不等摄影机；是摄影机踩着旁白到达）。组件库里节拍鲜明、有推进感的电子背景音乐，用引擎默认的旁白垫乐音量；同一条音轨也供节奏区域做节拍分析。
+
+    **禁止事项：** 两处许可接缝之外不许硬切；不许静止区域；不许把抖动或原地空转的动作当成能量感；除薄荷绿外不许其他颜色（青色只在那一处行动号召渐变里），并且按品牌文件，永远不用蓝紫色的 SaaS 渐变；不用图库视频或照片；不编造数据、项目或用户评价，每个数字和标签今天对 HyperFrames 都必须属实；不要真实的系统或浏览器界面；不要没有种子的随机；全片任何部分都不许没声音。
+- id: claude-opus-hyperframes-002
+  title: Dotted hologram globe with popping orbs
+  title_zh: 弹出光球的点阵全息地球
+  category: worlds
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - onetake
+  - camera
+  - structured
+  - timeline
+  note: To recreate a look, spell out colors, sizes, timings and the camera path as numbers distilled from earlier iterations.
+  note_zh: 想复刻一个画面，就把颜色、尺寸、时间点和镜头路径写成具体数值，这些数值来自前几轮反复修改。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/recreate-globe-oneshot.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L109
+    license: not stated
+  prompt: |-
+    1.8-second 1920x1080 video, Three.js via the adapter (seek-driven, no rAF). One continuous shot. Every element is still moving on the final frame.
+
+    **FIELD**
+
+    - blue-violet background, linear #2a24a8 → #12105e top-to-bottom, with a soft radial lift at center
+    - faint blurred vertical cyan light-streaks (#5ee0e8 at ~10% opacity, ~340px spacing) drifting 70px left across the piece
+    - deep corner vignette
+    - soft-light film grain at ~6% (seeded noise)
+
+    **GLOBE**
+
+    - royal-blue sphere (#4348f2), lit from upper-left with a 0.58 ambient floor
+    - a broad subtle satin band (#6470ff, very wide falloff, ~30% mix) sweeping the upper curve
+    - a strong cyan rim-light line (#5ee8f0) tracing only the top edge
+    - continents in TWO layers:
+      - (a) a heavily-blurred darker-blue silhouette (#3439c2, 80% opacity) just under the surface, reading as a soft shadow shape
+      - (b) a dot-matrix just above the surface on an equal-area grid (0.9° latitude rows, longitude step widening with latitude)
+    - dot radius = 24–28% of row spacing — clear blue gaps between dots — growing slightly toward the equator, 85% dot opacity
+    - two color populations: cyan-aqua #5ee0e8 north, spring-green #7ce97a from latitude ~32° southward, with seeded ±30% per-dot brightness variance
+    - dots dimmed to 40% in the view-space lower-right shadow zone
+    - continents read as distinct dotted landmasses covering ~30–35% of the visible hemisphere, with royal-blue ocean dominating the rest
+
+    **CAMERA**
+
+    - open EXTREMELY close: the sphere's curve fills the entire frame, horizon exiting the upper corners
+    - then one continuous pull-back + crane (fov 52°→40°)
+    - end with the dome filling the lower half edge-to-edge, its silhouette touching both frame edges, horizon at ~45%
+    - ease power1.inOut computed over a 2.0s window while rendering 1.8s, so the move never settles on-screen
+    - the globe rotates 28° about its vertical axis, linear, continents drifting right-to-left, never stopping
+
+    **ORBS** — 12 across three depth planes, world-anchored on the upper hemisphere so stems stay vertical
+
+    - popping at staggered starts 0.45s→1.15s (0.06–0.13s apart)
+    - each rising 0.44–0.56s with back.out overshoot (vary 1.7–2.6 per orb), then bobbing ±8px on phase-offset sines forever
+    - **5 midground** (~90–110px at end framing): soft mint body #a7ecc4, a darker-green under-shade #3f9b5e at lower-left, a pale rim #d6ffe8 top-right, no white core
+      - each wrapped in a soft additive bloom sprite ~3.5x its diameter, whose texture is HOLLOW-centered, peaking ~35% just outside the orb edge. A bright-cored additive glow over the opaque orb blows the mint to lime.
+      - plus a thin soft halo ring ~4.2x radius at 60% opacity, always subtler than the orb itself, with a slow 5% scale pulse
+    - **4 background** — ~30px, sharp, tighter bloom
+    - **3 foreground near-lens bokeh** — ~160–190px, dense mint radial-gradient sprites riding the camera at center-left / lower-center / upper-right, ~70% opacity, drifting ±30px laterally, no stems
+    - **stems** — 2–3px additive cyan cylinders fading to transparent at the surface
+    - tag canvas-generated sprite textures sRGB, or the mints wash out pale
+
+    **CAPTION** — "Across 82 Countries"
+
+    - Inter 300, 34px, 0.06em tracking, white at 90%, top-center 12% from the top
+    - left-to-right per-letter fade starting t=1.0s, completing ~1.45s
+    - then a slow 6px upward drift, still easing at the final frame
+
+    No audio.
+  prompt_zh: |-
+    1.8 秒、1920x1080 视频，通过适配器使用 Three.js（由跳帧驱动，不用 rAF）。一个连续镜头。到最后一帧时每个元素仍在运动。
+
+    **背景场**
+
+    - 蓝紫色背景，线性渐变 #2a24a8 → #12105e 从上到下，中心带柔和的径向提亮
+    - 淡淡的模糊竖向青色光束（#5ee0e8，约 10% 不透明度，间距约 340px），整段向左漂移 70px
+    - 四角深暗角
+    - 柔光模式的胶片颗粒，约 6%（带种子的噪点）
+
+    **地球**
+
+    - 宝蓝色球体（#4348f2），从左上方打光，环境光下限 0.58
+    - 一条宽而含蓄的缎面光带（#6470ff，衰减极宽，约 30% 混合）扫过上方弧面
+    - 一条强烈的青色轮廓光线（#5ee8f0），只勾勒顶部边缘
+    - 大陆分两层：
+      - (a) 紧贴表面之下、重度模糊的深蓝剪影（#3439c2，80% 不透明度），读作一块柔和的阴影形状
+      - (b) 紧贴表面之上的点阵，采用等面积网格（纬度行距 0.9°，经度步长随纬度增大）
+    - 点半径 = 行距的 24–28%（点与点之间露出清晰的蓝色间隙），向赤道略微变大，点不透明度 85%
+    - 两组颜色：北部青绿 #5ee0e8，纬度约 32° 以南春绿 #7ce97a，每个点的亮度带种子地浮动 ±30%
+    - 在视角空间右下方的阴影区，点调暗到 40%
+    - 大陆要读作分明的点状陆块，覆盖可见半球约 30–35%，其余以宝蓝色海洋为主
+
+    **镜头**
+
+    - 开场极近：球面弧线充满整个画面，地平线从上方两角出画
+    - 然后一次连续的后拉 + 升降（fov 52°→40°）
+    - 结束时穹顶铺满下半画面、左右贴边，轮廓碰到画面两侧边缘，地平线约在 45% 处
+    - 缓动 power1.inOut 按 2.0 秒的窗口计算而只渲染 1.8 秒，所以镜头在画面上永远不会停稳
+    - 地球绕竖轴匀速转 28°，大陆从右向左漂移，从不停下
+
+    **光球**：共 12 个，分布在三个纵深层，锚定在上半球的世界坐标上，让立杆保持竖直
+
+    - 在 0.45s→1.15s 之间错开弹出（间隔 0.06–0.13s）
+    - 每个用 0.44–0.56s 升起，带 back.out 过冲（每球在 1.7–2.6 之间变化），之后按错开相位的正弦一直 ±8px 上下浮动
+    - **5 个中景**（结束构图时约 90–110px）：柔和的薄荷色球体 #a7ecc4，左下方深一些的绿色暗面 #3f9b5e，右上方淡色边缘 #d6ffe8，没有白色高光核心
+      - 每个外面包一层柔和的叠加发光贴片，约为直径的 3.5 倍，贴图中心是空的，在球体边缘外侧达到约 35% 的峰值。在不透明球体上叠一个中心很亮的发光，会把薄荷色冲成黄绿色。
+      - 再加一个约 4.2 倍半径、60% 不透明度的细柔光环，永远比球体本身含蓄，带缓慢的 5% 缩放脉动
+    - **4 个背景**：约 30px，清晰，发光更收
+    - **3 个前景近镜头散景**：约 160–190px，浓密的薄荷色径向渐变贴片，跟着镜头待在中左 / 中下 / 右上，约 70% 不透明度，左右漂移 ±30px，没有立杆
+    - **立杆**：2–3px 的叠加青色圆柱，向地表方向渐隐为透明
+    - 把 canvas 生成的贴图标记为 sRGB，否则薄荷色会发白
+
+    **字幕**："Across 82 Countries"
+
+    - Inter 300，34px，字距 0.06em，90% 白色，顶部居中、距顶 12%
+    - 从 t=1.0s 开始从左到右逐字母淡入，约 1.45s 完成
+    - 然后缓慢上移 6px，到最后一帧仍在缓动
+
+    无音频。
+- id: claude-opus-hyperframes-003
+  title: Silent three-frame storyboard with a callback
+  title_zh: 首尾呼应的无声三帧分镜
+  category: launch
+  styles:
+  - motion
+  techniques:
+  - multishot
+  - timeline
+  - transition
+  note: State message, arc, audience and mood once, give each frame one job, and plant a motif that returns at the end.
+  note_zh: 核心信息、结构、受众、情绪只说一次，每帧只干一件事，开头埋的小元素在结尾回收。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/storyboard-mini.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L421
+    license: not stated
+  prompt: |-
+    Storyboard a 3-frame, ~15-second, 1920x1080 piece. Silent — no narration, no VO track. Message: "Fernwell gives you back the hours other tools take." Arc: Hook → Substance → Landing. Audience: small-team operators evaluating a new tool. Mood: tense synth pulse resolving to warm.
+
+    Direction for every frame: ground color deep navy `#0b1220`, ink color warm off-white `#f4efe6`. Nothing else gets a hue — emphasis is inversion, scale, or density only. Reveals stage on internal timestamps, since the piece is silent and there's no spoken cue. At each frame's t=0 only its first element is on screen. The rest arrive on the timestamps below. Holds stay fully still, no drift or breathing. No purple-blue AI gradients, no bokeh, no browser chrome, no drop-shadow cards, no infinite loops or randomness.
+
+    Frame 1 — Hook (0.0–4.0s), type: hook, persuasion: counterexample, beat: recognition + tension, focal: the headline. At 0.0s: bold ink headline "Most tools slow you down." slams in, centered. At 1.5s: a single thin accent dot (ink color, small, low weight) fades in top-right — the motif, planted quietly. Hold from 3.0–4.0s.
+
+    Frame 2 — Substance, **the breather** (4.0–10.0s), type: benefit_highlight, persuasion: numbered enumeration, beat: aha, focal: the stat. This is the one deliberately calmer, more static frame in the piece. Everything else develops continuously. This one mostly holds. At 4.0s: the accent dot from frame 1 carries over, now larger, sitting quietly left-of-center. At 5.0s: a big stat "3.2 hrs / week" fades in beside it, no motion after it lands. Static hold 6.0–10.0s.
+
+    Frame 3 — Landing (10.0–15.0s), type: cta, persuasion: callback + distillation, beat: resolve + inevitability, focal: the completed motif. At 10.0s: the accent dot from frames 1–2 expands and fills into the full Fernwell wordmark lockup — same motif, now complete, denser and larger. At 12.0s: tagline "Fernwell. Built for flow." stamps in below it. Hold 13.5–15.0s.
+  prompt_zh: |-
+    做一个 3 帧、约 15 秒、1920x1080 的分镜短片。无声：没有旁白，没有配音轨。核心信息："Fernwell 把别的工具占掉的时间还给你。"叙事弧线：钩子 → 主体 → 落点。受众：正在评估新工具的小团队经营者。情绪：紧绷的合成器脉冲，最后转暖。
+
+    每一帧的统一要求：底色深海军蓝 `#0b1220`，墨色暖米白 `#f4efe6`。其他任何东西都不上色，强调只靠反相、放大或加密。因为片子无声、没有旁白点位，内容按内部时间点逐步揭示。每帧 t=0 时屏幕上只有第一个元素，其余按下面的时间点出现。停留时完全静止，不漂移、不「呼吸」。不要蓝紫色的 AI 渐变、不要散景、不要浏览器外框、不要带投影的卡片、不要无限循环或随机。
+
+    第 1 帧：钩子（0.0–4.0s），类型：hook，说服手法：反例，情绪节拍：认出问题 + 紧张，焦点：标题。0.0s：粗体墨色标题 "Most tools slow you down." 居中砸入。1.5s：右上角淡入一个细小、很轻的强调点（墨色），这个母题就这样悄悄埋下。3.0–4.0s 停住。
+
+    第 2 帧：主体，**喘息帧**（4.0–10.0s），类型：benefit_highlight，说服手法：编号列举，情绪节拍：恍然大悟，焦点：数据。这是全片刻意更平静、更静态的一帧。其他帧持续发展，这一帧基本停着。4.0s：第 1 帧的强调点延续过来，变大一些，安静地停在中心偏左。5.0s：旁边淡入大数字 "3.2 hrs / week"，落定后不再运动。6.0–10.0s 静止保持。
+
+    第 3 帧：落点（10.0–15.0s），类型：cta，说服手法：呼应 + 提炼，情绪节拍：尘埃落定 + 理所当然，焦点：补全后的母题。10.0s：第 1–2 帧的强调点膨胀、填充成完整的 Fernwell 字标组合：同一个母题，现在完整了，更密、更大。12.0s：标语 "Fernwell. Built for flow." 在下方盖章般出现。13.5–15.0s 停住。
+- id: claude-opus-hyperframes-004
+  title: Typing terminal shatters into kinetic titles
+  title_zh: 终端打字、碎裂、接动态大字
+  category: showreel
+  styles:
+  - motion
+  techniques:
+  - multishot
+  - timeline
+  - transition
+  note: 'The basic skeleton: length and size, timestamped beats, quoted on-screen text, named effects, and what to leave out.'
+  note_zh: 一条提示词的基本骨架：时长和尺寸、带时间的节拍、加引号的屏幕文字、点名特效、说清不要什么。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/validate-anatomy-terminal.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86-L94
+    license: not stated
+  prompt: 'Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx skills add heygen-com/hyperframes" character by character, then hold on the blinking cursor. Beat 2 (4-5s): the terminal shatters into fragments. Beat 3 (5-8s): bold white kinetic text on black slams in word by word, snappy: "YOU JUST MADE THIS / WITH HYPERFRAMES." Adapt the `code-typing` and `vfx-shatter` registry blocks; hand-author the kinetic text. No narration, no image or media files.'
+  prompt_zh: 做一个 8 秒、1920x1080 的视频。节拍 1（0-4s）：深色 macOS 终端逐字敲出 "npx skills add heygen-com/hyperframes"，然后停在闪烁的光标上。节拍 2（4-5s）：终端碎成碎片。节拍 3（5-8s）：黑底上的白色粗体动态大字逐词砸入，干脆利落："YOU JUST MADE THIS / WITH HYPERFRAMES." 改造使用组件库的 `code-typing` 和 `vfx-shatter` 模块；动态文字手写实现。不要旁白，不要图片或媒体文件。
+- id: claude-opus-hyperframes-005
+  title: Night mountain title card written as a spec
+  title_zh: 按规格书写法做的夜山片头
+  category: showreel
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - camera
+  - timeline
+  note: 'Turn a vague mood into a spec: every layer from back to front, with color, size, position and timing.'
+  note_zh: 把模糊的氛围描述改成规格书：从后到前逐层写清颜色、大小、位置和出现时间。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/spec-showreel.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225-L232
+    license: not stated
+  prompt: '8-second 1920x1080 title card. Scene, back to front: #0a0e2a night sky with faint grain; an orange radial glow (#ff6a2b core ~150px, falling off to transparent by ~430px) igniting at the mountain peak''s right shoulder from 2s, positioned so its upper falloff reaches the wordmark''s baseline; over it a huge concentric ring system (5 rings, 1px strokes at 8% white opacity, innermost ring glowing #4a5fd9) centered 40% from the top; a low-poly mountain (6-8 dark navy facets, #141a3d–#1e2650) filling the lower third with its apex left of center, a white road S-curving up its face with a soft glow; thin horizontal cloud streaks (white, 6% opacity) drifting right at two heights; a man''s silhouette, pure black, ~90px tall, bottom-right, fading in at 2.5s. At 3.5s "SHOWREEL" — thin geometric sans, ~140px, 0.35em tracking, white at 90% — fades in per letter across the ring center, the glow bleeding up through the letterforms above the peak. Slow 4% push-in across the full 8s. No audio.'
+  prompt_zh: '8 秒、1920x1080 的片头标题卡。场景从后到前：#0a0e2a 的夜空带淡淡颗粒；一团橙色径向辉光（#ff6a2b 核心约 150px，到约 430px 处衰减为透明）从 2 秒起在山峰右肩处亮起，位置要让它的上部衰减恰好够到字标基线；辉光之上是一组巨大的同心圆环（5 环，1px 描边、白色 8% 不透明度，最内环发 #4a5fd9 的光），圆心距顶 40%；一座低多边形山（6-8 个深海军蓝切面，#141a3d–#1e2650）占满下方三分之一，山顶偏左，一条白色道路呈 S 形蜿蜒上山、带柔光；细长的水平云带（白色、6% 不透明度）在两个高度向右飘；右下角一个纯黑的男子剪影，高约 90px，2.5s 淡入。3.5s 时 "SHOWREEL"（细几何无衬线体，约 140px，字距 0.35em，90% 白）在圆环中心逐字母淡入，山峰上方的辉光透过字母往上渗。全 8 秒缓慢推近 4%。无音频。'
+- id: claude-opus-hyperframes-006
+  title: Old CRT television look on existing footage
+  title_zh: 把现有画面做成老式 CRT 电视质感
+  category: remix
+  styles:
+  - retro
+  techniques: []
+  note: 'A look is several settings: say which go near maximum, which stay modest, and pick footage that lets the effect show.'
+  note_zh: 一种画风由好几个参数组成：哪些拉高、哪些收着要写清，素材也要能让效果看得出来。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-crt-broadcast-b64dc1a8.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176-L185
+    license: not stated
+  prompt: 'Make this look like it is being displayed on an old CRT television, not like it came off a worn tape. Bow the geometry with barrel curvature so the straight lines curve and the corners pull inward, lay scanlines across it at a fairly fine pitch, add phosphor bleed and enough chromatic aberration to give visible RGB fringing at the edges. Bleed and scanlines want to sit near the top of their range — bleed is subtle even at 0.9. Curvature and chromatic aberration are the exceptions: both read strongly, so hold curvature around half and keep the aberration modest, or the tube turns into a fisheye novelty. Grade the tone as well as the geometry: crush the shadows and blacks, lift the highlights and whites, nudge saturation up, and add a restrained bloom — a CRT has no true black and lets its top end halate. Add grain and a vignette. Use a test card or something with dead-straight lines: curvature is invisible on organic subject matter.'
+  prompt_zh: 让画面看起来像是在一台老式 CRT 电视上播放的，而不是从一盘磨损的录像带里出来的。用桶形曲率把几何弯起来，让直线弯曲、四角向内收；铺上间距较细的扫描线；加上荧光粉渗色，以及足够在边缘看到 RGB 色边的色差。渗色和扫描线要调到接近量程上限：渗色即使到 0.9 也很含蓄。曲率和色差是例外：两者都很显眼，所以曲率控制在一半左右、色差保持适度，否则显像管就变成鱼眼噱头。除了几何形状，色调也要调：压暗阴影和黑位，提亮高光和白位，饱和度略微上提，再加克制的辉光（CRT 没有纯黑，高光会泛出光晕）。加颗粒和暗角。用测试卡或带笔直线条的素材：在有机形态的拍摄对象上，曲率根本看不出来。
+- id: claude-opus-hyperframes-007
+  title: Grade the room, keep the speaker natural
+  title_zh: 只给背景调色，口播人物保持自然
+  category: remix
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Direct two layers differently: a light touch on the person, animated halftone and bloom on the background only.'
+  note_zh: 人和背景分两层指挥：人物只做轻微修饰，网点和辉光只加在背景上，并从零渐入。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-matte-separation-b0ef8e73.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51-L60
+    license: not stated
+  prompt: 'Take the talking-head clip and separate the subject from the room. Leave the person photographic — a gentle skin-softening pass and about a third of a stop of extra exposure, nothing that reads as an effect on skin. Grade the room behind them instead: across the four seconds bring up a halftone screen so the space resolves into small colored dots, and let a restrained bloom build alongside it so the windows lift. Both start at zero so the shot opens ungraded.'
+  prompt_zh: 拿这段口播人像片段，把人物和房间分开处理。人物保持照片质感：轻微磨皮，曝光加约三分之一档，皮肤上看不出任何特效。改为给身后的房间调色：在这四秒里逐渐浮现半调网屏，让空间分解成细小的彩色圆点，同时让克制的辉光一起长起来，把窗户提亮。两者都从零开始，让镜头开场时没有任何调色。
+- id: claude-opus-hyperframes-008
+  title: Beat-synced slideshow of generated concrete art
+  title_zh: 踩点切换的生成混凝土图集
+  category: music
+  styles:
+  - motion
+  techniques:
+  - multishot
+  - soundtrack
+  - transition
+  note: Cut to the analyzed beat grid, keep generated images consistent, and save one exaggerated hit for the loudest downbeat.
+  note_zh: 按分析出的节拍来切图，生成的图保持一套风格，只在最响的强拍做一次夸张冲击。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L97
+  prompt: '20-second 1080x1080 video. Resolve a dark, driving electronic track and cut to its analyzed beat grid — one image per bar, punch-in on downbeats, whip-pan transitions on phrase changes. Generate the eight images rather than using stock: brutalist concrete details as high-contrast monochrome abstracts, one consistent visual language across all eight, each carrying a single cyan light thread. Chrome: a `PLATE 0N/08` counter. End card "CAST IN PLACE" in condensed caps over a hard-edged opaque scrim, with the sub-line "EIGHT SURFACES · ONE HUNDRED BPM". No TTS. **Spectacle beat:** On the loudest downbeat, one image punches to 1.25× with an RGB channel split that snaps back on the next beat. The other cuts stay clean.'
+  prompt_zh: 20 秒、1080x1080 视频。选一首暗色、有推进感的电子曲，按分析出的节拍网格来剪：每小节一张图，强拍做冲击推近，乐句变化处用甩镜转场。八张图自己生成，不用图库：粗野主义混凝土细节，做成高反差黑白抽象画面，八张保持统一的视觉语言，每张带一条青色光线。界面元素：一个 `PLATE 0N/08` 计数器。结尾卡：在硬边的不透明底板上用窄体大写写 "CAST IN PLACE"，副标题 "EIGHT SURFACES · ONE HUNDRED BPM"。不要 TTS 配音。**高光时刻：** 在最响的那个强拍，一张图冲到 1.25×，伴随 RGB 通道分离，下一拍弹回。其他切换保持干净。
+- id: claude-opus-hyperframes-009
+  title: Animated bar chart from pasted data
+  title_zh: 贴上数据生成动态柱状图
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Paste small datasets straight into the prompt and name the chart block instead of only saying 'animate this'.
+  note_zh: 小数据直接贴进提示词，并点名用哪个图表组件，别只说一句「做成动画」。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26
+  clip:
+    video: https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4
+    from: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L34
+    license: not stated
+  prompt: |-
+    12-second 1920x1080 video. Title "Most-used languages" with the subtitle "share of respondents, 2026 survey". Turn this into an animated bar chart with a staggered reveal and value labels counting up on each bar, each label suffixed `%`:
+    ```
+    Python 41, TypeScript 33, Rust 19, Go 14, Java 9
+    ```
+    Use the `data-chart` registry block. No audio.
+  prompt_zh: |-
+    12 秒、1920x1080 视频。标题 "Most-used languages"，副标题 "share of respondents, 2026 survey"。把下面的数据做成动画柱状图，柱子错开揭示，每根柱子上的数值标签往上跳，每个标签带后缀 `%`：
+    ```
+    Python 41, TypeScript 33, Rust 19, Go 14, Java 9
+    ```
+    使用组件库的 `data-chart` 模块。无音频。
+- id: claude-opus-hyperframes-010
+  title: Narrated vertical explainer from your own text
+  title_zh: 把一段文字做成竖屏讲解视频
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - vertical
+  - multishot
+  - dialogue
+  note: One idea per scene and one spectacle moment; ask for about 60 seconds because the narration sets the real length.
+  note_zh: 一个场景只讲一个点、只留一个高潮；时长写「约 60 秒」，实际长度由配音决定。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L75
+  prompt: 'Turn this into a ~60-second 1080x1920 vertical explainer: [paste your text]. One idea per scene, big typography, diagrams over stock footage, brand color #FF5533 on off-black. Male TTS voice, calm. Embedded captions, keywords highlighted in the brand color. **Spectacle beat:** One exaggerated moment: the final CTA''s key phrase slams in at 1.5× with a chromatic split that resolves in 0.2s. Every other scene stays typographically calm.'
+  prompt_zh: '把这段内容做成约 60 秒、1080x1920 的竖屏讲解视频：[粘贴你的文字]。每个场景只讲一个点，大号排版，用图解代替图库素材，近黑底色配品牌色 #FF5533。男声 TTS，语气平静。内嵌字幕，关键词用品牌色高亮。**高光时刻：** 只做一个夸张瞬间：结尾行动号召的关键短语以 1.5× 砸入，带一个 0.2s 内收住的色差分离。其他场景的排版一律保持冷静。'
+- id: claude-opus-hyperframes-011
+  title: Text-only vertical social hook
+  title_zh: 纯文字的竖屏开头钩子
+  category: social
+  styles:
+  - motion
+  techniques:
+  - vertical
+  - timeline
+  - multishot
+  note: 'A scroll-stopper from type alone: quoted lines, a hard cut every 1.5 s, and the payoff line hits hardest.'
+  note_zh: 只靠文字留住观众：每句话加引号、每 1.5 秒硬切一次、最后一句冲击最强。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/examples.mdx?plain=1#L202
+  prompt: '9-second 1080x1920 vertical video, charcoal background. Social-style hook: "nobody talks about this" types on center in bold white, then each following phrase replaces it on a hard cut every 1.5s — "it''s not your code", "it''s your prompts", "here''s the fix" — with yellow highlight bars behind key words, alternating tilt. Last phrase holds with an arrow-down bounce. No audio. **Spectacle beat:** The final phrase is the payoff — it slams in at 1.35× with a three-frame shake and a chromatic split that resolves fast.'
+  prompt_zh: 9 秒、1080x1920 竖屏视频，炭灰背景。社交风格的开头钩子："nobody talks about this" 在中央用白色粗体打出来，之后每 1.5s 硬切一次、由下一句替换："it's not your code"、"it's your prompts"、"here's the fix"，关键词后面垫黄色高亮条，倾斜方向交替。最后一句停住，配一个向下箭头弹动。无音频。**高光时刻：** 最后一句是包袱：以 1.35× 砸入，带三帧抖动和快速收住的色差分离。
+- id: claude-opus-hyperframes-012
+  title: Stop-motion paper cutouts on visible wires
+  title_zh: 吊线纸偶的定格动画感
+  category: showreel
+  styles:
+  - stopmotion
+  techniques: []
+  note: For a handmade feel, hold positions for a number of frames (not seconds) and seed the randomness so renders match.
+  note_zh: 要手工定格感，按帧数而不是秒数说停多久；随机要带种子，每次渲染才一样。
+  url: https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/motion.mdx?plain=1#L105
+  prompt: Paper-cutout shapes on visible wires, like stop-motion. Seed a random offset per element (same seed every render) and hold each position for exactly two frames, quantized on the frame index.
+  prompt_zh: 剪纸形状吊在看得见的线上，像定格动画。给每个元素按种子加一个随机偏移（每次渲染用同一个种子），每个位置精确保持两帧，按帧序号量化。
+- id: claude-opus-hyperframes-013
+  title: Revenue counter that erupts into paper money
+  title_zh: 营收数字落位时纸钞喷涌
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - timeline
+  note: Timed beats plus one named 'spectacle beat' (a seeded money burst) keep the exaggeration to a single moment that renders identically every time.
+  note_zh: 按秒写分段，再单独点名唯一的高光时刻（带种子的纸钞喷发），夸张只来一次，每次渲染都一样。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/examples.mdx?plain=1#L24
+  prompt: '6-second 1920x1080 video, dark navy background. Beat 1 (0-1s): label "ARR" fades up small, top-center. Beat 2 (1-4s): a giant number counts up to $4.2M with an odometer roll, easing out as it lands. Beat 3 (4-6s): "+312% YoY" stamps in below in green, then everything settles into a gentle ambient idle (subtle breathing scale, slow particle drift). Use the `apple-money-count` registry block as base. No narration. **Spectacle beat:** On the land at 4s, a burst of ~60 paper money notes erupts from behind the numeral and flutters down, seeded so every render is identical, settled by 5.5s — the one exaggeration.'
+  prompt_zh: 6 秒、1920x1080 视频，深藏青背景。第 1 拍（0-1 秒）：“ARR”标签在顶部居中小字淡入。第 2 拍（1-4 秒）：一个巨大的数字像里程表一样滚动累加到 $4.2M，落位时缓出。第 3 拍（4-6 秒）：下方以盖章方式弹出绿色的“+312% YoY”，随后整个画面进入轻微的环境待机动效（细微的呼吸缩放、缓慢的粒子漂移）。以组件库的 `apple-money-count` 模块为底。不要旁白。**高光时刻：** 第 4 秒落位时，约 60 张纸钞从数字背后喷涌而出、翩翩飘落，用固定种子保证每次渲染完全一致，5.5 秒前落定——这是唯一的夸张手法。
+- id: claude-opus-hyperframes-014
+  title: Glowing arc from San Francisco to Tokyo
+  title_zh: 旧金山到东京的发光弧线
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - camera
+  note: Reuses a named map block as the base and only restyles it, then chains arc, pin drop, camera zoom and typed label in order.
+  note_zh: 点名现成地图组件打底、只换配色，再按顺序串起画线、落针、推近和打字标签。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/examples.mdx?plain=1#L45
+  prompt: '8-second 1920x1080 video. Dark world map, a glowing arc animates from San Francisco to Tokyo over 3s, destination pin drops with a pulse, then camera zooms into Tokyo and the label "LATENCY: 89ms" types on. Use the `nyc-paris-flight` registry block as the base pattern, restyle to teal on charcoal. No narration. **Spectacle beat:** The destination pin''s landing fires a triple concentric shockwave that expands past the label and fades, with a brief chromatic split on the pin.'
+  prompt_zh: '8 秒、1920x1080 视频。深色世界地图上，一道发光弧线用 3 秒从旧金山划到东京，目的地图钉带着脉冲落下，然后镜头推近东京，逐字打出标签“LATENCY: 89ms”。以组件库的 `nyc-paris-flight` 模块为基础样式，改成炭黑底配青绿色。不要旁白。**高光时刻：** 目的地图钉落下时激起三圈同心冲击波，扩散越过标签后消散，图钉上短暂出现色差分离。'
+- id: claude-opus-hyperframes-015
+  title: Logo sting assembled from twelve hundred particles
+  title_zh: 一千多个粒子聚成的标志片头
+  category: launch
+  styles:
+  - motion
+  techniques:
+  - timeline
+  - transition
+  note: Names the particle component and shader transition, and declares the assembly itself the spectacle so nothing else competes with it.
+  note_zh: 点名粒子组件和着色器转场，并说明「聚合本身就是看点」，别的元素不抢戏。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/examples.mdx?plain=1#L55
+  prompt: '5-second 1920x1080 logo sting. Beat 1 (0-2s): the word "ACME" assembles from scattered particles. Beat 2 (2-3s): full-frame `swirl-vortex` shader transition. Beat 3 (3-5s): logo lockup + tagline "Ship faster." settles on white and holds with a subtle ambient idle. Use `code-particle-assemble` for the assembly. **Spectacle beat:** The particle assembly IS the spectacle — ~1200 seeded particles converging with visible motion trails, and a single bloom flash on the frame the wordmark completes.'
+  prompt_zh: 5 秒、1920x1080 标志片头。第 1 拍（0-2 秒）：单词“ACME”由散落的粒子聚合成形。第 2 拍（2-3 秒）：全画面 `swirl-vortex` 着色器转场。第 3 拍（3-5 秒）：标志组合加标语“Ship faster.”落在白底上定住，带轻微的环境待机动效。聚合效果用 `code-particle-assemble`。**高光时刻：** 粒子聚合本身就是看点——约 1200 个带种子的粒子带着清晰的运动拖尾汇聚，字标成形的那一帧只闪一次泛光。
+- id: claude-opus-hyperframes-016
+  title: Three 3D cards stand up one by one
+  title_zh: 三张立体卡片依次立起再排成一排
+  category: showreel
+  styles:
+  - cg3d
+  techniques:
+  - timeline
+  note: Specifies the 3D setup in words (Three.js, fixed isometric camera, soft light, one easing curve) and then choreographs one card at a time.
+  note_zh: 用文字把三维场景交代完整（Three.js、固定等距机位、柔光、统一缓动曲线），再逐张编排动作。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/examples.mdx?plain=1#L162
+  prompt: '9-second 1920x1080 video, light warm cream background. Build the scene in Three.js via the adapter: three rounded card meshes labeled "Design", "Build", "Ship" lie flat on the ground plane, camera at a fixed 3/4 isometric angle, soft directional light + ambient so the cards cast soft shadows. One at a time each card lifts and straightens upright to face the viewer center-frame while the other two slide apart and dim; then it returns. Finish with all three standing upright in a row by 8.5s, hold with a subtle ambient idle. All easing power3.inOut. No audio. **Spectacle beat:** As the cards rise into their stack, a single specular sweep rakes across all three faces in sequence, catching each edge.'
+  prompt_zh: 9 秒、1920x1080 视频，浅暖奶油色背景。通过适配器用 Three.js 搭场景：三张圆角的立体卡片分别标着“Design”“Build”“Ship”，平铺在地面上；相机固定在 3/4 等距角度，柔和的平行光加环境光，让卡片投下柔和阴影。卡片一张接一张抬起、竖直立起，在画面中央面向观众，另外两张向两侧滑开并变暗；然后它归位。最后在 8.5 秒前三张全部立起排成一行，带轻微的环境待机动效定住。所有缓动用 power3.inOut。无音频。**高光时刻：** 卡片升起成叠时，一道镜面高光依次扫过三张卡面，勾亮每条边缘。
+- id: claude-opus-hyperframes-017
+  title: Split-flap word swap inside one fixed sentence
+  title_zh: 固定句子里的翻牌换词
+  category: showreel
+  styles:
+  - motion
+  techniques:
+  - timeline
+  - transition
+  note: Holds the sentence still so only the blank moves, then gives the final word a different colour and a heavier landing.
+  note_zh: 句子不动、只让空位换词，最后一个词换颜色并给更重的落地。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/examples.mdx?plain=1#L182
+  prompt: 8-second 1920x1080 video, white background. Static sentence "Make it ___." in huge black type stays centered while the blank cycles through "faster", "simpler", "yours" — each swap flips vertically like a split-flap board, 1.5s apart, with a slight blur on motion. Final word "yours." lands in orange and the period pops. No audio. **Spectacle beat:** The last swap lands hardest — that word arrives 1.3× behind a motion-blur streak that resolves as it settles.
+  prompt_zh: 8 秒、1920x1080 视频，白色背景。静态句子“Make it ___.”以巨大的黑色字体固定居中，空格处依次轮换“faster”“simpler”“yours”——每次切换像翻牌显示屏一样纵向翻转，间隔 1.5 秒，运动时带一点模糊。最后的词“yours.”以橙色落定，句号弹一下。无音频。**高光时刻：** 最后一次切换落得最重——这个词以 1.3 倍大小、拖着一道运动模糊抵达，落定时模糊收清。
+- id: claude-opus-hyperframes-018
+  title: Hand-drawn bar race with two planned overtakes
+  title_zh: 指定两次超车的手绘柱状图赛跑
+  category: explainer
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - timeline
+  note: Asks to state which pairs overtake and when, warning that otherwise each run crosses a different number of times.
+  note_zh: 要求写明哪两组在何时反超，并提醒不写的话每次生成的超车次数都不一样。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/data-and-maps.mdx?plain=1#L42
+  prompt: '10-second 1920x1080 video, dark slate background. Title "Top languages 2026" top-left. Five horizontal bars (Python, TypeScript, Rust, Go, Java) grow from zero with staggered starts, overtaking each other twice mid-animation; each bar has a right-edge value label counting up to its final %. End state holds 2s, alive — the leader pulses once, timed to finish exactly on the last frame, never a frozen tail. Hand-author the marks (no chart library) and make them *look* hand-drawn: wobbly ink strokes, not clean rectangles. Say which two pairs overtake and when, or the reveal will land on a different number of crossings each run. No audio.'
+  prompt_zh: 10 秒、1920x1080 视频，深石板色背景。左上角标题“Top languages 2026”。五根横向柱子（Python、TypeScript、Rust、Go、Java）从零开始错开生长，动画中段互相超越两次；每根柱子右端有一个数值标签，一路跳到最终百分比。结束状态停留 2 秒但保持“活着”——领先者脉冲一次，时间卡得正好在最后一帧结束，绝不留一段冻住的尾巴。图形全部手写（不用图表库），并让它们*看起来*像手绘：歪歪扭扭的墨线笔触，而不是干净的矩形。写明哪两对在什么时候超车，否则每次运行出现的交叉次数都不一样。无音频。
+- id: claude-opus-hyperframes-019
+  title: US adoption map followed by city arcs
+  title_zh: 美国各州着色地图接城市连线
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: 'A two-step data story in one sentence: shade the states, then draw the links, with both registry blocks named.'
+  note_zh: 一句话写两步数据叙事：先给各州上色，再画城市连线，并点名两个现成组件。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/data-and-maps.mdx?plain=1#L96
+  prompt: 12-second 1920x1080 video. A US choropleth shades states by adoption rate with staggered reveals and a gradient legend, then connection arcs draw between San Francisco, Austin, and New York. Use the `us-map` and `us-map-flow` registry blocks. No audio.
+  prompt_zh: 12 秒、1920x1080 视频。美国分级统计地图按采用率给各州着色，错开揭示，配渐变图例；随后在旧金山、奥斯汀和纽约之间画出连接弧线。使用组件库的 `us-map` 和 `us-map-flow` 模块。无音频。
+- id: claude-opus-hyperframes-020
+  title: Video turns into a painting over four seconds
+  title_zh: 四秒内把画面渐变成油画
+  category: remix
+  styles:
+  - illustration
+  techniques:
+  - transition
+  note: Names the filter and how to set it, and says which subjects suit it, so 'painterly' does not turn into mush.
+  note_zh: 直接点名滤镜和参数方向，并说明适合什么画面，避免「油画感」糊成一团。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/color-grading.mdx?plain=1#L109
+  prompt: Turn the shot into a painting over four seconds without turning it to mush. Ramp a Kuwahara filter from nothing to full — mid radius, fairly high sharpness so edges stay crisp, and pull the saturation back a little so it reads as brushwork rather than as a filter. Boundaries stay defined while flat areas smooth into strokes. Pick a subject with dense color and dense edges; the effect has nothing to preserve on flat skin or a soft-focus background.
+  prompt_zh: 用四秒把这个镜头变成一幅画，但不要糊成一团。把 Kuwahara 滤镜从零拉到满——中等半径、偏高锐度让边缘保持清晰，饱和度稍微收一点，让它看起来像真的笔触，而不是套了滤镜。边界保持分明，平坦区域抹成一笔一笔。选一个色彩和边缘都很密的主体；在平滑的皮肤或虚化背景上，这个效果就没什么细节可保留。
+- id: claude-opus-hyperframes-021
+  title: Keep one red apple, drain every other color
+  title_zh: 只留红苹果的颜色，其余变灰
+  category: remix
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Explains why to use a hue-vs-saturation curve instead of desaturating then keying: the pipeline order would drain the apple first.'
+  note_zh: 说明为什么要用色相—饱和度曲线而不是「全局去色再抠回」：处理顺序会先把苹果的颜色抹掉。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/color-grading.mdx?plain=1#L137
+  prompt: 'A single red apple on a teal backdrop. Hold the apple''s color and drain everything else — key off hue and collapse saturation everywhere outside the reds, so the backdrop goes fully neutral grey while the apple stays exactly as saturated as it was. Use a hue-vs-saturation curve rather than a global desaturation with the apple keyed back in: global saturation runs first in the pipeline and would kill the apple before the key ever sees it. Keep a generous skirt on the band so the apple''s shadowed side doesn''t clip grey.'
+  prompt_zh: 青绿色背景前的一个红苹果。保留苹果的颜色，其余颜色全部去掉——按色相抠选，把红色以外区域的饱和度压到零，让背景变成完全中性的灰，苹果保持原本的饱和度。用色相—饱和度曲线，而不是先全局去色再把苹果抠回来：全局饱和度在流水线里先执行，还没轮到抠像，苹果的颜色就已经没了。抠选范围两边多留些过渡，别让苹果的暗面被削成灰色。
+- id: claude-opus-hyperframes-022
+  title: Personalized welcome clip from a list of signups
+  title_zh: 按新用户名单批量生成欢迎短片
+  category: launch
+  styles:
+  - motion
+  techniques:
+  - structured
+  note: States the data shape up front, so the agent builds one template with variables instead of a one-off video.
+  note_zh: 先把数据结构说清，Agent 就会做一个带变量的模板，而不是单做一支视频。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/prompting/design-systems.mdx?plain=1#L188
+  prompt: A 10-second welcome clip that greets each new signup by first name and shows their company logo. I'll supply a list of `{ firstName, logoUrl }` records.
+  prompt_zh: 一段 10 秒的欢迎短片：按名字问候每一位新注册用户，并展示他们公司的标志。我会提供一个 `{ firstName, logoUrl }` 记录列表。

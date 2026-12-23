@@ -1,0 +1,69 @@
+model: ltx
+source_name: ComfyUI-LTXVideo example workflows
+source_url: https://github.com/Lightricks/ComfyUI-LTXVideo/tree/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows
+license: Apache-2.0
+license_url: https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: ltx-comfyui-ltxvideo-001
+  title: Donkey surfs from lava to frozen lake
+  title_zh: 驴子踩冲浪板从熔岩滑到冰湖
+  category: social
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - keyframes
+  - transition
+  note: 'Written for first- and last-frame interpolation: it names the starting world, the ending world and that the change between them is smooth.'
+  note_zh: 为首尾帧插值而写：点明起点世界、终点世界，以及两者之间要平滑过渡。
+  url: https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-frame-interpolation.json#L1087
+  prompt: A donkey gracefully rides a surfboard, going from a fiery volcanic wave to a frozen, icy landscape. Initially, the dark brown donkey stands on a surfboard amidst a wave of lava, the intense orange flames illuminating its silhouette. The camera maintains a medium shot, slightly angled, capturing the donkey's determined expression. The scene shifts smoothly to a wide shot of the donkey on the same surfboard, now gliding across a frozen lake with scattered ice floes and snow-covered rocks. The lighting changes to a bright, clear winter day. The donkey's expression remains calm; its movement is smooth and controlled. The video is computer-generated imagery.
+  prompt_zh: 一头驴优雅地踩着冲浪板，从炽热的火山巨浪滑进冰天雪地。开始时，深棕色的驴站在熔岩浪中的冲浪板上，浓烈的橙色火焰映出它的轮廓。镜头保持略带角度的中景，捕捉驴子坚定的表情。画面平滑过渡到远景：同一头驴仍踩着那块冲浪板，如今滑过漂着碎冰、岸边是积雪岩石的冰湖。光线变成明亮晴朗的冬日。驴子表情依旧平静，动作流畅而稳健。画面为电脑生成影像。
+- id: ltx-comfyui-ltxvideo-002
+  title: Chimp walks, snacks, then lies down
+  title_zh: 黑猩猩走路、吃东西、躺下
+  category: history
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  note: 'Long-video multi-prompting: three short actions separated by | play one after another on the same subject.'
+  note_zh: 长视频分段提示：用 | 分开三个短动作，让同一主体依次完成。
+  url: https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/ltxv-13b-i2v-long-multi-prompt.json#L2845
+  prompt: |-
+    a chimpanzee walks in the jungle |
+    a chimpanzee stops and eats a snack |
+    a chimpanzee lays on the ground
+  prompt_zh: |-
+    一只黑猩猩在丛林里走 |
+    一只黑猩猩停下来吃零食 |
+    一只黑猩猩躺在地上
+- id: ltx-comfyui-ltxvideo-003
+  title: Red fox breathing steam in fresh snow
+  title_zh: 雪地里呼出白气的红狐
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: 'An image-to-video prompt that adds sensory detail a still picture cannot show: breath steam, muffled snow, water under the ice.'
+  note_zh: 图生视频提示词补上静图里看不出的感官细节：呼出的白气、雪的静默、冰下的水声。
+  url: https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-i2v-distilled.json#L327
+  prompt: A red fox moving gracefully, its russet coat vibrant against the white landscape, leaving perfect star-shaped prints behind as steam rises from its breath in the crisp winter air. The scene is wrapped in snow-muffled silence, broken only by the gentle murmur of water still flowing beneath the ice.
+  prompt_zh: 一只红狐优雅地走动，赤褐色的皮毛在白色大地上格外鲜艳，身后留下完美的星形脚印，呼出的气息在清冽的冬日空气里升腾成白雾。整个场景被积雪吸去了声音，只剩冰面下流水的轻声低语。
+- id: ltx-comfyui-ltxvideo-004
+  title: A gorilla walks in and gives a hug
+  title_zh: 大猩猩走进来给了个拥抱
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: 'With image-to-video you can write only what is new: one line brings in a new character and says what it does to the person already there.'
+  note_zh: 图生视频可以只写新增内容：一句话引入新角色，并说清它对画面里的人做什么。
+  url: https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/13b-distilled/ltxv-13b-dist-i2v-base.json#L1146
+  prompt: gorilla enters the scene and hugs the man
+  prompt_zh: 一只大猩猩走进画面，拥抱了那个男人

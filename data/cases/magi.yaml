@@ -372,3 +372,75 @@ entries:
     height: 1080
   metrics:
     views: 6
+- id: ciri_ai-569730
+  model: magi
+  version: '2'
+  category: ugc
+  mode: text
+  access: post
+  title: Handheld snow-day home video with casual chatter
+  title_zh: 雪天手持家庭录像，边走边唠
+  url: https://x.com/Ciri_ai/status/2125844812167569730
+  author: Ciri_ai
+  author_name: Ciri
+  platform: x
+  date: '2026-11-26'
+  description: A young woman in a red beanie strolls her snowbound street with a hot drink, teasing whoever is filming before she finds a stray red mitten on a fence post. Generated with MAGI-2 on Higgsfield from a 30-second prompt with spoken lines.
+  description_zh: 戴红色毛线帽的年轻女孩端着热饮走在积雪的街上，跟拿镜头的人说笑，后来在栅栏柱上发现一只不知谁落下的红手套。用 Higgsfield 上的 MAGI-2 按带台词的 30 秒提示词生成。
+  craft: Small offhand remarks aimed at the camera holder make generated footage feel like a real family clip.
+  craft_zh: 让角色对着拍摄者随口说几句小话，生成画面就像真的家庭录像。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - dialogue
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125844410609131520/img/XBRo93sGpqWsy7ab.jpg
+    video: https://video.twimg.com/amplify_video/2125844410609131520/vid/avc1/480x270/o9vtAv63Eita0s3z.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125844410609131520/vid/avc1/1280x720/SKrAp-qvjN414C3J.mp4?tag=29
+  metrics:
+    bookmarks: 63
+    likes: 422
+    views: 58981
+- id: ciri_ai-304780
+  model: magi
+  version: '2'
+  category: story
+  mode: refs
+  access: post
+  title: Unbothered Parisian quietly fixes mishaps in the rain
+  title_zh: 雨中巴黎女子淡定化解街头小意外
+  url: https://x.com/Ciri_ai/status/2125795679201304780
+  author: Ciri_ai
+  author_name: Ciri
+  platform: x
+  date: '2026-11-26'
+  description: A woman in a long black coat walks through rainy Paris, coffee in hand, calmly sorting out one small street mishap after another. MAGI-2 on Higgsfield generated it from a character sheet and a detailed prompt.
+  description_zh: 穿黑色长大衣的女子端着咖啡走在巴黎雨中，不慌不忙地把一个个街头小状况摆平。用 Higgsfield 上的 MAGI-2 按角色设定图和详细提示生成。
+  craft: Fix which hand holds each prop in the prompt so a long chain of actions stays continuous.
+  craft_zh: 在提示里固定每件道具在哪只手，一长串动作才不会穿帮。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125795597865406464/img/URNAdtAMQymfKsJQ.jpg
+    video: https://video.twimg.com/amplify_video/2125795597865406464/vid/avc1/480x270/k6eY2uqwmelaOnxe.mp4?tag=29
+    duration: 23
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125795597865406464/vid/avc1/1280x720/wpEv2VEjTWK0ONjV.mp4?tag=29
+  metrics:
+    bookmarks: 63
+    likes: 235
+    views: 58660

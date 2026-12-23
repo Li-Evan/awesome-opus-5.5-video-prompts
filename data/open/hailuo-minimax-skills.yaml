@@ -1,0 +1,77 @@
+model: hailuo
+source_name: MiniMax Skills
+source_url: https://github.com/MiniMax-AI/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71
+license: MIT
+license_url: https://github.com/MiniMax-AI/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: hailuo-minimax-skills-001
+  title: Waves on rocks with truck-left command
+  title_zh: 带左移指令的海浪礁石
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Hailuo camera moves go in square brackets, such as [Truck left] for sideways travel.
+  note_zh: Hailuo 的运镜写在方括号里，例如 [Truck left] 表示向左平移。
+  url: https://github.com/MiniMax-AI/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/frontend-dev/references/minimax-video-guide.md?plain=1#L10
+  prompt: Ocean waves crashing on rocks [Truck left]
+  prompt_zh: 海浪拍击礁石 [Truck left]
+- id: hailuo-minimax-skills-002
+  title: Runner sprints with tracking shot command
+  title_zh: 跟拍指令下的林间冲刺
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Appending [Tracking shot] makes the camera follow the subject without describing the move in prose.
+  note_zh: 在末尾加 [Tracking shot]，不用长句描述就能让镜头跟随主体。
+  url: https://github.com/MiniMax-AI/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/frontend-dev/references/minimax-video-guide.md?plain=1#L64
+  prompt: A runner sprints through a forest trail [Tracking shot]
+  prompt_zh: 一名跑者在林间小道上冲刺 [Tracking shot]
+- id: hailuo-minimax-skills-003
+  title: Loopable sticker animation with readable caption
+  title_zh: 文字清晰的循环表情动画
+  category: social
+  styles:
+  - cg3d
+  techniques:
+  - loop
+  - reference
+  - structured
+  note: 'A reusable image-to-video template: fill in the action, limit the loop and background, and protect the caption text.'
+  note_zh: 可复用的图生视频模板：填入动作，限定循环时长和背景，保护字幕文字不变形。
+  url: https://github.com/MiniMax-AI/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/gif-sticker-maker/assets/video-prompt-template.txt?plain=1#L1-L14
+  prompt: |-
+    Animate this cute 3D cartoon figurine performing: {action}
+
+    Requirements:
+    - Smooth loopable motion, keep action within 6 seconds
+    - Character stays centered, white background remains static
+    - Text at bottom must stay sharp and stable — no warping, no blur
+
+    Action reference:
+    - hi: wave hand cheerfully, slight head tilt
+    - laugh: shake with laughter, eyes squint shut
+    - cry: tears stream down, body trembles gently
+    - love: make heart gesture with both hands, eyes sparkle
+
+    CRITICAL: The caption text must remain perfectly readable throughout the entire animation. Zero text distortion.
+  prompt_zh: |-
+    让这个可爱的 3D 卡通手办做出：{action}
+
+    要求：
+    - 动作流畅可循环，时长控制在 6 秒内
+    - 角色保持居中，白色背景静止不动
+    - 底部文字必须始终清晰稳定，不扭曲、不模糊
+
+    动作参考：
+    - hi：开心地挥手，头微微一歪
+    - laugh：笑得浑身发抖，眼睛眯成一条缝
+    - cry：眼泪直流，身体轻轻颤抖
+    - love：双手比心，眼睛闪闪发亮
+
+    关键要求：整段动画中字幕文字必须完全可读，文字零变形。

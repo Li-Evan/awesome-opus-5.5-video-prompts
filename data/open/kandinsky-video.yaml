@@ -1,0 +1,20 @@
+model: kandinsky
+source_name: KandinskyVideo repository README
+source_url: https://github.com/ai-forever/KandinskyVideo/blob/914eac1e5bd87c31eec8d2205199bf54b790e0f1/README.md
+license: Apache-2.0
+license_url: https://github.com/ai-forever/KandinskyVideo/blob/914eac1e5bd87c31eec8d2205199bf54b790e0f1/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: kandinsky-video-001
+  title: Cat lifeguard in sunglasses at the pool
+  title_zh: 泳池边戴墨镜的猫救生员
+  category: social
+  styles:
+  - photoreal
+  techniques: []
+  note: A comic one-liner built from an animal, an accessory and a job.
+  note_zh: 动物、配饰、职业三要素拼出的一句话喜剧。
+  url: https://github.com/ai-forever/KandinskyVideo/blob/914eac1e5bd87c31eec8d2205199bf54b790e0f1/README.md?plain=1#L46
+  prompt: A cat wearing sunglasses and working as a lifeguard at a pool.
+  prompt_zh: 一只戴墨镜的猫在泳池边当救生员。

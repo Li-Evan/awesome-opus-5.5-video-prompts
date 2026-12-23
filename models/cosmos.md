@@ -56,7 +56,19 @@ A yellow warehouse robot with a single gripper arm lifts a blue plastic crate fr
 
 [Official guide ↗](https://github.com/NVIDIA/cosmos-framework/blob/main/docs/prompt_upsampling.md) · [Cosmos ↗](https://research.nvidia.com/labs/cosmos-lab/cosmos3/)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
+
+### Aerial view of a sand mining operation
+
+Aerial documentary shot described from the first view to the final frame, with a bulldozer entering partway.
+
+```text
+The video opens with an aerial view of a large-scale sand mining construction operation, showcasing extensive piles of brown sand meticulously arranged in parallel rows. A central water channel, fed by a water pipe, flows through the middle of these sand heaps, creating ripples and movement as it cascades down. The surrounding area features dense green vegetation on the left, contrasting with the sandy terrain, while a body of water is visible in the background on the right. As the video progresses, a piece of heavy machinery, likely a bulldozer, enters the frame from the right, moving slowly along the edge of the sand piles. This machinery's presence indicates ongoing construction work in the operation. The final frame captures the same scene, with the water continuing its flow and the bulldozer still in motion, maintaining the dynamic yet steady pace of the construction activity.
+```
+
+<sub>[Hugging Face Diffusers Cosmos examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cosmos/pipeline_cosmos2_5_predict.py#L157) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ### Molten metal pour in a foundry (JSON)
 
@@ -364,7 +376,105 @@ An architectural video of a modern elevated terrace at twilight, characterized b
 
 <sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
 
-## Community cases (4)
+### Tugger train hauling crates and humanoid robots
+
+Factory-floor data prompt that names the cargo, how it is arranged and the marked path, which keeps a moving scene orderly.
+
+```text
+A tugger train glides smoothly through the factory floor. Its trailers are filled with a mix of neatly arranged crates and humanoid robots, each securely positioned and ready for delivery. The robots, sleek and functional in design, sit upright alongside the crates, emphasizing their integration into the production process. The train moves along a marked path, highlighting the organized and efficient flow of materials and automation in the bustling environment. The crates appear carefully packed, and the robots’ purposeful placement suggests their importance in streamlining operations.
+```
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world.jsonl#L1) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Car camera faces a sunlit Roman intersection
+
+Driving-data style: fix the rig first (car camera facing forward), then place landmarks around the intersection.
+
+```text
+The video is captured from a camera mounted on a car. The camera is facing forward. The footage reveals a sunlit Roman 4-way intersection, where a small stone fountain occupies one corner. Opposite, a trattoria with checkered tablecloths on its outdoor tables sits in quiet elegance. The cobblestone streets gleam under the golden light, with a lone Vespa parked near the curb. The scene feels timeless and serene, framed by ancient buildings with fading pastel facades.
+```
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world_multiview.jsonl#L2) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Same intersection seen through the left camera
+
+The left-camera prompt for the same intersection, showing how multiview generation keeps one consistent place across views.
+
+```text
+The video is captured from a camera mounted on a car. The camera is facing to the left. The footage captures a narrow alleyway leading off the main road, lined with ivy-covered walls. A small gelateria sits on the corner, its colorful awning catching the sunlight. The quiet intersection feels steeped in history, with the soft sound of a distant fountain adding to the tranquil mood.
+```
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world_multiview.jsonl#L2) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Night bus station: one double-decker creeps forward
+
+Image-to-video written as a timeline (At first, As the video progresses, then stops), naming the one bus that moves by its route number.
+
+```text
+A nighttime city bus terminal gradually shifts from stillness to subtle movement. At first, multiple double-decker buses are parked under the glow of overhead lights, with a central bus labeled '87D' facing forward and stationary. As the video progresses, the bus in the middle moves ahead slowly, its headlights brightening the surrounding area and casting reflections onto adjacent vehicles. The motion creates space in the lineup, signaling activity within the otherwise quiet station. It then comes to a smooth stop, resuming its position in line. Overhead signage in Chinese characters remains illuminated, enhancing the vibrant, urban night scene.
+```
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L4) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Factory worker scoops granules into glass bottles
+
+A continuation prompt for image-to-video: "In the later moments" tells the model what happens after the input image, down to the next bottle.
+
+```text
+In the later moments of the video, the female worker in the front, dressed in a white coat and hairnet, performs a repetitive yet precise task. She scoops golden granular material from a wide jar and steadily pours it into the next empty glass bottle on the conveyor belt. Her hand moves with practiced control as she aligns the scoop over each container, ensuring an even fill. The sequence highlights her focused attention and consistent motion, capturing the shift from preparation to active material handling as the production line advances bottle by bottle.
+```
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L14) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Broom sweeping a sunlit wooden floor
+
+Makes a tiny everyday action vivid with dust motes in sunlight and the sounds of straw and floorboards.
+
+```text
+A well-worn broom sweeps across a dusty wooden floor, its bristles gathering crumbs and flecks of debris in swift, rhythmic strokes. Dust motes dance in the sunbeams filtering through the window, glowing momentarily before settling. The quiet swish of straw brushing wood is interrupted only by the occasional creak of old floorboards. With each pass, the floor grows cleaner, restoring a sense of quiet order to the humble room.
+```
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/text2world/batch_example.json#L3) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Four-panel robot view putting on a lid
+
+Describes a four-way split screen panel by panel, including the unused black one, which is how multi-view robot data is prompted.
+
+```text
+A multi-view video shows that a robot pick the lid and put it on the pot The video is split into four views: The top-left view shows the robotic arm from the left side, the top-right view shows it from the right side, the bottom-left view shows a first-person perspective from the robot's end-effector (gripper), and the bottom-right view is a black screen (inactive view). The robot pick the lid and put it on the pot
+```
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/documentations/post-training_video2world_gr00t.md?plain=1#L160) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Robot moves an apple in a sleek kitchen
+
+One of several rewrites of the same apple-grasp clip: the action stays while kitchen, props and light change.
+
+```text
+In a sleek, high-end kitchen flooded with warm, diffused LED lighting, a bi-manual robot precisely grasps a shiny red apple from the center of a granite countertop. Around it, a cast-iron pan, a chrome toaster, and a decorative plant sit neatly arranged. As the robot lifts the fruit, it pivots gracefully and places the apple into a ceramic fruit bowl resting near the sink, where soft steam rises from a recently used kettle.
+```
+
+<sub>[Cosmos Transfer1 robot augmentation example](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L3) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### The same apple grasp in a cyber lab
+
+The same grasp turned into a sci-fi lab by swapping every noun: holographic panels, neon edges, a scanning platform.
+
+```text
+In a cybernetic lab-style kitchen equipped with holographic UI panels and seamless surfaces, a bi-manual robot locks onto a synthetically grown apple using optical feedback and lifts it from a carbon-fiber counter. The space features neon edge lighting, a levitating induction pan, and a translucent data cube beside a smart herb pod. The robot repositions and places the apple onto a scanning platform embedded in the counter for nutrient analysis.
+```
+
+<sub>[Cosmos Transfer1 robot augmentation example](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L7) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+## Community cases (7)
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-040838">Darkroom crane-up test, one prompt on four models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>A man checks a film negative in a red-lit darkroom as the camera is told to rise overhead. Cosmos3-Super runs beside LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 on the same request.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### ⚡ Action and VFX
 
@@ -374,11 +484,27 @@ An architectural video of a modern elevated terrace at twilight, characterized b
 </tr>
 </table>
 
+### 🧠 Explainers and Education
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="Model plans a robot pick, then renders it" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=prithvijitch-271860">Model plans a robot pick, then renders it</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>On a table full of toy vehicles, the reasoning side of Cosmos 3 labels objects and plots a gripper path to take a block from a drawer, and its video generator then renders that plan.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### 🌍 Worlds, 3D and Scenery
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="Pot boils over: four image-to-video models" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402">Pot boils over: four image-to-video models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>A four-up grid animates one kitchen still: in the Cosmos panel the pot foams over onto the lit burner, while LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 handle it differently. Artificial Analysis made it from a shared start image and a one-line instruction for its image-to-video arena results.</td><td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="Rockfall blocks a coastal road, dashcam view" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-161354">Rockfall blocks a coastal road, dashcam view</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>A dashcam drive follows a cliffside coastal road, passes a falling-rocks sign, and then boulders and dust spill across the lane ahead. NVIDIA posted it as a Cosmos 3 example of generating picture and sound together.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="Boiling pot foams over to reveal glowing lettering" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zekun_hao-781362">Boiling pot foams over to reveal glowing lettering</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>A pot boils over on a gas stove, and as foam pours down its side a neon-green COSMOS3 sign lights up. Shared by a researcher who says they led Cosmos3-Super&#x27;s image-to-video work.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

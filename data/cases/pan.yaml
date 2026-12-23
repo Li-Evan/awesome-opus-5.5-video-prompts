@@ -128,3 +128,127 @@ entries:
   metrics:
     likes: 1
     views: 43
+- id: bili-bv1q4sp6qepk
+  model: pan
+  version: '2'
+  category: worlds
+  mode: image
+  access: none
+  title: 'PAN 2 local clips: wading bird, knight, snowboarding robot'
+  title_zh: PAN 2 实测：水鸟、骑士与滑雪机器人
+  url: https://www.bilibili.com/video/BV1q4sP6qEpK/
+  author: AIwood爱屋研究室
+  author_name: AIwood爱屋研究室
+  platform: bilibili
+  date: '2026-11-16'
+  description: 'Raw PAN 2 results from a local ComfyUI run: a white bird hunting at the water''s edge, a knight in plate armor and a robot on a snowboard. The creator likes the image quality but finds the motion still drifts toward slow-mo and generation is very slow.'
+  description_zh: ComfyUI 本地跑出的 PAN 2 原始片段：水边觅食的白鸟、身披板甲的骑士、踩滑雪板的机器人。作者觉得清晰度可以，但动作偏慢放，出片也极费时间。
+  styles:
+  - photoreal
+  tools:
+  - comfyui
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1q4sP6qEpK/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/27b56084edf10b9996650169937a8d2600ea6783.jpg@640w.webp
+    duration: 56
+    width: 1914
+    height: 1080
+  metrics:
+    bookmarks: 32
+    likes: 131
+    views: 6908
+- id: zhiyangx11-400467
+  model: pan
+  version: '2'
+  category: worlds
+  mode: image
+  access: none
+  title: Robot hands neatly fold a blue shirt
+  title_zh: 机械手把蓝衬衫叠得整整齐齐
+  url: https://x.com/zhiyangx11/status/2120287388375400467
+  author: zhiyangx11
+  author_name: zhiyang xu
+  platform: x
+  date: '2026-11-10'
+  description: Two humanoid robot hands smooth and fold a button-up shirt into a tidy bundle on a beige table, a clip shared with the open release of the PAN 2 world model.
+  description_zh: 两只仿人机械手把一件蓝衬衫抚平，叠成方方正正的一小块。这段画面随 PAN 2 世界模型开源一起放出。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120278886332387329/img/dBP_jTOj6U1BYQMl.jpg
+    video: https://video.twimg.com/amplify_video/2120278886332387329/vid/avc1/478x270/fMGjhwUatOwXyW02.mp4?tag=29
+    duration: 20
+    width: 1248
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2120278886332387329/vid/avc1/1248x704/WuBETpHtZwoSlXaj.mp4?tag=29
+  metrics:
+    bookmarks: 53
+    likes: 85
+    views: 50661
+- id: ifm_ai-410707
+  model: pan
+  version: '2'
+  category: explainer
+  mode: image
+  access: none
+  title: Milk, ink and oil dropped into water
+  title_zh: 牛奶、墨水和油分别滴进水里
+  url: https://x.com/IFM_AI/status/2120199816802410707
+  author: IFM_AI
+  author_name: Institute of Foundation Models
+  platform: x
+  date: '2026-11-10'
+  description: Droppers release three liquids into matching test tubes and each behaves differently, clouding, sinking or floating, with labels spelling out the outcomes. IFM presents it as a PAN 2 physics simulation.
+  description_zh: 滴管把三种液体分别滴进相同的试管，牛奶散成云雾、墨水下沉、油浮在水面，画面配有结果标注。IFM 用它展示 PAN 2 的物理模拟。
+  craft: Run one setup with three different inputs side by side, so viewers can judge whether the physics really changes with the material.
+  craft_zh: 同一装置换三种液体并排呈现，物理效果有没有随材质变化一眼可见。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120192353239703552/img/x_bfoPKSvOJF8okd.jpg
+    video: https://video.twimg.com/amplify_video/2120192353239703552/vid/avc1/480x270/e9cWlaq3l0MKOm0i.mp4?tag=29
+    duration: 72
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120192353239703552/vid/avc1/1280x720/zbth2AipnSz3oNqV.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 27
+    views: 1263
+- id: ifm_ai-641368
+  model: pan
+  version: '2'
+  category: explainer
+  mode: image
+  access: none
+  title: Predicting which Jenga pull topples the tower
+  title_zh: 抽哪块积木会塌，先让模型预演
+  url: https://x.com/IFM_AI/status/2120199817909641368
+  author: IFM_AI
+  author_name: Institute of Foundation Models
+  platform: x
+  date: '2026-11-10'
+  description: A hand tries different blocks in a wooden tower while PAN 2's predicted outcome plays beside real footage, collapse included, to show how one changed action alters the result.
+  description_zh: 一只手在积木塔上尝试抽不同的木块，PAN 2 预测的结果和实拍并排播放，包括倒塌的情况，展示动作一变结局就不同。
+  styles:
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120193725146210306/img/gM4mi1_owYilUzm4.jpg
+    video: https://video.twimg.com/amplify_video/2120193725146210306/vid/avc1/480x270/wQOH4hBSdAwXs7si.mp4?tag=29
+    duration: 69
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120193725146210306/vid/avc1/1280x720/Py9khX9OL9fXA2l3.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 25
+    views: 1031

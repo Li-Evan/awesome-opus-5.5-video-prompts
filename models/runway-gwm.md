@@ -65,7 +65,7 @@ Actions:
 
 [Runway GWM Worlds ↗](https://runway.com/research/introducing-gwm-worlds-2)
 
-## Community cases (3)
+## Community cases (4)
 
 ### 🚀 Product Launches and Ads
 
@@ -79,7 +79,7 @@ Actions:
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/runwayml/status/1999190929815580731"><img src="https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg?format=webp&amp;name=small" alt="First GWM Worlds: explore a scene live" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-580731">First GWM Worlds: explore a scene live</a></b><br><sub>Runway GWM Worlds GWM-1 · @runwayml · 🔖 137</sub><br>A reel of explorable journeys, from a desert jeep and an ancient Greek-style street to a volcano flyover, a coral reef, a kayak and a neon city, mostly with arrow keys on screen. Runway introduced it as a world model that turns a static scene into a space you move through in real time, with geometry, lighting and physics.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/runwayml/status/1999190929815580731"><img src="https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg?format=webp&amp;name=small" alt="First GWM Worlds: explore a scene live" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-580731">First GWM Worlds: explore a scene live</a></b><br><sub>Runway GWM Worlds GWM-1 · @runwayml · 🔖 137</sub><br>A reel of explorable journeys, from a desert jeep and an ancient Greek-style street to a volcano flyover, a coral reef, a kayak and a neon city, mostly with arrow keys on screen. Runway introduced it as a world model that turns a static scene into a space you move through in real time, with geometry, lighting and physics.</td><td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095548906281042144"><img src="https://pbs.twimg.com/amplify_video_thumb/2095547675772895235/img/fWdZaVxnZE-XYpRK?format=webp&amp;name=small" alt="Rainy street walk driven by timed action cues" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=c_valenzuelab-042144">Rainy street walk driven by timed action cues</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 1.5k</sub><br>A woman strolls a wet city pavement past a street cleaner while tracks below show which actions are being prompted. It demonstrates GWM Worlds 2 and its WorldPrompt method of separating lasting conditions from events over time.</td><td width="33%"></td>
 </tr>
 </table>
 

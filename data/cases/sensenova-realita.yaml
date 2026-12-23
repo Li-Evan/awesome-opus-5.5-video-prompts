@@ -99,3 +99,36 @@ entries:
   metrics:
     likes: 1
     views: 284
+- id: sensetime_ai-644838
+  model: sensenova-realita
+  version: ''
+  category: ugc
+  mode: image
+  access: none
+  title: Virtual performer changes moves on live commands
+  title_zh: 实时听指令换动作的虚拟舞者
+  url: https://x.com/SenseTime_AI/status/2131413946351644838
+  author: SenseTime_AI
+  author_name: SenseTime
+  platform: x
+  date: '2026-12-11'
+  description: A digital dancer in a white top and pink shorts shifts poses as new instructions appear above her. SenseTime uses it to show SenseNova-Realita changing motion in under a second.
+  description_zh: 穿白色上衣和粉色短裤的虚拟舞者随着上方出现的新指令切换动作，商汤用它展示 SenseNova-Realita 不到一秒就能响应新动作。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - vertical
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131413465101369344/img/30wyN9aogQuIE7Z7.jpg
+    video: https://video.twimg.com/amplify_video/2131413465101369344/vid/avc1/320x636/rk5i4yqW-25iAj1t.mp4?tag=29
+    duration: 28
+    width: 768
+    height: 1528
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2131413465101369344/vid/avc1/720x1432/jX3ysVxKRlWcYa0K.mp4?tag=29
+  metrics:
+    likes: 1
+    views: 648
+    bookmarks: 0

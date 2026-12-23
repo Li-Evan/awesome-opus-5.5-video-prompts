@@ -1,0 +1,42 @@
+model: grok-imagine
+source_name: xAI TypeScript SDK
+source_url: https://github.com/xai-org/xai-sdk-ts/tree/7f31aa427293cfb5c2d4092c17298d4bcaf10301
+license: Apache-2.0
+license_url: https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: grok-imagine-xai-sdk-ts-001
+  title: Paper boat drifting down a rainy street
+  title_zh: 雨中街道上漂流的纸船
+  category: story
+  styles: []
+  techniques: []
+  note: A small moving object in a wet setting gives the model one clear path to animate.
+  note_zh: 一个小物体加上雨天场景，运动路径一目了然。
+  url: https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L869
+  prompt: A paper boat drifting down a rain-soaked street
+  prompt_zh: 一只纸船顺着被雨浸透的街道漂去
+- id: grok-imagine-xai-sdk-ts-002
+  title: Crashing waterfall with a slow pull back
+  title_zh: 瀑布倾泻，镜头缓缓拉远
+  category: worlds
+  styles: []
+  techniques:
+  - camera
+  note: For image-to-video, say which element should move and how the camera moves, in one sentence.
+  note_zh: 图生视频时，一句话写清哪个元素要动、镜头怎么动。
+  url: https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L895
+  prompt: Make the water crash down and slowly pan out the camera
+  prompt_zh: 让水轰然倾泻而下，同时镜头缓缓拉远
+- id: grok-imagine-xai-sdk-ts-003
+  title: Give a portrait subject a silver necklace
+  title_zh: 给视频中的女士戴上银项链
+  category: remix
+  styles: []
+  techniques: []
+  note: A one-object edit names the item and who gets it, and nothing else.
+  note_zh: 单物件编辑只写加什么、给谁，别的不提。
+  url: https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L909
+  prompt: Give the woman a silver necklace
+  prompt_zh: 给这位女士戴上一条银项链

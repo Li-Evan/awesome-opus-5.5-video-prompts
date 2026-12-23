@@ -1,0 +1,318 @@
+model: gpt
+source_name: Math-To-Manim showcase and prompts
+source_url: https://github.com/HarleyCoops/Math-To-Manim
+license: MIT
+license_url: https://github.com/HarleyCoops/Math-To-Manim/blob/main/LICENSE
+change_note: Prompts copied from the source with one machine-specific interpreter path removed; translations added.
+change_note_zh: 提示词摘自来源，只删掉了一处原作者电脑上的解释器路径，另附译文。
+prompts:
+- id: gpt-math-to-manim-001
+  title: Morse theory on a torus with rising water
+  title_zh: 用上升水面讲环面上的莫尔斯理论
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - structured
+  note: Pins down audience and definitions, asks to verify the parametrization before coding, and gives each colour a meaning.
+  note_zh: 把受众和数学定义说清，要求动手前先验证参数化，并让每种颜色都有含义。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/prompts/astra-morse-torus.md?plain=1#L1-L4
+  prompt: |-
+    Create a 75-100 second cinematic 3D explainer of Morse theory through a vertically oriented torus and a rising horizontal waterline. This topic is new to our repo.
+    Teach an ambitious undergraduate who knows derivatives but not topology. Define sublevel sets M_a={p in T^2:h(p)<=a}, critical points, index, and Euler characteristic. Use a genuine Morse height with FOUR isolated critical points, not the degenerate height of a horizontal donut. Mathematically verify a parametrization and the four critical heights and indices before implementation. Show disk -> cylinder -> punctured torus -> closed torus as successive sublevel surfaces. Explain that the topology changes at critical levels, with Euler characteristic 1-2+1=0. Distinguish the topology of the surface sublevel set from the liquid volume and from the number of boundary curves.
+    Art direction: midnight blue background, luminous teal and cyan surface mesh, warm gold scanning plane, coral critical points, violet saddles. Shape and motion carry the explanation. Use ambitious but purposeful camera orbits, slow push-ins at saddles, pullbacks to restore orientation, color transitions encoding the included surface, and beautifully legible fixed on-screen LaTeX formulas. Preserve a clean hierarchy and large negative space. One main formula at a time. Use actual MathTex, 3D geometry and evolving cross-sections; no walls of text or generic slides. End with a strong view of the entire torus and the Morse relation chi(T^2)=m_0-m_1+m_2=1-2+1=0. No narration required.
+    Use your local Python interpreter for numerical verification and Manim API inspection if needed. Installed Manim CE is 0.20.1. Research primary references where necessary. Return a complete working scene for 1920x1080 at 60fps; use efficient surfaces to keep rendering practical.
+  prompt_zh: |-
+    用一个竖直放置的环面和一条上升的水平水位线，做一支 75-100 秒的电影感三维莫尔斯理论讲解片。这个主题在我们仓库里还是新的。
+    讲给一位懂导数、不懂拓扑、但肯钻研的本科生听。定义下水平集 M_a={p in T^2:h(p)<=a}、临界点、指标和欧拉示性数。使用一个真正的、恰有四个孤立临界点的莫尔斯高度函数，而不是水平放置的甜甜圈那种退化高度。实现之前，先用数学方法验证参数化以及四个临界高度和指标。依次展示作为下水平集曲面的圆盘 -> 圆柱 -> 挖孔环面 -> 闭合环面。解释拓扑在临界高度处发生变化，欧拉示性数为 1-2+1=0。分清曲面下水平集的拓扑，它和液体体积、边界曲线条数不是一回事。
+    美术指导：午夜蓝背景，发光的青蓝色曲面网格，暖金色扫描平面，珊瑚色临界点，紫色鞍点。讲解主要靠形状和运动。使用大胆但有目的的相机环绕、在鞍点处缓慢推近、拉远以重新建立方位、用颜色过渡表示已纳入的曲面，以及固定在屏幕上、清晰漂亮的 LaTeX 公式。保持干净的层级和大面积留白。一次只放一个主公式。使用真正的 MathTex、三维几何和不断演变的截面；不要大段文字墙，也不要通用幻灯片。结尾给出整个环面和莫尔斯关系式 chi(T^2)=m_0-m_1+m_2=1-2+1=0 的有力画面。不需要旁白。
+    如有需要，用本地 Python 解释器做数值验证和 Manim API 检查。已安装的 Manim CE 版本是 0.20.1。必要时查阅一手资料。交付一个完整可运行的场景，1920x1080、60fps；使用高效的曲面，让渲染保持可行。
+- id: gpt-math-to-manim-002
+  title: A polynomial proof sculpted as 3D terrain
+  title_zh: 把多项式证明雕成三维地形
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - structured
+  - multishot
+  - camera
+  note: Combines exact math, a six-beat plan, a hard production contract and acceptance checks, so 'done' can be verified.
+  note_zh: 精确数学、六拍结构、硬性制作约定和验收清单一起写，「做完了」可以逐条核对。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/prompts/erdos-1038-off-white-3d.md?plain=1#L1-L153
+  prompt: |-
+    # ERDŐS 1038 — THE POTENTIAL LANDSCAPE
+
+    Use the complete GPT-5.6 Sol film pipeline to create a gorgeous,
+    mathematically faithful explanation of the proposed complete solution to
+    Erdős Problem 1038.
+
+    The problem. Let \(f\) range over all nonconstant monic real polynomials
+    whose roots, counted with multiplicity, lie in \([-1,1]\):
+    \[
+    f(x)=\prod_{j=1}^{n}(x-r_j),\qquad r_j\in[-1,1].
+    \]
+    Determine the infimum and supremum of
+    \[
+    E_f=\{x\in\mathbb R:|f(x)|<1\},\qquad |E_f|.
+    \]
+
+    The answer the film must earn is
+    \[
+    \inf_f |E_f|=L=1.834430475762661\ldots,
+    \qquad
+    \sup_f |E_f|=2\sqrt{2}.
+    \]
+    The lower value is not attained by any finite polynomial. It is the exact
+    number \(L=\Lambda(q_*)\), where \(q_*\) is the unique certified minimizer
+    described below. The upper value is attained exactly by
+    \[
+    f(x)=(x^2-1)^m,\qquad m\ge1.
+    \]
+
+    Use the proof's actual potential-theoretic spine. Introduce
+    \[
+    \mu_f=\frac1n\sum_{j=1}^{n}\delta_{r_j}
+    \]
+    and transform the polynomial into
+    \[
+    V_{\mu_f}(x)
+    =\int\log|x-t|\,d\mu_f(t)
+    =\frac1n\log|f(x)|.
+    \]
+    Therefore
+    \[
+    E_f=\{x:V_{\mu_f}(x)<0\}.
+    \]
+    Make this the central visual mechanism: roots become physical sources,
+    \(V_{\mu_f}\) becomes a sculpted 3D landscape, level \(0\) becomes a
+    translucent plane, and the footprint below it is exactly \(E_f\).
+
+    Visualize simultaneous component atomization. Root mass in each sublevel
+    component collapses to its barycentre. The potential outside rises, so the
+    negative region cannot grow:
+    \[
+    E_{\widetilde\mu}\subseteq E_\mu.
+    \]
+    Show an actual geometric before-and-after transformation.
+
+    Morph the finite atoms into the one-cut limiting measure
+    \[
+    \mu_q=A(q)\delta_{-1}+
+    \frac{t+1-2A(q)s(q)}
+    {\pi(t+1)\sqrt{(t-a(q))(1-t)}}
+    \mathbf 1_{(a(q),1)}\,dt,
+    \]
+    where
+    \[
+    H(q)=\frac{2q}{(1+q)^2},\qquad
+    s(q)=\frac{1-q}{1+q},\qquad
+    A(q)=\frac{\log H(q)}{\log q}.
+    \]
+    Give the endpoint atom and continuous density different but coherent 3D
+    forms.
+
+    Build
+    \[
+    \Lambda(q)=H(q)\left(
+    u_-(q)+u_-(q)^{-1}
+    -u_+(q)-u_+(q)^{-1}
+    \right)
+    \]
+    as a physical raised curve or valley. Travel along it and isolate
+    \[
+    0.025715536866527<q_*<0.025715536866528
+    \]
+    before revealing
+    \[
+    1.834430475762661<L<1.834430475762662.
+    \]
+    Explain that global comparison, circle rearrangement, and uniform parameter
+    certificates prove no finite root configuration can do better. The enclosure
+    is certified by directed outward interval arithmetic, not a sampled graph.
+    Do not imply that the scalar plot alone proves global optimality.
+
+    For the opposite extreme, transform the scene into equal endpoint masses at
+    \(-1\) and \(1\). Show that
+    \[
+    f(x)=(x^2-1)^m
+    \]
+    reduces the condition to
+    \[
+    |x^2-1|<1
+    \]
+    and gives width \(2\sqrt{2}\). Contrast the attained maximum with the
+    unattained lower limit in the final tableau.
+
+    Beat plan:
+
+    1. "The question has a shape." Introduce roots and \(E_f\).
+    2. "A polynomial becomes terrain." Reveal the potential, zero plane, and
+       below-zero footprint.
+    3. "Collapse without expansion." Animate atomization and
+       \(E_{\widetilde\mu}\subseteq E_\mu\).
+    4. "The limiting one-cut shape." Morph atoms into endpoint mass plus density.
+    5. "The certified floor." Travel along \(\Lambda(q)\), mark \(q_*\), reveal
+       \(L\), state non-attainment, and name the certificate boundary.
+    6. "The opposite extreme." Expand to the endpoint-root maximizer and finish
+       with both extremal values.
+
+    Hard production contract:
+
+    - Produce one self-contained Manim `ThreeDScene`, 60–90 seconds.
+    - It must read as true 3D. Class inheritance alone does not count. Use
+      meaningful depth, raised root pillars or wells, a genuine potential surface
+      or extruded ribbon, a translucent zero plane, a sculpted one-cut density,
+      and a raised \(\Lambda(q)\) valley.
+    - Use at least four perspective-changing calls to `move_camera()` or
+      `set_camera_orientation()` so parallax is unmistakable. Never call
+      `.animate` on `self.camera`.
+    - Set every frame to archival off-white near `#f3ecd8`. Use dark sepia
+      `#241a12` for text and axes, with muted oxide red, verdigris, indigo, and
+      old gold accents.
+    - Do not use a starfield, stars, black background, cosmic void, nebula, or
+      deep-space motif. Do not flash through a dark fallback between scenes.
+    - All displayed mathematics must use complete valid LaTeX. Build important
+      formulas from addressable `MathTex` parts.
+    - Headline before symbols. Zoom into the active term or 3D object, then pull
+      back to restore context and create whitespace.
+    - Keep at most one headline or two short text blocks visible. Replace
+      captions; never stack them.
+    - Geometry must carry the argument; do not place paragraphs on screen.
+    - Keep labels readable at a 720-pixel-wide README size.
+    - End on a strong off-white 3D master frame containing the potential
+      landscape, certified lower value, and endpoint-root maximum.
+
+    Render and inspect the film. Record frame/contact-sheet evidence and any
+    repairs in `review.json`. The result is acceptable only when:
+
+    - the background remains off-white throughout with no stars or dark flashes;
+    - perspective, depth, and parallax make the film unmistakably 3D;
+    - the zero plane and potential surface make \(E_f\) geometrically legible;
+    - atomization, \(\Lambda(q)\), the certified enclosure, non-attainment,
+      \(2\sqrt{2}\), and \((x^2-1)^m\) appear accurately;
+    - every formula fits with complete LaTeX;
+    - camera pull-backs create whitespace;
+    - the final frame works as a README showcase image.
+  prompt_zh: |-
+    # ERDŐS 1038——势能地形
+
+    使用完整的 GPT-5.6 Sol 影片流水线，为 Erdős 第 1038 号问题所提出的完整解答做一段华丽且数学上忠实的讲解。
+
+    问题。设 \(f\) 取遍所有非常数、首一、实系数、且根（按重数计）都位于 \([-1,1]\) 内的多项式：
+    \[
+    f(x)=\prod_{j=1}^{n}(x-r_j),\qquad r_j\in[-1,1].
+    \]
+    求下式的下确界和上确界：
+    \[
+    E_f=\{x\in\mathbb R:|f(x)|<1\},\qquad |E_f|.
+    \]
+
+    影片必须让观众信服地得到的答案是
+    \[
+    \inf_f |E_f|=L=1.834430475762661\ldots,
+    \qquad
+    \sup_f |E_f|=2\sqrt{2}.
+    \]
+    下界不被任何有限次多项式取到。它是精确的数 \(L=\Lambda(q_*)\)，其中 \(q_*\) 是下文描述的唯一经过认证的极小点。上界恰好由下式取到：
+    \[
+    f(x)=(x^2-1)^m,\qquad m\ge1.
+    \]
+
+    沿用证明本身的位势论主干。引入
+    \[
+    \mu_f=\frac1n\sum_{j=1}^{n}\delta_{r_j}
+    \]
+    并把多项式转化为
+    \[
+    V_{\mu_f}(x)
+    =\int\log|x-t|\,d\mu_f(t)
+    =\frac1n\log|f(x)|.
+    \]
+    因此
+    \[
+    E_f=\{x:V_{\mu_f}(x)<0\}.
+    \]
+    把它做成核心视觉机制：根变成实体的源，\(V_{\mu_f}\) 变成雕塑般的三维地形，\(0\) 水平面变成半透明平面，它下方的投影正是 \(E_f\)。
+
+    可视化各分量同时原子化。每个下水平集分量里的根质量收缩到其重心。外部的位势升高，所以负值区域不会变大：
+    \[
+    E_{\widetilde\mu}\subseteq E_\mu.
+    \]
+    展示一个真实的几何前后对比变换。
+
+    把有限个原子渐变成单割极限测度
+    \[
+    \mu_q=A(q)\delta_{-1}+
+    \frac{t+1-2A(q)s(q)}
+    {\pi(t+1)\sqrt{(t-a(q))(1-t)}}
+    \mathbf 1_{(a(q),1)}\,dt,
+    \]
+    其中
+    \[
+    H(q)=\frac{2q}{(1+q)^2},\qquad
+    s(q)=\frac{1-q}{1+q},\qquad
+    A(q)=\frac{\log H(q)}{\log q}.
+    \]
+    让端点原子和连续密度呈现不同但协调的三维形态。
+
+    构造
+    \[
+    \Lambda(q)=H(q)\left(
+    u_-(q)+u_-(q)^{-1}
+    -u_+(q)-u_+(q)^{-1}
+    \right)
+    \]
+    作为一条实体隆起的曲线或山谷。沿着它前行，锁定
+    \[
+    0.025715536866527<q_*<0.025715536866528
+    \]
+    然后才揭示
+    \[
+    1.834430475762661<L<1.834430475762662.
+    \]
+    解释全局比较、圆周重排和一致参数认证证明了任何有限根配置都无法做得更好。这个包围区间由向外定向舍入的区间算术认证，而不是来自采样作图。不要暗示单凭这张标量图就能证明全局最优。
+
+    对于另一个极端，把场景变换为 \(-1\) 和 \(1\) 两个端点上的等质量。展示
+    \[
+    f(x)=(x^2-1)^m
+    \]
+    把条件化简为
+    \[
+    |x^2-1|<1
+    \]
+    并给出宽度 \(2\sqrt{2}\)。在最后的定格画面中对比可取到的最大值和取不到的下限。
+
+    节拍规划：
+
+    1. “问题有了形状。”引入根和 \(E_f\)。
+    2. “多项式变成地形。”揭示位势、零平面和零下投影。
+    3. “收缩但不扩张。”动画展示原子化和 \(E_{\widetilde\mu}\subseteq E_\mu\)。
+    4. “极限单割形状。”原子渐变为端点质量加密度。
+    5. “认证过的底线。”沿 \(\Lambda(q)\) 行进，标出 \(q_*\)，揭示 \(L\)，说明它取不到，并指明认证的边界。
+    6. “另一个极端。”展开到端点根的极大者，以两个极值收尾。
+
+    硬性制作约定：
+
+    - 产出一个自包含的 Manim `ThreeDScene`，时长 60-90 秒。
+    - 必须看起来是真三维。仅靠类继承不算数。要有有意义的纵深、隆起的根柱或势阱、真实的位势曲面或挤出的缎带、半透明零平面、雕塑化的单割密度，以及隆起的 \(\Lambda(q)\) 山谷。
+    - 至少使用四次改变视角的 `move_camera()` 或 `set_camera_orientation()` 调用，让视差清晰可辨。绝不要在 `self.camera` 上调用 `.animate`。
+    - 每一帧都用接近 `#f3ecd8` 的档案米白底色。文字和坐标轴用深褐色 `#241a12`，点缀用柔和的氧化红、铜绿、靛蓝和旧金色。
+    - 不要用星野、星星、黑色背景、宇宙虚空、星云或深空母题。场景之间不要闪过深色的兜底画面。
+    - 屏幕上显示的所有数学内容都要用完整有效的 LaTeX。重要公式由可单独寻址的 `MathTex` 部件拼成。
+    - 先亮标题再出符号。推近到当前讨论的项或三维物体，再拉远恢复上下文、留出空白。
+    - 最多同时保留一个标题或两段短文字。字幕用替换的方式，绝不叠放。
+    - 论证必须由几何承载；不要把段落放到屏幕上。
+    - 标签在 720 像素宽的 README 尺寸下仍要清晰可读。
+    - 最后停在一个有力的米白底三维主画面上，包含位势地形、经认证的下界值和端点根的最大者。
+
+    渲染并检查影片。把抽帧/缩略图总览证据以及所有修复记录在 `review.json` 中。只有满足以下条件，结果才算合格：
+
+    - 全程背景保持米白，没有星星或深色闪帧；
+    - 透视、纵深和视差让影片毫无疑问是三维的；
+    - 零平面和位势曲面让 \(E_f\) 在几何上一目了然；
+    - 原子化、\(\Lambda(q)\)、认证包围区间、取不到、\(2\sqrt{2}\) 以及 \((x^2-1)^m\) 都准确呈现；
+    - 每个公式都能以完整 LaTeX 放进画面；
+    - 相机拉远能带出留白；
+    - 最后一帧能直接当 README 展示图。

@@ -429,8 +429,8 @@ entries:
   author_name: Ring Hyacinth
   platform: x
   date: '2025-12-22'
-  description: Stacked comparisons show crude inputs, from a sleigh sliding across PowerPoint bars to simple live blocking, turned into detailed holiday scenes by Luma Ray3 Modify with Nano Banana first frames.
-  description_zh: 上下对照：PPT 里沿着柱状图滑动的雪橇、简单的实拍走位，被 Luma Ray3 Modify 改成精细的圣诞场景，首帧用 Nano Banana 画。
+  description: Stacked comparisons show crude inputs, from a sleigh sliding past a tower built from PowerPoint shapes to simple live blocking, turned into detailed holiday scenes by Luma Ray3 Modify with Nano Banana first frames.
+  description_zh: 上下对照：PPT 里用图形拼出的高塔和滑过的雪橇、简单的实拍走位，被 Luma Ray3 Modify 改成精细的圣诞场景，首帧用 Nano Banana 画。
   craft: Block the move cheaply, even with slide shapes or a phone take, paint the first frame, and give both to a video-modify model.
   craft_zh: 先用 PPT 图形或手机随手拍排好走位，再画一张首帧，两样一起交给视频编辑模型。
   styles:

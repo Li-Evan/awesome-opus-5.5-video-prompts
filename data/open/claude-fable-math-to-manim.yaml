@@ -1,0 +1,102 @@
+model: claude-fable
+source_name: Math-To-Manim showcase and prompts
+source_url: https://github.com/HarleyCoops/Math-To-Manim
+license: MIT
+license_url: https://github.com/HarleyCoops/Math-To-Manim/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-fable-math-to-manim-001
+  title: Cinematic 3D film explaining a Collatz repository
+  title_zh: 讲清一个考拉兹猜想仓库的三维影片
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - structured
+  - camera
+  note: Lists what the viewer must leave with, claim by claim, then offers visual ideas the agents are 'free to use or beat'.
+  note_zh: 逐条列出观众看完必须带走什么，再给画面点子，并说明可以照用，也可以做得更好。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/showcase/a-share-that-is-never-zero/prompt.txt#L1-L12
+  prompt: |-
+    Explain what this repository is: https://github.com/anotb/collatz-density (attached: both papers, the README and the K = 8 Lean statement).
+
+    Make it a stunning, cinematic 3D film. Every scene is a real 3D scene with a moving camera, depth, lighting and full LaTeX for every formula.
+
+    What the viewer must leave with:
+    - The Collatz rule, and that the conjecture is still open.
+    - What this result proves: for every N, at least floor(N / 2^(2^253)) odd numbers between N/5 and N reach 1 within about 10.43 ln n steps. A share that is never zero, but impossibly small.
+    - The ladder of explicit bounds 1/2^(2^(2^K)), from K = 163 down to K = 8, and what changed at each rung.
+    - The key idea behind K = 8: walk backward through the Collatz inverse tree to build one seed number in a chosen residue class modulo a power of 3, and weight binary forms with fewer terms so the cost drops from 2560 to 253 in the exponent.
+    - That the K = 8 theorem is checked in Lean 4, and who did what.
+
+    Visual ideas the agents are free to use or beat: the inverse tree growing backward from 1 as a glowing 3D structure; residue classes mod 3^k as colored rings or a clock that the backward paths light up one by one; the K ladder as a descending staircase of power towers; the size of 2^(2^253) shown by scale.
+  prompt_zh: |-
+    解释这个仓库是什么：https://github.com/anotb/collatz-density（附件：两篇论文、README，以及 K = 8 的 Lean 命题）。
+
+    做成一支惊艳的电影感三维影片。每个场景都是真正的三维场景，有运动的相机、纵深、光照，每个公式都用完整的 LaTeX。
+
+    观众看完必须带走：
+    - 考拉兹规则，以及这个猜想至今未解决。
+    - 这个结果证明了什么：对每个 N，N/5 到 N 之间至少有 floor(N / 2^(2^253)) 个奇数会在大约 10.43 ln n 步内到达 1。一个永远不为零、但小得不可思议的比例。
+    - 从 K = 163 一路降到 K = 8 的显式下界阶梯 1/2^(2^(2^K))，以及每一级改了什么。
+    - K = 8 背后的关键想法：沿考拉兹逆向树往回走，在模 3 某次幂的指定剩余类里构造出一个种子数；再给项数较少的二进制形式更高权重，使指数里的代价从 2560 降到 253。
+    - K = 8 定理已在 Lean 4 中验证，以及谁做了什么。
+
+    下面的画面点子，各个 Agent 可以照用，也可以做得更好：逆向树从 1 向后生长，呈现为发光的三维结构；模 3^k 的剩余类画成彩色圆环或一面时钟，被逆向路径一个个点亮；K 阶梯做成层层下降的幂塔台阶；用尺度感展示 2^(2^253) 有多大。
+- id: claude-fable-math-to-manim-002
+  title: Why a pole survives a three-curve mix
+  title_zh: 三条曲线叠加后极点为何还在
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - onetake
+  note: Hands over the exact formula and proof facts with a source link, then asks for one continuous 3D world with a zoom per formula.
+  note_zh: 把精确公式、证明要点和源文件链接一起给出，再要求一个连续的三维世界、每个公式都推近。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/showcase/pole-survives-the-mix/prompt.txt#L1-L9
+  prompt: |-
+    Use the Fable pipeline.
+
+    Build 3 copies of a curve, shift 2 of them by log 2 and log 4, then add them with weights -1, 3 and -2. Explain and visualize within a gorgeous 3D space why a pole inside the critical strip survives that mix.
+
+    Original context: https://github.com/leecrossley/prime-window-rh-criterion/blob/main/results/dirichlet-window-transfer/DelayedPole.lean (Lean 4: delay, compactDifference, symbol, compactDifference_poleData). The mix is D(u) = -g(u) + 3 g(u - log 2) - 2 g(u - log 4) with zero-extended delays. On the Laplace side it multiplies the transform by m(s) = (1 - 2^(-s)) (2*2^(-s) - 1). For 0 < Re s < 1 we have 1/2 < |2^(-s)| < 1, so m has no zero there and every simple pole keeps a nonzero residue m(rho) r.
+
+    Art direction: maximize art, explanation, space and zooming into formulas. One continuous 3D world on the dark Mythos stage; the camera flies between stations; every formula gets a zoom.
+
+    Beyond the film, the run also produces a PhD-level LaTeX explanation of the mathematics for publication and a computational Lean file (companions: paper, lean).
+  prompt_zh: |-
+    使用 Fable 流水线。
+
+    构造一条曲线的 3 个副本，把其中 2 个分别平移 log 2 和 log 4，然后按权重 -1、3、-2 相加。在一个华丽的三维空间里解释并可视化：为什么临界带内的极点在这次混合之后依然存在。
+
+    原始背景：https://github.com/leecrossley/prime-window-rh-criterion/blob/main/results/dirichlet-window-transfer/DelayedPole.lean（Lean 4：delay、compactDifference、symbol、compactDifference_poleData）。混合为 D(u) = -g(u) + 3 g(u - log 2) - 2 g(u - log 4)，延迟部分做零延拓。在拉普拉斯变换一侧，它给变换乘上 m(s) = (1 - 2^(-s)) (2*2^(-s) - 1)。当 0 < Re s < 1 时有 1/2 < |2^(-s)| < 1，所以 m 在那里没有零点，每个单极点都保留非零留数 m(rho) r。
+
+    美术指导：把艺术感、讲解、空间和推近公式做到极致。在深色的 Mythos 舞台上做一个连续的三维世界；相机在各个站点之间飞行；每个公式都给一次推近。
+
+    除了影片，本次运行还要产出一份达到发表水准的博士级 LaTeX 数学讲解，以及一个可计算的 Lean 文件（配套产物：paper、lean）。
+- id: claude-fable-math-to-manim-003
+  title: Turn a math paper into a 3D film
+  title_zh: 把数学论文拍成三维影片
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - structured
+  note: 'Grounding rules worth copying: take every number from the source, say ''the paper states'', and close by saying it is no proof. As the README does, append the paper''s abstract and introduction below the prompt.'
+  note_zh: 值得照抄的事实约束：数字全部出自原文，新结论要说「论文称」，结尾说明影片不等于证明。用的时候像 README 那样，把论文的摘要和引言接在提示词后面。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/README.md?plain=1#L80-L87
+  prompt: |-
+    Make a visually stunning 3D film about the main theorem of the paper below.
+    Build every object the viewer needs before the theorem appears. Then follow the
+    paper's own sketch of the proof and show why the argument works.
+
+    Take every statement, name and number from the source text. Say "the paper
+    states" for its new results, and keep them apart from the earlier theorems it
+    cites. Close by saying that this is an OpenAI preprint and that the film
+    explains the argument but does not prove it.
+  prompt_zh: |-
+    围绕下面这篇论文的主定理做一支视觉惊艳的三维影片。在定理出现之前，先把观众需要的每一个对象都搭建出来。然后沿着论文自己的证明梗概走，展示这个论证为什么成立。
+
+    所有陈述、人名和数字都取自原文。介绍它的新结果时说“论文称”，并把它们和文中引用的已有定理区分开。结尾说明这是一篇 OpenAI 预印本，影片只是解释论证，并不构成证明。

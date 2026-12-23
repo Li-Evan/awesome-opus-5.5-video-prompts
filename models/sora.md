@@ -21,6 +21,8 @@ Old creations can be exported at sora.chatgpt.com/sunset before OpenAI deletes t
 
 [Official guide ↗](https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide) · [Sora ↗](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
 
 ### Documentary interview with one spoken line
@@ -225,7 +227,218 @@ Natural ambience only: faint wind, fabric flutter, street noise, muffled music. 
 
 <sub>[OpenAI Cookbook Sora 2 prompting guide](https://github.com/openai/openai-cookbook/blob/4daef606756d479637819cfabd4fe913684fcadd/examples/sora/sora2_prompting_guide.ipynb) · [MIT](https://github.com/openai/openai-cookbook/blob/4daef606756d479637819cfabd4fe913684fcadd/LICENSE) · © 2025 OpenAI (MIT). Prompts copied unchanged from the notebook; Chinese translations added.</sub>
 
-## Community cases (20)
+### Matte speaker teaser with a slow orbit
+
+A labelled spec keeps one product, one 20-degree orbit and one lens per clip, then lists what to avoid.
+
+```text
+Use case: product teaser
+Primary request: close-up of a matte black wireless speaker on a stone pedestal
+Scene/background: dark studio cyclorama, subtle haze
+Subject: compact speaker with soft fabric texture
+Action: slow 20-degree orbit over 4 seconds
+Camera: 85mm, shallow depth of field, steady dolly
+Lighting/mood: soft key, gentle rim, premium studio feel
+Color palette: charcoal, slate, warm amber accents
+Constraints: no logos, no text
+Avoid: harsh bloom; oversharpening; clutter
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L20-L29) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Budgeting app UI demo with verbatim text
+
+For UI demos, lock the camera, script the taps in order and list every on-screen string verbatim.
+
+```text
+Use case: UI product demo
+Primary request: a clean mobile budgeting app demo showing a weekly spend chart
+Scene/background: neutral gradient backdrop
+Subject: smartphone UI, centered, screen content crisp and legible
+Action: tap the "Add expense" button, modal opens, amount typed, save
+Camera: locked-off, straight-on, no tilt
+Lighting/mood: soft studio light, minimal reflections
+Color palette: off-white, slate, mint accent
+Text (verbatim): "Add expense", "$24.50", "Groceries"
+Constraints: no brand logos; keep UI text readable; avoid motion blur
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L34-L43) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Raindrops sliding down a car hood, macro
+
+Shows how to brief a reflective macro shot: name the 100mm lens, one slow push-in and the artefacts to avoid.
+
+```text
+Use case: cinematic product detail
+Primary request: macro shot of raindrops sliding across a car hood
+Scene/background: night city bokeh, soft rain mist
+Subject: glossy hood surface with water beads
+Action: slow push-in over 4 seconds
+Camera: 100mm macro, shallow depth of field
+Lighting/mood: moody, high-contrast reflections, soft speculars
+Color palette: deep navy, teal, silver highlights
+Constraints: no logos, no text
+Avoid: flicker; unstable reflections; excessive noise
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L48-L57) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Three-beat coffee subscription ad in six seconds
+
+Splits six seconds into three timed beats and places two short text lines in named corners.
+
+```text
+Use case: social ad
+Primary request: minimal coffee subscription ad with three quick beats
+Scene/background: warm kitchen counter, morning light
+Subject: ceramic mug, coffee bag, steam
+Action: beat 1 (0-2s) pour coffee; beat 2 (2-4s) steam rises; beat 3 (4-6s) mug slides to center
+Camera: 50mm, gentle handheld drift
+Lighting/mood: warm, cozy, natural light
+Text (verbatim): "Fresh roast" (top-left), "Weekly delivery" (bottom-right)
+Constraints: no logos; text must be legible; avoid fast motion
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L62-L70) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Teapot mascot jogging through a lantern market
+
+Keeps a mascot consistent by naming it and spelling out which features must not drift.
+
+```text
+Use case: mascot continuity
+Primary request: Mossy, a moss-covered teapot mascot, rushes through a lantern-lit market at dusk
+Scene/background: narrow alley, hanging lanterns, light haze
+Subject: Mossy the moss-covered teapot mascot
+Action: quick jog through the alley, glances toward camera near the end
+Camera: 35mm, shoulder-height tracking shot, smooth lateral move
+Lighting/mood: warm dusk practicals, cinematic glow
+Color palette: moss green, warm amber, charcoal
+Constraints: keep Mossy's silhouette, moss texture, and teapot proportions consistent
+Avoid: flicker; warped limbs; identity drift
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L75-L84) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Change only the palette, keep the shot
+
+An edit prompt states one change and then lists what stays and what must not appear.
+
+```text
+Primary request: same shot and camera move; change only the palette to teal, sand, and rust with a warmer backlight
+Constraints: keep the subject, framing, and motion unchanged
+Avoid: new objects; reframing; speed changes
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L89-L91) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Extend the shot up into a sunrise reveal
+
+To extend a clip, say how the existing camera move continues and which continuity to preserve.
+
+```text
+Primary request: continue the same shot as the camera rises above the rooftops and reveals sunrise over the city
+Action: maintain the existing motion, then gently tilt upward into the skyline reveal
+Lighting/mood: dawn light growing warmer through the extension
+Constraints: preserve scene continuity, camera direction, and overall pacing
+Avoid: abrupt cuts; jumpy motion; sudden subject changes
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L96-L100) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Motion graphics of data filling a dashboard
+
+For motion graphics, reduce the subject to simple shapes and ask for a locked, flat camera with no depth.
+
+```text
+Use case: explainer clip
+Primary request: clean motion-graphics animation showing data flowing into a dashboard
+Scene/background: soft gradient background
+Subject: abstract nodes and lines, simple dashboard cards
+Action: nodes connect, data pulses, cards fill with charts
+Camera: locked-off, no depth, flat design
+Lighting/mood: minimal, modern
+Color palette: off-white, graphite, teal, coral accents
+Constraints: no logos; keep shapes simple; avoid heavy texture
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L105-L113) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Looping dawn fog through a pine forest
+
+An ambient loop asks only for slow drift and subtle light change, and bans fast motion and lighting jumps.
+
+```text
+Use case: ambient background loop
+Primary request: fog drifting through a pine forest at dawn
+Scene/background: tall pines, soft fog layers, distant hills
+Subject: drifting fog and light rays
+Action: slow lateral drift, subtle light change
+Camera: wide, locked-off, no tilt
+Lighting/mood: calm, soft dawn light
+Color palette: muted greens, cool gray, pale gold
+Constraints: no text, no logos, no people
+Avoid: fast motion; flicker; abrupt lighting shifts
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/sample-prompts.md?plain=1#L118-L127) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Lonely cliff cabin in dawn fog
+
+A mood shot built from one subject, one small action (fog rolling past) and one camera move.
+
+```text
+Use case: cinematic shot
+Primary request: a lone cabin on a cliff above the sea
+Scene/background: foggy coastline at dawn, drifting mist
+Subject: small wooden cabin with warm window glow
+Action: light fog rolls past the cabin
+Camera: slow dolly-in, 35mm, steady
+Lighting/mood: moody, soft dawn light, subtle contrast
+Color palette: deep blue, slate, warm amber
+Constraints: no logos, no text, no people
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/cinematic-shots.md?plain=1#L31-L39) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Spinning vinyl record in warm lamp light
+
+A locked-off macro lets one tiny action, the record turning, carry the whole shot.
+
+```text
+Use case: cinematic detail
+Primary request: close-up of a vinyl record spinning
+Scene/background: dim room, soft lamp glow
+Subject: record grooves and stylus
+Action: slow rotation, subtle dust motes
+Camera: macro, locked-off
+Lighting/mood: warm, low-key, soft highlights
+Color palette: warm amber, deep brown, charcoal
+Constraints: no logos, no text
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/cinematic-shots.md?plain=1#L44-L52) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Cluttered desk turns tidy, before and after
+
+A before/after ad fits in six seconds with three timed beats and a locked top-down camera.
+
+```text
+Use case: social ad
+Primary request: before/after of a cluttered desk becoming tidy
+Scene/background: home office desk, neutral wall
+Subject: desk surface, organizer tray
+Action: beat 1 (0-2s) cluttered desk; beat 2 (2-4s) quick tidy motion; beat 3 (4-6s) clean desk with organizer
+Camera: top-down, locked-off
+Lighting/mood: soft daylight
+Text (verbatim): "Before", "After"
+Constraints: no logos; keep motion minimal; avoid blur
+```
+
+<sub>[OpenAI Sora skill (openai/skills)](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/references/social-ads.md?plain=1#L33-L41) · [Apache-2.0](https://github.com/openai/skills/blob/728a3e9ba7240b7dfdda961b67775ec324fd639a/skills/.curated/sora/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+## Community cases (19)
 
 ### 🚀 Product Launches and Ads
 
@@ -264,7 +477,7 @@ Natural ambience only: faint wind, fabric flutter, street noise, muffled music. 
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mho_23/status/2029612118664716753"><img src="https://pbs.twimg.com/amplify_video_thumb/2029611921498947584/img/a_5BY9htvZE5kh7Z?format=webp&amp;name=small" alt="Lifelike AI Creator Chats From Her Bedroom" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mho_23-716753">Lifelike AI Creator Chats From Her Bedroom</a></b><br><sub>Sora 2 · @Mho_23 · 🔖 505</sub><br>A woman who looks like a real creator chats selfie-style, an earphone mic held to her lips. The clip came from Sora 2 Pro, prompted with help from Claude and the Sora guide, then upscaled in Topaz.</td><td width="33%" valign="top"><a href="https://x.com/hellorob/status/1974867680617451748"><img src="https://pbs.twimg.com/amplify_video_thumb/1974867604293525505/img/BLZG7VEcbLf27UIM?format=webp&amp;name=small" alt="Side-by-Side Recast of a Sora Product Clip" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hellorob-451748">Side-by-Side Recast of a Sora Product Clip</a></b><br><sub>Wan · @hellorob · 🔖 1.7k</sub><br>Side-by-side panels show a product photo turned into a creator-style clip by Sora 2, then re-cast with a chosen AI face through Wan Animate so the same presenter can return. Steps are laid out in the thread.</td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Mho_23/status/2029612118664716753"><img src="https://pbs.twimg.com/amplify_video_thumb/2029611921498947584/img/a_5BY9htvZE5kh7Z?format=webp&amp;name=small" alt="Lifelike AI Creator Chats From Her Bedroom" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mho_23-716753">Lifelike AI Creator Chats From Her Bedroom</a></b><br><sub>Sora 2 · @Mho_23 · 🔖 505</sub><br>A woman who looks like a real creator chats selfie-style, an earphone mic held to her lips. The clip came from Sora 2 Pro, prompted with help from Claude and the Sora guide, then upscaled in Topaz.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

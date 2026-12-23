@@ -1,0 +1,64 @@
+model: cosmos
+source_name: Cosmos Predict2 example prompts
+source_url: https://github.com/nvidia-cosmos/cosmos-predict2/tree/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets
+license: Apache-2.0
+license_url: https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: cosmos-predict2-001
+  title: 'Night bus station: one double-decker creeps forward'
+  title_zh: 夜间车站里缓缓前移的双层巴士
+  category: history
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  - timeline
+  note: Image-to-video written as a timeline (At first, As the video progresses, then stops), naming the one bus that moves by its route number.
+  note_zh: 图生视频按时间线写（起初、随着推进、最后停下），用线路号指明唯一移动的那辆车。
+  url: https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L4
+  prompt: A nighttime city bus terminal gradually shifts from stillness to subtle movement. At first, multiple double-decker buses are parked under the glow of overhead lights, with a central bus labeled '87D' facing forward and stationary. As the video progresses, the bus in the middle moves ahead slowly, its headlights brightening the surrounding area and casting reflections onto adjacent vehicles. The motion creates space in the lineup, signaling activity within the otherwise quiet station. It then comes to a smooth stop, resuming its position in line. Overhead signage in Chinese characters remains illuminated, enhancing the vibrant, urban night scene.
+  prompt_zh: 夜间城市公交总站从静止渐渐转为细微的动态。起初，多辆双层巴士停在顶灯的光晕下，中间一辆标着“87D”的巴士车头朝前、静止不动。随着视频推进，中间的巴士缓缓向前移动，车灯照亮周围区域，在相邻车辆上投下反光。它这一动，停车队列里腾出了空当，原本安静的车站有了动静。随后它平稳停下，回到队列中的位置。上方的中文标识牌依然亮着，让这幅都市夜景更加鲜活。
+- id: cosmos-predict2-002
+  title: Factory worker scoops granules into glass bottles
+  title_zh: 女工把颗粒舀进玻璃瓶
+  category: history
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - reference
+  note: 'A continuation prompt for image-to-video: "In the later moments" tells the model what happens after the input image, down to the next bottle.'
+  note_zh: 图生视频的续写提示词：输入是一张画面，用 “In the later moments” 说明它之后发生什么，细到下一只瓶子。
+  url: https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L14
+  prompt: In the later moments of the video, the female worker in the front, dressed in a white coat and hairnet, performs a repetitive yet precise task. She scoops golden granular material from a wide jar and steadily pours it into the next empty glass bottle on the conveyor belt. Her hand moves with practiced control as she aligns the scoop over each container, ensuring an even fill. The sequence highlights her focused attention and consistent motion, capturing the shift from preparation to active material handling as the production line advances bottle by bottle.
+  prompt_zh: 在视频的后段，前方那位身穿白大褂、戴发网的女工正在做一项重复而精细的工作。她从广口罐里舀起金色颗粒状物料，稳稳倒进传送带上的下一只空玻璃瓶。她手法娴熟而稳当，把勺子对准每个瓶口，确保装填均匀。这一段突出她的专注和动作的一致性，记录了生产线一瓶接一瓶推进时，从备料到动手装瓶的转变。
+- id: cosmos-predict2-003
+  title: Broom sweeping a sunlit wooden floor
+  title_zh: 阳光下扫过木地板的扫帚
+  category: history
+  styles:
+  - photoreal
+  techniques:
+  - soundtrack
+  note: Makes a tiny everyday action vivid with dust motes in sunlight and the sounds of straw and floorboards.
+  note_zh: 靠阳光里的浮尘和扫帚、地板的声响，把一个日常小动作写得很生动。
+  url: https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/text2world/batch_example.json#L3
+  prompt: A well-worn broom sweeps across a dusty wooden floor, its bristles gathering crumbs and flecks of debris in swift, rhythmic strokes. Dust motes dance in the sunbeams filtering through the window, glowing momentarily before settling. The quiet swish of straw brushing wood is interrupted only by the occasional creak of old floorboards. With each pass, the floor grows cleaner, restoring a sense of quiet order to the humble room.
+  prompt_zh: 一把用旧的扫帚扫过满是灰尘的木地板，帚毛以利落而有节奏的动作聚拢面包屑和碎渣。灰尘在从窗户射入的阳光里飞舞，短暂发亮后落下。稻草刷过木头的轻微沙沙声，只偶尔被老地板的吱呀声打断。每扫一下，地面就更干净一分，这间朴素的房间重新归于安宁有序。
+- id: cosmos-predict2-004
+  title: Four-panel robot view putting on a lid
+  title_zh: 四分屏机器人盖锅盖
+  category: explainer
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - camera
+  note: Describes a four-way split screen panel by panel, including the unused black one, which is how multi-view robot data is prompted.
+  note_zh: 逐格描述四分屏画面（包括不用的黑屏格），这是多视角机器人数据的写法。
+  url: https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/documentations/post-training_video2world_gr00t.md?plain=1#L160
+  prompt: 'A multi-view video shows that a robot pick the lid and put it on the pot The video is split into four views: The top-left view shows the robotic arm from the left side, the top-right view shows it from the right side, the bottom-left view shows a first-person perspective from the robot''s end-effector (gripper), and the bottom-right view is a black screen (inactive view). The robot pick the lid and put it on the pot'
+  prompt_zh: 一段多视角视频显示，机器人拿起盖子把它放到锅上。视频分为四个视角：左上视角从左侧拍机械臂，右上视角从右侧拍，左下视角是机器人末端执行器（夹爪）的第一人称视角，右下视角是黑屏（未启用视角）。机器人拿起盖子把它放到锅上。

@@ -28,7 +28,45 @@ Genmo Playground 已关闭，作品可下载到太平洋时间 2026 年 12 月 2
 
 [Mochi ↗](https://www.genmo.ai/blog/mochi-1-a-new-sota-in-open-text-to-video)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 变色龙眼部变色特写
+
+极近特写：点明要展示的变化（皮肤变色），再加分辨率标签。
+
+```text
+Close-up of a chameleon's eye, with its scaly skin changing color. Ultra high resolution 4k.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+变色龙眼睛的特写，布满鳞片的皮肤正在变色。超高分辨率 4k。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers Mochi docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L91) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 航拍稀树草原上的象群
+
+纪录片航拍写法：说明是航拍、什么在动，以及要带出周围风景。
+
+```text
+An aerial shot of a parade of elephants walking across the African savannah. The camera showcases the herd and the surrounding landscape.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+航拍镜头：一支大象队伍行走在非洲稀树草原上。镜头展现象群和周围的风景。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers Mochi docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L144) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 木碗上方抛接柠檬
 
@@ -138,7 +176,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L48) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。</sub>
 
-## 社区案例（3）
+## 社区案例（5）
 
 ### 🚀 产品发布与广告
 
@@ -152,7 +190,15 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="全城人狂奔回家搞创作" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-knj31gwchks&amp;lang=zh">全城人狂奔回家搞创作</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>上班族、警察、工人、护士和服务员在街头狂奔，最后人潮塞满整条大街，打出 Genmo Mochi 1 字样。AI Fiction Factory 拿“大家都跑着去用新模型做视频”这个梗拍的短片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="全城人狂奔回家搞创作" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-knj31gwchks&amp;lang=zh">全城人狂奔回家搞创作</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>上班族、警察、工人、护士和服务员在街头狂奔，最后人潮塞满整条大街，打出 Genmo Mochi 1 字样。AI Fiction Factory 拿“大家都跑着去用新模型做视频”这个梗拍的短片。</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1901768522495037650"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1901768376818823168/pu/img/pbY_zdWOpN5NVoip?format=webp&amp;name=small" alt="烛光下冒着热气的炖菜和面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-037650&amp;lang=zh">烛光下冒着热气的炖菜和面包</a></b><br><sub>Mochi 1 · @genmoai · ♥ 3</sub><br>一碗炖菜冒着热气，旁边是面包，背景烛光摇曳。Genmo 称这是用 Mochi v1 做的圣帕特里克节短片。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 📜 历史与纪录
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1968696629059297558"><img src="https://pbs.twimg.com/amplify_video_thumb/1968694438944710659/img/MZwqjeL_CYNu3njn?format=webp&amp;name=small" alt="向日葵上采蜜的熊蜂微距特写" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-297558&amp;lang=zh">向日葵上采蜜的熊蜂微距特写</a></b><br><sub>Mochi · @genmoai · 🔖 11</sub><br>熊蜂在明亮的向日葵花盘上忙碌，花盘纹理和细小的身体动作清晰可见。Genmo 在宣布 Mochi 小更新时放出的样片。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

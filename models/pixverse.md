@@ -74,6 +74,8 @@ Sound: chair creak, ceramic scrape, a relieved laugh. No music, no added text.
 
 [Official guide ↗](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [PixVerse ↗](https://pixverse.ai/)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
 
 ### Cat astronaut floating in space
@@ -185,6 +187,145 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 ```
 
 <sub>[PixVerse skills](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md) · [MIT](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/LICENSE) · © 2026 PixVerse (MIT). Prompts copied unchanged from CLI examples and tables; some target other models offered on PixVerse (Seedance). Chinese translations added.</sub>
+
+### Cat performs a dance taken from video
+
+Gives each reference one job and says which quality to take from it: movement and rhythm only.
+
+```text
+The cat from @image1 performs the dance from @video1. Take only the movement and rhythm from @video1.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L55) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Paper boat stopping just short of a lotus leaf
+
+Instead of 'drifts and stops', the prompt defines the exact end state: a thin line of water remains.
+
+```text
+Fixed camera. The orange paper boat drifts toward the lotus leaf, gradually slowing. When it stops, a thin line of bright water still separates its bow from the edge of the leaf.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L120) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Three-shot farewell by a red taxi
+
+Timed shot labels, consistent identifiers, delivery notes for lines and a music cue turn a vague farewell into a 15-second scene.
+
+```text
+15 seconds, 21:9 widescreen, realistic drama.
+In soft daylight, a young man and woman talk across the open door of a red taxi.
+A slow, gentle piano melody plays throughout.
+
+shot1 | 0–4 s
+Medium shot over the man's shoulder. He stands at frame left with his back to the camera, in a dark blue sweater. The woman, in a camel coat, looks down at the ground. Distant street noise fades.
+She frowns slightly and says softly in English, "I don't want to get hurt again."
+
+shot2 | 4–8.5 s
+Cut to a reverse medium-wide shot. She reaches her right hand past the open door, and he takes it gently in his left.
+He looks at her face and answers in English, calm and warm, "You won't, I promise."
+
+shot3 | 8.5–15 s
+Cut to a wider shot from the same side. They still hold hands. She walks toward frame right, and their arms stretch as the distance grows.
+She looks back once, lets go, and exits past the right edge.
+His hand drops to his side. The camera slowly pushes in on him as he watches her leave. The piano fades on his still face.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L129-L144) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Day-to-night dragon pillar timelapse in one take
+
+Saying 'one continuous take' and using time ranges without shot labels keeps a timelapse as one shot.
+
+```text
+12 seconds, 16:9, realistic day-to-night timelapse, one continuous take. Fixed low angle, unchanged framing.
+
+0–4 s: A pale stone pillar carved with a coiling dragon stands slightly right of center against a deep red wall. Clouds race past and the daylight warms.
+4–8 s: The clouds turn pink, then orange-purple. The pillar and wall darken as the sky fades to deep blue.
+8–12 s: Warm light rises from below. The dragon reappears and casts a wide shadow on the wall. Hold on the lit carving against the night sky.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L153-L157) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Calm face, fingertips creasing the letter
+
+Shows hidden emotion by keeping the face still and changing one small action.
+
+```text
+Her expression stays calm, but her fingertips slowly tighten, creasing the letter.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L72) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Photo flips to reveal a white lighthouse
+
+Separates what the camera sees from what the character sees to stage a reveal.
+
+```text
+The back of the photo faces the camera. He freezes, then turns it to reveal a white lighthouse.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L79) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Arc and rise past an arch
+
+For a compound move, says where the camera travels, where it points and where the subject stays.
+
+```text
+Past the arch, the camera arcs right and rises while turning left to keep the red sail centered.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L85) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Narrow light beam sweeping across emblems
+
+Defines a moving light by source, path and width, with a checkpoint of what is lit when.
+
+```text
+A narrow beam from the upper right sweeps left to right. When the middle emblem is lit, the left is dark again and the right is not yet lit.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L88) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Cocktail shaker toss timed to the knock
+
+Groups a flowing action into one time range and pins the key sound to a tenth of a second.
+
+```text
+0–2.4 s: he tosses, catches, and lowers the shaker. 2.4 s: its base hits the bar with a crisp knock.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L93) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Suitcase lift with visible weight and swing
+
+Weight reads through the delay before movement starts and what keeps moving after it stops.
+
+```text
+The handle pulls taut before the case leaves the ground. When he stops, the tag swings on, then settles.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L95) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Banners rising one by one down a street
+
+Makes an invisible force visible by having objects react one after another.
+
+```text
+The nearest banner lifts first, then the next, down the street. When the farthest rises, the nearest has fallen.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L101) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Frost flower forms, holds and melts
+
+Times a life cycle in three ranges (forming, holding, fading) and states what remains.
+
+```text
+0–2 s: a frost flower forms. 2–5 s: it holds. 5–7 s: it melts, leaving a thin wet trail.
+```
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L102) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ## Community cases (13)
 

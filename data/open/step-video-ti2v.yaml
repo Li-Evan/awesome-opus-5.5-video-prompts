@@ -1,0 +1,134 @@
+model: step-video
+source_name: Step-Video-TI2V-Eval benchmark
+source_url: https://github.com/stepfun-ai/Step-Video-TI2V/tree/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval
+license: MIT
+license_url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: step-video-ti2v-001
+  title: Camera orbits two men boxing
+  title_zh: 环绕拍摄两人拳击
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Image-to-video prompts need only motion and camera; the README reuses this one to compare motion_score 2, 5 and 20.
+  note_zh: 图生视频只需写动作和运镜；官方 README 用这条对比了 motion_score 2、5、20。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/H/008.txt?plain=1#L1
+  prompt: 两名男子在互相拳击，镜头环绕两人拍摄。
+  prompt_en: Two men are boxing each other, with the camera orbiting around them.
+- id: step-video-ti2v-002
+  title: Handstand reveal pulling back to cliff
+  title_zh: 拉远揭示悬崖上的倒立
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Orders the body movements step by step, then uses a pull-back to reveal the setting as a surprise.
+  note_zh: 按步骤写肢体动作，再用拉远镜头揭示环境，制造反差。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/H/042.txt?plain=1#L1
+  prompt: 女子缓慢将双腿都伸直，然后将手臂也缓慢伸直，最终呈现出倒立的姿态，镜头缓慢拉远，展现出女子所处的环境为悬崖峭壁。
+  prompt_en: The woman slowly straightens both legs, then slowly straightens her arms, ending in a handstand; the camera slowly pulls back to reveal that she is on a sheer cliff.
+- id: step-video-ti2v-003
+  title: Camera follows brush mixing two paints
+  title_zh: 跟拍画笔混合两色颜料
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Writes a precise process in order, naming colours and position, then assigns a follow camera.
+  note_zh: 按顺序写清过程、颜色和位置，再指定镜头跟随。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/H/136.txt?plain=1#L1
+  prompt: 画笔蘸取了一些棕色颜料涂抹至画板中央，又蘸取了一些红色颜料涂抹至画板中央，最后画笔将两种颜料进行混合，镜头跟随画笔拍摄。
+  prompt_en: A brush picks up some brown paint and applies it to the centre of the board, then picks up some red paint and applies it to the centre, and finally mixes the two paints, with the camera following the brush.
+- id: step-video-ti2v-004
+  title: Boat ride with two sequential camera pans
+  title_zh: 行船中的两段连续摇镜
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Two camera moves in sequence, each tied to what it should frame.
+  note_zh: 两个运镜依次进行，每个都写明要拍到什么。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/V/056.txt?plain=1#L1
+  prompt: 小船向前驶去，镜头先向左上方摇，拍摄左边房屋，再向右上方摇，拍摄右边房屋。
+  prompt_en: A small boat moves forward; the camera first pans up-left to film the house on the left, then pans up-right to film the house on the right.
+- id: step-video-ti2v-005
+  title: Soap bubble freezing crystal by crystal
+  title_zh: 气泡一点点结成冰晶
+  category: history
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  note: Describes a slow physical change by its stages and its end state.
+  note_zh: 按阶段和最终状态描述一个缓慢的物理变化。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/V/082.txt?plain=1#L1
+  prompt: 泡泡上逐渐开始结冰，出现像雪花一样的冰晶，散布在气泡表面并逐渐生长变大，直到整个气泡都被冻结。
+  prompt_en: Ice gradually starts to form on the bubble; snowflake-like crystals appear, spread across its surface and slowly grow until the whole bubble is frozen.
+- id: step-video-ti2v-006
+  title: Billiard shot followed into the pocket
+  title_zh: 跟随蓝球直到进洞
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Spells out cause and effect between two balls and tells the camera which one to follow.
+  note_zh: 写清两颗球的因果关系，并告诉镜头跟哪一颗。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_real/V/119.txt?plain=1#L1
+  prompt: 男子戳杆击球，白球击打蓝球后停住，蓝球继续滚动最终入洞，镜头跟随蓝球直至其滚入洞内。
+  prompt_en: A man strikes with his cue; the white ball hits the blue ball and stops, the blue ball keeps rolling into the pocket, and the camera follows the blue ball until it drops in.
+- id: step-video-ti2v-007
+  title: Android girl assembles then blinks
+  title_zh: 机械少女装配完成后眨眼
+  category: game
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - reference
+  note: A transformation followed by one small action that signals it has finished.
+  note_zh: 变化过程之后用一个小动作收尾，表示装配完成。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_ani/V/058.txt?plain=1#L1
+  prompt: 女孩身上的机械结构逐渐被外壳和皮肤覆盖，最后完成时女孩眨眼。
+  prompt_en: The mechanical structure on the girl's body is gradually covered by casing and skin, and when it is complete the girl blinks.
+- id: step-video-ti2v-008
+  title: Moonset to sunrise shifting the shadows
+  title_zh: 月落日升，光影随之变化
+  category: story
+  styles:
+  - anime
+  techniques:
+  - reference
+  - transition
+  note: Shows passing time through movements in the sky and the matching change in shadows.
+  note_zh: 用天体移动和影子变化来表现时间流逝。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_ani/V/109.txt?plain=1#L1
+  prompt: 花朵随风摇晃，空中的明月向左边落下，然后右边升上来一轮太阳，人物的影子随着光影变化。
+  prompt_en: Flowers sway in the wind; the bright moon in the sky sets to the left, then a sun rises on the right, and the character's shadow changes with the light.
+- id: step-video-ti2v-009
+  title: Girl dissolves into streaming data
+  title_zh: 少女化作数据流消散
+  category: action
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - reference
+  note: Gives a visual effect a starting point on the body and a clear ending.
+  note_zh: 给特效指定从身体哪里开始、最后如何结束。
+  url: https://github.com/stepfun-ai/Step-Video-TI2V/blob/27f252d14eece208fcf3d13b5faf3e048047046f/benchmark/Step-Video-TI2V-Eval/ti2v_eval_ani/V/076.txt?plain=1#L1
+  prompt: 少女的身体从腰部逐渐化作数据流，消失在画面中。
+  prompt_en: Starting from the waist, the girl's body gradually turns into a data stream and vanishes from the frame.

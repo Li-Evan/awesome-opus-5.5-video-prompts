@@ -1,0 +1,86 @@
+model: sana-video
+source_name: SANA-Video and LongSANA sample prompt files
+source_url: https://github.com/NVlabs/Sana/tree/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples
+license: Apache-2.0
+license_url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: sana-video-longsana-001
+  title: Woman wrapped in colorful swirling smoke
+  title_zh: 彩色烟雾环绕中的女子
+  category: story
+  styles:
+  - photoreal
+  techniques: []
+  note: 'A compact recipe: subject, effect, light, then shot size and focus.'
+  note_zh: 短提示词配方：主体、特效、光线，再写景别和焦点。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L2
+  prompt: A woman surrounded by swirling smoke of vibrant colors, warm light bathing her figure. Medium shot, soft focus.
+  prompt_zh: 一名女子周身缭绕着彩色烟雾，暖光洒在她身上。中景，柔焦。
+- id: sana-video-longsana-002
+  title: Anime girl looks back from a ship deck
+  title_zh: 船甲板上回眸的动画少女
+  category: story
+  styles:
+  - anime
+  techniques: []
+  note: Names the style first, then subject, background and framing, in three short sentences.
+  note_zh: 先定风格，再依次写主体、背景和构图，三句话搞定。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L4
+  prompt: Japanese animated film style, a young woman standing on a ship's deck, looking back at the camera with a serene expression. The background shows the ocean and sky stretching out behind her. Medium shot focusing on her profile.
+  prompt_zh: 日本动画电影风格，一位年轻女子站在船甲板上，回头看向镜头，神情恬静。背景是她身后延展开的海天。中景，聚焦她的侧脸。
+- id: sana-video-longsana-003
+  title: Pink pig sprints at the camera in Tokyo
+  title_zh: 东京小巷里冲向镜头的粉色小猪
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Movement toward the camera plus "Close-up, dynamic shot" gives energy in two sentences.
+  note_zh: 朝镜头冲来的动作加上 “Close-up, dynamic shot”，两句话就有冲击力。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L8
+  prompt: A lively pink pig running swiftly towards the camera in a bustling Tokyo alleyway, surrounded by neon lights and signs. Close-up, dynamic shot.
+  prompt_zh: 一头活泼的粉色小猪在热闹的东京小巷里朝镜头飞奔过来，周围是霓虹灯和招牌。特写，动感镜头。
+- id: sana-video-longsana-004
+  title: Toy robot in jeans strolls across Antarctica
+  title_zh: 穿牛仔裤的玩具机器人漫步南极
+  category: story
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  note: An odd pairing made concrete with clothes, gait, expression and a wide shot that shows the scale.
+  note_zh: 用穿着、步态、表情和广角尺度，把反差组合写得具体可信。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L10
+  prompt: A toy robot in blue jeans and a white t-shirt leisurely walking in Antarctica as the sun sets beautifully. The robot has a friendly expression, moving with smooth steps. Wide shot capturing the vast icy landscape and colorful sky.
+  prompt_zh: 一个穿蓝色牛仔裤和白色 T 恤的玩具机器人在南极悠闲地散步，身后是美丽的日落。机器人表情友好，步伐平稳。远景镜头，展现辽阔的冰原和绚丽的天空。
+- id: sana-video-longsana-005
+  title: Rain of everyday objects from a blue sky
+  title_zh: 蓝天下的日用品之雨
+  category: worlds
+  styles:
+  - surreal
+  techniques:
+  - camera
+  note: 'A surreal idea with a clear camera plan: bird''s-eye view, then a slow tilt down to one object landing.'
+  note_zh: 超现实点子配清晰的运镜：先鸟瞰，再缓缓下摇到一件落地的物品。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/longsana_val.txt?plain=1#L4
+  prompt: A surreal and dreamlike sequence where thousands of random everyday objects fall from a clear blue sky against a vast open landscape. Objects such as umbrellas, bicycles, books, and toys descend gracefully, creating a chaotic yet harmonious rain of items. The camera captures this magical scene from a bird's-eye view, slowly tilting down to focus on a single object landing softly on the ground. The objects vary in size, shape, and color, adding vibrant detail to the composition. The video maintains a continuous flow of falling objects throughout, emphasizing their natural motion and the serene beauty of the moment.
+  prompt_zh: 一段超现实、梦幻般的画面：成千上万件各式日常物品从晴朗蓝天落向辽阔的旷野。雨伞、自行车、书本、玩具等优雅地下落，形成一场杂乱又和谐的物品之雨。镜头以鸟瞰视角拍下这奇幻一幕，缓缓下摇，聚焦一件轻轻落地的物品。这些物品大小、形状、颜色各异，为构图增添鲜活细节。视频从头到尾保持物品持续下落，突出它们自然的运动和此刻的静美。
+- id: sana-video-longsana-006
+  title: Horned brown cow gallops in slow motion
+  title_zh: 弯角棕牛慢动作飞奔
+  category: history
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - camera
+  - reference
+  note: 'Image-to-video: a low angle and slow motion make a running cow feel almost airborne.'
+  note_zh: 图生视频：低角度加慢动作，让奔牛几乎像腾空。
+  url: https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sample_i2v.txt?plain=1#L2
+  prompt: A majestic brown cow with large curved horns gallops across a dusty field under a clear blue sky. The cow's powerful strides kick up clouds of dust, creating a dynamic sense of motion. The camera captures the animal from a low angle, emphasizing its imposing presence against the vast, open landscape. The sunlight highlights the cow's glossy coat, adding depth and vibrancy to the scene. A slow-motion effect enhances the fluidity of the cow's movement, making it appear almost airborne.
+  prompt_zh: 一头长着巨大弯角的雄健棕牛在晴朗蓝天下飞奔过尘土飞扬的田野。牛有力的步伐扬起团团尘土，动感十足。镜头从低角度拍摄，用辽阔的旷野衬出它威风的身姿。阳光照亮它油亮的皮毛，为画面增添层次与鲜活。慢动作让牛的动作更加流畅，几乎像腾空飞起。

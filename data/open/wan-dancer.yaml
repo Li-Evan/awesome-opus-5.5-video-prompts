@@ -1,0 +1,21 @@
+model: wan
+source_name: Wan-Dancer repository
+source_url: https://github.com/Wan-Video/Wan-Dancer
+license: Apache-2.0
+license_url: https://github.com/Wan-Video/Wan-Dancer/blob/e6c87a94ec733230dac15b924c015f6e6501e618/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-dancer-001
+  title: Music-driven classical dance with amplitude tags
+  title_zh: 带动作幅度标签的古典舞
+  category: music
+  styles: []
+  techniques:
+  - soundtrack
+  - reference
+  note: 'A dance-model prompt reads like labels: genre, clarity, average and peak movement size, while a music track drives the timing.'
+  note_zh: 舞蹈模型的提示词像打标签：舞种、清晰度、动作平均和最大幅度，节奏交给音乐。
+  url: https://github.com/Wan-Video/Wan-Dancer/blob/e6c87a94ec733230dac15b924c015f6e6501e618/gen_video/prompt/%E5%8F%A4%E5%85%B8%E8%88%9E_local.txt#L1
+  prompt: 一个人正在跳舞，舞蹈种类是古典舞,图像清晰程度高,人物动作平均幅度中等,人物动作最大幅度中等。
+  prompt_en: A person is dancing; the dance type is classical dance, image clarity is high, the average size of the person's movements is medium, and the maximum size of their movements is medium.

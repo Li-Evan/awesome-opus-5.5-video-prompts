@@ -1,0 +1,71 @@
+model: gemini-omni
+source_name: Gemini Cookbook agentic video notebook
+source_url: https://github.com/google-gemini/cookbook/blob/main/examples/Autonomous_video_production_with_omni_and_agents.ipynb
+license: Apache-2.0
+license_url: https://github.com/google-gemini/cookbook/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gemini-omni-cookbook-agents-001
+  title: Talking robot explores Martian ruins in one take
+  title_zh: 会说话的机器人一镜探索火星遗迹
+  category: story
+  styles:
+  - cyber
+  techniques:
+  - onetake
+  - timeline
+  - dialogue
+  - camera
+  note: 'A full production brief: timed actions and speech, strict camera rules and physics constraints such as not walking through rocks.'
+  note_zh: 完整的制作指令：按秒安排动作与台词，写明运镜规则和不许穿过岩石之类的物理约束。
+  url: https://github.com/google-gemini/cookbook/blob/3ea735d06232f83e2da82f73d3ace15be60074dd/examples/Autonomous_video_production_with_omni_and_agents.ipynb?plain=1#L339-L349
+  prompt: |-
+    A cinematic, single unbroken continuous take of an expressive metallic exploration robot
+        with glowing cyan optical sensors navigating an ancient Martian stone ruins chamber.
+        Golden hour sunlight streams through cracked stone archways, illuminating floating dust motes.
+        The robot walks forward from 10 meters away, stepping carefully on flagstone pavers,
+        maneuvering deliberately around a foreground moss-covered boulder.
+        At 4 seconds, the robot stops, turns toward the camera, gestures with its right hand,
+        and speaks aloud in a friendly synthetic voice:
+        "Initial telemetry confirms ancient ruins. Atmospheric sensors indicate stable pressure."
+        The robot concludes speaking at 8.2 seconds, lowers its hand to its side, and gazes forward.
+        Camera remains completely continuous: zero cuts, zero angle snaps, smooth forward tracking shot.
+        Physical realism: Firm ground contact, physical weight, absolutely no walking through rocks.
+  prompt_zh: |-
+    一个电影感的单一不间断长镜头：一台富有表现力的金属探索机器人，光学传感器发出青色光芒，正穿行于一间古老的火星石砌遗迹厅堂。
+    黄金时刻的阳光从开裂的石拱门倾泻而入，照亮飘浮的尘埃。
+    机器人从 10 米外向前走来，小心地踩着石板铺地，
+    从容绕开前景中一块长满青苔的巨石。
+    第 4 秒，机器人停下，转向镜头，抬起右手做手势，
+    并用友好的合成嗓音开口说道：
+    “初步遥测确认这是古代遗迹。大气传感器显示气压稳定。”
+    机器人在第 8.2 秒说完，把手放回身侧，目视前方。
+    镜头全程完全连续：零剪辑、零机位跳变，平稳向前跟拍。
+    物理真实感：脚步稳稳踏地、有实在的重量感，绝不能穿过岩石。
+- id: gemini-omni-cookbook-agents-002
+  title: Extend the robot walk toward an altar
+  title_zh: 续写：机器人走向古老祭坛
+  category: remix
+  styles:
+  - cyber
+  techniques:
+  - onetake
+  - reference
+  note: The continuation restates what must stay identical and which physics must hold, to fight drift.
+  note_zh: 续写时重申哪些必须保持一致、哪些物理规则必须成立，以对抗画面漂移。
+  url: https://github.com/google-gemini/cookbook/blob/3ea735d06232f83e2da82f73d3ace15be60074dd/examples/Autonomous_video_production_with_omni_and_agents.ipynb?plain=1#L611-L616
+  prompt: |-
+    Extend this video seamlessly from the exact final frame in a single continuous camera take.
+        The robot lowers its hand, maneuvers around a foreground boulder toward an ancient altar,
+        and points to a glowing glyph.
+        Maintain identical temple architecture, warm sunlight, robot design, and firm ground contact.
+        Physical constraints: Steer around solid obstacles; never clip through rock.
+        Background environment must remain rigid and static. Forward walking kinematics with traction.
+  prompt_zh: |-
+    从最后一帧起，用单一连续镜头无缝续写这段视频。
+    机器人放下手，绕过前景中的巨石走向一座古老祭坛，
+    指向一个发光的符文。
+    神殿建筑、温暖阳光和机器人造型保持完全一致，脚步始终踩实地面。
+    物理约束：绕开实体障碍物，绝不穿模进岩石。
+    背景环境必须固定不动。向前行走时脚下要抓地、不打滑。

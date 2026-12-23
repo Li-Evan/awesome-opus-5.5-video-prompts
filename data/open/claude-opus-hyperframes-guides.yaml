@@ -1,0 +1,91 @@
+model: claude-opus
+source_name: HyperFrames guides
+source_url: https://github.com/heygen-com/hyperframes/tree/main/docs/guides
+license: Apache-2.0
+license_url: https://github.com/heygen-com/hyperframes/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-hyperframes-guides-001
+  title: Fifteen-second launch video, no questions asked
+  title_zh: 不许追问的 15 秒发布短片
+  category: launch
+  styles:
+  - motion
+  techniques: []
+  note: A whole brief in one paragraph ending in 'make the choices yourself'; the docs use it to compare two frameworks, one run each.
+  note_zh: 一段话写全需求，末尾加一句「别问我，自己定」；原文用它对两套框架各跑一次做对比。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/hyperframes-vs-remotion.mdx?plain=1#L19-L21
+  prompt: |-
+    Make a 15-second 1920x1080 launch video for a fictional note-taking app called Inkwell (tagline: "Write it down. Find
+    it later."). Logo reveal, three short feature lines, then an end card with the tagline. No voice. Render the final MP4
+    to out.mp4 in this folder. Don't ask me questions; make the choices yourself.
+  prompt_zh: 为一个虚构的笔记应用 Inkwell 做一支 15 秒、1920x1080 的发布短片（标语：“Write it down. Find it later.”）。标志揭示、三行简短的功能文案，最后是带标语的结尾卡。不要配音。把最终 MP4 渲染到本文件夹的 out.mp4。别问我问题，自己做决定。
+- id: claude-opus-hyperframes-guides-002
+  title: Data cards laid over a founder's talking clip
+  title_zh: 在创始人口播上叠数据卡片
+  category: remix
+  styles:
+  - motion
+  techniques:
+  - vertical
+  note: Describes each overlay card by when it appears and how the speaker shares the frame, while the footage stays untouched.
+  note_zh: 逐张卡片写清什么时候出现、人物怎么让位，原始素材一帧不改。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/captions-and-recuts.mdx?plain=1#L94
+  prompt: Package ./founder-clip.mp4 with designed graphic overlay cards synced to the transcript. 9:16 portrait, warm-paper style. Open with a fullscreen kicker + title hook, drop a lower-third when she names the company, a data callout card counting up the "200+ teams / $1.2M ARR" stat, and a pull-quote card for the strongest line. Speaker stays full-bleed under the cards; shrink her into a corner PiP while the data card holds. The clip plays untouched underneath.
+  prompt_zh: 给 ./founder-clip.mp4 做包装，加上与字幕稿同步的设计感图形叠加卡片。9:16 竖屏，暖纸风格。开场用全屏的引题加标题钩子；她提到公司名时落下一个下三分之一字幕条；一张数据卡把“200+ teams / $1.2M ARR”这个数字滚动累加出来；再用一张金句卡呈现最有力的那句话。卡片下方讲述者保持满屏；数据卡停留时把她缩成角落里的画中画。底下的原片原样播放，不做任何改动。
+- id: claude-opus-hyperframes-guides-003
+  title: Typography-only lyric video timed to the vocals
+  title_zh: 按人声逐词对齐的纯文字歌词视频
+  category: music
+  styles:
+  - motion
+  techniques:
+  - vertical
+  - soundtrack
+  note: Asks for word timing from transcribing the vocals and for hook words to hit their downbeats, so type alone carries the video.
+  note_zh: 要求转写人声拿逐词时间，副歌的词踩重拍砸入，光靠文字撑起整支视频。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/music-to-video.mdx?plain=1#L76
+  prompt: 30-second 1080x1920 lyric video from ./song.mp3 (pick the strongest 30-second section — a verse into the hook). Transcribe the vocals for word timing. Lines rise in one at a time on the beat, big condensed type on a dark grain background; the hook lands with each word punching in on its downbeat. Keyword in each line highlighted in acid green. No photos — typography only. No TTS.
+  prompt_zh: 用 ./song.mp3 做一支 30 秒、1080x1920 的歌词视频（挑最有力的 30 秒段落——从主歌进副歌）。转写人声获取逐词时间。歌词一行一行踩着节拍升起，大号窄体字放在深色颗粒背景上；副歌落下时每个词在各自的重拍上猛推进来。每行的关键词用荧光绿高亮。不要照片——只用文字排版。不要 TTS。
+- id: claude-opus-hyperframes-guides-004
+  title: Synthwave kinetic promo cut hard on the beat
+  title_zh: 踩着合成器节拍硬切的宣传短片
+  category: music
+  styles:
+  - motion
+  - retro
+  techniques:
+  - soundtrack
+  - transition
+  note: With no track supplied it describes the music to generate, then ties every cut and flash to that track's beats.
+  note_zh: 没给音乐就描述要生成什么曲子，再让每一次切换和闪烁都踩它的节拍。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/music-to-video.mdx?plain=1#L81
+  prompt: '15-second 1080x1080 kinetic promo. No track supplied — generate one: driving synthwave, high energy. Cut hard on the beat: full-frame word cards ("FASTER", "SHARPER", "SHIP IT") slam in on downbeats, alternating black/white with inverted type, a glitch flash on each phrase change. End on the wordmark "NOVA" holding with a subtle ambient idle. No TTS.'
+  prompt_zh: 一支 15 秒、1080x1080 的动态宣传片。不提供音乐——自己生成一段：驱动感强的合成器浪潮，高能量。踩着节拍硬切：全画面单词卡（“FASTER”“SHARPER”“SHIP IT”）在重拍上砸入，黑白底交替、文字反色，每次换乐句时来一下故障闪烁。最后定格在字标“NOVA”上，带轻微的环境待机动效。不要 TTS。
+- id: claude-opus-hyperframes-guides-005
+  title: Thirty-second HTTPS explainer for non-technical viewers
+  title_zh: 给外行看的 30 秒 HTTPS 讲解
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - multishot
+  note: States the audience and single takeaway first, then one idea per scene and a tight palette, so 30 seconds cannot sprawl.
+  note_zh: 先说受众和唯一要记住的一句话，再定一镜一意和配色，30 秒就不会铺得太散。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/faceless-explainer.mdx?plain=1#L136
+  prompt: 'Make a ~30-second 1920x1080 explainer on how HTTPS keeps a request private, for a non-technical audience — the takeaway: your data is sealed before it leaves the browser. Concept angle: one idea per scene, big geometric type, a simple lock-and-key diagram as the centerpiece (swap the metaphor with the topic). Near-black ink on off-white with a deep-blue accent. Female TTS voice, warm and clear. Embedded captions, key terms highlighted in the accent color.'
+  prompt_zh: 做一支约 30 秒、1920x1080 的讲解视频，向非技术观众讲 HTTPS 如何让请求保持私密——要记住的结论是：数据在离开浏览器之前就已经封好了。按“讲清一个概念”的思路组织：每个场景只讲一个点，大号几何字体，中心是一个简单的锁与钥匙示意图（换话题时换比喻）。米白底上的近黑墨色配深蓝点缀。女声 TTS，温暖清晰。内嵌字幕，关键术语用强调色高亮。
+- id: claude-opus-hyperframes-guides-006
+  title: Explain a bug fix from a pull request
+  title_zh: 从一个 PR 讲清 bug 修复
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - structured
+  note: Fixes the story order (symptom, root cause, one-line fix), names the diff block and asks for captions instead of narration.
+  note_zh: 把叙事顺序定死（现象、根因、一行修复），点名代码差异组件，用字幕代替旁白。
+  url: https://github.com/heygen-com/hyperframes/blob/01f1e42a20b64bc46abca2d28c327c4b74cbfb26/docs/guides/pr-to-video.mdx?plain=1#L81
+  prompt: 'Make a ~40-second 1920x1080 fix-explainer from [PR URL], for developers. Fix angle: state the bug''s symptom first, then the root cause, then the one-line fix on the `code-diff` block. End on version + repo URL. No narration, kinetic captions.'
+  prompt_zh: 根据 [PR URL] 做一支约 40 秒、1920x1080、面向开发者的修复讲解视频。按修 bug 的顺序讲：先说 bug 的现象，再说根因，最后在 `code-diff` 模块上展示那一行修复。结尾打出版本号和仓库 URL。不要旁白，用动态字幕。

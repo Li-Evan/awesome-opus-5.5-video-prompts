@@ -1,0 +1,76 @@
+model: ltx
+source_name: LTX-Video repository README
+source_url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md
+license: Apache-2.0
+license_url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: ltx-ltx-video-001
+  title: Night walk from parked car to door
+  title_zh: 夜里离开停着的车，上台阶敲门
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  note: Opens with a one-line summary, then walks through every beat in order, joined by semicolons, and says where the camera finally holds still.
+  note_zh: 先用一句话概括，再用分号按顺序写出每个动作节拍，最后交代镜头停在哪里。
+  url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L35
+  prompt: A woman walks away from a white Jeep parked on a city street at night, then ascends a staircase and knocks on a door. The woman, wearing a dark jacket and jeans, walks away from the Jeep parked on the left side of the street, her back to the camera; she walks at a steady pace, her arms swinging slightly by her sides; the street is dimly lit, with streetlights casting pools of light on the wet pavement; a man in a dark jacket and jeans walks past the Jeep in the opposite direction; the camera follows the woman from behind as she walks up a set of stairs towards a building with a green door; she reaches the top of the stairs and turns left, continuing to walk towards the building; she reaches the door and knocks on it with her right hand; the camera remains stationary, focused on the doorway; the scene is captured in real-life footage.
+  prompt_zh: 夜里，一名女子从停在城市街道上的一辆白色吉普车旁走开，随后走上楼梯去敲门。她穿深色外套和牛仔裤，背对镜头，从停在街道左侧的吉普车旁走开；她步速平稳，双臂在身侧微微摆动；街道光线昏暗，路灯在湿漉漉的路面上投下一团团光晕；一名穿深色外套和牛仔裤的男子朝相反方向从吉普车旁走过；镜头从身后跟着她走上一段台阶，走向一栋绿色大门的建筑；她走到台阶顶端向左转，继续朝建筑走去；她来到门前，用右手敲门；镜头静止不动，对着门口；画面为实拍影像。
+- id: ltx-ltx-video-002
+  title: Sad phone call on a rotary telephone
+  title_zh: 老式转盘电话前的黯然通话
+  category: story
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - camera
+  note: Carries emotion through concrete props and hands (which hand holds the phone, the glass, the ring) and lights the room from a single off-screen source.
+  note_zh: 靠具体道具和双手传情绪（哪只手拿听筒、酒杯、戒指），房间只用一个画外光源。
+  url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36
+  prompt: A man in a dimly lit room talks on a vintage telephone, hangs up, and looks down with a sad expression. He holds the black rotary phone to his right ear with his right hand, his left hand holding a rocks glass with amber liquid. He wears a brown suit jacket over a white shirt, and a gold ring on his left ring finger. His short hair is neatly combed, and he has light skin with visible wrinkles around his eyes. The camera remains stationary, focused on his face and upper body. The room is dark, lit only by a warm light source off-screen to the left, casting shadows on the wall behind him. The scene appears to be from a movie.
+  prompt_zh: 昏暗房间里，一名男子用老式电话通话，挂断后神情悲伤地低下头。他右手把黑色转盘电话听筒贴在右耳边，左手端着一只盛着琥珀色液体的威士忌杯。他身穿棕色西装外套和白衬衫，左手无名指戴着一枚金戒指。短发梳得整齐，肤色较浅，眼角有明显的皱纹。镜头静止，对准他的面部和上半身。房间很暗，只有画面左侧画外的一盏暖光照明，在他身后的墙上投下阴影。这一幕像是出自一部电影。
+- id: ltx-ltx-video-003
+  title: Guard opens a cell onto a quiet table
+  title_zh: 狱警打开牢门露出桌边两人
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Blocks three people in one static shot by giving each one clothes, position and facing, plus the camera's exact vantage point.
+  note_zh: 一个固定镜头里调度三个人：逐一给出服装、位置和朝向，连机位都写准。
+  url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36
+  prompt: A prison guard unlocks and opens a cell door to reveal a young man sitting at a table with a woman. The guard, wearing a dark blue uniform with a badge on his left chest, unlocks the cell door with a key held in his right hand and pulls it open; he has short brown hair, light skin, and a neutral expression. The young man, wearing a black and white striped shirt, sits at a table covered with a white tablecloth, facing the woman; he has short brown hair, light skin, and a neutral expression. The woman, wearing a dark blue shirt, sits opposite the young man, her face turned towards him; she has short blonde hair and light skin. The camera remains stationary, capturing the scene from a medium distance, positioned slightly to the right of the guard. The room is dimly lit, with a single light fixture illuminating the table and the two figures. The walls are made of large, grey concrete blocks, and a metal door is visible in the background. The scene is captured in real-life footage.
+  prompt_zh: 一名狱警开锁打开牢门，露出坐在桌边的一名年轻男子和一名女子。狱警身穿深蓝色制服，左胸佩戴徽章，右手拿钥匙开锁，把牢门拉开；他留着棕色短发，肤色较浅，表情平静。年轻男子身穿黑白条纹衬衫，坐在铺着白色桌布的桌边，面朝女子；他留着棕色短发，肤色较浅，表情平静。女子身穿深蓝色衬衫，坐在年轻男子对面，脸朝着他；她留着金色短发，肤色较浅。镜头静止，从中景距离拍摄，位置略偏狱警右侧。房间光线昏暗，只有一盏灯照亮桌子和两个人。墙壁由大块灰色混凝土砌成，背景中能看到一扇金属门。画面为实拍影像。
+- id: ltx-ltx-video-004
+  title: Walk and talk, then cut to a shout
+  title_zh: 边走边说，随后切到门口大喊
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  note: 'Asks for a cut inside a single prompt: follow the first character, then cut to a close-up of the second.'
+  note_zh: 在一条提示词里要求切镜：先跟拍第一个人，再切到第二个人的特写。
+  url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38
+  prompt: A woman with short brown hair, wearing a maroon sleeveless top and a silver necklace, walks through a room while talking, then a woman with pink hair and a white shirt appears in the doorway and yells. The first woman walks from left to right, her expression serious; she has light skin and her eyebrows are slightly furrowed. The second woman stands in the doorway, her mouth open in a yell; she has light skin and her eyes are wide. The room is dimly lit, with a bookshelf visible in the background. The camera follows the first woman as she walks, then cuts to a close-up of the second woman's face. The scene is captured in real-life footage.
+  prompt_zh: 一名棕色短发的女子穿着栗色无袖上衣、戴着银项链，一边说话一边穿过房间，接着一名粉色头发、穿白衬衫的女子出现在门口大喊。第一个女子从左走到右，表情严肃；她肤色较浅，眉头微蹙。第二个女子站在门口，张嘴大喊；她肤色较浅，眼睛睁得很大。房间光线昏暗，背景里能看到一个书架。镜头跟随第一个女子走动，然后切到第二个女子脸部的特写。画面为实拍影像。
+- id: ltx-ltx-video-005
+  title: Two officers step into a dim room
+  title_zh: 两名警察走进昏暗房间
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Entry order, a slightly low static angle and low-key lighting are all stated, which fixes the mood before anything happens.
+  note_zh: 写明进门先后、略低的固定机位和低调布光，气氛一开始就定住。
+  url: https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38
+  prompt: Two police officers in dark blue uniforms and matching hats enter a dimly lit room through a doorway on the left side of the frame. The first officer, with short brown hair and a mustache, steps inside first, followed by his partner, who has a shaved head and a goatee. Both officers have serious expressions and maintain a steady pace as they move deeper into the room. The camera remains stationary, capturing them from a slightly low angle as they enter. The room has exposed brick walls and a corrugated metal ceiling, with a barred window visible in the background. The lighting is low-key, casting shadows on the officers' faces and emphasizing the grim atmosphere. The scene appears to be from a film or television show.
+  prompt_zh: 两名身穿深蓝色制服、头戴配套帽子的警察，从画面左侧的门口走进一间昏暗的房间。第一个警察留着棕色短发和小胡子，先走进来，后面跟着他的搭档，剃着光头、留着山羊胡。两人表情严肃，迈着稳定的步子往房间深处走。镜头静止，从略低的角度拍他们进门。房间是裸露的砖墙和波纹铁皮天花板，背景里有一扇装着铁栏的窗户。低调布光，警察脸上投下阴影，强化了肃杀的气氛。这一幕像是出自电影或电视剧。

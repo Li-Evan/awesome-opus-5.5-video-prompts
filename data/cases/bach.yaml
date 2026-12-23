@@ -103,3 +103,411 @@ entries:
     bookmarks: 1
     likes: 11
     views: 896
+- id: starletfrank-474065
+  model: bach
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Lone future shinobi fights machines in neon ruins
+  title_zh: 未来忍者在霓虹废墟中对抗机器
+  url: https://x.com/StarletFrank/status/2103065309158474065
+  author: StarletFrank
+  author_name: Starlette✨
+  platform: x
+  date: '2026-09-24'
+  description: An original anime short where Kairo, a masked ninja in a machine-run city in 2199, draws his blade, battles and learns he may not be alone. Made with BACH.
+  description_zh: 原创动画短片：2199 年被机器掌控的城市里，蒙面忍者 Kairo 拔刀迎战，并发现自己可能不是最后一个忍者。用 BACH 制作。
+  craft: Open on hand and weapon details before the wide action to build tension toward the reveal.
+  craft_zh: 先给握刀的手这类细节特写，再拉到打斗大场面，悬念感自然就起来了。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2103065106871447552/img/yJtZIqee9ZhfTVgC.jpg
+    video: https://video.twimg.com/amplify_video/2103065106871447552/vid/avc1/480x270/Ya5-KLM8AzWK_uBL.mp4?tag=29
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2103065106871447552/vid/avc1/1280x720/c7qgj33qinFmLuOj.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 125
+    views: 1950
+- id: video_rebirth-100567
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: Clumsy little sheet ghost fails to scare
+  title_zh: 笨手笨脚的小幽灵吓人失败
+  url: https://x.com/video_rebirth/status/2116510904452100567
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-10-31'
+  description: A cute bedsheet ghost tries to haunt a sleeper in a cosy bedroom with a pumpkin, even picking up a book, and ends up anything but frightening. The BACH team made it for Halloween with BACH 1.0 Pro.
+  description_zh: 万圣节夜里，一只床单小幽灵想吓唬熟睡的人，结果又是捧书又是手忙脚乱，一点也不可怕。官方用 BACH 1.0 Pro 制作。
+  craft: A very simple character, a white sheet with two eye holes, holds its design across shots and stands out in warm low light.
+  craft_zh: 白床单加两个眼洞这种极简角色，换镜头不容易走样，暖色弱光里也很醒目。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116506609946152960/img/V1Nnpjhu4jyXJe7u.jpg
+    video: https://video.twimg.com/amplify_video/2116506609946152960/vid/avc1/480x270/j-O-e86jxRyMzPcS.mp4?tag=29
+    duration: 41
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2116506609946152960/vid/avc1/1280x720/1Krj3yQ-o8w42PLc.mp4?tag=29
+  metrics:
+    likes: 19
+    views: 913
+    bookmarks: 0
+- id: video_rebirth-351462
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: One sneeze hurls a character across animation styles
+  title_zh: 一个喷嚏让主角穿越多种画风
+  url: https://x.com/video_rebirth/status/2135376503781351462
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-12-22'
+  description: A sneeze sets off a chain of gags that carries one character through very different animation looks, from flat graphic close-ups and glossy 3D to a toy-brick figure, a cartoon sky with birds and an anime-style room. Made with BACH 1.0 Pro.
+  description_zh: 主角打个喷嚏引出一连串闹剧，同一个角色穿过扁平色块特写、光滑的三维动画、积木小人、有小鸟的卡通天空和日式动画房间等不同画风。用 BACH 1.0 Pro 制作。
+  craft: Keep a fixed costume colour cue so viewers can follow the character while the drawing style changes around them.
+  craft_zh: 给角色保留固定的衣服配色，画风怎么换，观众都认得出是同一个人。
+  styles:
+  - illustration
+  - anime
+  - motion
+  techniques:
+  - multishot
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135375738820046848/img/_kKq72Hm-9XD9swU.jpg
+    video: https://video.twimg.com/amplify_video/2135375738820046848/vid/avc1/480x270/DkvxIPcIVVwSz7kj.mp4?tag=29
+    duration: 21
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135375738820046848/vid/avc1/1280x720/fHI1FQgMwjCXIXdG.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 16
+    views: 436
+- id: video_rebirth-438102
+  model: bach
+  version: '1.0'
+  category: social
+  mode: text
+  access: none
+  title: Club bouncer scans guests for AI glitches
+  title_zh: 夜店保安用扫描仪拦下 AI 假人
+  url: https://x.com/video_rebirth/status/2125588228040438102
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-11-25'
+  description: At a night-time club door, a bouncer with a detector rejects glitchy guests such as a blocky low-poly woman and admits only the one it verifies as human. A comic showcase from the BACH team for BACH 1.0 Pro.
+  description_zh: 夜店门口，保安拿扫描仪把像素脸、油光皮肤、肢体扭曲的假人拦在门外，只放行一位通过真人验证的女士。官方用 BACH 1.0 Pro 拍的小短剧。
+  craft: Turning common generation flaws into the joke itself sells realism in a more memorable way than a plain comparison.
+  craft_zh: 把常见的生成瑕疵直接拍成笑料，比并排对比更让人记得住画面有多真。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125587454430412800/img/fvCMgYjt9BcjBf-S.jpg
+    video: https://video.twimg.com/amplify_video/2125587454430412800/vid/avc1/480x270/BTHQeJ3zIQX6V-ZP.mp4?tag=29
+    duration: 16
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125587454430412800/vid/avc1/1280x720/adqBZDJVhvOdAqnl.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 16
+    views: 797
+- id: video_rebirth-150640
+  model: bach
+  version: '1.0'
+  category: history
+  mode: refs
+  access: none
+  title: Pompeii ruin photos become scenes of daily life
+  title_zh: 庞贝遗址照片复原成古城日常
+  url: https://x.com/video_rebirth/status/2135012488727150640
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-12-21'
+  description: Working from photos of the ruins plus 3D models, the BACH team used the reference feature of BACH 1.0 Pro to picture Pompeii alive, with a meal at home, colonnaded courtyards and crowds in the amphitheatre.
+  description_zh: 官方拿遗址照片和 3D 模型当参考，用 BACH 1.0 Pro 还原庞贝当年的样子：家中用餐、带廊柱的庭院、圆形剧场里的人群。
+  craft: Showing the source photo of a ruin beside its reconstructed shot makes the historical grounding visible and checkable.
+  craft_zh: 把遗址原照片和复原镜头并排放出来，观众能直接看出依据在哪。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135010445111250944/img/VMmMa2X7TquYV_pH.jpg
+    video: https://video.twimg.com/amplify_video/2135010445111250944/vid/avc1/480x270/bclIKgSTsINT_oi_.mp4?tag=29
+    duration: 51
+    width: 960
+    height: 540
+    video_hd: https://video.twimg.com/amplify_video/2135010445111250944/vid/avc1/960x540/M0FGMDTT9aQVxFdj.mp4?tag=29
+  metrics:
+    likes: 14
+    views: 455
+    bookmarks: 0
+- id: priskadr-906719
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: Child keeps a lamp lit for mum
+  title_zh: 小女孩留一盏灯等妈妈回家
+  url: https://x.com/PriskaDr/status/2128343346615906719
+  author: PriskaDr
+  author_name: dr.Priska Natalia
+  platform: x
+  date: '2026-12-03'
+  description: A Christmas short in which a little girl leaves a warm lamp by the window so her mother can find the way back; mum comes through the door and the two are together by the tree. Made with BACH 1.0 Pro.
+  description_zh: 圣诞短片：小女孩一直开着窗边的暖灯，等妈妈循着光回家；妈妈进门后，母女在圣诞树旁团聚。用 BACH 1.0 Pro 制作。
+  craft: One recurring light source ties the shots together and carries the emotion with very few words.
+  craft_zh: 让同一盏灯反复出现，把几个镜头串起来，不用多说话情绪就到位了。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128343242429325312/img/LEz5AcKZA2p65nA4.jpg
+    video: https://video.twimg.com/amplify_video/2128343242429325312/vid/avc1/480x270/12VhfOFcZSAIfIZh.mp4?tag=29
+    duration: 60
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128343242429325312/vid/avc1/1280x720/44XnohbkrsldNavp.mp4?tag=29
+  metrics:
+    likes: 9
+    views: 363
+    bookmarks: 0
+- id: w3ofelimak-223976
+  model: bach
+  version: '1.0'
+  category: worlds
+  mode: text
+  access: none
+  title: Fast FPV run over Istanbul streets and coast
+  title_zh: 第一视角飞掠伊斯坦布尔与海岸
+  url: https://x.com/W3OfElimak/status/2106800635786223976
+  author: W3OfElimak
+  author_name: 𝕰𝖑𝖎𝖒𝖆𝖐3
+  platform: x
+  date: '2026-10-04'
+  description: A drone-style montage racing down neon-lit streets, over turquoise water beside a speedboat and into a lantern-filled bazaar. Made with BACH 1.0 Montage.
+  description_zh: 穿越机视角的快剪：掠过霓虹街道，贴着碧蓝海面追快艇，再钻进挂满灯笼的大巴扎。用 BACH 1.0 Montage 制作。
+  craft: A steady forward push with motion blur links very different places into something that feels like one flight.
+  craft_zh: 靠持续向前冲和动态模糊，把几个完全不同的地点接成像一趟飞行。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106800547898535938/img/oJKsxQKVmGVRyWMn.jpg
+    video: https://video.twimg.com/amplify_video/2106800547898535938/vid/avc1/480x270/7WIAMCRABnjGSXkz.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106800547898535938/vid/avc1/1280x720/l_6vSSsmP9t9a0KQ.mp4?tag=29
+  metrics:
+    likes: 9
+    views: 238
+    bookmarks: 0
+- id: rizkiivstudio-591671
+  model: bach
+  version: ''
+  category: launch
+  mode: text
+  access: none
+  title: Masked ball heist for a perfume bottle
+  title_zh: 假面舞会上盗香水的广告短片
+  url: https://x.com/rizkiivstudio/status/2132113409206591671
+  author: rizkiivstudio
+  author_name: IVstudioAI
+  platform: x
+  date: '2026-12-13'
+  description: A vertical concept commercial set at a masquerade, where a disguised thief works the ballroom to get an ornate perfume bottle carrying the BACH name. Made for BACH's monthly challenge.
+  description_zh: 竖屏概念广告：假面舞会上，乔装的大盗盯上一瓶冠以 BACH 之名的华丽香水。这是参加 BACH 月度挑战的作品。
+  craft: Framing a product spot as a heist makes the bottle something to hunt, so viewers keep watching for it.
+  craft_zh: 把产品广告包装成盗宝故事，香水瓶成了目标，观众就会一路等着看它。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132113314851569664/img/1dbguyQDIKwzYcu1.jpg
+    video: https://video.twimg.com/amplify_video/2132113314851569664/vid/avc1/320x568/b9Fd2Ok-rkZGZfE3.mp4?tag=29
+    duration: 61
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2132113314851569664/vid/avc1/720x1280/EmfE7aU-699LVfu7.mp4?tag=29
+  metrics:
+    likes: 7
+    views: 196
+    bookmarks: 0
+- id: piresido-395951
+  model: bach
+  version: '1.0'
+  category: launch
+  mode: text
+  access: none
+  title: Christmas perfume spot for a fictional brand
+  title_zh: 虚构香水品牌的圣诞广告片
+  url: https://x.com/PIRESIDO/status/2132338411587395951
+  author: PIRESIDO
+  author_name: Presido
+  platform: x
+  date: '2026-12-14'
+  description: A warm holiday commercial for the invented label NOIR, moving from a phone call on a snowy street to gift giving by the fire and a closing bottle shot. Made with BACH 1.0 Pro.
+  description_zh: 为虚构香水品牌 NOIR 做的圣诞广告：雪夜街头打电话、炉火边送礼，最后落在香水瓶特写上。用 BACH 1.0 Pro 制作。
+  craft: Build a product spot from small family moments and save the clean pack shot for the last beat.
+  craft_zh: 用几个家人之间的小瞬间铺情绪，产品正面特写留到最后一拍。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132338322844332033/img/kcr-T3lGohSaDlkH.jpg
+    video: https://video.twimg.com/amplify_video/2132338322844332033/vid/avc1/480x270/kucT7ObzTJIeIBQo.mp4?tag=29
+    duration: 48
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2132338322844332033/vid/avc1/1280x720/TVttHDbi2yo_98fx.mp4?tag=29
+  metrics:
+    likes: 5
+    views: 208
+    bookmarks: 0
+- id: carolasayago-622619
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: Lonely man falls for the AI he built
+  title_zh: 孤独男人爱上自己造出的 AI
+  url: https://x.com/carolasayago/status/2095144234575622619
+  author: carolasayago
+  author_name: Carola Sayago | Editor | AI Filmmaker
+  platform: x
+  date: '2026-09-02'
+  description: A moody vertical short in which a solitary man at a cluttered desk builds an artificial companion and grows attached to its glow. Made with BACH 1.0.
+  description_zh: 竖屏氛围短片：男人独自守着堆满东西的书桌，造出一个 AI 伴侣，对着那团光慢慢动了感情。用 BACH 1.0 制作。
+  craft: A small glowing orb stands in for the AI, giving the character something concrete to react to.
+  craft_zh: 用一个发光球代表 AI，让人物有明确的对象可以回应。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095143976965693446/img/dY1vCXAHvLt6p9GW.jpg
+    video: https://video.twimg.com/amplify_video/2095143976965693446/vid/avc1/320x568/fWT2ezpAb47mC48n.mp4?tag=14
+    duration: 30
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2095143976965693446/vid/avc1/720x1280/CDUWQ8tLJN_tgi9T.mp4?tag=14
+  metrics:
+    likes: 5
+    views: 202
+    bookmarks: 0
+- id: radheylalsa-193130
+  model: bach
+  version: '1.0'
+  category: history
+  mode: text
+  access: none
+  title: Early human's first encounter with fire
+  title_zh: 原始人第一次遇见火
+  url: https://x.com/radheylalsa/status/2125314581539193130
+  author: radheylalsa
+  author_name: Radhey Lalsa
+  platform: x
+  date: '2026-11-24'
+  description: After lightning sets wood burning in the night, a prehistoric man crouches nearby, wide-eyed and wary, with the flames behind him. A text-to-video test with BACH 1.0 Pro.
+  description_zh: 夜里雷电点燃了枯树，一个原始人蹲在燃烧的树前，睁大眼睛又惊又怕地张望，火焰就在身后。这是 BACH 1.0 Pro 的纯文字生成测试。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125314149827952640/img/Icmft_y93HAgifFd.jpg
+    video: https://video.twimg.com/amplify_video/2125314149827952640/vid/avc1/480x270/o5ZBOrXw41OWzxk1.mp4?tag=14
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125314149827952640/vid/avc1/1280x720/XbLOdrAKLwHTUsvy.mp4?tag=14
+  metrics:
+    likes: 2
+    views: 122
+    bookmarks: 0
+- id: simon_designs2-827744
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: A red gift box travels across town
+  title_zh: 红色礼盒一路辗转送到门口
+  url: https://x.com/simon_designs2/status/2127927605831827744
+  author: simon_designs2
+  author_name: SimonAIstudios
+  platform: x
+  date: '2026-12-02'
+  description: A wrapped red parcel shoots off a warehouse conveyor, and the camera follows it through a lamp-strung square, a toy shop and a leafy courtyard with pigeons until it reaches a doorway where a child stands. Made with BACH 1.0 Pro.
+  description_zh: 一个红色礼盒从仓库传送带上飞出，镜头一路跟着它穿过挂灯的广场、玩具小店和有鸽子的院子，最后到了一户开着门的人家，门口站着个孩子。用 BACH 1.0 Pro 制作。
+  craft: Keeping one object large in the foreground gives a story with many locations a single thread to follow.
+  craft_zh: 让同一个物件一直占着前景，场景换得再多，故事也有一条线牵着。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127927564710629376/img/cKG89Cr3T8pajGiX.jpg
+    video: https://video.twimg.com/amplify_video/2127927564710629376/vid/avc1/480x270/-PYZdwkeR3iz0Fk2.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2127927564710629376/vid/avc1/1280x720/OBGITLgH5bVy2-uO.mp4?tag=29
+  metrics:
+    likes: 2
+    views: 351
+    bookmarks: 0

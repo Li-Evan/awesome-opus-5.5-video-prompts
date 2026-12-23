@@ -1,0 +1,34 @@
+model: claude-opus
+source_name: html-video templates
+source_url: https://github.com/nexu-io/html-video
+license: Apache-2.0
+license_url: https://github.com/nexu-io/html-video/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-html-video-001
+  title: Open a deck like a magazine cover
+  title_zh: 像杂志封面一样开场
+  category: showreel
+  styles:
+  - motion
+  - retro
+  techniques:
+  - timeline
+  note: Names the template, then describes each element's motion in order and bans lorem ipsum and placeholder images.
+  note_zh: 点名模板，再按出场顺序描述每个元素怎么动，并禁止假文和占位图。
+  url: https://github.com/nexu-io/html-video/blob/016f888f19478e8a6df374b52f06e566da2e89a3/templates/frame-bold-poster/SKILL.md?plain=1#L34
+  prompt: Use the Bold Poster Frame template to open my deck like a magazine cover — a mono kicker with a red rule drawing across, a giant tilted display figure, a three-line headline rising line-by-line (the middle line in red), and an italic serif standfirst. Preserve the template's print-poster signature, use real content, and avoid lorem ipsum or placeholder images.
+  prompt_zh: 使用 Bold Poster Frame 模板，把我的演示开场做得像杂志封面——等宽字体的引题加一条划过的红线，一个巨大倾斜的展示数字，三行标题逐行升起（中间一行为红色），以及一段斜体衬线导语。保留模板的印刷海报风格，使用真实内容，避免假文和占位图片。
+- id: claude-opus-html-video-002
+  title: Weekly metrics as a counting bar chart
+  title_zh: 本周指标做成跳数柱状图
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Insists on real data and only a handful of bars, the two things that keep a metrics clip readable.
+  note_zh: 要求喂真实数据、只放少数几根柱子，这两点决定指标短片能不能看懂。
+  url: https://github.com/nexu-io/html-video/blob/016f888f19478e8a6df374b52f06e566da2e89a3/templates/frame-data-rollup/SKILL.md?plain=1#L32
+  prompt: Use the Data Rollup Frame to show my weekly metrics as a bar chart where the bars grow from zero and the numbers count up to their real values. Feed it the actual data; keep it to a handful of bars. This is a Remotion-enhanced data frame — the animation should make the figures feel alive.
+  prompt_zh: 使用 Data Rollup Frame，把我的本周指标做成柱状图：柱子从零长起，数字滚动到真实值。给它真实数据，柱子控制在几根之内。这是一个 Remotion 增强的数据画面——动画应让这些数字显得鲜活。

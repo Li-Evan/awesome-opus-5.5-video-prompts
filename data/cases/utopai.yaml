@@ -92,8 +92,8 @@ entries:
   date: '2026-10-30'
   description: 'Artificial Analysis gives four models the same start image and prompt: in Utopai X''s take a hatchling turtle leaves tracks in the sand, gets tumbled by surf and paddles off underwater, then Dreamina Seedance 2.5, MiniMax H3 (768p) and FLUX 3 follow. The post''s phone-spin and trapeze tests are separate videos that are not shown here.'
   description_zh: 评测机构 Artificial Analysis 让四个模型用同一张首帧和同一段提示词出题：Utopai X 版里小海龟在沙滩上爬出一串印子，被浪一卷，接着在水下游走，后面依次是 Dreamina Seedance 2.5、MiniMax H3（768p）和 FLUX 3。原帖里手机打转和空中飞人两题是另外的视频，这条里看不到。
-  craft: To animate a web banner, split the brief into style, action, what must hold and what to avoid.
-  craft_zh: 让网页横幅动起来时，把要求分成画风、动作、必须保持的、要避免的四块来写。
+  craft: Give every model the same first frame and prompt; a small animal crossing sand into surf quickly shows how each handles tracks, water and movement.
+  craft_zh: 让各模型用同一张首帧和同一段提示词；小动物爬过沙滩进到浪里，很快能看出各家对脚印、水花和动作的处理。
   styles:
   - photoreal
   - documentary

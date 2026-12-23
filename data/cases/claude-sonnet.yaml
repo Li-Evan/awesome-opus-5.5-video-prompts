@@ -74,6 +74,7 @@ entries:
     views: 22562
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/color-vs-monochrome-fight
 - id: snooptyx-810890
   model: claude-sonnet
   version: '5.6'
@@ -163,8 +164,8 @@ entries:
   author_name: James Dimachkie
   platform: x
   date: '2026-12-05'
-  description: In vertical storybook scenes, a red-hooded child with a lantern wades past a mossy animal-shaped mound and meets a huge fox that lowers its head to her under the moon. Sonnet 5.6 made it purely in code in 46 minutes, without Blender or game engines.
-  description_zh: 竖屏绘本风画面：红帽小孩提灯涉水，经过长满草木、形似动物的小丘，月下一只巨狐向她低下头。作者称 Sonnet 5.6 纯代码花 46 分钟做成，没用 Blender 或游戏引擎。
+  description: In vertical storybook scenes, a red-hooded child with a lantern stands in a moonlit lake as a mossy mound turns out to be a giant fox, which sits up and then lowers its head to her. Sonnet 5.6 made it purely in code in 46 minutes, without Blender or game engines.
+  description_zh: 竖屏绘本风画面：红帽小孩提灯站在月下湖水中，面前长满草木的小丘原来是一只巨狐，它坐起身来，又低下头凑近她。作者称 Sonnet 5.6 纯代码花 46 分钟做成，没用 Blender 或游戏引擎。
   craft: Set a tiny lantern-bearer against a towering gentle creature so a storybook moment reads at a glance.
   craft_zh: 用小小的提灯人对比温柔的庞然大物，绘本感一眼就出来。
   styles:
@@ -186,6 +187,7 @@ entries:
     views: 12745
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/JamesDimachkie/make-the-film
 - id: rezait00-489017
   model: claude-sonnet
   version: '5.6'
@@ -224,43 +226,7 @@ entries:
     views: 5295
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
-- id: filicroval-968096
-  model: claude-sonnet
-  version: '5.6'
-  category: self
-  mode: code
-  access: none
-  title: Kintsugi cracks turn into a planet-scale teaser
-  title_zh: 金缮裂纹化作星球的自制预告
-  url: https://x.com/filicroval/status/2129343493310968096
-  author: filicroval
-  author_name: filipe
-  platform: x
-  date: '2026-12-05'
-  description: A 15-second concept teaser moves from a gold-mended blue plate to a molten sphere and a dawn-lit planet before showing the name Sonnet 5.6. Prompted to announce itself, the model added a note that the piece is fan-made, not official.
-  description_zh: 15 秒概念预告：金缮修补的蓝盘过渡到熔岩球体和晨曦中的星球，最后打出 Sonnet 5.6。作者让模型给自己做发布视频，模型在片尾注明这是爱好者作品、非官方发布。
-  craft: Carry one circular shape through three materials so a short teaser feels like a single transformation.
-  craft_zh: 让同一个圆形依次换三种材质，短短的预告就像一次完整蜕变。
-  styles:
-  - motion
-  - cg3d
-  techniques:
-  - transition
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2129343291548180480/img/MRIhW9DH-QkFxYpB.jpg
-    video: https://video.twimg.com/amplify_video/2129343291548180480/vid/avc1/480x270/JlR4fKKWZY3nyxG6.mp4?tag=29
-    duration: 15
-    width: 1920
-    height: 1080
-    dark: true
-    video_hd: https://video.twimg.com/amplify_video/2129343291548180480/vid/avc1/1280x720/jnBwpxtmWDCVDt70.mp4?tag=29
-  metrics:
-    bookmarks: 24
-    likes: 98
-    views: 7411
-  note: Posted before the public release (early access); the version is the creator's own claim.
-  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/living-bridge
 - id: rezait00-930518
   model: claude-sonnet
   version: '5.6'
@@ -299,6 +265,7 @@ entries:
     views: 7303
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/photoreal-ship
 - id: imjustnewatai-335466
   model: claude-sonnet
   version: '5.6'
@@ -473,6 +440,7 @@ entries:
     bookmarks: 793
     likes: 775
     views: 36836
+  code_url: https://github.com/JamesDimachkie/make-the-film
 - id: vib3coded-227543
   model: claude-sonnet
   version: '5.5'
@@ -549,6 +517,7 @@ entries:
     views: 237383
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/crossps/world-turtle-3js
 - id: camperaigg-370811
   model: claude-sonnet
   version: '5.6'
@@ -587,6 +556,7 @@ entries:
     views: 103227
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/crossps/tornado-3js
 - id: exitcode0dev-130335
   model: claude-sonnet
   version: '5.6'
@@ -627,6 +597,7 @@ entries:
     views: 1941
   note: Posted before the public release (early access); the version is the creator's own claim.
   note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+  code_url: https://github.com/md-exitcode0/tests-results-prompts-project-everything/tree/main/phoenix-vs-hydra
 - id: claudeai-726410
   model: claude-sonnet
   version: '5.6'
@@ -661,3 +632,1004 @@ entries:
     bookmarks: 60
     likes: 186
     views: 26958
+- id: gamemangaanime-715930
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Anime Nun Modelled From a Reference Picture
+  title_zh: 参照图片建出的二次元修女角色
+  url: https://x.com/gamemangaanime/status/2125995754292715930
+  author: gamemangaanime
+  author_name: ち～ぽん✨🤔
+  platform: x
+  date: '2026-11-26'
+  description: A turntable shows a long-haired blonde nun in a dark purple habit from front and side. Sonnet 5.5 on high effort built the 3D model while referring to an image.
+  description_zh: 转台展示一位金色长发、穿深紫修女服的二次元角色，正面侧面都能看清。模型由 Sonnet 5.5（high 档）参照一张图片做出。
+  craft: Having the model work from a reference picture while it builds lifts character likeness noticeably, the creator reports.
+  craft_zh: 让模型对着参考图建模，角色还原度明显提升（作者实测）。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125995621580709888/img/5ge3oXP94hhikWir.jpg
+    video: https://video.twimg.com/amplify_video/2125995621580709888/vid/avc1/300x270/emhfrXBWmGN_z4pg.mp4?tag=29
+    duration: 29
+    width: 1152
+    height: 1036
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2125995621580709888/vid/avc1/800x720/cBgOUUoZi0nEsWO6.mp4?tag=29
+  metrics:
+    bookmarks: 1061
+    likes: 1176
+    views: 92616
+- id: vib3coded-172040
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Pixel-Art Tennis Complex With Live AI Matches
+  title_zh: 像素风网球公园，AI 选手实时对打
+  url: https://x.com/vib3coded/status/2117018336605172040
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-11-01'
+  description: An isometric voxel tennis club with clay and hard courts, stands and gardens plays out matches between computer players. Sonnet 5.5 packed it into a single web page using Three.js, its own pixel renderer and generated audio, for $58.07 in API fees.
+  description_zh: 等距视角的体素网球公园，有红土场和硬地场、看台和花园，电脑选手在场上对打。Sonnet 5.5 用 Three.js 写成单个网页，自带像素渲染和生成音效，API 费用 58.07 美元。
+  craft: Render a Three.js scene through a custom low-resolution pass to get crisp pixel art with real depth and lighting.
+  craft_zh: 把 Three.js 场景过一遍自定义的像素渲染，既有像素感又保留立体光影。
+  styles:
+  - pixel
+  - cg3d
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117017587091443712/img/TDmyZwSCYoX65KPW.jpg
+    video: https://video.twimg.com/amplify_video/2117017587091443712/vid/avc1/432x270/yzWu8prOa92oeNGJ.mp4?tag=29
+    duration: 17
+    width: 1920
+    height: 1200
+    video_hd: https://video.twimg.com/amplify_video/2117017587091443712/vid/avc1/1152x720/segwR5bNfFmhTuSF.mp4?tag=29
+  metrics:
+    bookmarks: 1020
+    likes: 1204
+    views: 52082
+- id: kevin_t_ngo-391408
+  model: claude-sonnet
+  version: '5.5'
+  category: history
+  mode: code
+  access: none
+  title: Crayon doodle history of dinosaurs in one minute
+  title_zh: 蜡笔涂鸦风的恐龙一分钟简史
+  url: https://x.com/kevin_t_ngo/status/2104638743634391408
+  author: kevin_t_ngo
+  author_name: Kevin Ngo
+  platform: x
+  date: '2026-09-28'
+  description: Scribbly dinosaurs on cream paper pass through dated eras, the sky is scrawled black and the story ends on a little bird in the present day. Claude Sonnet 5.5 drew it all in JavaScript.
+  description_zh: 米色纸上的涂鸦恐龙按年代字幕依次登场，接着天空被涂黑，最后停在今天的一只小鸟身上；全部由 Claude Sonnet 5.5 用 JavaScript 画出。
+  craft: A child's-drawing style with one date caption per scene hides the limits of code art and keeps the timeline readable.
+  craft_zh: 儿童画笔触加每场一个年代标注，既藏住代码绘图的短板，时间线也一目了然。
+  styles:
+  - illustration
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104637775714861056/img/Jm7yaG3G9rf12q0d.jpg
+    video: https://video.twimg.com/amplify_video/2104637775714861056/vid/avc1/320x320/_s_eRl0t5U257oE-.mp4?tag=29
+    duration: 48
+    width: 2160
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2104637775714861056/vid/avc1/720x720/1W96XWF-dJQa5Trl.mp4?tag=29
+  metrics:
+    bookmarks: 756
+    likes: 1567
+    views: 96702
+- id: noa_gpt-765836
+  model: claude-sonnet
+  version: '5.5'
+  category: explainer
+  mode: code
+  access: none
+  title: Japanese kinetic-type explainer distilled from one article
+  title_zh: 一篇文章直接变成日文动态讲解
+  url: https://x.com/noa_gpt/status/2104938147016765836
+  author: noa_gpt
+  author_name: ノア|AI×スマホで累計500万
+  platform: x
+  date: '2026-09-29'
+  description: Large Japanese lines appear on black before the screen fills with a grid of mini scenes, timers and comic bursts. Claude Sonnet 5.5 built the explainer straight from a linked article.
+  description_zh: 黑底上先打出大字日文，再铺开满屏的小场景、计时器和漫画爆炸框。Claude Sonnet 5.5 直接读一篇文章做成这支讲解视频。
+  craft: Contrast near-empty title screens with a dense grid to signal when the argument moves on to examples.
+  craft_zh: 让近乎空白的大字页和密集拼格形成反差，观众自然知道话题换了。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104938043123900416/img/uKgVNC2bpFjjPMjg.jpg
+    video: https://video.twimg.com/amplify_video/2104938043123900416/vid/avc1/480x270/BDuWLoGqHes3eVgL.mp4?tag=29
+    duration: 94
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104938043123900416/vid/avc1/1280x720/8XZT2t32qe787TuE.mp4?tag=29
+  metrics:
+    bookmarks: 731
+    likes: 534
+    views: 62897
+- id: avenoxai-810104
+  model: claude-sonnet
+  version: '5.5'
+  category: history
+  mode: code
+  access: post
+  title: Crayon Timeline Tells the Story of Turkish Coffee
+  title_zh: 蜡笔画时间线讲土耳其咖啡史
+  url: https://x.com/Avenoxai/status/2104825754114810104
+  author: Avenoxai
+  author_name: Avenox
+  platform: x
+  date: '2026-09-29'
+  description: Child-like crayon scenes step through dated stops such as an Istanbul coffeehouse in 1554, the 1683 siege of Vienna and a Venice café in 1720. Sonnet 5.5 told the story entirely in code from a one-line request in Turkish.
+  description_zh: 蜡笔童画风的场景按年份推进：1554 年伊斯坦布尔的咖啡馆、1683 年维也纳之围、1720 年威尼斯的咖啡厅。Sonnet 5.5 只根据一句土耳其语要求，用代码把故事画了出来。
+  craft: One dated caption per hand-drawn scene turns a history lesson into a warm picture book.
+  craft_zh: 每幕手绘配一个年份标签，历史课就成了好读的绘本。
+  styles:
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104735096460673024/img/RsjndL7sk3vToe2T.jpg
+    video: https://video.twimg.com/amplify_video/2104735096460673024/vid/avc1/320x320/b0H8PCuoMCXAGkau.mp4?tag=29
+    duration: 79
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104735096460673024/vid/avc1/720x720/MPjaZK6u2ZqZB4w8.mp4?tag=29
+  metrics:
+    bookmarks: 539
+    likes: 484
+    views: 203493
+- id: akiba_tokyo_jp-659706
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Turquoise surf on a code-rendered beach
+  title_zh: 代码渲染的碧蓝海滩浪花
+  url: https://x.com/akiba_tokyo_jp/status/2104731596494659706
+  author: akiba_tokyo_jp
+  author_name: Hakuei
+  platform: x
+  date: '2026-09-29'
+  description: Clear turquoise water rolls in and breaks into foam on pale sand under a blue sky, looking close to real footage. Claude Sonnet 5.5 on max effort spent two hours and thirteen minutes generating it.
+  description_zh: 碧蓝海水一层层涌上浅色沙滩，碎成白色泡沫，观感接近实拍。Claude Sonnet 5.5 用 max 档花了 2 小时 13 分钟生成。
+  craft: Spend one long high-effort run on a single natural scene to push water and foam realism.
+  craft_zh: 把一次高强度长任务只用在一个自然场景上，水和泡沫的真实感能推得很高。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104730352879321088/img/tVhdONpycJ6jVt6E.jpg
+    video: https://video.twimg.com/amplify_video/2104730352879321088/vid/avc1/480x270/PMCL7Qh4SKlSwl82.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104730352879321088/vid/avc1/1280x720/hP-lZB7ezNFLybWp.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 131
+    views: 44274
+- id: measure_plan-337167
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Sunlit procedural forest rendered live with leaf shadows
+  title_zh: 纯代码生成的阳光树林实时场景
+  url: https://x.com/measure_plan/status/2104634071628337167
+  author: measure_plan
+  author_name: AA
+  platform: x
+  date: '2026-09-28'
+  description: Soft light falls between tall trunks onto a flower-dotted floor as leaves drift and an on-screen panel adjusts the scene. Claude Sonnet 5.5 built it as about 3,000 lines of JavaScript and WebGL shaders, sound effects included, with no external models or assets.
+  description_zh: 阳光从高高的树干间洒下，落在开着小花的地面上，树叶飘落，画面上还能看到调节面板。Claude Sonnet 5.5 用约 3000 行 JavaScript 和 WebGL 着色器做出这个实时场景，连音效也是代码生成的，没用任何外部模型或素材。
+  craft: Start from a sensory goal, such as resting in sun under leaves, then generate trees, light and sound procedurally so it all runs live.
+  craft_zh: 先定下想传达的感受（独自坐在树下，晒着从叶间漏下的阳光），再用程序化方式生成树、光和声音，保证能实时运行。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - webgl
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104633796637134848/img/6zgZKepr435_-Hmx.jpg
+    video: https://video.twimg.com/amplify_video/2104633796637134848/vid/avc1/278x270/3fzzsPHJPbsMfE-0.mp4?tag=29
+    duration: 35
+    width: 2560
+    height: 2476
+    video_hd: https://video.twimg.com/amplify_video/2104633796637134848/vid/avc1/744x720/W2lYmQrYqaCoB_lm.mp4?tag=29
+  metrics:
+    bookmarks: 56
+    likes: 145
+    views: 8165
+- id: muratomo_app-507640
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: AI-designed joint-and-motor creatures race on a track
+  title_zh: 各模型设计的关节生物赛跑
+  url: https://x.com/muratomo_app/status/2104879078956507640
+  author: muratomo_app
+  author_name: 村中 智幸 | 新規事業をカタチに
+  platform: x
+  date: '2026-09-29'
+  description: Legged critters scramble down a colored Three.js track with a live distance leaderboard. Opus 5.5, Sonnet 5.5, GPT-6 Astra and Fable 5.1 each designed one that moves only by joints and motors, and two of them independently chose ladybugs.
+  description_zh: 几只带腿的小生物在 Three.js 搭的彩色赛道上跌跌撞撞地往前爬，旁边实时显示距离排行。它们分别由 Sonnet 5.5、Opus 5.5、Fable 5.1 和 GPT-6 Astra 设计，只靠关节和马达运动，其中 Sonnet 和 Opus 不约而同做成了瓢虫。
+  craft: Give every model the same joints-and-motors limit and let one physics race judge the designs.
+  craft_zh: 给所有模型同样的关节和马达限制，让它们在同一场物理模拟赛跑里分高下。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104878843035324416/img/K_W5x4ZvBocTRXgP.jpg
+    video: https://video.twimg.com/amplify_video/2104878843035324416/vid/avc1/480x270/hvduMQ5fXLOBf6-_.mp4?tag=29
+    duration: 9
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104878843035324416/vid/avc1/1280x720/JWrzDZLkTsBAQz0Y.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 149
+    views: 41427
+- id: marcthecreatorr-798939
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Golden dragon-prow galleon on a sunset sea
+  title_zh: 晚霞海面上的金色龙首帆船
+  url: https://x.com/marcthecreatorr/status/2130290361557798939
+  author: marcthecreatorr
+  author_name: Marcel
+  platform: x
+  date: '2026-12-08'
+  description: An ornate golden ship with a dragon prow rides mirror-like water under pink clouds, with close passes over its warmly lit deck. It took about an hour in Three.js from a Claude Code session set to Sonnet 5.5 at xhigh effort, though the creator believes a newer, then-unreleased checkpoint actually served it.
+  description_zh: 龙首金色大帆船浮在倒影清晰的海面上，上方是粉色云团，镜头掠过灯火温暖的甲板。作者在 Claude Code 里选的是 Sonnet 5.5（xhigh），用 Three.js 约 1 小时做完；他认为请求其实被转给了当时还没发布的新版本。
+  craft: Set a detailed ship on reflective water against sculpted clouds for storybook scale.
+  craft_zh: 把细节丰富的大船放在映得出倒影的水面上，再配上成团的云朵，画面像绘本。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - claude-code
+  - threejs
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130289812414271488/img/CMJN4ED7wDjWXY__.jpg
+    video: https://video.twimg.com/amplify_video/2130289812414271488/vid/avc1/480x270/3RiL6gl0Dfswqas4.mp4?tag=29
+    duration: 59
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130289812414271488/vid/avc1/1280x720/3rRnUNpeYzPy8aNZ.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 153
+    views: 6625
+- id: rlancemartin-538850
+  model: claude-sonnet
+  version: '5.5'
+  category: remix
+  mode: code
+  access: none
+  title: Cityscape Photo Repainted by a Self-Written Brush Engine
+  title_zh: 模型自写画笔引擎重绘城市照片
+  url: https://x.com/RLanceMartin/status/2104637229465538850
+  author: RLanceMartin
+  author_name: Lance Martin
+  platform: x
+  date: '2026-09-28'
+  description: Claude Sonnet 5.5 studies a sunset skyline photo, writes Python brush code, renders, checks the result and revises. The paintings build up on screen beside Sonnet 5 and Opus 5.5 attempts.
+  description_zh: 给 Claude Sonnet 5.5 一张日落天际线照片，它用 Python 写画笔引擎，渲染后自己看、自己改。视频里画面逐步成形，并与 Sonnet 5、Opus 5.5 的结果对照。
+  craft: Let the model write its own paint tools, then loop render, inspect and revise against the reference photo.
+  craft_zh: 让模型自己写绘画工具，再对着原照片反复渲染、检查、修改。
+  styles:
+  - illustration
+  techniques:
+  - reference
+  - compare
+  tools:
+  - python
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104630879092158464/img/MTTkmjHa9mJGQdNu.jpg
+    video: https://video.twimg.com/amplify_video/2104630879092158464/vid/avc1/480x270/6JUloRsuNpQRJiaQ.mp4?tag=29
+    duration: 25
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104630879092158464/vid/avc1/1280x720/1mz3qoms2NgXEcQo.mp4?tag=29
+  metrics:
+    bookmarks: 33
+    likes: 121
+    views: 13861
+- id: forwardeditor-491575
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Neon futuristic racing game built in Unreal
+  title_zh: 虚幻引擎里的霓虹未来竞速游戏
+  url: https://x.com/ForwardEditor/status/2104633533981491575
+  author: ForwardEditor
+  author_name: Future Brian
+  platform: x
+  date: '2026-09-28'
+  description: In STARLANE, hover racers tear along a neon tube, a desert straight and a bright floating course, very much in the F-Zero mould. The creator built it in Unreal while testing Sonnet 5.5 with early access.
+  description_zh: 原创竞速游戏 STARLANE：飞车在霓虹管道、沙漠直道和色彩鲜亮的浮空赛道上狂飙，走的是 F-Zero 路子。作者拿到 Sonnet 5.5 抢先体验后，在虚幻引擎里做的测试。
+  styles:
+  - cg3d
+  - cyber
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104633446064660480/img/C-3CtPZMS7RDDKbN.jpg
+    video: https://video.twimg.com/amplify_video/2104633446064660480/vid/avc1/480x270/5KF9zS0-XuJr0WV_.mp4?tag=29
+    duration: 117
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2104633446064660480/vid/avc1/1280x720/iQheNEneI0xxyEVZ.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 128
+    views: 10105
+- id: abhinavxj-068964
+  model: claude-sonnet
+  version: '5.5'
+  category: self
+  mode: code
+  access: partial
+  title: Sonnet 5.5 makes its own black-backdrop launch film
+  title_zh: Sonnet 5.5 给自己拍发布片
+  url: https://x.com/AbhinavXJ/status/2104805179401068964
+  author: AbhinavXJ
+  author_name: abhinav (e/acc)
+  platform: x
+  date: '2026-09-29'
+  description: Large serif percentages, charts and document cards glide over a near-black backdrop to present the model. Claude Sonnet 5.5 was prompted to promote itself, and the prompt sits in the replies.
+  description_zh: 近黑底色上，衬线大数字、图表和文档卡片依次滑过，像一支正式的模型发布片。作者让 Claude Sonnet 5.5 给自己做发布视频，提示词放在回复里。
+  craft: A restrained palette, big serif figures and one idea per screen keep a data-heavy launch calm.
+  craft_zh: 配色克制、衬线数字做大、一屏只讲一件事，数据再多也显得从容。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104804649891176448/img/7u_SAWHvGjds23Vr.jpg
+    video: https://video.twimg.com/amplify_video/2104804649891176448/vid/avc1/480x270/trGC6-wNITsloajH.mp4?tag=29
+    duration: 100
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2104804649891176448/vid/avc1/1280x720/2IlXcbMTiM98OxCt.mp4?tag=29
+  metrics:
+    bookmarks: 262
+    likes: 531
+    views: 34904
+- id: thespacerr-354723
+  model: claude-sonnet
+  version: '5.5'
+  category: self
+  mode: code
+  access: post
+  title: Silhouettes bent over phones as day turns to night
+  title_zh: 天空下低头看手机的剪影
+  url: https://x.com/TheSpacerr/status/2105744712330354723
+  author: TheSpacerr
+  author_name: Irakli 🚀
+  platform: x
+  date: '2026-10-01'
+  description: With no words at all, rows of figures hunch over bright screens while daylight behind them turns into a starry night. Claude Sonnet 5.5 was asked to picture what it dislikes most about people.
+  description_zh: 全片无字，一排排人影低头盯着发光的屏幕，身后的白天慢慢变成星夜。作者让 Claude Sonnet 5.5 用画面表达它最讨厌人类什么。
+  craft: Banning words makes the model carry its opinion through staging and light alone.
+  craft_zh: 不许用文字，观点就只能靠站位和光线表达。
+  styles:
+  - surreal
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105743959553200129/img/SIHb3-yHWpp-IlyM.jpg
+    video: https://video.twimg.com/amplify_video/2105743959553200129/vid/avc1/320x568/kkU_nb0Zyd3aECQc.mp4?tag=29
+    duration: 45
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105743959553200129/vid/avc1/720x1280/Z1oh7CKdC0vJWpRh.mp4?tag=29
+  metrics:
+    bookmarks: 202
+    likes: 519
+    views: 78243
+- id: wholyv-210510
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Painterly 2.5D platformer through ruins, caves and towns
+  title_zh: 画风细腻的横版平台闯关游戏
+  url: https://x.com/wholyv/status/2128794743891210510
+  author: wholyv
+  author_name: Lxyv
+  platform: x
+  date: '2026-12-04'
+  description: A small hero runs past blossoming cliff ruins under a pink sky, through a teal cavern of hanging roots and along a red-stone town at dusk. Built with Sonnet 5.5.
+  description_zh: 小主角在粉色天空下跑过开花的断崖遗迹，穿过垂根密布的青色洞穴，又沿着暮色里的红石小城前进。用 Sonnet 5.5 做成。
+  craft: Give each level its own palette and silhouettes so progress reads at a glance.
+  craft_zh: 每一关换一套配色和剪影，走到哪儿一眼就知道。
+  styles:
+  - illustration
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128786886626078720/img/zk2Df5D8lXUesz6d.jpg
+    video: https://video.twimg.com/amplify_video/2128786886626078720/vid/avc1/480x270/4CJWqiYxaGWCdSdZ.mp4?tag=29
+    duration: 59
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128786886626078720/vid/avc1/1280x720/Vw_JCZ6pgsXMFp7h.mp4?tag=29
+  metrics:
+    bookmarks: 292
+    likes: 291
+    views: 18806
+- id: solvaix-880755
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: 40-floor tower assembling itself in a browser
+  title_zh: 浏览器里自动盖起 40 层高楼
+  url: https://x.com/Solvaix/status/2107548992640880755
+  author: Solvaix
+  author_name: Solvaix
+  platform: x
+  date: '2026-10-06'
+  description: Cranes climb alongside a tower that rises from excavation through frame and facade to roof amid a night-lit city, then get dismantled. Sonnet 5.5 produced it as a single 50 KB HTML file in 15 minutes, with an invented build schedule.
+  description_zh: 塔吊跟着大楼一起升高，40 层高楼从基坑、结构、外立面到屋顶依次建成，最后拆掉塔吊。Sonnet 5.5 用 15 分钟做出 50 KB 的单文件网页，施工顺序是虚构的。
+  craft: Animating a build in phases, from excavation to crane removal, turns a static model into a story clients can follow.
+  craft_zh: 按阶段播放从挖基坑到拆塔吊的过程，静态模型就变成客户看得懂的故事。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107548579329925120/img/NPAvNFb7ebIZe0P-.jpg
+    video: https://video.twimg.com/amplify_video/2107548579329925120/vid/avc1/502x270/lZP2etTlwY1pFksd.mp4?tag=29
+    duration: 29
+    width: 2560
+    height: 1374
+    video_hd: https://video.twimg.com/amplify_video/2107548579329925120/vid/avc1/1340x720/huKK10yzIpv6MauT.mp4?tag=29
+  metrics:
+    bookmarks: 233
+    likes: 262
+    views: 16201
+- id: robj3d3-239253
+  model: claude-sonnet
+  version: '5.5'
+  category: launch
+  mode: code
+  access: post
+  title: Dark SuperX promo with fanned posts and counters
+  title_zh: 深色质感的 SuperX 产品宣传动效
+  url: https://x.com/robj3d3/status/2104649947610239253
+  author: robj3d3
+  author_name: Rob Hallam
+  platform: x
+  date: '2026-09-28'
+  description: A flame logo, a fan of social posts and a big creator tally punch in on a near-black red backdrop. Sonnet 5.5 at maximum effort made it from a brief asking it to treat the product video as its own job-application reel.
+  description_zh: 火焰标志、扇形铺开的帖子卡片和超大的创作者人数，在深红近黑的底色上依次砸出。Sonnet 5.5 开到最高强度，按“当作自己的求职作品集来做”的要求给 SuperX 做了这支动效。
+  craft: Casting the brief as the model's own résumé showreel nudges it to show range rather than play safe.
+  craft_zh: 把需求说成“给你自己做求职作品集”，能逼模型放开手脚秀本事。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104649872238641152/img/tUxMXeLrR1bzngdv.jpg
+    video: https://video.twimg.com/amplify_video/2104649872238641152/vid/avc1/480x270/berTBJwyl30oget_.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2104649872238641152/vid/avc1/1280x720/twsOJ4CPrn4QyGUd.mp4?tag=29
+  metrics:
+    bookmarks: 469
+    likes: 591
+    views: 44824
+- id: gamemangaanime-434185
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: partial
+  title: Low-poly chibi heroine rebuilt in code from art
+  title_zh: 代码复刻低多边形Q版少女模型
+  url: https://x.com/gamemangaanime/status/2126811990962434185
+  author: gamemangaanime
+  author_name: ち～ぽん✨🤔
+  platform: x
+  date: '2026-11-28'
+  description: A faceted chibi girl in a red cape is checked against her concept art from several angles. The creator had GPT-Image 2.6 draw the reference in a low-poly look first, then asked Claude Code running Sonnet 5.5 to compute the model.
+  description_zh: 一个穿红披风的Q版少女低面数模型，和原画从多个角度对照。作者先让 GPT-Image 2.6 直接按低多边形风格出图，再把图交给用 Sonnet 5.5 的 Claude Code，让它靠计算把模型画出来。
+  craft: Have the image model draw the reference in low-poly style first, because faceted shapes are far easier for code to copy.
+  craft_zh: 参考图先让生图模型画成低多边形风格，代码照着复刻要干净得多。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - gpt-image
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126811044047949825/img/gtYiQZYAL0rjpPb-.jpg
+    video: https://video.twimg.com/amplify_video/2126811044047949825/vid/avc1/320x320/XJT9IZ4OACmB3MMv.mp4?tag=29
+    duration: 21
+    width: 720
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2126811044047949825/vid/avc1/720x720/T9mH7AzndWGa2mAm.mp4?tag=29
+  metrics:
+    bookmarks: 464
+    likes: 510
+    views: 26941
+- id: bridgemindai-264283
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: One-shot zombie shooter on a night city street
+  title_zh: 一次生成的第一人称丧尸射击游戏
+  url: https://x.com/bridgemindai/status/2104662073561264283
+  author: bridgemindai
+  author_name: BridgeMind
+  platform: x
+  date: '2026-09-28'
+  description: A rifle, objective list and minimap frame a night street littered with cones, cars and fallen zombies. Sonnet 5.5 on max effort produced the game from one request, taking 49 minutes and $177.
+  description_zh: 第一人称视角里有步枪、任务清单和小地图，夜色街道上散着路锥、汽车和倒地的丧尸。Sonnet 5.5 开最高档一次做成，耗时 49 分钟、花费 177 美元。
+  craft: A mission tracker, minimap and ammo readout make a prototype look like a finished game.
+  craft_zh: 任务提示、小地图和弹药读数一上，原型立刻像成品游戏。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104661508869222400/img/YwEGwdlVIWPkMDyt.jpg
+    video: https://video.twimg.com/amplify_video/2104661508869222400/vid/avc1/460x270/a4fawz-RmeDXfKOs.mp4?tag=29
+    duration: 54
+    width: 3058
+    height: 1788
+    video_hd: https://video.twimg.com/amplify_video/2104661508869222400/vid/avc1/1230x720/cF5aUGqF3Fw6yEhp.mp4?tag=29
+  metrics:
+    bookmarks: 211
+    likes: 1077
+    views: 60972
+- id: sonia_code-577190
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: partial
+  title: Lifelike koi pond with lily pads in browser
+  title_zh: 浏览器里逼真的锦鲤荷塘
+  url: https://x.com/sonia_code/status/2105131016918577190
+  author: sonia_code
+  author_name: ソニア
+  platform: x
+  date: '2026-09-30'
+  description: Spotted koi glide under rippling light between lily pads, with a red bridge and blossoms beyond. The poster built it in a browser with Sonnet 5.5, which also handled the real-time filming by itself.
+  description_zh: 花斑锦鲤在波光下穿过睡莲叶间，远处是红桥和花树。发帖人用 Sonnet 5.5 在浏览器里搭出场景，实时录制也是它自己完成的。
+  craft: Layer caustic light and reflections over the water so simple fish models read as real.
+  craft_zh: 给水面叠上焦散和倒影，简单的鱼模型也显得真。
+  styles:
+  - photoreal
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105089051426799616/img/eqPwKtleh_KWR00B.jpg
+    video: https://video.twimg.com/amplify_video/2105089051426799616/vid/avc1/480x270/N1ZnzTif0nmtf-7N.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105089051426799616/vid/avc1/1280x720/j2QGQBxjVaLXcbDo.mp4?tag=29
+  metrics:
+    bookmarks: 357
+    likes: 559
+    views: 38097
+- id: jshguo-600906
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Pencil-drawn generative tower on drafting paper
+  title_zh: 铅笔图纸风的生成式塔楼
+  url: https://x.com/jshguo/status/2110699640664600906
+  author: jshguo
+  author_name: Joshua Guo
+  platform: x
+  date: '2026-10-15'
+  description: An isometric tower on a paper sheet keeps reshaping and gets sliced open beside a panel of drafting notes. Sonnet 5.5 rebuilt another artist's generative architecture idea as a small Vite and three.js demo, with shader pencil lines and grain.
+  description_zh: 图纸上的等轴测塔楼不断变形、被剖切开，旁边是制图说明面板。作者用 Sonnet 5.5 把别人的生成式建筑创意重做成 Vite + three.js 小演示，铅笔线和纸纹都写在着色器里。
+  craft: Shader pencil strokes and paper grain make real-time 3D read like a hand-drafted architectural sheet.
+  craft_zh: 用着色器画铅笔线和纸纹，让实时 3D 看起来像手绘建筑图纸。
+  styles:
+  - illustration
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2110699620804546560/img/X2TwyaHIdqJpJrxC.jpg
+    video: https://video.twimg.com/amplify_video/2110699620804546560/vid/avc1/348x270/Zbfmqn3Oy00fm09Z.mp4?tag=16
+    duration: 22
+    width: 1396
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2110699620804546560/vid/avc1/930x720/tIwTLzAUQL-WeJSz.mp4?tag=16
+  metrics:
+    bookmarks: 363
+    likes: 383
+    views: 23768
+- id: thespacerr-479341
+  model: claude-sonnet
+  version: '5.5'
+  category: explainer
+  mode: code
+  access: post
+  title: Wordless visual essay on AI misconceptions
+  title_zh: 无字短片：人们对 AI 的误解
+  url: https://x.com/TheSpacerr/status/2105253140765479341
+  author: TheSpacerr
+  author_name: Irakli 🚀
+  platform: x
+  date: '2026-09-30'
+  description: Glowing dots, a soaring exponential curve and a looming red-eyed robot head make an argument about how people misread AI, without any text. The creator says Sonnet 5.5 produced it in a single pass.
+  description_zh: 光点、陡升的指数曲线和一颗红眼机器人脑袋，不用任何文字讲人们怎么看错 AI。作者称 Sonnet 5.5 一次成片。
+  craft: Forbidding words forces the argument into shapes, scale and motion.
+  craft_zh: 不许用字，就只能靠形状、大小和运动把道理讲出来。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105252529864933376/img/OBprsdH5t6OhVAq_.jpg
+    video: https://video.twimg.com/amplify_video/2105252529864933376/vid/avc1/480x270/J_cm8SSBjawZcsAL.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105252529864933376/vid/avc1/1280x720/-jD8OldcZqJF2QI5.mp4?tag=29
+  metrics:
+    bookmarks: 141
+    likes: 277
+    views: 55141
+- id: bourabdelhadi-586434
+  model: claude-sonnet
+  version: '5.5'
+  category: explainer
+  mode: code
+  access: none
+  title: Animated request flows explain an IDOR security bug
+  title_zh: 动画讲清越权访问漏洞 IDOR
+  url: https://x.com/BourAbdelhadi/status/2105236146246586434
+  author: BourAbdelhadi
+  author_name: Bour Abdelhadi
+  platform: x
+  date: '2026-09-30'
+  description: Requests pass a login check while an intruder named Eve reaches records that are not hers, then highlighted code shows the ownership test that fixes it. Sonnet 5.5 made the video in under 3 minutes, according to the poster.
+  description_zh: 动画里请求一次次通过登录校验，Eve 改个参数就能看到别人的数据，最后高亮代码给出修法：核对记录归谁所有。发帖人说 Sonnet 5.5 不到 3 分钟做出了这支片子。
+  craft: Following one attacker's request through the login check to the record shows exactly where authorisation is missing.
+  craft_zh: 顺着一个攻击者的请求走完整条链路，缺少鉴权的位置一眼就能看出来。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105235595475791872/img/Qmo14QRASqNiFRpI.jpg
+    video: https://video.twimg.com/amplify_video/2105235595475791872/vid/avc1/480x270/0yU-t-CjIfyfr7Ev.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105235595475791872/vid/avc1/1280x720/TDWsUfJwC8q5fdFJ.mp4?tag=29
+  metrics:
+    bookmarks: 161
+    likes: 199
+    views: 26863
+- id: rezait00-298649
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Towering Neon Mech and Pilot in Three.js
+  title_zh: 细节爆满的霓虹机甲与驾驶员
+  url: https://x.com/RezAIT00/status/2130642492303298649
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-09'
+  description: A colossal machine crammed with pipes, lights and dials fills the frame, with its surroundings rendered just as densely. One prompt ran unattended for 3h 39m on Sonnet 5.5, which the creator believes was routed to the then-unreleased 5.6.
+  description_zh: 塞满管线、灯光和仪表的巨型机器占满画面，周围环境同样细节爆棚。作者在 Sonnet 5.5 里只给一条提示词，让它独自跑了 3 小时 39 分，并认为实际被路由到当时未发布的 5.6。
+  craft: Spend detail on the surroundings as well as the hero object so the scale reads.
+  craft_zh: 细节别只堆在主角身上，环境也做足，尺度感才出得来。
+  styles:
+  - cg3d
+  - cyber
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130641387267727361/img/fraV1qyDfW_ZpUK5.jpg
+    video: https://video.twimg.com/amplify_video/2130641387267727361/vid/avc1/320x400/SkITFxIPMULc1gqi.mp4?tag=29
+    duration: 40
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2130641387267727361/vid/avc1/720x900/pEF6luEy1ArUUj9Y.mp4?tag=29
+  metrics:
+    bookmarks: 111
+    likes: 289
+    views: 14683
+  code_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-pilot
+- id: gamemangaanime-927645
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Pixel RPG Battle with Special-Move Cut-Ins
+  title_zh: 带大招特写的像素 RPG 战斗
+  url: https://x.com/gamemangaanime/status/2128504450230927645
+  author: gamemangaanime
+  author_name: ち～ぽん✨🤔
+  platform: x
+  date: '2026-12-03'
+  description: A sage and a nun battle the undead in a moonlit graveyard, with status bars and a portrait cut-in for a finishing move. The creator says a Sonnet 5.5 session routed to the then-unreleased 5.6 built it largely unattended, adding animations through GPT Image 2.6.
+  description_zh: 月夜墓地里，贤者和修女迎战亡灵，血条齐全，放大招时弹出立绘特写。作者称 Sonnet 5.5 会话被路由到当时未发布的 5.6，基本放手让它自己做，并用 GPT Image 2.6 补动画。
+  craft: Give the agent an image API and lessons from earlier attempts, then let it keep adding frames on its own.
+  craft_zh: 给 Agent 生图接口和过往经验，让它自己不断补动画帧。
+  styles:
+  - pixel
+  - anime
+  tools:
+  - gpt-image
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128502811109605376/img/N3L4LNALKMBwZL2z.jpg
+    video: https://video.twimg.com/amplify_video/2128502811109605376/vid/avc1/384x270/H0Qvc1Ixr02ZZvW1.mp4?tag=29
+    duration: 101
+    width: 1280
+    height: 896
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128502811109605376/vid/avc1/1028x720/eMMMMafhihhBkNrB.mp4?tag=29
+  metrics:
+    bookmarks: 142
+    likes: 181
+    views: 9992
+- id: omedvibecodes-046527
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Dark fantasy action RPG boss fight with violet spells
+  title_zh: 紫色法术对轰的暗黑奇幻首领战
+  url: https://x.com/OmedVibeCodes/status/2129024596087046527
+  author: OmedVibeCodes
+  author_name: OmedTheVibeCoder
+  platform: x
+  date: '2026-12-05'
+  description: A newly added class battles a boss named the Tithe Reaper among violet beams and ruined spires. The creator says the whole game was made with Sonnet 5.5 Next.
+  description_zh: 新加入的职业在紫色光柱和残破尖塔间迎战首领 Tithe Reaper。作者称整个游戏都是用 Sonnet 5.5 Next 做的。
+  craft: Keep a class's whole ability kit in one hue so attacks stay readable against a muted world.
+  craft_zh: 整套技能特效统一一种颜色，在灰暗场景里招式一目了然。
+  styles:
+  - fantasy
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129023944615211008/img/Zv3fRqlfkB2lkPAO.jpg
+    video: https://video.twimg.com/amplify_video/2129023944615211008/vid/avc1/480x270/_j8Xg6PwYVFStM37.mp4?tag=29
+    duration: 73
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2129023944615211008/vid/avc1/1280x720/0V8tx--kpVMC_1QM.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 170
+    views: 12178
+- id: omedvibecodes-208588
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Code-only action game with katana boss fights
+  title_zh: 纯代码动作游戏：武士刀大战首领
+  url: https://x.com/OmedVibeCodes/status/2127735965846208588
+  author: OmedVibeCodes
+  author_name: OmedTheVibeCoder
+  platform: x
+  date: '2026-12-01'
+  description: A katana wielder battles through lava, desert and meadow areas with damage numbers, spell effects and boss health bars. The creator says Sonnet 5.5 Next wrote the whole browser demo, with no model or texture files.
+  description_zh: 持武士刀的角色在熔岩、沙漠和草地间打首领，伤害数字、法术特效、血条齐全，浏览器里就能玩。作者称没有任何模型或贴图文件，全部由 Sonnet 5.5 Next 写出。
+  craft: Carrying one hero and weapon across contrasting biomes lets palette and lighting alone sell each new zone.
+  craft_zh: 同一角色和武器穿过反差很大的地貌，只靠配色和光线就能区分关卡。
+  styles:
+  - fantasy
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127414169330720768/img/ffuTYeH0-pECN3tl.jpg
+    video: https://video.twimg.com/amplify_video/2127414169330720768/vid/avc1/480x270/TndCCyr6OeSJcPst.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2127414169330720768/vid/avc1/1280x720/tzik3N6tEd0-pyVL.mp4?tag=29
+  metrics:
+    bookmarks: 89
+    likes: 115
+    views: 8033
+  demo_url: https://ashen-abyss.pages.dev
+- id: zenbuaini-817140
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Cheeky horse race where you smack for speed
+  title_zh: 打马屁股提速的搞怪赛马小游戏
+  url: https://x.com/zenbuaini/status/2105261845963817140
+  author: zenbuaini
+  author_name: Masato 29卒ゲームデザイナー志望
+  platform: x
+  date: '2026-09-30'
+  description: In a vertical 3D race, the player swats a stubborn horse's rear for speed while its anger gauge climbs and giant comic sound words pop up. Made with Sonnet 5.5 and playable online.
+  description_zh: 竖屏 3D 赛马：拍打倔马的屁股让它提速，怒气条跟着上涨，屏幕弹出夸张的拟声大字。用 Sonnet 5.5 制作，可在线试玩。
+  craft: Oversized onomatopoeia and a rising anger meter turn one action into readable comedy.
+  craft_zh: 超大拟声字加上不断上涨的怒气条，让单一操作变成一看就懂的喜剧。
+  styles:
+  - cg3d
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105261441628643328/img/SRqN0MVwVJAdLodq.jpg
+    video: https://video.twimg.com/amplify_video/2105261441628643328/vid/avc1/320x532/yQ74C365xlPERobA.mp4?tag=29
+    duration: 22
+    width: 1170
+    height: 1946
+    video_hd: https://video.twimg.com/amplify_video/2105261441628643328/vid/avc1/720x1196/s980udw_tZzVFNhd.mp4?tag=29
+  metrics:
+    bookmarks: 82
+    likes: 112
+    views: 23016
+- id: siyabuilt-906976
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: post
+  title: Two models build their worst nightmare in voxels
+  title_zh: 两个模型用方块搭出最可怕的噩梦
+  url: https://x.com/siyabuilt/status/2105197258970906976
+  author: siyabuilt
+  author_name: Siya
+  platform: x
+  date: '2026-09-30'
+  description: Split screen shows GPT-6.1 Sol and Claude Sonnet 5.5 answering the same dare in a block world, their builds growing from flat slabs into fanged skulls and horned heads.
+  description_zh: 左右分屏：GPT-6.1 Sol 和 Claude Sonnet 5.5 接到同一道题，在方块世界里从平地基一路搭出獠牙骷髅和带角头颅。
+  craft: A short, emotionally loaded brief shows how differently models imagine, which a detailed spec would hide.
+  craft_zh: 一句带情绪的开放题，比详细规格更能看出模型想象力的差异。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105196130094993408/img/m-5iUEM_41zc-IER.jpg
+    video: https://video.twimg.com/amplify_video/2105196130094993408/vid/avc1/480x270/ejHeXalJtff_OM5L.mp4?tag=29
+    duration: 42
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105196130094993408/vid/avc1/1280x720/teEike22cLTie473.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 174
+    views: 66271
+- id: kevin_t_ngo-218366
+  model: claude-sonnet
+  version: '5.5'
+  category: self
+  mode: code
+  access: none
+  title: Doodle day of an engineer, narrated by AI
+  title_zh: AI 讲训练它的工程师的一天
+  url: https://x.com/kevin_t_ngo/status/2105004703906218366
+  author: kevin_t_ngo
+  author_name: Kevin Ngo
+  platform: x
+  date: '2026-09-29'
+  description: Vertical hand-drawn doodles follow an engineer from morning coffee through screen work to a lit city, narrated by the AI she is training. Claude Sonnet 5.5 drew each frame in JavaScript and Gemini 3.8 Flash TTS supplied the voice.
+  description_zh: 竖屏手绘涂鸦记录一位工程师从早晨咖啡、对着屏幕干活到城市亮灯的一天，旁白来自她正在训练的 AI。每一帧由 Claude Sonnet 5.5 用 JavaScript 画出，配音用 Gemini 3.8 Flash TTS。
+  craft: Flipping the viewpoint so the model narrates the person training it turns a plain diary into something tender.
+  craft_zh: 把视角反过来，让模型讲训练它的人，一篇普通日记就有了温度。
+  styles:
+  - illustration
+  techniques:
+  - vertical
+  tools:
+  - tts
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105003354455957504/img/ELGK9hwas0z3koWI.jpg
+    video: https://video.twimg.com/amplify_video/2105003354455957504/vid/avc1/320x568/Ka5QSoL2sBVq5yy5.mp4?tag=29
+    duration: 48
+    width: 1068
+    height: 1900
+    video_hd: https://video.twimg.com/amplify_video/2105003354455957504/vid/avc1/720x1280/uS0j9AYjLD9sbA8Z.mp4?tag=29
+  metrics:
+    bookmarks: 623
+    likes: 673
+    views: 52985
+- id: superalesha-829231
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: partial
+  title: Foggy trench shooter with a bodycam look
+  title_zh: 执法记录仪视角的雾中战壕枪战
+  url: https://x.com/superalesha/status/2104920915112829231
+  author: superalesha
+  author_name: Alexey Fateev
+  platform: x
+  date: '2026-09-29'
+  description: A first-person firefight moves through rainy, misty trenches with rifles, a scoped weapon, a sector-clear banner and red damage flashes. Sonnet 5.5 on max effort built the game from a single prompt over nearly twelve hours and several usage-limit pauses.
+  description_zh: 第一人称在雨雾战壕里交火，有步枪、带瞄准镜的武器、清场提示和中弹时的红屏。Sonnet 5.5 开最高档，从一条提示词做起，中途几次撞到用量上限，前后近 12 小时。
+  craft: Let the model test the renderer, weapons, materials and lighting separately with screenshots before assembling the level.
+  craft_zh: 让模型先分别渲染、截图检查武器、材质和光照，再拼成完整关卡。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104920350702088192/img/tyZLoTKdF1V3hOCW.jpg
+    video: https://video.twimg.com/amplify_video/2104920350702088192/vid/avc1/510x270/weYzCuhojf9Wi8uo.mp4?tag=29
+    duration: 164
+    width: 2304
+    height: 1216
+    video_hd: https://video.twimg.com/amplify_video/2104920350702088192/vid/avc1/1364x720/F_eXGCJ7iKgMUST-.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 30
+    views: 2857
+  demo_url: https://alesha-pro.github.io/bench-portal/games/fogline/

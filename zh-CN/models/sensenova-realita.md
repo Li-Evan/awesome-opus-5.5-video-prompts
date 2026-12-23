@@ -42,7 +42,7 @@ motion_text: [Shot 1] Static Shot. <Subject 1>，[同样的外观]。[一个动�
 
 [官方提示指南 ↗](https://github.com/OpenSenseNova/SenseNova-Realita/blob/main/docs/prompt_switching.md) · [SenseNova-Realita ↗](https://www.sensenova.ai/realita)
 
-## 社区案例（3）
+## 社区案例（4）
 
 ### 🚀 产品发布与广告
 
@@ -56,7 +56,7 @@ motion_text: [Shot 1] Static Shot. <Subject 1>，[同样的外观]。[一个动�
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/kiAI_stable/status/2132311112205152542"><img src="https://pbs.twimg.com/amplify_video_thumb/2132310914594742272/img/vs2xhgZkkYORgQ6j?format=webp&amp;name=small" alt="一张插画里的雪之妖精开口说话" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kiai_stable-152542&amp;lang=zh">一张插画里的雪之妖精开口说话</a></b><br><sub>SenseNova-Realita 1.0 · @kiAI_stable · 🔖 3</sub><br>一张动漫插画里的雪之妖精开口说话、做手势，持续 23 秒，角落里放着原图。作者说把插画和日语 TTS 做的声音交给 SenseNova-Realita，按 0.7 秒一段指挥动作，单张云端 RTX PRO 6000 大约两分半出片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/kiAI_stable/status/2132311112205152542"><img src="https://pbs.twimg.com/amplify_video_thumb/2132310914594742272/img/vs2xhgZkkYORgQ6j?format=webp&amp;name=small" alt="一张插画里的雪之妖精开口说话" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kiai_stable-152542&amp;lang=zh">一张插画里的雪之妖精开口说话</a></b><br><sub>SenseNova-Realita 1.0 · @kiAI_stable · 🔖 3</sub><br>一张动漫插画里的雪之妖精开口说话、做手势，持续 23 秒，角落里放着原图。作者说把插画和日语 TTS 做的声音交给 SenseNova-Realita，按 0.7 秒一段指挥动作，单张云端 RTX PRO 6000 大约两分半出片。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sensetime_ai-644838&amp;lang=zh">实时听指令换动作的虚拟舞者</a></b><br><sub>SenseNova-Realita · @SenseTime_AI · ♥ 1</sub><br>穿白色上衣和粉色短裤的虚拟舞者随着上方出现的新指令切换动作，商汤用它展示 SenseNova-Realita 不到一秒就能响应新动作。</td><td width="33%"></td>
 </tr>
 </table>
 

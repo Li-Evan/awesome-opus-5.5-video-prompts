@@ -4,15 +4,15 @@ entries:
   version: Base
   category: launch
   access: none
-  title: 'LongCat-Video launch: minutes-long continuous shots'
-  title_zh: LongCat-Video 发布：分钟级连续长镜头
+  title: 'LongCat-Video launch: a four-minute night drive'
+  title_zh: LongCat-Video 发布：四分多钟的夜间行车长镜头
   url: https://x.com/Meituan_LongCat/status/1982083998852763838
   author: Meituan_LongCat
   author_name: Meituan LongCat
   platform: x
   date: '2025-10-25'
-  description: Meituan's open-sourcing post pairs two takes of over four minutes, a night drive through city traffic and a ballerina dancing in a gilded opera house, with short clips of robot hands at a desk and a girl in a yellow coat flying over a beach in three styles. It presents a 13.6B base model that handles text-to-video, image-to-video and video continuation.
-  description_zh: 美团开源时放出两段超过四分钟的长镜头（城市夜间车流中的行车视角、金色剧院里独舞的芭蕾舞者），外加机械手在书桌上操作、黄衣女孩以三种画风飞过海滩的短片段。帖子介绍这是一个支持文生视频、图生视频和视频续写的 13.6B 基础模型。
+  description: 'From Meituan''s post open-sourcing LongCat-Video: one continuous take of more than four minutes drives forward through night traffic, past lit towers, trees and street lamps with the moon overhead. The post presents a 13.6B base model that handles text-to-video, image-to-video and video continuation.'
+  description_zh: 美团开源 LongCat-Video 时放出的一段四分多钟长镜头：车辆视角在夜间车流里一路向前，两旁是亮灯的高楼、树木和路灯，天上挂着月亮。帖子介绍这是一个支持文生视频、图生视频和视频续写的 13.6B 基础模型。
   craft: Show long-video ability as one unbroken multi-minute take, where colour drift and identity slips cannot hide behind cuts.
   craft_zh: 要证明长视频能力，就放一镜到底的几分钟素材，色偏和形象走样没法靠剪辑遮掩。
   styles:
@@ -132,3 +132,104 @@ entries:
     height: 1080
   metrics:
     views: 29
+- id: meituan_longcat-615040
+  model: longcat-video
+  version: Avatar
+  category: launch
+  mode: image
+  access: none
+  title: 'LongCat avatar launch: singing, talking and selling'
+  title_zh: LongCat 数字人发布：唱歌、对谈、带货
+  url: https://x.com/Meituan_LongCat/status/2000929976917615040
+  author: Meituan_LongCat
+  author_name: Meituan LongCat
+  platform: x
+  date: '2025-12-16'
+  description: A night-time singer, a talk-show host and a kitchen presenter perform in turn, each under a caption naming a skill. Meituan used the reel to release LongCat-Video-Avatar, an audio-driven model aimed at long videos.
+  description_zh: 夜色中的歌手、访谈节目主持人和厨房里的带货主播轮番登场，每段配一句能力说明。美团用这支片子发布主打长视频的音频驱动模型 LongCat-Video-Avatar。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2000928312307408898/img/wmNuK1GZge7N-QwF.jpg
+    video: https://video.twimg.com/amplify_video/2000928312307408898/vid/avc1/480x270/GxwokWgENKZy66-z.mp4?tag=21
+    duration: 88
+    width: 1922
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2000928312307408898/vid/avc1/1280x720/BI5-ebIiIp2GG3CY.mp4?tag=21
+  metrics:
+    bookmarks: 167
+    likes: 241
+    views: 28314
+- id: victormustar-412356
+  model: longcat-video
+  version: Avatar 1.6
+  category: ugc
+  mode: image
+  access: none
+  title: Sloth, woman and anglerfish speak from still images
+  title_zh: 树懒、女子和鮟鱇鱼开口说话
+  url: https://x.com/victormustar/status/2122629989279412356
+  author: victormustar
+  author_name: Victor M
+  platform: x
+  date: '2026-11-17'
+  description: A sloth in a velvet jacket, a young woman with braids and a fish-faced diver talk with matching mouth movements. The creator built a Hugging Face Space where LongCat Avatar 1.6 turns an image plus audio into a talking clip.
+  description_zh: 穿丝绒外套的树懒、扎辫子的年轻女子和鱼脸潜水员依次开口，嘴型对得上。作者做了一个 Hugging Face 演示页，LongCat Avatar 1.6 用图片加音频就能生成说话视频。
+  craft: Try lip sync on non-human faces, such as animals and deep-sea creatures, to see how far mouth mapping holds.
+  craft_zh: 拿动物和深海生物的脸测对口型，能看出嘴型映射的极限。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122629640049041408/img/VsNU1mXsn4AoE7RK.jpg
+    video: https://video.twimg.com/amplify_video/2122629640049041408/vid/avc1/330x270/xzoe8lLD5oKS7axt.mp4?tag=29
+    duration: 21
+    width: 1324
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2122629640049041408/vid/avc1/882x720/rnQIrm0G4rM-PL75.mp4?tag=29
+  metrics:
+    bookmarks: 141
+    likes: 136
+    views: 9539
+- id: meituan_longcat-452350
+  model: longcat-video
+  version: Avatar 1.5
+  category: social
+  mode: image
+  access: none
+  title: Kitten sulks when its owner gets home late
+  title_zh: 主人晚归，小橘猫开口闹脾气
+  url: https://x.com/Meituan_LongCat/status/2059998123674452350
+  author: Meituan_LongCat
+  author_name: Meituan LongCat
+  platform: x
+  date: '2026-05-28'
+  description: A fluffy orange kitten speaks to camera under a point-of-view caption about coming home late, then a card asks what you will do next. It is Meituan's maker demo for LongCat-Video-Avatar 1.5.
+  description_zh: 画面打着“你回家晚了”的第一视角字幕，毛茸茸的小橘猫对着镜头开口，最后黑底字卡问你打算怎么办。这是美团为 LongCat-Video-Avatar 1.5 做的官方演示。
+  craft: Frame a lip-sync test as a second-person sketch ending on a question, so it plays like a meme.
+  craft_zh: 把对口型测试做成第二人称小短剧，结尾抛个问题，就成了能传播的梗。
+  styles:
+  - cg3d
+  techniques:
+  - dialogue
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2059913450059681793/img/FYQT1zmZHA7H3UOk.jpg
+    video: https://video.twimg.com/amplify_video/2059913450059681793/vid/avc1/320x568/TA6BFuEgQypUhrQY.mp4?tag=27
+    duration: 13
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2059913450059681793/vid/avc1/720x1280/LMHoTUNBmClprvFR.mp4?tag=27
+  metrics:
+    bookmarks: 2
+    likes: 20
+    views: 2518

@@ -1,0 +1,82 @@
+model: claude-opus
+source_name: iart-ai javascript-animation-skills
+source_url: https://github.com/iart-ai/javascript-animation-skills
+license: MIT
+license_url: https://github.com/iart-ai/javascript-animation-skills/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-iart-animation-001
+  title: Hand-drawn explainer on babies and contrast cards
+  title_zh: 手绘讲解宝宝为何爱黑白卡
+  category: explainer
+  styles:
+  - illustration
+  techniques: []
+  note: 'One line is enough when a skill handles the craft: length, drawing style, question, and ''every frame in code''.'
+  note_zh: 手艺交给技能包时一句话就够：时长、画风、问题，再加「每一帧都用代码画」。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/README.md?plain=1#L57
+  prompt: Make a 40-second hand-drawn explainer on why babies love black-and-white cards. Every frame in code.
+  prompt_zh: 做一支 40 秒的手绘风讲解短片，讲讲为什么宝宝喜欢黑白卡片。每一帧都用代码画。
+- id: claude-opus-iart-animation-002
+  title: Wordless picture-book story of a paper boat
+  title_zh: 无字绘本风的小纸船故事
+  category: story
+  styles:
+  - illustration
+  techniques:
+  - soundtrack
+  note: Sets subject, moment, art style and instrument in one sentence; 'wordless' forces the story to be told visually.
+  note_zh: 一句话定下主角、情境、画风和乐器；「无台词」逼着用画面讲故事。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/README.md?plain=1#L58
+  prompt: Animate a short wordless story about a paper boat on its first rainy day, picture-book style, with a music-box soundtrack.
+  prompt_zh: 做一段没有台词的小故事动画：一只纸船度过它的第一个雨天，绘本风格，配八音盒音乐。
+- id: claude-opus-iart-animation-003
+  title: Dog photos become an animated day story
+  title_zh: 把爱犬照片做成一天的动画
+  category: story
+  styles:
+  - illustration
+  techniques:
+  - reference
+  note: Supplies photos as character reference and asks for a day-in-the-life arc rather than a slideshow of the pictures.
+  note_zh: 用照片当角色参考，要的是「一天生活」的叙事弧线，而不是照片轮播。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/README.md?plain=1#L59
+  prompt: Here are photos of my dog. Make a 30-second animated day-in-the-life of her.
+  prompt_zh: 这是我家狗狗的照片。给她做一支 30 秒的动画：她的一天。
+- id: claude-opus-iart-animation-004
+  title: Cat feuds with a robot vacuum
+  title_zh: 猫大战扫地机器人的喜剧
+  category: social
+  styles:
+  - illustration
+  techniques: []
+  note: 'A bare premise: the gallery records that the agent chose the camera height, shot lengths, instruments and a silent bar before the payoff.'
+  note_zh: 只给一个梗；原表记录 Agent 自己定了机位高度、镜头时长、配器，还在抖包袱前留了一小节静默。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/examples/gallery/README.md?plain=1#L9
+  prompt: 'A 20-second comedy: a cat''s feud with a robot vacuum.'
+  prompt_zh: 一段 20 秒喜剧：一只猫和扫地机器人的恩怨。
+- id: claude-opus-iart-animation-005
+  title: Moon tucks the stars into bed
+  title_zh: 月亮哄星星睡觉的睡前动画
+  category: story
+  styles:
+  - illustration
+  techniques: []
+  note: Naming the audience, a two-year-old, was enough to get soft picture-book shapes, four slow shots and a gentle tempo.
+  note_zh: 只点明受众是两岁孩子，就换来柔和的绘本造型、四个慢镜头和舒缓节奏。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/examples/gallery/README.md?plain=1#L10
+  prompt: 'A 20-second bedtime animation for a 2-year-old: the moon tucks the stars into bed.'
+  prompt_zh: 一段给两岁孩子看的 20 秒睡前动画：月亮给星星们掖好被子，哄它们睡觉。
+- id: claude-opus-iart-animation-006
+  title: Twenty-second explainer on compound interest growth
+  title_zh: 20 秒讲清复利如何让存款增长
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Just a length and a topic; the gallery shows the agent picked coins stacked per year with a running balance to carry it.
+  note_zh: 只给时长和题目；原表显示 Agent 自己选了按年堆硬币加滚动余额来讲清楚。
+  url: https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/examples/gallery/README.md?plain=1#L11
+  prompt: 'A 20-second explainer: how compound interest grows your savings.'
+  prompt_zh: 一段 20 秒讲解：复利如何让你的存款增长。

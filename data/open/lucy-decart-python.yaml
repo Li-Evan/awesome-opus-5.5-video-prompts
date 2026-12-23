@@ -1,0 +1,44 @@
+model: lucy
+source_name: Decart Python SDK
+source_url: https://github.com/DecartAI/decart-python/tree/a869a5a11ec3d33d740aa02ec78005a625bf5714
+license: MIT
+license_url: https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: lucy-decart-python-001
+  title: Anime restyle with neon highlights
+  title_zh: 动漫上色加霓虹高光
+  category: remix
+  styles:
+  - anime
+  techniques: []
+  note: A restyle instruction names the target shading and the light accents in one line.
+  note_zh: 改风格指令一句话写清目标上色方式和高光特点。
+  url: https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/README.md?plain=1#L38
+  prompt: Restyle this footage with anime shading and vibrant neon highlights
+  prompt_zh: 把这段素材改成动漫上色风格，配鲜艳的霓虹高光
+- id: lucy-decart-python-002
+  title: Teal-and-orange grade with film grain
+  title_zh: 青橙调色加胶片颗粒
+  category: remix
+  styles:
+  - retro
+  techniques: []
+  note: 'Asks for a colour grade in film terms: teal-and-orange and gentle grain.'
+  note_zh: 调色直接用行话：青橙调、轻微胶片颗粒。
+  url: https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/README.md?plain=1#L57
+  prompt: Add cinematic teal-and-orange grading and gentle film grain
+  prompt_zh: 加上电影感的青橙调色和轻微胶片颗粒
+- id: lucy-decart-python-003
+  title: Turn footage into stop-motion miniatures
+  title_zh: 改成定格微缩模型质感
+  category: remix
+  styles:
+  - stopmotion
+  techniques: []
+  note: Asks the footage to feel like stop-motion miniatures and adds the lighting that sells it.
+  note_zh: 要求画面像定格微缩模型，并补上让它可信的光线。
+  url: https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/examples/queue_example.py#L38
+  prompt: Restyle the scene to feel like stop-motion miniatures with soft practical lighting
+  prompt_zh: 把画面改造成定格动画微缩模型的感觉，配柔和的实景光

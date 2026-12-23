@@ -71,13 +71,39 @@ Build in as much detail as the idea can carry.
 
 [官方提示指南 ↗](https://aistudio.google.com/docs/prompting-strategies) · [Gemini ↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
 
-## 社区案例（15）
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 三维讲解扩散得分场与一步一致性
+
+把整条故事线写成一串「如何、为什么、又如何」，每个公式直接用纯文本给出，不留猜测空间。
+
+```text
+Explain Continuous-Time Score SDEs, the Probability Flow ODE, and OpenAI's Consistency Models in 3D space.
+
+Show how a bimodal data distribution p_0(x) dissolves under a forward continuous-time SDE dx = f(x,t)dt + g(t)dw_t into a wide Gaussian marginal p_t(x), why the score vector field grad_x log p_t(x) points back toward the data modes, how the deterministic Probability Flow ODE dx = [f(x,t) - 1/2 g(t)^2 grad_x log p_t(x)] dt shares the exact same marginals p_t(x) without stochastic jitter, and how OpenAI's Consistency Models (Song, Dhariwal, Chen, & Sutskever, 2023) collapse every entire Probability Flow ODE trajectory into a single one-step consistency map f_theta(x_t, t) = f_theta(x_t', t') = x_epsilon with exact boundary parametrization c_skip(epsilon) = 1, c_out(epsilon) = 0.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在三维空间中讲解连续时间得分 SDE、概率流 ODE，以及 OpenAI 的一致性模型。
+
+展示一个双峰数据分布 p_0(x) 如何在前向连续时间 SDE dx = f(x,t)dt + g(t)dw_t 作用下溶解为宽阔的高斯边缘分布 p_t(x)；为什么得分向量场 grad_x log p_t(x) 指回数据的峰值；确定性的概率流 ODE dx = [f(x,t) - 1/2 g(t)^2 grad_x log p_t(x)] dt 如何在没有随机抖动的情况下拥有完全相同的边缘分布 p_t(x)；以及 OpenAI 的一致性模型（Song、Dhariwal、Chen、Sutskever，2023）如何把每一整条概率流 ODE 轨迹压缩成单步一致性映射 f_theta(x_t, t) = f_theta(x_t', t') = x_epsilon，并满足精确的边界参数化 c_skip(epsilon) = 1、c_out(epsilon) = 0。
+```
+
+</details>
+
+<sub>[Math-To-Manim showcase and prompts](https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/showcase/score-sde-consistency/prompt.txt#L1-L3) · [MIT](https://github.com/HarleyCoops/Math-To-Manim/blob/main/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（17）
 
 ### 🎬 故事与短片
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/thtbee_/status/2113662031379464549"><img src="https://pbs.twimg.com/amplify_video_thumb/2113657347436576768/img/fMU6BCa9U2Dy315-?format=webp&amp;name=small" alt="水墨黑猫追着蝴蝶走进星夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thtbee_-464549&amp;lang=zh">水墨黑猫追着蝴蝶走进星夜</a></b><br><sub>Gemini 4 · @thtbee_ · 🔖 402</sub><br>毛茸茸的水墨黑猫追着小蝴蝶走过白纸，蓝墨一晕，画面翻成带光环的夜空。Gemini 4 Carbon 用 Three.js 花 57 分钟做完，作者觉得声音偏嘈杂。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/thtbee_/status/2113662031379464549"><img src="https://pbs.twimg.com/amplify_video_thumb/2113657347436576768/img/fMU6BCa9U2Dy315-?format=webp&amp;name=small" alt="水墨黑猫追着蝴蝶走进星夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thtbee_-464549&amp;lang=zh">水墨黑猫追着蝴蝶走进星夜</a></b><br><sub>Gemini 4 · @thtbee_ · 🔖 402</sub><br>毛茸茸的水墨黑猫追着小蝴蝶走过白纸，蓝墨一晕，画面翻成带光环的夜空。Gemini 4 Carbon 用 Three.js 花 57 分钟做完，作者觉得声音偏嘈杂。</td><td width="33%" valign="top"><a href="https://x.com/lemomo_ai/status/2123403304868937733"><img src="https://pbs.twimg.com/amplify_video_thumb/2123402595935162368/img/mfv1TL60NEIYPpne?format=webp&amp;name=small" alt="钢笔线稿咖啡馆晕成水彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lemomo_ai-937733&amp;lang=zh">钢笔线稿咖啡馆晕成水彩</a></b><br><sub>Gemini Neon · @lemomo_ai · 🔖 37</sub><br>法式咖啡馆街景先以钢笔线稿出现，再铺上暖色水彩，行人随音乐走过。作者在 Antigravity CLI 里用 Gemini Neon 配合视频风格库制作，改了一轮。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -85,10 +111,7 @@ Build in as much detail as the idea can carry.
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647&amp;lang=zh">Gemini 内测版纯代码动效作品集</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619&amp;lang=zh">一句提示把网页做成暗调电影感动效</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996&amp;lang=zh">动态文字配粒子光环的宣传短片</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012&amp;lang=zh">杂志排版风的动效原理演示短片</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647&amp;lang=zh">Gemini 内测版纯代码动效作品集</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012&amp;lang=zh">杂志排版风的动效原理演示短片</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -112,10 +135,10 @@ Build in as much detail as the idea can carry.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/fofrAI/status/2120188535152222407"><img src="https://pbs.twimg.com/amplify_video_thumb/2120186628467511296/img/S2-y1UYhSaQ1b3ap?format=webp&amp;name=small" alt="透光海面下的鱼群与蝠鲼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fofrai-222407&amp;lang=zh">透光海面下的鱼群与蝠鲼</a></b><br><sub>Gemini 4 · @fofrAI · 🔖 180</sub><br>从水下仰望，阳光穿过起伏的水面，鱼群聚拢又散开，一只蝠鲼缓缓游来。画面由 Gemini 4 Carbon 自己写的 CUDA C++ 特效引擎渲染。</td><td width="33%" valign="top"><a href="https://x.com/PokeBenchTV/status/2123666452863472042"><img src="https://pbs.twimg.com/amplify_video_thumb/2123664331745185792/img/j6d5c1E6BkH43hQA?format=webp&amp;name=small" alt="穿过层层金环飞向黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pokebenchtv-472042&amp;lang=zh">穿过层层金环飞向黑洞</a></b><br><sub>Gemini 4 · @PokeBenchTV · 🔖 1</sub><br>镜头掠过黑色石柱和旋转的金环，慢慢逼近被引力扭弯的吸积盘。作者只要求别用任何生成器、做点惊艳的东西，Gemini 4 Neon 花 24 分钟自写渲染引擎，按广义相对论模拟黑洞并合成配乐。</td><td width="33%" valign="top"><a href="https://x.com/Adidotdev/status/2120208990089175300"><img src="https://pbs.twimg.com/amplify_video_thumb/2120208900280782848/img/9FgucXXlRSSaAdAF?format=webp&amp;name=small" alt="白化珊瑚礁重新绽放色彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adidotdev-175300&amp;lang=zh">白化珊瑚礁重新绽放色彩</a></b><br><sub>Gemini 4 · @Adidotdev · 🔖 3</sub><br>发白的礁石围着贝壳里的发光珍珠一点点染上颜色，鱼群涌入，最后镜头升出海面。Gemini 4 Carbon 用 Three.js 和 GLSL 写出这部 32 秒短片，连管弦配乐也是代码合成的。</td>
+<td width="33%" valign="top"><a href="https://x.com/fofrAI/status/2120188535152222407"><img src="https://pbs.twimg.com/amplify_video_thumb/2120186628467511296/img/S2-y1UYhSaQ1b3ap?format=webp&amp;name=small" alt="透光海面下的鱼群与蝠鲼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fofrai-222407&amp;lang=zh">透光海面下的鱼群与蝠鲼</a></b><br><sub>Gemini 4 · @fofrAI · 🔖 180</sub><br>从水下仰望，阳光穿过起伏的水面，鱼群聚拢又散开，一只蝠鲼缓缓游来。画面由 Gemini 4 Carbon 自己写的 CUDA C++ 特效引擎渲染。</td><td width="33%" valign="top"><a href="https://x.com/PokeBenchTV/status/2123666452863472042"><img src="https://pbs.twimg.com/amplify_video_thumb/2123664331745185792/img/j6d5c1E6BkH43hQA?format=webp&amp;name=small" alt="穿过层层金环飞向黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pokebenchtv-472042&amp;lang=zh">穿过层层金环飞向黑洞</a></b><br><sub>Gemini 4 · @PokeBenchTV · 🔖 1</sub><br>镜头掠过黑色石柱和旋转的金环，慢慢逼近被引力扭弯的吸积盘。作者只要求别用任何生成器、做点惊艳的东西，Gemini 4 Neon 花 24 分钟自写渲染引擎，按广义相对论模拟黑洞并合成配乐。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=simonw-037732&amp;lang=zh">扬克斯市变身机甲踏遍纽约</a></b><br><sub>Gemini 4 · @simonw · 🔖 75</sub><br>用真实 OpenStreetMap 地图数据做的 Three.js 动画：扬克斯整座城站起来变成巨型机甲，踏过曼哈顿、皇后区和布鲁克林，画面有区名标注和播放控件。代码由 Gemini 4 Carbon 编写。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sunset_evm-812198&amp;lang=zh">边滚边奏乐的霓虹弹珠塔</a></b><br><sub>Gemini 4 · @sunset_evm · 🔖 1</sub><br>钢珠沿彩色管道盘旋而下，拨动小叶轮，再沿会发声的木琴台阶一路弹跳，最后坐升降机回到塔顶。Gemini 4 Carbon 在 swarm 模式下用单个 Three.js 文件做成。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/cfenghub/status/2123162154132242885"><img src="https://pbs.twimg.com/amplify_video_thumb/2123161112254308352/img/ixGrQsRXxcZAoOdd?format=webp&amp;name=small" alt="代码搭出的浮空九重天宫" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cfenghub-242885&amp;lang=zh">代码搭出的浮空九重天宫</a></b><br><sub>Gemini 4 · @cfenghub · 🔖 44</sub><br>亮着灯的楼阁宝塔立在浮空岩岛上，天色从琥珀色黄昏转入深夜，主殿后方有一圈发光的巨环。Gemini 4 Neon 用 Three.js 和 GLSL 直接写出，耗时 2 分 40 秒。</td><td width="33%" valign="top"><a href="https://x.com/Adidotdev/status/2120208990089175300"><img src="https://pbs.twimg.com/amplify_video_thumb/2120208900280782848/img/9FgucXXlRSSaAdAF?format=webp&amp;name=small" alt="白化珊瑚礁重新绽放色彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adidotdev-175300&amp;lang=zh">白化珊瑚礁重新绽放色彩</a></b><br><sub>Gemini 4 · @Adidotdev · 🔖 3</sub><br>发白的礁石围着贝壳里的发光珍珠一点点染上颜色，鱼群涌入，最后镜头升出海面。Gemini 4 Carbon 用 Three.js 和 GLSL 写出这部 32 秒短片，连管弦配乐也是代码合成的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sunset_evm-812198&amp;lang=zh">边滚边奏乐的霓虹弹珠塔</a></b><br><sub>Gemini 4 · @sunset_evm · 🔖 1</sub><br>钢珠沿彩色管道盘旋而下，拨动小叶轮，再沿会发声的木琴台阶一路弹跳，最后坐升降机回到塔顶。Gemini 4 Carbon 在 swarm 模式下用单个 Three.js 文件做成。</td>
 </tr>
 </table>
 
@@ -123,7 +146,10 @@ Build in as much detail as the idea can carry.
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=som_samantray-1ybi0lt&amp;lang=zh">纯网页代码做出雨夜霓虹小巷</a></b><br><sub>Gemini Neon · u/som_samantray · ♥ 751</sub><br>第一人称走过湿漉漉的霓虹小巷，叠着执法记录仪风格的界面，整段动画全靠代码做出。一群 Gemini Neon 智能体照着 Nano Banana 生成的概念图，用 HTML 和 JavaScript 复刻场景，大约一个半小时做到这个程度，帧率 60。</td><td width="33%" valign="top"><a href="https://x.com/thebuggeddev/status/2121637379090055185"><img src="https://pbs.twimg.com/amplify_video_thumb/2121635142943080448/img/cQ2vvWNxALYuQT1y?format=webp&amp;name=small" alt="给苔藓石巨人绑骨练招" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thebuggeddev-055185&amp;lang=zh">给苔藓石巨人绑骨练招</a></b><br><sub>Gemini 4 · @thebuggeddev · 🔖 22</sub><br>苔藓石巨人在立石环绕的查看器里待机、出拳、砸地。作者只给了一个 Tripo 模型，Gemini 4 Carbon 在无界面 Blender 里绑了 66 根骨骼，自己写 IK 和布料解算，做出 8 段动画，战斗招式全是它自己想的。</td><td width="33%" valign="top"><a href="https://x.com/chetaslua/status/2116795545205543398"><img src="https://pbs.twimg.com/amplify_video_thumb/2116795195316719617/img/TNJfBKoY6zKWTR6i?format=webp&amp;name=small" alt="四款模型同题画鹈鹕骑自行车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-543398&amp;lang=zh">四款模型同题画鹈鹕骑自行车</a></b><br><sub>Claude Fable · @chetaslua · 🔖 238</sub><br>2×2 分屏对比 Opus 5.5 High、Astra Max、Gemini 4 Carbon Max 和一个新的 Fable 版本做同一道“鹈鹕骑车”题，还放大了鸟喙和脚踏。作者认为 Fable 的细节和物理感最强。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=som_samantray-1ybi0lt&amp;lang=zh">纯网页代码做出雨夜霓虹小巷</a></b><br><sub>Gemini Neon · u/som_samantray · ♥ 751</sub><br>第一人称走过湿漉漉的霓虹小巷，叠着执法记录仪风格的界面，整段动画全靠代码做出。一群 Gemini Neon 智能体照着 Nano Banana 生成的概念图，用 HTML 和 JavaScript 复刻场景，大约一个半小时做到这个程度，帧率 60。</td><td width="33%" valign="top"><a href="https://x.com/thebuggeddev/status/2121637379090055185"><img src="https://pbs.twimg.com/amplify_video_thumb/2121635142943080448/img/cQ2vvWNxALYuQT1y?format=webp&amp;name=small" alt="给苔藓石巨人绑骨练招" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thebuggeddev-055185&amp;lang=zh">给苔藓石巨人绑骨练招</a></b><br><sub>Gemini 4 · @thebuggeddev · 🔖 22</sub><br>苔藓石巨人在立石环绕的查看器里待机、出拳、砸地。作者只给了一个 Tripo 模型，Gemini 4 Carbon 在无界面 Blender 里绑了 66 根骨骼，自己写 IK 和布料解算，做出 8 段动画，战斗招式全是它自己想的。</td><td width="33%" valign="top"><a href="https://x.com/abhinavflac/status/2120930722307551527"><img src="https://pbs.twimg.com/amplify_video_thumb/2120930410763014144/img/5BNCd8k93fy1-Hud?format=webp&amp;name=small" alt="海边骑车的精细鹈鹕动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=abhinavflac-551527&amp;lang=zh">海边骑车的精细鹈鹕动画</a></b><br><sub>Gemini 4 · @abhinavflac · 🔖 3</sub><br>羽毛细致的鹈鹕蹬着青绿色自行车，车筐里放着鱼，身后是灯塔和夕阳海面，之后又换到纯色背景。这是作者用 Gemini 4 Hydrogen 跑经典鹈鹕骑车测试的结果。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/chetaslua/status/2116795545205543398"><img src="https://pbs.twimg.com/amplify_video_thumb/2116795195316719617/img/TNJfBKoY6zKWTR6i?format=webp&amp;name=small" alt="四款模型同题画鹈鹕骑自行车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-543398&amp;lang=zh">四款模型同题画鹈鹕骑自行车</a></b><br><sub>Claude Fable · @chetaslua · 🔖 238</sub><br>2×2 分屏对比 Opus 5.5 High、Astra Max、Gemini 4 Carbon Max 和一个新的 Fable 版本做同一道“鹈鹕骑车”题，还放大了鸟喙和脚踏。作者认为 Fable 的细节和物理感最强。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

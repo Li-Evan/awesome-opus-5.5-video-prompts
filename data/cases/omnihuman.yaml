@@ -68,3 +68,98 @@ entries:
     height: 1080
   metrics:
     views: 30
+- id: tomlikesrobots-519442
+  model: omnihuman
+  version: ''
+  category: ugc
+  mode: image
+  access: none
+  title: Still portrait of a woman lip-syncs convincingly
+  title_zh: 一张女子肖像开口自然说话
+  url: https://x.com/TomLikesRobots/status/1907163287596519442
+  author: TomLikesRobots
+  author_name: TomLikesRobots🤖
+  platform: x
+  date: '2025-04-01'
+  description: A portrait set against a split teal and red backdrop speaks with believable lip shapes and small head movements, a trial run of OmniHuman through the Dreamina site.
+  description_zh: 青红撞色背景上的女子肖像开口说话，口型和轻微的头部动作都很自然，是在 Dreamina 网站上试用 OmniHuman 的结果。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1907161603725811712/pu/img/PHpFRhyAev80oMo-.jpg
+    video: https://video.twimg.com/ext_tw_video/1907161603725811712/pu/vid/avc1/320x320/HTDqaeCxmkmU7mi3.mp4?tag=12
+    duration: 15
+    width: 720
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1907161603725811712/pu/vid/avc1/720x720/VwA2ahJEGrHg2swn.mp4?tag=12
+  metrics:
+    bookmarks: 567
+    likes: 457
+    views: 143445
+- id: h_ashizawajp-350113
+  model: omnihuman
+  version: '1.5'
+  category: music
+  mode: image
+  access: none
+  title: Lip-synced singer inside a grim derelict corridor
+  title_zh: 破败走廊里对口型唱歌的女子
+  url: https://x.com/h_ashizawaJP/status/1972746586863350113
+  author: h_ashizawaJP
+  author_name: Hideyuki Ashizawa
+  platform: x
+  date: '2025-09-29'
+  description: A woman in a black slip dress carries a vertical music video set in a dim, littered hallway with figures sprawled behind her. Stills came from Hotgen General V4 and OmniHuman 1.5 handled the lip sync on Sousaku AI.
+  description_zh: 穿黑色吊带裙的女子在昏暗杂乱的走廊里演唱，身后横七竖八躺着人影。图片用 Hotgen General V4 生成，再由 OmniHuman 1.5 在 Sousaku AI 上对口型。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - vertical
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1972746318348218368/img/mG8HRWLBKbQAyK2n.jpg
+    video: https://video.twimg.com/amplify_video/1972746318348218368/vid/avc1/320x564/OeawfcLhnelQQ1EV.mp4?tag=21
+    duration: 84
+    width: 1080
+    height: 1906
+    video_hd: https://video.twimg.com/amplify_video/1972746318348218368/vid/avc1/720x1270/ktyKQwWj8rrXxaIC.mp4?tag=21
+  metrics:
+    bookmarks: 2
+    likes: 10
+    views: 1981
+- id: jasonzada-919564
+  model: omnihuman
+  version: ''
+  category: ugc
+  mode: image
+  access: none
+  title: Gold-grilled character lip-syncs under saturated neon
+  title_zh: 霓虹灯下金牙潮人对口型
+  url: https://x.com/jasonzada/status/1908197480438919564
+  author: jasonzada
+  author_name: Jason Zada
+  platform: x
+  date: '2025-04-04'
+  description: A character with pale dreadlocks, red-rimmed glasses and gold teeth performs to camera under intense pink and blue light, a short OmniHuman lip-sync sample.
+  description_zh: 留浅色脏辫、戴红框眼镜、镶金牙的角色在高饱和的粉蓝霓虹里对着镜头开口，是一段 OmniHuman 对口型样片。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - dialogue
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1908185924540002304/pu/img/thh5S2EV8mli9FdJ.jpg
+    video: https://video.twimg.com/ext_tw_video/1908185924540002304/pu/vid/avc1/490x270/3lxI_BdKqmyfrqGU.mp4?tag=12
+    duration: 7
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/ext_tw_video/1908185924540002304/pu/vid/avc1/1280x704/e5GXBq9vBw8rvNfv.mp4?tag=12
+  metrics:
+    bookmarks: 9
+    likes: 9
+    views: 1274

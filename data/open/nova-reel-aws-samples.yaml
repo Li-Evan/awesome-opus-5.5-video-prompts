@@ -1,180 +1,250 @@
 model: nova-reel
-source_name: "AWS Nova Reel samples"
+source_name: AWS Nova Reel samples
 source_url: https://github.com/aws-samples/amazon-ai-samples/tree/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation
 license: MIT-0
 license_url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE
-change_note: "© Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added."
-change_note_zh: "版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。"
+change_note: © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.
+change_note_zh: 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。
 prompts:
-  - id: nova-reel-aws-samples-001
-    title: "Seashell in the surf with a zoom-in"
-    title_zh: "浪中贝壳特写推近"
-    category: worlds
-    styles: [photoreal]
-    techniques: [camera]
-    note: "Nova Reel wants a caption, not a command: subject and motion, then the camera move at the end."
-    note_zh: "Nova Reel 要的是画面描述而不是指令：先主体和动态，运镜放在结尾。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb
-    clip: {"video": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4", "from": "https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb", "license": "MIT-0"}
-    prompt: |-
-      Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
-    prompt_zh: |-
-      沙滩上一只大贝壳的特写，柔和的海浪在贝壳周围涌动。镜头推近。
-  - id: nova-reel-aws-samples-002
-    title: "Camera move only, on a source image"
-    title_zh: "只写运镜的图生视频"
-    category: worlds
-    mode: image
-    styles: []
-    techniques: [camera, reference]
-    note: "With an input image describing the scene, two words of camera motion can be the whole prompt."
-    note_zh: "画面已由输入图给定时，两个词的运镜就能当整条提示词。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
-    prompt: |-
-      Dolly forward.
-    prompt_zh: |-
-      镜头向前推进。
-  - id: nova-reel-aws-samples-003
-    title: "First-person walk through a snowy forest"
-    title_zh: "第一人称走进飘雪森林"
-    category: worlds
-    styles: [photoreal]
-    techniques: [camera, onetake]
-    note: "Part one of a chained video: viewpoint, weather, light and a steady dolly forward."
-    note_zh: "链式长视频的第一段：视角、天气、光线和匀速前推。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
-    clip: {"video": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4", "poster": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/images/snow_last_frame.jpg", "from": "https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb", "license": "MIT-0"}
-    prompt: |-
-      First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
-    prompt_zh: |-
-      第一人称视角穿行在飘着小雪的森林里，阳光穿过树林，镜头向前推进，电影感
-  - id: nova-reel-aws-samples-004
-    title: "Continuation into a clearing with heavier snow"
-    title_zh: "续接：进入大雪纷飞的空地"
-    category: worlds
-    styles: [photoreal]
-    techniques: [camera, onetake, keyframes]
-    note: "The second clip starts from the last frame and repeats the core elements ('continuing dolly forward')."
-    note_zh: "第二段从上一段末帧起步，并重复核心元素（“继续前推”）。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
-    prompt: |-
-      First person view entering a clearing with heavy snowfall, sun creating diamond-like sparkles, continuing dolly forward, cinematic
-    prompt_zh: |-
-      第一人称视角走进大雪纷飞的林间空地，阳光映出钻石般的闪光，镜头继续向前推进，电影感
-  - id: nova-reel-aws-samples-005
-    title: "Palm-print tees rippling on a beach clothesline"
-    title_zh: "海滩晾衣绳上的棕榈 T 恤"
-    category: launch
-    styles: [photoreal]
-    techniques: []
-    note: "A product lifestyle shot written as a scene: fabric motion first, then foreground, background and light."
-    note_zh: "把产品生活方式广告写成场景：先布料动态，再前景、背景和光线。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/01-text-to-video.ipynb
-    prompt: |-
-      fabric shirts ripple in the strong breeze, white collared t-shirts with black palm tree graphics in their centers hang rippling on a clothes line between two real palm trees. Lush greenery in the foreground opens to a beautiful beach and waves in the background. Soft sunlight.
-    prompt_zh: |-
-      布料衬衫在强劲的风中起伏，胸口印着黑色棕榈树图案的白色带领 T 恤挂在两棵真棕榈树之间的晾衣绳上随风飘动。前景茂盛的绿植向后打开，露出美丽的海滩和远处的海浪。柔和的阳光。
-  - id: nova-reel-aws-samples-006
-    title: "Static shot of a printed tee on the beach"
-    title_zh: "固定机位拍海滩上的印花 T 恤"
-    category: launch
-    mode: image
-    styles: [photoreal]
-    techniques: [camera, reference]
-    note: "'static camera:' up front plus tiny subject motion keeps an image-to-video product shot stable."
-    note_zh: "开头写“固定机位”，主体只做微小动作，图生视频的产品画面更稳。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/02-image-to-video.ipynb
-    prompt: |-
-      static camera: waves roll in, sandy beach, a man wearing a tshirt with a palm tree graphic on it. The man shifts his body subtley
-    prompt_zh: |-
-      固定机位：海浪涌来，沙滩，一个穿着棕榈树图案 T 恤的男人。男人微微挪动身体
-  - id: nova-reel-aws-samples-007
-    title: "Tropical island tour in three linked shots"
-    title_zh: "热带海岛三段式巡游"
-    category: story
-    styles: [photoreal]
-    techniques: [multishot, transition, camera]
-    note: "One prompt for Nova Reel 1.1 automated multi-shot: 'Start with', 'Transition to', 'End with'."
-    note_zh: "Nova Reel 1.1 自动多镜头：一条提示词里写“先拍、转到、最后”。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb
-    prompt: |-
-      A cinematic video that showcases the beauty and calm of a tropical island. Start with a closeup of a shell in the sand near the surf. Transition to handheld shot (shakey) of a simple, welcoming hut at the edge of a jungle of palm trees bordering the sand, slowy approaching the hut's dark entrance. End with a drone shot of the beautiful isolated tropical island the hut is on.
-    prompt_zh: |-
-      一段电影感视频，展现热带海岛的美丽与宁静。从海浪边沙子里一枚贝壳的特写开始。过渡到手持镜头（晃动），缓缓走近沙滩边棕榈丛林旁一间朴素而温馨的小屋，逼近小屋幽暗的入口。最后以无人机镜头俯瞰小屋所在的这座美丽孤岛收尾。
-  - id: nova-reel-aws-samples-008
-    title: "Slow-motion macro of a finished T-shirt print"
-    title_zh: "成品印花的慢动作微距"
-    category: launch
-    styles: [photoreal]
-    techniques: [slowmo]
-    note: "One storyboard shot: shot type first, then a light change that reveals texture."
-    note_zh: "分镜中的一镜：先写景别类型，再用光线变化带出材质。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb
-    prompt: |-
-      Slow motion macro shot of a finished white t-shirt with the palm tree graphic being illuminated by changing light, showing the texture and print quality in detail.
-    prompt_zh: |-
-      一件印着棕榈树图案的白色成品 T 恤的慢动作微距镜头，光线变化将它照亮，细致呈现布料纹理和印花质量。
-  - id: nova-reel-aws-samples-009
-    title: "Glowing red balloon in an empty subway tunnel"
-    title_zh: "地铁隧道里发光的红气球"
-    category: story
-    styles: [surreal, photoreal]
-    techniques: [camera]
-    note: "Camera move first, one glowing subject and its light effect, then a short quality tag."
-    note_zh: "运镜开头，单一发光主体及其光效，最后一个简短画质标签。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb
-    prompt: |-
-      Track right shot of single red balloon floating through empty subway tunnel. Balloon glows from within, casting soft red light on concrete walls. Cinematic 4k, moody lighting
-    prompt_zh: |-
-      一只红色气球飘过空荡的地铁隧道，摄影机向右横移跟拍。气球从内部发光，在水泥墙上投下柔和红光。电影级 4k，情绪化布光
-  - id: nova-reel-aws-samples-010
-    title: "Orbit around premium headphones"
-    title_zh: "环绕拍摄高端耳机"
-    category: launch
-    styles: [photoreal]
-    techniques: [camera]
-    note: "Orbit plus dramatic side light to show product edges and material quality."
-    note_zh: "环绕运镜加强侧光，突出产品轮廓和做工。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb
-    prompt: |-
-      Orbit shot of premium over-ear headphones on a reflective surface. Dramatic side lighting accentuates the curves and edges, casting subtle shadows that highlight the product’s premium build quality.
-    prompt_zh: |-
-      环绕拍摄放在反光台面上的高端头戴式耳机。戏剧性的侧光突出曲线和边缘，投下细腻阴影，彰显产品的高端做工。
-  - id: nova-reel-aws-samples-011
-    title: "Slow-motion urban dust explosion"
-    title_zh: "城市尘爆慢动作"
-    category: action
-    styles: [photoreal]
-    techniques: [slowmo]
-    note: "A VFX plate in three lines: the event, how it fills the frame, then a quality tag."
-    note_zh: "三行写出特效素材：发生什么、怎样占满画面、画质标签。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
-    prompt: |-
-      Slow motion massive dust explosion in an urban setting.
-                         Dust and debris erupt up to the sky occuping the full image.
-                         Cinematic, 4K.
-    prompt_zh: |-
-      慢动作：城市环境中一场巨大的尘土爆炸。
-      尘土与碎片直冲天空，占满整个画面。
-      电影感，4K。
-  - id: nova-reel-aws-samples-012
-    title: "Cockpit view jumping into hyperspace"
-    title_zh: "驾驶舱视角跃入超空间"
-    category: action
-    styles: [cyber, photoreal]
-    techniques: [camera]
-    note: "First-person sci-fi told beat by beat: stars stretch, panels frame the view, the blue glow builds."
-    note_zh: "按节拍写第一人称科幻镜头：星光拉伸、仪表框景、蓝光增强。"
-    url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
-    prompt: |-
-      First-person view inside a spacecraft cockpit entering hyperspace.
-                         Stars visible through windshield begin stretching into blue-white streaks, creating a radial tunnel effect.
-                         Control panels with blinking lights frame the view.
-                         The cockpit illuminates with cool blue glow as the hyperjump intensifies.
-                         Capture the sensation of incredible speed from the safety of the pilot's seat.
-    prompt_zh: |-
-      超空间跃迁中飞船驾驶舱内的第一人称视角。
-      透过风挡可见的星星开始拉成蓝白色光带，形成放射状隧道效果。
-      闪烁灯光的控制面板框住视野。
-      随着超空间跳跃加剧，驾驶舱被冷蓝色光芒照亮。
-      从飞行员座位的安全处感受这不可思议的速度。
+- id: nova-reel-aws-samples-001
+  title: Seashell in the surf with a zoom-in
+  title_zh: 浪中贝壳特写推近
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: 'Nova Reel wants a caption, not a command: subject and motion, then the camera move at the end.'
+  note_zh: Nova Reel 要的是画面描述而不是指令：先主体和动态，运镜放在结尾。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb
+  clip:
+    video: https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4
+    from: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb
+    license: MIT-0
+  prompt: Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
+  prompt_zh: 沙滩上一只大贝壳的特写，柔和的海浪在贝壳周围涌动。镜头推近。
+- id: nova-reel-aws-samples-002
+  title: Camera move only, on a source image
+  title_zh: 只写运镜的图生视频
+  category: worlds
+  mode: image
+  styles: []
+  techniques:
+  - camera
+  - reference
+  note: With an input image describing the scene, two words of camera motion can be the whole prompt.
+  note_zh: 画面已由输入图给定时，两个词的运镜就能当整条提示词。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
+  prompt: Dolly forward.
+  prompt_zh: 镜头向前推进。
+- id: nova-reel-aws-samples-003
+  title: First-person walk through a snowy forest
+  title_zh: 第一人称走进飘雪森林
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  note: 'Part one of a chained video: viewpoint, weather, light and a steady dolly forward.'
+  note_zh: 链式长视频的第一段：视角、天气、光线和匀速前推。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
+  clip:
+    video: https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4
+    poster: https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/images/snow_last_frame.jpg
+    from: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
+    license: MIT-0
+  prompt: First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
+  prompt_zh: 第一人称视角穿行在飘着小雪的森林里，阳光穿过树林，镜头向前推进，电影感
+- id: nova-reel-aws-samples-004
+  title: Continuation into a clearing with heavier snow
+  title_zh: 续接：进入大雪纷飞的空地
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  - keyframes
+  note: The second clip starts from the last frame and repeats the core elements ('continuing dolly forward').
+  note_zh: 第二段从上一段末帧起步，并重复核心元素（“继续前推”）。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
+  prompt: First person view entering a clearing with heavy snowfall, sun creating diamond-like sparkles, continuing dolly forward, cinematic
+  prompt_zh: 第一人称视角走进大雪纷飞的林间空地，阳光映出钻石般的闪光，镜头继续向前推进，电影感
+- id: nova-reel-aws-samples-005
+  title: Palm-print tees rippling on a beach clothesline
+  title_zh: 海滩晾衣绳上的棕榈 T 恤
+  category: launch
+  styles:
+  - photoreal
+  techniques: []
+  note: 'A product lifestyle shot written as a scene: fabric motion first, then foreground, background and light.'
+  note_zh: 把产品生活方式广告写成场景：先布料动态，再前景、背景和光线。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/01-text-to-video.ipynb
+  prompt: fabric shirts ripple in the strong breeze, white collared t-shirts with black palm tree graphics in their centers hang rippling on a clothes line between two real palm trees. Lush greenery in the foreground opens to a beautiful beach and waves in the background. Soft sunlight.
+  prompt_zh: 布料衬衫在强劲的风中起伏，胸口印着黑色棕榈树图案的白色带领 T 恤挂在两棵真棕榈树之间的晾衣绳上随风飘动。前景茂盛的绿植向后打开，露出美丽的海滩和远处的海浪。柔和的阳光。
+- id: nova-reel-aws-samples-006
+  title: Static shot of a printed tee on the beach
+  title_zh: 固定机位拍海滩上的印花 T 恤
+  category: launch
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: '''static camera:'' up front plus tiny subject motion keeps an image-to-video product shot stable.'
+  note_zh: 开头写“固定机位”，主体只做微小动作，图生视频的产品画面更稳。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/02-image-to-video.ipynb
+  prompt: 'static camera: waves roll in, sandy beach, a man wearing a tshirt with a palm tree graphic on it. The man shifts his body subtley'
+  prompt_zh: 固定机位：海浪涌来，沙滩，一个穿着棕榈树图案 T 恤的男人。男人微微挪动身体
+- id: nova-reel-aws-samples-007
+  title: Tropical island tour in three linked shots
+  title_zh: 热带海岛三段式巡游
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - transition
+  - camera
+  note: 'One prompt for Nova Reel 1.1 automated multi-shot: ''Start with'', ''Transition to'', ''End with''.'
+  note_zh: Nova Reel 1.1 自动多镜头：一条提示词里写“先拍、转到、最后”。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb
+  prompt: A cinematic video that showcases the beauty and calm of a tropical island. Start with a closeup of a shell in the sand near the surf. Transition to handheld shot (shakey) of a simple, welcoming hut at the edge of a jungle of palm trees bordering the sand, slowy approaching the hut's dark entrance. End with a drone shot of the beautiful isolated tropical island the hut is on.
+  prompt_zh: 一段电影感视频，展现热带海岛的美丽与宁静。从海浪边沙子里一枚贝壳的特写开始。过渡到手持镜头（晃动），缓缓走近沙滩边棕榈丛林旁一间朴素而温馨的小屋，逼近小屋幽暗的入口。最后以无人机镜头俯瞰小屋所在的这座美丽孤岛收尾。
+- id: nova-reel-aws-samples-008
+  title: Slow-motion macro of a finished T-shirt print
+  title_zh: 成品印花的慢动作微距
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  note: 'One storyboard shot: shot type first, then a light change that reveals texture.'
+  note_zh: 分镜中的一镜：先写景别类型，再用光线变化带出材质。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb
+  prompt: Slow motion macro shot of a finished white t-shirt with the palm tree graphic being illuminated by changing light, showing the texture and print quality in detail.
+  prompt_zh: 一件印着棕榈树图案的白色成品 T 恤的慢动作微距镜头，光线变化将它照亮，细致呈现布料纹理和印花质量。
+- id: nova-reel-aws-samples-009
+  title: Glowing red balloon in an empty subway tunnel
+  title_zh: 地铁隧道里发光的红气球
+  category: story
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - camera
+  note: Camera move first, one glowing subject and its light effect, then a short quality tag.
+  note_zh: 运镜开头，单一发光主体及其光效，最后一个简短画质标签。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb
+  prompt: Track right shot of single red balloon floating through empty subway tunnel. Balloon glows from within, casting soft red light on concrete walls. Cinematic 4k, moody lighting
+  prompt_zh: 一只红色气球飘过空荡的地铁隧道，摄影机向右横移跟拍。气球从内部发光，在水泥墙上投下柔和红光。电影级 4k，情绪化布光
+- id: nova-reel-aws-samples-010
+  title: Orbit around premium headphones
+  title_zh: 环绕拍摄高端耳机
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Orbit plus dramatic side light to show product edges and material quality.
+  note_zh: 环绕运镜加强侧光，突出产品轮廓和做工。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/sample-apps/01-aws-summit-seoul-2025-comicai-studio/tooncraft/02_image_to_video_expansion.ipynb
+  prompt: Orbit shot of premium over-ear headphones on a reflective surface. Dramatic side lighting accentuates the curves and edges, casting subtle shadows that highlight the product’s premium build quality.
+  prompt_zh: 环绕拍摄放在反光台面上的高端头戴式耳机。戏剧性的侧光突出曲线和边缘，投下细腻阴影，彰显产品的高端做工。
+- id: nova-reel-aws-samples-011
+  title: Slow-motion urban dust explosion
+  title_zh: 城市尘爆慢动作
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  note: 'A VFX plate in three lines: the event, how it fills the frame, then a quality tag.'
+  note_zh: 三行写出特效素材：发生什么、怎样占满画面、画质标签。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
+  prompt: |-
+    Slow motion massive dust explosion in an urban setting.
+                       Dust and debris erupt up to the sky occuping the full image.
+                       Cinematic, 4K.
+  prompt_zh: |-
+    慢动作：城市环境中一场巨大的尘土爆炸。
+    尘土与碎片直冲天空，占满整个画面。
+    电影感，4K。
+- id: nova-reel-aws-samples-012
+  title: Cockpit view jumping into hyperspace
+  title_zh: 驾驶舱视角跃入超空间
+  category: action
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - camera
+  note: 'First-person sci-fi told beat by beat: stars stretch, panels frame the view, the blue glow builds.'
+  note_zh: 按节拍写第一人称科幻镜头：星光拉伸、仪表框景、蓝光增强。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb
+  prompt: |-
+    First-person view inside a spacecraft cockpit entering hyperspace.
+                       Stars visible through windshield begin stretching into blue-white streaks, creating a radial tunnel effect.
+                       Control panels with blinking lights frame the view.
+                       The cockpit illuminates with cool blue glow as the hyperjump intensifies.
+                       Capture the sensation of incredible speed from the safety of the pilot's seat.
+  prompt_zh: |-
+    超空间跃迁中飞船驾驶舱内的第一人称视角。
+    透过风挡可见的星星开始拉成蓝白色光带，形成放射状隧道效果。
+    闪烁灯光的控制面板框住视野。
+    随着超空间跳跃加剧，驾驶舱被冷蓝色光芒照亮。
+    从飞行员座位的安全处感受这不可思议的速度。
+- id: nova-reel-aws-samples-013
+  title: Palm pattern sketches with a rolling pencil
+  title_zh: 棕榈图案草图与滚动的铅笔
+  category: launch
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Shot two of a one-prompt-per-shot product storyboard: the design stage told through sketches, a rolling pencil and window light.'
+  note_zh: 产品分镜的第二镜（每镜一条提示词）：用草图、滚动的铅笔和窗光讲设计阶段。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L216
+  prompt: Close-up of design sketches of palm tree patterns spread on a wooden table, a pencil rolls slowly across the paper. Soft, natural lighting from a nearby window.
+  prompt_zh: 特写：一张木桌上铺着棕榈树图案的设计草图，一支铅笔在纸上缓缓滚过。附近窗户透进柔和的自然光。
+- id: nova-reel-aws-samples-014
+  title: Workshop cutting fabric into white tees
+  title_zh: 车间里裁剪白色 T 恤布料
+  category: launch
+  styles:
+  - photoreal
+  techniques: []
+  note: Shot three of the same storyboard, keeping the manufacturing stage clean and muted to match the brand film.
+  note_zh: 同一分镜的第三镜：生产环节保持整洁素雅，与品牌片调性一致。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L219
+  prompt: Wide shot of a clothing workshop with fabric being cut by machine into white t-shirt patterns. Clean, organized space with muted colors and professional equipment in operation.
+  prompt_zh: 服装车间的全景：机器正把布料裁成白色 T 恤的裁片。空间整洁有序，色调柔和，专业设备正在运转。
+- id: nova-reel-aws-samples-015
+  title: Tracking past a palm tee in a store
+  title_zh: 店内掠过棕榈 T 恤陈列
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: 'Image-to-video shot: the still supplies the product, so the text moves only the camera and says the display stays static.'
+  note_zh: 图生视频分镜：产品由图片给定，文字只动镜头并说明陈列静止。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L329
+  prompt: Slow tracking shot moving across the retail display, focusing on the palm tree t-shirt. Static clothing display with soft store lighting. Camera gradually moves from left to right, revealing more of the store environment in the background.
+  prompt_zh: 缓慢的跟拍镜头掠过零售陈列，聚焦棕榈树 T 恤。服装陈列静止不动，柔和的店内照明。镜头从左向右缓缓移动，逐渐露出背景中更多的店内环境。
+- id: nova-reel-aws-samples-016
+  title: Dolly back to reveal a poolside scene
+  title_zh: 后拉镜头展现泳池全景
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: A dolly-back move plus a few ambient motions (water, reflections) brings a product photo to life.
+  note_zh: 后拉运镜加上水波、反光等少量环境动态，让产品照活起来。
+  url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L343
+  prompt: Slow dolly back shot revealing the entire poolside scene. Water ripples gently in the pool, reflective light plays across the t-shirt fabric. A tranquil resort atmosphere with subtle ambient movement.
+  prompt_zh: 缓慢后拉镜头，展现整个泳池边场景。池水轻轻荡漾，反射的光在 T 恤面料上晃动。宁静的度假村氛围，带着细微的环境动态。

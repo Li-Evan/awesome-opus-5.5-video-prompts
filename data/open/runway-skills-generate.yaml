@@ -1,0 +1,20 @@
+model: runway
+source_name: Runway skills
+source_url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-generate-video/SKILL.md
+license: MIT
+license_url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: runway-skills-generate-001
+  title: Zoom out while the product sparkles
+  title_zh: 镜头拉远，产品闪光
+  category: launch
+  styles: []
+  techniques:
+  - camera
+  note: 'Image-to-video for ads (run on Seedance 2): one camera move plus one small effect on the product.'
+  note_zh: 广告图生视频（用 Seedance 2 运行）：一个运镜加产品上的一个小效果。
+  url: https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-generate-video/SKILL.md?plain=1#L83
+  prompt: Camera slowly zooms out, product sparkles
+  prompt_zh: 镜头缓缓拉远，产品闪闪发光

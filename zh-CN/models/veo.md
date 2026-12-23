@@ -68,7 +68,301 @@ Ambient noise: steady rain and distant traffic.
 
 [官方提示指南 ↗](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1) · [Veo ↗](https://deepmind.google/models/veo/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 两人借火光低语解读神秘图画
+
+台词用引号嵌进动作描述里，每句都对应说话人和说话方式。
+
+```text
+A close up of two people staring at a cryptic drawing on a wall, torchlight flickering.
+A man murmurs, 'This must be it. That's the secret code.' The woman looks at him and whispering excitedly, 'What did you find?'
+```
+
+<details><summary>中文译文</summary>
+
+```text
+两个人盯着墙上一幅神秘图画的特写，火把光摇曳。
+一个男人低声说：“肯定就是它。这就是那个秘密代码。”女人看着他，兴奋地小声问：“你发现了什么？”
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#dialogue) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 无人机追拍夕阳下的红色敞篷车
+
+第一行定下无人机跟拍构图，第二行单独加上提速和引擎声这一拍。
+
+```text
+Drone shot following a classic red convertible driven by a man along a winding coastal road at sunset, waves crashing against the rocks below.
+The convertible accelerates fast and the engine roars loudly.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+无人机跟拍一辆经典红色敞篷车，一名男子驾车沿着日落时分蜿蜒的海岸公路行驶，下方海浪拍打着礁石。
+敞篷车猛然加速，引擎轰鸣。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#realism) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 定格动画小机器人照料发光蘑菇园
+
+一句话就够：动画媒介、角色、任务和场景都点到了。
+
+```text
+A whimsical stop-motion animation of a tiny robot tending to a garden of glowing mushrooms on a miniature planet.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段奇趣的定格动画：一个小机器人在一颗微型星球上照料一座发光蘑菇花园。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#style) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 节奏明快的竖屏披萨制作蒙太奇
+
+按镜头顺序列出做饼步骤，再指定配乐和节奏强度；示例代码用 9:16 生成。
+
+```text
+A montage of pizza making: a chef tossing and flattening the floury dough, ladling rich red tomato sauce in a spiral, sprinkling mozzarella cheese and pepperoni, and a final shot of the bubbling golden-brown pizza, upbeat electronic music with a rhythmical beat is playing, high energy professional video.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作披萨的蒙太奇：厨师抛甩、摊开撒了面粉的面团，舀起浓郁的红番茄酱一圈圈淋上去，撒上马苏里拉奶酪和意式辣香肠，最后一个镜头是冒着泡、金黄焦香的披萨；配节奏感强的欢快电子乐，整体是高能量的专业视频风格。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#aspect-ratio) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 日落时分无人机俯冲进大峡谷
+
+把航拍动作分阶段写（缓慢靠近、加速、俯冲、飞入峡谷），镜头层层推进。
+
+```text
+A stunning drone view of the Grand Canyon during a flamboyant sunset that highlights the canyon's colors. The drone slowly flies towards the sun then accelerates, dives and flies inside the canyon.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段壮丽的大峡谷航拍，绚烂的日落映出峡谷的色彩。无人机先缓缓飞向太阳，然后加速、俯冲，飞进峡谷内部。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#resolution) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 身着火烈鸟高定走过碧绿潟湖
+
+礼服、人物和墨镜由参考图提供，提示词负责走位、拉远运镜和氛围。
+
+```text
+The video opens with a medium, eye-level shot of a beautiful woman with dark hair and warm brown eyes. She wears a magnificent, high-fashion flamingo dress with layers of pink and fuchsia feathers, complemented by whimsical pink, heart-shaped sunglasses. She walks with serene confidence through the crystal-clear, shallow turquoise water of a sun-drenched lagoon. The camera slowly pulls back to a medium-wide shot, revealing the breathtaking scene as the dress's long train glides and floats gracefully on the water's surface behind her. The cinematic, dreamlike atmosphere is enhanced by the vibrant colors of the dress against the serene, minimalist landscape, capturing a moment of pure elegance and high-fashion fantasy.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+视频开场是一个中景平视镜头：一位深色头发、暖棕色眼睛的美丽女子。她穿着一件华丽的高定火烈鸟礼服，缀着层层叠叠的粉色和紫红色羽毛，配一副俏皮的粉色心形墨镜。她从容自信地走在阳光洒满的潟湖里，脚下是清澈见底的浅碧绿色海水。镜头缓缓拉远到中全景，令人屏息的画面展开：礼服的长拖尾在她身后的水面上优雅地漂浮、滑行。礼服的鲜艳色彩衬着宁静极简的风景，让电影感的梦幻氛围更浓，定格下一个纯粹优雅的高定时装幻想瞬间。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#reference-images) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 秋千上的幽灵隐入浓雾
+
+首尾帧定住起点和终点，提示词讲清她在两者之间如何消失。
+
+```text
+A cinematic, haunting video. A ghostly woman with long white hair and a flowing dress swings gently on a rope swing beneath a massive, gnarled tree in a foggy, moonlit clearing. The fog thickens and swirls around her, and she slowly fades away, vanishing completely. The empty swing is left swaying rhythmically on its own in the eerie silence.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段电影感十足、阴森诡异的视频。雾气弥漫、月光洒落的林间空地上，立着一棵巨大虬曲的老树，一位白色长发、长裙飘逸的幽灵女子在树下的绳索秋千上轻轻荡着。浓雾越来越厚，在她周围翻卷，她慢慢淡去，直至完全消失。空荡荡的秋千在诡异的寂静中独自一下一下地晃着。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#using-first-and-last-video-frames) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 续写镜头：蝴蝶与小狗相遇
+
+续写提示词接着原片结尾（蝴蝶飞进花园）往下写下一拍。
+
+```text
+Track the butterfly into the garden as it lands on an orange origami flower. A fluffy white puppy runs up and gently pats the flower.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+跟随蝴蝶进入花园，看它停落在一朵橙色折纸花上。一只毛茸茸的白色小狗跑过来，轻轻拍了拍那朵花。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#extending-veo-videos) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 徒步者发现树干上的新鲜爪痕
+
+剧本式写声音：说话人标签、括号里的表演提示，最后列出环境音。
+
+```text
+A wide shot of a misty Pacific Northwest forest. Two exhausted hikers, a man and a woman, push through ferns when the man stops abruptly, staring at a tree. Close-up: Fresh, deep claw marks are gouged into the tree's bark. Man: (Hand on his hunting knife) "That's no ordinary bear." Woman: (Voice tight with fear, scanning the woods) "Then what is it?" A rough bark, snapping twigs, footsteps on the damp earth. A lone bird chirps.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+雾气弥漫的太平洋西北地区森林广角镜头。两名精疲力竭的徒步者，一男一女，拨开蕨丛前行，男人突然停下，盯着一棵树。特写：树皮上刻着新鲜而深的爪痕。男人：（手按在猎刀上）“那可不是普通的熊。”女人：（声音因恐惧而发紧，扫视树林）“那会是什么？”一声粗哑的吼叫，树枝折断声，潮湿泥土上的脚步声。一只鸟孤零零地啼叫。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#audio) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 剪纸动画里的禁书问答
+
+一个画风、两个角色名、每人一句台词，就能写出反转。
+
+```text
+Paper Cut-Out Animation. New Librarian: "Where do you keep the forbidden books?" Old Curator: "We don't. They keep us."
+```
+
+<details><summary>中文译文</summary>
+
+```text
+剪纸动画。新来的图书管理员：“你们把禁书放在哪儿？”老馆长：“我们不收藏它们。是它们收藏着我们。”
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#audio) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 石水槽里乘浪的迷你冲浪者
+
+从微缩静帧生成视频：写明什么在动（浪、水龙头、冲浪者），再加一个缓慢摇镜。
+
+```text
+A surreal, cinematic macro video. Tiny surfers ride perpetual, rolling waves inside a stone bathroom sink. A running vintage brass faucet generates the endless surf. The camera slowly pans across the whimsical, sunlit scene as the miniature figures expertly carve the turquoise water.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+超现实、电影感的微距视频。迷你冲浪者在石制浴室水槽里乘着永不停歇的翻卷浪花。一只开着的复古黄铜水龙头制造出无尽的浪涌。镜头缓缓摇过这片阳光洒落、充满奇趣的场景，小人们娴熟地在碧蓝水面上划出浪线。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#use-reference-images) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 穿公主装的卡通鮟鱇鱼
+
+给了鱼和服装两张参考图，提示词只需说明怎么组合、怎么动。
+
+```text
+Create a silly cartoon version of the fish wearing the costume, swimming and waving the wand around.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+做一个滑稽的卡通版本：这条鱼穿着这套服装，游来游去、挥舞着魔杖。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#use-reference-images) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 逐项标注要素的冰锥融化特写
+
+教学式写法：用括号逐项标出构图、主体、环境、氛围、运镜和动作。
+
+```text
+Close up shot (composition) of melting icicles (subject) on a frozen rock wall (context) with cool blue tones (ambiance), zoomed in (camera motion) maintaining close-up detail of water drips (action).
+```
+
+<details><summary>中文译文</summary>
+
+```text
+近景（构图）：结冰岩壁（环境）上正在融化的冰锥（主体），冷蓝色调（氛围），推近（运镜），保持水滴细节的特写（动作）。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#icicles) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 绿色霓虹下拨转盘电话的绝望男子
+
+把平淡需求改写得很细：补上服装、道具、光源、推轨、景深和情绪。
+
+```text
+A close-up cinematic shot follows a desperate man in a weathered green trench coat as he dials a rotary phone mounted on a gritty brick wall, bathed in the eerie glow of a green neon sign. The camera dollies in, revealing the tension in his jaw and the desperation etched on his face as he struggles to make the call. The shallow depth of field focuses on his furrowed brow and the black rotary phone, blurring the background into a sea of neon colors and indistinct shadows, creating a sense of urgency and isolation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+电影感近景镜头跟着一个穿旧绿色风衣的绝望男子：他拨着挂在粗糙砖墙上的转盘电话，整个人笼在绿色霓虹招牌诡异的光里。镜头推近，露出他紧绷的下颌和写了满脸的绝望，他正艰难地把这通电话拨出去。浅景深聚焦在他紧锁的眉头和黑色转盘电话上，背景虚化成一片霓虹色彩和模糊暗影，营造出紧迫与孤立感。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#man-on-the-phone) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 长着雪豹皮毛的小兽在卡通雪林蹦跳
+
+把一句话角色设想扩展出环境、动作、情绪和目标基调。
+
+```text
+Create a short 3D animated scene in a joyful cartoon style. A cute creature with snow leopard-like fur, large expressive eyes, and a friendly, rounded form happily prances through a whimsical winter forest. The scene should feature rounded, snow-covered trees, gentle falling snowflakes, and warm sunlight filtering through the branches. The creature's bouncy movements and wide smile should convey pure delight. Aim for an upbeat, heartwarming tone with bright, cheerful colors and playful animation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+以欢快的卡通风格制作一个简短的 3D 动画场景。一只长着雪豹般皮毛、大眼睛灵动、体态圆润友善的可爱小兽，在一片奇趣的冬日森林里开心地蹦跳。场景中应有圆润的覆雪树木、轻柔飘落的雪花，以及透过树枝洒下的暖阳。小兽弹跳的动作和灿烂笑容要传达纯粹的喜悦。整体基调欢快暖心，色彩明亮，动画俏皮。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#snow-leopard) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
+
+### 竖屏雨林瀑布与舒缓运镜
+
+9:16 竖屏需求：写清要逼真呈现什么、捕捉什么、镜头怎么动以及情绪。
+
+```text
+Create a video highlighting the smooth motion of a majestic Hawaiian waterfall within a lush rainforest. Focus on realistic water flow, detailed foliage, and natural lighting to convey tranquility. Capture the rushing water, misty atmosphere, and dappled sunlight filtering through the dense canopy. Use smooth, cinematic camera movements to showcase the waterfall and its surroundings. Aim for a peaceful, realistic tone, transporting the viewer to the serene beauty of the Hawaiian rainforest.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+制作一段视频，呈现茂密雨林中一道壮丽的夏威夷瀑布，突出水流顺畅的动感。注重逼真的水流、细腻的枝叶和自然光线，传达宁静感。捕捉奔涌的水流、氤氲水雾，以及透过浓密树冠洒下的斑驳阳光。用平滑、电影感的运镜展现瀑布及周围环境。追求平和写实的基调，把观众带入夏威夷雨林的静谧之美。
+```
+
+</details>
+
+<sub>[Gemini API Veo docs](https://aistudio.google.com/docs/veo#aspect-ratios) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 花园小矮人唱流行歌
 
@@ -530,16 +824,180 @@ reveal the entire landscape in epic proportions"
 
 <sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#direct-camera-movement) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
 
-## 社区案例（38）
+### 雨滴落在红玫瑰花瓣上
+
+大特写刻意把画面收到极小：一滴水、一片花瓣，外加一个细小反应——花瓣轻颤。
+
+```text
+"An extreme close-up of a single, glistening drop of rain as it lands on the
+petal of a vibrant red rose, causing the petal to tremble slightly"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一滴晶莹的雨珠落在鲜艳红玫瑰花瓣上的大特写，花瓣随之轻轻颤动”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#camera-angles) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 夜晚咖啡馆里的女子与柔美散景
+
+先点名浅景深，再写清哪里清晰、哪里化成散景。
+
+```text
+A cinematic close-up portrait of a woman sitting in a café at night, with a very
+shallow depth of field. Her face is in sharp focus, while the city lights
+outside the window behind her are transformed into soft, beautiful bokeh circles
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一幅电影感近景肖像：一位女子夜晚坐在咖啡馆里，景深极浅。她的脸清晰锐利，身后窗外的城市灯火则化作柔和漂亮的散景光斑
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 悬崖边的滑动变焦
+
+不仅点名运镜效果，还写出观感：背景急速远离。
+
+```text
+vertigo effect (dolly zoom) on a character standing at the edge of a cliff, the background rushing away.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+对站在悬崖边的角色使用眩晕效果（滑动变焦），背景急速远离。
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#lens-and-optical-effects) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 棕褐色调的 1920 年代街景
+
+一句话定下年代质感：时代、色调、颗粒感和服装就够了。
+
+```text
+"A vintage 1920s street scene, sepia toned, film grain, with characters in
+period attire"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“复古的 1920 年代街景，棕褐色调，胶片颗粒感，人物身着当时的服装”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#artistic-style) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 玫瑰花苞在镜头前缓缓绽放
+
+锁定机位，只要渐进变化，并提醒变化要细微。
+
+```text
+"A close-up of a single red rose bud, its petals tightly closed. The camera
+remains static as the flower slowly and gracefully unfurls over the course of
+the shot, revealing its vibrant inner layers. The evolution is subtle, showing a
+clear but gradual change"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“一朵花瓣紧闭的红玫瑰花苞特写。镜头保持静止，花苞在整个镜头过程中缓慢而优雅地绽开，露出鲜艳的内层花瓣。变化很细微，却能看出清晰、渐进的过程”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide#temporal-elements) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 低角度拍摄的忧郁男子
+
+官方把啰嗦想法改写后的推荐写法：两句话交代景别、主体、光线和情绪。
+
+```text
+Low-angle close-up shot of a man with a somber expression. The scene is dimly lit, conveying a melancholic mood
+```
+
+<details><summary>中文译文</summary>
+
+```text
+低角度近景拍摄一位神情忧郁的男子。场景光线昏暗，传达出伤感的情绪
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#use-clear-and-specific-prompts) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 黑色电影雨夜穿行霓虹城市
+
+短视频一次只写一个时刻：这是把侦探故事拆成三条提示词后的第 2 段。
+
+```text
+a car driving through a neon-lit city at night, with rain streaking across the windshield, in a film noir style
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一辆汽车在夜晚穿行于霓虹闪烁的城市，雨水划过挡风玻璃，黑色电影风格
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#focus-short-videos-on-a-single-scene) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+### 历史学者克拉拉站在黄昏的巴黎桥上
+
+三场中的第 2 场：逐字重复角色与声音描述，只换地点、动作和台词。
+
+```text
+"A wide shot of the Pont des Arts in Paris at twilight, the sky a mix of deep
+blue and soft orange. The lights of the city are beginning to twinkle on along
+the Seine. Clara, a historian in her early 30s, with observant,
+dark brown eyes that hold a quiet intensity. She has chin-length, black hair
+styled in a classic bob. She is dressed in a sophisticated, dark
+navy-blue wool coat, with a silk scarf patterned with subtle gold and cream
+designs tied around her neck. She leans against the railing, looking out at the
+water, a small, triumphant smile on her face. She pulls a folded, old map from
+her coat pocket and looks down at it. In a voice that is crisp and
+clear, with a thoughtful, analytical tone and a standard American
+accent, Clara says: I knew it. The path starts from here"
+```
+
+<details><summary>中文译文</summary>
+
+```text
+“黄昏时分巴黎艺术桥的广角镜头，天空交织着深蓝与柔和的橙色。塞纳河沿岸的城市灯火正开始点点亮起。克拉拉，一位三十出头的历史学者，一双观察敏锐的深棕色眼睛带着沉静的力度。她留着下巴长度的黑发，剪成经典波波头。她穿着考究的深藏青色羊毛大衣，颈间系着一条带有淡雅金色与米色花纹的丝巾。她倚着栏杆望向水面，脸上带着一丝得意的浅笑。她从大衣口袋里掏出一张折起的旧地图，低头端详。她用清脆清晰、带着思索与分析口吻的标准美式口音说道：我就知道。路从这里开始”
+```
+
+</details>
+
+<sub>[Google Cloud video prompt guide](https://docs.cloud.google.com/gemini/platform/models/video/best-practice#achieve-character-and-voice-consistency) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · 版权归 Google（Google Cloud 文档）；提示词从页面的代码块和表格中原样摘录（保留文档里的引号），另附中文翻译。Google 对页面正文采用 CC BY 4.0、对代码示例采用 Apache 2.0，这里多数提示词放在代码块里。</sub>
+
+## 社区案例（47）
 
 ### 🚀 产品发布与广告
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY?format=webp&amp;name=small" alt="土豆一路变成薯片的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334&amp;lang=zh">土豆一路变成薯片的广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2107732918932328800"><img src="https://pbs.twimg.com/amplify_video_thumb/2107732874346778624/img/pr_vawTPmc1DqeoX?format=webp&amp;name=small" alt="微缩工匠围着巨型香蕉做冰淇淋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-328800&amp;lang=zh">微缩工匠围着巨型香蕉做冰淇淋</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 42</sub><br>微缩景观风的美食广告：几厘米高的小工匠架梯子、拉绳索，在黑色岩石上处理一根巨型香蕉。一份 JSON 提示词让 Veo 3.1 生成这 10 秒。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chillaikalan__-824452&amp;lang=zh">粉色磨砂盐罐和浆果逐件拼装成型</a></b><br><sub>Veo 3.1 · @ChillaiKalan__ · 🔖 550</sub><br>机位固定不动，装粉色磨砂盐的玻璃罐、盖子、浆果、白花和绿叶依次进到红色背景的反光台面上，最后拼成完整的产品图。用 Nano Banana Pro 加 Veo 3.1 制作，原帖附分步提示词。</td>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY?format=webp&amp;name=small" alt="土豆一路变成薯片的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334&amp;lang=zh">土豆一路变成薯片的广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2107732918932328800"><img src="https://pbs.twimg.com/amplify_video_thumb/2107732874346778624/img/pr_vawTPmc1DqeoX?format=webp&amp;name=small" alt="微缩工匠围着巨型香蕉做冰淇淋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-328800&amp;lang=zh">微缩工匠围着巨型香蕉做冰淇淋</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 42</sub><br>微缩景观风的美食广告：几厘米高的小工匠架梯子、拉绳索，在黑色岩石上处理一根巨型香蕉。一份 JSON 提示词让 Veo 3.1 生成这 10 秒。</td><td width="33%" valign="top"><a href="https://x.com/Salmaaboukarr/status/1946929763030839573"><img src="https://pbs.twimg.com/amplify_video_thumb/1946929304631148544/img/DXl36UhsSdVGji9W?format=webp&amp;name=small" alt="透明行李箱灌满黄烟后变成黄色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=salmaaboukarr-839573&amp;lang=zh">透明行李箱灌满黄烟后变成黄色</a></b><br><sub>Veo 3 · @Salmaaboukarr · 🔖 2.4k</sub><br>纯白棚拍、顶上一盏柔光灯，黄色烟雾在透明拉杆箱里翻涌，最后箱体变成实心的黄色，余烟向四周散开。这是作者用 Veo 3 做的产品广告测试，提示词放在帖子下面。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2104102096882802907"><img src="https://pbs.twimg.com/amplify_video_thumb/2104102062703476736/img/5g4PeZF8g0hUfUfX?format=webp&amp;name=small" alt="红心火龙果变雪葩的微距广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-802907&amp;lang=zh">红心火龙果变雪葩的微距广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 72</sub><br>十秒美食广告：红心火龙果切开、汁水飞溅，在冒着冷气的搅拌桶里凝成雪葩，最后挖起一球。原帖给出了完整的 JSON 提示词。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1zrjdzSERR/"><img src="https://i1.hdslb.com/bfs/archive/c2462525b82c0e088bc14c5d346bd0a7d974c472.jpg@640w.webp" alt="一支香水广告里的半生回忆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1zrjdzserr&amp;lang=zh">一支香水广告里的半生回忆</a></b><br><sub>Veo 3 · @AI小玩家Tom · 🔖 885</sub><br>用一对恋人的回忆拍香水广告，在落叶里穿梭于学生时代和白头之年。作者说做了一天，Veo 3 花掉 125 美元。</td><td width="33%" valign="top"><a href="https://x.com/Strength04_X/status/2008521548555235749"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2008521230706704384/pu/img/HG5m7h_bW0L0IwW_?format=webp&amp;name=small" alt="种子长成苹果树再变果汁盒" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=strength04_x-235749&amp;lang=zh">种子长成苹果树再变果汁盒</a></b><br><sub>Veo 3.1 · @Strength04_X · 🔖 16</sub><br>延时摄影式的广告创意：一粒种子生根，长成挂满果子的苹果树，最后定格为落果中间的一盒果汁。原帖给了完整 JSON 提示词，并把同一提示词的 Veo 3.1 和 Sora 2 Pro 结果放在一起。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chillaikalan__-824452&amp;lang=zh">粉色磨砂盐罐和浆果逐件拼装成型</a></b><br><sub>Veo 3.1 · @ChillaiKalan__ · 🔖 550</sub><br>机位固定不动，装粉色磨砂盐的玻璃罐、盖子、浆果、白花和绿叶依次进到红色背景的反光台面上，最后拼成完整的产品图。用 Nano Banana Pro 加 Veo 3.1 制作，原帖附分步提示词。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1zrjdzSERR/"><img src="https://i1.hdslb.com/bfs/archive/c2462525b82c0e088bc14c5d346bd0a7d974c472.jpg@640w.webp" alt="一支香水广告里的半生回忆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1zrjdzserr&amp;lang=zh">一支香水广告里的半生回忆</a></b><br><sub>Veo 3 · @AI小玩家Tom · 🔖 885</sub><br>用一对恋人的回忆拍香水广告，在落叶里穿梭于学生时代和白头之年。作者说做了一天，Veo 3 花掉 125 美元。</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2104102096882802907"><img src="https://pbs.twimg.com/amplify_video_thumb/2104102062703476736/img/5g4PeZF8g0hUfUfX?format=webp&amp;name=small" alt="红心火龙果变雪葩的微距广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-802907&amp;lang=zh">红心火龙果变雪葩的微距广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 72</sub><br>十秒美食广告：红心火龙果切开、汁水飞溅，在冒着冷气的搅拌桶里凝成雪葩，最后挖起一球。原帖给出了完整的 JSON 提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094803500488372359"><img src="https://pbs.twimg.com/amplify_video_thumb/2094803438379184128/img/YNSmgwsvvJgccIN6?format=webp&amp;name=small" alt="可可果一路变成巧克力的广告短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-372359&amp;lang=zh">可可果一路变成巧克力的广告短片</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 58</sub><br>Veo 3.1 生成的 10 秒食品广告：从挂着雨珠的可可果，到漩涡里的可可豆和融化的巧克力，最后一只手拿起成品。</td><td width="33%" valign="top"><a href="https://x.com/Strength04_X/status/2008521548555235749"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2008521230706704384/pu/img/HG5m7h_bW0L0IwW_?format=webp&amp;name=small" alt="种子长成苹果树再变果汁盒" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=strength04_x-235749&amp;lang=zh">种子长成苹果树再变果汁盒</a></b><br><sub>Veo 3.1 · @Strength04_X · 🔖 16</sub><br>延时摄影式的广告创意：一粒种子生根，长成挂满果子的苹果树，最后定格为落果中间的一盒果汁。原帖给了完整 JSON 提示词，并把同一提示词的 Veo 3.1 和 Sora 2 Pro 结果放在一起。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -550,21 +1008,26 @@ reveal the entire landscape in epic proportions"
 <td width="33%" valign="top"><a href="https://x.com/Diesol/status/1980922041131028515"><img src="https://pbs.twimg.com/amplify_video_thumb/1980921278333685760/img/Tch2vadqzktnj-aG?format=webp&amp;name=small" alt="一张图长出的小机器人短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diesol-028515&amp;lang=zh">一张图长出的小机器人短片</a></b><br><sub>Veo 3.1 · @Diesol · 🔖 1k</sub><br>动画短片《Bloom》讲一个小机器人的经历，近两分钟，全部从一张主角图长出来：作者用 Veo 3.1 配合 Scenebuilder 和插入功能续拍场景、添加新镜头。</td><td width="33%" valign="top"><a href="https://x.com/CoffeeVectors/status/1945508252659187884"><img src="https://pbs.twimg.com/amplify_video_thumb/1945508160883539968/img/sPs0_sLVseOIodgA?format=webp&amp;name=small" alt="青蛙船员边走边聊带你逛飞船" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=coffeevectors-187884&amp;lang=zh">青蛙船员边走边聊带你逛飞船</a></b><br><sub>Veo 3 · @CoffeeVectors · 🔖 804</sub><br>一只青蛙船员在灯光闪亮的飞船里边走边对镜头聊天。作者用 Midjourney 出图、Veo 3 生成三段视频，再在 Premiere Pro 里接成一段连续走位。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1QDjKz8Esc/"><img src="https://i1.hdslb.com/bfs/archive/f258091e9afa0db0f2fdce322e20dec26ee0d616.jpg@640w.webp" alt="熔岩、火星、战场上再来一次" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qdjkz8esc&amp;lang=zh">熔岩、火星、战场上再来一次</a></b><br><sub>Veo 3 · @DiDi_OK · 🔖 501</sub><br>画面在熔岩荒原、火星和战场之间跳转，每个主角都决定从头再来。作者用 Veo 3 做的一次叙事尝试。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ai_for_success/status/1966017715803664695"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1966017682337370112/pu/img/52s5clrgZB_mQ8QW?format=webp&amp;name=small" alt="用 JSON 分镜拍超跑开门点火" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_for_success-664695&amp;lang=zh">用 JSON 分镜拍超跑开门点火</a></b><br><sub>Veo 3 · @ai_for_success · 🔖 336</sub><br>男子走向白色超跑，车门向上掀起，他坐进去按下启动键，四个机位依次切换。用 Veo 3 图生视频完成，完整的结构化提示词就在帖子里。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV14zHBzdEBA/"><img src="https://i2.hdslb.com/bfs/archive/2f508be74e08b69926317930f04c2948c8249f61.jpg@640w.webp" alt="《黑屋》科幻短片追问现实真假" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv14zhbzdeba&amp;lang=zh">《黑屋》科幻短片追问现实真假</a></b><br><sub>Veo 3 · @DiDi_OK · 🔖 2.8k</sub><br>画面在写着 BLACKROOM 的卡片、演播室对谈和熔岩旁的防护服身影间切换，追问现实到底存不存在。改编自陈楸帆作品，用 Veo 3 为 AI 影像大赛制作。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1BRbPzAEER/"><img src="https://i0.hdslb.com/bfs/archive/67bebe85cfbebcecbb0f88bd8f690693f31fec08.jpg@640w.webp" alt="垓下残阵里的霸王别姬" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1brbpzaeer&amp;lang=zh">垓下残阵里的霸王别姬</a></b><br><sub>Veo 3 · @CyberWavee · 🔖 707</sub><br>重现项羽和虞姬的最后一夜，从垓下残局切到火光里的军帐。一个人用 Veo 3、Midjourney 和 Minimax 音频花三天做完。</td>
+<td width="33%" valign="top"><a href="https://x.com/ai_for_success/status/1966017715803664695"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1966017682337370112/pu/img/52s5clrgZB_mQ8QW?format=webp&amp;name=small" alt="用 JSON 分镜拍超跑开门点火" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_for_success-664695&amp;lang=zh">用 JSON 分镜拍超跑开门点火</a></b><br><sub>Veo 3 · @ai_for_success · 🔖 336</sub><br>男子走向白色超跑，车门向上掀起，他坐进去按下启动键，四个机位依次切换。用 Veo 3 图生视频完成，完整的结构化提示词就在帖子里。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV14zHBzdEBA/"><img src="https://i2.hdslb.com/bfs/archive/2f508be74e08b69926317930f04c2948c8249f61.jpg@640w.webp" alt="《黑屋》科幻短片追问现实真假" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv14zhbzdeba&amp;lang=zh">《黑屋》科幻短片追问现实真假</a></b><br><sub>Veo 3 · @DiDi_OK · 🔖 2.8k</sub><br>画面在写着 BLACKROOM 的卡片、演播室对谈和熔岩旁的防护服身影间切换，追问现实到底存不存在。改编自陈楸帆作品，用 Veo 3 为 AI 影像大赛制作。</td><td width="33%" valign="top"><a href="https://x.com/azed_ai/status/1966509746107871273"><img src="https://pbs.twimg.com/amplify_video_thumb/1966509694790606848/img/42rMq1pIM3SPw3Rq?format=webp&amp;name=small" alt="霓虹高空公寓里隔空划出光波涟漪" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=azed_ai-871273&amp;lang=zh">霓虹高空公寓里隔空划出光波涟漪</a></b><br><sub>Veo 3 · @azed_ai · 🔖 249</sub><br>身穿利落居家服的人在俯瞰赛博都市的玻璃公寓里隔空一点，光环层层扩散。帖子里公开了完整的 Veo 3 JSON 提示词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1ybJ6zWE5J/"><img src="https://i0.hdslb.com/bfs/archive/49cfca3f8af86d04f0be3c4a1ecd6398e03a0737.jpg@640w.webp" alt="沙漠列车上的西部科幻枪手" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ybj6zwe5j&amp;lang=zh">沙漠列车上的西部科幻枪手</a></b><br><sub>Veo 3 · @AI-Talk · 🔖 701</sub><br>红色荒漠列车上的一段西部科幻小故事。画面、声音和口型全由 Flow 里的 Veo 3 生成，大约花了两小时。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1uokcfm/perfect_code/"><img src="https://external-preview.redd.it/eXc3NGtsOWJwaWJoMfFqSFnfMsK0tUGBI7DPPDFVpl-_C9Bo0ZhVv_O1uLlA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cd1b7ada4f5b66df50dde08cc37b030fa51d895a" alt="照角色设定图拍的仿生人短剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=interestingheat866-1uokcfm&amp;lang=zh">照角色设定图拍的仿生人短剧</a></b><br><sub>Veo · u/Interesting-Heat-866 · ♥ 93</sub><br>三分多钟的仿生人科幻短片，角色和场景先在 ChatGPT 里画成设定图，再交给 Veo 生成。原帖记录了 Veo 在哪些地方不照设定图走。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/"><img src="https://external-preview.redd.it/MmJvaGJpb3U0cGNnMbJvGQqH7EEQrEhcGFEc9EhSBLlmHLF2ZJGxhJBnlIug.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6cd9908da74254bc0c80aa58a2c523afd9c9be05" alt="摇滚手上拳台，单挑劫金库的壮汉" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=johnnysbacklinks-1q9w0vh&amp;lang=zh">摇滚手上拳台，单挑劫金库的壮汉</a></b><br><sub>Veo 3 · u/johnnysbacklinks · ♥ 46</sub><br>电视新闻里光头壮汉开皮卡拉走银行金库，漫画版 Eddie Van Halen 练拳上台迎战，最后靠弹吉他放倒对手、成了英雄。约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-589314&amp;lang=zh">黑衣女子托起一道金色光弧</a></b><br><sub>Veo 3 · @IamEmily2050 · 🔖 194</sub><br>漆黑舞台上浮着微尘，身穿黑色长裙的女子把一道发光的新月弧托过头顶。用 Gemini 应用里的 Veo 3 Fast 跑 JSON 提示词生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1BRbPzAEER/"><img src="https://i0.hdslb.com/bfs/archive/67bebe85cfbebcecbb0f88bd8f690693f31fec08.jpg@640w.webp" alt="垓下残阵里的霸王别姬" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1brbpzaeer&amp;lang=zh">垓下残阵里的霸王别姬</a></b><br><sub>Veo 3 · @CyberWavee · 🔖 707</sub><br>重现项羽和虞姬的最后一夜，从垓下残局切到火光里的军帐。一个人用 Veo 3、Midjourney 和 Minimax 音频花三天做完。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1ybJ6zWE5J/"><img src="https://i0.hdslb.com/bfs/archive/49cfca3f8af86d04f0be3c4a1ecd6398e03a0737.jpg@640w.webp" alt="沙漠列车上的西部科幻枪手" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ybj6zwe5j&amp;lang=zh">沙漠列车上的西部科幻枪手</a></b><br><sub>Veo 3 · @AI-Talk · 🔖 701</sub><br>红色荒漠列车上的一段西部科幻小故事。画面、声音和口型全由 Flow 里的 Veo 3 生成，大约花了两小时。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1puvewj/the_planet_that_doesnt_let_go_veo_31/"><img src="https://external-preview.redd.it/aWYxbnkwejFmNzlnMdPZFYEPKWGAlnt2PMwcFkv25pz2zMcTGfMeasdaBjKV.png?format=pjpg&amp;auto=webp&amp;s=78d0d770110a197d065f436eb6de637617666e82" alt="复古驾驶舱里的宇航员与风暴海面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rkascope-1puvewj&amp;lang=zh">复古驾驶舱里的宇航员与风暴海面</a></b><br><sub>Veo 3.1 · u/RKAScope · ♥ 28</sub><br>近四分钟的科幻短片：宇航员在布满仪表、磨损斑驳的驾驶舱里操作，外面是群山下灰浪翻滚的海面。用 Veo 3.1 生成，作者坦言画面不错，但故事没讲清楚。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/CuriousRefuge/status/1996316130227667443"><img src="https://pbs.twimg.com/amplify_video_thumb/1996311798631579648/img/TByLJ3LLJL0bObmN?format=webp&amp;name=small" alt="四组同题测试 Kling 与 Veo" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=curiousrefuge-667443&amp;lang=zh">四组同题测试 Kling 与 Veo</a></b><br><sub>Kling 2.6 · @CuriousRefuge · 🔖 237</sub><br>Kling 2.6 和 Veo 3.1 用同样的参考图拍四个场景：林中骑马、拉面馆、水手的一句台词、小狗盯饼干。帖子附全部提示词，作者认为除特写外 Kling 更胜一筹。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1uokcfm/perfect_code/"><img src="https://external-preview.redd.it/eXc3NGtsOWJwaWJoMfFqSFnfMsK0tUGBI7DPPDFVpl-_C9Bo0ZhVv_O1uLlA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cd1b7ada4f5b66df50dde08cc37b030fa51d895a" alt="照角色设定图拍的仿生人短剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=interestingheat866-1uokcfm&amp;lang=zh">照角色设定图拍的仿生人短剧</a></b><br><sub>Veo · u/Interesting-Heat-866 · ♥ 93</sub><br>三分多钟的仿生人科幻短片，角色和场景先在 ChatGPT 里画成设定图，再交给 Veo 生成。原帖记录了 Veo 在哪些地方不照设定图走。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/"><img src="https://external-preview.redd.it/MmJvaGJpb3U0cGNnMbJvGQqH7EEQrEhcGFEc9EhSBLlmHLF2ZJGxhJBnlIug.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6cd9908da74254bc0c80aa58a2c523afd9c9be05" alt="摇滚手上拳台，单挑劫金库的壮汉" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=johnnysbacklinks-1q9w0vh&amp;lang=zh">摇滚手上拳台，单挑劫金库的壮汉</a></b><br><sub>Veo 3 · u/johnnysbacklinks · ♥ 46</sub><br>电视新闻里光头壮汉开皮卡拉走银行金库，漫画版 Eddie Van Halen 练拳上台迎战，最后靠弹吉他放倒对手、成了英雄。约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1puvewj/the_planet_that_doesnt_let_go_veo_31/"><img src="https://external-preview.redd.it/aWYxbnkwejFmNzlnMdPZFYEPKWGAlnt2PMwcFkv25pz2zMcTGfMeasdaBjKV.png?format=pjpg&amp;auto=webp&amp;s=78d0d770110a197d065f436eb6de637617666e82" alt="复古驾驶舱里的宇航员与风暴海面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rkascope-1puvewj&amp;lang=zh">复古驾驶舱里的宇航员与风暴海面</a></b><br><sub>Veo 3.1 · u/RKAScope · ♥ 28</sub><br>近四分钟的科幻短片：宇航员在布满仪表、磨损斑驳的驾驶舱里操作，外面是群山下灰浪翻滚的海面。用 Veo 3.1 生成，作者坦言画面不错，但故事没讲清楚。</td>
 </tr>
 </table>
+
+[故事与短片全部：13 个案例 + 19 条官方示例 →](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=veo&c=story&lang=zh)
 
 ### ⚡ 动作与特效
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/CoffeeVectors/status/1948082017070936509"><img src="https://pbs.twimg.com/amplify_video_thumb/1948081892420358144/img/PxmYb14A8ehQIgi4?format=webp&amp;name=small" alt="机械面甲层层打开露出人脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=coffeevectors-936509&amp;lang=zh">机械面甲层层打开露出人脸</a></b><br><sub>Veo 3 · @CoffeeVectors · 🔖 515</sub><br>用 Midjourney 出图，再让 Veo 3 动起来：精密金属面具分层滑开，露出底下的脸，最后化作华丽项饰。作者分享了主提示词和反向提示词。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1t3e88q/the_dinosaur_i_made_using_veo3/"><img src="https://external-preview.redd.it/cDJmYWlrcXZwM3pnMfPiAa4u8h7oRfAx81ifqdQ2WHXxaxxi5-IEYUNV3E3f.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9a9e1335d2fb7618b017911618e3f175d2b1abdc" alt="霸王龙撕扯雨林中的坠毁直升机" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gasdelicious5453-1t3e88q&amp;lang=zh">霸王龙撕扯雨林中的坠毁直升机</a></b><br><sub>Veo 3 · u/GasDelicious5453 · ♥ 42</sub><br>大雨中的丛林里，霸王龙踩踏撕咬一架起火坠毁的直升机，宽银幕画面，用 Veo 3 生成。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1997700238828568730"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1997700182079574016/pu/img/3WgOmHUz5ujEFJiF?format=webp&amp;name=small" alt="八个模型同拍流星雨大逃亡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-568730&amp;lang=zh">八个模型同拍流星雨大逃亡</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 322</sub><br>父女俩在郊区街道上狂奔，头顶流星划过。同一份分栏提示词分别跑 Veo 3.1、Sora 2 Pro、可灵 2.6、Ray3、Wan 2.5、Hailuo 2.3、LTX-2 Pro 和 Seedance Pro，各抽 4 次挑最好的，没声音的用 Mirelo 和 ElevenLabs 补音效。</td>
+<td width="33%" valign="top"><a href="https://x.com/CoffeeVectors/status/1948082017070936509"><img src="https://pbs.twimg.com/amplify_video_thumb/1948081892420358144/img/PxmYb14A8ehQIgi4?format=webp&amp;name=small" alt="机械面甲层层打开露出人脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=coffeevectors-936509&amp;lang=zh">机械面甲层层打开露出人脸</a></b><br><sub>Veo 3 · @CoffeeVectors · 🔖 515</sub><br>用 Midjourney 出图，再让 Veo 3 动起来：精密金属面具分层滑开，露出底下的脸，最后化作华丽项饰。作者分享了主提示词和反向提示词。</td><td width="33%" valign="top"><a href="https://x.com/azed_ai/status/1969079543286939993"><img src="https://pbs.twimg.com/amplify_video_thumb/1969079489583071233/img/Mt68z8g9bYD5Npz_?format=webp&amp;name=small" alt="极光下的小队惊醒冰原巨兽" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=azed_ai-939993&amp;lang=zh">极光下的小队惊醒冰原巨兽</a></b><br><sub>Veo 3 · @azed_ai · 🔖 72</sub><br>士兵穿过布满残骸的冰脊，发现巨兽盘踞在损毁的机甲运输车旁，红眼睁开后兽群猛冲，小队四散应战。用 Veo 3 在 Gemini 应用生成。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1t3e88q/the_dinosaur_i_made_using_veo3/"><img src="https://external-preview.redd.it/cDJmYWlrcXZwM3pnMfPiAa4u8h7oRfAx81ifqdQ2WHXxaxxi5-IEYUNV3E3f.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9a9e1335d2fb7618b017911618e3f175d2b1abdc" alt="霸王龙撕扯雨林中的坠毁直升机" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gasdelicious5453-1t3e88q&amp;lang=zh">霸王龙撕扯雨林中的坠毁直升机</a></b><br><sub>Veo 3 · u/GasDelicious5453 · ♥ 42</sub><br>大雨中的丛林里，霸王龙踩踏撕咬一架起火坠毁的直升机，宽银幕画面，用 Veo 3 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/heyglif/status/1947035392496238817"><img src="https://pbs.twimg.com/amplify_video_thumb/1947033507596775424/img/jCRRdHFBBcBGHMb8?format=webp&amp;name=small" alt="敲击燃烧键盘的双手微距" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=heyglif-238817&amp;lang=zh">敲击燃烧键盘的双手微距</a></b><br><sub>Veo 3 · @heyglif · 🔖 458</sub><br>沾满烟灰的双手在键盘上敲击，每按一下键帽就燃起、冒烟、再冷却成暗红。焦距、胶片颗粒、光线和动作全写进一份给 Veo 3 的 JSON 提示词。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1997700238828568730"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1997700182079574016/pu/img/3WgOmHUz5ujEFJiF?format=webp&amp;name=small" alt="八个模型同拍流星雨大逃亡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-568730&amp;lang=zh">八个模型同拍流星雨大逃亡</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 322</sub><br>父女俩在郊区街道上狂奔，头顶流星划过。同一份分栏提示词分别跑 Veo 3.1、Sora 2 Pro、可灵 2.6、Ray3、Wan 2.5、Hailuo 2.3、LTX-2 Pro 和 Seedance Pro，各抽 4 次挑最好的，没声音的用 Mirelo 和 ElevenLabs 补音效。</td><td width="33%" valign="top"><a href="https://x.com/CharaspowerAI/status/1970163711185649943"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1970163682039431171/pu/img/vfmWcckcdBK4AvuV?format=webp&amp;name=small" alt="慌张蜜蜂狂飙穿过大学走廊" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charaspowerai-649943&amp;lang=zh">慌张蜜蜂狂飙穿过大学走廊</a></b><br><sub>Veo 3 · @CharaspowerAI · 🔖 232</sub><br>镜头紧贴在一只大蜜蜂身后，它在学校走廊里狂飞，两旁学生在鱼眼镜头下糊成一片。提示词以 JSON 结构给出，在 Leonardo 平台上用 Veo 3 生成。</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1xaJHzzE4K/"><img src="https://i2.hdslb.com/bfs/archive/54dbdbacda3e0bd2dbdc9289967f9ddab2190f9c.jpg@640w.webp" alt="黑色闪电席卷城市的灾难片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xajhzze4k&amp;lang=zh">黑色闪电席卷城市的灾难片</a></b><br><sub>Veo 3 · @黑色闪电-第七区 · 🔖 388</sub><br>灾难短片：带电的黑色异物漫过城市，一家人守着电视看新闻。从画面到口型都由 Flow 里的 Veo 3 完成，约花四小时。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1971230761173828065"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1971230737773805568/pu/img/olicNY9HCjE-UHiJ?format=webp&amp;name=small" alt="八个视频模型比拼山路飙车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-828065&amp;lang=zh">八个视频模型比拼山路飙车</a></b><br><sub>Wan 2.5 · @HBCoop_ · 🔖 466</sub><br>九宫格里是同一句第一视角飙车提示词跑出的摩托画面（Seedance 那格变成了跟拍视角），分别来自 Wan 2.5、可灵 2.5、Luma Ray3、Veo 3、Seedance Pro、Hailuo 02、Runway Gen-4 和 PixVerse 5，每个最多跑 4 次。提示词就印在画面正中。</td><td width="33%"></td>
@@ -575,7 +1038,7 @@ reveal the entire landscape in epic proportions"
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1995206291120087487"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1995206269234274304/pu/img/xmokgYtF2Uylm73e?format=webp&amp;name=small" alt="霓虹房间里开播的游戏主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-087487&amp;lang=zh">霓虹房间里开播的游戏主播</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 314</sub><br>霓虹灯房间里，女主播握着手柄大笑、凑近镜头，旁边聊天框和在线人数一直在动。角色参考来自 Midjourney，经 Nano Banana Pro 出图，再用 Flow 里的 Veo 3.1 生成，提示词完整公开。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/IamEmily2050/status/1940631726507938275"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1940631694110810113/pu/img/c67vr_F6Dgklap5a?format=webp&amp;name=small" alt="雪怪在森林里举自拍杆拍 Vlog" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-938275&amp;lang=zh">雪怪在森林里举自拍杆拍 Vlog</a></b><br><sub>Veo 3 · @IamEmily2050 · 🔖 1.2k</sub><br>一只毛茸茸的白色雪怪穿着宽大 T 恤，举着自拍杆对镜头说个不停，最后一声尖叫。由 Veo 3 Fast 生成，提示词用 JSON 分别写清镜头、主体、场景和光线。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1995206291120087487"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1995206269234274304/pu/img/xmokgYtF2Uylm73e?format=webp&amp;name=small" alt="霓虹房间里开播的游戏主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-087487&amp;lang=zh">霓虹房间里开播的游戏主播</a></b><br><sub>Veo 3.1 · @HBCoop_ · 🔖 314</sub><br>霓虹灯房间里，女主播握着手柄大笑、凑近镜头，旁边聊天框和在线人数一直在动。角色参考来自 Midjourney，经 Nano Banana Pro 出图，再用 Flow 里的 Veo 3.1 生成，提示词完整公开。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -626,7 +1089,7 @@ reveal the entire landscape in epic proportions"
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/GeminiApp/status/1978573611293446333"><img src="https://pbs.twimg.com/amplify_video_thumb/1978571541538656256/img/W22ESD8frQw9BAKY?format=webp&amp;name=small" alt="黑熊骑山地车穿越松林" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geminiapp-446333&amp;lang=zh">黑熊骑山地车穿越松林</a></b><br><sub>Veo 3.1 · @GeminiApp · 🔖 384</sub><br>黑熊骑着山地车沿金色松林小道冲下来，镜头追拍又切到近景。Gemini 官方在帖子串里拆解提示词，示范怎么在 Veo 3.1 提示词里补细节和运镜。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1QFeRz6EGC/"><img src="https://i0.hdslb.com/bfs/archive/537942b5ed28d795d4c153fe8666b35618251d22.jpg@640w.webp" alt="用食材做成的瓶子和杯子倒饮料" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qferz6egc&amp;lang=zh">用食材做成的瓶子和杯子倒饮料</a></b><br><sub>Veo 3 · @Delevin2002的创意工坊 · 🔖 319</sub><br>解压倒饮料：瓶子和杯子都用饮料原料捏成，苦瓜、夹心饼干、仙人掌轮番登场。用 Veo 3 制作。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/GeminiApp/status/1978573611293446333"><img src="https://pbs.twimg.com/amplify_video_thumb/1978571541538656256/img/W22ESD8frQw9BAKY?format=webp&amp;name=small" alt="黑熊骑山地车穿越松林" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geminiapp-446333&amp;lang=zh">黑熊骑山地车穿越松林</a></b><br><sub>Veo 3.1 · @GeminiApp · 🔖 384</sub><br>黑熊骑着山地车沿金色松林小道冲下来，镜头追拍又切到近景。Gemini 官方在帖子串里拆解提示词，示范怎么在 Veo 3.1 提示词里补细节和运镜。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1QFeRz6EGC/"><img src="https://i0.hdslb.com/bfs/archive/537942b5ed28d795d4c153fe8666b35618251d22.jpg@640w.webp" alt="用食材做成的瓶子和杯子倒饮料" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qferz6egc&amp;lang=zh">用食材做成的瓶子和杯子倒饮料</a></b><br><sub>Veo 3 · @Delevin2002的创意工坊 · 🔖 319</sub><br>解压倒饮料：瓶子和杯子都用饮料原料捏成，苦瓜、夹心饼干、仙人掌轮番登场。用 Veo 3 制作。</td><td width="33%" valign="top"><a href="https://x.com/IamEmily2050/status/1941717275628724371"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1941717257475751936/pu/img/q9d0JOMsOf7cLESe?format=webp&amp;name=small" alt="女生眨眼比爪爪，像素小人跟着学" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-724371&amp;lang=zh">女生眨眼比爪爪，像素小人跟着学</a></b><br><sub>Veo 3 · @IamEmily2050 · 🔖 289</sub><br>穿白衬衫黑领带的女生比出爪爪手势并眨眼，角落冒出红脸蛋的像素小家伙跟着模仿。用 Veo 3 Fast 按 JSON 提示词生成，台词和音效都写在里面。</td>
 </tr>
 </table>
 

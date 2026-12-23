@@ -46,7 +46,7 @@ Hedra announced the Avatar API on 13 February 2026, with a 5-minute limit that i
 
 [Official guide ↗](https://github.com/hedra-labs/docs/blob/5c87e65f5ea58aca2ad70231ef0598d96a71736f/pages/app/content-creation/create-avatar-video.mdx) · [Hedra ↗](https://www.hedra.com)
 
-## Community cases (3)
+## Community cases (8)
 
 ### 🚀 Product Launches and Ads
 
@@ -64,11 +64,22 @@ Hedra announced the Avatar API on 13 February 2026, with a 5-minute limit that i
 </tr>
 </table>
 
+### 🎤 Talking, UGC and Vlogs
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/CoffeeVectors/status/1898184797450596523"><img src="https://pbs.twimg.com/amplify_video_thumb/1898184725807706112/img/TK5VWPiCrRlF3Y_F?format=webp&amp;name=small" alt="Bearded tavern adventurer invites viewers to his stream" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=coffeevectors-596523">Bearded tavern adventurer invites viewers to his stream</a></b><br><sub>Hedra Character-3 · @CoffeeVectors · 🔖 12</sub><br>A bald, white-bearded adventurer holds a mug of ale over a hot meal and chats to camera with lively gestures. Hedra Character-3 animated him from an image plus audio; zooms, music, captions and the joining of two clips were done in editing.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pabloprompt-959058">Silver-haired man gestures with a cigar as he talks</a></b><br><sub>Hedra Character-3 · @pabloprompt · 🔖 1</sub><br>A man in a dark suit talks in a wood-paneled library, gesturing with a cigar. The creator shows it as an English example of Hedra Character-3 and posted a Spanish one too.</td><td width="33%"></td>
+</tr>
+</table>
+
 ### 🎵 Music Videos and Lyrics
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ZAoaVShH7PE"><img src="https://i.ytimg.com/vi/ZAoaVShH7PE/maxresdefault.jpg" alt="The Tale of the Heike Goes Heavy Metal" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-zaoavshh7pe">The Tale of the Heike Goes Heavy Metal</a></b><br><sub>Hedra · @AI歌絵巻</sub><br>A long-haired singer belts the opening lines of the Tale of the Heike on a blue-lit stage, cut with drum and guitar close-ups, mounted samurai, a monk under the moon and a warrior on a ship. The creator says the images came from Midjourney and PicLumen, the video from Hedra and Hailuo AI, and the music from TopMediai.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ZAoaVShH7PE"><img src="https://i.ytimg.com/vi/ZAoaVShH7PE/maxresdefault.jpg" alt="The Tale of the Heike Goes Heavy Metal" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-zaoavshh7pe">The Tale of the Heike Goes Heavy Metal</a></b><br><sub>Hedra · @AI歌絵巻</sub><br>A long-haired singer belts the opening lines of the Tale of the Heike on a blue-lit stage, cut with drum and guitar close-ups, mounted samurai, a monk under the moon and a warrior on a ship. The creator says the images came from Midjourney and PicLumen, the video from Hedra and Hailuo AI, and the music from TopMediai.</td><td width="33%" valign="top"><a href="https://x.com/TomLikesRobots/status/1898009257598980587"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1898008013157371904/pu/img/0kLwnMCOEgc5y_ey?format=webp&amp;name=small" alt="Midjourney portrait lip-syncs a Suno song" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tomlikesrobots-980587">Midjourney portrait lip-syncs a Suno song</a></b><br><sub>Hedra Character-3 · @TomLikesRobots · 🔖 557</sub><br>A woman in a white top sings in a blue-lit hall, her face moving with the track. On a first attempt with Hedra Character-3, the creator supplied just a Midjourney image and a Suno song.</td><td width="33%" valign="top"><a href="https://x.com/CoffeeVectors/status/1898564461402673302"><img src="https://pbs.twimg.com/amplify_video_thumb/1898564344868188160/img/RofUW03XT_qKSEq9?format=webp&amp;name=small" alt="Guitar singer performs across close and wide shots" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=coffeevectors-673302">Guitar singer performs across close and wide shots</a></b><br><sub>Hedra Character-3 · @CoffeeVectors · 🔖 104</sub><br>A blonde singer strums an acoustic guitar under blue and pink light, intercut with close-ups. Hedra Character-3 performed it from Magnific stills and a Suno track; zooms, grading and grain were added afterwards.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kudoaistudio-108340">Jazz singer performs under moving stage lights</a></b><br><sub>Hedra Character-3 · @KUDOAISTUDIO · 🔖 21</sub><br>A jazz singer in pearls sings into a vintage chrome microphone as the framing and spotlight shift. Made with Hedra Character-3 with music from Udio, it is a clip from a work still unfinished.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

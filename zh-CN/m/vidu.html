@@ -34,7 +34,7 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>Vidu</h1>
 <p class="sum">生数科技的模型。Q4 Preview 用最多 15 张参考图和 3 段参考音色，生成 3–16 秒有声视频，最高 4K。</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=vidu&amp;lang=zh">在画廊里看全部 24 个案例</a><a href="https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://www.vidu.com/vidu-q4" target="_blank" rel="noopener">Vidu ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=vidu&amp;lang=zh">在画廊里看全部：24 个案例 + 2 条官方示例</a><a href="https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://www.vidu.com/vidu-q4" target="_blank" rel="noopener">Vidu ↗</a></div>
 <table><tr><td>最新版本</td><td>Q4 Preview</td></tr><tr><td>发布时间</td><td>2026-10-07</td></tr><tr><td>哪里能用</td><td>vidu.com / vidu.cn 和开放平台 API</td></tr><tr><td>价格</td><td>Q4 API $0.045/秒（540p）、$0.08（720p/1080p）、$0.32（4K）</td></tr><tr><td>单条时长</td><td>3–16 秒</td></tr><tr><td>分辨率</td><td>540p 到 4K</td></tr><tr><td>声音</td><td>对白、音效，最多 3 段参考音色</td></tr><tr><td>输入方式</td><td>纯文字、图生视频、多参考素材、视频输入与编辑</td></tr></table>
 <p class="sum">提示词指南由阿里云百炼发布，不是专为 Q4 写的。Q4 文生视频只见于 API 文档，产品页没列。开放权重的 Vidu S3（2026-12）是另一类实时数字人、实时改画面模型，许可不覆盖美国、欧盟、英国和韩国。</p>
 <h2>Vidu 提示词怎么写</h2>
@@ -43,6 +43,23 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 参考生视频：[@reference_image_1] 用 [reference_audio_1] 的声音说：&quot;[台词]&quot;。</span></div>
 <h3>要这样写</h3><ul><li>按“主体/场景、场景描述、环境描述、艺术风格”来写。</li><li>用“大动态”“中等动态”“小动态”控制运动幅度。</li><li>运镜和景别直接写：推、拉、固定、航拍、特写、低角度。</li><li>要控制运动方向就写大小变化，如公交车越来越大、身后的树越来越小。</li><li>关键风格换个说法，在开头和结尾各提一次。</li><li>参考生视频用标签指代素材：[@reference_image_1]、[reference_audio_1]。</li></ul>
 <h3>别这样写</h3><ul><li>主体别太多、太散。</li><li>别用含糊的词和过于文艺的长句。</li><li>写实视频别套导演风格，这类词只适合动漫文生视频。</li></ul>
+<h2>官方公开、可直接复制的提示词</h2>
+<details><summary>时尚摄影风格的雾中宇航员</summary><div class="pre"><button type="button">复制</button><span>In an ultra-realistic fashion photography style featuring light blue and pale amber tones, an astronaut in a spacesuit walks through the fog. The background consists of enchanting white and golden lights, creating a minimalist still life and an impressive panoramic scene.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>以超写实时尚摄影风格呈现浅蓝与淡琥珀色调：一位身穿宇航服的宇航员穿行于雾中。背景是迷人的白色与金色灯光，营造出极简静物感和令人惊叹的全景画面。</span></div></details><p><small>Vidu MCP server · MIT · <a href="https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L127" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>带明确参数的城市夜景请求</summary><div class="pre"><button type="button">复制</button><span>Generate a night cityscape video with the following parameters:
+Prompt: Skyscraper lights twinkling under the night sky, with car lights forming streaks on the road
+Model: viduq1
+Style: general
+Duration: 5 seconds
+Aspect Ratio: 16:9
+Resolution: 1080p
+Movement Amplitude: middle</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>按以下参数生成一段城市夜景视频：
+提示词：夜空下摩天大楼灯光闪烁，车灯在路面拉出光轨
+模型：viduq1
+风格：general
+时长：5 秒
+画幅：16:9
+分辨率：1080p
+运动幅度：middle</span></div></details><p><small>Vidu MCP server · MIT · <a href="https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L132-L139" target="_blank" rel="noopener">↗</a></small></p></details>
 <h2>社区案例（24）</h2>
 <div class="g">
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-233174&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2018794633523073024/img/LPD2uPiBa5S1XoOM?format=webp&amp;name=small" alt="" loading="lazy"><b>首尾帧串起的迷幻插画循环</b><small>@seiiiiiiiiiiru · <span style="white-space:nowrap">2026-02-03</span></small></a>
@@ -52,15 +69,15 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13pbfzceix&amp;lang=zh"><img src="https://i2.hdslb.com/bfs/archive/bae0c672daba749f6831b35de6cf4d7bd9546b43.jpg@640w.webp" alt="" loading="lazy"><b>黑白神战：暗神得胜永夜降临</b><small>柔树特效 · <span style="white-space:nowrap">2025-07-23</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ryo05m-849188&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2018293275103580161/img/dt3MrnPMDb1dObwQ?format=webp&amp;name=small" alt="" loading="lazy"><b>白发少女在粉彩钟楼城跑酷</b><small>@ryo05m · <span style="white-space:nowrap">2026-02-02</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1z2g56yelp&amp;lang=zh"><img src="https://i1.hdslb.com/bfs/archive/5b4cec525b265e0c311bcf377dd5e35bb2cb78ec.jpg@640w.webp" alt="" loading="lazy"><b>地铁、敞篷车与华尔兹：五种运镜</b><small>Vidu-AI · <span style="white-space:nowrap">2026-08-12</span> · 厂商演示</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=moriguvi08-027213&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2056125004820238336/img/0hP97qJTkbkqCz1K?format=webp&amp;name=small" alt="" loading="lazy"><b>异兽洞窟里挥刀爆发的少女</b><small>@moriguvi08 · <span style="white-space:nowrap">2026-05-17</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1dit36setc&amp;lang=zh"><img src="https://i0.hdslb.com/bfs/archive/a5de272b5a60d498dcb695f4042111acb1bb218b.jpg@640w.webp" alt="" loading="lazy"><b>中式色卡：雪宫、荷叶与蓝夜</b><small>Vidu-AI · <span style="white-space:nowrap">2026-09-01</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv12qnm6vehi&amp;lang=zh"><img src="https://i2.hdslb.com/bfs/archive/c7b4779a98fc561ec03bfc3b22570e9e752a08fb.jpg@640w.webp" alt="" loading="lazy"><b>给现成镜头加上光影雾风雨</b><small>Vidu-AI · <span style="white-space:nowrap">2026-10-22</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=moriguvi08-027213&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2056125004820238336/img/0hP97qJTkbkqCz1K?format=webp&amp;name=small" alt="" loading="lazy"><b>异兽洞窟里挥刀爆发的少女</b><small>@moriguvi08 · <span style="white-space:nowrap">2026-05-17</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=musictube135-635351&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2061079893010702336/img/ZkQFuol0E1ul2yBL?format=webp&amp;name=small" alt="" loading="lazy"><b>黑白红动漫 MV：花、眼与碎片</b><small>@musicTube135 · <span style="white-space:nowrap">2026-05-31</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=madpencil_-652395&amp;lang=zh"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2017673317856251904/pu/img/GRg4fvvcTVpW1bTn?format=webp&amp;name=small" alt="" loading="lazy"><b>厚涂精灵少女在火环与粉色天空下激战</b><small>@madpencil_ · <span style="white-space:nowrap">2026-01-31</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv12qnm6vehi&amp;lang=zh"><img src="https://i2.hdslb.com/bfs/archive/c7b4779a98fc561ec03bfc3b22570e9e752a08fb.jpg@640w.webp" alt="" loading="lazy"><b>给现成镜头加上光影雾风雨</b><small>Vidu-AI · <span style="white-space:nowrap">2026-10-22</span> · 厂商演示</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tomlikesrobots-472311&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2109769808153579520/img/laC2s9IygauX2DRw?format=webp&amp;name=small" alt="" loading="lazy"><b>巨型步行机脚下的孩子和白色小兽</b><small>@TomLikesRobots · <span style="white-space:nowrap">2026-10-12</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1o3vnz4evd&amp;lang=zh"><img src="https://i1.hdslb.com/bfs/archive/8473565c68ca50d70cb20a6a63e3e99caa065a9a.jpg@640w.webp" alt="" loading="lazy"><b>原创悬疑动画《观察者悖论》首集</b><small>柔树特效 · <span style="white-space:nowrap">2025-05-04</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-852281&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1972614091660578816/img/STAIw8AjzYiSgx3n?format=webp&amp;name=small" alt="" loading="lazy"><b>油画笔触少女揉面做面包</b><small>@genel_ai · <span style="white-space:nowrap">2025-09-29</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1syjtzreqb&amp;lang=zh"><img src="https://i1.hdslb.com/bfs/archive/2d47207e32ef7fe0111aa2d8736fca6734229bd8.jpg@640w.webp" alt="" loading="lazy"><b>动画第一话：观察者与圆周率</b><small>柔树特效 · <span style="white-space:nowrap">2025-05-20</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-852281&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1972614091660578816/img/STAIw8AjzYiSgx3n?format=webp&amp;name=small" alt="" loading="lazy"><b>油画笔触少女揉面做面包</b><small>@genel_ai · <span style="white-space:nowrap">2025-09-29</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-128985&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1971531685901873152/img/8v2YLTyHzoOTr6AZ?format=webp&amp;name=small" alt="" loading="lazy"><b>速写风上班族女子的一天</b><small>@genel_ai · <span style="white-space:nowrap">2025-09-26</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-435954&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2017020726549811200/img/3ZQynfmbSdbZIdMW?format=webp&amp;name=small" alt="" loading="lazy"><b>浮世绘风书法家的多角度运镜</b><small>@seiiiiiiiiiiru · <span style="white-space:nowrap">2026-01-30</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ifsr6me7i&amp;lang=zh"><img src="https://i2.hdslb.com/bfs/archive/13b600dc6cb4dd1593ee976e27a54e1c0df346d3.jpg@640w.webp" alt="" loading="lazy"><b>小绵羊带你认识七宗罪</b><small>叫我聪明羊羊 · <span style="white-space:nowrap">2026-10-29</span></small></a>

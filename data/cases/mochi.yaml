@@ -94,3 +94,64 @@ entries:
     height: 1080
   metrics:
     views: 492
+- id: genmoai-297558
+  model: mochi
+  version: ''
+  category: history
+  mode: text
+  access: none
+  title: Bumblebee working a sunflower in tight macro
+  title_zh: 向日葵上采蜜的熊蜂微距特写
+  url: https://x.com/genmoai/status/1968696629059297558
+  author: genmoai
+  author_name: Genmo
+  platform: x
+  date: '2025-09-18'
+  description: A close-up stays on a bumblebee busy across a bright sunflower head, with fine floret texture and small body movements. Genmo shared it alongside a minor Mochi update.
+  description_zh: 熊蜂在明亮的向日葵花盘上忙碌，花盘纹理和细小的身体动作清晰可见。Genmo 在宣布 Mochi 小更新时放出的样片。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - slowmo
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1968694438944710659/img/MZwqjeL_CYNu3njn.jpg
+    video: https://video.twimg.com/amplify_video/1968694438944710659/vid/avc1/480x270/MyIGyO2DxZOEgbed.mp4?tag=21
+    duration: 5
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1968694438944710659/vid/avc1/1280x720/fujCBa86OzcSCevG.mp4?tag=21
+  metrics:
+    bookmarks: 11
+    likes: 31
+    views: 8056
+- id: genmoai-037650
+  model: mochi
+  version: '1'
+  category: story
+  mode: text
+  access: none
+  title: Steaming stew and crusty bread by candlelight
+  title_zh: 烛光下冒着热气的炖菜和面包
+  url: https://x.com/genmoai/status/1901768522495037650
+  author: genmoai
+  author_name: Genmo
+  platform: x
+  date: '2025-03-17'
+  description: Steam curls off a bowl of stew beside a torn loaf while candles glow in the background. Genmo posted it as a St. Patrick's Day clip rendered with Mochi v1.
+  description_zh: 一碗炖菜冒着热气，旁边是面包，背景烛光摇曳。Genmo 称这是用 Mochi v1 做的圣帕特里克节短片。
+  styles:
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1901768376818823168/pu/img/pbY_zdWOpN5NVoip.jpg
+    video: https://video.twimg.com/ext_tw_video/1901768376818823168/pu/vid/avc1/476x270/6dCV3EgpKARlzq7q.mp4?tag=12
+    duration: 5
+    width: 1696
+    height: 960
+    video_hd: https://video.twimg.com/ext_tw_video/1901768376818823168/pu/vid/avc1/1272x720/7mgUyGceItvDkCn2.mp4?tag=12
+  metrics:
+    likes: 3
+    views: 1694
+    bookmarks: 0

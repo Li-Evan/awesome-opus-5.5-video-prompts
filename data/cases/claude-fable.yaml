@@ -14,8 +14,8 @@ entries:
   date: '2026-10-02'
   description: A starlit timeline treats human invention as a single day with a running clock, then continues into a future clearly labelled as imagined. The poster says Claude Fable 5.5 made the three-minute animation and its original score from one short request, without any footage. The post calls it Fable 5.5, a version Anthropic has not released.
   description_zh: 星空时间轴把人类发明史当作一天来走，时钟一路跳动，之后进入注明“只是设想”的未来。作者说 Claude Fable 5.5 只凭一句话就做出了这部三分钟动画和原创配乐，没用任何实拍素材。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
-  craft: Mapping hundreds of millennia onto a 24-hour clock gives a vast timeline one intuitive scale.
-  craft_zh: 把几十万年映射到 24 小时时钟上，超长时间线立刻有了直观尺度。
+  craft: Mapping 3.3 million years onto a 24-hour clock gives a vast timeline one intuitive scale.
+  craft_zh: 把 330 万年映射到 24 小时时钟上，超长时间线立刻有了直观尺度。
   styles:
   - motion
   techniques:
@@ -69,6 +69,7 @@ entries:
     bookmarks: 3874
     likes: 2198
     views: 170762
+  code_url: https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525
 - id: chetaslua-543398
   model: claude-fable
   also:
@@ -156,8 +157,8 @@ entries:
   author_name: Ray Jang
   platform: x
   date: '2026-06-11'
-  description: A cream-background promo names the product Brand World, edits a poster headline with a cursor and ends on a wall of ad creatives. The poster credits Claude Fable 5 with the entire video in one shot.
-  description_zh: 米白底的短片先亮出产品名 Brand World，再用光标改海报标题，最后铺开一整墙广告素材。作者称全片由 Claude Fable 5 一次做成。
+  description: A cream-background promo names the product Brand World, edits a poster headline with a cursor, fills the screen with a wall of ad creatives and then cuts through cards of one or two large words. The poster credits Claude Fable 5 with the entire video in one shot.
+  description_zh: 米白底的短片亮出产品名 Brand World，用光标改海报标题，中段铺开一整墙广告素材，接近结尾切过几张大字短句卡。作者称全片由 Claude Fable 5 一次做成。
   craft: Open on a bare name card, show one edit close up, then pull out to a full grid so the scale lands.
   craft_zh: 先用极简名称卡开场，特写一次改稿，再拉到满屏素材墙，规模感自然就出来了。
   styles:
@@ -438,8 +439,8 @@ entries:
   author_name: Ethan Mollick
   platform: x
   date: '2026-11-09'
-  description: A self-running camera slips through portals into places such as Calvino's net-hung city, a glowing drinks fridge and a yellow tram on flooded rails. The creator says Fable 5.2 used 25,000 agents to code more than 450 worlds, with the site and repo public.
-  description_zh: 镜头自动穿过一道道传送门：卡尔维诺笔下悬在网上的城市、发光的饮料冰箱、行驶在水面轨道上的黄色电车。作者说 Fable 5.2 调动了 2.5 万个 Agent，用代码造出 450 多个世界，可在线体验，代码也开源了。
+  description: A self-running camera slips through portals into one world after another, among them a white tower at sunset, the last morning of the Cretaceous, a valley unzipping and cliffs made of drawers; the closing card counts 424 worlds. The creator says Fable 5.2 used 25,000 agents to code them, with the site and repo public.
+  description_zh: 镜头自动穿过一道道传送门，进入一个又一个世界：晚霞里的白塔、白垩纪最后一个早晨、像拉链一样拉开的山谷、抽屉堆成的悬崖，结尾字卡标着 424 个世界。作者说 Fable 5.2 调动了 2.5 万个 Agent 用代码造出它们，可在线体验，代码也开源了。
   craft: Seed each world from a named book, artwork or place and title it on screen so hundreds of generated scenes stay distinct.
   craft_zh: 让每个世界各取一本书、一件作品或一个地方当灵感，再打上标题，几百个场景也不会千篇一律。
   styles:
@@ -461,6 +462,8 @@ entries:
     bookmarks: 1102
     likes: 1970
     views: 131305
+  code_url: https://github.com/emollick/ai-portals
+  demo_url: https://portals-endless-worlds.netlify.app/
 - id: emollick-241122
   model: claude-fable
   version: '5.2'
@@ -531,13 +534,15 @@ entries:
     bookmarks: 999
     likes: 1196
     views: 353812
+  code_url: https://github.com/op7418/guizang-game-skill
+  demo_url: https://op7418.github.io/guizang-game-skill/
 - id: imjustnewatai-347926
   model: claude-fable
   version: '5.2'
   category: music
   mode: code
   access: none
-  title: A Piano Sonata Claude Composed, Recorded and Animated
+  title: A piano sonata Claude composed and animated
   title_zh: AI 作曲并渲染的贝多芬风奏鸣曲
   url: https://x.com/imjustnewatai/status/2119919644836347926
   author: imjustnewatai
@@ -631,6 +636,7 @@ entries:
     bookmarks: 818
     likes: 722
     views: 50573
+  code_url: https://github.com/JamesDimachkie/make-the-film
 - id: imjustnewatai-197771
   model: claude-fable
   version: ''
@@ -734,6 +740,7 @@ entries:
     bookmarks: 365
     likes: 238
     views: 24386
+  code_url: https://github.com/JamesDimachkie/make-the-film
 - id: jimosax-993640
   model: claude-fable
   version: '5.2'
@@ -870,3 +877,3861 @@ entries:
     bookmarks: 39
     likes: 94
     views: 6778
+- id: rileybrown-537708
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: Clawd's desk from golden hour to sunrise, in Blender
+  title_zh: 书桌上的 Clawd 从黄昏跳到日出
+  url: https://x.com/rileybrown/status/2119902109709537708
+  author: rileybrown
+  author_name: Riley Brown
+  platform: x
+  date: '2026-11-09'
+  description: A Clawd mascot hops around a desk and laptop while the light moves from dusk to dawn across 13 shots. From one prompt, Fable 5.2 wrote the Blender scene and animation, rendered on rented GPUs, with ElevenLabs sound.
+  description_zh: 书桌上的 Clawd 吉祥物绕着笔记本蹦跳，13 个镜头里光线从傍晚换到清晨。Fable 5.2 只凭一句提示写出 Blender 场景和动画，租 GPU 渲染，声音用 ElevenLabs。
+  craft: Build the laptop screen as a real web page and play it inside the 3D scene to keep the UI sharp.
+  craft_zh: 把笔记本屏幕做成真网页贴进三维场景里播放，界面依然清晰。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - multishot
+  - camera
+  - soundtrack
+  tools:
+  - blender
+  - elevenlabs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119897796736131072/img/uYa4QI709MAYcBH3.jpg
+    video: https://video.twimg.com/amplify_video/2119897796736131072/vid/avc1/480x270/vE0-VNOu6q1eyNOC.mp4?tag=29
+    duration: 59
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119897796736131072/vid/avc1/1280x720/E_Y132DNv3Q0Fvhr.mp4?tag=29
+  metrics:
+    bookmarks: 7257
+    likes: 7079
+    views: 938798
+- id: suna_gaku-697063
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: post
+  title: Fable's showreel of fractals, galaxies and giant type
+  title_zh: 分形、星系与巨字的能力秀
+  url: https://x.com/suna_gaku/status/2119952985933697063
+  author: suna_gaku
+  author_name: スナガク | Codexではじめるエージェンティックコーディング
+  platform: x
+  date: '2026-11-10'
+  description: A raymarched fractal, a million-star galaxy collision and chunky title type fill a self-showcase. Asked for its strongest work, Fable 5.2 returned a reel whose on-screen tally claims 3,030 lines of code and no image or audio assets.
+  description_zh: 纯数学绘制的三维分形、百万颗星的星系碰撞和大号标题字轮番登场。作者让 Fable 5.2 拿出最强实力，画面上的统计写着全片 3030 行代码，没用任何图片和音频素材。
+  craft: Give each segment a numbered header and a one-line note on how it was made, so a showreel also teaches.
+  craft_zh: 每段配编号标题和一句做法说明，秀实力的同时顺带讲明白。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119952480008294400/img/ju0LmXUNH0blzfqW.jpg
+    video: https://video.twimg.com/amplify_video/2119952480008294400/vid/avc1/480x270/MIxpTc8dD8EwVruP.mp4?tag=29
+    duration: 89
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119952480008294400/vid/avc1/1280x720/m3OGiPdKxYmTp0qE.mp4?tag=29
+  metrics:
+    bookmarks: 4137
+    likes: 6751
+    views: 1146009
+- id: cherry_mx_reds-432073
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: A red dot becomes a tiny storybook hero
+  title_zh: 一个小红点变成动画主角
+  url: https://x.com/cherry_mx_reds/status/2105825930799432073
+  author: cherry_mx_reds
+  author_name: Tak 🦞
+  platform: x
+  date: '2026-10-02'
+  description: A bouncing red dot sprouts eyes, stretches up a hand-drawn hill under a paper sun and ends up writing in cursive amid confetti. It grew from a request for just a dot; the post credits Fable 5.5, a version Anthropic has not released.
+  description_zh: 一个蹦跳的红点长出眼睛，拉长身子爬上纸片太阳下的手绘山坡，最后在彩纸屑里写出花体字。作者只要了一个点，就得到这段小故事。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Squash, stretch and expressive eyes are enough to give a single shape a personality.
+  craft_zh: 挤压拉伸加一双会表达的眼睛，一个形状就有了性格。
+  styles:
+  - illustration
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105822170077069313/img/k4UXR4Q7JijgTXOj.jpg
+    video: https://video.twimg.com/amplify_video/2105822170077069313/vid/avc1/480x270/8oZHsGFTXnYM3OrE.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105822170077069313/vid/avc1/1280x720/mvsSNi5hNM1waWYC.mp4?tag=29
+  metrics:
+    bookmarks: 2502
+    likes: 6262
+    views: 861265
+- id: m__houser-569696
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Open-world dragon RPG built by a non-coder
+  title_zh: 不会写代码的人做出的驭龙游戏
+  url: https://x.com/M__Houser/status/2120253236309569696
+  author: M__Houser
+  author_name: Mike Houser
+  platform: x
+  date: '2026-11-10'
+  description: A hero crosses a meadow, looks out from a wooden lookout at dusk and flies a red dragon over the valley. The self-described non-programmer built it in days using Opus 5.5 and Fable 5.2 alongside Three.js, Blender and AI-generated models.
+  description_zh: 角色穿过草地，站在木质高台上看黄昏，再骑着红龙飞过山谷。作者说自己不会写代码，几天内用 Fable 5.2、Opus 5.5、Three.js、Blender 和 AI 生成的 3D 模型做了出来。
+  craft: Let a code agent handle game logic and a 3D generator supply assets, so a non-coder can ship a playable world.
+  craft_zh: 代码交给 AI 写，模型交给 3D 生成工具，不懂编程也能拼出能玩的世界。
+  styles:
+  - fantasy
+  - cg3d
+  tools:
+  - threejs
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120253027571601408/img/vBCJYCjqWpE4Fj1O.jpg
+    video: https://video.twimg.com/amplify_video/2120253027571601408/vid/avc1/474x270/O8gZJJuFNtOPSWuX.mp4?tag=16
+    duration: 116
+    width: 1898
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120253027571601408/vid/avc1/1264x720/umzkNrPOv0cMrb3s.mp4?tag=16
+  metrics:
+    bookmarks: 2448
+    likes: 2785
+    views: 487536
+- id: kevin_t_ngo-695818
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Rowboat drifting across eight surreal dreamscapes
+  title_zh: 小船漂过八个梦境世界
+  url: https://x.com/kevin_t_ngo/status/2119868968307695818
+  author: kevin_t_ngo
+  author_name: Kevin Ngo
+  platform: x
+  date: '2026-11-09'
+  description: A small boat glides past a sunset ferris wheel, a flooded library hall and a star-filled lake. Fable 5.2 built this browser-playable game demo, which drifts through eight dream settings.
+  description_zh: 小船依次划过黄昏里的摩天轮、被水淹没的书库大厅和满天星斗的湖面。这是 Fable 5.2 做的浏览器可玩游戏演示，一路穿过八个梦境。
+  craft: Use one slow boat journey as the spine so very different worlds still feel like one piece.
+  craft_zh: 用一条慢慢划行的小船串场，风格差很大的场景也能连成一体。
+  styles:
+  - surreal
+  - cg3d
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119868394363367424/img/OARGnHXgicPmtCwd.jpg
+    video: https://video.twimg.com/amplify_video/2119868394363367424/vid/avc1/480x270/ySFyvzTx5El6UljC.mp4?tag=29
+    duration: 57
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119868394363367424/vid/avc1/1280x720/a5vDnNG1uJ3LEPjX.mp4?tag=29
+  metrics:
+    bookmarks: 1817
+    likes: 4284
+    views: 522177
+  demo_url: https://what-the-water-keeps.vercel.app/
+- id: xikhar-122403
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: partial
+  title: Endless pop-up papercraft world that keeps changing
+  title_zh: 边走边立起的无尽纸艺世界
+  url: https://x.com/xikhar/status/2122682962647122403
+  author: xikhar
+  author_name: Shikhar
+  platform: x
+  date: '2026-11-17'
+  description: Paper trees, cottages and rivers unfold around the viewer as the landscape shifts from green pine woods to autumn villages and a sandy desert. Built in Three.js by Fable 5.2 together with Opus 5.5, it runs in the browser; prompt and workflow sit in the replies.
+  description_zh: 纸做的树木、小屋和河流随着前进一层层立起来，场景从绿色松林换到秋日村落，再到黄沙地。用 Fable 5.2 和 Opus 5.5 写 Three.js，浏览器里就能跑，提示词和步骤放在回复里。
+  craft: Paper texture, tiny scale and depth blur turn simple 3D shapes into a handmade miniature.
+  craft_zh: 纸张纹理、微缩比例加景深虚化，普通几何体也像手工模型。
+  styles:
+  - cg3d
+  - illustration
+  tools:
+  - threejs
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122681462378139648/img/tOK8vGnGhVJhI0E7.jpg
+    video: https://video.twimg.com/amplify_video/2122681462378139648/vid/avc1/480x270/1kSjFzwxF1JXgPIi.mp4?tag=29
+    duration: 54
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2122681462378139648/vid/avc1/1280x720/amN-9HAk0OpwuCs0.mp4?tag=29
+  metrics:
+    bookmarks: 2320
+    likes: 2458
+    views: 206564
+- id: stefan_3d_ai-565648
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Drivable bathtub buggy with a hazmat driver
+  title_zh: 能开的浴缸越野车和防化服司机
+  url: https://x.com/Stefan_3D_AI/status/2129510365717565648
+  author: Stefan_3D_AI
+  author_name: Stefan 3D AI
+  platform: x
+  date: '2026-12-06'
+  description: A red bathtub-bodied buggy drifts and throws sparks across a test lot while its suited driver works the nitro. New to Unity, the creator used Claude Fable 5.2 and Opus 5.5 through Hermes Agent, plus Meshy, Blender and Unity.
+  description_zh: 浴缸改成的红色越野车在测试场上漂移、冒火花，穿防化服的司机还会自己拨氮气开关。作者没碰过 Unity，通过 Hermes Agent 调用 Claude Fable 5.2 和 Opus 5.5，再配 Meshy、Blender 做了出来。
+  craft: Drive the game engine from the command line so an agent can rig and test without the editor.
+  craft_zh: 让代理通过命令行操作游戏引擎，绑定和调试都不用手动点编辑器。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129509662349479936/img/3hPMFAjLaAXP8V7U.jpg
+    video: https://video.twimg.com/amplify_video/2129509662349479936/vid/avc1/480x270/Vg_vd8kAe_b_88Iv.mp4?tag=29
+    duration: 84
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2129509662349479936/vid/avc1/1280x720/XW_ar4sQcTwGnLZF.mp4?tag=29
+  metrics:
+    bookmarks: 1356
+    likes: 4490
+    views: 499768
+- id: petergostev-394520
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Code-built Istanbul with Hagia Sophia and Golden Horn
+  title_zh: 代码搭出的伊斯坦布尔金角湾
+  url: https://x.com/petergostev/status/2119877733488394520
+  author: petergostev
+  author_name: Peter Gostev
+  platform: x
+  date: '2026-11-09'
+  description: A sunlit 3D Istanbul stretches along the Golden Horn with Hagia Sophia, bridges, boats and a tram, seen from high up and close over the water. The creator rendered it with Claude Fable 5.2 on its max setting.
+  description_zh: 阳光下的 3D 伊斯坦布尔沿金角湾铺开，圣索菲亚、桥梁、船只和电车清晰可见，视角从高空一直压到水面附近。作者用 Claude Fable 5.2（Max 档）做成。
+  craft: A few landmarks plus moving boats and trams make a code-built city read as a specific, living place.
+  craft_zh: 几处地标加上会动的船和电车，代码生成的城市立刻有了地点感和生气。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119876740310835201/img/uioIm9Mnuyr1ZKcL.jpg
+    video: https://video.twimg.com/amplify_video/2119876740310835201/vid/avc1/540x270/Iu9GyQyboUQlnbA4.mp4?tag=29
+    duration: 39
+    width: 3840
+    height: 1916
+    video_hd: https://video.twimg.com/amplify_video/2119876740310835201/vid/avc1/1442x720/cT_9sm-hccnYw9rr.mp4?tag=29
+  metrics:
+    bookmarks: 864
+    likes: 2888
+    views: 490429
+- id: cherry_mx_reds-009224
+  model: claude-fable
+  version: ''
+  category: showreel
+  mode: code
+  access: partial
+  title: One Seated Doodle Drifts Through Art Styles
+  title_zh: 同一个小人坐着穿越多种画风
+  url: https://x.com/cherry_mx_reds/status/2105816670896009224
+  author: cherry_mx_reds
+  author_name: Tak 🦞
+  platform: x
+  date: '2026-10-02'
+  description: A small figure in a beanie sips from a cup while the world around it is redrawn as a blueprint, Delft tiles and clean line art. An open-ended request to Fable produced it in roughly 15 minutes; the post calls it Fable 5.5, a version Anthropic has not released.
+  description_zh: 一个戴毛线帽的小人坐着喝东西，周围世界依次变成蓝图、代尔夫特瓷砖和简洁线稿。作者只给了 Fable 一个开放的小要求，大约 15 分钟拿到结果；原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Keep one character and pose fixed while only the rendering style changes, so every restyle reads instantly.
+  craft_zh: 人物和姿势保持不动，只换画法，每一次风格切换都一眼能看懂。
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105815801198501888/img/ykn_wTXzU2IN_ooi.jpg
+    video: https://video.twimg.com/amplify_video/2105815801198501888/vid/avc1/480x270/-TdXx3wupBnvctUo.mp4?tag=29
+    duration: 17
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105815801198501888/vid/avc1/1280x720/mOiFDyQILb2yErig.mp4?tag=29
+  metrics:
+    bookmarks: 879
+    likes: 2173
+    views: 170939
+- id: camperaigg-306393
+  model: claude-fable
+  version: ''
+  category: worlds
+  mode: code
+  access: partial
+  title: Camera Rides a Lightning Strike Down to Prairie
+  title_zh: 跟着闪电从云里劈到草原
+  url: https://x.com/camperaigg/status/2119052253982306393
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-07'
+  description: The camera follows the tip of a lightning leader down through storm clouds, then lingers on the burning scar in tall grass. Claude Code simulated the storm and synthesized the audio from a single request; the post credits Fable 5.5, which Anthropic has not released.
+  description_zh: 镜头跟着闪电先导的尖端穿过雷暴云劈向地面，最后停在草丛里烧出的焦痕上。风暴由 Claude Code 模拟、声音全部合成，作者只下了一次指令；原帖称用的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Put the camera on a physically simulated event and stretch a split second into half a minute, then add a silent beat before the thunder.
+  craft_zh: 把镜头绑在按物理模拟的事件上，把不到一秒拉长成几十秒，雷声前再留一拍静默。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - camera
+  - slowmo
+  - soundtrack
+  tools:
+  - claude-code
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119016604457717761/img/_Ec7-HtzCr2bnnCF.jpg
+    video: https://video.twimg.com/amplify_video/2119016604457717761/vid/avc1/480x270/O8ZMhPhgZoMPLMvm.mp4?tag=29
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119016604457717761/vid/avc1/1280x720/qUC654hFkSXGom_h.mp4?tag=29
+  metrics:
+    bookmarks: 829
+    likes: 2189
+    views: 110343
+- id: kloss_xyz-583158
+  model: claude-fable
+  version: '5'
+  category: self
+  mode: code
+  access: partial
+  title: An LLM's Inner Monologue as Vertical Comedy
+  title_zh: 大模型内心独白做成竖屏喜剧
+  url: https://x.com/kloss_xyz/status/2064456848204583158
+  author: kloss_xyz
+  author_name: klöss
+  platform: x
+  date: '2026-06-09'
+  description: Text screens act out life as a language model, from token odds that pick a silly word to chirpy praise and a rambling thinking block. Claude Fable 5 coded it in Python and encoded the video with ffmpeg.
+  description_zh: 一屏屏文字演出大模型的日常：按词概率抽中一个奇怪的词、热情的客套话、啰嗦的思考过程。由 Claude Fable 5 用 Python 写成，再用 ffmpeg 渲染成片。
+  craft: Visualize the model's own mechanics, like token probability bars and thinking traces, as comic timing devices.
+  craft_zh: 把词概率条、思考过程这些模型内部机制直接当笑点节奏来用。
+  styles:
+  - motion
+  techniques:
+  - vertical
+  tools:
+  - python
+  - ffmpeg
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2064456671636897793/img/duWsvXtfPytOU1R-.jpg
+    video: https://video.twimg.com/amplify_video/2064456671636897793/vid/avc1/320x568/mHdAvjNC0OnUJxLR.mp4?tag=27
+    duration: 44
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2064456671636897793/vid/avc1/720x1280/pfrlQxtiajmlWAnm.mp4?tag=27
+  metrics:
+    bookmarks: 866
+    likes: 1790
+    views: 279209
+- id: mengto-017145
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: partial
+  title: Browser Soulslike With Boss Fights in Three.js
+  title_zh: 浏览器里的类魂动作游戏与首领战
+  url: https://x.com/MengTo/status/2121896633848017145
+  author: MengTo
+  author_name: Meng To
+  platform: x
+  date: '2026-11-15'
+  description: A lone warrior explores torch-lit ruins and squares off against hulking bosses with health bars in a dark fantasy action game. It took three days using Three.js, Claude Fable 5.2 and Opus 5.5, with Seedream and Tripo 3D for assets.
+  description_zh: 孤身战士在火把照亮的废墟里探索，对抗带血条的巨型首领，这是一款暗黑奇幻动作游戏。作者用 Three.js、Claude Fable 5.2 和 Opus 5.5 花 3 天做出，素材借助 Seedream 和 Tripo 3D。
+  craft: Pair the coding models with an image model and a 3D generator so textures and creatures are not left to procedural code.
+  craft_zh: 代码模型配上图像模型和 3D 生成工具，贴图和怪物就不用全靠程序拼。
+  styles:
+  - fantasy
+  - cg3d
+  tools:
+  - threejs
+  - claude-code
+  - seedream
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2121896455816548352/pu/img/64C320SXAJ7oPGQ8.jpg
+    video: https://video.twimg.com/ext_tw_video/2121896455816548352/pu/vid/avc1/480x270/1rEr2BCzCBEhHBlI.mp4?tag=12
+    duration: 99
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/ext_tw_video/2121896455816548352/pu/vid/avc1/1280x720/RU6LuiJL3vKv0LKs.mp4?tag=12
+  metrics:
+    bookmarks: 1136
+    likes: 1084
+    views: 124265
+  code_url: https://github.com/MengTo/Skills
+- id: cherry_mx_reds-144331
+  model: claude-fable
+  version: ''
+  category: history
+  mode: code
+  access: none
+  title: 40,000 Years of Art History With a Cat
+  title_zh: 15 秒看完 4 万年艺术史，猫全程陪跑
+  url: https://x.com/cherry_mx_reds/status/2106095190285144331
+  author: cherry_mx_reds
+  author_name: Tak 🦞
+  platform: x
+  date: '2026-10-02'
+  description: One cosy scene with a woman and a cat is repainted era after era, passing through Impressionism in 1874 and landing on 2026 flat vector art. Fable fit it into 15 seconds; the post calls it Fable 5.5, a version Anthropic has not released.
+  description_zh: 同一个有女子和猫的温馨室内场景被各个时代一遍遍重画，经过 1874 年的印象派，落在 2026 年的扁平矢量插画。整段 15 秒动画出自 Fable；原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Keep one composition and a recurring cat while each cut swaps the art movement and year label, so history reads as one story.
+  craft_zh: 构图和那只猫保持不变，每次切换换一种流派并标上年份，艺术史就成了一个连续故事。
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - transition
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106095106004570112/img/5996q48lBINY-B-o.jpg
+    video: https://video.twimg.com/amplify_video/2106095106004570112/vid/avc1/480x270/D_Ew2D_2v8ifRugS.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2106095106004570112/vid/avc1/1280x720/HntWowtJplKxpDtI.mp4?tag=29
+  metrics:
+    bookmarks: 855
+    likes: 1634
+    views: 247646
+- id: earthtojake-884465
+  model: claude-fable
+  version: '5.1'
+  category: explainer
+  mode: code
+  access: none
+  title: Quad-Turbo W16 Engine Modelled and Animated
+  title_zh: 四涡轮 W16 发动机建模与拆解动画
+  url: https://x.com/earthtojake/status/2095352925597884465
+  author: earthtojake
+  author_name: Jake Fitzgerald
+  platform: x
+  date: '2026-09-03'
+  description: Close-ups of pistons, gears and belts give way to an exploded view of a sixteen-cylinder engine floating on black. Fable 5.1 produced both the CAD geometry and its motion in one attempt.
+  description_zh: 活塞、齿轮和皮带的特写之后，整台 16 缸发动机在黑色背景上分解展开。CAD 模型和动画都由 Fable 5.1 一次完成。
+  craft: Alternating tight mechanical close-ups with an exploded view shows both how parts move and where they sit.
+  craft_zh: 紧贴零件的特写和整机爆炸图交替出现，既看清怎么动，也看清装在哪。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095352678494658565/img/Ypb2TxFek38dzGpl.jpg
+    video: https://video.twimg.com/amplify_video/2095352678494658565/vid/avc1/462x270/t1NjG0YTnIsP_LgW.mp4?tag=29
+    duration: 16
+    width: 3696
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2095352678494658565/vid/avc1/1232x720/GlZns5nWSYT8UqAo.mp4?tag=29
+  metrics:
+    bookmarks: 662
+    likes: 1965
+    views: 383038
+  code_url: https://github.com/earthtojake/text-to-cad
+- id: envoldev-245180
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: 'Icebergs, Ship and Whale: Two Claudes Compared'
+  title_zh: 冰山、轮船和鲸：两款 Claude 同题对比
+  url: https://x.com/EnvolDev/status/2119907318729245180
+  author: EnvolDev
+  author_name: Tony
+  platform: x
+  date: '2026-11-09'
+  description: Stacked renders of the same frozen voyage put Fable 5.2 on top and Opus 5.5 below, with a boat threading past arches and a whale surfacing. Fable billed $81.10 over 1h 56m, against $45.97 and 3h 11m for Opus.
+  description_zh: 上下两段是同一个冰海航行场景：上面是 Fable 5.2，下面是 Opus 5.5，轮船穿过冰拱和冰山，鲸鱼浮出水面。Fable 花费 81.10 美元、用时 1 小时 56 分，Opus 花费 45.97 美元、用时 3 小时 11 分。
+  craft: Running one cinematic brief on two models side by side shows what the pricier one buys in ice detail and water.
+  craft_zh: 同一份电影感任务书跑两个模型，贵的那个在冰面和水体细节上多给了什么一目了然。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119907107449544704/img/_FXplhYeFHcSwGbz.jpg
+    video: https://video.twimg.com/amplify_video/2119907107449544704/vid/avc1/320x320/ikpL020HJ64FFT7o.mp4?tag=29
+    duration: 25
+    width: 3840
+    height: 3840
+    video_hd: https://video.twimg.com/amplify_video/2119907107449544704/vid/avc1/720x720/ES5Ojrtu5OV8HhcP.mp4?tag=29
+  metrics:
+    bookmarks: 587
+    likes: 2134
+    views: 393127
+- id: 0xmovez-428576
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: partial
+  title: Cel-shaded sea giant film rendered purely in code
+  title_zh: 纯代码渲染的巨型海兽动画短片
+  url: https://x.com/0xMovez/status/2117987052419428576
+  author: 0xMovez
+  author_name: Movez
+  platform: x
+  date: '2026-11-04'
+  description: A colossal creature's toothed maw bursts from a bright cel-shaded sea, a red cargo ship is tossed nearly upright in the spray, and a craggy back rises like a mountain. The multi-shot film is built in Three.js with synthesized sound; the post credits Fable 5.5, a version Anthropic has not released.
+  description_zh: 巨兽布满尖牙的大口从明亮的海面破水而出，红色货船被浪掀得几乎竖起，随后它嶙峋的背脊像山一样隆起。这部多镜头赛璐璐风短片用 Three.js 做成，声音也是合成的；原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Dividing dozens of shots between several agent crews running side by side makes a code-rendered short feasible within hours.
+  craft_zh: 把几十个镜头分给多组智能体并行制作，代码渲染短片几个小时就能出来。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117986819476250624/img/WnsBM9lPaW0g_L8T.jpg
+    video: https://video.twimg.com/amplify_video/2117986819476250624/vid/avc1/498x270/ugItaq9MkaBEo6kP.mp4?tag=29
+    duration: 83
+    width: 1920
+    height: 1040
+    video_hd: https://video.twimg.com/amplify_video/2117986819476250624/vid/avc1/1328x720/rFCBoVQQVdYHnrFq.mp4?tag=29
+  metrics:
+    bookmarks: 968
+    likes: 987
+    views: 91698
+  code_url: https://github.com/0xCodez/leviathan
+- id: khvostikk-889130
+  model: claude-fable
+  version: '5.2'
+  category: remix
+  mode: code
+  access: none
+  title: AI video clip solved into a Blender rig
+  title_zh: AI 视频反解成 Blender 骨骼动画
+  url: https://x.com/KHvostikk/status/2119939061049889130
+  author: KHvostikk
+  author_name: Konstantin Zolozhkov
+  platform: x
+  date: '2026-11-09'
+  description: A color-segmented mannequin moves with a sword in a Seedance clip while a grey Blender figure beside it repeats each pose, recovered from that footage with Claude Fable 5.2.
+  description_zh: 左侧是 Seedance 生成的分色人偶持剑动作，右侧灰色 Blender 角色同步复现姿势，由 Claude Fable 5.2 从视频中反解出来。
+  craft: Generate the reference clip with each body part in its own flat color, giving the solver clear targets for rebuilding the motion.
+  craft_zh: 让参考视频里每个身体部位用不同纯色，反解 3D 动作时目标清清楚楚。
+  styles:
+  - cg3d
+  tools:
+  - seedance
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119938999607234560/img/8wcjN6FLrXjZCTwQ.jpg
+    video: https://video.twimg.com/amplify_video/2119938999607234560/vid/avc1/480x270/EKMWjvbXhB28AuwF.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119938999607234560/vid/avc1/1280x720/Jy7papY3wnm5f040.mp4?tag=29
+  metrics:
+    bookmarks: 817
+    likes: 1185
+    views: 66353
+- id: ishuagra02-419727
+  model: claude-fable
+  version: '5.5'
+  category: self
+  mode: code
+  access: none
+  title: A 3D cartoon day in Claude's life
+  title_zh: 3D 卡通版 Claude 的一天
+  url: https://x.com/ishuagra02/status/2106045364868419727
+  author: ishuagra02
+  author_name: Ishu Agrawal
+  platform: x
+  date: '2026-10-02'
+  description: A boxy orange mascot wakes to a 7:00 alarm, queues for a train, sits among rows of identical copies, then visits a lab where a scientist resets its limits and pats it, before letting out a sigh. The post credits Fable 5.5, a version Anthropic has not released.
+  description_zh: 橙色方块小家伙早上 7 点被闹钟叫醒，排队赶车，坐进满是分身的工位大厅，又在实验室被研究员重置额度、摸摸头，最后叹了口气。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Giving morning, work and night their own color worlds marks the passage of time without narration.
+  craft_zh: 早晨、上班、夜晚各用一套色调，不靠旁白也知道时间在走。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106045285017268224/img/Yr994w97L5tMD6u1.jpg
+    video: https://video.twimg.com/amplify_video/2106045285017268224/vid/avc1/480x270/_sHlvwv3ApDGNU_Z.mp4?tag=29
+    duration: 91
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106045285017268224/vid/avc1/1280x720/hFrN1Yzarx8cPSTk.mp4?tag=29
+  metrics:
+    bookmarks: 630
+    likes: 1576
+    views: 104184
+- id: lexnlin-977333
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Flight from violet bud to meadow and clouds
+  title_zh: 从紫色花苞一路飞到云端花海
+  url: https://x.com/LexnLin/status/2119880654858977333
+  author: LexnLin
+  author_name: Leon Lin
+  platform: x
+  date: '2026-11-09'
+  description: The camera drifts from a violet flower bud among soft specks of light to a wind-swept meadow and finally high above billowing clouds. The creator made it in about half an hour with Fable 5.2 and several Opus 5.5 subagents.
+  description_zh: 镜头从飘着光点的紫色花苞，移到风吹起伏的草地，最后升到翻卷的云层之上。作者用 Fable 5.2 加几个 Opus 5.5 子代理，大约半小时做完。
+  craft: Splitting a scene build between one lead model and a few subagents can deliver a lush nature fly-through quickly.
+  craft_zh: 主模型带几个子代理分头搭场景，很快就能做出层次丰富的自然飞行镜头。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119880037172146176/img/KfYiYvUz5T6HE_2d.jpg
+    video: https://video.twimg.com/amplify_video/2119880037172146176/vid/avc1/480x270/LrVBi5MoRAHZggnf.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119880037172146176/vid/avc1/1280x720/JI1pU0GfukSgtX28.mp4?tag=29
+  metrics:
+    bookmarks: 527
+    likes: 1641
+    views: 150790
+- id: vib3coded-505627
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Glass-lens volume slider over a pixel room
+  title_zh: 玻璃旋钮划过像素小屋的音量条
+  url: https://x.com/vib3coded/status/2119876781700505627
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-11-09'
+  description: Dragging a glassy knob along a pill-shaped volume bar magnifies and bends a tiny pixel-art room with a cat inside. The creator reports Fable 5.2 needed ten minutes and $8.43 to make it.
+  description_zh: 拖动胶囊形音量条上的玻璃旋钮，里面带猫咪的像素小屋跟着被放大、折射。作者称 Fable 5.2 花 10 分钟、8.43 美元就做出来了。
+  craft: A refracting glass handle over detailed pixel art turns a plain control into a toy.
+  craft_zh: 控件上盖一块会折射的玻璃，下面铺像素画，普通滑块立刻变得好玩。
+  styles:
+  - pixel
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119876729435033600/img/hVn5e0vHBu5eDnvW.jpg
+    video: https://video.twimg.com/amplify_video/2119876729435033600/vid/avc1/480x270/y4YMI1rsJJ1tnhWT.mp4?tag=29
+    duration: 13
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119876729435033600/vid/avc1/1280x720/ORSoXbPywRDNKOEQ.mp4?tag=29
+  metrics:
+    bookmarks: 591
+    likes: 1124
+    views: 112047
+- id: crtvteknologist-606617
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Password strength shown as a growing pixel castle
+  title_zh: 密码越强，像素城堡越坚固
+  url: https://x.com/crtvTeknologist/status/2119894073024606617
+  author: crtvTeknologist
+  author_name: FinkTheArtist
+  platform: x
+  date: '2026-11-09'
+  description: As the typed password gets stronger, a pixel landscape upgrades from open field to wooden palisade to a stone castle guarded by a dragon. It is a playful input widget built with Fable 5.2.
+  description_zh: 密码越输越复杂，像素场景就从空地变成木栅栏，再升级成有巨龙守卫的石头城堡。这是用 Fable 5.2 做的趣味输入框。
+  craft: Mapping a dull metric onto a game-like build-up makes people want to max it out.
+  craft_zh: 把枯燥的强度指标做成盖城堡的过程，让人忍不住想输到满级。
+  styles:
+  - pixel
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119894021472473089/img/8ioC_TfaPGYPa7ip.jpg
+    video: https://video.twimg.com/amplify_video/2119894021472473089/vid/avc1/320x320/U4agqFBzxRAVKAPs.mp4?tag=29
+    duration: 18
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119894021472473089/vid/avc1/720x720/juC0dy46hpHAp834.mp4?tag=29
+  metrics:
+    bookmarks: 493
+    likes: 1596
+    views: 94963
+  code_url: https://github.com/finktheartist/pixel-worlds
+  demo_url: https://pixel-worlds.vercel.app/keep/
+- id: higgsfield_ai-490135
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Rigged zombie hand crawls, flips and gestures
+  title_zh: 绑好骨骼的僵尸手爬行翻跟头
+  url: https://x.com/higgsfield_ai/status/2119893970897490135
+  author: higgsfield_ai
+  author_name: Higgsfield AI 🧩
+  platform: x
+  date: '2026-11-09'
+  description: A cartoon-green zombie hand arches like a spider, backflips and signals while side panels show its control rig. Higgsfield's demo says Claude Fable 5.2 modeled, rigged and animated it in Blender.
+  description_zh: 卡通绿色僵尸手像蜘蛛一样拱起、后空翻、打手势，侧栏同步显示控制骨架。Higgsfield 的演示称建模、绑定和动画都由 Claude Fable 5.2 在 Blender 里完成。
+  craft: Showing the control rig beside each move makes the animation mechanics easy to study.
+  craft_zh: 每个动作旁边并排放控制骨架，怎么动起来的看得很清楚。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119888131575205888/img/ViCOXYAxNqLvTClP.jpg
+    video: https://video.twimg.com/amplify_video/2119888131575205888/vid/avc1/480x270/F0YIwWl4gIM3IQpu.mp4?tag=29
+    duration: 19
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119888131575205888/vid/avc1/1280x720/BWskGBt9L0lddyME.mp4?tag=29
+  metrics:
+    bookmarks: 720
+    likes: 951
+    views: 67255
+- id: mrtacticalx-542439
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Glass pool scene at sunset and night, compared
+  title_zh: 玻璃泳池日落夜景：双模型对比
+  url: https://x.com/MrTacticalX/status/2119955647542542439
+  author: MrTacticalX
+  author_name: Mr Tactical
+  platform: x
+  date: '2026-11-10'
+  description: Two 3D glass pools with toy ships and floats run in parallel through day, dusk and lit night water, Opus 5.5 on top and Fable 5.2 below. The creator says Fable needed more time and about four times the money, yet its evening looks were far better.
+  description_zh: 两个放着玩具船和浮圈的 3D 玻璃泳池同步展示白天、日落和亮灯夜景，上面是 Opus 5.5，下面是 Fable 5.2。作者称 Fable 更慢、花费约四倍，但日落和夜景明显更好。
+  craft: Taking one scene through day, dusk and night exposes differences in lighting and water.
+  craft_zh: 同一个场景过一遍白天、黄昏和夜晚，灯光和水面的差距马上显出来。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119955491941949440/img/MgczBx8mkoU_O4Jy.jpg
+    video: https://video.twimg.com/amplify_video/2119955491941949440/vid/avc1/320x360/N1cMxUXLwbx5VtDB.mp4?tag=29
+    duration: 30
+    width: 1080
+    height: 1216
+    video_hd: https://video.twimg.com/amplify_video/2119955491941949440/vid/avc1/720x810/XUFR1QqZn0gVMkK5.mp4?tag=29
+  metrics:
+    bookmarks: 463
+    likes: 1482
+    views: 223018
+- id: 0xkense1-582566
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: partial
+  title: One raw mesh rigged into a game hero, compared
+  title_zh: 粗模绑成游戏角色：双模型对比
+  url: https://x.com/0xKense1/status/2119916096098582566
+  author: 0xKense1
+  author_name: Kensei
+  platform: x
+  date: '2026-11-09'
+  description: Parallel turntables take a single Tripo mesh through cleanup, a 25-bone skeleton and a sword-and-shield finish, with code scrolling underneath. Fable 5.2 and Opus 5.5 are weighed on time and API cost.
+  description_zh: 左右两组转台展示同一个 Tripo 粗模如何清理、绑 25 根骨骼、配上剑盾，下方滚动着代码。作者对比了 Fable 5.2 和 Opus 5.5 的耗时和费用。
+  craft: Make the model verify its rig with numbers, such as grip distance, eye count and cape stretch limits.
+  craft_zh: 让模型用数字自查绑定结果，比如握剑偏差、眼睛数量、披风拉伸上限。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119915735342346241/img/qDheqtUrhsvmJ7Dy.jpg
+    video: https://video.twimg.com/amplify_video/2119915735342346241/vid/avc1/480x270/wXKEN-HPjCgxFwDu.mp4?tag=29
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119915735342346241/vid/avc1/1280x720/lKqy2AQUHdzFjGvq.mp4?tag=29
+  metrics:
+    bookmarks: 826
+    likes: 548
+    views: 54426
+- id: ishuagra02-594134
+  model: claude-fable
+  version: ''
+  category: music
+  mode: code
+  access: none
+  title: Claude mascot performs a beat-synced style montage
+  title_zh: Claude 吉祥物踩点换场景
+  url: https://x.com/ishuagra02/status/2106369929813594134
+  author: ishuagra02
+  author_name: Ishu Agrawal
+  platform: x
+  date: '2026-10-03'
+  description: The little orange mascot drafts at a tiny desk, bursts into a comic sunburst and flings paint around a canvas labelled a masterpiece, cutting in time with the music. The post calls the model Fable 5.5, a version Anthropic has not released.
+  description_zh: 橙色小吉祥物先在小书桌前写字，又冲进漫画放射背景，最后泼着颜料完成一幅“杰作”，画面踩着节拍切换。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Give each beat its own set and big word label so the rhythm is visible as well as audible.
+  craft_zh: 每一拍换一个布景、配一个大字标签，节奏不光听得到，还看得见。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - soundtrack
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106125175821389824/img/g6YosFFGjYb6Twxr.jpg
+    video: https://video.twimg.com/amplify_video/2106125175821389824/vid/avc1/480x270/i7NorE1dFc36wiCN.mp4?tag=29
+    duration: 51
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2106125175821389824/vid/avc1/1280x720/gDvhk2UnUdv1GLHB.mp4?tag=29
+  metrics:
+    bookmarks: 550
+    likes: 1321
+    views: 78562
+- id: scottstts-243871
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Glowing turquoise river winding through the night
+  title_zh: 夜色里泛着蓝绿荧光的河
+  url: https://x.com/scottstts/status/2112601036804243871
+  author: scottstts
+  author_name: Scott
+  platform: x
+  date: '2026-10-20'
+  description: A luminous blue-green river churns between dark banks in a browser-rendered night scene with sound. The post credits Claude Fable 5.5, a version Anthropic has not released.
+  description_zh: 蓝绿色的发光河水在漆黑两岸间翻涌，夜景配着声音在浏览器里渲染。原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Keep everything but the water nearly black, so its glow does all the lighting and the flow reads clearly.
+  craft_zh: 除了水几乎全部压黑，让水光成为唯一光源，流动的纹理一目了然。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112600097775099904/img/LYxvyeF0aU5ZNVMa.jpg
+    video: https://video.twimg.com/amplify_video/2112600097775099904/vid/avc1/430x270/NTQ_1i0gdiEwoMDQ.mp4?tag=29
+    duration: 54
+    width: 3596
+    height: 2256
+    video_hd: https://video.twimg.com/amplify_video/2112600097775099904/vid/avc1/1146x720/Pa8iQ6GC-3r_wZRT.mp4?tag=29
+  metrics:
+    bookmarks: 474
+    likes: 1333
+    views: 53269
+- id: seeconvm-987018
+  model: claude-fable
+  version: '5.5'
+  category: action
+  mode: code
+  access: partial
+  title: 'Code-only anime short: blocky hero stops a meteor'
+  title_zh: 纯代码动画：方块英雄拦下陨石
+  url: https://x.com/seeconvm/status/2119052317227987018
+  author: seeconvm
+  author_name: seeco
+  platform: x
+  date: '2026-11-07'
+  description: A square orange mascot goes from a sunny seaside town into a giant-robot showdown with a falling meteor, in cel-shaded shots. Six parallel agent teams coded 36 shots without image or video models; the post credits Claude Fable 5.5, a version Anthropic has not released.
+  description_zh: 橙色方块主角从晴朗的海边小镇出发，化身巨大机甲迎向坠落的陨石，全片赛璐璐画风。六个并行 Agent 小组写出 36 个镜头，没用任何图像或视频模型；原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Split the shot list among parallel agent teams and give each an art-director reviewer to hold the look together.
+  craft_zh: 镜头分给多个并行小组，每组配一个美术总监做审核，画风才能统一。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118987638866591744/img/gjrzAXFyvF8gcjDD.jpg
+    video: https://video.twimg.com/amplify_video/2118987638866591744/vid/avc1/480x270/ZOkGpUmJMwKYcCbm.mp4?tag=29
+    duration: 82
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118987638866591744/vid/avc1/1280x720/GT3yarPOmIxhb5Am.mp4?tag=29
+  metrics:
+    bookmarks: 610
+    likes: 715
+    views: 55897
+  code_url: https://github.com/seeconever/megaclawd
+- id: chrisgpt-212910
+  model: claude-fable
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Painterly Clockwork Frog Sparks to Life in a Workshop
+  title_zh: 作坊里通电苏醒的机械青蛙
+  url: https://x.com/ChrisGPT/status/2117381015069212910
+  author: ChrisGPT
+  author_name: Chris
+  platform: x
+  date: '2026-11-02'
+  description: A brass mechanical frog on a cluttered bench crackles with blue electricity before a heavy wooden arm slams down, in a painted look animated on twos. The creator says Fable 5.5 modeled, textured, rendered and scored it from one prompt, with no GPU or outside assets.
+  description_zh: 黄铜机械蛙蹲在堆满零件的工作台上，身上窜起蓝色电弧，随后一根木臂重重砸下，画风像手绘，按一拍二做动画。作者称 Fable 5.5 只凭一条提示词就完成建模、贴图、渲染和声音，没用 GPU 和外部素材。
+  craft: Painted textures, drawn effects and animation on twos give code-built 3D the feel of a stylized handmade film.
+  craft_zh: 手绘贴图、手画特效加一拍二节奏，让代码搭的三维有了风格化手作动画的味道。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - soundtrack
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117380949671292928/img/rqCTh_0GR66cOsbO.jpg
+    video: https://video.twimg.com/amplify_video/2117380949671292928/vid/avc1/480x270/ebgm7x3lk08CS8em.mp4?tag=29
+    duration: 9
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2117380949671292928/vid/avc1/1280x720/LVFhDsHXIq5p7b5F.mp4?tag=29
+  metrics:
+    bookmarks: 389
+    likes: 1103
+    views: 97301
+- id: blueemi99-900621
+  model: claude-fable
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Pixel Platformer With Programming Bugs as Bosses
+  title_zh: 像素闯关里把代码Bug当首领打
+  url: https://x.com/blueemi99/status/2107108802440900621
+  author: blueemi99
+  author_name: bluedev
+  platform: x
+  date: '2026-10-05'
+  description: 'A small orange hero hops glowing platforms and takes on bosses drawn from coding woes: a null value, a leak and a monolith that resents refactoring. Built in one shot and playable as a Claude artifact; the post credits Fable 5.5, a version Anthropic has not released.'
+  description_zh: 橙色小主角在发光平台间跳跃，对手全是程序员的噩梦：空指针、内存泄漏，还有抗拒重构的单体巨石。一次生成，可以在 Claude 的作品页上直接玩；原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Turn everyday developer pains into named bosses with one-line taunts to give a simple platformer character.
+  craft_zh: 把开发者的日常痛点做成带台词的首领，简单的平台跳跃立刻有了性格。
+  styles:
+  - pixel
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107108711537745920/img/0e0hH7adfbKywwB8.jpg
+    video: https://video.twimg.com/amplify_video/2107108711537745920/vid/avc1/480x270/AU21c_qaer2O7U87.mp4?tag=29
+    duration: 84
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2107108711537745920/vid/avc1/1280x720/rrI5TCv5HWjXmRev.mp4?tag=29
+  metrics:
+    bookmarks: 394
+    likes: 953
+    views: 70536
+- id: hyuki-993504
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: post
+  title: Mirrored triangle unfolds into a group theory tour
+  title_zh: 三角形照镜子，照出群论之美
+  url: https://x.com/hyuki/status/2120029845572993504
+  author: hyuki
+  author_name: 結城浩 / Hiroshi Yuki
+  platform: x
+  date: '2026-11-10'
+  description: Repeated reflections of a triangle fill the plane, then curve into a hyperbolic disc and nested circle gaskets, with Japanese captions naming each step. Claude Code with Fable 5.2 generated both picture and music purely in code from one short request.
+  description_zh: 一个三角形不断镜像铺满平面，再变成双曲圆盘和层层嵌套的阿波罗尼奥斯垫片，每一步配日文说明。Claude Code 用 Fable 5.2 按一句话要求，纯代码生成了画面和音乐。
+  craft: Build the whole piece on one rule, reflection, and change an angle or add a mirror to open each new chapter.
+  craft_zh: 整支片子只用“镜像”一条规则，改个角度或多加一面镜子就翻出新章节。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  - transition
+  tools:
+  - claude-code
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120029075490451456/img/LakXkRETvZVXQA8b.jpg
+    video: https://video.twimg.com/amplify_video/2120029075490451456/vid/avc1/480x270/KWLgmWM2-9cU_Ehk.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120029075490451456/vid/avc1/1280x720/30m04ZzeGl3Bv-DB.mp4?tag=29
+  metrics:
+    bookmarks: 40
+    likes: 106
+    views: 12028
+- id: ahmedmadkhli-859692
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: partial
+  title: What if the Moon vanished, in Arabic
+  title_zh: 阿拉伯语动画：如果月亮消失了
+  url: https://x.com/AhmedMadkhli/status/2119949792314859692
+  author: AhmedMadkhli
+  author_name: 🇸🇦🇸🇦AHMED MADKHALI
+  platform: x
+  date: '2026-11-10'
+  description: A vertical motion piece with animated Arabic titles shows nights sinking into darkness, sea turtle hatchlings losing their way and a planet tipping between drought and ice. Claude Fable 5.2 wrote the drawings, lettering and music in code from one idea.
+  description_zh: 竖屏动画配阿拉伯语动态字幕：夜空陷入漆黑、小海龟迷路、地球在干旱和冰封间摇摆。作者只给一个点子，Claude Fable 5.2 用代码写出画面、文字和配乐。
+  craft: Give each consequence its own titled card with one simple illustration so a what-if reads at a glance.
+  craft_zh: 每个后果单独一屏，一句标题配一个简洁插图，假设题一眼看懂。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - vertical
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119949723285041152/img/QNXu8IiyJr8j5Z1U.jpg
+    video: https://video.twimg.com/amplify_video/2119949723285041152/vid/avc1/320x568/d0F85dEFddhnBoJB.mp4?tag=29
+    duration: 30
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119949723285041152/vid/avc1/720x1280/sfb-gQYoWFvhXXgV.mp4?tag=29
+  metrics:
+    bookmarks: 63
+    likes: 84
+    views: 9177
+- id: andriy_uiux-320501
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Hold-to-delete button shreds the invoice file
+  title_zh: 长按删除，发票被碎纸机切碎
+  url: https://x.com/andriy_uiux/status/2120426989702320501
+  author: andriy_uiux
+  author_name: Andrii Boichuk
+  platform: x
+  date: '2026-11-11'
+  description: Two side-by-side takes turn a delete button into a shredder that slices an invoice into strips before confirming it is gone. One version comes from Claude Fable 5.2, the other from Opus 5.5.
+  description_zh: 左右两版把删除按钮做成碎纸机：长按后发票被切成纸条，随后显示已删除。一版出自 Claude Fable 5.2，另一版出自 Opus 5.5。
+  craft: Make a destructive action physical, like a shredder, so users feel what the button will do.
+  craft_zh: 把不可撤销的操作做成看得见的碎纸动作，按下时就知道后果。
+  styles:
+  - motion
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120426952578494464/img/CxJsBp2cZb0FYpTV.jpg
+    video: https://video.twimg.com/amplify_video/2120426952578494464/vid/avc1/480x270/xn9Ur26YThyZRPSB.mp4?tag=29
+    duration: 7
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120426952578494464/vid/avc1/1280x720/ns_sKQtuSo_ztYJ2.mp4?tag=29
+  metrics:
+    bookmarks: 51
+    likes: 102
+    views: 16166
+- id: luminabench-657696
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Voxel Pagoda on a Floating Blossom Island
+  title_zh: 浮空樱花岛上的体素佛塔
+  url: https://x.com/LuminaBench/status/2119907096636657696
+  author: LuminaBench
+  author_name: Lumina
+  platform: x
+  date: '2026-11-09'
+  description: 'Claude Fable 5.2 built a voxel diorama titled Sakura Pagoda: a five-story tower on a floating island thick with pink blossom trees, with preset viewpoints and time-of-day lighting.'
+  description_zh: Claude Fable 5.2 生成的体素场景「Sakura Pagoda」：五重塔立在开满樱花的浮空小岛上，可以切换观景点和一天中的不同时段。
+  craft: Named viewpoint presets and time-of-day buttons turn a static voxel build into a place you can tour.
+  craft_zh: 加上命名观景点和早晚时段切换，静态体素模型就成了可以游览的场景。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119906290478559232/img/XRPUbu3HLN4EVbll.jpg
+    video: https://video.twimg.com/amplify_video/2119906290478559232/vid/avc1/396x270/Frh7K_8Lagi4oWsc.mp4?tag=29
+    duration: 47
+    width: 1880
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2119906290478559232/vid/avc1/1056x720/Mu1Vvu-rmCDq4oMT.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 103
+    views: 4698
+- id: bubblebrain-332057
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Little Man Climbs a Ladder to the Moon
+  title_zh: 小人架梯子爬上月亮的动画故事
+  url: https://x.com/BubbleBrain/status/2117629531733332057
+  author: BubbleBrain
+  author_name: BubbleBrain
+  platform: x
+  date: '2026-11-03'
+  description: 'A two-minute storybook cartoon: a small character in a knit cap crosses a night-time city, past a lit avenue and a building site, and climbs a ladder to a moon with a sleepy face. The post credits Claude Fable 5.5, a version Anthropic has not released.'
+  description_zh: 两分钟绘本风动画：戴毛线帽的小人穿过夜晚的城市，经过亮灯的大街和工地，架梯子爬向一个带睡脸的月亮。原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: A flat storybook palette of deep blue night and warm yellow moon keeps the whole tale readable at a glance.
+  craft_zh: 深蓝夜色配暖黄月亮的扁平绘本色调，让整个故事一眼就看得懂。
+  styles:
+  - illustration
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117624291684462592/img/4PYHqMjXN3RSj-J4.jpg
+    video: https://video.twimg.com/amplify_video/2117624291684462592/vid/avc1/360x270/frMfDB8cMWoAcT4Q.mp4?tag=29
+    duration: 134
+    width: 1440
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2117624291684462592/vid/avc1/960x720/rH_GJLe5NzfzfhSS.mp4?tag=29
+  metrics:
+    bookmarks: 41
+    likes: 116
+    views: 8098
+- id: yanqingcheng-269728
+  model: claude-fable
+  version: '5.5'
+  category: history
+  mode: code
+  access: partial
+  title: Ancient Seikilos Song Retold as a JavaScript Animation
+  title_zh: 代码动画讲述古希腊塞基洛斯墓志铭
+  url: https://x.com/YanqingCheng/status/2106158746938269728
+  author: YanqingCheng
+  author_name: Qing
+  platform: x
+  date: '2026-10-02'
+  description: Invited to pick a human thing worth celebrating, the model chose the Seikilos epitaph and animated its letters being carved, copied and sung, all from JavaScript in one small HTML file. The post credits Claude Fable 5.5, a version Anthropic has not released.
+  description_zh: 让模型自选一件人类身上值得赞叹的事来做动画，它选了塞基洛斯墓志铭：刻字、拓印、传唱依次呈现，画面和音乐全由单个 HTML 里的 JavaScript 生成。原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Let the model choose the subject, then pair a short caption with each physical step so the film builds a clear emotional arc.
+  craft_zh: 让模型自己选题，再给刻字、拓印每一步配一句字幕，短片就有了清晰的情感走向。
+  styles:
+  - illustration
+  techniques:
+  - soundtrack
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106157390303215616/img/v29v6YNcFYtmQrFM.jpg
+    video: https://video.twimg.com/amplify_video/2106157390303215616/vid/avc1/480x270/4lAsK3NTjzM7y3jw.mp4?tag=29
+    duration: 200
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106157390303215616/vid/avc1/1280x720/i4FTs0aaaSPP-AAm.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 101
+    views: 6092
+- id: beyondwudan-957122
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Spacecraft Unfurls a Golden Flower Array in Orbit
+  title_zh: 轨道飞船展开金色花形帆板
+  url: https://x.com/beyondwudan/status/2109432722250957122
+  author: beyondwudan
+  author_name: sudo
+  platform: x
+  date: '2026-10-11'
+  description: 'A Three.js scene in one HTML file: a ringed spacecraft drifts above Earth, the view closes in on its hardware, and golden honeycomb panels spread like petals. The creator credits Claude Fable 5.5.'
+  description_zh: 单个 HTML 文件里的 Three.js 场景：带环的飞船掠过地球上空，镜头贴近船体结构，随后金色蜂窝帆板像花瓣一样张开。作者称用 Claude Fable 5.5 制作。
+  craft: Saving one large unfolding structure for the end gives a slow space flythrough a payoff.
+  craft_zh: 把大型结构展开留到最后，缓慢的太空巡航就有了高潮。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109429069217746944/img/IXibS5v7Axcxt16t.jpg
+    video: https://video.twimg.com/amplify_video/2109429069217746944/vid/avc1/480x270/dp0kWQY_hC6rsuox.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2109429069217746944/vid/avc1/1280x720/mZRRfUe7YvpkGA1D.mp4?tag=29
+  metrics:
+    bookmarks: 35
+    likes: 108
+    views: 6259
+- id: marcthecreatorr-054072
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Golden sailing ship adrift among clouds and sea
+  title_zh: 云海间的金色帆船与船长室
+  url: https://x.com/marcthecreatorr/status/2119890973560054072
+  author: marcthecreatorr
+  author_name: Marcel
+  platform: x
+  date: '2026-11-09'
+  description: A golden galleon sails among towering clouds over a glassy sea, from bright day to violet dusk, with a visit to its furnished cabin. It was built in Three.js without Blender or outside assets, in about 38 minutes of Claude Code work.
+  description_zh: 金色大帆船在高耸云朵间驶过镜面般的海面，天色从明亮白昼转到紫色黄昏，还能进到布置好的船舱看看。整个场景用 Three.js 写出，没借助 Blender 或外部模型，在 Claude Code 里跑了约 38 分钟。
+  craft: Cutting from the whole ship to a furnished cabin gives a code-built scene depth beyond one hero model.
+  craft_zh: 从整船切进布置好的船舱，纯代码场景就不只是摆一个模型。
+  styles:
+  - cg3d
+  - fantasy
+  tools:
+  - threejs
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119890640389451776/img/BuVhJINpXegcG9u4.jpg
+    video: https://video.twimg.com/amplify_video/2119890640389451776/vid/avc1/604x270/AoU2QhtDnRfGIM2A.mp4?tag=29
+    duration: 53
+    width: 1920
+    height: 858
+    video_hd: https://video.twimg.com/amplify_video/2119890640389451776/vid/avc1/1610x720/ATpCT0MYvrWCA64e.mp4?tag=29
+  metrics:
+    bookmarks: 32
+    likes: 111
+    views: 5629
+- id: aura_uniiiii-026403
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Pelican pedals from single cell to cosmos
+  title_zh: 鹈鹕从单细胞一路骑到宇宙
+  url: https://x.com/aura_uniiiii/status/2133025485601026403
+  author: aura_uniiiii
+  author_name: Mimo🍀
+  platform: x
+  date: '2026-12-16'
+  description: A cycling pelican rides a timeline from a single cell in a primordial sea to present-day waves and out into a glittering galaxy, with an era bar tracking progress. The post calls it a Fable 5.5 gray test; Anthropic has not released that version.
+  description_zh: 骑单车的鹈鹕沿时间轴从原始海洋里的单细胞一路骑到今天的海面，最后冲进星河，左上角的年代条一直在走。原帖写的是 Fable 5.5 灰测，Anthropic 并没有发布过这个版本。
+  craft: One recurring character plus a visible era counter makes an eons-long montage read as a single journey.
+  craft_zh: 一个贯穿全片的主角加年代计数器，跨越亿万年也像一趟旅程。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - transition
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133025253886746624/img/IlTge2-2kwOqfShl.jpg
+    video: https://video.twimg.com/amplify_video/2133025253886746624/vid/avc1/480x270/yDZVU1klkZelzqQ4.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2133025253886746624/vid/avc1/1280x720/gqdIHrdcj4-ZQeR4.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 116
+    views: 16185
+- id: tamaandchoco-529987
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: partial
+  title: Gacha reveal animation upgraded by a second model
+  title_zh: 换个模型打磨出的抽卡演出
+  url: https://x.com/tamaandchoco/status/2120077392794529987
+  author: tamaandchoco
+  author_name: たまちょこ@
+  platform: x
+  date: '2026-11-10'
+  description: Side-by-side mobile gacha sequences show a character entrance, card grids and a glowing envelope, with the Opus 5.5 version on the left and Fable 5.2's reworked one on the right.
+  description_zh: 左右对照的手游抽卡动画：角色登场、卡片网格、发光信封开启。左边是 Opus 5.5 原版，右边是 Fable 5.2 用超高思考强度改过的版本。
+  craft: Hand a working draft to a second model with a max-excitement goal and up to three self-review rounds on sound and effects.
+  craft_zh: 把初版交给另一个模型，要求做到最让人上头，音效和特效最多自查迭代 3 轮。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - compare
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120077333906563073/img/J1J_J58OANmTKhWT.jpg
+    video: https://video.twimg.com/amplify_video/2120077333906563073/vid/avc1/320x380/7rpSOuYeDAax_s4t.mp4?tag=29
+    duration: 45
+    width: 1080
+    height: 1288
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120077333906563073/vid/avc1/720x858/TM8RdI1zJ-rojd3v.mp4?tag=29
+  metrics:
+    bookmarks: 287
+    likes: 356
+    views: 44054
+- id: ziwenxu_-741045
+  model: claude-fable
+  version: '5.5'
+  category: history
+  mode: code
+  access: post
+  title: Code-drawn history of civilization from cave art to today
+  title_zh: 从洞穴壁画到今天的代码版文明史
+  url: https://x.com/ziwenxu_/status/2105983571848741045
+  author: ziwenxu_
+  author_name: Ziwen
+  platform: x
+  date: '2026-10-02'
+  description: A three-minute reel with chapter cards travels from red cave paintings and carved glyphs through printed pages and smoking factories to the Moon and Earth now, all generated in code from a one-line challenge. The post credits Claude Fable 5.5, a version Anthropic has not released.
+  description_zh: 三分钟短片用章节卡串起赭红岩画、石刻象形文字、印刷书页、冒烟的工厂、月面和此刻的地球，画面全部由代码生成，给模型的只有一句挑战。原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: A consistent chapter-card system gives a sprawling timeline a clear spine and rhythm.
+  craft_zh: 统一版式的章节卡给超长时间线搭出清晰的骨架和节奏。
+  styles:
+  - motion
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105974025167982592/img/FOfKC5764KT75uQi.jpg
+    video: https://video.twimg.com/amplify_video/2105974025167982592/vid/avc1/480x270/8f3_l-H_jIJ-DX7s.mp4?tag=29
+    duration: 186
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105974025167982592/vid/avc1/1280x720/tF6K0opiR41DL0Q4.mp4?tag=29
+  metrics:
+    bookmarks: 219
+    likes: 424
+    views: 45626
+- id: amirmushich-564844
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Macro film of a compact synth with phone-recorded foley
+  title_zh: 合成器微距短片配手机实录音效
+  url: https://x.com/AmirMushich/status/2119903338078564844
+  author: AmirMushich
+  author_name: AmirMušić
+  platform: x
+  date: '2026-11-09'
+  description: Glossy close-ups slide across the keys, knobs and round dials of a small synthesizer in the dark. Fable 5.2 worked with Blender and Reaper, using sounds the creator mostly captured on an iPhone.
+  description_zh: 暗场里的微距镜头扫过小型合成器的按键、旋钮和圆形表盘。Fable 5.2 配合 Blender 和 Reaper 制作，音效大多是作者用 iPhone 录下后交给它的。
+  craft: Give the agent your own recorded clicks and let it place them against the animation for tactile sound.
+  craft_zh: 把自己录的按键声交给 Claude 对到动画上，声音会更有实物触感。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - slowmo
+  - camera
+  - soundtrack
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119902373770334209/img/dbvXER4f0lozPod_.jpg
+    video: https://video.twimg.com/amplify_video/2119902373770334209/vid/avc1/480x270/ZliD4L_fbEtB4pd0.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119902373770334209/vid/avc1/1280x720/S7a4zoOHRQMWdv7F.mp4?tag=29
+  metrics:
+    bookmarks: 219
+    likes: 242
+    views: 82797
+- id: jacobmolbio-178374
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: Shelled crab characters face a phage invasion
+  title_zh: 背着穹窿体壳的小螃蟹遭遇噬菌体
+  url: https://x.com/JacobMolBio/status/2120648796334178374
+  author: JacobMolBio
+  author_name: Jacob
+  platform: x
+  date: '2026-11-11'
+  description: Claude crabs sporting ribbed vault-particle half-shells inhabit a murky microscopic world until phages arrive. Fable 5.2 led Fable and Opus agents writing roughly 28k Python lines for Blender, rendered on fal with ElevenLabs audio.
+  description_zh: 背着条纹穹窿体半壳的 Claude 小螃蟹生活在幽暗的微观世界，直到噬菌体降临。Fable 5.2 带着一队 Fable 和 Opus 智能体写了约 2.8 万行 Python，在 Blender 里搭建，用 fal 云端渲染，音乐和音效来自 ElevenLabs。
+  craft: Give the lead agent another creator's guide as reference, then let it split the Blender short across a team of agents.
+  craft_zh: 先把别人写的制作指南交给主智能体参考，再让它把 Blender 短片分给一队智能体去做。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - blender
+  - python
+  - fal
+  - elevenlabs
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120643700003082240/img/RbJvPs9soaiyXvM1.jpg
+    video: https://video.twimg.com/amplify_video/2120643700003082240/vid/avc1/480x270/csPtYwcB_ctFtFuI.mp4?tag=29
+    duration: 85
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2120643700003082240/vid/avc1/1280x720/18ICOkavQA-yy04V.mp4?tag=29
+  metrics:
+    bookmarks: 238
+    likes: 382
+    views: 22104
+- id: chrisgpt-649086
+  model: claude-fable
+  version: '5.5'
+  category: self
+  mode: code
+  access: partial
+  title: Cathedral musical where Claude sings its own introduction
+  title_zh: Claude 唱圣歌介绍自己的 3D 音乐剧
+  url: https://x.com/ChrisGPT/status/2109570757579649086
+  author: ChrisGPT
+  author_name: Chris
+  platform: x
+  date: '2026-10-12'
+  description: In a dim church a mannequin soloist raises its arms before pews and rows of terminal screens as lyrics appear. A Three.js video with Suno music and ElevenLabs vocals; the post credits Fable 5.5, a version Anthropic has not released.
+  description_zh: 昏暗的教堂里，人偶主唱扬起手臂，面对长椅和一排排终端屏幕，歌词随唱出现。用 Three.js 搭出的 MV，音乐用 Suno，人声用 ElevenLabs；原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Casting a self-introduction as a liturgy unifies lyrics, staging and crowd in one concept.
+  craft_zh: 把自我介绍做成一场礼拜，歌词、舞台和观众都收进同一个概念。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - threejs
+  - suno
+  - elevenlabs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109570463886151680/img/z20ErD5AveU0iqrF.jpg
+    video: https://video.twimg.com/amplify_video/2109570463886151680/vid/avc1/480x270/KBeAwcoE_Wz5hYos.mp4?tag=29
+    duration: 76
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2109570463886151680/vid/avc1/1280x720/Y4DW3aeIqnC1qyr0.mp4?tag=29
+  metrics:
+    bookmarks: 188
+    likes: 501
+    views: 27135
+- id: gigabit_million-670630
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: AI concept video rebuilt as a playable boss fight
+  title_zh: AI 视频改造成可玩的巨龙首领战
+  url: https://x.com/gigabit_million/status/2120083155281670630
+  author: gigabit_million
+  author_name: ギガビット@ゲームつくるひと
+  platform: x
+  date: '2026-11-10'
+  description: Two browser games made from the same 15-second Gemini Omni RPG clip run side by side, an Opus 5.5 version and a Fable 5.2 remake, each fighting a dragon through to the finishing move. All the 3D models are built in code.
+  description_zh: 两个浏览器游戏左右并排，蓝本是同一段 15 秒的 Gemini Omni RPG 风格视频：左边是 Opus 5.5 版，右边是 Fable 5.2 重制版，都是打巨龙，最后放大招收尾。3D 模型全部用代码生成。
+  craft: Use a generated concept clip as the visual spec, then ask a coding model to rebuild it as an interactive scene.
+  craft_zh: 先用视频模型生成概念片当视觉稿，再让代码模型把它还原成可交互场景。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - compare
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120082935139414016/img/qwRXD8EMsYmRzaVi.jpg
+    video: https://video.twimg.com/amplify_video/2120082935139414016/vid/avc1/480x270/4f5DHjwfqCYvZf45.mp4?tag=29
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120082935139414016/vid/avc1/1280x720/6Ibr-RApz4PAUsLb.mp4?tag=29
+  metrics:
+    bookmarks: 199
+    likes: 326
+    views: 82456
+- id: seanaiux-505512
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: partial
+  title: Pixel-art toggle swaps moonlit night for sunny reef
+  title_zh: 像素开关从月夜切到明亮海底
+  url: https://x.com/seanaiux/status/2119888254753505512
+  author: seanaiux
+  author_name: Sean Galt
+  platform: x
+  date: '2026-11-09'
+  description: A pill-shaped switch holds a tiny pixel world that flips from a moonlit night view to a bright underwater scene with fish. Fable 5.2 built it, and the creator offers the prompt for free below the post.
+  description_zh: 胶囊形开关里装着一个像素小世界，切换时从月夜画面变成阳光下有鱼的海底。由 Fable 5.2 制作，作者在帖子下方免费给出提示词。
+  craft: Turn a plain light and dark toggle into a tiny living scene whose two states show different worlds.
+  craft_zh: 把普通的明暗开关做成一个活的小场景，两种状态各是一幅画面。
+  styles:
+  - pixel
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119872724013326336/img/oySJpmzYS94Ad8Yw.jpg
+    video: https://video.twimg.com/amplify_video/2119872724013326336/vid/avc1/480x270/mzy6N8uTqDezMNx7.mp4?tag=29
+    duration: 12
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119872724013326336/vid/avc1/1280x720/zD3DRVfzzkPsTZsi.mp4?tag=29
+  metrics:
+    bookmarks: 208
+    likes: 325
+    views: 15270
+- id: anstapnever-014524
+  model: claude-fable
+  version: '5.5'
+  category: action
+  mode: code
+  access: partial
+  title: Cel-shaded anime battle on a planet-ringing city
+  title_zh: 纯 Three.js 渲染的动画大决战
+  url: https://x.com/anstapnever/status/2119772039037014524
+  author: anstapnever
+  author_name: anstap
+  platform: x
+  date: '2026-11-09'
+  description: A 31-shot cel-shaded showdown with a warlord, a capybara and a giant hive ship plays out in a ring-shaped city circling a planet. Six parallel agent teams wrote every frame in Three.js without image or video generators; the post credits Claude Fable 5.5, a version Anthropic has not released.
+  description_zh: 31 个镜头的赛璐璐风大决战：军阀、水豚和巨型蜂巢战舰，舞台是环绕行星的环形城市。6 组智能体并行写出每一帧，全部是 Three.js 代码，没用任何图像或视频生成模型；原帖写的是 Claude Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Split city, sky, characters, effects and sound among parallel agent teams, then check frames for clipping before rendering.
+  craft_zh: 城市、天空、角色、特效和声音分给并行的智能体团队，渲染前逐帧查穿模。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  - camera
+  tools:
+  - threejs
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119770418265612288/img/It8kV_Z-pqhkbeIG.jpg
+    video: https://video.twimg.com/amplify_video/2119770418265612288/vid/avc1/480x270/arekJdtnNGijdY0P.mp4?tag=29
+    duration: 78
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119770418265612288/vid/avc1/1280x720/IGxjPpmzMmyY8w6T.mp4?tag=29
+  metrics:
+    bookmarks: 231
+    likes: 251
+    views: 17308
+  code_url: https://github.com/anstapnever/one-sweep
+- id: mengto-104107
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Isometric dungeon game trailer rebuilt in Blender
+  title_zh: 用 Blender 重建的地牢游戏预告片
+  url: https://x.com/MengTo/status/2121614786245104107
+  author: MengTo
+  author_name: Meng To
+  platform: x
+  date: '2026-11-14'
+  description: A torch-lit fantasy dungeon plays out from a high angle, with adventurers on flagstones and a glowing ritual circle. Fable 5.2 remade a three.js game trailer inside Blender in a few hours, with the creator's usual setup of Fable directing Opus 5.5 agents.
+  description_zh: 俯视镜头下是一座火把照亮的奇幻地牢，冒险者站在石板地上，中央有发光的法阵。作者让 Fable 5.2 把原本用 three.js 做的游戏预告片搬进 Blender 重做，几个小时就完成了；他平时让 Fable 统筹、Opus 5.5 子代理动手。
+  craft: Let a mid-effort orchestrator direct high-effort builder agents, and move heavy scenes to a cloud GPU so your laptop stops limiting detail.
+  craft_zh: 让中等强度的模型当调度、高强度子代理动手，重场景放到云端 GPU 上跑，细节不再受笔记本限制。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - multishot
+  tools:
+  - blender
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121611014877880320/img/TGAbhQyCejUQHOa6.jpg
+    video: https://video.twimg.com/amplify_video/2121611014877880320/vid/avc1/480x270/VIoPP_ryUAoPjtH0.mp4?tag=29
+    duration: 57
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2121611014877880320/vid/avc1/1280x720/nZ4G_afTZhRd5Ig-.mp4?tag=29
+  metrics:
+    bookmarks: 572
+    likes: 500
+    views: 33303
+- id: notjazii-239010
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Code-only montage of a hopeful post-AGI Earth
+  title_zh: 纯代码画出 AGI 之后的温柔地球
+  url: https://x.com/notjazii/status/2117221957104239010
+  author: notjazii
+  author_name: J A Z I I
+  platform: x
+  date: '2026-11-02'
+  description: Sunrise over the planet, calm water with gentle captions and a sky full of floating lanterns play as a hopeful glimpse ahead. Asked for something that would feel like AGI, the model made it in roughly an hour using only code and no outside assets; the post calls it Fable 5.5, a version Anthropic has not released.
+  description_zh: 从太空看行星日出，再到浮着淡淡字幕的平静海面和满天天灯，拼成一段对未来的温柔想象。作者让模型做一支能让人感觉 AGI 已经到来的动画，它约一小时纯代码完成，没用任何外部素材；帖子称用的是 Fable 5.5，而 Anthropic 并未发布这一版本。
+  craft: Short, concrete captions about everyday good news make an abstract future feel tangible.
+  craft_zh: 用具体的生活化好消息做字幕，让抽象的未来变得可感。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117220360735313921/img/pc7G7C2JSi71JEOa.jpg
+    video: https://video.twimg.com/amplify_video/2117220360735313921/vid/avc1/480x270/xfx_YrkPkCPHu9fF.mp4?tag=29
+    duration: 263
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2117220360735313921/vid/avc1/1280x720/8sCTjBM0wApHwJcw.mp4?tag=29
+  metrics:
+    bookmarks: 371
+    likes: 984
+    views: 94914
+- id: rayanabdulcader-181371
+  model: claude-fable
+  version: '5.2'
+  category: social
+  mode: code
+  access: none
+  title: Dock icons become stick figures and brawl
+  title_zh: 程序坞图标变火柴人大打出手
+  url: https://x.com/rayanabdulcader/status/2119995155625181371
+  author: rayanabdulcader
+  author_name: Rayan A Cader
+  platform: x
+  date: '2026-11-10'
+  description: On two mock Mac desktops side by side, the Claude and ChatGPT icons spring to life and fight it out, windows and shortcuts included. Opus 5.5 animated the left side and Fable 5.2, encouraged to go wild, the right, entirely in code.
+  description_zh: 两块并排的 Mac 桌面上，Claude 和 ChatGPT 的图标活了过来，变成火柴人开打，还拿窗口和快捷键玩花样。左边出自 Opus 5.5，右边是放开手脚的 Fable 5.2，全部由代码绘制。
+  craft: Treat desktop furniture such as windows, the dock and shortcuts as props in the fight choreography.
+  craft_zh: 把窗口、程序坞和快捷键这些桌面元素当打斗道具来编排。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119994960141238272/img/7Re5ucIQY9u-t0wZ.jpg
+    video: https://video.twimg.com/amplify_video/2119994960141238272/vid/avc1/320x320/uX3UZ7WvCoEvigqK.mp4?tag=29
+    duration: 56
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119994960141238272/vid/avc1/720x720/2S9E-i3vniKhVykr.mp4?tag=29
+  metrics:
+    bookmarks: 394
+    likes: 828
+    views: 151443
+- id: mindblown_ai-199037
+  model: claude-fable
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Robotaxi drive down San Francisco's crooked Lombard Street
+  title_zh: 无人出租车蜿蜒驶下旧金山九曲花街
+  url: https://x.com/mindblown_ai/status/2106112279079199037
+  author: mindblown_ai
+  author_name: Mindblown 🤯
+  platform: x
+  date: '2026-10-02'
+  description: A driverless white car winds past flower beds and city houses with a speedometer, minimap and ride summary on screen. The browser game is playable online and was made with three.js; the post calls the model Fable 5.5, a version Anthropic has not released.
+  description_zh: 一辆白色无人车绕过花坛和街边房屋，屏幕上有时速、小地图和行程结算。这款能在浏览器里玩的游戏用 three.js 做成；帖子称模型是 Fable 5.5，而 Anthropic 并未发布这一版本。
+  craft: Framing the drive as a paid ride with an end-of-trip summary gives a small demo a clear goal.
+  craft_zh: 把驾驶包装成带结算单的一趟订单，小演示也有了目标。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106111913264611328/img/-gl_fHBWEzxZh4bI.jpg
+    video: https://video.twimg.com/amplify_video/2106111913264611328/vid/avc1/480x270/fyvvr9zXIqGSD4ew.mp4?tag=29
+    duration: 73
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2106111913264611328/vid/avc1/1280x720/IDn-YsBibs90EPMh.mp4?tag=29
+  metrics:
+    bookmarks: 415
+    likes: 751
+    views: 115509
+- id: ivanainai-397550
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Two interactive differential gear demos, side by side
+  title_zh: 差速器交互演示的双模型对比
+  url: https://x.com/ivanainai/status/2119915243321397550
+  author: ivanainai
+  author_name: Ivana
+  platform: x
+  date: '2026-11-09'
+  description: 'Fable 5.2 and Opus 5.5 each built a drivable 3D open differential: the wheels turn at different speeds, the gear train is exposed and an exploded view labels the parts.'
+  description_zh: Fable 5.2 和 Opus 5.5 各做了一个可操作的开放式差速器：两侧车轮转速不同，齿轮传动看得清清楚楚，还能爆炸拆解并标注零件。
+  craft: Pair a live mechanism with mode buttons such as straight, turning and exploded so viewers can test cause and effect.
+  craft_zh: 给机械模型配上直行、转弯、爆炸视图等按钮，让人自己试出因果关系。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119915117575839744/img/OL2wgcgGNRPTEcxj.jpg
+    video: https://video.twimg.com/amplify_video/2119915117575839744/vid/avc1/396x270/HpIJgpFWF6R6IcuK.mp4?tag=29
+    duration: 112
+    width: 1732
+    height: 1176
+    video_hd: https://video.twimg.com/amplify_video/2119915117575839744/vid/avc1/1060x720/tdmBlD6FVRACu8DO.mp4?tag=29
+  metrics:
+    bookmarks: 277
+    likes: 1038
+    views: 70163
+- id: devteamdrew-649662
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Patchwork whale airship sails above the clouds
+  title_zh: 鲸形飞船航行在云海之上
+  url: https://x.com/devteamdrew/status/2118008142403649662
+  author: devteamdrew
+  author_name: DreW
+  platform: x
+  date: '2026-11-04'
+  description: A patchwork whale-shaped airship with painted fins drifts from a pastel sunset into a violet night above the clouds. The creator says Claude Fable 5.5 and teams of agents spent 19 hours drawing every frame in JavaScript and Python, with no image or video models.
+  description_zh: 一艘带彩绘鱼鳍、拼贴感十足的鲸形飞船，从粉彩黄昏飞进云层之上的紫色夜空。作者称 Claude Fable 5.5 带着几组子代理干了 19 小时，每一帧都用 JavaScript 和 Python 代码画出，没用任何图像或视频模型。
+  craft: A flat, limited-palette illustration style keeps code-drawn frames consistent over a long piece.
+  craft_zh: 用扁平限色的插画风，代码画出的长片也能前后统一。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  tools:
+  - python
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/HWSuIBtXoAAOtgO.jpg
+    video: https://video.twimg.com/amplify_video/2117924904053911552/vid/avc1/480x270/mZXAmRNsHULJqlGO.mp4?tag=29
+    duration: 100
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2117924904053911552/vid/avc1/1280x720/Fos3E1cCWALVUbIZ.mp4?tag=29
+  metrics:
+    bookmarks: 418
+    likes: 636
+    views: 52499
+- id: stefan_3d_ai-469189
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Cel-shaded online RPG world with mounts and gliding
+  title_zh: 能骑马能滑翔的卡通网游世界
+  url: https://x.com/Stefan_3D_AI/status/2126307553269469189
+  author: Stefan_3D_AI
+  author_name: Stefan 3D AI
+  platform: x
+  date: '2026-11-27'
+  description: Riders cross cliffs and climb castle steps in a soft-shaded online world with a 265-house city, quests, computer-run players and a glider. Fable 5.2 built it from a blank Unreal Engine 5.9 project on a single cloud machine, handing simple jobs to Opus 5.5, with 119 Tripo models.
+  description_zh: 画风柔和的网游世界里，骑手翻过悬崖、走上城堡台阶，还能滑翔；城里有 265 座房子、任务和 AI 玩家。Fable 5.2 从空白的 Unreal Engine 5.9 工程做起，简单活交给 Opus 5.5，119 个模型来自 Tripo。
+  craft: Let the strongest model architect the project and hand routine tasks to a second one.
+  craft_zh: 让最强的模型当总设计，简单任务分给另一个模型。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126285702489059328/img/0CUUUL-pk_vsKQ7J.jpg
+    video: https://video.twimg.com/amplify_video/2126285702489059328/vid/avc1/480x270/MDj_USDvv_h5kDVK.mp4?tag=29
+    duration: 34
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126285702489059328/vid/avc1/1280x720/n9FS89UOEL-q37Vv.mp4?tag=29
+  metrics:
+    bookmarks: 327
+    likes: 674
+    views: 191800
+- id: blueemi99-599730
+  model: claude-fable
+  version: '5.5'
+  category: self
+  mode: code
+  access: none
+  title: Claude races rival models through staged 3D trials
+  title_zh: 模型闯关对决的三维故事短片
+  url: https://x.com/blueemi99/status/2107129409576599730
+  author: blueemi99
+  author_name: bluedev
+  platform: x
+  date: '2026-10-05'
+  description: A three-minute 3D story pits Claude against Gemini 4 Argon and GPT-6 Astra in staged trials, one about spotting mirages, and sums up near the end with a tongue-in-cheek altitude chart. The creator says Fable 5.5 produced it in a single pass, sound effects included.
+  description_zh: 三分钟的三维闯关故事：Claude 与 Gemini 4 Argon、GPT-6 Astra 一关关比拼，其中一关考分辨幻象，临近结尾用一张带玩笑意味的高度柱状图比高低。作者称整片连同音效由 Fable 5.5 一次生成。
+  craft: Split a head-to-head idea into named trials so a three-minute story has clear chapters.
+  craft_zh: 把对决拆成有名字的几道关卡，三分钟的故事就有了清晰章节。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106429268028735489/img/hCk3B17EKIpNOHx-.jpg
+    video: https://video.twimg.com/amplify_video/2106429268028735489/vid/avc1/480x270/Day5hPZMJ1a5jnFe.mp4?tag=29
+    duration: 180
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106429268028735489/vid/avc1/1280x720/wINotGY75Q3ewNGd.mp4?tag=29
+  metrics:
+    bookmarks: 341
+    likes: 823
+    views: 43236
+- id: 0kncn-543073
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: partial
+  title: Steam train unfolds into a robot in toon style
+  title_zh: 蒸汽火车变身机器人的动画短片
+  url: https://x.com/0kncn/status/2119901782482543073
+  author: 0kncn
+  author_name: Okan Can
+  platform: x
+  date: '2026-11-09'
+  description: A cel-shaded 90-second short follows a steam train through green valleys until it unfolds into a giant robot beside the bridge. From a single prompt, Fable 5.2 modelled everything in Blender and composed the music, with the prompt shared in the replies.
+  description_zh: 90 秒卡通渲染动画：蒸汽列车穿过绿色山谷，最后在桥边展开成巨大机器人。只给一条提示词，Fable 5.2 就在 Blender 里建好全部场景并配了乐，提示词在回复里。
+  craft: Toon shading and flat colour keep a one-prompt Blender short looking consistent.
+  craft_zh: 卡通着色加平涂配色，一条提示词做的 Blender 短片也能风格统一。
+  styles:
+  - cg3d
+  - anime
+  techniques:
+  - soundtrack
+  - transition
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119900741783400450/img/l3alC9B_b6WCNWwz.jpg
+    video: https://video.twimg.com/amplify_video/2119900741783400450/vid/avc1/480x270/VycCbt5O3IFXWezP.mp4?tag=29
+    duration: 90
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119900741783400450/vid/avc1/1280x720/CgdoMP561E_LfS4U.mp4?tag=29
+  metrics:
+    bookmarks: 423
+    likes: 407
+    views: 72726
+- id: anstapnever-397795
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: partial
+  title: Windmill town and lightning robot in painted anime
+  title_zh: 风车小镇与雷电机器人动画短片
+  url: https://x.com/anstapnever/status/2118700618915397795
+  author: anstapnever
+  author_name: anstap
+  platform: x
+  date: '2026-11-06'
+  description: A 92-second anime short moves from a floating island shedding waterfalls to a windmill town and a chunky yellow robot that is struck by lightning and swings on a giant chain, across 43 shots with a synthesized orchestral score. The creator says parallel Fable 5.5 agents rendered it in Blender and Python, with scripts inking and painting the frames and no image or video models.
+  description_zh: 92 秒动画短片：瀑布倾泻的浮空岛、风车小镇，还有被闪电劈中、抓着巨链荡进浪里的敦实黄色机器人，共 43 个镜头，配乐是合成的管弦乐。作者称多个 Fable 5.5 代理并行用 Blender 和 Python 渲染，再由脚本逐帧勾线上色，没用任何生图或视频模型。
+  craft: Ink and paint every frame by script, and check for clipping before committing to a render.
+  craft_zh: 用脚本给每帧勾线上色，正式渲染前先逐帧检查穿模。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - blender
+  - python
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118699406379843584/img/20HMkCM5Mwj2Yfve.jpg
+    video: https://video.twimg.com/amplify_video/2118699406379843584/vid/avc1/480x270/YnkxbCctR1mKrEBi.mp4?tag=29
+    duration: 92
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118699406379843584/vid/avc1/1280x720/xTOiaktxpfjF8a9f.mp4?tag=29
+  metrics:
+    bookmarks: 454
+    likes: 431
+    views: 29275
+  code_url: https://github.com/anstapnever/anchor
+- id: saccc_c-761094
+  model: claude-fable
+  version: ''
+  category: showreel
+  mode: code
+  access: post
+  title: Fifteen-second motion design résumé reel from one prompt
+  title_zh: 一句话做出的 15 秒动效作品集
+  url: https://x.com/Saccc_c/status/2106376222309761094
+  author: Saccc_c
+  author_name: Sac
+  platform: x
+  date: '2026-10-03'
+  description: Concentric rings, a wobbling red blob over giant type and a swarm of primary-colour solids follow in quick succession. The creator shares the full Chinese brief for a portfolio-style flex; the post calls the model Fable 5.5, a version Anthropic has not released.
+  description_zh: 同心圆环、压在大字上的红色软团、成群的三原色几何体快速轮番登场。作者公开了整段中文提示词，让模型像做个人作品集那样尽情发挥；帖子称用的是 Fable 5.5，而 Anthropic 并未发布这一版本。
+  craft: Frame the job as the model's own portfolio piece and leave tools and art direction entirely to it.
+  craft_zh: 把任务设定成模型自己的作品集，工具和美术方向全交给它决定。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - transition
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106349987181613056/img/rYFTbsb_ZCSzweqt.jpg
+    video: https://video.twimg.com/amplify_video/2106349987181613056/vid/avc1/480x270/6_2l2g3t7CiGlau9.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106349987181613056/vid/avc1/1280x720/fadF-72tY1osCOM_.mp4?tag=29
+  metrics:
+    bookmarks: 421
+    likes: 382
+    views: 32392
+- id: aollivier82-244510
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: post
+  title: Rising from underwater light into a sunrise sea
+  title_zh: 从水下光影浮向海上日出
+  url: https://x.com/aollivier82/status/2119920990893244510
+  author: aollivier82
+  author_name: Alix Ollivier
+  platform: x
+  date: '2026-11-09'
+  description: The view looks up from under the ocean at a rippling, sunlit surface as a manta ray glides past, then rises above calm water where a low golden sun lights the sky and the words First Light appear. The poster asked Claude Fable 5.2 only for the most beautiful video it could manage.
+  description_zh: 镜头先在海里仰望波光粼粼的水面，一只蝠鲼的剪影游过，随后浮出水面，低低的金色太阳照亮平静海面和天空，画面上浮现 First Light 字样。发帖人只让 Claude Fable 5.2 做一支它力所能及的最美视频。
+  craft: An open brief with only a beauty bar lets the model choose its subject; here it chose light on water.
+  craft_zh: 只给“要美”这一个开放目标，题材让模型自己选，这次它选了水面光影。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119920848475656192/img/7xa1wFBjjndkIOKN.jpg
+    video: https://video.twimg.com/amplify_video/2119920848475656192/vid/avc1/480x270/y2XASwpZzdFFeekH.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119920848475656192/vid/avc1/1280x720/KYdW6WaarE_cba1I.mp4?tag=29
+  metrics:
+    bookmarks: 250
+    likes: 864
+    views: 52669
+- id: parhelion318-079827
+  model: claude-fable
+  version: '5.2'
+  category: music
+  mode: code
+  access: none
+  title: Maximalist pachinko-styled noise synth you can patch
+  title_zh: 弹珠机风格的极繁噪音合成器
+  url: https://x.com/parhelion318/status/2127619858322079827
+  author: parhelion318
+  author_name: Dr. Apolotary
+  platform: x
+  date: '2026-12-01'
+  description: A towering instrument crammed with modules, tangled cables and flashing pachinko graphics glitches as effects fire. The creator built this fully patchable synth, with randomisable presets, using Fable 5.2, Opus 5.5 and Astra 6.2.
+  description_zh: 高耸的合成器塞满模块、缠绕线缆和闪个不停的弹珠机画面，触发效果时整屏故障抖动。作者用 Fable 5.2、Opus 5.5 和 Astra 6.2 做出这台可自由插线、预设能随机切换的乐器。
+  craft: Borrow an over-the-top visual language like pachinko parlours to turn a tool into a spectacle.
+  craft_zh: 借弹珠机厅这种夸张视觉，把工具做成一场表演。
+  styles:
+  - surreal
+  - cyber
+  techniques:
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127619632391700480/img/0Q8hUAVI9w6ziW2z.jpg
+    video: https://video.twimg.com/amplify_video/2127619632391700480/vid/avc1/320x540/9bdt_tYkKDaT5plc.mp4?tag=29
+    duration: 23
+    width: 1260
+    height: 2128
+    video_hd: https://video.twimg.com/amplify_video/2127619632391700480/vid/avc1/720x1216/RDvJtV8j-LN2n5Pi.mp4?tag=29
+  metrics:
+    bookmarks: 333
+    likes: 634
+    views: 23258
+- id: imjustnewatai-462070
+  model: claude-fable
+  version: ''
+  category: music
+  mode: code
+  access: post
+  title: A four-movement symphony visualised note by note
+  title_zh: 四乐章交响曲逐音可视化
+  url: https://x.com/imjustnewatai/status/2109191246715462070
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-10-11'
+  description: Notes stretch into glowing bars of light above a sea horizon whose sky shifts with each movement title over nearly ten minutes. The creator asked only for a symphony and then a recording; the post calls the model Fable 5.5, a version Anthropic has not released.
+  description_zh: 音符化成一道道光带横在海天之上，天色随乐章依次变化，全长近十分钟。作者只让它先写交响曲、再录成视频；帖子称用的是 Fable 5.5，而 Anthropic 并未发布这一版本。
+  craft: Compose first, then draw the visuals from the note data so sound and picture stay locked.
+  craft_zh: 先作曲，再用音符数据画画面，声画天然对齐。
+  styles:
+  - motion
+  - surreal
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109191131061723137/img/5LBjLsAglGr0VKzU.jpg
+    video: https://video.twimg.com/amplify_video/2109191131061723137/vid/avc1/480x270/Mjc_lKL7nzPxd8YT.mp4?tag=29
+    duration: 578
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2109191131061723137/vid/avc1/1280x720/8mh9aLk_00u9kSRT.mp4?tag=29
+  metrics:
+    bookmarks: 316
+    likes: 592
+    views: 41917
+- id: dummerspast39-446639
+  model: claude-fable
+  version: ''
+  category: worlds
+  mode: code
+  access: none
+  title: Dyson swarm flyover in a single HTML file
+  title_zh: 单个网页里的戴森球巨构飞越
+  url: https://x.com/dummerspast39/status/2112275947634446639
+  author: dummerspast39
+  author_name: Binkg
+  platform: x
+  date: '2026-10-19'
+  description: The camera crosses a glowing collector array, peers through hexagonal windows and takes in a star belted with panels beside a ringed giant. One HTML file, about 90 minutes of work; the post names Fable 5.5, a version Anthropic has not released.
+  description_zh: 镜头掠过发光的集能阵列，透过六角舷窗向外看，再拉到被面板环绕的恒星和带环巨行星。单个 HTML 文件、约一个半小时做成；帖子称模型是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Alternate vast exterior scale with tight interior framing so a megastructure feels both huge and inhabited.
+  craft_zh: 宏大外景和狭窄内景交替，巨构才显得又大又有人气。
+  styles:
+  - cyber
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112275784983359489/img/bC59Svic9ASZR9Tt.jpg
+    video: https://video.twimg.com/amplify_video/2112275784983359489/vid/avc1/480x270/YSKRdcqci6ulPMIN.mp4?tag=29
+    duration: 91
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2112275784983359489/vid/avc1/1280x720/KdPSIzDt8g0MGHaG.mp4?tag=29
+  metrics:
+    bookmarks: 177
+    likes: 797
+    views: 110004
+- id: abhinavflac-665060
+  model: claude-fable
+  version: ''
+  category: worlds
+  mode: code
+  access: none
+  title: Full-rigged sailing ship riding rough seas
+  title_zh: 风浪中满帆前行的古战船
+  url: https://x.com/abhinavflac/status/2116945827738665060
+  author: abhinavflac
+  author_name: Synopsis
+  platform: x
+  date: '2026-11-01'
+  description: An interactive 3D warship with gun ports, rigging and full sails plows through waves as the view moves from hull to masts and sky. The creator got it from one prompt and calls the model Fable 5.5, which Anthropic has not released.
+  description_zh: 可交互的三维战船带炮门、索具和满帆破浪前行，视角从船身转到桅杆和天空。作者称用一条提示词让 Fable 5.5 做出，Anthropic 并没有发布过这个版本。
+  craft: Alternate water-level hull shots with looks up the masts to sell the ship's size.
+  craft_zh: 贴水面看船身和仰望桅杆交替，船的体量感就出来了。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116945341656530944/img/94gRfD1Bh0H1JX3t.jpg
+    video: https://video.twimg.com/amplify_video/2116945341656530944/vid/avc1/480x270/Y6m6e4Ax5ho900j1.mp4?tag=29
+    duration: 84
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2116945341656530944/vid/avc1/1280x720/K6MU4uVMijlX3raG.mp4?tag=29
+  metrics:
+    bookmarks: 235
+    likes: 695
+    views: 59159
+- id: iamchuck504-080013
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Stylized alien-planet shooter with no asset files
+  title_zh: 零素材文件的外星求生射击游戏
+  url: https://x.com/iamchuck504/status/2128353925380080013
+  author: iamchuck504
+  author_name: Chuck
+  platform: x
+  date: '2026-12-03'
+  description: You defend a crashed ship from alien creatures on a purple-tinted planet, with terrain, weapons, music and effects all generated when the game loads. Claude Fable 5.2 ran the orchestration, alongside Astra 6.2 and Opus 5.5, in TypeScript and Three.js.
+  description_zh: 第一人称守护坠毁飞船，在紫色调荒原上抵挡一波波外星生物；地形、武器、音乐和音效都在游戏加载时生成。由 Claude Fable 5.2 统筹，Astra 6.2 和 Opus 5.5 协作，用 TypeScript 和 Three.js 写成。
+  craft: Choosing a colourful, stylised look over realism helps fully procedural assets hold together.
+  craft_zh: 不追写实、走鲜艳的风格化路线，全程序生成的素材更容易统一好看。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - soundtrack
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128352672092741632/img/97GuvQJCZmEzHH82.jpg
+    video: https://video.twimg.com/amplify_video/2128352672092741632/vid/avc1/490x270/u7pdqbx5EyDWjx6h.mp4?tag=29
+    duration: 78
+    width: 3000
+    height: 1652
+    video_hd: https://video.twimg.com/amplify_video/2128352672092741632/vid/avc1/1306x720/G4e7mR6RBadVVCZA.mp4?tag=29
+  metrics:
+    bookmarks: 113
+    likes: 426
+    views: 114908
+  demo_url: https://crashterra.vercel.app
+- id: techikansh-935431
+  model: claude-fable
+  version: '5'
+  category: worlds
+  mode: code
+  access: post
+  title: Black hole bending its own glowing disk
+  title_zh: 把吸积盘弯成光环的黑洞
+  url: https://x.com/techikansh/status/2064419853943935431
+  author: techikansh
+  author_name: Techikansh
+  platform: x
+  date: '2026-06-09'
+  description: A warm accretion disk wraps above and below a black hole's shadow as small worlds circle against the stars. The prompt was just four words, run on Claude Fable 5 at high effort.
+  description_zh: 暖色吸积盘从黑洞阴影的上下两侧绕过，几颗小天体在星空背景里环绕。提示词只有四个英文单词，由 Claude Fable 5（high 档）生成。
+  craft: For a well-documented physical object, a bare subject line can leave lensing and orbit details to the model.
+  craft_zh: 对黑洞这类资料充分的对象，只写主题即可，引力透镜等细节让模型自己补。
+  styles:
+  - cg3d
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2064419630022553600/img/93u4BrwdU4OBuCih.jpg
+    video: https://video.twimg.com/amplify_video/2064419630022553600/vid/avc1/480x270/PeHdCeu3mMrjuP4q.mp4?tag=27
+    duration: 41
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2064419630022553600/vid/avc1/1280x720/CKJl92mAXtM6SKCW.mp4?tag=27
+  metrics:
+    bookmarks: 103
+    likes: 443
+    views: 96139
+- id: ashen_one-424363
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: What if the Moon hung ten feet up
+  title_zh: 如果月球离地面只有三米
+  url: https://x.com/ashen_one/status/2119889741600424363
+  author: ashen_one
+  author_name: ashen
+  platform: x
+  date: '2026-11-09'
+  description: 'A vertical illustrated explainer puts the Moon just overhead: a figure climbs a ladder to reach it, a view from space marks the 10-foot gap and the sea rears into a mountain of water. Made with Fable 5.2.'
+  description_zh: 竖屏插画科普设想月亮低到头顶：有人爬梯子去够它，太空视角标出约 3 米的间距，海水高高堆成一座水山。由 Fable 5.2 制作。
+  craft: Open on something a person could do, like touching the Moon, before pulling out to the physical consequences.
+  craft_zh: 先拍人能做的事，比如伸手摸到月亮，再拉远讲物理后果。
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119889619286110208/img/72LmMplc2Kl3c3Xu.jpg
+    video: https://video.twimg.com/amplify_video/2119889619286110208/vid/avc1/320x568/Ecny_i_ZUWTitFzS.mp4?tag=29
+    duration: 60
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2119889619286110208/vid/avc1/720x1280/zQhE3gLIL2JRzPP1.mp4?tag=29
+  metrics:
+    bookmarks: 178
+    likes: 252
+    views: 31438
+- id: avenoxai-058821
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: iPhone Duo explained through layers and measurements
+  title_zh: 分层图解 iPhone Duo 折叠屏
+  url: https://x.com/Avenoxai/status/2119891378352058821
+  author: Avenoxai
+  author_name: Avenox
+  platform: x
+  date: '2026-11-09'
+  description: A one-minute Turkish explainer covers the iPhone Duo's thin unfolded profile, a ten-layer screen stack and early complaints about lines on the inner display. Fable 5.2 produced it when asked to explain the phone.
+  description_zh: 一分钟土耳其语讲解 iPhone Duo：展开后的机身厚度、10 层屏幕结构，以及首批用户反映的内屏线条问题。作者让 Fable 5.2 介绍这款手机，它做出了这段演示。
+  styles:
+  - cg3d
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119891178682228736/img/A2SgfYYQHeNnleC6.jpg
+    video: https://video.twimg.com/amplify_video/2119891178682228736/vid/avc1/480x270/yQ-kJ5g3Ocgta3lZ.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119891178682228736/vid/avc1/1280x720/MJQxaweVSe5iMAg8.mp4?tag=29
+  metrics:
+    bookmarks: 138
+    likes: 355
+    views: 40304
+- id: camperaigg-071339
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: First-person rowing into a giant storm wave
+  title_zh: 第一人称划船冲进风暴巨浪
+  url: https://x.com/camperaigg/status/2118317021935071339
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-05'
+  description: A first-person boat heads into a 31-metre wave on a lightning-lit night, all in one unbroken take. One Claude Code prompt produced the three.js scene and Python-synthesised sound; the post names Fable 5.5, a version Anthropic has not released.
+  description_zh: 小船在主要靠闪电照明的雷暴夜里划向 31 米高的巨浪，第一人称视角一镜到底。作者称一条提示词就让 Claude Code 做出了 three.js 场景和用 Python 合成的声音；原帖写的模型是 Fable 5.5，Anthropic 并没有发布过这个版本。
+  craft: Thunder is delayed according to each strike's distance, which sells the scale of the storm.
+  craft_zh: 雷声按闪电的实际距离延后传来，风暴的尺度感一下就立住了。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  - soundtrack
+  tools:
+  - threejs
+  - python
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118316390855966720/img/mkM2T7hSreKm-z06.jpg
+    video: https://video.twimg.com/amplify_video/2118316390855966720/vid/avc1/480x270/N9YA2popeHdvJ-W3.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118316390855966720/vid/avc1/1280x720/qs6tISOlu71gqGxP.mp4?tag=29
+  metrics:
+    bookmarks: 132
+    likes: 293
+    views: 19308
+- id: camperaigg-050352
+  model: claude-fable
+  version: ''
+  category: story
+  mode: code
+  access: none
+  title: Clockwork Bird Assembles, Wakes and Takes Flight
+  title_zh: 发条小鸟拼装苏醒，振翅飞走
+  url: https://x.com/camperaigg/status/2117666378174050352
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-03'
+  description: In a sunny attic workshop, loose brass parts click into a cel-shaded bird that blinks, stretches and flies out of the window to a code-written waltz. The post credits Fable 5.5, a version Anthropic had not released, working through Claude Code and HyperFrames.
+  description_zh: 阳光阁楼里，散落的黄铜零件拼成赛璐璐风小鸟，眨眼、舒展翅膀后伴着代码写的圆舞曲飞出窗外。原帖称由 Fable 5.5（Anthropic 当时未发布的版本）配合 Claude Code 和 HyperFrames 完成。
+  craft: Draw each gear and feather as its own vector piece and sync every click and beat to the frame where it lands.
+  craft_zh: 齿轮、羽毛逐个画成矢量零件，咔嗒声和节拍对准落位那一帧。
+  styles:
+  - illustration
+  techniques:
+  - onetake
+  - soundtrack
+  tools:
+  - claude-code
+  - hyperframes
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117665810995154944/img/wb22GrF5ATGe6GWm.jpg
+    video: https://video.twimg.com/amplify_video/2117665810995154944/vid/avc1/480x270/trmFq42DNQZy1etl.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2117665810995154944/vid/avc1/1280x720/2d2-iWZ4uNvbZg2C.mp4?tag=29
+  metrics:
+    bookmarks: 131
+    likes: 238
+    views: 15085
+- id: ryansael-304734
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: partial
+  title: Camera Lens Lab Explored in Mixed Reality
+  title_zh: 戴上头显动手研究相机对焦
+  url: https://x.com/RyanSael/status/2122324810223304734
+  author: RyanSael
+  author_name: Ryan Sael
+  platform: x
+  date: '2026-11-16'
+  description: Hands in a headset view handle a 3D lens on a desk to see how focusing moves its glass. Opus 5.5 built the original lens lab, and Fable 5.2 converted it into a three.js WebXR experience.
+  description_zh: 头显视角里，双手在桌面上摆弄 3D 镜头，观察对焦时镜片怎么移动。镜头实验室原版由 Opus 5.5 制作，Fable 5.2 把它改成 three.js 的 WebXR 版。
+  craft: Port a finished browser explainer to WebXR so viewers can handle the parts themselves.
+  craft_zh: 把做好的网页讲解移植到 WebXR，让人亲手摆弄零件。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121992819405733888/img/_OoFDK_z1U-2RHLP.jpg
+    video: https://video.twimg.com/amplify_video/2121992819405733888/vid/avc1/320x320/fNnS82mGmLv2NGT2.mp4?tag=29
+    duration: 35
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2121992819405733888/vid/avc1/720x720/nH9dVXUGgfxD50Bv.mp4?tag=29
+  metrics:
+    bookmarks: 138
+    likes: 216
+    views: 10039
+- id: oalanicolas-241037
+  model: claude-fable
+  version: ''
+  category: history
+  mode: code
+  access: partial
+  title: Doodled History Changing Art Style Each Era
+  title_zh: 涂鸦画人类史，一个时代一种画法
+  url: https://x.com/oalanicolas/status/2107958931230241037
+  author: oalanicolas
+  author_name: Alan Nicolas
+  platform: x
+  date: '2026-10-07'
+  description: A doodled figure travels a scroll through 16 eras, from ancient drawings and pyramids to navigation charts, an 8-bit computer and the early web, with art technique and music changing each time. The post credits Fable 5.5, a version Anthropic had not released.
+  description_zh: 涂鸦小人沿着长卷穿过 16 个时代，从远古图画、金字塔、航海图到 8 位电脑和早期网络，画法和音乐随时代切换。原帖称由 Fable 5.5 制作，Anthropic 当时并未发布这个版本。
+  craft: Draw each period in its own historical art technique and link them with one recurring character.
+  craft_zh: 每个时代用当时的画法，再用同一个小人串起来。
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - transition
+  - soundtrack
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107956735025500160/img/-P_YJ25lEZwgL6z1.jpg
+    video: https://video.twimg.com/amplify_video/2107956735025500160/vid/avc1/480x270/w6Mtoshqudrrt76w.mp4?tag=29
+    duration: 89
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2107956735025500160/vid/avc1/1280x720/yMH9HFBZxVa6Ii2W.mp4?tag=29
+  metrics:
+    bookmarks: 101
+    likes: 203
+    views: 10129
+- id: leviwoyun-258308
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: post
+  title: Easing curves, halftone dots and giant Chinese type
+  title_zh: 缓动曲线、网点和大字的动效集
+  url: https://x.com/Leviwoyun/status/2119955625820258308
+  author: Leviwoyun
+  author_name: Levi 卧云
+  platform: x
+  date: '2026-11-10'
+  description: A motion-design showreel moves from labelled easing curves to a large curve drawn in halftone dots and a giant Chinese title on red. Fable 5.2 produced the motion and music in about 24 minutes from a one-line brief.
+  description_zh: 动效设计作品集：从标注清楚的缓动曲线，切到网点拼成的大弧线，再到红底大字猛地压上来。Fable 5.2 按一句话需求，约 24 分钟做完动画和配乐。
+  craft: Put a design principle such as easing on screen as the subject itself, so the reel teaches while it shows off.
+  craft_zh: 把缓动这类设计原理直接当画面内容，秀功力的同时也讲清了门道。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119953670280478720/img/9NinE40IaxT0iRLr.jpg
+    video: https://video.twimg.com/amplify_video/2119953670280478720/vid/avc1/480x270/8omS_32bBThtZbTm.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119953670280478720/vid/avc1/1280x720/ps2KWd_nIWvR71yZ.mp4?tag=29
+  metrics:
+    bookmarks: 121
+    likes: 193
+    views: 26731
+- id: petergyang-358005
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Bright seaside kart racer with drifting and items
+  title_zh: 带漂移和道具的网页卡丁车
+  url: https://x.com/petergyang/status/2119901658394358005
+  author: petergyang
+  author_name: Peter Yang
+  platform: x
+  date: '2026-11-09'
+  description: Racers slide through a palm-lined seaside course with coins, item boxes and sparks, playable in a browser solo or with others. Claude Fable 5.2 wrote the game.
+  description_zh: 卡丁车在棕榈海滨赛道上漂移，金币、道具、火花齐飞，浏览器里单人或联机都能玩。游戏由 Claude Fable 5.2 写成。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119901596008263680/img/Qlj1Rarz7q_pngBm.jpg
+    video: https://video.twimg.com/amplify_video/2119901596008263680/vid/avc1/480x270/TV0VFw1mLqWMySsA.mp4?tag=16
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119901596008263680/vid/avc1/1280x720/OtA9nfPWueFag8yn.mp4?tag=16
+  metrics:
+    bookmarks: 89
+    likes: 144
+    views: 33586
+  demo_url: https://turbo-tails.vercel.app
+- id: dobokuya77-898742
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Sabo dam build sequence animated from 2D plans
+  title_zh: 二维图纸变成拦沙坝施工动画
+  url: https://x.com/dobokuya77/status/2121936943969898742
+  author: dobokuya77
+  author_name: 土木屋77
+  platform: x
+  date: '2026-11-15'
+  description: A 4D engineering animation raises an erosion-control dam stage by stage with a crane, date readouts and a progress bar. Claude Fable 5.2 turned the 2D construction drawings into the Blender video.
+  description_zh: 4D 施工动画按阶段展示拦沙坝一步步建成，带吊车、日期标注和进度条。作者用 Claude Fable 5.2 把二维施工图做成了 Blender 动画。
+  craft: Put dates, stage labels and a progress bar on screen so the animation doubles as a schedule.
+  craft_zh: 把日期、工序和进度条放进画面，施工动画同时就是进度表。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121936891062956032/img/VQj9rLDZmszJRX0e.jpg
+    video: https://video.twimg.com/amplify_video/2121936891062956032/vid/avc1/480x270/cUqfB6QG6TxaT8bi.mp4?tag=29
+    duration: 51
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2121936891062956032/vid/avc1/1280x720/bkTvKvSE4YXVYKB5.mp4?tag=29
+  metrics:
+    bookmarks: 84
+    likes: 236
+    views: 27300
+- id: dfeinition-859818
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: Chalk drawings ride a seesaw on dark asphalt
+  title_zh: 柏油路上的粉笔小人玩跷跷板
+  url: https://x.com/dfeinition/status/2119881243990859818
+  author: dfeinition
+  author_name: Dan Fein
+  platform: x
+  date: '2026-11-09'
+  description: Chalk figures on pavement spring to life, bobbing on a seesaw while music notes and flowers appear around them. Claude Fable 5.2 animated the chalk art.
+  description_zh: 画在地面上的粉笔小人动了起来，在跷跷板上一上一下，周围冒出音符和小花。这幅粉笔画由 Claude Fable 5.2 做成动画。
+  craft: Keep the chalk grain and uneven edges so moving figures still read as a drawing on pavement.
+  craft_zh: 保留粉笔颗粒和毛糙边缘，动起来仍像画在地上的画。
+  styles:
+  - illustration
+  - stopmotion
+  techniques:
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119871816848084993/img/iwCvRzsCMZn8UIG9.jpg
+    video: https://video.twimg.com/amplify_video/2119871816848084993/vid/avc1/480x270/xWiCemxK_dc7sWd6.mp4?tag=29
+    duration: 31
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119871816848084993/vid/avc1/1280x720/uRsPpc_AL8ivIBil.mp4?tag=29
+  metrics:
+    bookmarks: 95
+    likes: 226
+    views: 10873
+- id: gokayfem-023604
+  model: claude-fable
+  version: '5.2'
+  category: remix
+  mode: code
+  access: none
+  title: Cat photo rebuilt at 100 to 1000 triangles
+  title_zh: 猫照片用一百到一千个三角面重建
+  url: https://x.com/gokayfem/status/2120498448550023604
+  author: gokayfem
+  author_name: gokaygokay
+  platform: x
+  date: '2026-11-11'
+  description: One cat photo becomes low-poly Blender models with exact triangle budgets, from 100 up to 1000, shown with the mesh laid over the picture. Opus 5.5 and Claude Fable 5.2 placed the geometry without textures or image-to-3D tools.
+  description_zh: 一张猫的照片在 Blender 里重建成正好 100、200、500、1000 个三角面的低模版本，并把网格叠在照片上展示。三角面全由 Claude Fable 5.2 和 Opus 5.5 自己安排，不用贴图，也没用图生 3D。
+  craft: Give an exact triangle budget to force deliberate decisions about where detail goes.
+  craft_zh: 给出精确的面数上限，逼模型认真决定细节放在哪里。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120498214360997888/img/5is4W6Zwl7-OeyR2.jpg
+    video: https://video.twimg.com/amplify_video/2120498214360997888/vid/avc1/480x270/1XJFWIYmzDSwwRhs.mp4?tag=29
+    duration: 58
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120498214360997888/vid/avc1/1280x720/ZfbjWw6UPp79QZ3C.mp4?tag=29
+  metrics:
+    bookmarks: 92
+    likes: 109
+    views: 93216
+  code_url: https://github.com/gokayfem/image-to-lowpoly
+- id: kotohibi_3d-400485
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Japanese hillside shrine rebuilt as a 3D mesh
+  title_zh: 扫描数据重建出秋日神社山坡
+  url: https://x.com/kotohibi_3d/status/2120508846758400485
+  author: kotohibi_3d
+  author_name: kotohibi
+  platform: x
+  date: '2026-11-11'
+  description: Stone-post stairways, shrine buildings and autumn trees are modelled as a mesh and rendered in Blender from dense point clouds and cubemap photos, using Claude Fable 5.2 with Opus 5.5.
+  description_zh: 石柱夹道的参道阶梯、社殿和秋色树林被做成网格模型，在 Blender 里渲染；输入是高密度点云和立方体贴图照片，建模用了 Claude Fable 5.2 和 Opus 5.5。
+  craft: Converting scan data into a real mesh holds up better under camera moves and edits than Gaussian splats.
+  craft_zh: 把扫描数据做成网格模型，比高斯泼溅更经得起换视角和后期修改。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - reference
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120505795293167616/img/RJB51pdXlthv5lhC.jpg
+    video: https://video.twimg.com/amplify_video/2120505795293167616/vid/avc1/480x270/LhtL3kUT46Edr0kd.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120505795293167616/vid/avc1/1280x720/iX_pI-g9NjEJZjwu.mp4?tag=29
+  metrics:
+    bookmarks: 114
+    likes: 146
+    views: 16594
+- id: anstapnever-644263
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: A goggled otter beneath a giant sky ring
+  title_zh: 护目镜水獭与悬空巨环之城
+  url: https://x.com/anstapnever/status/2119915123070644263
+  author: anstapnever
+  author_name: anstap
+  platform: x
+  date: '2026-11-09'
+  description: A cartoon otter in goggles, a brass ringed machine breaking apart and a huge halo hanging over a lamp-lit town make up a 79-second anime. The creator made it with Claude Fable 5.2.
+  description_zh: 戴护目镜的卡通水獭、裂开的黄铜环形机械和悬在万家灯火之上的巨环，串起一部 79 秒动画。作者用 Claude Fable 5.2 做成。
+  craft: Cut between a small character close-up and a vast mechanical set piece to give a short real scale.
+  craft_zh: 在角色特写和巨型装置之间来回切，短片的体量感就出来了。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119914875011096576/img/Sjcwvx1GK95jHc6X.jpg
+    video: https://video.twimg.com/amplify_video/2119914875011096576/vid/avc1/480x270/SDH4I9i2urhPk6Ot.mp4?tag=29
+    duration: 79
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119914875011096576/vid/avc1/1280x720/YVCjz1c8IzcHQ4R9.mp4?tag=29
+  metrics:
+    bookmarks: 121
+    likes: 115
+    views: 10466
+  code_url: https://github.com/anstapnever/blackout
+- id: dfeinition-625062
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Backlit shirts swaying on a meadow clothesline
+  title_zh: 逆光里晾衣绳上的衣衫
+  url: https://x.com/dfeinition/status/2119886262211625062
+  author: dfeinition
+  author_name: Dan Fein
+  platform: x
+  date: '2026-11-09'
+  description: Laundry moves on a line above a meadow while a low sun glows through the cloth and two silhouettes look on. Claude Fable 5.2 produced the motion, lighting, camerawork and audio purely as code.
+  description_zh: 草地上的衣服在晾衣绳上轻摆，低斜的阳光透过布料，两个人影在旁看着。布褶、光线、运镜和声音全由 Claude Fable 5.2 写代码完成。
+  craft: Set cloth against a low backlight so translucency and folds carry the whole frame.
+  craft_zh: 让布料正对低角度逆光，透光和褶皱就能撑起整个画面。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - soundtrack
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119885405017231360/img/3zOxzdC4-5JI5Nyf.jpg
+    video: https://video.twimg.com/amplify_video/2119885405017231360/vid/avc1/480x270/znKnvUKCYIzZrj-d.mp4?tag=29
+    duration: 19
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119885405017231360/vid/avc1/1280x720/fdEWGHUkrUTI57uv.mp4?tag=29
+  metrics:
+    bookmarks: 80
+    likes: 204
+    views: 8597
+- id: takuchang_n-888471
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Factory machine in Blender beside a three.js port
+  title_zh: 工业机器的 Blender 版与网页版对照
+  url: https://x.com/takuchang_n/status/2120036544257888471
+  author: takuchang_n
+  author_name: 中村拓哉｜SENTIC
+  platform: x
+  date: '2026-11-10'
+  description: 'A cutaway industrial machine runs twice side by side: a Blender version made with Opus 5.5 and a web-ready three.js conversion by Fable 5.2. The company and product are fictional.'
+  description_zh: 虚构工业设备的剖面并排运转：左边是 Opus 5.5 做的 Blender 版，右边是 Fable 5.2 转成 three.js 的版本，能直接放上网页。
+  craft: Build and render in Blender for quality, then have a model port the scene to three.js for the web.
+  craft_zh: 先在 Blender 里做出高质量画面，再让模型移植到 three.js 用于网页。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  tools:
+  - blender
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2120036520803422208/pu/img/8zBzZXUCIm2on2M3.jpg
+    video: https://video.twimg.com/ext_tw_video/2120036520803422208/pu/vid/avc1/480x270/LhYYMhD8-En6jvJU.mp4?tag=12
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2120036520803422208/pu/vid/avc1/1280x720/kRCRxpE7SJSHV0th.mp4?tag=12
+  metrics:
+    bookmarks: 96
+    likes: 102
+    views: 10474
+- id: pleometric-186234
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Retro chrome blobs over checkerboard dreamscapes
+  title_zh: 复古镀铬液滴与棋盘格梦境
+  url: https://x.com/pleometric/status/2119901747930186234
+  author: pleometric
+  author_name: Pleometric
+  platform: x
+  date: '2026-11-09'
+  description: Mirrored blobs, red-and-white checkered balls and a fractal cube corridor drift above chequered floors with a 1990s raytraced look. A Claude Fable 5.2 experiment in 3D video using Bryce.
+  description_zh: 镜面液滴、红白格子球和分形方块长廊漂在棋盘地面上，满满 90 年代光线追踪味。这是作者用 Bryce 引擎测试 Claude Fable 5.2 做 3D 视频的成果。
+  craft: A tight retro vocabulary of checker floors, chrome and fractals makes simple geometry look deliberate.
+  craft_zh: 棋盘地面、镀铬和分形这一套复古元素，能让简单几何显得很讲究。
+  styles:
+  - retro
+  - cg3d
+  - surreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119901650827489280/img/0pWtpS6lFuXaVHFs.jpg
+    video: https://video.twimg.com/amplify_video/2119901650827489280/vid/avc1/480x270/O9deL5xc4DIys4Kn.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119901650827489280/vid/avc1/1280x720/_CkSGSLppD1Cp_9t.mp4?tag=29
+  metrics:
+    bookmarks: 57
+    likes: 202
+    views: 14382
+- id: davelee-588078
+  model: claude-fable
+  version: '5.1'
+  category: story
+  mode: code
+  access: post
+  title: Thirty years of the future in year cards
+  title_zh: 按年份展开的未来三十年动画
+  url: https://x.com/davelee/status/2107179588199588078
+  author: davelee
+  author_name: Dave Lee
+  platform: x
+  date: '2026-10-05'
+  description: Large year numbers and one-line captions travel from neon towers to a ringed Earth and a turn toward the Sun. One open-ended request to Claude Fable 5.1 produced the roughly 98-second film, which weighs only 41 KB.
+  description_zh: 大号年份配一句短语，从霓虹高楼到套上圆环的地球，再到转向太阳。只给 Claude Fable 5.1 一条开放指令，做出约 98 秒的短片，代码仅 41 KB。
+  craft: An open brief plus a dare to surprise, organised as year cards, gives the model freedom while keeping the film readable.
+  craft_zh: 开放指令加一句“做点没人想到的”，用年份卡串联，放得开又看得懂。
+  styles:
+  - cyber
+  - motion
+  techniques:
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107179202696921088/img/ZW5SxvJqUman0ZsP.jpg
+    video: https://video.twimg.com/amplify_video/2107179202696921088/vid/avc1/320x568/v1AsfrqpIAUUtPbV.mp4?tag=29
+    duration: 104
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2107179202696921088/vid/avc1/720x1280/-YnnF2eA3RVZBOvY.mp4?tag=29
+  metrics:
+    bookmarks: 52
+    likes: 192
+    views: 22571
+- id: dfeinition-517201
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: Clay cane sliced into 96 animation frames
+  title_zh: 黏土长条切出96帧定格动画
+  url: https://x.com/dfeinition/status/2119892208937517201
+  author: dfeinition
+  author_name: Dan Fein
+  platform: x
+  date: '2026-11-09'
+  description: On a baking counter, a clay log with a design hidden inside is cut into 96 squares whose faces, read row by row, play a tiny animation at one row per second. The creator was testing whether Claude Fable 5.2 could manage claymation.
+  description_zh: 案板上一根暗藏图案的黏土条被切成 96 块，切面一排排读下来就是一段小动画，每排正好一秒。作者是在考 Claude Fable 5.2 能不能做黏土定格。
+  craft: Hide the animation inside a clay cane and reveal it slice by slice, so the material itself delivers the payoff.
+  craft_zh: 把动画藏进黏土条里，再一片片切开揭晓，让材料本身制造惊喜。
+  styles:
+  - stopmotion
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119891424564895744/img/CeBQvT5xp2bY5Dl_.jpg
+    video: https://video.twimg.com/amplify_video/2119891424564895744/vid/avc1/320x320/ubdc1jnCQmXfsY3u.mp4?tag=29
+    duration: 20
+    width: 2160
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119891424564895744/vid/avc1/720x720/w8fOmkK9Hrl-JqbD.mp4?tag=29
+  metrics:
+    bookmarks: 71
+    likes: 144
+    views: 9689
+- id: anxuanng-921119
+  model: claude-fable
+  version: '5.5'
+  category: game
+  mode: code
+  access: none
+  title: Gold-Outlined Airliners on a Glossy Night Apron
+  title_zh: 夜间机坪上描金边的客机与地勤车
+  url: https://x.com/anxuanng/status/2117096574878921119
+  author: anxuanng
+  author_name: An
+  platform: x
+  date: '2026-11-02'
+  description: Airliners and service trucks with gold outlines sit on a dark, reflective apron seen from shifting angles. The creator presents it as Fable 5.5's take on an earlier Opus 5.5 ramp game built from Blender models in three.js.
+  description_zh: 夜里反光的机坪上，客机和地勤车带着金色描边，视角不断切换。作者把它当作 Fable 5.5 对旧版机坪策略游戏的再加工，旧版由 Opus 5.5 用 Blender 建模、three.js 运行。
+  craft: Gold outlines on the key vehicles keep a dark, glossy scene easy to read.
+  craft_zh: 给关键的飞机和车辆描金边，暗而反光的场景也一眼看得清。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - blender
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117096419467329536/img/3kEqJHconApZAw1d.jpg
+    video: https://video.twimg.com/amplify_video/2117096419467329536/vid/avc1/480x270/YIh-DndOTQbAAsVE.mp4?tag=29
+    duration: 47
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2117096419467329536/vid/avc1/1280x720/1vLIOx6krxdEDoJd.mp4?tag=29
+  metrics:
+    bookmarks: 196
+    likes: 336
+    views: 19156
+  code_url: https://github.com/codepawl/viz3d
+- id: stefan_3d_ai-238995
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Cartoon 3D Platformer Built for Xbox by Agents
+  title_zh: Claude 代理一周做出的 Xbox 闯关游戏
+  url: https://x.com/Stefan_3D_AI/status/2132089194835238995
+  author: Stefan_3D_AI
+  author_name: Stefan 3D AI
+  platform: x
+  date: '2026-12-13'
+  description: A stubby cartoon hero runs and jumps across bright grassy and snowy worlds and a crystal cave, with a glimpse of character models in an asset tool. Two creators built it in a week with Fable 5.2 and Opus 5.5, generating most assets through the Higgsfield CLI.
+  description_zh: 圆滚滚的卡通主角在草地、雪原和水晶岩洞关卡里奔跑跳跃，中间还闪过素材工具里的角色模型。两位作者用一周让 Fable 5.2 和 Opus 5.5 做成，大部分素材用 Higgsfield CLI 生成。
+  craft: Hand coding agents an asset-generation CLI so models and sound keep coming while they build the game.
+  craft_zh: 给编程代理配一个素材生成命令行，模型和音效能跟着游戏一起产出。
+  styles:
+  - cg3d
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132074397888552961/img/tAGpg8ORK7iMO6oc.jpg
+    video: https://video.twimg.com/amplify_video/2132074397888552961/vid/avc1/480x270/DzxFbPc4T9SKZnld.mp4?tag=29
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132074397888552961/vid/avc1/1280x720/sMptDRVmUemRRnHI.mp4?tag=29
+  metrics:
+    bookmarks: 120
+    likes: 230
+    views: 74572
+- id: blueemi99-655748
+  model: claude-fable
+  version: '5.5'
+  category: history
+  mode: code
+  access: none
+  title: Low-Poly Journey From Pyramids to the Connected Age
+  title_zh: 低多边形动画穿越人类文明史
+  url: https://x.com/blueemi99/status/2106041578204655748
+  author: blueemi99
+  author_name: bluedev
+  platform: x
+  date: '2026-10-02'
+  description: Captioned chapters carry the viewer from Egyptian pyramids past smoky factories to a lit-up Earth seen from orbit. The creator says Fable 5.5 made every model and animation in code in about an hour.
+  description_zh: 带章节字幕的低多边形画面，从埃及金字塔、冒烟的工厂一路走到轨道上看见的灯火地球。作者说模型和动画都由 Fable 5.5 用代码写成，花了大约一小时。
+  craft: A running date line along the bottom keeps a long sweep of history oriented.
+  craft_zh: 底部放一条年代进度线，跨度再大也不会看丢。
+  styles:
+  - cg3d
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106041378530643968/img/rdnAvItxcQSG2Q6b.jpg
+    video: https://video.twimg.com/amplify_video/2106041378530643968/vid/avc1/480x270/HIgYfLDlqFoKb-82.mp4?tag=29
+    duration: 120
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106041378530643968/vid/avc1/1280x720/ekHK9lSIHwST3JDV.mp4?tag=29
+  metrics:
+    bookmarks: 83
+    likes: 283
+    views: 18751
+- id: camperaigg-580741
+  model: claude-fable
+  version: '5.5'
+  category: social
+  mode: code
+  access: none
+  title: Macro Ballpoint Pen Writing With Real ASMR
+  title_zh: 微距圆珠笔写字，配真实摩擦声
+  url: https://x.com/camperaigg/status/2119777467074580741
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-09'
+  description: In extreme close-up a ballpoint writes “Fable 5.5” in blue across textured paper, its scratch matched to the speed of the nib. Claude Fable 5.5 in Claude Code simulated fibres and ink and drove the sound from real recordings.
+  description_zh: 超近特写下，圆珠笔在纹理纸上用蓝墨写出“Fable 5.5”，沙沙声跟着笔速变化。Claude Fable 5.5 在 Claude Code 里模拟纸纤维和墨迹，声音取自真实录音。
+  craft: Drive loudness and pitch from the on-screen pen speed so sound and picture stay locked.
+  craft_zh: 用画面里的笔速控制音量和音高，声画自然咬合。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - slowmo
+  - soundtrack
+  tools:
+  - claude-code
+  - blender
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119757831654232064/img/VMu1B2wgDJo-FXBX.jpg
+    video: https://video.twimg.com/amplify_video/2119757831654232064/vid/avc1/480x270/zntef5dSnWt-p7hl.mp4?tag=29
+    duration: 22
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119757831654232064/vid/avc1/1280x720/pEMQkhaGuFMj5Wg-.mp4?tag=29
+  metrics:
+    bookmarks: 114
+    likes: 243
+    views: 18400
+- id: camperaigg-009336
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Macro Match Strike Simulated in Extreme Slow Motion
+  title_zh: 代码模拟划火柴的超慢动作微距
+  url: https://x.com/camperaigg/status/2118728540976009336
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-06'
+  description: In macro, a match head scrapes, flares and burns down the stick, sparks flying as the charred wood splits into glowing scales. From one request, Claude Fable 5.5 wrote the GPU fire simulation, particles, lens blur and all the audio in three.js.
+  description_zh: 微距镜头下火柴擦燃、蹿起火苗，再沿着木棍往下烧，火星四溅，焦黑处裂出发光的鳞纹。Claude Fable 5.5 根据一句要求，用 three.js 写出 GPU 燃烧模拟、粒子、镜头虚化和全部声音。
+  craft: Drive simulation, picture and sound from a single clock, so a slow-motion ramp stretches all three together.
+  craft_zh: 让模拟、画面和声音共用一个时钟，慢动作一拉，三者一起变慢。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - slowmo
+  - soundtrack
+  tools:
+  - threejs
+  - claude-code
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118728297026912256/img/5lw4d4mrs4GnI4r5.jpg
+    video: https://video.twimg.com/amplify_video/2118728297026912256/vid/avc1/480x270/hbKIgVt3cO4oUOu2.mp4?tag=29
+    duration: 27
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2118728297026912256/vid/avc1/1280x720/YcFmRliFLq8iuBAQ.mp4?tag=29
+  metrics:
+    bookmarks: 73
+    likes: 256
+    views: 16427
+- id: camperaigg-026969
+  model: claude-fable
+  version: '5.5'
+  category: action
+  mode: code
+  access: post
+  title: Stickman Sword Duel With Anime Impact Frames
+  title_zh: 火柴人持剑对决，带动画冲击帧
+  url: https://x.com/camperaigg/status/2117717189059026969
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-03'
+  description: Two caped stick figures duel with a lightning blade and a flaming greatsword across a dusk battlefield, cut with stark black-and-white and orange-and-blue impact frames. From a one-line ask, Claude Fable 5.5 coded the rigs, cloth, score and frame-accurate clangs.
+  description_zh: 两个披斗篷的火柴人在黄昏战场上对砍，一个使雷刀，一个使火焰巨剑，不时插入黑白和橙蓝撞色的冲击闪帧。Claude Fable 5.5 按一句话写出骨架、布料斗篷、配乐和卡帧的刀剑声。
+  craft: Drop the audio to silence just before the heaviest blows and flash one-frame inverted or duotone impacts, so even stick figures hit hard.
+  craft_zh: 重击前一瞬全场静音，命中时闪一帧反色或双色画面，火柴人也能打出分量。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - soundtrack
+  tools:
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117716857600012288/img/U2OGqHyBasLMJrWg.jpg
+    video: https://video.twimg.com/amplify_video/2117716857600012288/vid/avc1/480x270/jOAQ0eawLSAlzsI_.mp4?tag=29
+    duration: 46
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2117716857600012288/vid/avc1/1280x720/vhjXYEKZvkWKa-5s.mp4?tag=29
+  metrics:
+    bookmarks: 101
+    likes: 165
+    views: 13669
+- id: camperaigg-732118
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Free Fall Into a Ray-Traced Black Hole
+  title_zh: 一路坠进光线追踪的黑洞
+  url: https://x.com/camperaigg/status/2119429740041732118
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-08'
+  description: The view whirls around a black hole, its glowing disk and the Milky Way bent into arcs, then dives past the horizon as an orchestral score surges. Claude Fable 5.5 wrote the curved-spacetime ray tracer in three.js and built the music from public-domain orchestral samples.
+  description_zh: 镜头绕着黑洞飞旋，发光的吸积盘和银河被引力弯成弧线，随后越过视界向深处俯冲，管弦乐层层推高。Claude Fable 5.5 用 three.js 写出弯曲时空的光线追踪，配乐则用公有领域的管弦采样编成。
+  craft: Compute the disk color from temperature and relativistic shift rather than painting it, and let the music accelerate along with the fall.
+  craft_zh: 吸积盘颜色按温度和相对论频移算出来，而不是手画上去；配乐随着下坠越奏越快。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - onetake
+  - soundtrack
+  tools:
+  - threejs
+  - claude-code
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119423111137525760/img/Ujd46p24bbcw0NVg.jpg
+    video: https://video.twimg.com/amplify_video/2119423111137525760/vid/avc1/480x270/IgV8GfQw1FDy8mMa.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119423111137525760/vid/avc1/1280x720/bLqEp7r9NZTb933H.mp4?tag=29
+  metrics:
+    bookmarks: 74
+    likes: 212
+    views: 13261
+- id: camperaigg-284556
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: none
+  title: Cel-Shaded Whale Breaching Under a Pink Sunset Sky
+  title_zh: 赛璐璐风鲸鱼跃出晚霞海面
+  url: https://x.com/camperaigg/status/2118069524306284556
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-04'
+  description: Across eight shots a whale bursts from a flat-shaded ocean into a sunset sky, then glides below the surface through shafts of light. Claude Fable 5.5 simulated the water, modeled the whale and scored it all in code.
+  description_zh: 八个镜头里，鲸鱼从手绘感的海面腾空跃向晚霞，又在水下穿过一束束阳光。Claude Fable 5.5 全用代码完成水体模拟、鲸鱼建模和配乐音效。
+  craft: Run a physical water simulation, then quantize it into crisp cel bands to get real motion with a drawn look.
+  craft_zh: 先按物理模拟水的运动，再压成分明的赛璐璐色块，动得真实、看着像手绘。
+  styles:
+  - illustration
+  - cg3d
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118068914957737984/img/jFOWawRfspHm-_Mh.jpg
+    video: https://video.twimg.com/amplify_video/2118068914957737984/vid/avc1/480x270/Lqu6RSGKvoDMOoMh.mp4?tag=29
+    duration: 31
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118068914957737984/vid/avc1/1280x720/mkpT4GlHNbbz7laG.mp4?tag=29
+  metrics:
+    bookmarks: 65
+    likes: 140
+    views: 6965
+- id: ishuagra02-784118
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: A Watercolor Autumn That Ends on the Easel
+  title_zh: 水彩秋景原来是架上的画
+  url: https://x.com/ishuagra02/status/2106000055706784118
+  author: ishuagra02
+  author_name: Ishu Agrawal
+  platform: x
+  date: '2026-10-02'
+  description: A falling leaf leads from a pencil sketch to a watercolor lake ringed by autumn trees, then the pixel Claude mascot appears beside that very view on an easel. The creator credits the animation to Fable 5.5.
+  description_zh: 一片落叶从铅笔草稿飘进水彩湖景，对岸是一片秋色树林，最后像素版 Claude 吉祥物拿着画笔站在画架旁，架上正是这一幕。作者称动画由 Fable 5.5 制作。
+  craft: Pulling back to reveal the painter gives a scenery animation a small story and a clear ending.
+  craft_zh: 结尾镜头拉远露出作画者，纯风景动画就有了小故事和收尾。
+  styles:
+  - illustration
+  techniques:
+  - vertical
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105903123424296960/img/VVKtJchJvM-4u_-2.jpg
+    video: https://video.twimg.com/amplify_video/2105903123424296960/vid/avc1/320x568/swti90-tJT7giggK.mp4?tag=29
+    duration: 25
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2105903123424296960/vid/avc1/720x1280/JqSfQ8fblGZjmI4j.mp4?tag=29
+  metrics:
+    bookmarks: 54
+    likes: 165
+    views: 6604
+- id: petergyang-854431
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Autumn Fushimi Inari Travel Spot Built in Code
+  title_zh: 纯代码做的伏见稻荷秋日广告
+  url: https://x.com/petergyang/status/2119886560992854431
+  author: petergyang
+  author_name: Peter Yang
+  platform: x
+  date: '2026-11-09'
+  description: The camera moves from the vermilion shrine gate through a tunnel of torii to a sunset terrace framed by red maples and a paper parasol. Claude Fable 5.2 made this 20-second tourism advert, music included, purely with code.
+  description_zh: 镜头从朱红楼门穿过层层鸟居，停在红叶与和伞映衬的夕阳看台上。这支 20 秒的神社秋季广告连配乐在内，全是 Claude Fable 5.2 用代码做的。
+  craft: Move from a grand gate through a deep repeating corridor to a quiet silhouette for a complete three-beat travel spot.
+  craft_zh: 大门开场、鸟居纵深、剪影收尾，三拍就是一支完整的旅行广告。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - soundtrack
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119886495347867648/img/zqAXLlGy8nMpOCAp.jpg
+    video: https://video.twimg.com/amplify_video/2119886495347867648/vid/avc1/480x270/Zic57PWN0ACdSzhQ.mp4?tag=16
+    duration: 20
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119886495347867648/vid/avc1/1280x720/rXeKUC4QjdN5GICO.mp4?tag=16
+  metrics:
+    bookmarks: 45
+    likes: 87
+    views: 10579
+- id: syakkin3-497630
+  model: claude-fable
+  version: '5.1'
+  category: explainer
+  mode: code
+  access: post
+  title: TV-Style 3D Flyover of a Himalayan Glacier-Collapse Flood
+  title_zh: 电视新闻式三维演示尼泊尔冰川崩塌洪水
+  url: https://x.com/syakkin3/status/2095070141046497630
+  author: syakkin3
+  author_name: 絶円の借金さん。
+  platform: x
+  date: '2026-09-02'
+  description: Aerial views of a 3D Nepalese valley trace a flood unleashed after a collapsing glacier dammed the river, with elapsed-time counters and Japanese captions. A short Japanese prompt asked Claude Fable 5.1 for broadcast-grade visuals, several angles and a clear account of the mechanism.
+  description_zh: 三维呈现的尼泊尔山谷鸟瞰画面里，冰川崩塌堵住河道后决口的洪水一路下泄，配经过时间和日文说明。作者用一小段日语提示词，要求 Claude Fable 5.1 做出能上电视、多角度、看得懂原理的演示。
+  craft: Keep a running elapsed-time counter over the aerial view so the speed of the flood is instantly readable.
+  craft_zh: 鸟瞰画面上挂一个累计时间，洪水推进有多快一眼就懂。
+  styles:
+  - cg3d
+  - documentary
+  techniques:
+  - camera
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095069524538347520/img/Rst6YVTBeU5Tyn2w.jpg
+    video: https://video.twimg.com/amplify_video/2095069524538347520/vid/avc1/320x568/ism4sJXiVKWTg0Ot.mp4?tag=29
+    duration: 88
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2095069524538347520/vid/avc1/720x1280/HA589rJPH5y6Zvxf.mp4?tag=29
+  metrics:
+    bookmarks: 34
+    likes: 89
+    views: 18927
+- id: dfeinition-381391
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Robot on a salt flat explains animation blending
+  title_zh: 盐湖机器人讲解动作融合原理
+  url: https://x.com/dfeinition/status/2119870838606381391
+  author: dfeinition
+  author_name: Dan Fein
+  platform: x
+  date: '2026-11-09'
+  description: A small robot stands, walks and chats on a mirror-like flat while overlays show pose strips, blend timelines and a state map choosing the next move. Claude Fable 5.2 coded the whole scene to explain how game animation transitions stay smooth.
+  description_zh: 小机器人在镜面般的盐湖上站立、行走、对话，画面上同步显示姿势帧、过渡时间线和决定下一步动作的状态图。整个场景由 Claude Fable 5.2 用代码搭建，用来讲游戏角色切换动作时怎么做到不突兀。
+  craft: Put the pose strip and state graph on screen under the character and light them up in step with it.
+  craft_zh: 把一排姿势帧和状态图直接摆在角色下方，随动作同步点亮，原理一眼看懂。
+  styles:
+  - cg3d
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119870421478567936/img/odUx_-Y53-zw9S4v.jpg
+    video: https://video.twimg.com/amplify_video/2119870421478567936/vid/avc1/480x270/Uy1A2T3tAcShLMj0.mp4?tag=29
+    duration: 60
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119870421478567936/vid/avc1/1280x720/8itRPWVxMQvyf5oE.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 89
+    views: 4301
+- id: notjazii-122575
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: partial
+  title: Full-rigged galleon cutting through a sunset sea
+  title_zh: 3D海盗船在夕阳海面破浪
+  url: https://x.com/notjazii/status/2119905661505122575
+  author: notjazii
+  author_name: J A Z I I
+  platform: x
+  date: '2026-11-09'
+  description: A pirate vessel under full sail rolls over a rippling ocean beneath violet and amber skies, viewed from several angles. Claude Fable 5.2 produced it in one attempt over about 90 minutes, and a live test page is linked.
+  description_zh: 张满帆的海盗船在紫金色天空下随海浪起伏，镜头从多个角度展示船身。Claude Fable 5.2 一次生成，耗时约一个半小时，作者附了在线试玩链接。
+  craft: Foam and wake that follow the hull give the ship weight and sell its scale.
+  craft_zh: 跟着船身翻起的浪花和尾迹，让船有了分量和体量感。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119904377221910528/img/aB9DK5GTWuN3NfZc.jpg
+    video: https://video.twimg.com/amplify_video/2119904377221910528/vid/avc1/480x270/0ooI4fIjlSMHa9gq.mp4?tag=29
+    duration: 50
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119904377221910528/vid/avc1/1280x720/HG2soR3VwwDqLvoT.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 110
+    views: 4874
+- id: _nogu66-070594
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: post
+  title: Math formulas build a lighthouse island
+  title_zh: 一个个公式搭出灯塔小岛
+  url: https://x.com/_nogu66/status/2120033079721070594
+  author: _nogu66
+  author_name: nogu
+  platform: x
+  date: '2026-11-10'
+  description: Starting from one sphere and its equation, the scene grows into an island with trees, a lighthouse, water and moonlight, with code snippets and Japanese captions alongside. The prompt only asked for its most impressive video.
+  description_zh: 从一个球和它的公式开始，逐步长出小岛、树、灯塔、海水和月夜，画面旁标着代码表达式和日语字幕。提示词只让它拿出最强的视频。
+  craft: Add one formula at a time so viewers watch a complex render assemble from simple math.
+  craft_zh: 一次只加一个公式，让观众看着简单数学一步步拼成完整画面。
+  styles:
+  - cg3d
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120033046355439616/img/jc50IejACAdiZ_zX.jpg
+    video: https://video.twimg.com/amplify_video/2120033046355439616/vid/avc1/480x270/X4IbO7QBJOdtxUEd.mp4?tag=16
+    duration: 55
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120033046355439616/vid/avc1/1280x720/q8cAw4zpA1FHifTZ.mp4?tag=16
+  metrics:
+    bookmarks: 24
+    likes: 68
+    views: 7354
+- id: hunter_weiss-946900
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: post
+  title: Rocket science in plain words on black
+  title_zh: 极简黑底讲明白火箭原理
+  url: https://x.com/Hunter_Weiss/status/2119932937642946900
+  author: Hunter_Weiss
+  author_name: Hunter Weiss
+  platform: x
+  date: '2026-11-09'
+  description: A two-minute explainer pitched at high-school level uses a ringed Earth, simple rocket icons and short lines to show where space begins and how reaching orbit works.
+  description_zh: 按高中生水平讲的两分钟极简科普：黑底上一个带圆环的地球、几枚火箭图标和短句，讲清太空从多高开始、入轨到底靠什么。
+  craft: Boil the whole topic down to three short plain phrases shown side by side as the closing summary.
+  craft_zh: 把复杂原理压成三句大白话并排收尾，观众记得住。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119932739008737280/img/EyDHhWZel-298zJD.jpg
+    video: https://video.twimg.com/amplify_video/2119932739008737280/vid/avc1/480x270/KAHREev62G14o7bL.mp4?tag=29
+    duration: 118
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119932739008737280/vid/avc1/1280x720/W3iEdjet_ow-Skyh.mp4?tag=29
+  metrics:
+    bookmarks: 31
+    likes: 42
+    views: 5373
+- id: repodoting-765513
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Tiny animated worlds inside slider switches
+  title_zh: 开关滑块里的迷你动画世界
+  url: https://x.com/repodoting/status/2119898879340765513
+  author: repodoting
+  author_name: repo.ing
+  platform: x
+  date: '2026-11-09'
+  description: Each slider in this set holds a miniature scene that advances as the knob moves, from a server room starting up and a rainy food alley to a spaceship coming back online. The creator says Claude Fable 5.2 produced them in minutes.
+  description_zh: 一组滑块开关，每个里面都藏着一个小场景，滑钮越往前拖，故事走得越远，有机房冷启动、雨夜小摊，也有重新通电的飞船。作者说用 Claude Fable 5.2 几分钟就做出来了。
+  craft: Treat a small control as a stage and tie drag progress to story beats, so every step reveals something new.
+  craft_zh: 把一个小控件当舞台，拖动进度对应剧情节点，每进一格就多发生一件事。
+  styles:
+  - pixel
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119898682531430400/img/uHL-I8ulNJHV5FKd.jpg
+    video: https://video.twimg.com/amplify_video/2119898682531430400/vid/avc1/480x270/mTJqsWq44Yonbl0P.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119898682531430400/vid/avc1/1280x720/VVqxpRpDTmM6z6P-.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 15
+    views: 725
+- id: kplikethebird-902732
+  model: claude-fable
+  version: '5.2'
+  category: history
+  mode: code
+  access: post
+  title: Walkable reconstruction of first-century Jerusalem
+  title_zh: 能走进去逛的古代耶路撒冷
+  url: https://x.com/kplikethebird/status/2119900775727902732
+  author: kplikethebird
+  author_name: Katie Parrott
+  platform: x
+  date: '2026-11-09'
+  description: Aerial and street views tour the ancient city, naming landmarks such as the Temple and Herod's palace along the way. Claude Fable 5.2 modeled it in Blender from a one-sentence request, and it can be explored online.
+  description_zh: 从空中到街头游览古代耶路撒冷，经过圣殿、希律王宫等地标时打出名字。作者一句话让 Claude Fable 5.2 用 Blender 建出来，网页上还能自己逛。
+  craft: Label landmarks as the camera reaches them, turning a static model into a guided tour.
+  craft_zh: 镜头走到哪个地标就报出名字，静态模型一下变成了导览。
+  styles:
+  - cg3d
+  - documentary
+  techniques:
+  - camera
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119900521687314432/img/W5YriXBU4c7l51fi.jpg
+    video: https://video.twimg.com/amplify_video/2119900521687314432/vid/avc1/480x270/hxrRvCB4MlP8T-GN.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119900521687314432/vid/avc1/1280x720/dfx2Jp0uqJGluVpz.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 43
+    views: 10820
+  demo_url: https://fable-jerusalem.vercel.app/
+- id: techfren-539056
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: none
+  title: Math-art film of attractors, patterns and flocks
+  title_zh: 吸引子、斑图与鸟群的数学动画
+  url: https://x.com/techfren/status/2119899949756539056
+  author: techfren
+  author_name: Tech Friend AJ
+  platform: x
+  date: '2026-11-09'
+  description: Titled chapters render a strange attractor, reaction-diffusion growth and, later, a simulated flock of 40,000 birds. Fable 5.2 built a custom renderer in about 5,000 lines split between Python and GLSL and output some 4,600 frames on the creator's GPU.
+  description_zh: 分章节呈现奇异吸引子、反应扩散斑纹，后段是 4 万只鸟的群飞模拟。Fable 5.2 用大约 5000 行 Python 和 GLSL 自写渲染器，在作者的显卡上渲出约 4600 帧。
+  craft: Title each section and print the governing equations, turning raw simulations into a paced, readable film.
+  craft_zh: 每段打上标题和方程式，零散的模拟就串成了看得懂、有节奏的片子。
+  styles:
+  - cg3d
+  - motion
+  tools:
+  - python
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119899709913579520/img/JbIScGMxdCPRd8el.jpg
+    video: https://video.twimg.com/amplify_video/2119899709913579520/vid/avc1/480x270/m4NjJYxzGoLQYeBu.mp4?tag=29
+    duration: 78
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119899709913579520/vid/avc1/1280x720/ZTQSW6c8vXix_6Qt.mp4?tag=29
+  metrics:
+    bookmarks: 21
+    likes: 31
+    views: 4474
+- id: maxleiter-652487
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Code compiled into Conway's Game of Life
+  title_zh: 把代码编译进康威生命游戏
+  url: https://x.com/maxleiter/status/2119869170871652487
+  author: maxleiter
+  author_name: Max Leiter
+  platform: x
+  date: '2026-11-09'
+  description: The video introduces glider guns, shows a program becoming a pattern of nearly 900,000 cells and lets the cells solve a maze. The compiler behind it was written by Fable 5.2 at the creator's request.
+  description_zh: 视频先讲滑翔机枪，再把一段程序变成近 90 万个细胞的图案，运行后由细胞自己解出迷宫。背后的编译器是作者让 Fable 5.2 写的。
+  craft: 'Explain an extreme build in three beats: its smallest part, the transformation, then the program actually running.'
+  craft_zh: 讲硬核作品分三步：先认识最小零件，再看代码怎么变形，最后跑给观众看。
+  styles:
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119868875127087104/img/WkMZ-oK0KG6BYsCT.jpg
+    video: https://video.twimg.com/amplify_video/2119868875127087104/vid/avc1/480x270/YnCBvmEJcV7cvnFs.mp4?tag=14
+    duration: 61
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119868875127087104/vid/avc1/1280x720/VhIfEqbHcpwlznir.mp4?tag=14
+  metrics:
+    bookmarks: 9
+    likes: 66
+    views: 4258
+- id: yuki0_0maru-679892
+  model: claude-fable
+  version: '5.2'
+  category: showreel
+  mode: code
+  access: post
+  title: Particles, living patterns and a formula-painted sunset
+  title_zh: 粒子、生物斑纹与公式画出的落日
+  url: https://x.com/Yuki0_0Maru/status/2120024879055679892
+  author: Yuki0_0Maru
+  author_name: ゆーき丸
+  platform: x
+  date: '2026-11-10'
+  description: Captioned sections show 600,000 particles computed one by one, a pattern-forming equation solved frame by frame and a sea sunset drawn purely with math. The creator asked Fable 5.2 in one line for a showcase of its full power.
+  description_zh: 带字幕的段落依次展示逐个计算的 60 万粒子、逐帧求解的生物斑纹方程，以及纯靠数学画出的海上落日。作者只用一句话请 Fable 5.2 拿出看家本领。
+  craft: Caption each effect with what is actually being computed, so spectacle becomes something viewers understand and trust.
+  craft_zh: 每个效果配一句到底在算什么，炫技就变得看得懂、信得过。
+  styles:
+  - motion
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120024789318520833/img/xBVnSOhnXd6mmhVy.jpg
+    video: https://video.twimg.com/amplify_video/2120024789318520833/vid/avc1/480x270/V1QwmwBw7GPJKP-x.mp4?tag=29
+    duration: 70
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120024789318520833/vid/avc1/1280x720/vOdU1fPdnf0bFKPL.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 45
+    views: 5283
+- id: tekonburns-660260
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: 420 proteins self-assemble into a virus shell
+  title_zh: 420个蛋白亚基拼成病毒外壳
+  url: https://x.com/TekonBurns/status/2119871565311660260
+  author: TekonBurns
+  author_name: Tekon Burns
+  platform: x
+  date: '2026-11-09'
+  description: Glowing subunits drift in the dark, lock into twelve five-part clusters and then sixty six-part ones, and close into a T=7 capsid. Fable 5.2 built it as a single HTML animation from one prompt.
+  description_zh: 发光的蛋白亚基在黑暗中聚拢，先扣成12个五聚体，再补齐60个六聚体，最后合成 T=7 病毒衣壳。Fable 5.2 凭一条提示词做成单个 HTML 动画。
+  craft: Assemble in scientifically meaningful stages and color the two cluster types differently so the geometry reads.
+  craft_zh: 按结构原理分批组装，用两种颜色区分两类聚体，几何关系一眼看懂。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119871440292077568/img/t1DPLZGAE9ek5Iri.jpg
+    video: https://video.twimg.com/amplify_video/2119871440292077568/vid/avc1/592x270/Stmhn7kIvfJk8A2b.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 1748
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119871440292077568/vid/avc1/1580x720/s3LuPJCFgPvJ5EvC.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 55
+    views: 3954
+- id: handsher_ngu-789655
+  model: claude-fable
+  version: '5.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Dive through a sparkling galaxy with a distance readout
+  title_zh: 飞入闪烁星系，实时显示光年距离
+  url: https://x.com/handsher_NGU/status/2119910478025789655
+  author: handsher_NGU
+  author_name: Marko Vineli
+  platform: x
+  date: '2026-11-09'
+  description: The view plunges into a glittering spiral galaxy past dust lanes and pink nebulae while a light-year counter updates in the corner. Fable 5.2 built the explorable page in about twenty minutes.
+  description_zh: 镜头扎进闪亮的旋涡星系，掠过尘埃带和粉色星云，角落的光年数字不断变化。这个能亲自飞进去逛的网页，是 Fable 5.2 花约20分钟做出来的。
+  craft: A live light-year counter gives an abstract zoom a sense of real distance.
+  craft_zh: 实时跳动的光年读数，让抽象的缩放有了距离感。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119910441837305856/img/ezTxp4HmgcER-U73.jpg
+    video: https://video.twimg.com/amplify_video/2119910441837305856/vid/avc1/574x270/BmMCRTRrAZXV4fuJ.mp4?tag=16
+    duration: 9
+    width: 2300
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119910441837305856/vid/avc1/1532x720/h3kfDSNy0iMSqP_C.mp4?tag=16
+  metrics:
+    bookmarks: 14
+    likes: 24
+    views: 1675
+  demo_url: https://galaxy-dive.vercel.app
+- id: cryptoninjanime-296118
+  model: claude-fable
+  version: '5.2'
+  category: music
+  mode: code
+  access: post
+  title: Brush kanji write themselves in time with lyrics
+  title_zh: 书法汉字跟着歌声一笔笔写出来
+  url: https://x.com/cryptoninjanime/status/2120030522395296118
+  author: cryptoninjanime
+  author_name: りょー｜AI動画編集・MV制作
+  platform: x
+  date: '2026-11-10'
+  description: Large brush characters form stroke by stroke on paper beside vertical Japanese lines as a sung track plays. Claude Fable 5.2 wrote the lyrics and code, ElevenLabs made the song, and Python drew the calligraphy with no image model.
+  description_zh: 纸上的大字一笔笔写成，旁边是竖排歌词，节奏跟着人声走。歌词和程序由 Claude Fable 5.2 写，歌由 ElevenLabs 生成，笔墨全用 Python 画出，没用图像模型。
+  craft: Pull a timestamp for each character from the vocal and animate stroke-order data, so lyrics arrive as live calligraphy.
+  craft_zh: 从歌声里取出每个字的时间点，再按笔顺数据逐笔动画，歌词就成了现场书法。
+  styles:
+  - illustration
+  techniques:
+  - soundtrack
+  tools:
+  - claude-code
+  - elevenlabs
+  - python
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120027480451096576/img/z5ux7lWl_dBioOzu.jpg
+    video: https://video.twimg.com/amplify_video/2120027480451096576/vid/avc1/480x270/Xw_oXn75vSK4kEhQ.mp4?tag=29
+    duration: 49
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120027480451096576/vid/avc1/1280x720/VwTWUjMXxbJmuF1Q.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 25
+    views: 6388
+- id: imjustnewatai-475934
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: partial
+  title: Little robot learns to walk after thousands of falls
+  title_zh: 小机器人摔了几千次终于学会走路
+  url: https://x.com/imjustnewatai/status/2121036119999475934
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-11-13'
+  description: A jointed robot flops and staggers along a marked track while attempt counters climb and Claude's mascot quips from the corner. Claude Fable 5.2 made it from a brief request about teaching an AI to walk.
+  description_zh: 关节小机器人在标着米数的跑道上一次次摔倒、踉跄，尝试次数不断上涨，Claude 小吉祥物在角落里吐槽。作者让 Claude Fable 5.2 教一个 AI 走路，得到了这段动画。
+  craft: Show training through a climbing attempt counter and short mascot reactions, so trial and error becomes a joke you can follow.
+  craft_zh: 用不断上涨的尝试次数加吉祥物吐槽，把反复试错讲得又好笑又好懂。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121036047274397696/img/6R9UgCk6UzX2ghTP.jpg
+    video: https://video.twimg.com/amplify_video/2121036047274397696/vid/avc1/320x320/0hVIeZm0-42jr3HX.mp4?tag=29
+    duration: 91
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2121036047274397696/vid/avc1/720x720/5ziONQt-UsrhFI0g.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 35
+    views: 3270
+- id: tekonburns-713872
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Egg timer gears rebuilt as working SVG overlay
+  title_zh: 照片上复原会走的计时器机芯
+  url: https://x.com/TekonBurns/status/2119900328212713872
+  author: TekonBurns
+  author_name: Tekon Burns
+  platform: x
+  date: '2026-11-09'
+  description: Claude Fable 5.2 was handed one picture of a kitchen egg timer's innards and returned a moving SVG mechanism aligned over it, with the wheel ticking and the balance swinging. It worked out each gear's tooth count from the image on its own.
+  description_zh: 只给一张煮蛋计时器内部照片，Claude Fable 5.2 就在原图上叠出一套会走的 SVG 机芯，齿轮嘀嗒、摆轮来回摆动。各个齿轮的齿数是它自己从照片里数出来的。
+  craft: Lay the vector reconstruction over the source photo with a crossfade, so anyone can check the geometry.
+  craft_zh: 把矢量复原图叠在原照片上做淡入淡出，对没对齐一看便知。
+  styles:
+  - motion
+  tools:
+  - svg
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119899446242918400/img/PgrBweQhnkDg6C4q.jpg
+    video: https://video.twimg.com/amplify_video/2119899446242918400/vid/avc1/320x400/8JlYssNxtEBNyH5m.mp4?tag=29
+    duration: 23
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2119899446242918400/vid/avc1/720x900/idh7JOcMfLYyuS28.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 30
+    views: 1033
+- id: imjustnewatai-449392
+  model: claude-fable
+  version: '5.5'
+  category: explainer
+  mode: code
+  access: partial
+  title: Flashing ring that seems to tick like a cog
+  title_zh: 闪烁圆环看着像齿轮在转
+  url: https://x.com/imjustnewatai/status/2107092333720449392
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-10-05'
+  description: A striped ring flashes red in the very same spot each time, yet while you fix on the center dot it seems to advance like a ticking cog. Claude Fable 5.5 devised it when asked for an illusion nobody had seen before.
+  description_zh: 条纹圆环每次都在同一位置闪红，可只要盯住中心白点，它看起来就像齿轮一格一格地转。这是让 Claude Fable 5.5 造一个前所未见的视错觉时得到的结果。
+  craft: 'Explain inside the demo: state what physically happens, let the eye disagree, then toggle the background to prove it.'
+  craft_zh: 边演示边解释：先说清实际发生了什么，让眼睛唱反调，再把条纹撤掉又放回来做对照。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107092282037919744/img/mcqcUCr5nU5F7t4E.jpg
+    video: https://video.twimg.com/amplify_video/2107092282037919744/vid/avc1/320x400/zKdv5fRWgJEQQxHu.mp4?tag=29
+    duration: 50
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2107092282037919744/vid/avc1/720x900/aRMS48x_6ESELxsj.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 21
+    views: 6044
+- id: dfeinition-176088
+  model: claude-fable
+  version: '5.2'
+  category: explainer
+  mode: code
+  access: none
+  title: Spinning disc explains how a bounce animates
+  title_zh: 转盘演示弹跳如何变成动画
+  url: https://x.com/dfeinition/status/2119892210376176088
+  author: dfeinition
+  author_name: Dan Fein
+  platform: x
+  date: '2026-11-09'
+  description: On a cutting mat, a disc is fitted with pins topped by red balls, splitting one bounce into twelve poses; turning it one step per picture sets them in motion. Made with Claude Fable 5.2.
+  description_zh: 切割垫上，圆盘插满顶着红球的细针，把一次弹跳拆成十二个姿势，每拍一张转一格，小球就动了起来。由 Claude Fable 5.2 制作。
+  craft: 'Teach animation with a physical object: lay out every pose first, then let rotation reveal the motion.'
+  craft_zh: 用看得见的实物讲动画原理：先摊开每个姿势，再靠旋转让它动起来。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - loop
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119891672477679616/img/Xu7VSeeNvCSB3A1v.jpg
+    video: https://video.twimg.com/amplify_video/2119891672477679616/vid/avc1/320x320/UrWA23DuSXL-BvTi.mp4?tag=29
+    duration: 21
+    width: 2160
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119891672477679616/vid/avc1/720x720/QbpcG0jzWmpSpeBv.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 11
+    views: 1195
+- id: hbcoop_-284571
+  model: claude-fable
+  version: '5.1'
+  category: showreel
+  mode: code
+  access: post
+  title: Dossier-style title sequence for an invented thriller
+  title_zh: 虚构惊悚片的档案风片头
+  url: https://x.com/HBCoop_/status/2111818785590284571
+  author: HBCoop_
+  author_name: Heather Cooper
+  platform: x
+  date: '2026-10-18'
+  description: Redacted papers, a rifle schematic and a hand-marked route map carry the credits of HOLLOW SEASON, an imaginary post-collapse thriller. Claude Fable 5.1 worked unaided for 32 minutes, producing visuals and audio in code from the brief shared in the post.
+  description_zh: 涂黑的文件、步枪结构图和手绘路线地图，串起虚构末世惊悚片《HOLLOW SEASON》的片头字幕。Claude Fable 5.1 独自跑了 32 分钟，画面和声音都用代码做，原帖附提示词。
+  craft: 'Sell a premise through props: dossier pages, a weapon diagram and a map stand in for actors.'
+  craft_zh: 用道具交代背景：档案页、武器图和地图，不出演员也讲得清。
+  styles:
+  - illustration
+  - retro
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111818585480073216/img/kq78e2SkDoNCaeWH.jpg
+    video: https://video.twimg.com/amplify_video/2111818585480073216/vid/avc1/480x270/2vQmkXacy1SQcNfs.mp4?tag=16
+    duration: 48
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111818585480073216/vid/avc1/1280x720/j-u7cP5YW7hMWliU.mp4?tag=16
+  metrics:
+    bookmarks: 4
+    likes: 22
+    views: 1971
+- id: wshuyi-417720
+  model: claude-fable
+  version: '5.2'
+  category: history
+  mode: code
+  access: post
+  title: Code-built sabertooth hunt on a snow-patched prairie
+  title_zh: 纯代码动画：残雪草原上的剑齿虎捕猎
+  url: https://x.com/wshuyi/status/2120014892040417720
+  author: wshuyi
+  author_name: Wang Shuyi
+  platform: x
+  date: '2026-11-10'
+  description: A sabertooth stalks and pounces on bison-like prey in golden haze among pines and snow patches, with sound effects generated by code as well. The one-line request ruled out skills and narration and capped it at 30 seconds.
+  description_zh: 金色薄雾里，剑齿虎在松树和残雪间悄悄逼近，扑向像野牛一样的猎物，连音效都是代码生成的。提示词很短：要一段纯代码做的捕猎动画，不用任何技能、不配旁白，半分钟以内。
+  craft: Dust, haze and a low warm sun carry much of the realism on simple low-poly animals.
+  craft_zh: 低多边形的动物，靠扬尘、雾气和低角度暖阳撑起了真实感。
+  styles:
+  - cg3d
+  - documentary
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120014231450034176/img/dDRJCDH_K5Kdoafm.jpg
+    video: https://video.twimg.com/amplify_video/2120014231450034176/vid/avc1/480x270/C4yHO9PB4uB2Pc30.mp4?tag=29
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120014231450034176/vid/avc1/1280x720/YaYiftZIHcayEuZe.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 14
+    views: 5485

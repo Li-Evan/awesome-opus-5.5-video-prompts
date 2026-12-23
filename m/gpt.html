@@ -34,7 +34,7 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>GPT</h1>
 <p class="sum">OpenAI&#x27;s flagship writes animation code in ChatGPT and Codex. OpenAI says motion looks more natural, scenes follow your storyboard more closely, and it can watch and listen to what it builds.</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=gpt">See all 48 cases in the gallery</a><a href="https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra" target="_blank" rel="noopener">Official guide ↗</a><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" target="_blank" rel="noopener">GPT ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=gpt">See all in the gallery: 140 cases + 4 official samples</a><a href="https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra" target="_blank" rel="noopener">Official guide ↗</a><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" target="_blank" rel="noopener">GPT ↗</a></div>
 <table><tr><td>Latest</td><td>6.3 Astra</td></tr><tr><td>Released</td><td>2026-12-11</td></tr><tr><td>Where to use</td><td>ChatGPT and Codex (Plus gets Light and Medium effort); API gpt-6.3-astra</td></tr><tr><td>Pricing</td><td>API $8 in / $40 out per 1M; GPT-6.2 Sol is $2 / $10</td></tr><tr><td>Clip length</td><td>Set by your code</td></tr><tr><td>Resolution</td><td>Set by your render code</td></tr><tr><td>Sound</td><td>Add in code or mix in separately</td></tr><tr><td>Inputs</td><td>Code-rendered</td></tr></table>
 <p class="sum">Above 272K input tokens the price rises to $16 in / $60 out per 1M.</p>
 <h2>How to prompt GPT</h2>
@@ -50,34 +50,194 @@ Check: render, look at the motion between frames ([e.g. feet stay planted]), fix
 If something cannot be done as written, ask before changing it.</span></div>
 <h3>Do</h3><ul><li>Describe how things should move, not only what is in the frame.</li><li>If WebGL or Blender are just suggestions, say they are examples, not requirements.</li><li>If it can view its renders, ask it to check motion between frames, such as a foot staying planted until the next step.</li><li>For unattended runs, say how to verify the result and have it ask before swapping in a different one.</li><li>Reusing an old prompt? Remove broad style and front-end rules one at a time, keeping real requirements.</li></ul>
 <h3>Avoid</h3><ul><li>Stacking old front-end style rules on top of the brief.</li><li>Persistent mode for small tweaks; it can use far more tokens.</li><li>Naming a tool as if required when you meant it only as an example.</li></ul>
-<h2>Community cases (48)</h2>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Chaotic double pendulum that traces its path</summary><div class="pre"><button type="button">Copy</button><span>Make a video of a double pendulum with orange balls and white rods on a black background. Animate the pendulum swinging in a chaotic motion, and show blue lines tracing its path.</span></div><p><small>Generative Manim benchmark and datasets · Apache-2.0 · <a href="https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/datasets/physics-01.jsonl#L4" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Light rays bending through two lenses</summary><div class="pre"><button type="button">Copy</button><span>Create a video showing light rays passing through a convex and a concave lens on a black background. Show how the rays bend as they pass through the lenses. Use purple for the rays and yellow for the lenses.</span></div><p><small>Generative Manim benchmark and datasets · Apache-2.0 · <a href="https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/datasets/physics-01.jsonl#L36" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Morse theory on a torus with rising water</summary><div class="pre"><button type="button">Copy</button><span>Create a 75-100 second cinematic 3D explainer of Morse theory through a vertically oriented torus and a rising horizontal waterline. This topic is new to our repo.
+Teach an ambitious undergraduate who knows derivatives but not topology. Define sublevel sets M_a={p in T^2:h(p)&lt;=a}, critical points, index, and Euler characteristic. Use a genuine Morse height with FOUR isolated critical points, not the degenerate height of a horizontal donut. Mathematically verify a parametrization and the four critical heights and indices before implementation. Show disk -&gt; cylinder -&gt; punctured torus -&gt; closed torus as successive sublevel surfaces. Explain that the topology changes at critical levels, with Euler characteristic 1-2+1=0. Distinguish the topology of the surface sublevel set from the liquid volume and from the number of boundary curves.
+Art direction: midnight blue background, luminous teal and cyan surface mesh, warm gold scanning plane, coral critical points, violet saddles. Shape and motion carry the explanation. Use ambitious but purposeful camera orbits, slow push-ins at saddles, pullbacks to restore orientation, color transitions encoding the included surface, and beautifully legible fixed on-screen LaTeX formulas. Preserve a clean hierarchy and large negative space. One main formula at a time. Use actual MathTex, 3D geometry and evolving cross-sections; no walls of text or generic slides. End with a strong view of the entire torus and the Morse relation chi(T^2)=m_0-m_1+m_2=1-2+1=0. No narration required.
+Use your local Python interpreter for numerical verification and Manim API inspection if needed. Installed Manim CE is 0.20.1. Research primary references where necessary. Return a complete working scene for 1920x1080 at 60fps; use efficient surfaces to keep rendering practical.</span></div><p><small>Math-To-Manim showcase and prompts · MIT · <a href="https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/prompts/astra-morse-torus.md?plain=1#L1-L4" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>A polynomial proof sculpted as 3D terrain</summary><div class="pre"><button type="button">Copy</button><span># ERDŐS 1038 — THE POTENTIAL LANDSCAPE
+
+Use the complete GPT-5.6 Sol film pipeline to create a gorgeous,
+mathematically faithful explanation of the proposed complete solution to
+Erdős Problem 1038.
+
+The problem. Let \(f\) range over all nonconstant monic real polynomials
+whose roots, counted with multiplicity, lie in \([-1,1]\):
+\[
+f(x)=\prod_{j=1}^{n}(x-r_j),\qquad r_j\in[-1,1].
+\]
+Determine the infimum and supremum of
+\[
+E_f=\{x\in\mathbb R:|f(x)|&lt;1\},\qquad |E_f|.
+\]
+
+The answer the film must earn is
+\[
+\inf_f |E_f|=L=1.834430475762661\ldots,
+\qquad
+\sup_f |E_f|=2\sqrt{2}.
+\]
+The lower value is not attained by any finite polynomial. It is the exact
+number \(L=\Lambda(q_*)\), where \(q_*\) is the unique certified minimizer
+described below. The upper value is attained exactly by
+\[
+f(x)=(x^2-1)^m,\qquad m\ge1.
+\]
+
+Use the proof&#x27;s actual potential-theoretic spine. Introduce
+\[
+\mu_f=\frac1n\sum_{j=1}^{n}\delta_{r_j}
+\]
+and transform the polynomial into
+\[
+V_{\mu_f}(x)
+=\int\log|x-t|\,d\mu_f(t)
+=\frac1n\log|f(x)|.
+\]
+Therefore
+\[
+E_f=\{x:V_{\mu_f}(x)&lt;0\}.
+\]
+Make this the central visual mechanism: roots become physical sources,
+\(V_{\mu_f}\) becomes a sculpted 3D landscape, level \(0\) becomes a
+translucent plane, and the footprint below it is exactly \(E_f\).
+
+Visualize simultaneous component atomization. Root mass in each sublevel
+component collapses to its barycentre. The potential outside rises, so the
+negative region cannot grow:
+\[
+E_{\widetilde\mu}\subseteq E_\mu.
+\]
+Show an actual geometric before-and-after transformation.
+
+Morph the finite atoms into the one-cut limiting measure
+\[
+\mu_q=A(q)\delta_{-1}+
+\frac{t+1-2A(q)s(q)}
+{\pi(t+1)\sqrt{(t-a(q))(1-t)}}
+\mathbf 1_{(a(q),1)}\,dt,
+\]
+where
+\[
+H(q)=\frac{2q}{(1+q)^2},\qquad
+s(q)=\frac{1-q}{1+q},\qquad
+A(q)=\frac{\log H(q)}{\log q}.
+\]
+Give the endpoint atom and continuous density different but coherent 3D
+forms.
+
+Build
+\[
+\Lambda(q)=H(q)\left(
+u_-(q)+u_-(q)^{-1}
+-u_+(q)-u_+(q)^{-1}
+\right)
+\]
+as a physical raised curve or valley. Travel along it and isolate
+\[
+0.025715536866527&lt;q_*&lt;0.025715536866528
+\]
+before revealing
+\[
+1.834430475762661&lt;L&lt;1.834430475762662.
+\]
+Explain that global comparison, circle rearrangement, and uniform parameter
+certificates prove no finite root configuration can do better. The enclosure
+is certified by directed outward interval arithmetic, not a sampled graph.
+Do not imply that the scalar plot alone proves global optimality.
+
+For the opposite extreme, transform the scene into equal endpoint masses at
+\(-1\) and \(1\). Show that
+\[
+f(x)=(x^2-1)^m
+\]
+reduces the condition to
+\[
+|x^2-1|&lt;1
+\]
+and gives width \(2\sqrt{2}\). Contrast the attained maximum with the
+unattained lower limit in the final tableau.
+
+Beat plan:
+
+1. &quot;The question has a shape.&quot; Introduce roots and \(E_f\).
+2. &quot;A polynomial becomes terrain.&quot; Reveal the potential, zero plane, and
+   below-zero footprint.
+3. &quot;Collapse without expansion.&quot; Animate atomization and
+   \(E_{\widetilde\mu}\subseteq E_\mu\).
+4. &quot;The limiting one-cut shape.&quot; Morph atoms into endpoint mass plus density.
+5. &quot;The certified floor.&quot; Travel along \(\Lambda(q)\), mark \(q_*\), reveal
+   \(L\), state non-attainment, and name the certificate boundary.
+6. &quot;The opposite extreme.&quot; Expand to the endpoint-root maximizer and finish
+   with both extremal values.
+
+Hard production contract:
+
+- Produce one self-contained Manim `ThreeDScene`, 60–90 seconds.
+- It must read as true 3D. Class inheritance alone does not count. Use
+  meaningful depth, raised root pillars or wells, a genuine potential surface
+  or extruded ribbon, a translucent zero plane, a sculpted one-cut density,
+  and a raised \(\Lambda(q)\) valley.
+- Use at least four perspective-changing calls to `move_camera()` or
+  `set_camera_orientation()` so parallax is unmistakable. Never call
+  `.animate` on `self.camera`.
+- Set every frame to archival off-white near `#f3ecd8`. Use dark sepia
+  `#241a12` for text and axes, with muted oxide red, verdigris, indigo, and
+  old gold accents.
+- Do not use a starfield, stars, black background, cosmic void, nebula, or
+  deep-space motif. Do not flash through a dark fallback between scenes.
+- All displayed mathematics must use complete valid LaTeX. Build important
+  formulas from addressable `MathTex` parts.
+- Headline before symbols. Zoom into the active term or 3D object, then pull
+  back to restore context and create whitespace.
+- Keep at most one headline or two short text blocks visible. Replace
+  captions; never stack them.
+- Geometry must carry the argument; do not place paragraphs on screen.
+- Keep labels readable at a 720-pixel-wide README size.
+- End on a strong off-white 3D master frame containing the potential
+  landscape, certified lower value, and endpoint-root maximum.
+
+Render and inspect the film. Record frame/contact-sheet evidence and any
+repairs in `review.json`. The result is acceptable only when:
+
+- the background remains off-white throughout with no stars or dark flashes;
+- perspective, depth, and parallax make the film unmistakably 3D;
+- the zero plane and potential surface make \(E_f\) geometrically legible;
+- atomization, \(\Lambda(q)\), the certified enclosure, non-attainment,
+  \(2\sqrt{2}\), and \((x^2-1)^m\) appear accurately;
+- every formula fits with complete LaTeX;
+- camera pull-backs create whitespace;
+- the final frame works as a README showcase image.</span></div><p><small>Math-To-Manim showcase and prompts · MIT · <a href="https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/prompts/erdos-1038-off-white-3d.md?plain=1#L1-L153" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>Community cases (140)</h2>
 <div class="g">
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tokengremlin-576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_?format=webp&amp;name=small" alt="" loading="lazy"><b>Caped cyclist rides through a painterly sunflower valley</b><small>@TokenGremlin · <span style="white-space:nowrap">2026-12-12</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=skyrams1894-1ykeeo2"><img src="https://external-preview.redd.it/Y3lqN3Vma25mZzdpMfja_fvepXB94iqi4EaN6lVn__O9w-90ho9wnBta_wBq.png?format=pjpg&amp;auto=webp&amp;s=52c8c0085494d8fd8bf31212c93c61cfdd8fd416" alt="" loading="lazy"><b>Hyderabad rebuilt as a miniature title-sequence city</b><small>u/skyrams1894 · <span style="white-space:nowrap">2026-12-14</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dkundel-684464"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF?format=webp&amp;name=small" alt="" loading="lazy"><b>Photoreal sunset forest drive from a homemade renderer</b><small>@dkundel · <span style="white-space:nowrap">2026-12-11</span> · maker demo</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jimosax-183023"><img src="https://pbs.twimg.com/amplify_video_thumb/2132179645202345984/img/P5L839HZWjBZXhxb?format=webp&amp;name=small" alt="" loading="lazy"><b>1848 Cincinnati Riverfront Rebuilt From One Daguerreotype</b><small>@Jimosax · <span style="white-space:nowrap">2026-12-13</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blendibyl-171844"><img src="https://pbs.twimg.com/amplify_video_thumb/2133408974728781824/img/IapOz-p0nhGc6U0G?format=webp&amp;name=small" alt="" loading="lazy"><b>Browser Tornado Simulation With Live Vortex Readouts</b><small>@BlendiByl · <span style="white-space:nowrap">2026-12-17</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lanshu-085869"><video src="https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/648x270/PQib_TlN3KPHbwpN.mp4?tag=29#t=26" preload="metadata" muted playsinline></video><b>Zhuangzi&#x27;s giant fish becomes the soaring Peng</b><small>@lanshu · <span style="white-space:nowrap">2026-12-11</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dereknee-175783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK?format=webp&amp;name=small" alt="" loading="lazy"><b>Flight through 570 ink-painted mountain peaks in 3D</b><small>@DerekNee · <span style="white-space:nowrap">2026-12-11</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-029437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ?format=webp&amp;name=small" alt="" loading="lazy"><b>A butterfly travels from blossom to orbit</b><small>@gabrielchua · <span style="white-space:nowrap">2026-12-11</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=omarsar0-801925"><video src="https://video.twimg.com/amplify_video/2131836043175264258/vid/avc1/480x270/2O4vNYwebkqQonWT.mp4?tag=29#t=106" preload="metadata" muted playsinline></video><b>Attention in LLMs Explained with Two Bats</b><small>@omarsar0 · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=toshi_nyaruo_ai-322864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587668404559872/img/VYnNoedTdstNvrpR?format=webp&amp;name=small" alt="" loading="lazy"><b>Code-only reef dive past jellyfish and whale shark</b><small>@Toshi_nyaruo_AI · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tuyetloanp81840-125440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965636897370112/img/84AfU9vGeeifOlrH?format=webp&amp;name=small" alt="" loading="lazy"><b>A glass whale flies from ocean to Saturn</b><small>@TuyetloanP81840 · <span style="white-space:nowrap">2026-12-13</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zrymiller-375444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552203215441920/img/a_ZdcnDukr-mLoiR?format=webp&amp;name=small" alt="" loading="lazy"><b>Liquid silver droplets playing an invented harp</b><small>@ZryMiller · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lucian__03-730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD?format=webp&amp;name=small" alt="" loading="lazy"><b>Translucent jellyfish pulsing through deep blue water</b><small>@lucian__03 · <span style="white-space:nowrap">2026-12-12</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blendibyl-384348"><img src="https://pbs.twimg.com/amplify_video_thumb/2134353920612823040/img/Lszzb151mZaIdzWI?format=webp&amp;name=small" alt="" loading="lazy"><b>AI video clips rebuilt as rigged 3D creatures</b><small>@BlendiByl · <span style="white-space:nowrap">2026-12-19</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cuimao-577041"><img src="https://pbs.twimg.com/amplify_video_thumb/2131624287073411072/img/eBE8sRkMuJjpORux?format=webp&amp;name=small" alt="" loading="lazy"><b>A family story set inside the Qingming scroll</b><small>@CuiMao · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gavinpurcell-911318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544800595959808/img/BxDRN1kCHstsQFNu?format=webp&amp;name=small" alt="" loading="lazy"><b>Animal chefs buried in popcorn, made in Blender</b><small>@gavinpurcell · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=heyotter666-690094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737680811814914/img/Et_c-8U50_dkxRRJ?format=webp&amp;name=small" alt="" loading="lazy"><b>1860s San Francisco Chinatown rebuilt in 3D</b><small>@Heyotter666 · <span style="white-space:nowrap">2026-12-12</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mattshumer_-573013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM?format=webp&amp;name=small" alt="" loading="lazy"><b>First-person demolition game with collapsing city buildings</b><small>@mattshumer_ · <span style="white-space:nowrap">2026-12-11</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=openai-846027"><img src="https://pbs.twimg.com/amplify_video_thumb/2135011436892196864/img/aixrjHZXRd40k2Xl?format=webp&amp;name=small" alt="" loading="lazy"><b>Rally car cockpit built in Blender from text</b><small>@OpenAI · <span style="white-space:nowrap">2026-12-21</span> · maker demo</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-597259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ?format=webp&amp;name=small" alt="" loading="lazy"><b>Photoreal summer scenes written in C++ by Astra</b><small>@studio_yebisu · <span style="white-space:nowrap">2026-12-12</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-154240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X?format=webp&amp;name=small" alt="" loading="lazy"><b>Narrated 3D house tour built from a listing</b><small>@venturetwins · <span style="white-space:nowrap">2026-12-12</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alex_vainshtein-432040"><img src="https://pbs.twimg.com/amplify_video_thumb/2134642895944605696/img/tecxqLsZgt8tLHKI?format=webp&amp;name=small" alt="" loading="lazy"><b>Photoreal zero-gravity salvage game in first person</b><small>@Alex_Vainshtein · <span style="white-space:nowrap">2026-12-20</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=re7_ai-497137"><video src="https://video.twimg.com/amplify_video/2133877469942038530/vid/avc1/404x270/l2u8ET8JRcPSXW4Q.mp4?tag=29#t=17" preload="metadata" muted playsinline></video><b>HD-2D pixel RPG with lantern towns and boss fights</b><small>@Re7_AI · <span style="white-space:nowrap">2026-12-18</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pradeepxkapoor-401645"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777901209272320/img/xZNtNEXYXfRhn7RQ?format=webp&amp;name=small" alt="" loading="lazy"><b>Paper-craft boat voyage past a lantern bridge</b><small>@pradeepXkapoor · <span style="white-space:nowrap">2026-12-12</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-003521"><img src="https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP?format=webp&amp;name=small" alt="" loading="lazy"><b>Wuxia Action Game With Waterfalls and Rune Arenas</b><small>@op7418 · <span style="white-space:nowrap">2026-12-21</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-436112"><img src="https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-?format=webp&amp;name=small" alt="" loading="lazy"><b>Dreamlike Pavilion Island Shifting Through the Seasons</b><small>@op7418 · <span style="white-space:nowrap">2026-12-12</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blendibyl-921976"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675399860133888/img/1wd3OvWMPUv8RLsr?format=webp&amp;name=small" alt="" loading="lazy"><b>Explore the Rooms of a Strolling Mechanical House</b><small>@BlendiByl · <span style="white-space:nowrap">2026-12-12</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-888751"><img src="https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB?format=webp&amp;name=small" alt="" loading="lazy"><b>Mecha Flight Game Soaring Between Floating Islands</b><small>@op7418 · <span style="white-space:nowrap">2026-12-13</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-663501"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC?format=webp&amp;name=small" alt="" loading="lazy"><b>Night-Time Sci-Fi Shooter With Red Attack Drones</b><small>@RezAIT00 · <span style="white-space:nowrap">2026-12-11</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=j4kcdq-925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD?format=webp&amp;name=small" alt="" loading="lazy"><b>Ink-wash Chinese dragon flying through misty peaks</b><small>@j4kcdq · <span style="white-space:nowrap">2026-12-11</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-021740"><video src="https://video.twimg.com/amplify_video/2131467928055021569/vid/avc1/480x270/11cLFr1av9ZLplyc.mp4?tag=29#t=36" preload="metadata" muted playsinline></video><b>Star-flecked whales drift from deep sea to clouds</b><small>@gabrielchua · <span style="white-space:nowrap">2026-12-11</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mulight-630219"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083896292696065/img/1gZteBCXNKwR3Heg?format=webp&amp;name=small" alt="" loading="lazy"><b>Suzhou drone shot rebuilt as a Blender scene</b><small>@Mulight · <span style="white-space:nowrap">2026-12-13</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dimillian-505054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132850451800285184/img/QDinj2zTl_0TVlhw?format=webp&amp;name=small" alt="" loading="lazy"><b>Indoor swimming pool with convincing underwater views</b><small>@Dimillian · <span style="white-space:nowrap">2026-12-15</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-883967"><img src="https://pbs.twimg.com/amplify_video_thumb/2122761647316238336/img/1mWdhOsWgRnW_EhY?format=webp&amp;name=small" alt="" loading="lazy"><b>Singapore rebuilt in 3D at one-to-one scale</b><small>@gabrielchua · <span style="white-space:nowrap">2026-11-17</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-579949"><img src="https://pbs.twimg.com/amplify_video_thumb/2122772170048946176/img/mJufzWpUxRjvWWw6?format=webp&amp;name=small" alt="" loading="lazy"><b>GPT Explains How It Rebuilt All of Singapore</b><small>@gabrielchua · <span style="white-space:nowrap">2026-11-17</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fornyapayzeka-845539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131820962769215488/img/sAzO-ZVGIarM6AZx?format=webp&amp;name=small" alt="" loading="lazy"><b>Blue One-Eyed Mascot Fronts a Snappy Motion Edit</b><small>@FornYapayZeka · <span style="white-space:nowrap">2026-12-12</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rionaifantasy-702027"><video src="https://video.twimg.com/amplify_video/2132687397024591872/vid/avc1/480x270/BdLVmkDes7qLegFz.mp4?tag=29#t=16" preload="metadata" muted playsinline></video><b>Submarine adventure game with giant sea monsters</b><small>@rionaifantasy · <span style="white-space:nowrap">2026-12-15</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=prasenx-052441"><img src="https://pbs.twimg.com/amplify_video_thumb/2131814774266892288/img/YCcyCIjUpO-GNZiL?format=webp&amp;name=small" alt="" loading="lazy"><b>Trawler fights home through a stormy night sea</b><small>@prasenx · <span style="white-space:nowrap">2026-12-12</span></small></a>
 </div>
-<p><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=gpt">All 48 →</a></p>
+<p><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=gpt">All 140 →</a></p>
 <footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>
 </main>
 <script>document.addEventListener('click',e=>{const b=e.target.closest('.pre button');if(!b)return;navigator.clipboard.writeText(b.nextElementSibling.textContent).then(()=>{const t=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=t,1200)})})</script>

@@ -60,7 +60,19 @@ non_diegetic_music: N/A
 
 [Official guide ↗](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5#prompt-format) · [SANA-Video ↗](https://nvlabs.github.io/Sana/Video25/)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
+
+### Keyword-prefixed portrait in a backlit forest
+
+Starts with a comma list of light and framing keywords, then describes the person in full sentences.
+
+```text
+Evening, backlight, side lighting, soft light, high contrast, mid-shot, centered composition, clean solo shot, warm color. A young Caucasian man stands in a forest, golden light glimmers on his hair as sunlight filters through the leaves. He wears a light shirt, wind gently blowing his hair and collar, light dances across his face with his movements. The background is blurred, with dappled light and soft tree shadows in the distance. The camera focuses on his lifted gaze, clear and emotional.
+```
+
+<sub>[Hugging Face Diffusers SANA-Video docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/sana_video.md?plain=1#L156) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ### Chef and sous chef trade lines in a busy kitchen
 
@@ -118,6 +130,66 @@ non_diegetic_music: N/A
 
 <sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T14_g20144.mp4)</sub>
 
+### Woman wrapped in colorful swirling smoke
+
+A compact recipe: subject, effect, light, then shot size and focus.
+
+```text
+A woman surrounded by swirling smoke of vibrant colors, warm light bathing her figure. Medium shot, soft focus.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Anime girl looks back from a ship deck
+
+Names the style first, then subject, background and framing, in three short sentences.
+
+```text
+Japanese animated film style, a young woman standing on a ship's deck, looking back at the camera with a serene expression. The background shows the ocean and sky stretching out behind her. Medium shot focusing on her profile.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L4) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Pink pig sprints at the camera in Tokyo
+
+Movement toward the camera plus "Close-up, dynamic shot" gives energy in two sentences.
+
+```text
+A lively pink pig running swiftly towards the camera in a bustling Tokyo alleyway, surrounded by neon lights and signs. Close-up, dynamic shot.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L8) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Toy robot in jeans strolls across Antarctica
+
+An odd pairing made concrete with clothes, gait, expression and a wide shot that shows the scale.
+
+```text
+A toy robot in blue jeans and a white t-shirt leisurely walking in Antarctica as the sun sets beautifully. The robot has a friendly expression, moving with smooth steps. Wide shot capturing the vast icy landscape and colorful sky.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L10) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Rain of everyday objects from a blue sky
+
+A surreal idea with a clear camera plan: bird's-eye view, then a slow tilt down to one object landing.
+
+```text
+A surreal and dreamlike sequence where thousands of random everyday objects fall from a clear blue sky against a vast open landscape. Objects such as umbrellas, bicycles, books, and toys descend gracefully, creating a chaotic yet harmonious rain of items. The camera captures this magical scene from a bird's-eye view, slowly tilting down to focus on a single object landing softly on the ground. The objects vary in size, shape, and color, adding vibrant detail to the composition. The video maintains a continuous flow of falling objects throughout, emphasizing their natural motion and the serene beauty of the moment.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/longsana_val.txt?plain=1#L4) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Horned brown cow gallops in slow motion
+
+Image-to-video: a low angle and slow motion make a running cow feel almost airborne.
+
+```text
+A majestic brown cow with large curved horns gallops across a dusty field under a clear blue sky. The cow's powerful strides kick up clouds of dust, creating a dynamic sense of motion. The camera captures the animal from a low angle, emphasizing its imposing presence against the vast, open landscape. The sunlight highlights the cow's glossy coat, adding depth and vibrancy to the scene. A slow-motion effect enhances the fluidity of the cow's movement, making it appear almost airborne.
+```
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sample_i2v.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
 ### T-rex breathes fire at sunset
 
 Single static shot: the energy comes from the subject, while sound and music get their own labelled fields.
@@ -168,7 +240,15 @@ integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a wide 
 
 <sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T22_s6022.mp4)</sub>
 
-## Community cases (2)
+## Community cases (3)
+
+### ⚡ Action and VFX
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/1972865626399285693"><img src="https://pbs.twimg.com/amplify_video_thumb/1972865558258630656/img/JkzdEUOmu9o962vA?format=webp&amp;name=small" alt="Three rockets lift off from a desert base" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-285693">Three rockets lift off from a desert base</a></b><br><sub>SANA-Video · @xieenze_jr · 🔖 65</sub><br>Flame and orange dust billow as three rockets rise together beside parked trucks with mountains behind. It accompanied the SANA-Video release as a sample of its fast video generation.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### ✨ Motion Design and Showreels
 

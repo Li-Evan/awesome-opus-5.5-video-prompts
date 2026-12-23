@@ -281,7 +281,7 @@ models:
   name: Gemini Omni
   name_zh: Gemini Omni
   vendor: Google
-  maker_accounts: ["FlowbyGoogle", "alexanderchen"]
+  maker_accounts: ["FlowbyGoogle", "alexanderchen", "shlomifruchter", "holynski_"]
   vendor_zh: 谷歌
   group: flagship
   version: 1.2 Flash
@@ -374,7 +374,7 @@ models:
   name: Veo
   name_zh: Veo
   vendor: Google
-  maker_accounts: ["GeminiApp"]
+  maker_accounts: ["GeminiApp", "shlomifruchter", "holynski_"]
   vendor_zh: 谷歌
   group: flagship
   version: '3.1'
@@ -1251,6 +1251,7 @@ models:
   name: Pika
   name_zh: Pika
   vendor: Pika
+  maker_accounts: ["pika_labs"]
   vendor_zh: Pika
   group: flagship
   version: H3 Flex
@@ -1540,6 +1541,7 @@ models:
 - slug: bach
   name: BACH
   vendor: Video Rebirth
+  maker_accounts: ["video_rebirth"]
   group: flagship
   version: 1.0 Pro
   released: 2026-10
@@ -1845,6 +1847,7 @@ models:
 - slug: vivix
   name: Vivix W
   vendor: Vivix
+  maker_accounts: ["VivixLabs_HQ"]
   group: flagship
   version: '1.2'
   released: '2026-11-24'
@@ -1903,6 +1906,7 @@ models:
   name: SkyReels
   name_zh: SkyReels
   vendor: Skywork AI (Kunlun Tech)
+  maker_accounts: ["SkyReels"]
   vendor_zh: 昆仑万维（天工）
   group: flagship
   version: V4
@@ -2784,6 +2788,7 @@ models:
 - slug: hyperflow
   name: HyperFlow H3
   vendor: Video Rebirth
+  maker_accounts: ["video_rebirth"]
   group: open
   version: Flash
   released: 2026-11
@@ -3041,7 +3046,7 @@ models:
   name: Synthesia
   name_zh: Synthesia
   vendor: Synthesia
-  maker_accounts: ["synthesiaIO"]
+  maker_accounts: ["synthesiaIO", "vriparbelli"]
   vendor_zh: Synthesia
   group: avatar
   version: Express-3
@@ -3413,6 +3418,7 @@ models:
   name: Genie
   name_zh: Genie
   vendor: Google DeepMind
+  maker_accounts: ["GoogleLabs", "holynski_", "jparkerholder", "shlomifruchter"]
   vendor_zh: 谷歌 DeepMind
   group: world
   version: '4'
@@ -3580,6 +3586,7 @@ models:
   name: HappyOyster
   name_zh: 快乐生蚝
   vendor: Alibaba
+  maker_accounts: ["HappyOysterAI"]
   vendor_zh: 阿里巴巴
   group: world
   version: '1.5'
@@ -3632,6 +3639,7 @@ models:
 - slug: odyssey
   name: Odyssey-3
   vendor: Odyssey
+  maker_accounts: ["odysseyml"]
   group: world
   version: '3'
   released: '2026-10-08'
@@ -3737,6 +3745,7 @@ models:
   name: Atlas
   name_zh: Atlas
   vendor: World Labs
+  maker_accounts: ["theworldlabs"]
   vendor_zh: World Labs
   group: world
   version: Atlas
@@ -3811,7 +3820,7 @@ models:
   name: Cosmos
   name_zh: Cosmos
   vendor: NVIDIA
-  maker_accounts: ["NVIDIAAI", "NVIDIAAIDev", "NVIDIARobotics"]
+  maker_accounts: ["NVIDIAAI", "NVIDIAAIDev", "NVIDIARobotics", "prithvijitch", "zekun_hao"]
   vendor_zh: 英伟达
   group: world
   version: '3'
@@ -3886,7 +3895,7 @@ models:
   name: Claude Opus
   name_zh: Claude Opus
   vendor: Anthropic
-  maker_accounts: ["claudeai", "AnthropicAI", "ClaudeDevs", "Anthropic", "adocomplete", "alexalbert__", "DaLucasGonzalez", "derekmeegan", "dfeinition", "edwinarbus", "felixrieseberg", "nateparrott", "anmoltukrel", "ehsanik", "maxleiter"]
+  maker_accounts: ["claudeai", "AnthropicAI", "ClaudeDevs", "Anthropic", "adocomplete", "alexalbert__", "DaLucasGonzalez", "derekmeegan", "dfeinition", "edwinarbus", "felixrieseberg", "nateparrott", "anmoltukrel", "ehsanik", "maxleiter", "addyosmani", "jackclarkSF", "loganmb_"]
   vendor_zh: Anthropic
   group: code
   version: '5.6'
@@ -4083,6 +4092,7 @@ models:
   name: Claude Fable
   name_zh: Claude Fable
   vendor: Anthropic
+  maker_accounts: ["dfeinition", "maxleiter"]
   vendor_zh: Anthropic
   group: code
   version: '5.2'
@@ -4178,7 +4188,7 @@ models:
   name_zh: GPT
   vendor: OpenAI
   vendor_zh: OpenAI
-  maker_accounts: ["gabrielchua", "Dimillian"]
+  maker_accounts: ["gabrielchua", "Dimillian", "OpenAI", "dkundel"]
   group: code
   version: 6.3 Astra
   released: '2026-12-11'
@@ -4465,6 +4475,7 @@ models:
   name: DeepSeek
   name_zh: DeepSeek
   vendor: DeepSeek
+  maker_accounts: ["deepseek_ai"]
   vendor_zh: 深度求索
   group: code
   version: V4.1 Flash
@@ -4861,6 +4872,7 @@ models:
   name: Marey
   name_zh: Marey
   vendor: Moonvalley
+  maker_accounts: ["moonvalley"]
   vendor_zh: Moonvalley
   group: retired
   version: Realism v1.5

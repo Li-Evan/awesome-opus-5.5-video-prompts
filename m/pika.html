@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/pika.html">
 <meta property="og:title" content="Pika video prompts, examples and specs">
 <meta property="og:description" content="Pika&#x27;s retrained version of MiniMax H3: clips with stereo sound from text, images or up to 12 references. Native 480p or 768p, with upscaling to 4K.">
-<meta property="og:image" content="https://i.ytimg.com/vi/6C-K6M2TH90/maxresdefault.jpg">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2116251914157330432/img/LGqcMtNTXdmWt5x9.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
@@ -34,7 +34,7 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>Pika</h1>
 <p class="sum">Pika&#x27;s retrained version of MiniMax H3: clips with stereo sound from text, images or up to 12 references. Native 480p or 768p, with upscaling to 4K.</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=pika">See all 6 cases in the gallery</a><a href="https://github.com/Pika-Labs/Pika-H3-Flex/blob/main/docs/prompt-guidance.md" target="_blank" rel="noopener">Official guide ↗</a><a href="https://pika.art/blog/pika-h3-flex" target="_blank" rel="noopener">Pika ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=pika">See all in the gallery: 14 cases + 6 official samples</a><a href="https://github.com/Pika-Labs/Pika-H3-Flex/blob/main/docs/prompt-guidance.md" target="_blank" rel="noopener">Official guide ↗</a><a href="https://pika.art/blog/pika-h3-flex" target="_blank" rel="noopener">Pika ↗</a></div>
 <table><tr><td>Latest</td><td>H3 Flex</td></tr><tr><td>Released</td><td>2026-10-29</td></tr><tr><td>Where to use</td><td>Pika app and API; open weights not licensed for US, EU, UK or South Korea</td></tr><tr><td>Pricing</td><td>Plans from $10/month; 5 s at 768p costs 10 credits</td></tr><tr><td>Clip length</td><td>3-15 s (5-15 s with open weights)</td></tr><tr><td>Resolution</td><td>480p/768p native, upscaled up to 4K</td></tr><tr><td>Sound</td><td>Synced stereo; separate stems via API</td></tr><tr><td>Inputs</td><td>Text only, Image to video, Multiple references, Video editing</td></tr></table>
 <h2>How to prompt Pika</h2>
 <div class="pre"><button type="button">Copy</button><span>integrated_multimodal_description: [Shot 1] [visuals], [action], [camera move], [synced sound]. [Speaker] (S1) says, &lt;d&gt;[English] [line]&lt;/d&gt;
@@ -42,14 +42,73 @@ overall_soundscape: [ambient sound across the clip]
 non_diegetic_music: [score, or N/A]</span></div>
 <h3>Do</h3><ul><li>Write the scene in English; keep dialogue and on-screen text in their own language.</li><li>Label speakers (S1), (S2) and put only the language tag and exact words inside &lt;d&gt;…&lt;/d&gt;.</li><li>Describe each camera move as a sentence with direction, size and speed.</li><li>Say if it is one continuous shot, or give cut times such as [Shot 2] At 00:03.000.</li><li>Give every reference file one clear job.</li><li>In the API, turn off rewrite to use your prompt exactly as written.</li></ul>
 <h3>Avoid</h3><ul><li>Leaving the music field empty; write N/A if you want none.</li><li>Putting actions or tone notes inside &lt;d&gt; tags.</li><li>More than 9 images, 3 videos or 3 audio clips, or 12 references in total.</li><li>Using the open weights or their output in the US, EU, UK or South Korea.</li></ul>
-<h2>Community cases (6)</h2>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Surreal editorial portrait in a flower meadow</summary><div class="pre"><button type="button">Copy</button><span>A surreal high-fashion full-figure portrait of a striking model with short cropped spiky black hair, seated on the mossy overgrown limbs of a twisting sculptural branch in a mountain meadow under a vivid blue sky with puffy white clouds. She wears a chartreuse-green knit mini turtleneck dress with matching long gloves, layered pearl necklaces, tall white knee socks and silver heeled shoes. Around her float oversized felted-wool flowers in coral, salmon and dusty pink on thorned vines. Clear silhouette, editorial and painterly, saturated and dreamlike. Warm analog film grade, lifted milky blacks, pigmented (not neon) midtones, fine 35mm grain and halation, premium retro-futurist creative-studio look. Square 1:1 composition. No text, no logos, no wordmarks, no watermarks.</span></div><p><small>Pika create plugin · MIT · <a href="https://github.com/Pika-Labs/pika-create-plugin/blob/2210616c3b947bd167d7ac24038015f597f74d5b/plugins/pika/skills/prompt-video/references/pika-2.5.md?plain=1#L13" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Time-coded VFX re-render that locks everything else (template)</summary><div class="pre"><button type="button">Copy</button><span>Re-render this exact shot @Video1 in cinematic 4K. LOCK the original: [SUBJECT/IDENTITY — face, hair, build, wardrobe], performing [EXACT GESTURES, beat by beat]. Keep the SAME camera move ([CAMERA: static / pan / push-in / handheld], [timing]), the SAME framing ([SHOT SIZE + subject position]), the SAME lighting ([direction, hardness, color temp, time of day]) and the SAME palette ([dominant colors / mood]). CHANGE: [the VFX], time-coded — at [t0]–[t1]s [what the scene looks like before the change], then at [t2]s [the change triggers / VFX appears] and [how the scene reads after]. Everything not described by the change stays identical to @Video1. Photorealistic, high detail, consistent identity throughout.</span></div><p><small>Pika Plugins · Apache-2.0 · <a href="https://github.com/Pika-Labs/Pika-Plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/4k-vfx/SKILL.md?plain=1#L99" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Four-beat cinematic app teaser template</summary><div class="pre"><button type="button">Copy</button><span>[Aesthetic] cinematic ad. [2-word genre]: [specific visual quality]. Pure black background.
+
+BEAT 1 (Hook, 0–3s): [Camera action] — @Image1 is [exact UI description from Stage 1 feature map, as specific as possible, quoting actual UI text if visible]. [What happens — camera move + how the UI is framed or revealed].
+BEAT 2 (Build A, 3–8s): [Camera cuts to] — @Image2 is [exact UI description]. [What the beat reveals about the feature — show the output or the moment of delight].
+BEAT 3 (Build B / Reveal, 8–12s): [Camera sweeps to or pulls back] — @Image3 is [exact UI description]. [What the product overview or transformation moment shows].
+BEAT 4 (Logo, 12–15s): Hard cut to black — @Image[last] is the [brand] wordmark. It materializes whole in a burst of [accent color] light and holds for the final overlay.
+
+Style: [aesthetic-specific — e.g. &quot;dark cinematic thriller, self-luminous UI on absolute black, electric blue accent&quot;]. No text, no words rendered in motion.</span></div><p><small>Pika Plugins · Apache-2.0 · <a href="https://github.com/Pika-Labs/Pika-Plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/app-sizzle/references/template-a-cinematic.md?plain=1#L6-L13" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Founder ad with voice profile and beats</summary><div class="pre"><button type="button">Copy</button><span>The character (matching @Image1) in a setting whose visual style, palette, lighting and materials match @Image2.
+
+CHARACTER VOICE: Sharp dry wit. Talks fast in clipped sentences with sudden pauses. Default slight smirk with one raised eyebrow. Eye-rolls on the pain points. Mischievous grin breaks through on punchlines but disappears immediately. Hands stay mostly still — the FACE does the work.
+WARDROBE LOCK: wearing the same charcoal-washed brand graphic tee under an unbuttoned indigo-denim chore jacket throughout all 4 acts.
+
+Shot C: The character lifts a charcoal-washed graphic tee toward camera, holding it flat at chest height. The shirt design exactly matches @Image3 — &#x27;I SAW YOUR SEARCH HISTORY&#x27; with shocked cat illustration in bold white type. Match the print exactly, do not invent. Camera: slow lateral arc pan around toward eyeline. Background context: standing near the apparel rack against the brick wall on the right side of the loft, soft midday window light from camera-left.
+Acting beats:
+  • &quot;You know that thing you almost typed?&quot; — knowing low-key accusation; raised eyebrow on &#x27;almost typed&#x27;, slight head tilt.
+  • &quot;That weird search?&quot; — held look, eyebrow stays up, hint of smirk arrives.
+  • (silence) — beat lands, smirk grows, eyes flick to lens.
+  • &quot;Your cat saw it.&quot; — mischievous deadpan; lifts shirt slightly higher, single confident nod.
+&lt;&lt;&lt;voice_1&gt;&gt;&gt;You know that thing you almost typed? That weird search? Your cat saw it.&lt;&lt;&lt;voice_1&gt;&gt;&gt;
+
+Transition: Camera pulls back from the held shirt and arcs slightly left, the shirt lowers out of frame as we end on a medium shot with the apparel rack and brick wall now visible behind her.
+Shot A: Medium shot, waist up, the character centered, looking at camera. Camera: slow subtle push-in dolly.
+Acting beats:
+  • &quot;We turned it into a t-shirt.&quot; — matter-of-fact reveal; eyebrows up, slight smile arrives.
+  • &quot; — graphic tees with attitude.&quot; — the brand-line punctuation; smirk lands on &#x27;attitude&#x27;, eyes hold.
+&lt;&lt;&lt;voice_1&gt;&gt;&gt;We turned it into a t-shirt — graphic tees with attitude.&lt;&lt;&lt;voice_1&gt;&gt;&gt;
+
+Native lip-synced dialogue audio, no music overlay.</span></div><p><small>Pika Plugins · Apache-2.0 · <a href="https://github.com/Pika-Labs/Pika-Plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/founder-product-video/SKILL.md?plain=1#L760-L780" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Jump-cut UGC ad skeleton with spoken lines</summary><div class="pre"><button type="button">Copy</button><span>HOOK (0–3 sec) &lt;visual setting + creator framing + face/body cue&gt;. Says to camera, fast and energetic: &quot;&lt;hook line&gt;&quot;. &lt;style anchor — POV handheld, authentic, raw&gt;.
+
+JUMP CUT 1 (3–6 sec) &lt;wide POV — creator&#x27;s body language, product partially in frame edge&gt;. &lt;face cue&gt;, says fast: &quot;&lt;setup line&gt;&quot;.
+
+JUMP CUT 2 (6–9 sec) &lt;next visual beat — could be the screen close-up showing @Image2 OR another reaction beat, depending on which beat the dialogue arc puts the reveal&gt;. Says (or voice continues over the shot if it&#x27;s a screen close-up), fast and confident: &quot;&lt;reveal line&gt;&quot;.
+
+JUMP CUT 3 (9–12 sec) &lt;next visual beat — same logic; one of the JUMP CUTs is the screen close-up, the others are wide-POV reaction shots&gt;. Says, fast: &quot;&lt;insight twist line&gt;&quot;.
+
+OUTRO (12–15 sec) &lt;selfie POV, mid-chest framing, same setting&gt;. Says to camera, fast: &quot;&lt;punchline line&gt;&quot;.
+
+avatar is image 1, asset is image 2</span></div><p><small>Pika Plugins · Apache-2.0 · <a href="https://github.com/Pika-Labs/Pika-Plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/ugc-ads/SKILL.md?plain=1#L160-L170" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Apply an edited frame to the whole video</summary><div class="pre"><button type="button">Copy</button><span>Apply the change shown in &lt;&lt;&lt;image_1&gt;&gt;&gt; to &lt;&lt;&lt;video_1&gt;&gt;&gt;. Keep the person in
+&lt;&lt;&lt;video_1&gt;&gt;&gt; with the EXACT same face, identity, expressions, motion and
+timing; preserve the original video&#x27;s kept sound track. The new
+scene/background/clothing/lighting should match &lt;&lt;&lt;image_1&gt;&gt;&gt;. CRITICAL:
+preserve every object the subject is holding or touching in &lt;&lt;&lt;video_1&gt;&gt;&gt; —
+phones, products, drinks, bags, props — in the same hand and orientation every
+frame. Keep mouth motion active through the final frame when the person is
+speaking. Do not alter the person&#x27;s identity.</span></div><p><small>Pika Plugins · Apache-2.0 · <a href="https://github.com/Pika-Labs/Pika-Plugins/blob/f27b3ba28a7be7c5f3a74d8fdd54b770f5d8157b/skills/fix-my-look/SKILL.md?plain=1#L142-L149" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>Community cases (14)</h2>
 <div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rhaps0dy_sky-504951"><img src="https://pbs.twimg.com/amplify_video_thumb/2116251914157330432/img/LGqcMtNTXdmWt5x9?format=webp&amp;name=small" alt="" loading="lazy"><b>Teal-flame tower, blue magic and a red dusk</b><small>@Rhaps0dy_Sky · <span style="white-space:nowrap">2026-10-30</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-220929"><img src="https://pbs.twimg.com/amplify_video_thumb/2115864536339062784/img/BNXvh98mgSK3BTSF?format=webp&amp;name=small" alt="" loading="lazy"><b>Gravity breaks down across a crowded city</b><small>@Artedeingenio · <span style="white-space:nowrap">2026-10-29</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-6c-k6m2th90"><img src="https://i.ytimg.com/vi/6C-K6M2TH90/maxresdefault.jpg" alt="" loading="lazy"><b>Faceless DJs Trail Neon Light in Keyframe MV</b><small>@kellyeld2323 · <span style="white-space:nowrap">2025-09-15</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-t37_nxs_qqw"><img src="https://i.ytimg.com/vi/T37_nxS_qQw/maxresdefault.jpg" alt="" loading="lazy"><b>A Lone Android Witnesses Planets&#x27; Final Hours</b><small>@Afraid2Sleep · <span style="white-space:nowrap">2025-01-29</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=theanu_sayss-780059"><img src="https://pbs.twimg.com/amplify_video_thumb/2115864009371189248/img/1l6dpMMppgCfXchb?format=webp&amp;name=small" alt="" loading="lazy"><b>Black-clad heroine takes on red-robed fighters</b><small>@theanu_Sayss · <span style="white-space:nowrap">2026-10-29</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-457690"><img src="https://pbs.twimg.com/amplify_video_thumb/2017975067175706624/img/VeUTUp-Wld5NBPIZ?format=webp&amp;name=small" alt="" loading="lazy"><b>Surreal painted portraits morph with fish and birds</b><small>@kellyeld · <span style="white-space:nowrap">2026-02-01</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-725525"><img src="https://pbs.twimg.com/amplify_video_thumb/2032453042344460288/img/g-7pUXzoespuaOEy?format=webp&amp;name=small" alt="" loading="lazy"><b>Walkers Cross a City of Stacked Floating Rooms</b><small>@kellyeld · <span style="white-space:nowrap">2026-03-13</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=multiversoai-382021"><img src="https://pbs.twimg.com/amplify_video_thumb/2116020609314324480/img/d-E7gpyD06grf2oV?format=webp&amp;name=small" alt="" loading="lazy"><b>Tin robot and mouse chef in miniature workshop</b><small>@multiversoai · <span style="white-space:nowrap">2026-10-30</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-jsxineqdona"><img src="https://i.ytimg.com/vi/JSxINEqDOnA/maxresdefault.jpg" alt="" loading="lazy"><b>First Love and Its Fading, in Film Frames</b><small>@JulieWDesign · <span style="white-space:nowrap">2023-08-22</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-041630"><img src="https://pbs.twimg.com/amplify_video_thumb/2013277125663424513/img/ZNqGM4g7Hf2v7Cpa?format=webp&amp;name=small" alt="" loading="lazy"><b>Red assemblage insects and faces morph in sequence</b><small>@kellyeld · <span style="white-space:nowrap">2026-01-19</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=0xbisc-228459"><img src="https://pbs.twimg.com/amplify_video_thumb/2116022725991088128/img/VN-vL7a7Z0e4wJod?format=webp&amp;name=small" alt="" loading="lazy"><b>Cosmic rider surfs a blazing light board</b><small>@0xbisc · <span style="white-space:nowrap">2026-10-30</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=glitterpixely-392420"><img src="https://pbs.twimg.com/amplify_video_thumb/2115881126392672256/img/7X_JGpCJRTmC2RM1?format=webp&amp;name=small" alt="" loading="lazy"><b>Photo booth poses with a grumpy furry beast</b><small>@GlitterPixely · <span style="white-space:nowrap">2026-10-29</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pika_labs-378605"><img src="https://pbs.twimg.com/amplify_video_thumb/2118400778272755712/img/XC1QjR7vyWKehrst?format=webp&amp;name=small" alt="" loading="lazy"><b>Bold geometric type bounces to the beat</b><small>@pika_labs · <span style="white-space:nowrap">2026-11-05</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pika_labs-872326"><img src="https://pbs.twimg.com/amplify_video_thumb/2118400726292692992/img/BUl_pBUY6UBgJoUx?format=webp&amp;name=small" alt="" loading="lazy"><b>One take circles an apartment block then pushes in</b><small>@pika_labs · <span style="white-space:nowrap">2026-11-05</span> · maker demo</small></a>
 </div>
 <footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>
 </main>

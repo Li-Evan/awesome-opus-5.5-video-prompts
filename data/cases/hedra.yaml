@@ -95,3 +95,180 @@ entries:
     height: 1080
   metrics:
     views: 446
+- id: tomlikesrobots-980587
+  model: hedra
+  version: Character-3
+  category: music
+  mode: image
+  access: none
+  title: Midjourney portrait lip-syncs a Suno song
+  title_zh: 一张 Midjourney 图对口型唱 Suno 歌
+  url: https://x.com/TomLikesRobots/status/1898009257598980587
+  author: TomLikesRobots
+  author_name: TomLikesRobots🤖
+  platform: x
+  date: '2025-03-07'
+  description: A woman in a white top sings in a blue-lit hall, her face moving with the track. On a first attempt with Hedra Character-3, the creator supplied just a Midjourney image and a Suno song.
+  description_zh: 蓝色灯光的大厅里，白衣女子跟着歌曲开口演唱。作者第一次试用 Hedra Character-3，只给了一张 Midjourney 图和一首 Suno 歌。
+  craft: One finished still plus one finished song is enough for a lip-sync performance, with no source footage.
+  craft_zh: 一张定稿图加一首成品歌就能做对口型表演，不需要任何实拍素材。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  tools:
+  - midjourney
+  - suno
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1898008013157371904/pu/img/0kLwnMCOEgc5y_ey.jpg
+    video: https://video.twimg.com/ext_tw_video/1898008013157371904/pu/vid/avc1/450x270/LtKJNNfNDBF1n7NJ.mp4?tag=12
+    duration: 11
+    width: 1280
+    height: 768
+    video_hd: https://video.twimg.com/ext_tw_video/1898008013157371904/pu/vid/avc1/1200x720/9Sz-zgoeal4AVcec.mp4?tag=12
+  metrics:
+    bookmarks: 557
+    likes: 508
+    views: 42802
+- id: coffeevectors-673302
+  model: hedra
+  version: Character-3
+  category: music
+  mode: image
+  access: none
+  title: Guitar singer performs across close and wide shots
+  title_zh: 抱吉他的女歌手，远近景切换弹唱
+  url: https://x.com/CoffeeVectors/status/1898564461402673302
+  author: CoffeeVectors
+  author_name: CoffeeVectors
+  platform: x
+  date: '2025-03-09'
+  description: A blonde singer strums an acoustic guitar under blue and pink light, intercut with close-ups. Hedra Character-3 performed it from Magnific stills and a Suno track; zooms, grading and grain were added afterwards.
+  description_zh: 金发女子在蓝粉色光线里抱着木吉他弹唱，中间穿插脸部特写。演唱画面由 Hedra Character-3 根据 Magnific 参考图和一首 Suno 歌生成，推拉、调色和颗粒是后期加的。
+  craft: Upscale separate close-up versions of the reference so you can cut between shot sizes, then add zooms and grain in editing.
+  craft_zh: 单独放大几张特写参考图，剪辑时就能切景别，再补推拉和胶片颗粒。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - reference
+  tools:
+  - magnific
+  - suno
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1898564344868188160/img/RofUW03XT_qKSEq9.jpg
+    video: https://video.twimg.com/amplify_video/1898564344868188160/vid/avc1/320x320/nSrorCALpjpVscia.mp4?tag=16
+    duration: 45
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1898564344868188160/vid/avc1/720x720/VIkY2SVX4HjR1bAm.mp4?tag=16
+  metrics:
+    bookmarks: 104
+    likes: 154
+    views: 23366
+- id: kudoaistudio-108340
+  model: hedra
+  version: Character-3
+  category: music
+  mode: image
+  access: none
+  title: Jazz singer performs under moving stage lights
+  title_zh: 聚光灯下的复古爵士女歌手
+  url: https://x.com/KUDOAISTUDIO/status/1904680690941108340
+  author: KUDOAISTUDIO
+  author_name: KUDO AI STUDIO
+  platform: x
+  date: '2025-03-25'
+  description: A jazz singer in pearls sings into a vintage chrome microphone as the framing and spotlight shift. Made with Hedra Character-3 with music from Udio, it is a clip from a work still unfinished.
+  description_zh: 戴珍珠的爵士女歌手对着复古话筒演唱，景别和聚光灯不断变化。用 Hedra Character-3 制作，音乐来自 Udio，是一部未完成作品的片段。
+  craft: Cut between several angles of one performer and keep stage lights active so lip-sync feels like a filmed gig.
+  craft_zh: 同一位表演者多角度切换，舞台灯光保持变化，对口型就像现场录像。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1904679372717776897/pu/img/brt0XeV_vqDA-ltJ.jpg
+    video: https://video.twimg.com/ext_tw_video/1904679372717776897/pu/vid/avc1/450x270/HGgg1aj-vA5PYaL2.mp4?tag=12
+    duration: 19
+    width: 1280
+    height: 768
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/1904679372717776897/pu/vid/avc1/1200x720/4yEKxNLe1_FtXgXv.mp4?tag=12
+  metrics:
+    bookmarks: 21
+    likes: 61
+    views: 7964
+- id: coffeevectors-596523
+  model: hedra
+  version: Character-3
+  category: ugc
+  mode: image
+  access: none
+  title: Bearded tavern adventurer invites viewers to his stream
+  title_zh: 酒馆白胡子冒险者开口招呼观众
+  url: https://x.com/CoffeeVectors/status/1898184797450596523
+  author: CoffeeVectors
+  author_name: CoffeeVectors
+  platform: x
+  date: '2025-03-08'
+  description: A bald, white-bearded adventurer holds a mug of ale over a hot meal and chats to camera with lively gestures. Hedra Character-3 animated him from an image plus audio; zooms, music, captions and the joining of two clips were done in editing.
+  description_zh: 白胡子光头冒险者端着酒杯、守着一盘热菜，对着镜头边说边比划。Hedra Character-3 用一张图加一段音频生成，缩放、配乐、字幕和两段拼接都在后期完成。
+  craft: Check the model for whole-body acting, then lift short takes with zooms, music and captions in the edit.
+  craft_zh: 挑数字人要看全身表演，短镜头再靠缩放、配乐和字幕撑起来。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - dialogue
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1898184725807706112/img/TK5VWPiCrRlF3Y_F.jpg
+    video: https://video.twimg.com/amplify_video/1898184725807706112/vid/avc1/320x320/NurTLM0afIrezxYs.mp4?tag=16
+    duration: 15
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1898184725807706112/vid/avc1/720x720/Fl9h-qobS_RjF7Cv.mp4?tag=16
+  metrics:
+    bookmarks: 12
+    likes: 20
+    views: 2914
+- id: pabloprompt-959058
+  model: hedra
+  version: Character-3
+  category: ugc
+  mode: image
+  access: none
+  title: Silver-haired man gestures with a cigar as he talks
+  title_zh: 书房里夹着雪茄侃侃而谈的长者
+  url: https://x.com/pabloprompt/status/1900248431160959058
+  author: pabloprompt
+  author_name: Pablo Prompt
+  platform: x
+  date: '2025-03-13'
+  description: A man in a dark suit talks in a wood-paneled library, gesturing with a cigar. The creator shows it as an English example of Hedra Character-3 and posted a Spanish one too.
+  description_zh: 穿深色西装的长者在木质书房里夹着雪茄，边说边比划。作者用它展示 Hedra Character-3 的英语效果，另外还发了西班牙语版本。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1900247622545244160/pu/img/QyjfCb8S7rjo_3u7.jpg
+    video: https://video.twimg.com/ext_tw_video/1900247622545244160/pu/vid/avc1/450x270/wBaANUrf3smlduUU.mp4?tag=12
+    duration: 11
+    width: 1280
+    height: 768
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/1900247622545244160/pu/vid/avc1/1200x720/M1k4hRrAMp0o2Flb.mp4?tag=12
+  metrics:
+    bookmarks: 1
+    likes: 3
+    views: 373

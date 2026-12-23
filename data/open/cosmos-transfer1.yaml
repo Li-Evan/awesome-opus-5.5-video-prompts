@@ -1,0 +1,35 @@
+model: cosmos
+source_name: Cosmos Transfer1 robot augmentation example
+source_url: https://github.com/nvidia-cosmos/cosmos-transfer1/tree/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example
+license: Apache-2.0
+license_url: https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: cosmos-transfer1-001
+  title: Robot moves an apple in a sleek kitchen
+  title_zh: 现代厨房里机器人搬苹果
+  category: remix
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: 'One of several rewrites of the same apple-grasp clip: the action stays while kitchen, props and light change.'
+  note_zh: 同一段抓苹果视频的多种改写之一：动作不变，换厨房、道具和光线。
+  url: https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L3
+  prompt: In a sleek, high-end kitchen flooded with warm, diffused LED lighting, a bi-manual robot precisely grasps a shiny red apple from the center of a granite countertop. Around it, a cast-iron pan, a chrome toaster, and a decorative plant sit neatly arranged. As the robot lifts the fruit, it pivots gracefully and places the apple into a ceramic fruit bowl resting near the sink, where soft steam rises from a recently used kettle.
+  prompt_zh: 在一间弥漫着温暖柔和 LED 光的高端现代厨房里，一台双臂机器人从花岗岩台面中央精准抓起一颗鲜亮的红苹果。周围整齐摆放着铸铁锅、镀铬烤面包机和一盆装饰植物。机器人举起苹果后优雅转身，把它放进水槽旁的陶瓷果盘，刚用过的水壶里还升起柔和的蒸汽。
+- id: cosmos-transfer1-002
+  title: The same apple grasp in a cyber lab
+  title_zh: 赛博实验室版的抓苹果
+  category: remix
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - reference
+  note: 'The same grasp turned into a sci-fi lab by swapping every noun: holographic panels, neon edges, a scanning platform.'
+  note_zh: 把同一抓取动作换成科幻实验室：全息面板、霓虹边缘、扫描台，名词一一替换。
+  url: https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L7
+  prompt: In a cybernetic lab-style kitchen equipped with holographic UI panels and seamless surfaces, a bi-manual robot locks onto a synthetically grown apple using optical feedback and lifts it from a carbon-fiber counter. The space features neon edge lighting, a levitating induction pan, and a translucent data cube beside a smart herb pod. The robot repositions and places the apple onto a scanning platform embedded in the counter for nutrient analysis.
+  prompt_zh: 在一间配有全息界面面板和无缝表面的赛博实验室风格厨房里，一台双臂机器人借助光学反馈锁定一颗人工培育的苹果，从碳纤维台面上拿起。空间里有霓虹边缘灯光、一口悬浮的电磁锅，智能香草舱旁还有一个半透明数据方块。机器人调整位置，把苹果放到嵌入台面的扫描平台上做营养分析。

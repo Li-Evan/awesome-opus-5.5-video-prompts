@@ -1,0 +1,26 @@
+model: claude-opus
+source_name: SenseNova-Skills sn-code-video
+source_url: https://github.com/OpenSenseNova/SenseNova-Skills
+license: MIT
+license_url: https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-sensenova-skills-001
+  title: Pendulum energy explainer with listed deliverables
+  title_zh: 列清交付物的单摆能量讲解
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  note: Lists the proof of work to hand back (source, repro commands, contact sheet) and asks for a frame review before finishing.
+  note_zh: 把要交回的证据列清楚（源码、复现命令、缩略图总览），还要求看过渲染帧再收工。
+  url: https://github.com/OpenSenseNova/SenseNova-Skills/blob/cc23e0c32bcaccc548d8a8015afcedd5455fc3e8/docs/sn-code-video.md?plain=1#L58-L62
+  prompt: |-
+    Use sn-code-video to make a 12-second, 1920×1080, 30 fps explainer of how a
+    pendulum exchanges kinetic and potential energy. Use English labels and
+    procedural sound effects, with no narration. Deliver out/final.mp4, source code,
+    reproduction commands, SPEC.md, VERIFY.md, and a contact sheet. Read the relevant
+    references, review the rendered frames, and verify the final file.
+  prompt_zh: 用 sn-code-video 做一支 12 秒、1920×1080、30 fps 的讲解视频，说明单摆如何在动能和势能之间转换。使用英文标签和程序生成的音效，不要旁白。交付 out/final.mp4、源代码、复现命令、SPEC.md、VERIFY.md，以及一张缩略图总览。阅读相关参考资料，检查渲染出的帧，并核验最终文件。

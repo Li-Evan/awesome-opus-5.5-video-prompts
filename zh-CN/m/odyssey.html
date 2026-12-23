@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/odyssey.html">
 <meta property="og:title" content="Odyssey-3 视频提示词、案例与参数">
 <meta property="og:description" content="Odyssey 的实时世界模型。用文字描述场景，用键盘和鼠标在里面移动，运行中还能打字改变剧情。">
-<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2108718267296624640/img/dz4lyImpYTjbJEII.jpg">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2111589052428500992/img/CH3YgAYosD6Iyh_Y.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
@@ -34,15 +34,59 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>Odyssey-3</h1>
 <p class="sum">Odyssey 的实时世界模型。用文字描述场景，用键盘和鼠标在里面移动，运行中还能打字改变剧情。</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=odyssey&amp;lang=zh">在画廊里看这个案例</a><a href="https://documentation.api.odyssey.systems/interaction-tips" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://odyssey.systems/meet-odyssey-3" target="_blank" rel="noopener">Odyssey-3 ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=odyssey&amp;lang=zh">在画廊里看全部：6 个案例 + 2 条官方示例</a><a href="https://documentation.api.odyssey.systems/interaction-tips" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://odyssey.systems/meet-odyssey-3" target="_blank" rel="noopener">Odyssey-3 ↗</a></div>
 <table><tr><td>最新版本</td><td>3</td></tr><tr><td>发布时间</td><td>2026-10-08</td></tr><tr><td>哪里能用</td><td>网页研究预览版；另有 API</td></tr><tr><td>价格</td><td>网页预览版免费</td></tr><tr><td>单条时长</td><td>实时生成；API 单次最长 150 秒</td></tr><tr><td>分辨率</td><td>832×480；Pro 版 1280×720</td></tr><tr><td>输入方式</td><td>纯文字、图生视频</td></tr></table>
 <p class="sum">有 Odyssey-3、Pro、Flash 三个版本。所附技巧原本是给 Odyssey-2 Pro 写的。</p>
 <h2>Odyssey-3 提示词怎么写</h2>
 <div class="pre"><button type="button">复制</button><span>[环境]里，[主体][动作或状态]。[风格]。[机位和运镜]，[景别]，[镜头焦段]。[光线]。</span></div>
 <h3>要这样写</h3><ul><li>开场写主体、动作、环境，再加风格、镜头和光线。</li><li>中途加指令写状态（如 is wearing glasses），别写一次性动作。</li></ul>
 <h3>别这样写</h3><ul><li>中途写 puts on glasses 这类动作词，画面可能反复循环这个动作。</li></ul>
-<h2>社区案例（1）</h2>
+<h2>官方公开、可直接复制的提示词</h2>
+<details><summary>睡猫脚本：定时唤醒</summary><div class="pre"><button type="button">复制</button><span>prompt: &quot;A cat sleeping on a couch&quot;
+portrait: true
+duration: 10s
+
+interactions:
+  - time: 3s
+    prompt: &quot;The cat wakes up and looks around&quot;
+  - time: 6s
+    prompt: &quot;The cat stretches and yawns&quot;</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>prompt: &quot;一只猫睡在沙发上&quot;
+portrait: true
+duration: 10s
+
+interactions:
+  - time: 3s
+    prompt: &quot;猫醒来，四处张望&quot;
+  - time: 6s
+    prompt: &quot;猫伸懒腰、打哈欠&quot;</span></div></details><p><small>Odyssey Python client examples · MIT · <a href="https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/simulate/main.py#L515" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>定时加动作的机器人舞蹈脚本</summary><div class="pre"><button type="button">复制</button><span>image: ./robot.jpg
+prompt: &quot;Robot starts dancing&quot;
+portrait: false
+duration: 10s
+output: robot_dance.mp4
+
+interactions:
+  - time: 3s
+    prompt: &quot;Robot does a spin move&quot;
+  - time: 6s
+    prompt: &quot;Robot strikes a dramatic pose&quot;</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>image: ./robot.jpg
+prompt: &quot;机器人开始跳舞&quot;
+portrait: false
+duration: 10s
+output: robot_dance.mp4
+
+interactions:
+  - time: 3s
+    prompt: &quot;机器人做一个旋转动作&quot;
+  - time: 6s
+    prompt: &quot;机器人摆出一个夸张的姿势&quot;</span></div></details><p><small>Odyssey Python client examples · MIT · <a href="https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/headless/main.py#L331" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>社区案例（6）</h2>
 <div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-749616&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2111589052428500992/img/CH3YgAYosD6Iyh_Y?format=webp&amp;name=small" alt="" loading="lazy"><b>果蝇大脑在虚构海港里自己飞</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-17</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-323436&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2108238087646248960/img/HATBq77ObTurHJJX?format=webp&amp;name=small" alt="" loading="lazy"><b>用键盘实时玩转日常场景</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-267799&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2115534074559565824/img/GrMZueDujXJ-224L?format=webp&amp;name=small" alt="" loading="lazy"><b>实时操控兔子、狗狗，还能潜水看鲨鱼</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-28</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-767163&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2108231202343899136/img/Z-mP3Hl-kdZe-nPz?format=webp&amp;name=small" alt="" loading="lazy"><b>AI智能体在生成世界里做任务</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-592009&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2108235797094940674/img/VczZfZMOXvYWNDyN?format=webp&amp;name=small" alt="" loading="lazy"><b>实时操控考拉、小飞龙和河狸</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · 厂商演示</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cfryant-963548&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2108718267296624640/img/dz4lyImpYTjbJEII?format=webp&amp;name=small" alt="" loading="lazy"><b>世界模型里翻不完的90年代旧物抽屉</b><small>@cfryant · <span style="white-space:nowrap">2026-10-10</span></small></a>
 </div>
 <footer>提示词、视频和封面归原作者所有，这里引用并附原帖链接。最后更新于 2026-12-22。</footer>

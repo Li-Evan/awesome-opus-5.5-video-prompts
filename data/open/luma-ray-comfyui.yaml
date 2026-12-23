@@ -1,0 +1,20 @@
+model: luma-ray
+source_name: Luma ComfyUI nodes
+source_url: https://github.com/lumalabs/ComfyUI-LumaAI-API/tree/d783188eeb4664db1e44fd2d897e788a7d2a3d75
+license: MIT
+license_url: https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: luma-ray-comfyui-001
+  title: Worried young sailor in a rainstorm close-up
+  title_zh: 暴雨中忧心的女水手大特写
+  category: story
+  styles:
+  - photoreal
+  techniques: []
+  note: Shot size, subject, emotion and weather in one line make a tense close-up.
+  note_zh: 一句话写清景别、人物、情绪和天气，就是一个有张力的特写。
+  url: https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/workflows/Text2Video.json#L79
+  prompt: Extreme closeup footage of a young sailor woman with a concerned expression during a rainstorm.
+  prompt_zh: 暴雨中一位神情忧虑的年轻女水手的大特写镜头。

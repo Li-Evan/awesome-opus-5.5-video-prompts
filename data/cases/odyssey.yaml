@@ -33,3 +33,163 @@ entries:
     bookmarks: 14
     likes: 54
     views: 2907
+- id: odysseyml-749616
+  model: odyssey
+  version: '3'
+  category: worlds
+  mode: text
+  access: none
+  title: Fruit fly brain flies through an imagined harbor
+  title_zh: 果蝇大脑在虚构海港里自己飞
+  url: https://x.com/odysseyml/status/2111589148146749616
+  author: odysseyml
+  author_name: Odyssey
+  platform: x
+  date: '2026-10-17'
+  description: Odyssey wired a fruit fly brain into its Odyssey-3 world model so the insect roams generated scenery on its own. In this clip it cruises over a sunny harbor full of moored boats, with the fly shown in a corner inset.
+  description_zh: Odyssey 把果蝇大脑接进 Odyssey-3 世界模型，让它在生成出来的场景里自己飞。这段飞过阳光下停满船只的港湾，角落小窗显示那只果蝇。
+  craft: Drive a world model with an autonomous agent instead of a player, and show the agent in a corner so viewers grasp who is steering.
+  craft_zh: 用自主智能体代替人来操控世界模型，再把它放在角落小窗里，观众一眼就懂是谁在开。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111589052428500992/img/CH3YgAYosD6Iyh_Y.jpg
+    video: https://video.twimg.com/amplify_video/2111589052428500992/vid/avc1/480x270/G-JP2vrsJ315T79K.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2111589052428500992/vid/avc1/1280x720/SIQRinxd5ZChXYlN.mp4?tag=29
+  metrics:
+    bookmarks: 6924
+    likes: 20234
+    views: 6300574
+- id: odysseyml-323436
+  model: odyssey
+  version: '3'
+  category: worlds
+  mode: text
+  access: none
+  title: Exploring everyday scenes with live keyboard control
+  title_zh: 用键盘实时玩转日常场景
+  url: https://x.com/odysseyml/status/2108238380509323436
+  author: odysseyml
+  author_name: Odyssey
+  platform: x
+  date: '2026-10-08'
+  description: A toddler crossing a city street, first-person hands rolling dough, a car door swung open and a child on a sunken trampoline all respond to the key presses shown on screen. Odyssey says Odyssey-3 creates such interactive places from a prompt, live.
+  description_zh: 过马路的幼童、第一视角擀面的双手、拉开的车门、站在嵌地蹦床上的孩子，画面都跟着屏幕上显示的按键实时变化。Odyssey 称这类可交互场景由 Odyssey-3 根据提示词即时生成。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108238087646248960/img/HATBq77ObTurHJJX.jpg
+    video: https://video.twimg.com/amplify_video/2108238087646248960/vid/avc1/468x270/PgdvL2f3rDYQcIQx.mp4?tag=29
+    duration: 91
+    width: 1248
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2108238087646248960/vid/avc1/1248x720/BxIuYYv1kh5vS1m-.mp4?tag=29
+  metrics:
+    bookmarks: 144
+    likes: 388
+    views: 406866
+- id: odysseyml-267799
+  model: odyssey
+  version: '3'
+  category: worlds
+  mode: text
+  access: none
+  title: Steering a rabbit, a dog and a shark dive live
+  title_zh: 实时操控兔子、狗狗，还能潜水看鲨鱼
+  url: https://x.com/odysseyml/status/2115558130302267799
+  author: odysseyml
+  author_name: Odyssey
+  platform: x
+  date: '2026-10-28'
+  description: 'A long reel where on-screen keys drive generated scenes: a toddler on a sidewalk, an open car door, a shark seen from inside a dive cage, a rabbit in a park, a small striped animal at a hollow and a dog on a busy beach. It was posted to show Odyssey-3''s gains in physical accuracy.'
+  description_zh: 一段长演示里，屏幕上的按键操控着生成场景：人行道上的幼童、打开的车门、潜水笼里看到的鲨鱼、公园里的兔子、钻进树洞的带条纹小动物，还有热闹沙滩上的狗。官方用它展示 Odyssey-3 在物理准确度上的提升。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115534074559565824/img/GrMZueDujXJ-224L.jpg
+    video: https://video.twimg.com/amplify_video/2115534074559565824/vid/avc1/468x270/fdRVO8q1EZ-qShtL.mp4?tag=29
+    duration: 159
+    width: 1872
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115534074559565824/vid/avc1/1248x720/pFCYqKYKWjjspIwh.mp4?tag=29
+  metrics:
+    bookmarks: 88
+    likes: 253
+    views: 23425
+- id: odysseyml-767163
+  model: odyssey
+  version: '3'
+  category: worlds
+  mode: text
+  access: none
+  title: An AI agent pursues goals inside generated scenes
+  title_zh: AI智能体在生成世界里做任务
+  url: https://x.com/odysseyml/status/2108238382157767163
+  author: odysseyml
+  author_name: Odyssey
+  platform: x
+  date: '2026-10-08'
+  description: On-screen objectives tell an agent to pick up a green cube, push a box into a blue square, put a blue ball in a yellow bowl, swim to a green ring and walk between cones. It steers with keys while Odyssey-3 generates each scene around its actions.
+  description_zh: 画面上写明任务目标：拿起绿色方块、把盒子推进蓝色方框、把蓝球放进黄碗、游向绿色圆环、从两个锥桶中间走过。智能体自己按键去完成，场景由 Odyssey-3 随着它的动作实时生成。
+  craft: Put a plain objective on screen and let an agent act in the generated world, which tests cause and effect far better than a passive flythrough.
+  craft_zh: 在画面上写明任务目标，让智能体在生成的世界里动手，比单纯漫游更能检验因果是否成立。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108231202343899136/img/Z-mP3Hl-kdZe-nPz.jpg
+    video: https://video.twimg.com/amplify_video/2108231202343899136/vid/avc1/468x270/C0YxcLU_In5i1r-m.mp4?tag=29
+    duration: 37
+    width: 1248
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2108231202343899136/vid/avc1/1248x720/4xFoPH1ENmVqm-2H.mp4?tag=29
+  metrics:
+    bookmarks: 39
+    likes: 149
+    views: 73735
+- id: odysseyml-592009
+  model: odyssey
+  version: '3'
+  category: game
+  mode: text
+  access: none
+  title: Playing a koala, dragon and beaver live
+  title_zh: 实时操控考拉、小飞龙和河狸
+  url: https://x.com/odysseyml/status/2108238388327592009
+  author: odysseyml
+  author_name: Odyssey
+  platform: x
+  date: '2026-10-08'
+  description: 'Keyboard input steers playful generated scenes: a koala wading in a rocky pond, a red convertible on a city street, a giant yellow plush creature among fountains, a teal baby dragon on a wooden deck and a beaver beside a misty lake, all produced on the fly by Odyssey-3.'
+  description_zh: 用键盘操控一个个生成场景：在石头水池里蹚水的考拉、街头的红色敞篷车、喷泉广场上的黄色大玩偶、木台上的青绿色小飞龙、薄雾湖边的河狸，全由 Odyssey-3 实时生成。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108235797094940674/img/VczZfZMOXvYWNDyN.jpg
+    video: https://video.twimg.com/amplify_video/2108235797094940674/vid/avc1/468x270/O4_bVmJyrygFhpxz.mp4?tag=29
+    duration: 52
+    width: 1248
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2108235797094940674/vid/avc1/1248x720/08vYn1vRwHfvyTMv.mp4?tag=29
+  metrics:
+    bookmarks: 21
+    likes: 97
+    views: 13098

@@ -1,0 +1,21 @@
+model: hyperflow
+source_name: HyperFlow-H3-Flash repository
+source_url: https://github.com/Video-Rebirth/hyperflow-h3-flash/blob/dc67ea77de7795a570a41f98dc97e48f66a5828b/README.md
+license: Apache-2.0
+license_url: https://github.com/Video-Rebirth/hyperflow-h3-flash/blob/dc67ea77de7795a570a41f98dc97e48f66a5828b/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: hyperflow-github-001
+  title: Chef slides ramen as rain taps the window
+  title_zh: 雨声中厨师推来一碗拉面
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - soundtrack
+  note: One action and one sound in two clauses is enough to get matching audio from an audio-video model.
+  note_zh: 两个分句：一个动作加一个声音，音视频模型就能配出对应声响。
+  url: https://github.com/Video-Rebirth/hyperflow-h3-flash/blob/dc67ea77de7795a570a41f98dc97e48f66a5828b/README.md?plain=1#L92
+  prompt: A chef slides a steaming bowl of ramen across a wooden counter; rain taps on the window.
+  prompt_zh: 厨师把一碗热气腾腾的拉面沿木质柜台推过来；雨点敲打着窗户。

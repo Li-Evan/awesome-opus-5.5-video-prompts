@@ -1,0 +1,33 @@
+model: runway
+source_name: Runway API spec (runwayml/openapi)
+source_url: https://github.com/runwayml/openapi/tree/0e1a8daa5e22c1b921ac061cc393ad8605e3332c
+license: Apache-2.0
+license_url: https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: runway-openapi-001
+  title: Easter makeover for a cat video
+  title_zh: 给猫咪视频换上复活节装扮
+  category: remix
+  styles: []
+  techniques:
+  - keyframes
+  note: 'A video edit paired with a keyframe image: the text only names what to add.'
+  note_zh: 视频编辑配一张关键帧图，文字只点明要加什么。
+  url: https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L31732
+  prompt: Add the easter elements to the cat video
+  prompt_zh: 给这段猫咪视频加上复活节元素
+- id: runway-openapi-002
+  title: Astronaut finds a glowing alien forest
+  title_zh: 宇航员发现异星发光森林
+  category: story
+  styles:
+  - cyber
+  techniques:
+  - multishot
+  note: A single story sentence is the whole input to Runway's multi-shot video recipe.
+  note_zh: 一句故事梗概就是 Runway 多镜头视频配方的全部输入。
+  url: https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L33572
+  prompt: A lone astronaut discovers a glowing forest on a distant planet
+  prompt_zh: 一位孤独的宇航员在遥远星球上发现了一片发光的森林

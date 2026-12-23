@@ -673,3 +673,73 @@ entries:
     bookmarks: 13
     likes: 33
     views: 3923
+- id: kallistosiii-390205
+  model: grok-imagine
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Era-Hopping Singer Tracked by an On-Screen Year Timeline
+  title_zh: 跟着年份时间轴穿越时代的歌者
+  url: https://x.com/kallistosiii/status/2122494506566390205
+  author: kallistosiii
+  author_name: Kallistos III
+  platform: x
+  date: '2026-11-17'
+  description: A black-bobbed character sings through scenes from different years while a counter and progress timeline mark the jumps, with newspaper and typography interludes. The footage is from Grok Imagine and the music from Suno; Opus 5.5 is also credited.
+  description_zh: 留黑色波波头的虚构歌者唱着歌穿行在不同年代，年份计数器和进度时间轴标出每次跳转，中间穿插剪报和大字排版。画面由 Grok Imagine 生成，音乐来自 Suno，作者还注明用了 Opus 5.5。
+  craft: A persistent year counter and timeline tie very different settings into one readable journey.
+  craft_zh: 始终挂在画面上的年份计数和时间轴，把差别很大的场景串成一条看得懂的线索。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - reference
+  - dialogue
+  tools:
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/HXSdXm2akAAactH.jpg
+    video: https://video.twimg.com/amplify_video/2122494353323220992/vid/avc1/480x270/IleMT9XGxX-Bml3q.mp4?tag=29
+    duration: 236
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2122494353323220992/vid/avc1/1280x720/qMG-UqrrwXbjAT14.mp4?tag=29
+  metrics:
+    bookmarks: 529
+    likes: 895
+    views: 29606
+- id: old_pgmrs_will-635170
+  model: grok-imagine
+  version: ''
+  category: explainer
+  mode: text
+  access: partial
+  title: Automated AI newscast over candy-colored 3D sets
+  title_zh: 糖果色布景里的自动 AI 新闻播报
+  url: https://x.com/old_pgmrs_will/status/2108908117874635170
+  author: old_pgmrs_will
+  author_name: いにしえ@高信頼AIニュース"NeuralWire.org"運営｜Will Oldgram
+  platform: x
+  date: '2026-10-10'
+  description: Japanese headline cards and captions walk through the day's AI stories over candy-colored 3D backdrops. A Grok Bot agent paired with Opus 5.5 picked topics from X trends, using Grok Imagine for footage and Eleven V4 for narration.
+  description_zh: 糖果色 3D 背景上，一张张日文资讯卡配字幕播报当天 AI 新闻。Grok Bot 搭配 Opus 5.5 从 X 热点里自己选题，画面用 Grok Imagine，旁白用 Eleven V4。
+  craft: Give the agent one standing brief and fix the video model, voice and card layout up front so every edition matches.
+  craft_zh: 给 Bot 只下一句固定任务，视频模型、配音和版式事先定好，每期风格就能统一。
+  styles:
+  - cg3d
+  tools:
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108904710912827392/img/rjuMnpWl2gJT9jv6.jpg
+    video: https://video.twimg.com/amplify_video/2108904710912827392/vid/avc1/480x270/h8Re0YC7yGJaiDjV.mp4?tag=29
+    duration: 173
+    width: 960
+    height: 540
+    video_hd: https://video.twimg.com/amplify_video/2108904710912827392/vid/avc1/960x540/Kwm25DocNhsRD3nC.mp4?tag=29
+  metrics:
+    bookmarks: 157
+    likes: 121
+    views: 9941

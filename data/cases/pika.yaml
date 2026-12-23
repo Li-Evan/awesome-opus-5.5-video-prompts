@@ -209,3 +209,273 @@ entries:
     height: 1080
   metrics:
     views: 20225
+- id: theanu_sayss-780059
+  model: pika
+  version: H3 Flex
+  category: action
+  mode: text
+  access: none
+  title: Black-clad heroine takes on red-robed fighters
+  title_zh: 黑衣女侠独战一群红衣武者
+  url: https://x.com/theanu_Sayss/status/2115864065398780059
+  author: theanu_Sayss
+  author_name: HeyAnuu
+  platform: x
+  date: '2026-10-29'
+  description: A woman in black kicks and parries through a ring of red-robed attackers on a pale, snowy quarry floor. The creator says Pika H3 Flex produced the whole brawl as a single 15-second take.
+  description_zh: 黑衣女子在泛白的雪地石场上，对着围攻的红衣武者踢腿格挡。作者称整场打斗是 Pika H3 Flex 用一个 15 秒镜头生成的。
+  craft: Dress the lead in black against red opponents on a pale ground so every move in a crowded fight stays readable.
+  craft_zh: 主角穿黑、对手穿红、背景留浅色，多人混战里的每个动作都看得清。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115864009371189248/img/1l6dpMMppgCfXchb.jpg
+    video: https://video.twimg.com/amplify_video/2115864009371189248/vid/avc1/474x270/JfgOSoQM7EtkEWPv.mp4?tag=29
+    duration: 15
+    width: 1264
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2115864009371189248/vid/avc1/1264x720/LR6Q2BKbu5eUg5QY.mp4?tag=29
+  metrics:
+    bookmarks: 307
+    likes: 798
+    views: 60194
+- id: 0xbisc-228459
+  model: pika
+  version: H3 Flex
+  category: action
+  mode: text
+  access: partial
+  title: Cosmic rider surfs a blazing light board
+  title_zh: 踩着光板穿越星海的骑手
+  url: https://x.com/0xbisc/status/2116025916816228459
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-10-30'
+  description: A lone figure on a glowing board carves through a star field, trailing comet-like streaks in a vertical frame. It is an early-access Pika H3 Flex clip with its prompt posted in the replies.
+  description_zh: 孤身骑手踩着发光的板子划过星海，拖出彗星般的光带，竖屏呈现。作者用抢先体验的 Pika H3 Flex 制作，提示词在回复里。
+  styles:
+  - cyber
+  techniques:
+  - vertical
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116022725991088128/img/VN-vL7a7Z0e4wJod.jpg
+    video: https://video.twimg.com/amplify_video/2116022725991088128/vid/avc1/320x568/NOHlolty5ZvN8l0V.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2116022725991088128/vid/avc1/720x1280/vANUYVUfreqUzLyk.mp4?tag=29
+  metrics:
+    bookmarks: 57
+    likes: 113
+    views: 6594
+- id: glitterpixely-392420
+  model: pika
+  version: H3 Flex
+  category: social
+  mode: text
+  access: partial
+  title: Photo booth poses with a grumpy furry beast
+  title_zh: 和毛绒怪兽拍一组搞怪大头贴
+  url: https://x.com/GlitterPixely/status/2115881903077392420
+  author: GlitterPixely
+  author_name: Glitter Gal
+  platform: x
+  date: '2026-10-29'
+  description: A long-haired girl and her scowling white creature swap silly poses in rapid cuts before a red curtain, made with Pika H3 Flex. The prompt for the first clip is shared in a reply.
+  description_zh: 长发少女和她那只一脸不爽的白色毛怪在红色幕布前快切摆拍，用 Pika H3 Flex 生成。第一段视频的提示词放在回复里。
+  craft: Treat a photo booth as a rapid-cut format, giving each short shot one new pose or prop.
+  craft_zh: 把拍照亭当快切模板用，每个短镜头换一个姿势或道具。
+  styles:
+  - fantasy
+  - surreal
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115881126392672256/img/7X_JGpCJRTmC2RM1.jpg
+    video: https://video.twimg.com/amplify_video/2115881126392672256/vid/avc1/320x564/0I8aAgZArInV5Z7j.mp4?tag=29
+    duration: 15
+    width: 2176
+    height: 3840
+    video_hd: https://video.twimg.com/amplify_video/2115881126392672256/vid/avc1/720x1270/YzBwIi2SBYEEK5aN.mp4?tag=29
+  metrics:
+    bookmarks: 19
+    likes: 73
+    views: 12563
+- id: pika_labs-872326
+  model: pika
+  version: H3 Flex
+  category: worlds
+  mode: text
+  access: none
+  title: One take circles an apartment block then pushes in
+  title_zh: 一镜到底绕楼环拍再推近阳台
+  url: https://x.com/pika_labs/status/2118401329416872326
+  author: pika_labs
+  author_name: Pika
+  platform: x
+  date: '2026-11-05'
+  description: The camera circles a white apartment block, moves right up to people on its balconies and draws back without a cut. Pika shared it as an example of H3 Flex camera control.
+  description_zh: 镜头绕着白色公寓楼转动，一路推到阳台上的人面前再拉远，全程不切。Pika 官方用它展示 H3 Flex 的运镜控制。
+  craft: Chain an orbit, a tight push-in and a return into one unbroken shot to test how well a model holds building geometry through a long move.
+  craft_zh: 在一个长镜头里串起环绕、推近和拉回，最能考验模型的空间一致性。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118400726292692992/img/BUl_pBUY6UBgJoUx.jpg
+    video: https://video.twimg.com/amplify_video/2118400726292692992/vid/avc1/320x400/wuW6Ys2bjpseicxl.mp4?tag=29
+    duration: 14
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2118400726292692992/vid/avc1/720x900/yax88TwSLRooXsny.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 21
+    views: 1970
+- id: rhaps0dy_sky-504951
+  model: pika
+  version: H3 Flex
+  category: story
+  mode: text
+  access: none
+  title: Teal-flame tower, blue magic and a red dusk
+  title_zh: 青焰高塔、蓝色法术与赤色黄昏
+  url: https://x.com/Rhaps0dy_Sky/status/2116252032411504951
+  author: Rhaps0dy_Sky
+  author_name: Rhapsody
+  platform: x
+  date: '2026-10-30'
+  description: A painterly anime reel moves from a small boat near a tower wreathed in teal flame to a hooded woman conjuring blue light, a lone spire under a red sun and a white-haired figure crouching in a forest. The creator ran Pika H3 Flex both locally and through an API.
+  description_zh: 手绘感动漫混剪：小船驶近缠绕青色火焰的高塔，兜帽女子身前凝起蓝光，红日下孤峰耸立，白发身影在林间俯身。作者在本地和 API 上都跑过 Pika H3 Flex。
+  craft: Give every shot one strong focal point and a dominant colour, such as a flaming tower or a blue-lit face, so a montage of worlds stays legible.
+  craft_zh: 每个镜头给一个强视觉焦点和一种主色，比如燃焰高塔、蓝光映面，多场景拼接也清楚好认。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116251914157330432/img/LGqcMtNTXdmWt5x9.jpg
+    video: https://video.twimg.com/amplify_video/2116251914157330432/vid/avc1/480x270/vwO6Ncg8p-ms8ijz.mp4?tag=29
+    duration: 71
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2116251914157330432/vid/avc1/1280x720/Dtld5r6lPGklXeVV.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 16
+    views: 2846
+- id: multiversoai-382021
+  model: pika
+  version: H3 Flex
+  category: story
+  mode: text
+  access: none
+  title: Tin robot and mouse chef in miniature workshop
+  title_zh: 铁皮机器人和小鼠厨师的微缩工坊
+  url: https://x.com/multiversoai/status/2116020803305382021
+  author: multiversoai
+  author_name: Universo AI
+  platform: x
+  date: '2026-10-30'
+  description: A boxy robot and an apron-wearing mouse prepare food at a lamp-lit workbench surrounded by spools and bottles, rendered in a handmade stop-motion look with Pika H3 Flex.
+  description_zh: 铁皮机器人和系围裙的小老鼠在台灯下的工作台上备餐，周围摆着线轴和瓶子，定格动画质感，用 Pika H3 Flex 生成。
+  craft: Surround the characters with everyday objects at miniature scale, like spools and tiny bottles, to sell a real tabletop set.
+  craft_zh: 在角色周围摆放线轴、小瓶子这类按比例缩小的日常物件，桌面定格布景感立刻成立。
+  styles:
+  - stopmotion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116020609314324480/img/d-E7gpyD06grf2oV.jpg
+    video: https://video.twimg.com/amplify_video/2116020609314324480/vid/avc1/476x270/CQw-jJP8QUGw5Wji.mp4?tag=14
+    duration: 15
+    width: 1920
+    height: 1088
+    video_hd: https://video.twimg.com/amplify_video/2116020609314324480/vid/avc1/1270x720/Yrrr5oLxFaAkjUsI.mp4?tag=14
+  metrics:
+    bookmarks: 2
+    likes: 5
+    views: 953
+- id: pika_labs-378605
+  model: pika
+  version: H3 Flex
+  category: showreel
+  mode: image
+  access: none
+  title: Bold geometric type bounces to the beat
+  title_zh: 彩色几何与大字跟着节拍跳动
+  url: https://x.com/pika_labs/status/2118401331048378605
+  author: pika_labs
+  author_name: Pika
+  platform: x
+  date: '2026-11-05'
+  description: Bright blocks and shapes shuffle into the word MOVE with rhythm-matched motion, animated from a static design input. Pika shared it as a motion graphics example for H3 Flex.
+  description_zh: 彩色色块和图形按节奏拼出 MOVE 字样，由一张静态设计图驱动。Pika 以此展示 H3 Flex 做动态图形的能力。
+  craft: Hand the model a finished graphic layout and let it animate the pieces on the beat, keeping the design language intact.
+  craft_zh: 直接给模型一张成品版式图，让色块按节拍动起来，设计风格不会跑偏。
+  styles:
+  - motion
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118400778272755712/img/XC1QjR7vyWKehrst.jpg
+    video: https://video.twimg.com/amplify_video/2118400778272755712/vid/avc1/320x400/vED8t68uqcFLzo_j.mp4?tag=29
+    duration: 15
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2118400778272755712/vid/avc1/720x900/eNV9UacsArLfuwTt.mp4?tag=29
+  metrics:
+    likes: 3
+    views: 323
+    bookmarks: 0
+- id: artedeingenio-220929
+  model: pika
+  version: H3 Flex
+  category: action
+  mode: text
+  access: post
+  title: Gravity breaks down across a crowded city
+  title_zh: 重力失控的都市里红衣女子求生
+  url: https://x.com/Artedeingenio/status/2115865326529220929
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2026-10-29'
+  description: A red-coated woman picks her way through a metropolis where taxis float and streets tilt overhead. It is a 15-second text-to-video piece made with Pika H3 Flex, with the full prompt posted.
+  description_zh: 红衣女子穿行在出租车飘起、街道翻到头顶的大都市里。这是用 Pika H3 Flex 文生视频做的 15 秒短片，完整提示词已公开。
+  craft: Set one photoreal style block, then split the impossible physics into timed beats so each stage of the chaos escalates on cue.
+  craft_zh: 先写统一的写实风格段，再按秒分段写失重的升级过程，混乱层层递进又可控。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - timeline
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115864536339062784/img/BNXvh98mgSK3BTSF.jpg
+    video: https://video.twimg.com/amplify_video/2115864536339062784/vid/avc1/472x270/TY2QQjj6erBeETUn.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2115864536339062784/vid/avc1/1260x720/pRwjkCvl-HJdw3Ab.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 2
+    views: 311

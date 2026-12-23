@@ -25,7 +25,15 @@ Pick the mode by your assets: text, first frame, first plus last, or references.
 
 [HiDream-O1-Video ↗](https://hiharness.ai/docs/hidream_o/video/introduction.html)
 
-## Community cases (2)
+## Community cases (4)
+
+### ⚡ Action and VFX
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2130195019504181694"><img src="https://pbs.twimg.com/amplify_video_thumb/2130188379094708224/img/__JXJsip9hEgY7pw?format=webp&amp;name=small" alt="Three-model test: a gymnast&#x27;s chain reaction" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-181694">Three-model test: a gymnast&#x27;s chain reaction</a></b><br><sub>HiDream-O1-Video 1.1 · @ArtificialAnlys · ♥ 1</sub><br>The shared prompt asks a gymnast to vault, slam down one end of a seesaw and launch a foam cube that unrolls a banner, in one static wide shot. HiDream&#x27;s attempt plays first, then Kling 4.0 and Dreamina Seedance 2.5, in an Artificial Analysis test.</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2108689811678843321"><img src="https://pbs.twimg.com/amplify_video_thumb/2108689169790992384/img/TnGlhErREO0QtQCV?format=webp&amp;name=small" alt="Four-model test: a straining trap bar deadlift" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-843321">Four-model test: a straining trap bar deadlift</a></b><br><sub>HiDream-O1-Video 1.0 · @ArtificialAnlys · ♥ 11</sub><br>A man in a tank top strains to pull a loaded trap bar in a sunny park; HiDream&#x27;s clip plays first, then Wan 3.0, MiniMax H3 Max and Dreamina Seedance 2.0. Artificial Analysis ran the image-to-video test and posted its prompt.</td><td width="33%"></td>
+</tr>
+</table>
 
 ### 😂 Viral, Comedy and Effects
 

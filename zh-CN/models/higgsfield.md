@@ -56,6 +56,8 @@ Medium close-up on a night-shift baker in a dim bakery, flour hanging in the air
 
 [官方提示指南 ↗](https://higgsfield.ai/blog/cinema-studio-4.0-full-tutorial) · [Higgsfield Cinema Studio ↗](https://higgsfield.ai/cinematic-video-generator)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 5 秒动态封面揭幕（模板）
@@ -231,13 +233,13 @@ Landscape, neutral background, conversational tone.
 
 <sub>[Higgsfield skills](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md) · [MIT](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE) · 版权归 Higgsfield AI（MIT）；提示词原样摘录（仅去掉引用符号），部分是发给 Higgsfield 代理的需求。另附中文翻译。</sub>
 
-## 社区案例（3）
+## 社区案例（4）
 
 ### 🚀 产品发布与广告
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix：一个镜头叠两种运镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499&amp;lang=zh">Higgsfield Mix：一个镜头叠两种运镜</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>节奏很快的混剪，画面上标着预设名字：从汽车爆炸、镜头碎裂，到延时加 FPV、急推加触手这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。</td><td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 发布片把新功能走一遍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414&amp;lang=zh">Cinema Studio 4 发布片把新功能走一遍</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>开场是剧组在丛林布景里拍吊桥戏，接着依次演示运镜预设、灯光布置、十六进制配色、情绪轮盘，以及把一段 30 秒长镜头往前续出前传、往后续出续集。这是 Higgsfield 官方发布 Cinema Studio 4 时的片子，片头和片尾都打着产品名。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix：一个镜头叠两种运镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499&amp;lang=zh">Higgsfield Mix：一个镜头叠两种运镜</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>节奏很快的混剪，画面上标着运镜预设名：从楼体爆炸、推进眼睛、镜头光晕，到延时加 FPV、头顶摇臂接急推这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。</td><td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 发布片把新功能走一遍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414&amp;lang=zh">Cinema Studio 4 发布片把新功能走一遍</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>开场是剧组在丛林布景里拍吊桥戏，接着依次演示运镜预设、灯光布置、十六进制配色、情绪轮盘，以及把一段 30 秒长镜头往前续出前传、往后续出续集。这是 Higgsfield 官方发布 Cinema Studio 4 时的片子，片头和片尾都打着产品名。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -245,7 +247,7 @@ Landscape, neutral background, conversational tone.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9MlK5VTMD88"><img src="https://i.ytimg.com/vi/9MlK5VTMD88/maxresdefault.jpg" alt="疲惫的上班族开始看见红色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9mlk5vtmd88&amp;lang=zh">疲惫的上班族开始看见红色</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @EN FILM.</sub><br>疲惫的东京上班族走在灰蒙蒙的街头，在咖啡馆和一位老人聊过之后，开始留意起身边红色的东西和细小的善意。作者 Hiroki Shioya 称画面全部在 Higgsfield Cinema Studio 里生成，没用任何外部图片或参考素材，只有部分声音来自 Adobe Firefly。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9MlK5VTMD88"><img src="https://i.ytimg.com/vi/9MlK5VTMD88/maxresdefault.jpg" alt="疲惫的上班族开始看见红色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9mlk5vtmd88&amp;lang=zh">疲惫的上班族开始看见红色</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @EN FILM.</sub><br>疲惫的东京上班族走在灰蒙蒙的街头，在咖啡馆和一位老人聊过之后，开始留意起身边红色的东西和细小的善意。作者 Hiroki Shioya 称画面全部在 Higgsfield Cinema Studio 里生成，没用任何外部图片或参考素材，只有部分声音来自 Adobe Firefly。</td><td width="33%" valign="top"><a href="https://x.com/Solopopsss/status/2008961579728130159"><img src="https://pbs.twimg.com/amplify_video_thumb/2008961175891968000/img/IP3gSCgOnlnk7Wzd?format=webp&amp;name=small" alt="蛋白质引发的怪诞变异短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=solopopsss-130159&amp;lang=zh">蛋白质引发的怪诞变异短片</a></b><br><sub>Higgsfield Cinema Studio · @Solopopsss · 🔖 133</sub><br>惨白灯光下，招风耳的干瘦男子瞪着眼，桌上一团蛋清状的东西微微颤动，接着出现龇牙的壮硕怪物。作者说这支故意做得很怪的短片全靠 Higgsfield Cinema Studio 完成。</td><td width="33%"></td>
 </tr>
 </table>
 

@@ -1,0 +1,76 @@
+model: odyssey
+source_name: Odyssey Python client examples
+source_url: https://github.com/odysseyml/odyssey-python-client-example/tree/0236dd738551f1fa584b9092fe019e74c38ed313
+license: MIT
+license_url: https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: odyssey-client-example-001
+  title: Sleeping cat script with timed wake-up prompts
+  title_zh: 睡猫脚本：定时唤醒
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - structured
+  note: 'A script for an offline simulation job: a starting prompt, then timed interaction prompts that change the scene partway through.'
+  note_zh: 离线模拟任务的脚本：先给起始提示词，再按时间插入交互提示词，让画面中途发生变化。
+  url: https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/simulate/main.py#L515
+  prompt: |-
+    prompt: "A cat sleeping on a couch"
+    portrait: true
+    duration: 10s
+
+    interactions:
+      - time: 3s
+        prompt: "The cat wakes up and looks around"
+      - time: 6s
+        prompt: "The cat stretches and yawns"
+  prompt_zh: |-
+    prompt: "一只猫睡在沙发上"
+    portrait: true
+    duration: 10s
+
+    interactions:
+      - time: 3s
+        prompt: "猫醒来，四处张望"
+      - time: 6s
+        prompt: "猫伸懒腰、打哈欠"
+- id: odyssey-client-example-002
+  title: Robot dance script with two timed moves
+  title_zh: 定时加动作的机器人舞蹈脚本
+  category: worlds
+  styles: []
+  techniques:
+  - timeline
+  - structured
+  - reference
+  note: 'The image-to-video version of the script: an input picture, a first action and two timed moves.'
+  note_zh: 脚本的图生视频版：一张输入图、起始动作，加两个定时动作。
+  url: https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/headless/main.py#L331
+  prompt: |-
+    image: ./robot.jpg
+    prompt: "Robot starts dancing"
+    portrait: false
+    duration: 10s
+    output: robot_dance.mp4
+
+    interactions:
+      - time: 3s
+        prompt: "Robot does a spin move"
+      - time: 6s
+        prompt: "Robot strikes a dramatic pose"
+  prompt_zh: |-
+    image: ./robot.jpg
+    prompt: "机器人开始跳舞"
+    portrait: false
+    duration: 10s
+    output: robot_dance.mp4
+
+    interactions:
+      - time: 3s
+        prompt: "机器人做一个旋转动作"
+      - time: 6s
+        prompt: "机器人摆出一个夸张的姿势"

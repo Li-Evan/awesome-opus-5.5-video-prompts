@@ -1,0 +1,81 @@
+model: grok-imagine
+source_name: xAI Python SDK
+source_url: https://github.com/xai-org/xai-sdk-python/tree/884ba42c74408c37eddcc8092e0299dbd8dd38ac
+license: Apache-2.0
+license_url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: grok-imagine-xai-sdk-python-001
+  title: Misty lake at sunrise
+  title_zh: 日出薄雾湖面
+  category: worlds
+  styles:
+  - photoreal
+  techniques: []
+  note: 'A text-to-video baseline: one scene, one time of day and one slow motion in a single line.'
+  note_zh: 文生视频基本款：一句话写清场景、时间和一个缓慢的动态。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L186
+  prompt: A serene lake at sunrise with mist rolling over the water
+  prompt_zh: 日出时分宁静的湖面，薄雾在水上缓缓翻涌
+- id: grok-imagine-xai-sdk-python-002
+  title: Slow zoom that brings a still alive
+  title_zh: 缓慢推近让静图活起来
+  category: worlds
+  styles: []
+  techniques:
+  - camera
+  note: With an input image, the prompt only needs the camera move and a sense of life.
+  note_zh: 图生视频时，提示词只需写运镜，让画面动起来。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L200
+  prompt: The camera slowly zooms in as the scene comes to life
+  prompt_zh: 镜头缓缓推近，画面活了起来
+- id: grok-imagine-xai-sdk-python-003
+  title: Walking through a futuristic city with references
+  title_zh: 参考图控制的未来城市漫步
+  category: story
+  styles:
+  - cyber
+  techniques:
+  - reference
+  note: With reference images carrying the style and content, the text only states who does what, and where.
+  note_zh: 风格和内容交给参考图，文字只写谁在哪里做什么。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L212
+  prompt: A person walking through a futuristic city
+  prompt_zh: 一个人走过一座未来都市
+- id: grok-imagine-xai-sdk-python-004
+  title: Add a rainbow to existing footage
+  title_zh: 给现成视频加一道彩虹
+  category: remix
+  styles: []
+  techniques: []
+  note: A video edit can be a short imperative that names only what to add.
+  note_zh: 视频编辑可以只用一句祈使句写清要加什么。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L230
+  prompt: Add a rainbow in the sky
+  prompt_zh: 在天空中加一道彩虹
+- id: grok-imagine-xai-sdk-python-005
+  title: Extend the clip to reveal a skyline
+  title_zh: 续写拉远露出城市天际线
+  category: remix
+  styles: []
+  techniques:
+  - camera
+  note: An extension prompt describes only what happens next, here a reveal by zooming out.
+  note_zh: 续写提示词只写接下来发生什么，这里是拉远揭示天际线。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L243
+  prompt: The camera slowly zooms out to reveal the city skyline
+  prompt_zh: 镜头缓缓拉远，露出城市天际线
+- id: grok-imagine-xai-sdk-python-006
+  title: Four seasons of one oak, keyframed
+  title_zh: 关键帧串起一棵橡树的四季
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  note: With first frame, keyframes and last frame pinned, the text describes the change in between and keeps the camera locked.
+  note_zh: 首帧、关键帧和尾帧都钉住后，文字只描述中间的变化，并锁定机位。
+  url: https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/examples/sync/video_keyframes.py#L41-L42
+  prompt: 'A locked-off time-lapse of a single oak across a year: buds burst into blossom, the canopy thickens through summer, then blazes orange in autumn while clouds race overhead'
+  prompt_zh: 固定机位延时拍摄同一棵橡树走过一年：花苞绽放，树冠在夏天日渐浓密，秋天燃成橙红，云朵在头顶飞掠

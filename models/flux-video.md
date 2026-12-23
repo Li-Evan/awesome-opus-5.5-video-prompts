@@ -64,6 +64,8 @@ image 1 is the chef. image 2 is the kitchen. The chef from image 1 works in the 
 
 [Official guide ↗](https://docs.bfl.ml/guides/prompting_video_overview) · [FLUX Video ↗](https://bfl.ai/blog/flux-3-1-video)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
 
 ### Weather presenter delivers one line to camera

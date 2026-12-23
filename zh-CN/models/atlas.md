@@ -54,6 +54,8 @@ A narrow stone alley in an old hill town just after rain, warm lamps in the door
 
 [官方提示指南 ↗](https://docs.atlas.worldlabs.ai/atlas-generate) · [Atlas ↗](https://www.worldlabs.ai/blog/atlas)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 走进照片里的房间并绕桌一圈
@@ -128,13 +130,63 @@ From evals/files/bookshop.jpg, make a 4-second push toward the display table wit
 
 <sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
 
-## 社区案例（2）
+### 绕桌飞到反向视角
+
+测试用例说明：要求反向视角，就逼着工具先建出整个房间，而不只是看得见的一面。
+
+```text
+Make a flythrough from `room.jpg` around the table to the reverse view.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+从 `room.jpg` 出发做一段穿越飞行，绕过桌子飞到反向视角。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/tests/scenarios.md?plain=1#L13) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+### 先建泼溅模型，再绕桌拍摄
+
+一次请求同时要三维重建和环绕视频，让两者复用同一组视角。
+
+```text
+Make splats from `room.jpg`, then a video orbiting the table.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+用 `room.jpg` 生成 3D 高斯泼溅模型，再做一段环绕桌子的视频。
+```
+
+</details>
+
+<sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/tests/scenarios.md?plain=1#L24) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+## 社区案例（8）
+
+### ⚡ 动作与特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/theworldlabs/status/2094839764335902927"><img src="https://pbs.twimg.com/amplify_video_thumb/2094838566400753664/img/mrwhsWaIhXSTV4Ml?format=webp&amp;name=small" alt="草莓砸进牛奶的子弹时间环绕" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=theworldlabs-902927&amp;lang=zh">草莓砸进牛奶的子弹时间环绕</a></b><br><sub>Atlas · @theworldlabs · 🔖 290</sub><br>草莓落进一碗牛奶，飞溅的瞬间定格住，视角绕着它转。World Labs 称只靠几台普通相机，Atlas 就补出了这些新角度。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### 🌍 世界观、3D 与风景
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/smallfly/status/2114837539542483433"><img src="https://pbs.twimg.com/amplify_video_thumb/2114837143868555264/img/OS6Az8F4Li4O2whg?format=webp&amp;name=small" alt="显示器变成通往异世界走廊的窗口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-483433&amp;lang=zh">显示器变成通往异世界走廊的窗口</a></b><br><sub>Atlas · @smallfly · 🔖 241</sub><br>镜头绕着办公桌上的显示器移动，屏幕像一扇带蓝色光边的传送门，通向它背后那条走廊的另一个版本。作者用 World Labs 的 Atlas 和 Marble 2 改造自己扫描的走廊，再以高斯泼溅实时渲染。</td><td width="33%" valign="top"><a href="https://x.com/smallfly/status/2117805436246032583"><img src="https://pbs.twimg.com/amplify_video_thumb/2117804885789782017/img/Pj5ccn0-p_388NZO?format=webp&amp;name=small" alt="办公室走廊变身老旧生物实验室" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-032583&amp;lang=zh">办公室走廊变身老旧生物实验室</a></b><br><sub>Atlas · @smallfly · 🔖 52</sub><br>还是那套把显示器当窗口的装置，办公室走廊变成了一座破旧的生物技术研究所，墙体位置仍和现实对得上。作者拿现有的走廊扫描，用自己开发的工具 Ailleurs（基于 World Labs 的 Atlas 和 Marble 2）生成。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/smallfly/status/2114837539542483433"><img src="https://pbs.twimg.com/amplify_video_thumb/2114837143868555264/img/OS6Az8F4Li4O2whg?format=webp&amp;name=small" alt="显示器变成通往异世界走廊的窗口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-483433&amp;lang=zh">显示器变成通往异世界走廊的窗口</a></b><br><sub>Atlas · @smallfly · 🔖 241</sub><br>镜头绕着办公桌上的显示器移动，屏幕像一扇带蓝色光边的传送门，通向它背后那条走廊的另一个版本。作者用 World Labs 的 Atlas 和 Marble 2 改造自己扫描的走廊，再以高斯泼溅实时渲染。</td><td width="33%" valign="top"><a href="https://x.com/theworldlabs/status/2094839761290866969"><img src="https://pbs.twimg.com/amplify_video_thumb/2094830673563619328/img/IxKcaB6X77F6adxE?format=webp&amp;name=small" alt="手工画运镜路线串起七张参考图" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=theworldlabs-866969&amp;lang=zh">手工画运镜路线串起七张参考图</a></b><br><sub>Atlas · @theworldlabs · 🔖 201</sub><br>团队手工画好镜头路线，让 Atlas 根据七张参考图生成一分钟 1440p 视频，依次飞过村庄水井、科幻控制室和巨大的树洞。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=theworldlabs-684577&amp;lang=zh">一张图走进藤蔓覆盖的钢架街区</a></b><br><sub>Atlas · @theworldlabs · 🔖 118</sub><br>镜头在藤蔓和钢架间穿行，整个场景由一张图经 Atlas viewfinder 向外扩展而成，还能导出高斯泼溅和碰撞网格，放进浏览器里走动。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=theworldlabs-740747&amp;lang=zh">一张图扩成能飞着逛的大场景</a></b><br><sub>Atlas · @theworldlabs · 🔖 231</sub><br>官方演示全流程：Atlas 从一张图扩出大型 3D 空间，在点云里画好路线，再沿着路线生成飞行镜头。</td><td width="33%" valign="top"><a href="https://x.com/smallfly/status/2117805436246032583"><img src="https://pbs.twimg.com/amplify_video_thumb/2117804885789782017/img/Pj5ccn0-p_388NZO?format=webp&amp;name=small" alt="办公室走廊变身老旧生物实验室" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-032583&amp;lang=zh">办公室走廊变身老旧生物实验室</a></b><br><sub>Atlas · @smallfly · 🔖 52</sub><br>还是那套把显示器当窗口的装置，办公室走廊变成了一座破旧的生物技术研究所，墙体位置仍和现实对得上。作者拿现有的走廊扫描，用自己开发的工具 Ailleurs（基于 World Labs 的 Atlas 和 Marble 2）生成。</td><td width="33%" valign="top"><a href="https://x.com/smallfly/status/2114005935999864855"><img src="https://pbs.twimg.com/amplify_video_thumb/2114005415193178112/img/t7TE-028TwKqsiFw?format=webp&amp;name=small" alt="真实走廊里打开一扇发光传送门" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-864855&amp;lang=zh">真实走廊里打开一扇发光传送门</a></b><br><sub>Atlas · @smallfly · 🔖 12</sub><br>自家走廊的画面里亮起一圈蓝光，圈里是走廊的另一个版本。场景用 World Labs 的模型生成，再在 Vitre 里和实地对齐。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/smallfly/status/2118433214247162117"><img src="https://pbs.twimg.com/amplify_video_thumb/2118432950450561024/img/b8l64L841UcPapnC?format=webp&amp;name=small" alt="真实走廊被改造成彩色新版本" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-162117&amp;lang=zh">真实走廊被改造成彩色新版本</a></b><br><sub>Atlas · @smallfly · 🔖 10</sub><br>作者先把自家走廊扫描成高斯泼溅模型，再用自己开发的工具调用 Atlas，生成配色鲜艳的翻新版，尺寸和位置都和实地对得上。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

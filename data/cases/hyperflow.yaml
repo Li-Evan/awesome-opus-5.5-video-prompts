@@ -33,3 +33,206 @@ entries:
     video_hd: https://v.redd.it/wrgcycrevk2i1/CMAF_1080.mp4
   metrics:
     likes: 215
+- id: video_rebirth-098907
+  model: hyperflow
+  version: H3
+  category: launch
+  mode: text
+  access: none
+  title: HyperFlow open-source reel of stunts and masquerade
+  title_zh: HyperFlow 开源混剪：高塔、格斗与舞会
+  url: https://x.com/video_rebirth/status/2101009602943098907
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-09-18'
+  description: A figure crouches on a crane above a night city, an anime fighter takes on a giant brute and a masked woman poses at a ball, under captions about camera control and identity. Video Rebirth released the reel when open-sourcing H3 HyperFlow, built on MiniMax H3.
+  description_zh: 夜色中有人蹲在塔吊上，动画少女迎战巨汉，戴面具的女子出现在舞会上，画面配着运镜和人物一致性的字幕。这是 Video Rebirth 开源 H3 HyperFlow 时的发布片，模型基于 MiniMax H3。
+  styles:
+  - photoreal
+  - anime
+  techniques:
+  - multishot
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2101007001371484160/img/ur_bEsYRJKpFMnA-.jpg
+    video: https://video.twimg.com/amplify_video/2101007001371484160/vid/avc1/480x270/AYcBFnWTSosTtTpZ.mp4?tag=29
+    duration: 44
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2101007001371484160/vid/avc1/1280x720/kApGspRoWWJ2YYHt.mp4?tag=29
+  metrics:
+    bookmarks: 514
+    likes: 520
+    views: 936883
+- id: deepforest_inc-244894
+  model: hyperflow
+  version: H3 Flash
+  category: story
+  mode: text
+  access: none
+  title: 'Rainy boutique shot: 25 steps versus 6'
+  title_zh: 雨中橱窗人像，25 步对比 6 步
+  url: https://x.com/DeepForest_Inc/status/2118808820013244894
+  author: DeepForest_Inc
+  author_name: 🟢DeepForest_Studio_AI🟢
+  platform: x
+  date: '2026-11-06'
+  description: A woman under a clear umbrella turns at a lit boutique window, MiniMax-H3 Base on the left and HyperFlow H3 Flash on the right. On an RTX 5090 the creator timed the 5-second clips at 540 and 115 seconds.
+  description_zh: 撑透明伞的女子在亮灯的橱窗前转身，左边是 MiniMax-H3 原版，右边是 HyperFlow H3 Flash。作者在 RTX 5090 上实测，5 秒视频分别用了 540 秒和 115 秒。
+  craft: Judge a speed-up on the same shot side by side, logging steps and wall-clock time as well as looks.
+  craft_zh: 提速好不好，要拿同一镜头并排比，步数和实际耗时一起记。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - vertical
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118802491894902786/img/cIkQSCq21HtSPRF2.jpg
+    video: https://video.twimg.com/amplify_video/2118802491894902786/vid/avc1/308x270/3U979jzb64zpZlkN.mp4?tag=29
+    duration: 5
+    width: 1536
+    height: 1344
+    video_hd: https://video.twimg.com/amplify_video/2118802491894902786/vid/avc1/822x720/vkH7Qm9kCzAJFcPK.mp4?tag=29
+  metrics:
+    bookmarks: 486
+    likes: 410
+    views: 39700
+- id: video_rebirth-969078
+  model: hyperflow
+  version: H3 Flash
+  category: launch
+  mode: text
+  access: none
+  title: Mid-air dancers, gilded hall and singer in HyperFlow reel
+  title_zh: HyperFlow H3 Flash 开源混剪：飞舞、宫殿与歌手
+  url: https://x.com/video_rebirth/status/2118729708988969078
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-11-06'
+  description: Two dancers reach for each other mid-air against a pink sky, an elegant group crosses a gilded hall and a man sings into a microphone. Video Rebirth shared it while open-sourcing a 6-step, 14B version of its MiniMax H3-based model.
+  description_zh: 两人在粉色天空中凌空向彼此伸手，盛装的一行人穿过金色大厅，男子握着话筒放声歌唱。这是 Video Rebirth 开源 14B、6 步推理新版本时放出的片子。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118729547126616064/img/RB74bUo6ImtMmYNR.jpg
+    video: https://video.twimg.com/amplify_video/2118729547126616064/vid/avc1/476x270/tVQA2g_Q73WefnmQ.mp4?tag=29
+    duration: 43
+    width: 1906
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118729547126616064/vid/avc1/1270x720/xXMtjYzRTp3qR29c.mp4?tag=29
+  metrics:
+    bookmarks: 544
+    likes: 395
+    views: 66752
+- id: video_rebirth-592422
+  model: hyperflow
+  version: Infinity
+  category: story
+  mode: text
+  access: none
+  title: Agent loop directs an endless Alice adventure
+  title_zh: 智能体接力续拍的长片版爱丽丝
+  url: https://x.com/video_rebirth/status/2114331341806592422
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-10-25'
+  description: A girl in a blue dress drifts toward a glowing portal, sits inside a giant gear and climbs stairs to a garden on a cloud. HyperFlow Infinity makes each shot, reviews it and updates memory before directing the next; the full film lasts 60 minutes.
+  description_zh: 蓝裙少女漂向发光的洞口，坐进巨大的齿轮，又沿台阶走向云上的花园。HyperFlow Infinity 不断生成镜头、回看、更新记忆，再导下一镜，完整影片长达 60 分钟。
+  craft: For long videos, have an agent watch each shot, update a running memory and write the next direction.
+  craft_zh: 做长视频时让智能体看完每个镜头、更新记忆，再写下一镜的指令。
+  styles:
+  - fantasy
+  - surreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114330231914070016/img/-id25l5Nwnn0QNQW.jpg
+    video: https://video.twimg.com/amplify_video/2114330231914070016/vid/avc1/472x270/dxRzpYQoQ24tznLJ.mp4?tag=29
+    duration: 63
+    width: 1890
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2114330231914070016/vid/avc1/1260x720/dRrGKj1G6KT7MDJG.mp4?tag=29
+  metrics:
+    bookmarks: 386
+    likes: 367
+    views: 96958
+- id: video_rebirth-801098
+  model: hyperflow
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Noir bar scene with a single red dress
+  title_zh: 黑白酒吧里唯一的一抹红裙
+  url: https://x.com/video_rebirth/status/2103011377262801098
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-09-24'
+  description: Rain runs down a bar window, a man in a fedora lights a cigarette and a woman in a red dress enters as the only color in a black-and-white world. Video Rebirth shared it as a maker demo when HyperFlow went open source.
+  description_zh: 雨水顺着酒吧窗户流下，戴礼帽的男人点起烟，红裙女子走进来，成了黑白画面里唯一的颜色。Video Rebirth 在开源 HyperFlow 时放出了这段官方示例。
+  craft: Keep the frame monochrome and color one element, so the entrance reads the instant it appears.
+  craft_zh: 整体黑白，只给一样东西上色，人物一登场就抓住视线。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2103007773952974848/img/74xRssHYlig0XpIO.jpg
+    video: https://video.twimg.com/amplify_video/2103007773952974848/vid/avc1/476x270/WHmKPm54gnch6VDs.mp4?tag=29
+    duration: 12
+    width: 1920
+    height: 1088
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2103007773952974848/vid/avc1/1270x720/HKJxlY1zsjY8Bd_D.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 55
+    views: 2706
+- id: video_rebirth-107041
+  model: hyperflow
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Lone traveler faces a dragon across tall grass
+  title_zh: 高草荒原上的旅人与远方巨龙
+  url: https://x.com/video_rebirth/status/2104879341155107041
+  author: video_rebirth
+  author_name: VIDEO REBIRTH
+  platform: x
+  date: '2026-09-29'
+  description: A cloaked figure wades into waist-high grass while a dragon and a flock of winged beasts cross the cloudy sky ahead. It is a HyperFlow maker demo testing consistency, camera control and film-like detail.
+  description_zh: 披斗篷的身影走进齐腰深的草地，前方阴云下巨龙和成群飞兽掠过。这是 HyperFlow 的官方示例，主要展示一致性、运镜和电影质感。
+  craft: Keep the figure small and seen from behind so the creature's scale carries the shot.
+  craft_zh: 人物拍得小、只给背影，巨兽的体量感就出来了。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104878977819213824/img/aj-ZuYarSIwkd_jU.jpg
+    video: https://video.twimg.com/amplify_video/2104878977819213824/vid/avc1/476x270/gbcqV5IYNWQqcXmV.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1088
+    video_hd: https://video.twimg.com/amplify_video/2104878977819213824/vid/avc1/1270x720/wexTZB2bdp0l7wA9.mp4?tag=29
+  metrics:
+    likes: 11
+    views: 880
+    bookmarks: 0

@@ -1,0 +1,34 @@
+model: cogvideox
+source_name: Hugging Face Diffusers CogVideoX examples
+source_url: https://github.com/huggingface/diffusers/tree/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cogvideo
+license: Apache-2.0
+license_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: cogvideox-diffusers-001
+  title: Astronaut on a peak under a cartoon sky
+  title_zh: 卡通星空下登顶的宇航员
+  category: worlds
+  styles:
+  - fantasy
+  - surreal
+  techniques:
+  - reference
+  note: Mixes styles on purpose (a cartoon galaxy sky over an otherwise realistic scene) and names the accent colours.
+  note_zh: 有意混搭风格（卡通星空配写实场景），并指定点缀色。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cogvideo/pipeline_cogvideox_fun_control.py#L63
+  prompt: An astronaut stands triumphantly at the peak of a towering mountain. Panorama of rugged peaks and valleys. Very futuristic vibe and animated aesthetic. Highlights of purple and golden colors in the scene. The sky is looks like an animated/cartoonish dream of galaxies, nebulae, stars, planets, moons, but the remainder of the scene is mostly realistic.
+  prompt_zh: 一名宇航员昂然站在高耸山峰之巅。群峰与山谷的全景。极具未来感的氛围与动画美学。画面点缀紫色与金色。天空像是动画/卡通般的梦境，布满星系、星云、恒星、行星和卫星，但其余场景大体写实。
+- id: cogvideox-diffusers-002
+  title: Twilight ocean waves with gulls overhead
+  title_zh: 暮色中海鸥盘旋的海浪
+  category: worlds
+  styles:
+  - photoreal
+  techniques: []
+  note: A scenery prompt that layers motion (waves, glints, gulls) from the wide view down to close-up detail.
+  note_zh: 风景提示词把运动分层（海浪、闪光、海鸥），从全景一路写到特写。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/training/cogvideox.md?plain=1#L243
+  prompt: A vast, shimmering ocean flows gracefully under a twilight sky, its waves undulating in a mesmerizing dance of blues and greens. The surface glints with the last rays of the setting sun, casting golden highlights that ripple across the water. Seagulls soar above, their cries blending with the gentle roar of the waves. The horizon stretches infinitely, where the ocean meets the sky in a seamless blend of hues. Close-ups reveal the intricate patterns of the waves, capturing the fluidity and dynamic beauty of the sea in motion.
+  prompt_zh: 暮色天空下，广阔而波光粼粼的大海优雅地流动，蓝绿交织的海浪如一场迷人的舞蹈起伏翻涌。海面映着夕阳最后的光线闪烁，金色高光在水面荡漾。海鸥在上空翱翔，叫声与海浪轻柔的轰鸣交融。地平线无尽延展，海与天在色彩中浑然一体。特写展现海浪精细的纹理，捕捉大海流动中的灵动与美。

@@ -106,3 +106,71 @@ entries:
     bookmarks: 2
     likes: 9
     views: 1169
+- id: synthesiaio-620492
+  model: synthesia
+  version: Syren
+  category: story
+  mode: text
+  access: none
+  title: Storm-tossed ship and mermaid open an onboarding film
+  title_zh: 风暴帆船与美人鱼开场的入职短片
+  url: https://x.com/synthesiaIO/status/2122335099211620492
+  author: synthesiaIO
+  author_name: Synthesia 🎥
+  platform: x
+  date: '2026-11-16'
+  description: A mermaid on a rock, a dark ship in fog, a storm-lashed deck and two office colleagues all feature in a cinematic take on new-hire onboarding. Synthesia made it with Syren, its AI video agent.
+  description_zh: 雾海礁石上的美人鱼、云雾中的黑色船影、风雨里昏暗的甲板和办公室里的两名同事，都出现在这支电影感的新员工入职片里。Synthesia 用自家 AI 视频智能体 Syren 制作。
+  craft: Wrap routine training material in a genre story so new hires have a reason to keep watching.
+  craft_zh: 把枯燥的培训内容套进一个类型片故事里，新人更愿意看下去。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122334887487164416/img/hKL266lAUmRfBsvk.jpg
+    video: https://video.twimg.com/amplify_video/2122334887487164416/vid/avc1/480x270/SMIdfu3aCqY_M0s_.mp4?tag=14
+    duration: 37
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2122334887487164416/vid/avc1/1280x720/rz8nSwaCfNdFCDpM.mp4?tag=14
+  metrics:
+    bookmarks: 1
+    likes: 23
+    views: 1556
+- id: vriparbelli-229803
+  model: synthesia
+  version: Syren
+  category: explainer
+  mode: text
+  access: none
+  title: Clay-style presenter teaches matcha with step labels
+  title_zh: 黏土风小人分步讲解抹茶
+  url: https://x.com/vriparbelli/status/2108557441529229803
+  author: vriparbelli
+  author_name: Victor Riparbelli
+  platform: x
+  date: '2026-10-09'
+  description: A clay-like little woman in an apron covers matcha's benefits, the tools and the whisking step, with labeled cards over warm, handmade-looking sets. It was shared as a sample of what Syren, Synthesia's video agent, can make.
+  description_zh: 系着围裙的黏土风小人依次讲抹茶的好处、要用的器具和打抹茶的步骤，暖色微缩场景上叠着文字标签。这是用 Synthesia 视频智能体 Syren 做的示例。
+  craft: Pair one consistent miniature character with on-screen step cards so each instruction reads at a glance.
+  craft_zh: 一个固定的小人形象配上步骤标签，每一步看一眼就懂。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108556450561716224/img/umR3MgrSAscSO5gg.jpg
+    video: https://video.twimg.com/amplify_video/2108556450561716224/vid/avc1/480x270/LXOJHTun_Auodazm.mp4?tag=29
+    duration: 77
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2108556450561716224/vid/avc1/1280x720/7076Xort5Wcc3Dg6.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 22
+    views: 4147

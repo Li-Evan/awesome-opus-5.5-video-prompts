@@ -25,7 +25,15 @@
 
 [HiDream-O1-Video ↗](https://hiharness.ai/docs/hidream_o/video/introduction.html)
 
-## 社区案例（2）
+## 社区案例（4）
+
+### ⚡ 动作与特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2130195019504181694"><img src="https://pbs.twimg.com/amplify_video_thumb/2130188379094708224/img/__JXJsip9hEgY7pw?format=webp&amp;name=small" alt="体操选手触发连锁机关（三模型对比）" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-181694&amp;lang=zh">体操选手触发连锁机关（三模型对比）</a></b><br><sub>HiDream-O1-Video 1.1 · @ArtificialAnlys · ♥ 1</sub><br>提示词要求体操选手腾跃后重重砸在跷跷板一端，把另一端的蓝色泡沫块弹飞、撞开卷着的横幅，全程固定广角。先放 HiDream 的结果，再放 Kling 4.0 和 Dreamina Seedance 2.5，是 Artificial Analysis 做的同题测试。</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2108689811678843321"><img src="https://pbs.twimg.com/amplify_video_thumb/2108689169790992384/img/TnGlhErREO0QtQCV?format=webp&amp;name=small" alt="硬拉冲击个人纪录（四模型对比）" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-843321&amp;lang=zh">硬拉冲击个人纪录（四模型对比）</a></b><br><sub>HiDream-O1-Video 1.0 · @ArtificialAnlys · ♥ 11</sub><br>晴天公园里，穿背心的男子吃力地拉起装着杠铃片的六角杠；先放 HiDream 的结果，再依次放 Wan 3.0、MiniMax H3 Max 和 Dreamina Seedance 2.0。这是 Artificial Analysis 跑的图生视频测试，提示词在原帖里。</td><td width="33%"></td>
+</tr>
+</table>
 
 ### 😂 爆款、搞笑与创意特效
 

@@ -1,0 +1,27 @@
+model: claude-opus
+source_name: Math-To-Manim showcase and prompts
+source_url: https://github.com/HarleyCoops/Math-To-Manim
+license: MIT
+license_url: https://github.com/HarleyCoops/Math-To-Manim/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-math-to-manim-001
+  title: Every Kepler orbit is secretly a great circle
+  title_zh: 每条开普勒轨道其实都是大圆
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  note: Tells the proof as a chain of visual steps, demands true Kepler timing and exact numbers, then sets an 'orrery at night' look.
+  note_zh: 把证明讲成一串画面步骤，要求行星按真实的开普勒节奏运动、屏幕数字全部精确，再给出「夜色太阳系仪」的质感。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/showcase/every-orbit-great-circle/prompt.txt#L1-L3
+  prompt: |-
+    Every Kepler orbit is secretly a great circle. Start from Hamilton's hodograph: a planet's velocity vectors, placed tail to tail, always trace a perfect circle, even though its position traces an ellipse. Then show a family of orbits with the same energy (same long axis, different eccentricities): their velocity circles all pass through the same two points. Lift the velocity plane onto a sphere by stereographic projection and every one of those circles becomes a great circle hinged on those two points. Eccentricity turns out to be a tilt angle (e = sin alpha), a head-on fall toward the star passes through the north pole, and rotating the sphere turns one orbit into another of the same energy (Moser 1970; Fock 1935 found the four-dimensional version, which explains hydrogen's n^2 degeneracy). Planets must move with true Kepler timing and every number on screen must be exact.
+
+    Art direction: an orrery at night. Ink-dark stage, brass and ivory linework, a lit glass sphere with Fresnel rim light and a soft specular highlight, great circles that dim when they pass behind the glass, a glowing star, planets with fading comet trails, a quiet starfield. Stunning 3D realism with the Mythos palette as the cast list.
+  prompt_zh: |-
+    每一条开普勒轨道其实都是一个大圆。从哈密顿的速矢端图说起：把行星各时刻的速度向量起点对齐摆放，尖端总会画出一个完美的圆，尽管行星的位置走的是椭圆。然后展示一族能量相同的轨道（长轴相同、离心率不同）：它们的速度圆都经过同样的两个点。用球极投影把速度平面提升到球面上，这些圆全都变成铰接在这两点上的大圆。离心率原来就是一个倾角（e = sin alpha），直直坠向恒星的运动会经过北极，转动球面就能把一条轨道变成另一条能量相同的轨道（Moser 1970；Fock 在 1935 年发现了四维版本，它解释了氢原子的 n^2 简并）。行星必须按真实的开普勒节奏运动，屏幕上的每个数字都必须精确。
+
+    美术指导：夜色中的太阳系仪。墨黑舞台，黄铜与象牙色线条，带菲涅尔轮廓光和柔和高光的发光玻璃球，大圆转到玻璃背后时变暗，一颗发光的恒星，拖着渐隐彗尾的行星，静谧的星野。画面里的各个“角色”用 Mythos 调色板分色，呈现惊艳的三维真实感。

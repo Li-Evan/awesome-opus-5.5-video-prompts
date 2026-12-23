@@ -63,7 +63,121 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 [Official guide ↗](https://docs.x.ai/developers/model-capabilities/video/overview) · [Grok Imagine ↗](https://x.ai/news/grok-imagine-video-1-5)
 
-## Community cases (21)
+<a id="official-prompts"></a>
+
+## Copy-ready prompts from official sources
+
+### Gentle push-in with wind in the hair
+
+A gentle push-in plus wind in the hair is a simple way to bring a portrait still to life.
+
+```text
+gentle camera push-in with wind moving the hair
+```
+
+<sub>[xAI Grok Build](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1173) · [Apache-2.0](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Tagged reference person speaking with preset voice
+
+Reference images and preset voices are addressed inside the text with &lt;IMAGE_i> and &lt;AUDIO_i> tags.
+
+```text
+The person from <IMAGE_1> walks toward the camera, speaking with the voice from <AUDIO_0>
+```
+
+<sub>[xAI Grok Build](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1281) · [Apache-2.0](https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Misty lake at sunrise
+
+A text-to-video baseline: one scene, one time of day and one slow motion in a single line.
+
+```text
+A serene lake at sunrise with mist rolling over the water
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L186) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Slow zoom that brings a still alive
+
+With an input image, the prompt only needs the camera move and a sense of life.
+
+```text
+The camera slowly zooms in as the scene comes to life
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L200) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Walking through a futuristic city with references
+
+With reference images carrying the style and content, the text only states who does what, and where.
+
+```text
+A person walking through a futuristic city
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L212) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Add a rainbow to existing footage
+
+A video edit can be a short imperative that names only what to add.
+
+```text
+Add a rainbow in the sky
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L230) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Extend the clip to reveal a skyline
+
+An extension prompt describes only what happens next, here a reveal by zooming out.
+
+```text
+The camera slowly zooms out to reveal the city skyline
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/README.md?plain=1#L243) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Four seasons of one oak, keyframed
+
+With first frame, keyframes and last frame pinned, the text describes the change in between and keeps the camera locked.
+
+```text
+A locked-off time-lapse of a single oak across a year: buds burst into blossom, the canopy thickens through summer, then blazes orange in autumn while clouds race overhead
+```
+
+<sub>[xAI Python SDK](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/examples/sync/video_keyframes.py#L41-L42) · [Apache-2.0](https://github.com/xai-org/xai-sdk-python/blob/884ba42c74408c37eddcc8092e0299dbd8dd38ac/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Paper boat drifting down a rainy street
+
+A small moving object in a wet setting gives the model one clear path to animate.
+
+```text
+A paper boat drifting down a rain-soaked street
+```
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L869) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Crashing waterfall with a slow pull back
+
+For image-to-video, say which element should move and how the camera moves, in one sentence.
+
+```text
+Make the water crash down and slowly pan out the camera
+```
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L895) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Give a portrait subject a silver necklace
+
+A one-object edit names the item and who gets it, and nothing else.
+
+```text
+Give the woman a silver necklace
+```
+
+<sub>[xAI TypeScript SDK](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/README.md?plain=1#L909) · [Apache-2.0](https://github.com/xai-org/xai-sdk-ts/blob/7f31aa427293cfb5c2d4092c17298d4bcaf10301/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+## Community cases (23)
 
 ### 🎬 Stories and Short Films
 
@@ -99,7 +213,7 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/yunta_tsai/status/2091397023484576069"><img src="https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT?format=webp&amp;name=small" alt="How light becomes the picture on your phone" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yunta_tsai-576069">How light becomes the picture on your phone</a></b><br><sub>Grok Imagine · @yunta_tsai · 🔖 325</sub><br>An eight-minute, two-part explainer of the camera pipeline, assembled entirely by chatting on a phone: Grok Imagine made the footage, Grok Voice narrated and the Grok bot built the physics diagrams.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/yunta_tsai/status/2091397023484576069"><img src="https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT?format=webp&amp;name=small" alt="How light becomes the picture on your phone" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yunta_tsai-576069">How light becomes the picture on your phone</a></b><br><sub>Grok Imagine · @yunta_tsai · 🔖 325</sub><br>An eight-minute, two-part explainer of the camera pipeline, assembled entirely by chatting on a phone: Grok Imagine made the footage, Grok Voice narrated and the Grok bot built the physics diagrams.</td><td width="33%" valign="top"><a href="https://x.com/old_pgmrs_will/status/2108908117874635170"><img src="https://pbs.twimg.com/amplify_video_thumb/2108904710912827392/img/rjuMnpWl2gJT9jv6?format=webp&amp;name=small" alt="Automated AI newscast over candy-colored 3D sets" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=old_pgmrs_will-635170">Automated AI newscast over candy-colored 3D sets</a></b><br><sub>Grok Imagine · @old_pgmrs_will · 🔖 157</sub><br>Japanese headline cards and captions walk through the day&#x27;s AI stories over candy-colored 3D backdrops. A Grok Bot agent paired with Opus 5.5 picked topics from X trends, using Grok Imagine for footage and Eleven V4 for narration.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -107,7 +221,10 @@ The woman from <IMAGE_0> stands at a kitchen counter, lifts the steel thermos fr
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2119341048367665201"><img src="https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr?format=webp&amp;name=small" alt="Gothic theatre sings how a transformer works" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-665201">Gothic theatre sings how a transformer works</a></b><br><sub>Grok Imagine 1.5 · @tetsuoai · 🔖 874</sub><br>A five-minute music video sings through the transformer paper in a candlelit opera house, with GPT-2 XL attention data and lyrics on screen. AgenC agents worked about 27 hours, mixing Grok Imagine, Seedance 2.5, MiniMax H3 and Blender shots.</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2131253757338173780"><img src="https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU?format=webp&amp;name=small" alt="Lyric video of TV eyes and a sleeping colossus" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-173780">Lyric video of TV eyes and a sleeping colossus</a></b><br><sub>Grok Imagine · @tetsuoai · 🔖 81</sub><br>Dreamlike scenes, such as a field of old televisions showing eyes and a boat beside a giant sculpted head, carry on-screen lyrics of a dance track. The visuals come from Grok Imagine.</td><td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F?format=webp&amp;name=small" alt="Caveman concert among dinosaurs, seven models compared" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179">Caveman concert among dinosaurs, seven models compared</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>One Turkish prompt for a documentary-feel concert of cave people, with dinosaurs roaming nearby, is rendered in turn by FLUX 3, Seedance 2.0 and 2.5, MiniMax H3, Kling 3.0, Gemini Omni Flash and Grok Imagine 1.5. The full prompt is in the post.</td>
+<td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2119341048367665201"><img src="https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr?format=webp&amp;name=small" alt="Gothic theatre sings how a transformer works" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-665201">Gothic theatre sings how a transformer works</a></b><br><sub>Grok Imagine 1.5 · @tetsuoai · 🔖 874</sub><br>A five-minute music video sings through the transformer paper in a candlelit opera house, with GPT-2 XL attention data and lyrics on screen. AgenC agents worked about 27 hours, mixing Grok Imagine, Seedance 2.5, MiniMax H3 and Blender shots.</td><td width="33%" valign="top"><a href="https://x.com/kallistosiii/status/2122494506566390205"><img src="https://pbs.twimg.com/media/HXSdXm2akAAactH?format=webp&amp;name=small" alt="Era-Hopping Singer Tracked by an On-Screen Year Timeline" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kallistosiii-390205">Era-Hopping Singer Tracked by an On-Screen Year Timeline</a></b><br><sub>Grok Imagine · @kallistosiii · 🔖 529</sub><br>A black-bobbed character sings through scenes from different years while a counter and progress timeline mark the jumps, with newspaper and typography interludes. The footage is from Grok Imagine and the music from Suno; Opus 5.5 is also credited.</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2131253757338173780"><img src="https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU?format=webp&amp;name=small" alt="Lyric video of TV eyes and a sleeping colossus" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-173780">Lyric video of TV eyes and a sleeping colossus</a></b><br><sub>Grok Imagine · @tetsuoai · 🔖 81</sub><br>Dreamlike scenes, such as a field of old televisions showing eyes and a boat beside a giant sculpted head, carry on-screen lyrics of a dance track. The visuals come from Grok Imagine.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F?format=webp&amp;name=small" alt="Caveman concert among dinosaurs, seven models compared" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179">Caveman concert among dinosaurs, seven models compared</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>One Turkish prompt for a documentary-feel concert of cave people, with dinosaurs roaming nearby, is rendered in turn by FLUX 3, Seedance 2.0 and 2.5, MiniMax H3, Kling 3.0, Gemini Omni Flash and Grok Imagine 1.5. The full prompt is in the post.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

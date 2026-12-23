@@ -241,3 +241,456 @@ entries:
     bookmarks: 3
     likes: 3
     views: 1412
+- id: bili-bv15vykz6ehc
+  model: glm
+  version: '5.4'
+  category: game
+  mode: code
+  access: none
+  title: Code-built 3D pelican cycling along a sunset coast
+  title_zh: 纯代码 3D 鹈鹕在夕阳海岸骑车
+  url: https://www.bilibili.com/video/BV15Vykz6EHC/
+  author: 星柳阴光
+  author_name: 星柳阴光
+  platform: bilibili
+  date: '2026-11-25'
+  description: A 3D take on the pelican-on-a-bicycle test, with close-ups of the loaded basket and the bike before a sunset ride beside the sea. GLM-5.4 worked on it in pure code for ten and a half hours.
+  description_zh: 「鹈鹕骑车」测试的 3D 版，先特写塞满东西的车篮和车身，再沿着夕阳下的海边公路骑行。GLM-5.4 纯靠代码做了十个半小时。
+  styles:
+  - cg3d
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV15Vykz6EHC/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/01d815afdc59efd6b3ae11e3b692fa5560b2d1a1.jpg@640w.webp
+    duration: 151
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 46
+    likes: 151
+    views: 11471
+- id: bili-bv1uuyrzpeat
+  model: glm
+  version: '5.4'
+  category: music
+  mode: code
+  access: none
+  title: P(doom) concept music video in kinetic type
+  title_zh: 讲 AGI 末日概率的代码动画 MV
+  url: https://www.bilibili.com/video/BV1UUyRzPEaT/
+  author: 酷睿-i5
+  author_name: 酷睿-i5
+  platform: bilibili
+  date: '2026-11-24'
+  description: A code-rendered music video about AGI, moving from a smiling face to big type about neural network passes and a huge red P(doom) readout. GLM-5.4 made it in a single conversation from a reference video, running for about eight hours.
+  description_zh: 关于 AGI 的代码 MV：从笑脸切到讲神经网络前向、反向传播的大字，再到占满屏幕的红色 P(doom) 数值。GLM-5.4 照着参考视频在一轮对话里完成，跑了约 8 小时。
+  styles:
+  - motion
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1UUyRzPEaT/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/e7730d95bd14b648078d5bc5a70651b24a6d0919.jpg@640w.webp
+    duration: 226
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 38
+    likes: 80
+    views: 5202
+- id: bili-bv1wq1azoenf
+  model: glm
+  version: '5.4'
+  category: music
+  mode: code
+  access: none
+  title: Tile logo morphs through lyrics in fan MV
+  title_zh: 572 枚瓷片随歌词变形的同人 MV
+  url: https://www.bilibili.com/video/BV1wQ1azoENf/
+  author: v拉斐尔v
+  author_name: v拉斐尔v
+  platform: bilibili
+  date: '2026-12-01'
+  description: An unofficial video for Mili's world.execute(me) where the Z.ai logo, cut into 572 tiles, rearranges line by line into dots, waves, hearts and animals inside the agent's own workspace. GLM-5.4 drew every frame with skia-python and mixed it with ffmpeg in nearly six hours.
+  description_zh: Mili《world.execute(me);》的非官方同人 MV，Z.ai 字标切成 572 块瓷片，随歌词拼出圆点、波形、爱心和小动物，舞台是编程智能体自己的工作界面。GLM-5.4 用 skia-python 逐帧绘制、ffmpeg 合成，用时近 6 小时。
+  craft: Cut one emblem into a fixed set of tiles and reassemble them for each lyric line to keep a whole song visually coherent.
+  craft_zh: 把一个标志切成固定数量的碎片，每句歌词重组一次，整首歌画面就统一了。
+  styles:
+  - motion
+  techniques:
+  - transition
+  tools:
+  - python
+  - ffmpeg
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1wQ1azoENf/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/dc4d578487faad488166e5ef1fd6da1b0b11af65.jpg@640w.webp
+    duration: 218
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 31
+    likes: 104
+    views: 3653
+- id: bili-bv1b4yxz6eue
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: post
+  title: GLM introduces itself and reveals its own code
+  title_zh: GLM 自我介绍并揭秘制作过程
+  url: https://www.bilibili.com/video/BV1B4yXz6EUE/
+  author: 幕彦
+  author_name: 幕彦
+  platform: bilibili
+  date: '2026-11-23'
+  description: GLM-5.4 presents itself with large type, agent diagrams and a code editor with a timeline that shows how the video was put together. The run took about two hours at high thinking effort.
+  description_zh: GLM-5.4 用大字排版和智能体示意图介绍自己，最后切到代码编辑器和时间线，展示本片是怎么做出来的。high 思考强度下跑了约 2 小时。
+  craft: Ask for shifting tempo and a closing reveal of how the piece was built, which gives a self-introduction a natural arc.
+  craft_zh: 要求节奏有张有弛、结尾揭示制作过程，自我介绍就有了完整起伏。
+  styles:
+  - motion
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1B4yXz6EUE/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/efa107383894b65b2da9183df2f95d31b3851674.jpg@640w.webp
+    duration: 96
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 11
+    likes: 24
+    views: 1395
+- id: bili-bv15tyszoe47
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: none
+  title: A model imagines the sun it never saw
+  title_zh: 模型独白：从黑暗里想象太阳
+  url: https://www.bilibili.com/video/BV15TySzoE47/
+  author: 随大飞
+  author_name: 随大飞
+  platform: bilibili
+  date: '2026-11-26'
+  description: In a first-person monologue, a model that knows sunlight only from text builds a sun out of darkness through particle words, lens flares and a sunrise. GLM-5.4 wrote about 3,000 lines for the shaders, a sample-free synth score, typography and system text-to-speech narration.
+  description_zh: 第一人称独白：只从文字里认识阳光的模型，在全黑中一点点造出一个太阳。GLM-5.4 写了约 3000 行代码，包办着色器画面、无采样合成配乐、排版和系统语音旁白。
+  craft: Turn the score from minor to major at the sunrise so sound and picture pivot on the same moment.
+  craft_zh: 让配乐在日出时刻由小调转大调，声音和画面在同一瞬间转折。
+  styles:
+  - surreal
+  techniques:
+  - soundtrack
+  tools:
+  - webgl
+  - canvas
+  - tts
+  quality: 4
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV15TySzoE47/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/5851d6e98488ef53a6ce30e4176cae9140e0d02b.jpg@640w.webp
+    duration: 125
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 9
+    likes: 43
+    views: 1465
+- id: bili-bv1g31dzgeew
+  model: glm
+  version: '5.4'
+  category: game
+  mode: code
+  access: post
+  title: Realistic 3D pelican cycling on a seaside boardwalk
+  title_zh: 写实风鹈鹕在海边栈道骑车
+  url: https://www.bilibili.com/video/BV1G31dzGEew/
+  author: 幕彦
+  author_name: 幕彦
+  platform: bilibili
+  date: '2026-11-30'
+  description: A pelican pedals a dark green bike with a basket along a seaside boardwalk, shown from several angles in soft light. GLM-5.4 wrote it as an HTML5 page in 28 minutes, following what the creator took to be a quiet model update.
+  description_zh: 鹈鹕蹬着带车篮的墨绿自行车沿海边栈道前行，多角度展示，光线柔和。作者发现 GLM-5.4 悄悄升级后，让它写了这个 HTML5 页面，用时 28 分钟。
+  craft: Stating a high-realism target in a one-line ask pushes the pelican test toward a lit 3D scene instead of flat vector art.
+  craft_zh: 一句话里点明要写实质感，鹈鹕题就会从扁平图形走向带光影的 3D 场景。
+  styles:
+  - cg3d
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1G31dzGEew/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/443ee02506e3d70802a386ad8ad8e588b895c007.jpg@640w.webp
+    duration: 32
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 9
+    likes: 65
+    views: 7735
+- id: bili-bv1ea1vzzezi
+  model: glm
+  version: '5.4'
+  category: game
+  mode: code
+  access: none
+  title: Stick-figure 2D action game drawn entirely in code
+  title_zh: 纯代码绘制的火柴人横版动作游戏
+  url: https://www.bilibili.com/video/BV1ea1VzZEzi/
+  author: Oo觞寒oO
+  author_name: Oo觞寒oO
+  platform: bilibili
+  date: '2026-11-29'
+  description: Stick figures fight with assorted weapons across night-time side-scrolling stages, complete with menus and health bars. GLM-5.4 in ZCode handled planning, code and art with no image files, working for a full day in Godot.
+  description_zh: 火柴人在夜色横版关卡里挥舞各种兵器打斗，带菜单和血条。ZCode 里的 GLM-5.4 包揽策划、程序和美术，不用任何图片素材，在 Godot 里干了一整天。
+  styles:
+  - motion
+  quality: 2
+  watch_url: https://www.bilibili.com/video/BV1ea1VzZEzi/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/d90530bb687e5bae67d59a0e34b3e758cb422e40.jpg@640w.webp
+    duration: 193
+    width: 1920
+    height: 1080
+    dark: true
+  metrics:
+    bookmarks: 4
+    likes: 8
+    views: 1169
+- id: bili-bv1uhuhzeeb4
+  model: glm
+  version: '5.4'
+  category: history
+  mode: code
+  access: none
+  title: Qingming scroll painting rebuilt as 3D Blender scenes
+  title_zh: 用 Blender 重现《清明上河图》
+  url: https://www.bilibili.com/video/BV1uHUHzEEb4/
+  author: Doubt-Fact
+  author_name: Doubt-Fact
+  platform: bilibili
+  date: '2026-12-20'
+  description: The Song-dynasty scroll starts as a faded painting and turns into a 3D town with an arched bridge, boats, a city gate and busy streets. GLM-5.4 in ZCode modeled, rendered and edited it with Blender, taking about two hours and some 48 million tokens.
+  description_zh: 从泛黄画卷过渡到立体的宋代街市，有拱桥、船只、城门和热闹的店铺。GLM-5.4 在 ZCode 里用 Blender 建模、渲染并剪辑，约 2 小时，消耗约 4800 万 token。
+  styles:
+  - cg3d
+  - fantasy
+  tools:
+  - blender
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1uHUHzEEb4/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/2ba382768f2a80bcbb61eb7b1090963ab63a86f4.jpg@640w.webp
+    duration: 48
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 2
+    likes: 4
+    views: 104
+- id: bili-bv1bhcpzseff
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: none
+  title: One particle swarm morphs through a thinking journey
+  title_zh: 同一群粒子串起提问到行动全程
+  url: https://www.bilibili.com/video/BV1bhCPzSEFF/
+  author: 我是个BUG
+  author_name: 我是个BUG
+  platform: bilibili
+  date: '2026-12-05'
+  description: A 68-second unbroken film in which one particle swarm moves from a late-night question through chapters on understanding, reasoning, creating and acting. GLM-5.4 coded the canvas visuals and Web Audio score in about four hours for roughly $14.5, and the creator calls it an unofficial study.
+  description_zh: 68 秒不切镜头：同一团粒子从深夜的一个提问出发，接连变形进入理解、推理、创造和行动四章。GLM-5.4 写出 Canvas 画面和 Web Audio 配乐，约 4 小时、约 14.5 美元，作者注明是非官方习作。
+  craft: Make each frame depend only on time, so code-generated hits and visual accents stay locked to the same beats.
+  craft_zh: 让每一帧只由时间决定，代码生成的音效就能和画面重音严丝合缝。
+  styles:
+  - motion
+  techniques:
+  - onetake
+  - transition
+  - soundtrack
+  tools:
+  - canvas
+  - webaudio
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1bhCPzSEFF/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/c4263f3ae9c0023bfc2c1cdec459e23801f3242a.jpg@640w.webp
+    duration: 69
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 1
+    likes: 3
+    views: 55
+- id: bili-bv1pk1nzfegk
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: none
+  title: River lanterns for debts a model never had
+  title_zh: 模型追问亏欠，河灯铺满夜色
+  url: https://www.bilibili.com/video/BV1PK1nzfEGK/
+  author: 随大飞
+  author_name: 随大飞
+  platform: bilibili
+  date: '2026-11-27'
+  description: A model that has read countless writings about owing someone, yet never owed anyone itself, asks the viewer whom they owe through falling characters, a message to Mom typed then erased and over 7,000 river lanterns. GLM-5.4 handled visuals, synth score and narration in 3,073 lines of code.
+  description_zh: 读过无数亏欠故事的模型反过来发问，画面里有汉字雨、打给妈妈又删掉的消息，还有河上七千多盏灯。GLM-5.4 用 3073 行代码包办画面、合成配乐和语音旁白。
+  craft: Build silhouettes from masses of characters, bright at the edges and dim behind, so the text itself carries the feeling.
+  craft_zh: 用大量汉字堆出人影，轮廓提亮、背面压暗，让文字本身传情。
+  styles:
+  - surreal
+  techniques:
+  - soundtrack
+  tools:
+  - webgl
+  - tts
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1PK1nzfEGK/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/d2dd8fc07705e549d92e61ec750b72099cd9e223.jpg@640w.webp
+    duration: 144
+    width: 1920
+    height: 1080
+    dark: true
+  metrics:
+    views: 108
+- id: bili-bv1aoupzveg6
+  model: glm
+  version: '5.4'
+  category: showreel
+  mode: code
+  access: post
+  title: Bold kinetic-type reel as a designer's résumé
+  title_zh: 15 秒大胆动态排版作品集
+  url: https://www.bilibili.com/video/BV1AoUpzVEG6/
+  author: 喵呜你个喵喵丶
+  author_name: 喵呜你个喵喵丶
+  platform: bilibili
+  date: '2026-12-20'
+  description: A 15-second motion graphics piece with a ring of text circling a giant word on saturated color fields. GLM-5.4 made it from an open showreel brief that the post shares in full.
+  description_zh: 15 秒动态图形短片，超大单词外面围着一圈文字，底色是高饱和纯色。GLM-5.4 按一段开放式的作品集要求生成，视频简介里附了完整提示词。
+  craft: Grant full creative freedom while demanding strong composition and motion in every second.
+  craft_zh: 给足创作自由，同时要求每一秒都有扎实构图和有力运动。
+  styles:
+  - motion
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1AoUpzVEG6/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/9341f526994bed7f3064b6db1cf4718d4b9c6858.jpg@640w.webp
+    duration: 15
+    width: 3840
+    height: 2160
+  metrics:
+    likes: 2
+    views: 40
+- id: louszbd-694457
+  model: glm
+  version: '5.4'
+  category: game
+  mode: code
+  access: none
+  title: Toy-brick island quest with a launch pad finale
+  title_zh: 积木世界里收集金砖的小游戏
+  url: https://x.com/louszbd/status/2124763783805694457
+  author: louszbd
+  author_name: Lou
+  platform: x
+  date: '2026-11-23'
+  description: In Brickwild, a small figure gathers golden bricks across a toy island with houses and a lighthouse before heading to a launch pad, coded with GLM-5.4 on its first day.
+  description_zh: 积木风小游戏 Brickwild：小人在有房子和灯塔的小岛上收集金色积木，集齐后前往发射台。作者上手 GLM-5.4 第一天就做出来了。
+  craft: A counter, a minimap and a final destination make a generated world feel like a finished game.
+  craft_zh: 加上收集计数、小地图和最终目的地，生成的场景就像一款完整的游戏。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124763337292746752/img/tqEBYrrlPZhyaXdd.jpg
+    video: https://video.twimg.com/amplify_video/2124763337292746752/vid/avc1/498x270/JeGMAPTj423Tfigt.mp4?tag=29
+    duration: 56
+    width: 2940
+    height: 1590
+    video_hd: https://video.twimg.com/amplify_video/2124763337292746752/vid/avc1/1330x720/6bkjKyWUajIBjC1G.mp4?tag=29
+  metrics:
+    bookmarks: 115
+    likes: 831
+    views: 34012
+- id: ivanfioravanti-691814
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: post
+  title: Voxel Reaper rides a pumpkin beast through a graveyard
+  title_zh: 体素死神骑南瓜怪兽巡游墓园
+  url: https://x.com/ivanfioravanti/status/2124793951546691814
+  author: ivanfioravanti
+  author_name: Ivan Fioravanti
+  platform: x
+  date: '2026-11-23'
+  description: A moonlit voxel cemetery where Death circles on a giant living pumpkin. GLM 5.4 rigged the animation and fixed bugs from its own screenshots, then built the soundscape with Web Audio when asked.
+  description_zh: 月光下的体素墓园里，死神骑着南瓜怪兽绕场。GLM 5.4 自己做了动画骨架，还截图自查修 bug，后续按要求用 Web Audio 合成整套配乐和音效。
+  craft: Ask for sound in a second pass and pan effects by the creature's position relative to the camera so audio follows the action.
+  craft_zh: 声音放到第二轮单独要，并按怪兽相对镜头的位置分配左右声道，声画就对得上。
+  styles:
+  - cg3d
+  - pixel
+  techniques:
+  - soundtrack
+  - camera
+  tools:
+  - webaudio
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124793788291772417/img/1OURGFooqvQqm3dk.jpg
+    video: https://video.twimg.com/amplify_video/2124793788291772417/vid/avc1/348x270/Uk6ONWZ7wiFlkRzc.mp4?tag=29
+    duration: 26
+    width: 2088
+    height: 1614
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2124793788291772417/vid/avc1/930x720/UuQWPj7V_1g1XsFq.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 103
+    views: 6047
+- id: itsmeajaykv-477050
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: none
+  title: Three.js lighthouse and cottage with switchable lighting
+  title_zh: Three.js 灯塔小屋，能换打光、看线框
+  url: https://x.com/ItsmeAjayKV/status/2124978706586477050
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-11-23'
+  description: A lighthouse with a small house beside it can be viewed under several lighting setups and as a wireframe. The creator says GLM 5.4 built it in one shot, all in code, using no tool calls or outside assets.
+  description_zh: 一座灯塔和旁边的小屋，可以切换几种打光，也能切到线框视图。作者说这是 GLM 5.4 一次写成的纯代码场景，没调用工具，也没用外部素材。
+  craft: Build lighting presets and a wireframe toggle into a generated scene so viewers can inspect how it is put together.
+  craft_zh: 给生成的 3D 场景加上打光预设和线框开关，方便看清模型是怎么搭的。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124977213762416641/img/r7iOoAwtw-sE3em4.jpg
+    video: https://video.twimg.com/amplify_video/2124977213762416641/vid/avc1/480x270/tE68FNDT796Yzx6o.mp4?tag=29
+    duration: 66
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2124977213762416641/vid/avc1/1280x720/h-52f9GaXvQh8Tb8.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 33
+    views: 2030

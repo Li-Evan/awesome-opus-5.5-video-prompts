@@ -1,0 +1,20 @@
+model: agnes
+source_name: Agnes Video 2.0 model card
+source_url: https://huggingface.co/Agnes-AI/Agnes-Video-2.0-MoE
+license: Apache-2.0
+license_url: https://huggingface.co/Agnes-AI/Agnes-Video-2.0-MoE/blob/96782683494d011586f62873c87f90449f9a6c99/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: agnes-video-hf-card-001
+  title: Small sailboat on a calm sunset lake
+  title_zh: 日落平湖上的小帆船
+  category: worlds
+  styles:
+  - photoreal
+  techniques: []
+  note: 'The model''s quick-start prompt: a subject, a place and a time of day in one line.'
+  note_zh: 模型快速上手示例：一句话交代主体、地点和时间。
+  url: https://huggingface.co/Agnes-AI/Agnes-Video-2.0-MoE/blob/96782683494d011586f62873c87f90449f9a6c99/README.md?code=true#L76
+  prompt: A small sailboat crossing a calm lake at sunset.
+  prompt_zh: 一艘小帆船在日落时分驶过平静的湖面。

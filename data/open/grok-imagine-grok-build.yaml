@@ -1,0 +1,33 @@
+model: grok-imagine
+source_name: xAI Grok Build
+source_url: https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8
+license: Apache-2.0
+license_url: https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: grok-imagine-grok-build-001
+  title: Gentle push-in with wind in the hair
+  title_zh: 镜头轻推，风拂发丝
+  category: story
+  styles: []
+  techniques:
+  - camera
+  note: A gentle push-in plus wind in the hair is a simple way to bring a portrait still to life.
+  note_zh: 轻推镜头加风吹发丝，是让人像静图活起来的简单办法。
+  url: https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1173
+  prompt: gentle camera push-in with wind moving the hair
+  prompt_zh: 镜头轻轻推近，风吹动发丝
+- id: grok-imagine-grok-build-002
+  title: Tagged reference person speaking with preset voice
+  title_zh: 用标签指定人物和音色
+  category: story
+  styles: []
+  techniques:
+  - reference
+  - dialogue
+  note: Reference images and preset voices are addressed inside the text with <IMAGE_i> and <AUDIO_i> tags.
+  note_zh: 在文字里用 <IMAGE_i>、<AUDIO_i> 标签指代参考图和预设音色。
+  url: https://github.com/xai-org/grok-build/blob/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/crates/codegen/xai-grok-tools/src/implementations/grok_build/video_gen/mod.rs#L1281
+  prompt: The person from <IMAGE_1> walks toward the camera, speaking with the voice from <AUDIO_0>
+  prompt_zh: <IMAGE_1> 中的人朝镜头走来，用 <AUDIO_0> 的声音说话

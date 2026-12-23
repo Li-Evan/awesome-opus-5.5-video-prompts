@@ -63,7 +63,121 @@ Wide shot of a night laundromat, cold fluorescent light on pale green tiles. A y
 
 [Official guide ↗](https://docs.ltx.io/api-documentation/implementation-guides/prompting-guide) · [LTX ↗](https://ltx.io/model/ltx-2-5)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
+
+### Donkey surfs from lava to frozen lake
+
+Written for first- and last-frame interpolation: it names the starting world, the ending world and that the change between them is smooth.
+
+```text
+A donkey gracefully rides a surfboard, going from a fiery volcanic wave to a frozen, icy landscape. Initially, the dark brown donkey stands on a surfboard amidst a wave of lava, the intense orange flames illuminating its silhouette. The camera maintains a medium shot, slightly angled, capturing the donkey's determined expression. The scene shifts smoothly to a wide shot of the donkey on the same surfboard, now gliding across a frozen lake with scattered ice floes and snow-covered rocks. The lighting changes to a bright, clear winter day. The donkey's expression remains calm; its movement is smooth and controlled. The video is computer-generated imagery.
+```
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-frame-interpolation.json#L1087) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Chimp walks, snacks, then lies down
+
+Long-video multi-prompting: three short actions separated by | play one after another on the same subject.
+
+```text
+a chimpanzee walks in the jungle |
+a chimpanzee stops and eats a snack |
+a chimpanzee lays on the ground
+```
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/ltxv-13b-i2v-long-multi-prompt.json#L2845) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Red fox breathing steam in fresh snow
+
+An image-to-video prompt that adds sensory detail a still picture cannot show: breath steam, muffled snow, water under the ice.
+
+```text
+A red fox moving gracefully, its russet coat vibrant against the white landscape, leaving perfect star-shaped prints behind as steam rises from its breath in the crisp winter air. The scene is wrapped in snow-muffled silence, broken only by the gentle murmur of water still flowing beneath the ice.
+```
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-i2v-distilled.json#L327) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### A gorilla walks in and gives a hug
+
+With image-to-video you can write only what is new: one line brings in a new character and says what it does to the person already there.
+
+```text
+gorilla enters the scene and hugs the man
+```
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/13b-distilled/ltxv-13b-dist-i2v-base.json#L1146) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Astronaut hatching from an egg on the Moon
+
+Low-gravity dust, parallax between foreground and stars and a slow push-in are all spelled out, so a surreal subject still reads as film.
+
+```text
+An astronaut hatches from a fragile egg on the surface of the Moon, the shell cracking and peeling apart in gentle low-gravity motion. Fine lunar dust lifts and drifts outward with each movement, floating in slow arcs before settling back onto the ground. The astronaut pushes free in a deliberate, weightless motion, small fragments of the egg tumbling and spinning through the air. In the background, the deep darkness of space subtly shifts as stars glide with the camera's movement, emphasizing vast depth and scale. The camera performs a smooth, cinematic slow push-in, with natural parallax between the foreground dust, the astronaut, and the distant starfield. Ultra-realistic detail, physically accurate low-gravity motion, cinematic lighting, and a breath-taking, movie-like shot.
+```
+
+<sub>[Hugging Face Diffusers LTX-2 docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L390) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Sunny highway cuts to a snowy mountain road
+
+Chains two descriptions with "And then the camera switch to", a plain way to ask for a hard change of scene inside one clip.
+
+```text
+The video depicts a long, straight highway stretching into the distance, flanked by metal guardrails. The road is divided into multiple lanes, with a few vehicles visible in the far distance. The surrounding landscape features dry, grassy fields on one side and rolling hills on the other. The sky is mostly clear with a few scattered clouds, suggesting a bright, sunny day. And then the camera switch to a winding mountain road covered in snow, with a single vehicle traveling along it. The road is flanked by steep, rocky cliffs and sparse vegetation. The landscape is characterized by rugged terrain and a river visible in the distance. The scene captures the solitude and beauty of a winter drive through a mountainous region.
+```
+
+<sub>[Hugging Face Diffusers LTX-2 docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L314) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Night walk from parked car to door
+
+Opens with a one-line summary, then walks through every beat in order, joined by semicolons, and says where the camera finally holds still.
+
+```text
+A woman walks away from a white Jeep parked on a city street at night, then ascends a staircase and knocks on a door. The woman, wearing a dark jacket and jeans, walks away from the Jeep parked on the left side of the street, her back to the camera; she walks at a steady pace, her arms swinging slightly by her sides; the street is dimly lit, with streetlights casting pools of light on the wet pavement; a man in a dark jacket and jeans walks past the Jeep in the opposite direction; the camera follows the woman from behind as she walks up a set of stairs towards a building with a green door; she reaches the top of the stairs and turns left, continuing to walk towards the building; she reaches the door and knocks on it with her right hand; the camera remains stationary, focused on the doorway; the scene is captured in real-life footage.
+```
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L35) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Sad phone call on a rotary telephone
+
+Carries emotion through concrete props and hands (which hand holds the phone, the glass, the ring) and lights the room from a single off-screen source.
+
+```text
+A man in a dimly lit room talks on a vintage telephone, hangs up, and looks down with a sad expression. He holds the black rotary phone to his right ear with his right hand, his left hand holding a rocks glass with amber liquid. He wears a brown suit jacket over a white shirt, and a gold ring on his left ring finger. His short hair is neatly combed, and he has light skin with visible wrinkles around his eyes. The camera remains stationary, focused on his face and upper body. The room is dark, lit only by a warm light source off-screen to the left, casting shadows on the wall behind him. The scene appears to be from a movie.
+```
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Guard opens a cell onto a quiet table
+
+Blocks three people in one static shot by giving each one clothes, position and facing, plus the camera's exact vantage point.
+
+```text
+A prison guard unlocks and opens a cell door to reveal a young man sitting at a table with a woman. The guard, wearing a dark blue uniform with a badge on his left chest, unlocks the cell door with a key held in his right hand and pulls it open; he has short brown hair, light skin, and a neutral expression. The young man, wearing a black and white striped shirt, sits at a table covered with a white tablecloth, facing the woman; he has short brown hair, light skin, and a neutral expression. The woman, wearing a dark blue shirt, sits opposite the young man, her face turned towards him; she has short blonde hair and light skin. The camera remains stationary, capturing the scene from a medium distance, positioned slightly to the right of the guard. The room is dimly lit, with a single light fixture illuminating the table and the two figures. The walls are made of large, grey concrete blocks, and a metal door is visible in the background. The scene is captured in real-life footage.
+```
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Walk and talk, then cut to a shout
+
+Asks for a cut inside a single prompt: follow the first character, then cut to a close-up of the second.
+
+```text
+A woman with short brown hair, wearing a maroon sleeveless top and a silver necklace, walks through a room while talking, then a woman with pink hair and a white shirt appears in the doorway and yells. The first woman walks from left to right, her expression serious; she has light skin and her eyebrows are slightly furrowed. The second woman stands in the doorway, her mouth open in a yell; she has light skin and her eyes are wide. The room is dimly lit, with a bookshelf visible in the background. The camera follows the first woman as she walks, then cuts to a close-up of the second woman's face. The scene is captured in real-life footage.
+```
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Two officers step into a dim room
+
+Entry order, a slightly low static angle and low-key lighting are all stated, which fixes the mood before anything happens.
+
+```text
+Two police officers in dark blue uniforms and matching hats enter a dimly lit room through a doorway on the left side of the frame. The first officer, with short brown hair and a mustache, steps inside first, followed by his partner, who has a shaved head and a goatee. Both officers have serious expressions and maintain a steady pace as they move deeper into the room. The camera remains stationary, capturing them from a slightly low angle as they enter. The room has exposed brick walls and a corrugated metal ceiling, with a barred window visible in the background. The lighting is low-key, casting shadows on the officers' faces and emphasizing the grim atmosphere. The scene appears to be from a film or television show.
+```
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ### Man praising a tool straight to camera
 
@@ -115,7 +229,47 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L232) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
 
-## Community cases (15)
+### Guitarist practising in a warm recording studio
+
+An audio-to-video training example: the audio file supplies the sound, so the text only describes the hands, the lamp light and the studio around the player.
+
+```text
+A musician plays an acoustic guitar in a dimly lit recording studio, fingers moving across the fretboard with practiced ease. The warm amber light from a desk lamp illuminates the wooden guitar body. Sound-absorbing panels line the walls, and a microphone stands nearby on a boom arm.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/a2v_lora.yaml#L211) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Dusk rain on an old cobblestone street
+
+For audio-driven scenery it describes what the rain does (puddles, ripples, glistening brick) rather than how it sounds.
+
+```text
+Rain falls steadily on a cobblestone street in a European town at dusk. Puddles form between the stones, creating ripples as new drops land. Old brick buildings line both sides of the narrow street, their facades glistening with moisture under warm streetlights.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/a2v_lora.yaml#L219) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Knife reveals a potted plant made of cake
+
+Effect LoRAs start with a trigger word (CAKEIFY) followed by one plain action: a knife cuts an object that turns out to be cake.
+
+```text
+CAKEIFY a person using a knife to cut a cake shaped like potted plant
+```
+
+<sub>[LTX-Video-Trainer effect LoRA configs](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_cakeify.yaml#L54) · [Apache-2.0](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Hands squeeze a squishy hot air balloon
+
+The SQUISH trigger word plus a simple object name is all the squeeze effect needs.
+
+```text
+SQUISH two hands squeezing a squeezable object that is shaped like a hot air balloon
+```
+
+<sub>[LTX-Video-Trainer effect LoRA configs](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_squish.yaml#L55) · [Apache-2.0](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/LICENSE.txt) · Prompts copied unchanged from the source; translations added.</sub>
+
+## Community cases (18)
 
 ### 🎬 Stories and Short Films
 
@@ -140,7 +294,7 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/"><img src="https://external-preview.redd.it/cXpvZnQwemd4c2NnMZwB9rY3vv_wVvyDyHFnqKF8-61C7a8m8Asg44S7FFSI.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35696019bc1fd15bc2644ffe787f71a1e210d909" alt="Talking-Character Clips Generated Locally on 16GB VRAM" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanokusnir-1qae922">Talking-Character Clips Generated Locally on 16GB VRAM</a></b><br><sub>LTX 2 · u/yanokusnir · ♥ 2.6k</sub><br>A montage of LTX-2 image-to-video tests rendered locally from Z-Image Turbo stills, from a couple gazing at each other to a cigar-puffing pig boss and two friends chatting into a mirror. The creator shares the ComfyUI workflow and the launch setting that made it work on a 16GB card.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/"><img src="https://external-preview.redd.it/cXpvZnQwemd4c2NnMZwB9rY3vv_wVvyDyHFnqKF8-61C7a8m8Asg44S7FFSI.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35696019bc1fd15bc2644ffe787f71a1e210d909" alt="Talking-Character Clips Generated Locally on 16GB VRAM" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanokusnir-1qae922">Talking-Character Clips Generated Locally on 16GB VRAM</a></b><br><sub>LTX 2 · u/yanokusnir · ♥ 2.6k</sub><br>A montage of LTX-2 image-to-video tests rendered locally from Z-Image Turbo stills, from a couple gazing at each other to a cigar-puffing pig boss and two friends chatting into a mirror. The creator shares the ComfyUI workflow and the launch setting that made it work on a 16GB card.</td><td width="33%" valign="top"><a href="https://x.com/nakazakifam/status/2111929310256984210"><img src="https://pbs.twimg.com/amplify_video_thumb/2111929028416331776/img/uAfNsYzKkYz83nHl?format=webp&amp;name=small" alt="AI avatar video podcast with test inserts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nakazakifam-984210">AI avatar video podcast with test inserts</a></b><br><sub>LTX 2.3 · @nakazakifam · 🔖 370</sub><br>A host in white talks into a studio mic while comparison images, test numbers and bold captions cut in. The two-avatar show combines LTX-2.3, GPT-Image-2.5 and synthetic voices with Opus 5.5; the creator found eye lines and face consistency a little tricky.</td><td width="33%" valign="top"><a href="https://x.com/nakazakifam/status/2115421296662036905"><img src="https://pbs.twimg.com/amplify_video_thumb/2115408391342370816/img/kWbKehDkPBgrZ9Z2?format=webp&amp;name=small" alt="Two AI hosts run a multilingual video podcast" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nakazakifam-036905">Two AI hosts run a multilingual video podcast</a></b><br><sub>LTX 2.3 · @nakazakifam · 🔖 183</sub><br>Two generated women talk at microphones about whether AI avatars make money, switching among Japanese, English, Korean and Spanish with stat overlays. LTX-2.3 lip-syncs GPT-Image-2.5 stills to ElevenLabs voices, with Opus 5.5 handling script and edit.</td>
 </tr>
 </table>
 
@@ -156,7 +310,7 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx?format=webp&amp;name=small" alt="Singer in red performs under warm club lights" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247">Singer in red performs under warm club lights</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>A close performance shot of a woman in a red turtleneck singing into a stage mic, with the song from MiniMax Music 3 and the footage from LTX 2.5. Both were run locally for free on an RTX 3060.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/taku_studio/status/2120487739800068571"><img src="https://pbs.twimg.com/amplify_video_thumb/2120487637438148608/img/kDT5mMsEWcjkLuX1?format=webp&amp;name=small" alt="Torn-paper collage music video with a dancer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taku_studio-068571">Torn-paper collage music video with a dancer</a></b><br><sub>LTX 2.5 · @taku_studio · 🔖 36</sub><br>A woman dances among layers of torn coloured paper while lyrics and cut-out figures fill the frame, with one scene of hands laying picture cards on a table. It combines Midjourney images, LTX-2.5 and Blender video and a Suno song, with lyrics and editing by Claude Opus 5.5 and Fable 5.2.</td><td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx?format=webp&amp;name=small" alt="Singer in red performs under warm club lights" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247">Singer in red performs under warm club lights</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>A close performance shot of a woman in a red turtleneck singing into a stage mic, with the song from MiniMax Music 3 and the footage from LTX 2.5. Both were run locally for free on an RTX 3060.</td><td width="33%"></td>
 </tr>
 </table>
 

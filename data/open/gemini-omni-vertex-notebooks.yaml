@@ -1,0 +1,160 @@
+model: gemini-omni
+source_name: Google Cloud generative-ai Omni notebooks
+source_url: https://github.com/GoogleCloudPlatform/generative-ai/tree/main/vision/getting-started
+license: Apache-2.0
+license_url: https://github.com/GoogleCloudPlatform/generative-ai/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gemini-omni-vertex-notebooks-001
+  title: Space fish tours planets with crafted titles
+  title_zh: 太空鱼游历行星配地貌标题字
+  category: showreel
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - camera
+  - transition
+  note: Repeats one camera pattern per planet, gives each title its own material and ends by ruling out jumps.
+  note_zh: 每颗行星套用同一套运镜，给每个标题指定材质，最后要求过渡不跳切。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L327
+  prompt: 'A 3D animated montage of a cute, bioluminescent cosmic space-fish with big expressive eyes and iridescent fins exploring the Solar System. On each planet, the camera slowly pushes in on the curious fish before zooming out to reveal the vast planetary landscape alongside bold 3D title text crafted from that planet''s terrain: first floating over the red canyons of MARS (in chiseled, dusty red sandstone letters), then gliding through the golden rings of SATURN (in swirling amber cloud and glittering ice-crystal letters), and finally swimming through the deep blue storms of NEPTUNE (in wind-carved, frosted sapphire-ice letters), all rendered with rich volumetric lighting and cinematic 3D animation with smooth transitions and no jumps.'
+  prompt_zh: 一段 3D 动画蒙太奇：一条可爱的发光太空鱼，长着灵动的大眼睛和虹彩鱼鳍，正在遨游太阳系。在每颗行星上，镜头先缓缓推向这条好奇的鱼，再拉远展现辽阔的行星地貌，以及用该星球地貌材质打造的粗体 3D 标题字：先漂浮在火星（MARS）的红色峡谷上空（凿刻出来、带尘土感的红砂岩字母），接着滑行穿过土星（SATURN）的金色光环（翻卷的琥珀色云团与闪亮冰晶字母），最后游过海王星（NEPTUNE）深蓝色的风暴（风蚀成形、结着霜的蓝宝石色冰字母），全程以丰富的体积光和电影感 3D 动画呈现，过渡流畅、没有跳切。
+- id: gemini-omni-vertex-notebooks-002
+  title: Orbit a bench to reveal the man's face
+  title_zh: 绕长椅运镜揭示男子面容
+  category: story
+  styles: []
+  techniques:
+  - camera
+  - onetake
+  - keyframes
+  note: With first and last frames supplied, the text only describes the camera path that connects them.
+  note_zh: 首尾帧已给定，文字只描述连接两者的运镜路径。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L494
+  prompt: The camera moves around the bench to reveal the man's face. One continuous shot with no cuts.
+  prompt_zh: 镜头绕过长椅移动，露出男子的脸。一个连续镜头，没有剪辑。
+- id: gemini-omni-vertex-notebooks-003
+  title: Penguin performs three moves from reference clips
+  title_zh: 企鹅按参考视频连做三个动作
+  category: social
+  styles: []
+  techniques:
+  - reference
+  - vertical
+  note: 'Motion transfer: reference videos carry the moves, and the text only names the performer, format and length.'
+  note_zh: 动作迁移：动作由参考视频提供，文字只说明表演者、画幅和时长。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L618
+  prompt: A penguin doing three movements back to back. 9:16 aspect ratio. 7 second video.
+  prompt_zh: 一只企鹅连续做三个动作。9:16 画幅。7 秒视频。
+- id: gemini-omni-vertex-notebooks-004
+  title: Holographic charts rise around a sleek laptop
+  title_zh: 全息图表从笔记本周围升起
+  category: launch
+  styles: []
+  techniques: []
+  note: 'A compact product shot: the surface, the object and the motion graphics rising from it.'
+  note_zh: 紧凑的产品镜头写法：台面、物体，以及从中升起的动态图形。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L678
+  prompt: A sleek laptop sits on a reflective white desk as clean 3D holographic bar charts and upward-trending line graphs rise into the air around it.
+  prompt_zh: 一台时尚的笔记本电脑放在反光的白色桌面上，简洁的 3D 全息柱状图和上扬的折线图在它周围升入空中。
+- id: gemini-omni-vertex-notebooks-005
+  title: 'Open brief: a lonely robot finds friendship'
+  title_zh: 开放命题：孤独机器人找到友情
+  category: story
+  styles: []
+  techniques: []
+  note: A deliberately open brief that leaves story, setting and shots for the model to invent.
+  note_zh: 刻意只给主题，剧情、场景和分镜全交给模型发挥。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L722
+  prompt: Create a video about a lonely robot who finds friendship in a most unexpected place.
+  prompt_zh: 制作一段视频，讲述一个孤独的机器人在最意想不到的地方找到友情。
+- id: gemini-omni-vertex-notebooks-006
+  title: Gliding tour of labelled cookie ingredients
+  title_zh: 带标签的饼干食材滑动巡览
+  category: explainer
+  styles: []
+  techniques:
+  - camera
+  - transition
+  note: Describes one gliding move, a label that pops in and out per ingredient, and a resting end frame.
+  note_zh: 写一个连续滑动运镜、每样食材标签的弹出与消失，以及定格收尾。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L765
+  prompt: Raw cookie ingredients beautifully laid out on a kitchen counter. The view glides smoothly from one ingredient to the next. As each individual ingredient fills the view, a sleek 3D text graphic pops up to label it. The sequence finishes by resting intimately on the rich textures and details of the final ingredient after the label disappears.
+  prompt_zh: 厨房台面上精心摆放着做饼干的生食材。画面从一种食材平滑地滑向下一种。每当某样食材占满画面，一个精致的 3D 文字图形弹出为它标注。最后标签消失，镜头停在最后一样食材上，贴近细看它丰富的质感和细节。
+- id: gemini-omni-vertex-notebooks-007
+  title: Three edits at once on a dog video
+  title_zh: 一次对小狗视频做三处改动
+  category: remix
+  styles: []
+  techniques:
+  - reference
+  note: 'Batches several precise swaps into short sentences: the animal, the accessory and the props.'
+  note_zh: 用几句短句一次列出多处精确替换：动物、配饰和道具。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L967
+  prompt: Change the dog to the cat. Remove the backpack and add a propeller hat. Change the tennis balls to balls of yarn.
+  prompt_zh: 把狗换成那只猫。去掉背包，加一顶螺旋桨帽。把网球换成毛线球。
+- id: gemini-omni-vertex-notebooks-008
+  title: Extension sends the dog into a conference room
+  title_zh: 续写：小狗跑进会议室打字
+  category: social
+  styles: []
+  techniques: []
+  note: An extension adds the next comedic beat in one sentence while the character carries over.
+  note_zh: 一句话续写下一个笑点，角色自然延续。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L1011
+  prompt: The dog runs into a conference room and starts to type on a computer.
+  prompt_zh: 小狗跑进一间会议室，开始在电脑上打字。
+- id: gemini-omni-vertex-notebooks-009
+  title: Claymation explains Newton's first law
+  title_zh: 黏土动画讲解牛顿第一定律
+  category: explainer
+  styles:
+  - stopmotion
+  techniques:
+  - dialogue
+  note: An explainer brief that sets the material, a no-hands rule, lip sync and the physics moment to show.
+  note_zh: 讲解类指令：定材质、不出现手、口型同步，并指定要演示的物理瞬间。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L1061
+  prompt: A claymation explainer of Newton's First Law of Motion, everything is made out of clay, no hands, stop motion, sync character's words to mouth movements, show a cute ball character moving and then being stopped by a wall
+  prompt_zh: 用黏土动画讲解牛顿第一运动定律，所有东西都用黏土制作，不出现手，定格动画，角色说的话要与口型同步，展示一个可爱的小球角色运动起来，然后被一堵墙挡停
+- id: gemini-omni-vertex-notebooks-010
+  title: Ginger kitten climbs an old oak tree
+  title_zh: 橘色小猫攀爬老橡树
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  note: A tiny physical detail, claws digging into bark, makes the single handheld take feel real.
+  note_zh: 爪子抠进树皮这样的细小物理细节，让手持一镜更可信。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L1146
+  prompt: A fluffy ginger kitten carefully climbing the gnarled trunk of an old oak tree, tiny claws digging into the bark as it pulls itself higher in a single continuous handheld shot.
+  prompt_zh: 一只毛茸茸的橘色小猫小心翼翼地攀爬老橡树盘结的树干，小爪子抠进树皮，一点点把自己往上拽，单个连续的手持镜头。
+- id: gemini-omni-vertex-notebooks-011
+  title: Drone glides over a misty sunrise valley
+  title_zh: 无人机掠过晨雾日出山谷
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - soundtrack
+  note: Describes the flight path first, then a separate sound line layering wind, birds and a swell without dialogue.
+  note_zh: 先写飞行画面路径，再单独一段声音设计叠加风、鸟鸣和配乐起伏，注明无对白。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_1_2_flash_video_gen.ipynb?plain=1#L1219
+  prompt: 'A sweeping cinematic drone shot flying low over a misty mountain valley at sunrise, gliding above a winding river and pine forest as golden light breaks over the distant peaks. Wisps of fog drift through the trees. Sound design: gentle wind, distant birdsong, and a soft orchestral swell. No dialogue.'
+  prompt_zh: 一段舒展的电影感无人机镜头，在日出时分低空掠过雾气弥漫的山谷，滑过蜿蜒的河流和松林上空，金色阳光越过远处山峰洒下。缕缕薄雾在林间飘荡。声音设计：轻风、远处鸟鸣和柔和渐起的管弦乐。没有对白。
+- id: gemini-omni-vertex-notebooks-012
+  title: Suitcase unzips into a sticker-filled travel promo
+  title_zh: 行李箱打开变身旅行贴纸广告
+  category: launch
+  styles: []
+  techniques:
+  - onetake
+  note: 'Writes product choreography as an ordered chain: roll, stand, unzip, open, title, then stickers.'
+  note_zh: 把产品动作按顺序串写：滚动、立起、拉开、打开、出字、贴纸弹出。
+  url: https://github.com/GoogleCloudPlatform/generative-ai/blob/2fae7332f040c7a418771c4cb8fefd13906dbbd7/vision/getting-started/gemini_omni_flash_video_gen.ipynb?plain=1#L408
+  prompt: 'A single continuous shot of a hard-shell suitcase rolling. It stops, stands vertically, unzips alongside and then opens in half. The wheels and shell stay solid. White bubbly retro text reading ''Omnicase'' pops out of the center. Colorful travel stickers pop up around the text: a plane, palm tree, boat, city skyline, and a train.'
+  prompt_zh: 一个连续镜头：硬壳行李箱向前滚动，停下后竖直立起，沿侧边拉开拉链，对半打开。轮子和箱壳保持完整不变形。白色泡泡复古字体的“Omnicase”从中央弹出。彩色旅行贴纸在文字周围冒出：飞机、棕榈树、轮船、城市天际线和火车。

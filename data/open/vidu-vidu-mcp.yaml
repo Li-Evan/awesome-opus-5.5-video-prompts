@@ -1,0 +1,49 @@
+model: vidu
+source_name: Vidu MCP server
+source_url: https://github.com/shengshu-ai/vidu-mcp/tree/3dac293c297f82997e28c571194e05f2235585a9
+license: MIT
+license_url: https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: vidu-vidu-mcp-001
+  title: Astronaut walking through fog, fashion-photo style
+  title_zh: 时尚摄影风格的雾中宇航员
+  category: worlds
+  styles:
+  - photoreal
+  techniques: []
+  note: Leads with a photo style and a two-colour palette, then the subject, then the background mood.
+  note_zh: 先定摄影风格和两色调性，再写主体，最后写背景氛围。
+  url: https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L127
+  prompt: In an ultra-realistic fashion photography style featuring light blue and pale amber tones, an astronaut in a spacesuit walks through the fog. The background consists of enchanting white and golden lights, creating a minimalist still life and an impressive panoramic scene.
+  prompt_zh: 以超写实时尚摄影风格呈现浅蓝与淡琥珀色调：一位身穿宇航服的宇航员穿行于雾中。背景是迷人的白色与金色灯光，营造出极简静物感和令人惊叹的全景画面。
+- id: vidu-vidu-mcp-002
+  title: Night skyline request with explicit settings
+  title_zh: 带明确参数的城市夜景请求
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  note: Shows how to hand an agent the scene plus explicit settings for duration, aspect ratio and motion strength.
+  note_zh: 向 AI 代理提需求时，把画面描述和时长、画幅、运动幅度等参数一起写清楚。
+  url: https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L132-L139
+  prompt: |-
+    Generate a night cityscape video with the following parameters:
+    Prompt: Skyscraper lights twinkling under the night sky, with car lights forming streaks on the road
+    Model: viduq1
+    Style: general
+    Duration: 5 seconds
+    Aspect Ratio: 16:9
+    Resolution: 1080p
+    Movement Amplitude: middle
+  prompt_zh: |-
+    按以下参数生成一段城市夜景视频：
+    提示词：夜空下摩天大楼灯光闪烁，车灯在路面拉出光轨
+    模型：viduq1
+    风格：general
+    时长：5 秒
+    画幅：16:9
+    分辨率：1080p
+    运动幅度：middle

@@ -1,0 +1,196 @@
+model: pixverse
+source_name: PixVerse V7 prompting skill
+source_url: https://github.com/PixVerseAI/skills/tree/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting
+license: MIT
+license_url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: pixverse-v7-guide-001
+  title: Cat performs a dance taken from video
+  title_zh: 让猫跳参考视频里的舞
+  category: social
+  styles: []
+  techniques:
+  - reference
+  note: 'Gives each reference one job and says which quality to take from it: movement and rhythm only.'
+  note_zh: 给每个参考素材分配单一职责，并说明只取它的动作和节奏。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L55
+  prompt: The cat from @image1 performs the dance from @video1. Take only the movement and rhythm from @video1.
+  prompt_zh: '@image1 里的猫跳 @video1 里的舞蹈。只从 @video1 取动作和节奏。'
+- id: pixverse-v7-guide-002
+  title: Paper boat stopping just short of a lotus leaf
+  title_zh: 纸船在离荷叶一线处停住
+  category: story
+  styles: []
+  techniques:
+  - camera
+  note: 'Instead of ''drifts and stops'', the prompt defines the exact end state: a thin line of water remains.'
+  note_zh: 不只写“漂过去停下”，而是写出精确的结束状态：还隔着一线水。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L120
+  prompt: Fixed camera. The orange paper boat drifts toward the lotus leaf, gradually slowing. When it stops, a thin line of bright water still separates its bow from the edge of the leaf.
+  prompt_zh: 固定机位。橙色纸船朝荷叶漂去，逐渐减速。停下时，船头与叶缘之间仍隔着一线发亮的水面。
+- id: pixverse-v7-guide-003
+  title: Three-shot farewell by a red taxi
+  title_zh: 红色出租车旁的三镜头告别
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  - dialogue
+  - soundtrack
+  note: Timed shot labels, consistent identifiers, delivery notes for lines and a music cue turn a vague farewell into a 15-second scene.
+  note_zh: 带时间的镜头标签、一致的人物特征、台词语气和音乐提示，把模糊的告别写成 15 秒戏。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L129-L144
+  prompt: |-
+    15 seconds, 21:9 widescreen, realistic drama.
+    In soft daylight, a young man and woman talk across the open door of a red taxi.
+    A slow, gentle piano melody plays throughout.
+
+    shot1 | 0–4 s
+    Medium shot over the man's shoulder. He stands at frame left with his back to the camera, in a dark blue sweater. The woman, in a camel coat, looks down at the ground. Distant street noise fades.
+    She frowns slightly and says softly in English, "I don't want to get hurt again."
+
+    shot2 | 4–8.5 s
+    Cut to a reverse medium-wide shot. She reaches her right hand past the open door, and he takes it gently in his left.
+    He looks at her face and answers in English, calm and warm, "You won't, I promise."
+
+    shot3 | 8.5–15 s
+    Cut to a wider shot from the same side. They still hold hands. She walks toward frame right, and their arms stretch as the distance grows.
+    She looks back once, lets go, and exits past the right edge.
+    His hand drops to his side. The camera slowly pushes in on him as he watches her leave. The piano fades on his still face.
+  prompt_zh: |-
+    15 秒，21:9 宽银幕，写实剧情。
+    柔和日光下，一对年轻男女隔着一辆红色出租车敞开的车门交谈。
+    舒缓轻柔的钢琴旋律贯穿全程。
+
+    shot1 | 0–4 秒
+    越过男子肩膀的中景。他背对镜头站在画面左侧，穿深蓝色毛衣。穿驼色大衣的女子低头看着地面。远处街道的噪音渐弱。
+    她微微皱眉，用英语轻声说：“我不想再受伤了。”
+
+    shot2 | 4–8.5 秒
+    切到反打中远景。她的右手越过敞开的车门伸出，他用左手轻轻握住。
+    他看着她的脸，用英语平静而温暖地回答：“不会的，我保证。”
+
+    shot3 | 8.5–15 秒
+    切到同侧的更广镜头。两人仍牵着手。她向画面右侧走去，距离拉开，手臂随之伸直。
+    她回头看了一眼，松开手，从右侧出画。
+    他的手垂回身侧。镜头缓缓推近，他目送她离开。钢琴声在他静止的脸上渐隐。
+- id: pixverse-v7-guide-004
+  title: Day-to-night dragon pillar timelapse in one take
+  title_zh: 盘龙石柱昼夜一镜延时
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  note: Saying 'one continuous take' and using time ranges without shot labels keeps a timelapse as one shot.
+  note_zh: 写明一镜到底、只用时间段不标镜头号，延时就保持为单个镜头。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L153-L157
+  prompt: |-
+    12 seconds, 16:9, realistic day-to-night timelapse, one continuous take. Fixed low angle, unchanged framing.
+
+    0–4 s: A pale stone pillar carved with a coiling dragon stands slightly right of center against a deep red wall. Clouds race past and the daylight warms.
+    4–8 s: The clouds turn pink, then orange-purple. The pillar and wall darken as the sky fades to deep blue.
+    8–12 s: Warm light rises from below. The dragon reappears and casts a wide shadow on the wall. Hold on the lit carving against the night sky.
+  prompt_zh: |-
+    12 秒，16:9，写实的昼夜延时摄影，一镜到底。固定低角度，构图不变。
+
+    0–4 秒：一根盘龙雕刻的浅色石柱立在画面中心偏右，背靠深红色墙面。云朵飞掠而过，日光渐暖。
+    4–8 秒：云层先变粉，再转橙紫。天空褪成深蓝，石柱和墙面随之变暗。
+    8–12 秒：暖光自下方升起。盘龙重新显现，在墙上投下大片影子。定格在夜空下被照亮的雕刻上。
+- id: pixverse-v7-guide-005
+  title: Calm face, fingertips creasing the letter
+  title_zh: 面色平静，指尖捏皱信纸
+  category: story
+  styles: []
+  techniques: []
+  note: Shows hidden emotion by keeping the face still and changing one small action.
+  note_zh: 让表情不动、只改一个小动作，演出暗藏的情绪。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L72
+  prompt: Her expression stays calm, but her fingertips slowly tighten, creasing the letter.
+  prompt_zh: 她神情依旧平静，指尖却慢慢收紧，把信纸捏出了褶皱。
+- id: pixverse-v7-guide-006
+  title: Photo flips to reveal a white lighthouse
+  title_zh: 翻过照片露出白色灯塔
+  category: story
+  styles: []
+  techniques: []
+  note: Separates what the camera sees from what the character sees to stage a reveal.
+  note_zh: 把观众看到的和角色看到的分开写，来安排一次揭示。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L79
+  prompt: The back of the photo faces the camera. He freezes, then turns it to reveal a white lighthouse.
+  prompt_zh: 照片背面朝向镜头。他愣住了，随后把照片翻过来，露出一座白色灯塔。
+- id: pixverse-v7-guide-007
+  title: Arc and rise past an arch
+  title_zh: 穿过拱门弧移上升
+  category: worlds
+  styles: []
+  techniques:
+  - camera
+  note: For a compound move, says where the camera travels, where it points and where the subject stays.
+  note_zh: 复合运镜要写清镜头往哪走、朝哪看、主体停在画面哪里。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L85
+  prompt: Past the arch, the camera arcs right and rises while turning left to keep the red sail centered.
+  prompt_zh: 穿过拱门后，镜头向右弧移并升起，同时向左转，让红帆始终居中。
+- id: pixverse-v7-guide-008
+  title: Narrow light beam sweeping across emblems
+  title_zh: 窄光束依次扫过徽记
+  category: worlds
+  styles: []
+  techniques: []
+  note: Defines a moving light by source, path and width, with a checkpoint of what is lit when.
+  note_zh: 用光源、路径和宽度定义移动光，并写出某一刻哪里亮、哪里暗。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L88
+  prompt: A narrow beam from the upper right sweeps left to right. When the middle emblem is lit, the left is dark again and the right is not yet lit.
+  prompt_zh: 一道来自右上方的窄光束从左向右扫过。中间的徽记被照亮时，左侧已重归黑暗，右侧还没亮起。
+- id: pixverse-v7-guide-009
+  title: Cocktail shaker toss timed to the knock
+  title_zh: 抛接雪克壶的精确卡点
+  category: action
+  styles: []
+  techniques:
+  - timeline
+  - soundtrack
+  note: Groups a flowing action into one time range and pins the key sound to a tenth of a second.
+  note_zh: 连续动作归为一个时间段，关键声响精确到 0.1 秒。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L93
+  prompt: '0–2.4 s: he tosses, catches, and lowers the shaker. 2.4 s: its base hits the bar with a crisp knock.'
+  prompt_zh: 0–2.4 秒：他抛起、接住并放下雪克壶。2.4 秒：壶底清脆地磕在吧台上。
+- id: pixverse-v7-guide-010
+  title: Suitcase lift with visible weight and swing
+  title_zh: 有重量感的提箱动作
+  category: story
+  styles: []
+  techniques: []
+  note: Weight reads through the delay before movement starts and what keeps moving after it stops.
+  note_zh: 重量感来自起步前的滞后和停下后继续晃动的部分。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L95
+  prompt: The handle pulls taut before the case leaves the ground. When he stops, the tag swings on, then settles.
+  prompt_zh: 箱子离地前，提手先绷紧。他停下时，行李牌仍在继续晃动，随后才静止。
+- id: pixverse-v7-guide-011
+  title: Banners rising one by one down a street
+  title_zh: 街上横幅依次扬起
+  category: action
+  styles: []
+  techniques: []
+  note: Makes an invisible force visible by having objects react one after another.
+  note_zh: 让物体依次反应，把看不见的力呈现出来。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L101
+  prompt: The nearest banner lifts first, then the next, down the street. When the farthest rises, the nearest has fallen.
+  prompt_zh: 最近的横幅先扬起，接着是下一面，沿街依次传开。当最远的那面扬起时，最近的已经落下。
+- id: pixverse-v7-guide-012
+  title: Frost flower forms, holds and melts
+  title_zh: 霜花成形、停留、融化
+  category: worlds
+  styles: []
+  techniques:
+  - timeline
+  note: Times a life cycle in three ranges (forming, holding, fading) and states what remains.
+  note_zh: 用三个时间段写成形、停留、消散，并交代留下什么。
+  url: https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L102
+  prompt: '0–2 s: a frost flower forms. 2–5 s: it holds. 5–7 s: it melts, leaving a thin wet trail.'
+  prompt_zh: 0–2 秒：一朵霜花成形。2–5 秒：保持不变。5–7 秒：融化，留下一道细细的水痕。

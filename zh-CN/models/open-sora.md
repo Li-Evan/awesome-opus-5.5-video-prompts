@@ -58,6 +58,8 @@ The paper boat drifts slowly toward the camera, turning in the current, and smal
 
 [官方提示指南 ↗](https://github.com/hpcaitech/Open-Sora#motion-score) · [Open-Sora ↗](https://github.com/hpcaitech/Open-Sora)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 嘉年华里忧郁的赛博朋克特写
@@ -221,6 +223,78 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 </details>
 
 <sub>[Open-Sora example prompts](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/assets/texts/i2v.csv?plain=1#L2) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/LICENSE) · 提示词原样取自 example.csv 和 i2v.csv 的单元格。</sub>
+
+### 雪山公路上空的热气球
+
+按远近组织的长描述：天上气球、下方积雪、用小车衬尺度的公路，最后写风格和光线。
+
+```text
+A vibrant scene of a snowy mountain landscape. The sky is filled with a multitude of colorful hot air balloons, each floating at different heights, creating a dynamic and lively atmosphere. The balloons are scattered across the sky, some closer to the viewer, others further away, adding depth to the scene.  Below, the mountainous terrain is blanketed in a thick layer of snow, with a few patches of bare earth visible here and there. The snow-covered mountains provide a stark contrast to the colorful balloons, enhancing the visual appeal of the scene.  In the foreground, a few cars can be seen driving along a winding road that cuts through the mountains. The cars are small compared to the vastness of the landscape, emphasizing the grandeur of the surroundings.  The overall style of the video is a mix of adventure and tranquility, with the hot air balloons adding a touch of whimsy to the otherwise serene mountain landscape. The video is likely shot during the day, as the lighting is bright and even, casting soft shadows on the snow-covered mountains.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一幅生机勃勃的雪山景象。天空中飘着许多五彩热气球，高度各不相同，画面灵动热闹。气球散布在天上，有的离观者近，有的远，增加了纵深。下方山地覆盖着厚厚的积雪，偶尔露出几块裸土。白雪皑皑的群山与彩色气球形成鲜明对比，更添视觉吸引力。前景中，几辆汽车行驶在穿山的蜿蜒公路上。汽车在辽阔的风景里显得很小，衬出四周的宏大。整体风格兼具冒险感与宁静感，热气球为原本静谧的山景添了一丝童趣。视频很可能拍摄于白天，光线明亮均匀，在雪山上投下柔和的阴影。
+```
+
+</details>
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_samples.txt?plain=1#L3) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 林间湖泊由昼入夜的延时
+
+把延时摄影写成三个连续画面，同时让湖和森林作为不变的背景。
+
+```text
+A serene night scene in a forested area. The first frame shows a tranquil lake reflecting the star-filled sky above. The second frame reveals a beautiful sunset, casting a warm glow over the landscape. The third frame showcases the night sky, filled with stars and a vibrant Milky Way galaxy. The video is a time-lapse, capturing the transition from day to night, with the lake and forest serving as a constant backdrop. The style of the video is naturalistic, emphasizing the beauty of the night sky and the peacefulness of the forest.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+林间一个静谧的夜景。第一帧是宁静的湖面倒映着上方的繁星夜空。第二帧呈现美丽的日落，给大地洒上暖光。第三帧展示夜空，满天星斗和绚丽的银河。这是一段延时摄影，记录从白天到黑夜的过渡，湖泊和森林作为不变的背景。风格自然写实，突出夜空之美和森林的宁静。
+```
+
+</details>
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_samples.txt?plain=1#L10) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 闪电中凭空现身的巫师
+
+一句话里有触发事件、角色登场和一个动态细节，就足够拍出奇幻小瞬间。
+
+```text
+In a flash of lightning, a wizard appeared from thin air, his long robes billowing in the wind
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一道闪电划过，一位巫师凭空出现，长袍在风中翻飞
+```
+
+</details>
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_short.txt?plain=1#L15) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 一辆车穿越八种场景的分段提示词
+
+用 |段号| 分段切换提示词：车的描述逐字重复，只换场景，最后开进太空（原命令还附了一段参考视频）。
+
+```text
+|0|a white jeep equipped with a roof rack driving on a dirt road in a coniferous forest.|2|a white jeep equipped with a roof rack driving on a dirt road in the desert.|4|a white jeep equipped with a roof rack driving on a dirt road in a mountain.|6|A white jeep equipped with a roof rack driving on a dirt road in a city.|8|a white jeep equipped with a roof rack driving on a dirt road on the surface of a river.|10|a white jeep equipped with a roof rack driving on a dirt road under the lake.|12|a white jeep equipped with a roof rack flying into the sky.|14|a white jeep equipped with a roof rack driving in the universe. Earth is the background.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+|0|一辆装有车顶行李架的白色吉普车行驶在针叶林中的土路上。|2|一辆装有车顶行李架的白色吉普车行驶在沙漠中的土路上。|4|一辆装有车顶行李架的白色吉普车行驶在山中的土路上。|6|一辆装有车顶行李架的白色吉普车行驶在城市中的土路上。|8|一辆装有车顶行李架的白色吉普车行驶在河面上的土路上。|10|一辆装有车顶行李架的白色吉普车行驶在湖底的土路上。|12|一辆装有车顶行李架的白色吉普车飞上天空。|14|一辆装有车顶行李架的白色吉普车在宇宙中行驶。背景是地球。
+```
+
+</details>
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/docs/commands.md?plain=1#L80) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ## 社区案例（2）
 

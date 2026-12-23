@@ -1,0 +1,231 @@
+model: veo
+source_name: Gemini API Veo docs
+source_url: https://aistudio.google.com/docs/veo
+license: CC-BY-4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: veo-gemini-api-docs-001
+  title: Two explorers whisper over a cryptic drawing
+  title_zh: 两人借火光低语解读神秘图画
+  category: story
+  styles: []
+  techniques:
+  - dialogue
+  note: Spoken lines go in quotes inside the action, each tied to a speaker and a manner of speaking.
+  note_zh: 台词用引号嵌进动作描述里，每句都对应说话人和说话方式。
+  url: https://aistudio.google.com/docs/veo#dialogue
+  prompt: |-
+    A close up of two people staring at a cryptic drawing on a wall, torchlight flickering.
+    A man murmurs, 'This must be it. That's the secret code.' The woman looks at him and whispering excitedly, 'What did you find?'
+  prompt_zh: |-
+    两个人盯着墙上一幅神秘图画的特写，火把光摇曳。
+    一个男人低声说：“肯定就是它。这就是那个秘密代码。”女人看着他，兴奋地小声问：“你发现了什么？”
+- id: veo-gemini-api-docs-002
+  title: Drone chases a red convertible at sunset
+  title_zh: 无人机追拍夕阳下的红色敞篷车
+  category: action
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - soundtrack
+  note: The first line sets the drone framing; the second adds acceleration and engine sound as a separate beat.
+  note_zh: 第一行定下无人机跟拍构图，第二行单独加上提速和引擎声这一拍。
+  url: https://aistudio.google.com/docs/veo#realism
+  prompt: |-
+    Drone shot following a classic red convertible driven by a man along a winding coastal road at sunset, waves crashing against the rocks below.
+    The convertible accelerates fast and the engine roars loudly.
+  prompt_zh: |-
+    无人机跟拍一辆经典红色敞篷车，一名男子驾车沿着日落时分蜿蜒的海岸公路行驶，下方海浪拍打着礁石。
+    敞篷车猛然加速，引擎轰鸣。
+- id: veo-gemini-api-docs-003
+  title: Stop-motion robot tends a glowing mushroom garden
+  title_zh: 定格动画小机器人照料发光蘑菇园
+  category: story
+  styles:
+  - stopmotion
+  techniques: []
+  note: One sentence is enough when it names the animation medium, a character, a task and a setting.
+  note_zh: 一句话就够：动画媒介、角色、任务和场景都点到了。
+  url: https://aistudio.google.com/docs/veo#style
+  prompt: A whimsical stop-motion animation of a tiny robot tending to a garden of glowing mushrooms on a miniature planet.
+  prompt_zh: 一段奇趣的定格动画：一个小机器人在一颗微型星球上照料一座发光蘑菇花园。
+- id: veo-gemini-api-docs-004
+  title: Upbeat vertical montage of making pizza
+  title_zh: 节奏明快的竖屏披萨制作蒙太奇
+  category: launch
+  styles: []
+  techniques:
+  - multishot
+  - soundtrack
+  - vertical
+  note: Lists the cooking steps in shot order and adds music and energy level; the sample renders it in 9:16.
+  note_zh: 按镜头顺序列出做饼步骤，再指定配乐和节奏强度；示例代码用 9:16 生成。
+  url: https://aistudio.google.com/docs/veo#aspect-ratio
+  prompt: 'A montage of pizza making: a chef tossing and flattening the floury dough, ladling rich red tomato sauce in a spiral, sprinkling mozzarella cheese and pepperoni, and a final shot of the bubbling golden-brown pizza, upbeat electronic music with a rhythmical beat is playing, high energy professional video.'
+  prompt_zh: 制作披萨的蒙太奇：厨师抛甩、摊开撒了面粉的面团，舀起浓郁的红番茄酱一圈圈淋上去，撒上马苏里拉奶酪和意式辣香肠，最后一个镜头是冒着泡、金黄焦香的披萨；配节奏感强的欢快电子乐，整体是高能量的专业视频风格。
+- id: veo-gemini-api-docs-005
+  title: Drone dives into the Grand Canyon at sunset
+  title_zh: 日落时分无人机俯冲进大峡谷
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Writes the drone move in stages (slow approach, accelerate, dive, fly inside) so the shot builds.
+  note_zh: 把航拍动作分阶段写（缓慢靠近、加速、俯冲、飞入峡谷），镜头层层推进。
+  url: https://aistudio.google.com/docs/veo#resolution
+  prompt: A stunning drone view of the Grand Canyon during a flamboyant sunset that highlights the canyon's colors. The drone slowly flies towards the sun then accelerates, dives and flies inside the canyon.
+  prompt_zh: 一段壮丽的大峡谷航拍，绚烂的日落映出峡谷的色彩。无人机先缓缓飞向太阳，然后加速、俯冲，飞进峡谷内部。
+- id: veo-gemini-api-docs-006
+  title: Flamingo couture walk across a turquoise lagoon
+  title_zh: 身着火烈鸟高定走过碧绿潟湖
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  note: Reference images carry the dress, woman and glasses, while the prompt scripts the walk, the pull-back and the mood.
+  note_zh: 礼服、人物和墨镜由参考图提供，提示词负责走位、拉远运镜和氛围。
+  url: https://aistudio.google.com/docs/veo#reference-images
+  prompt: The video opens with a medium, eye-level shot of a beautiful woman with dark hair and warm brown eyes. She wears a magnificent, high-fashion flamingo dress with layers of pink and fuchsia feathers, complemented by whimsical pink, heart-shaped sunglasses. She walks with serene confidence through the crystal-clear, shallow turquoise water of a sun-drenched lagoon. The camera slowly pulls back to a medium-wide shot, revealing the breathtaking scene as the dress's long train glides and floats gracefully on the water's surface behind her. The cinematic, dreamlike atmosphere is enhanced by the vibrant colors of the dress against the serene, minimalist landscape, capturing a moment of pure elegance and high-fashion fantasy.
+  prompt_zh: 视频开场是一个中景平视镜头：一位深色头发、暖棕色眼睛的美丽女子。她穿着一件华丽的高定火烈鸟礼服，缀着层层叠叠的粉色和紫红色羽毛，配一副俏皮的粉色心形墨镜。她从容自信地走在阳光洒满的潟湖里，脚下是清澈见底的浅碧绿色海水。镜头缓缓拉远到中全景，令人屏息的画面展开：礼服的长拖尾在她身后的水面上优雅地漂浮、滑行。礼服的鲜艳色彩衬着宁静极简的风景，让电影感的梦幻氛围更浓，定格下一个纯粹优雅的高定时装幻想瞬间。
+- id: veo-gemini-api-docs-007
+  title: Ghost on a swing fades into fog
+  title_zh: 秋千上的幽灵隐入浓雾
+  category: story
+  styles:
+  - fantasy
+  techniques:
+  - keyframes
+  - transition
+  note: First and last frames pin the start and end, and the prompt narrates how she disappears between them.
+  note_zh: 首尾帧定住起点和终点，提示词讲清她在两者之间如何消失。
+  url: https://aistudio.google.com/docs/veo#using-first-and-last-video-frames
+  prompt: A cinematic, haunting video. A ghostly woman with long white hair and a flowing dress swings gently on a rope swing beneath a massive, gnarled tree in a foggy, moonlit clearing. The fog thickens and swirls around her, and she slowly fades away, vanishing completely. The empty swing is left swaying rhythmically on its own in the eerie silence.
+  prompt_zh: 一段电影感十足、阴森诡异的视频。雾气弥漫、月光洒落的林间空地上，立着一棵巨大虬曲的老树，一位白色长发、长裙飘逸的幽灵女子在树下的绳索秋千上轻轻荡着。浓雾越来越厚，在她周围翻卷，她慢慢淡去，直至完全消失。空荡荡的秋千在诡异的寂静中独自一下一下地晃着。
+- id: veo-gemini-api-docs-008
+  title: Butterfly extension meets a playful puppy
+  title_zh: 续写镜头：蝴蝶与小狗相遇
+  category: remix
+  styles: []
+  techniques:
+  - camera
+  note: An extension prompt picks up where the source clip ended (a butterfly flying into the garden) and adds the next beat.
+  note_zh: 续写提示词接着原片结尾（蝴蝶飞进花园）往下写下一拍。
+  url: https://aistudio.google.com/docs/veo#extending-veo-videos
+  prompt: Track the butterfly into the garden as it lands on an orange origami flower. A fluffy white puppy runs up and gently pats the flower.
+  prompt_zh: 跟随蝴蝶进入花园，看它停落在一朵橙色折纸花上。一只毛茸茸的白色小狗跑过来，轻轻拍了拍那朵花。
+- id: veo-gemini-api-docs-009
+  title: Hikers find fresh claw marks on a tree
+  title_zh: 徒步者发现树干上的新鲜爪痕
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - soundtrack
+  - multishot
+  note: Screenplay-style audio with speaker labels, delivery notes in parentheses and a final list of ambient sounds.
+  note_zh: 剧本式写声音：说话人标签、括号里的表演提示，最后列出环境音。
+  url: https://aistudio.google.com/docs/veo#audio
+  prompt: 'A wide shot of a misty Pacific Northwest forest. Two exhausted hikers, a man and a woman, push through ferns when the man stops abruptly, staring at a tree. Close-up: Fresh, deep claw marks are gouged into the tree''s bark. Man: (Hand on his hunting knife) "That''s no ordinary bear." Woman: (Voice tight with fear, scanning the woods) "Then what is it?" A rough bark, snapping twigs, footsteps on the damp earth. A lone bird chirps.'
+  prompt_zh: 雾气弥漫的太平洋西北地区森林广角镜头。两名精疲力竭的徒步者，一男一女，拨开蕨丛前行，男人突然停下，盯着一棵树。特写：树皮上刻着新鲜而深的爪痕。男人：（手按在猎刀上）“那可不是普通的熊。”女人：（声音因恐惧而发紧，扫视树林）“那会是什么？”一声粗哑的吼叫，树枝折断声，潮湿泥土上的脚步声。一只鸟孤零零地啼叫。
+- id: veo-gemini-api-docs-010
+  title: Paper cut-out librarians and forbidden books
+  title_zh: 剪纸动画里的禁书问答
+  category: story
+  styles:
+  - stopmotion
+  techniques:
+  - dialogue
+  note: A style, two named roles and one line each are enough to set up a twist.
+  note_zh: 一个画风、两个角色名、每人一句台词，就能写出反转。
+  url: https://aistudio.google.com/docs/veo#audio
+  prompt: 'Paper Cut-Out Animation. New Librarian: "Where do you keep the forbidden books?" Old Curator: "We don''t. They keep us."'
+  prompt_zh: 剪纸动画。新来的图书管理员：“你们把禁书放在哪儿？”老馆长：“我们不收藏它们。是它们收藏着我们。”
+- id: veo-gemini-api-docs-011
+  title: Tiny surfers ride waves in a stone sink
+  title_zh: 石水槽里乘浪的迷你冲浪者
+  category: worlds
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - reference
+  - slowmo
+  - camera
+  note: 'Image-to-video from a miniature still: it states what moves (waves, faucet, surfers) and adds a slow pan.'
+  note_zh: 从微缩静帧生成视频：写明什么在动（浪、水龙头、冲浪者），再加一个缓慢摇镜。
+  url: https://aistudio.google.com/docs/veo#use-reference-images
+  prompt: A surreal, cinematic macro video. Tiny surfers ride perpetual, rolling waves inside a stone bathroom sink. A running vintage brass faucet generates the endless surf. The camera slowly pans across the whimsical, sunlit scene as the miniature figures expertly carve the turquoise water.
+  prompt_zh: 超现实、电影感的微距视频。迷你冲浪者在石制浴室水槽里乘着永不停歇的翻卷浪花。一只开着的复古黄铜水龙头制造出无尽的浪涌。镜头缓缓摇过这片阳光洒落、充满奇趣的场景，小人们娴熟地在碧蓝水面上划出浪线。
+- id: veo-gemini-api-docs-012
+  title: Cartoon angler fish in a princess costume
+  title_zh: 穿公主装的卡通鮟鱇鱼
+  category: social
+  styles:
+  - illustration
+  techniques:
+  - reference
+  note: With two reference images (a fish and a costume), the prompt only says how to combine and animate them.
+  note_zh: 给了鱼和服装两张参考图，提示词只需说明怎么组合、怎么动。
+  url: https://aistudio.google.com/docs/veo#use-reference-images
+  prompt: Create a silly cartoon version of the fish wearing the costume, swimming and waving the wand around.
+  prompt_zh: 做一个滑稽的卡通版本：这条鱼穿着这套服装，游来游去、挥舞着魔杖。
+- id: veo-gemini-api-docs-013
+  title: Melting icicles annotated element by element
+  title_zh: 逐项标注要素的冰锥融化特写
+  category: worlds
+  styles: []
+  techniques:
+  - structured
+  - slowmo
+  note: 'A teaching prompt that labels each part in parentheses: composition, subject, context, ambiance, motion and action.'
+  note_zh: 教学式写法：用括号逐项标出构图、主体、环境、氛围、运镜和动作。
+  url: https://aistudio.google.com/docs/veo#icicles
+  prompt: Close up shot (composition) of melting icicles (subject) on a frozen rock wall (context) with cool blue tones (ambiance), zoomed in (camera motion) maintaining close-up detail of water drips (action).
+  prompt_zh: 近景（构图）：结冰岩壁（环境）上正在融化的冰锥（主体），冷蓝色调（氛围），推近（运镜），保持水滴细节的特写（动作）。
+- id: veo-gemini-api-docs-014
+  title: Desperate man on a rotary phone, neon green
+  title_zh: 绿色霓虹下拨转盘电话的绝望男子
+  category: story
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - camera
+  note: The detailed rewrite of a plain request adds wardrobe, prop, light source, dolly-in, depth of field and mood.
+  note_zh: 把平淡需求改写得很细：补上服装、道具、光源、推轨、景深和情绪。
+  url: https://aistudio.google.com/docs/veo#man-on-the-phone
+  prompt: A close-up cinematic shot follows a desperate man in a weathered green trench coat as he dials a rotary phone mounted on a gritty brick wall, bathed in the eerie glow of a green neon sign. The camera dollies in, revealing the tension in his jaw and the desperation etched on his face as he struggles to make the call. The shallow depth of field focuses on his furrowed brow and the black rotary phone, blurring the background into a sea of neon colors and indistinct shadows, creating a sense of urgency and isolation.
+  prompt_zh: 电影感近景镜头跟着一个穿旧绿色风衣的绝望男子：他拨着挂在粗糙砖墙上的转盘电话，整个人笼在绿色霓虹招牌诡异的光里。镜头推近，露出他紧绷的下颌和写了满脸的绝望，他正艰难地把这通电话拨出去。浅景深聚焦在他紧锁的眉头和黑色转盘电话上，背景虚化成一片霓虹色彩和模糊暗影，营造出紧迫与孤立感。
+- id: veo-gemini-api-docs-015
+  title: Fluffy snow creature prances through cartoon woods
+  title_zh: 长着雪豹皮毛的小兽在卡通雪林蹦跳
+  category: game
+  styles:
+  - cg3d
+  techniques: []
+  note: Expands a one-line character idea with environment, motion, emotion and a target tone.
+  note_zh: 把一句话角色设想扩展出环境、动作、情绪和目标基调。
+  url: https://aistudio.google.com/docs/veo#snow-leopard
+  prompt: Create a short 3D animated scene in a joyful cartoon style. A cute creature with snow leopard-like fur, large expressive eyes, and a friendly, rounded form happily prances through a whimsical winter forest. The scene should feature rounded, snow-covered trees, gentle falling snowflakes, and warm sunlight filtering through the branches. The creature's bouncy movements and wide smile should convey pure delight. Aim for an upbeat, heartwarming tone with bright, cheerful colors and playful animation.
+  prompt_zh: 以欢快的卡通风格制作一个简短的 3D 动画场景。一只长着雪豹般皮毛、大眼睛灵动、体态圆润友善的可爱小兽，在一片奇趣的冬日森林里开心地蹦跳。场景中应有圆润的覆雪树木、轻柔飘落的雪花，以及透过树枝洒下的暖阳。小兽弹跳的动作和灿烂笑容要传达纯粹的喜悦。整体基调欢快暖心，色彩明亮，动画俏皮。
+- id: veo-gemini-api-docs-016
+  title: Vertical rainforest waterfall with gentle camera moves
+  title_zh: 竖屏雨林瀑布与舒缓运镜
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - vertical
+  - camera
+  note: A 9:16 brief that says what to render realistically, what to capture, how the camera moves and the mood.
+  note_zh: 9:16 竖屏需求：写清要逼真呈现什么、捕捉什么、镜头怎么动以及情绪。
+  url: https://aistudio.google.com/docs/veo#aspect-ratios
+  prompt: Create a video highlighting the smooth motion of a majestic Hawaiian waterfall within a lush rainforest. Focus on realistic water flow, detailed foliage, and natural lighting to convey tranquility. Capture the rushing water, misty atmosphere, and dappled sunlight filtering through the dense canopy. Use smooth, cinematic camera movements to showcase the waterfall and its surroundings. Aim for a peaceful, realistic tone, transporting the viewer to the serene beauty of the Hawaiian rainforest.
+  prompt_zh: 制作一段视频，呈现茂密雨林中一道壮丽的夏威夷瀑布，突出水流顺畅的动感。注重逼真的水流、细腻的枝叶和自然光线，传达宁静感。捕捉奔涌的水流、氤氲水雾，以及透过浓密树冠洒下的斑驳阳光。用平滑、电影感的运镜展现瀑布及周围环境。追求平和写实的基调，把观众带入夏威夷雨林的静谧之美。

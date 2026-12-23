@@ -56,7 +56,27 @@ A yellow warehouse robot with a single gripper arm lifts a blue plastic crate fr
 
 [官方提示指南 ↗](https://github.com/NVIDIA/cosmos-framework/blob/main/docs/prompt_upsampling.md) · [Cosmos ↗](https://research.nvidia.com/labs/cosmos-lab/cosmos3/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 采砂作业航拍
+
+从开场到最后一帧描述航拍纪录镜头，中途让推土机入画。
+
+```text
+The video opens with an aerial view of a large-scale sand mining construction operation, showcasing extensive piles of brown sand meticulously arranged in parallel rows. A central water channel, fed by a water pipe, flows through the middle of these sand heaps, creating ripples and movement as it cascades down. The surrounding area features dense green vegetation on the left, contrasting with the sandy terrain, while a body of water is visible in the background on the right. As the video progresses, a piece of heavy machinery, likely a bulldozer, enters the frame from the right, moving slowly along the edge of the sand piles. This machinery's presence indicates ongoing construction work in the operation. The final frame captures the same scene, with the water continuing its flow and the bulldozer still in motion, maintaining the dynamic yet steady pace of the construction activity.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+视频以大型采砂施工作业的航拍开场，大片棕色砂堆整齐地排成平行的行列。一条由水管供水的中央水渠从砂堆间流过，水流倾泻而下，激起涟漪和动感。左侧是茂密的绿色植被，与砂质地面形成对比，右侧背景中能看到一片水域。随着视频推进，一台重型机械（很可能是推土机）从右侧进入画面，沿砂堆边缘缓慢移动，表明施工仍在进行。最后一帧呈现同样的场景，水继续流淌，推土机仍在移动，施工节奏活跃而平稳。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers Cosmos examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cosmos/pipeline_cosmos2_5_predict.py#L157) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 铸造车间浇注铁水（结构化 JSON）
 
@@ -656,7 +676,177 @@ An architectural video of a modern elevated terrace at twilight, characterized b
 
 <sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · 提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
 
-## 社区案例（4）
+### 载着货箱和人形机器人的牵引列车
+
+工厂场景的数据提示词：写清货物、摆放方式和地面标线，移动画面依旧有序。
+
+```text
+A tugger train glides smoothly through the factory floor. Its trailers are filled with a mix of neatly arranged crates and humanoid robots, each securely positioned and ready for delivery. The robots, sleek and functional in design, sit upright alongside the crates, emphasizing their integration into the production process. The train moves along a marked path, highlighting the organized and efficient flow of materials and automation in the bustling environment. The crates appear carefully packed, and the robots’ purposeful placement suggests their importance in streamlining operations.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一列牵引小车平稳地驶过工厂车间。拖车上整齐地混装着板条箱和人形机器人，每个都固定妥当、随时可交付。机器人造型流畅实用，直立坐在板条箱旁，可见它们已经融入生产流程。小车沿着标线路径前进，展现出繁忙环境中物料与自动化的高效有序。板条箱看起来包装仔细，机器人的摆放也明显经过安排，说明它们对简化作业很重要。
+```
+
+</details>
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world.jsonl#L1) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 车载前视镜头里的罗马路口
+
+驾驶数据写法：先固定机位（车载前视），再给路口各角安排地标。
+
+```text
+The video is captured from a camera mounted on a car. The camera is facing forward. The footage reveals a sunlit Roman 4-way intersection, where a small stone fountain occupies one corner. Opposite, a trattoria with checkered tablecloths on its outdoor tables sits in quiet elegance. The cobblestone streets gleam under the golden light, with a lone Vespa parked near the curb. The scene feels timeless and serene, framed by ancient buildings with fading pastel facades.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+视频由安装在汽车上的摄像头拍摄。摄像头朝向前方。画面呈现一个洒满阳光的罗马十字路口，一角立着一座小石喷泉。对面一家小餐馆，户外餐桌铺着方格桌布，安静雅致。金色阳光下鹅卵石街道泛着光，路缘旁停着一辆孤零零的 Vespa 踏板车。整个场景宁静得像时间停住了，四周是淡彩外墙已经褪色的古老建筑。
+```
+
+</details>
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world_multiview.jsonl#L2) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 同一路口的左侧车载视角
+
+同一路口的左视镜头提示词，展示多视角生成如何保持场景一致。
+
+```text
+The video is captured from a camera mounted on a car. The camera is facing to the left. The footage captures a narrow alleyway leading off the main road, lined with ivy-covered walls. A small gelateria sits on the corner, its colorful awning catching the sunlight. The quiet intersection feels steeped in history, with the soft sound of a distant fountain adding to the tranquil mood.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+视频由安装在汽车上的摄像头拍摄。摄像头朝向左侧。画面捕捉到一条从主路岔出的窄巷，两旁墙上爬满常春藤。街角有一家小小的意式冰淇淋店，彩色遮阳篷迎着阳光。宁静的路口透着历史的沉淀，远处喷泉的轻柔水声更添静谧。
+```
+
+</details>
+
+<sub>[Cosmos Predict1 batch input examples](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/assets/diffusion/batch_inputs/text2world_multiview.jsonl#L2) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict1/blob/724daa1b2df5ec96bdf111bb947479d2216b3b08/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 夜间车站里缓缓前移的双层巴士
+
+图生视频按时间线写（起初、随着推进、最后停下），用线路号指明唯一移动的那辆车。
+
+```text
+A nighttime city bus terminal gradually shifts from stillness to subtle movement. At first, multiple double-decker buses are parked under the glow of overhead lights, with a central bus labeled '87D' facing forward and stationary. As the video progresses, the bus in the middle moves ahead slowly, its headlights brightening the surrounding area and casting reflections onto adjacent vehicles. The motion creates space in the lineup, signaling activity within the otherwise quiet station. It then comes to a smooth stop, resuming its position in line. Overhead signage in Chinese characters remains illuminated, enhancing the vibrant, urban night scene.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+夜间城市公交总站从静止渐渐转为细微的动态。起初，多辆双层巴士停在顶灯的光晕下，中间一辆标着“87D”的巴士车头朝前、静止不动。随着视频推进，中间的巴士缓缓向前移动，车灯照亮周围区域，在相邻车辆上投下反光。它这一动，停车队列里腾出了空当，原本安静的车站有了动静。随后它平稳停下，回到队列中的位置。上方的中文标识牌依然亮着，让这幅都市夜景更加鲜活。
+```
+
+</details>
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L4) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 女工把颗粒舀进玻璃瓶
+
+图生视频的续写提示词：输入是一张画面，用 “In the later moments” 说明它之后发生什么，细到下一只瓶子。
+
+```text
+In the later moments of the video, the female worker in the front, dressed in a white coat and hairnet, performs a repetitive yet precise task. She scoops golden granular material from a wide jar and steadily pours it into the next empty glass bottle on the conveyor belt. Her hand moves with practiced control as she aligns the scoop over each container, ensuring an even fill. The sequence highlights her focused attention and consistent motion, capturing the shift from preparation to active material handling as the production line advances bottle by bottle.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在视频的后段，前方那位身穿白大褂、戴发网的女工正在做一项重复而精细的工作。她从广口罐里舀起金色颗粒状物料，稳稳倒进传送带上的下一只空玻璃瓶。她手法娴熟而稳当，把勺子对准每个瓶口，确保装填均匀。这一段突出她的专注和动作的一致性，记录了生产线一瓶接一瓶推进时，从备料到动手装瓶的转变。
+```
+
+</details>
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/video2world/batch_example.json#L14) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 阳光下扫过木地板的扫帚
+
+靠阳光里的浮尘和扫帚、地板的声响，把一个日常小动作写得很生动。
+
+```text
+A well-worn broom sweeps across a dusty wooden floor, its bristles gathering crumbs and flecks of debris in swift, rhythmic strokes. Dust motes dance in the sunbeams filtering through the window, glowing momentarily before settling. The quiet swish of straw brushing wood is interrupted only by the occasional creak of old floorboards. With each pass, the floor grows cleaner, restoring a sense of quiet order to the humble room.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一把用旧的扫帚扫过满是灰尘的木地板，帚毛以利落而有节奏的动作聚拢面包屑和碎渣。灰尘在从窗户射入的阳光里飞舞，短暂发亮后落下。稻草刷过木头的轻微沙沙声，只偶尔被老地板的吱呀声打断。每扫一下，地面就更干净一分，这间朴素的房间重新归于安宁有序。
+```
+
+</details>
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/assets/text2world/batch_example.json#L3) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 四分屏机器人盖锅盖
+
+逐格描述四分屏画面（包括不用的黑屏格），这是多视角机器人数据的写法。
+
+```text
+A multi-view video shows that a robot pick the lid and put it on the pot The video is split into four views: The top-left view shows the robotic arm from the left side, the top-right view shows it from the right side, the bottom-left view shows a first-person perspective from the robot's end-effector (gripper), and the bottom-right view is a black screen (inactive view). The robot pick the lid and put it on the pot
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段多视角视频显示，机器人拿起盖子把它放到锅上。视频分为四个视角：左上视角从左侧拍机械臂，右上视角从右侧拍，左下视角是机器人末端执行器（夹爪）的第一人称视角，右下视角是黑屏（未启用视角）。机器人拿起盖子把它放到锅上。
+```
+
+</details>
+
+<sub>[Cosmos Predict2 example prompts](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/documentations/post-training_video2world_gr00t.md?plain=1#L160) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-predict2/blob/661da4774b0ca41d082a0ecbeb47550bcf07e03f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 现代厨房里机器人搬苹果
+
+同一段抓苹果视频的多种改写之一：动作不变，换厨房、道具和光线。
+
+```text
+In a sleek, high-end kitchen flooded with warm, diffused LED lighting, a bi-manual robot precisely grasps a shiny red apple from the center of a granite countertop. Around it, a cast-iron pan, a chrome toaster, and a decorative plant sit neatly arranged. As the robot lifts the fruit, it pivots gracefully and places the apple into a ceramic fruit bowl resting near the sink, where soft steam rises from a recently used kettle.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在一间弥漫着温暖柔和 LED 光的高端现代厨房里，一台双臂机器人从花岗岩台面中央精准抓起一颗鲜亮的红苹果。周围整齐摆放着铸铁锅、镀铬烤面包机和一盆装饰植物。机器人举起苹果后优雅转身，把它放进水槽旁的陶瓷果盘，刚用过的水壶里还升起柔和的蒸汽。
+```
+
+</details>
+
+<sub>[Cosmos Transfer1 robot augmentation example](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L3) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 赛博实验室版的抓苹果
+
+把同一抓取动作换成科幻实验室：全息面板、霓虹边缘、扫描台，名词一一替换。
+
+```text
+In a cybernetic lab-style kitchen equipped with holographic UI panels and seamless surfaces, a bi-manual robot locks onto a synthetically grown apple using optical feedback and lifts it from a carbon-fiber counter. The space features neon edge lighting, a levitating induction pan, and a translucent data cube beside a smart herb pod. The robot repositions and places the apple onto a scanning platform embedded in the counter for nutrient analysis.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在一间配有全息界面面板和无缝表面的赛博实验室风格厨房里，一台双臂机器人借助光学反馈锁定一颗人工培育的苹果，从碳纤维台面上拿起。空间里有霓虹边缘灯光、一口悬浮的电磁锅，智能香草舱旁还有一个半透明数据方块。机器人调整位置，把苹果放到嵌入台面的扫描平台上做营养分析。
+```
+
+</details>
+
+<sub>[Cosmos Transfer1 robot augmentation example](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/assets/robot_augmentation_example/example1/example1_prompts.json#L7) · [Apache-2.0](https://github.com/nvidia-cosmos/cosmos-transfer1/blob/5005e823dbd478ad8e51f6bc28a913a13a994b5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（7）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-040838&amp;lang=zh">暗房升镜头：同一提示词对比四个模型</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>红光暗房里男人查看底片，提示词要求镜头缓缓升起转为俯拍。Cosmos3-Super 与 LTX-2 Pro、Wan 2.2、HunyuanVideo-1.5 用同一条提示词并排对比。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### ⚡ 动作与特效
 
@@ -666,11 +856,27 @@ An architectural video of a modern elevated terrace at twilight, characterized b
 </tr>
 </table>
 
+### 🧠 科普与讲解
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="模型先规划机械臂动作再生成画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=prithvijitch-271860&amp;lang=zh">模型先规划机械臂动作再生成画面</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>摆满玩具车和小人的桌面上，Cosmos 3 的推理模块先标出物体、规划机械臂从抽屉取积木的轨迹，再交给生成模块把动作画出来。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### 🌍 世界观、3D 与风景
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="行车记录仪视角：海岸公路突发落石" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-161354&amp;lang=zh">行车记录仪视角：海岸公路突发落石</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>行车记录仪画面沿海边悬崖公路前进，经过落石警示牌后，前方石块和尘土倾泻到车道上。英伟达把它作为 Cosmos 3 音画同步生成的示例发布。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="沸锅溢出泡沫露出发光大字" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zekun_hao-781362&amp;lang=zh">沸锅溢出泡沫露出发光大字</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>煤气灶上的锅沸腾溢出，泡沫顺着锅身淌下时，发绿光的 COSMOS3 字样亮了出来。发布者称自己牵头做了 Cosmos3-Super 的图生视频模型。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

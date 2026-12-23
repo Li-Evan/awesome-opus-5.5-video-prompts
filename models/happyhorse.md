@@ -64,6 +64,44 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 [HappyHorse ↗](https://www.happyhorse.com)
 
+<a id="official-prompts"></a>
+
+## Copy-ready prompts from official sources
+
+### Rooftop hello from a pink-haired schoolgirl
+
+The HappyHorse formula of scene, subject, motion, a tagged voice line and sound, ending with what must not change.
+
+```text
+昼休みの学校の屋上、青空と白い雲、風が心地よい。
+桜色のロングヘアの少女がフェンスに寄りかかり、こちらを見て笑っている。
+
+少女が手を振り、カメラがゆっくり寄る。
+[少女、ネイティブな日本語、明るく元気な若い女性声、嬉しそう] 言う：
+「ねえ！来てくれたんだ！」
+
+背景に風の音、遠くで校庭のざわめき、明るいピアノの BGM。
+映画級質感、キャラの顔・髪・制服が変わらない。
+```
+
+<details><summary>English translation</summary>
+
+```text
+School rooftop at lunch break, blue sky and white clouds, a pleasant breeze.
+A girl with long cherry-blossom-pink hair leans on the fence, looking this way and smiling.
+
+The girl waves; the camera slowly moves closer.
+[Girl, native Japanese, bright and lively young female voice, happy] says:
+“Hey! You came!”
+
+Wind in the background, distant bustle from the schoolyard, cheerful piano music.
+Film-quality texture; the character's face, hair and uniform stay unchanged.
+```
+
+</details>
+
+<sub>[Alibaba Cloud Model Studio skills](https://github.com/modelstudioai/skills/blob/4945a1b823a33f47615b18abcd87e9d7f8623389/skills/happyhorse-prompt-studio/SKILL.md?plain=1#L412) · [Apache-2.0](https://github.com/modelstudioai/skills/blob/4945a1b823a33f47615b18abcd87e9d7f8623389/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
 ## Community cases (16)
 
 ### 🎬 Stories and Short Films

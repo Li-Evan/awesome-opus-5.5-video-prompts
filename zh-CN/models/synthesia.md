@@ -70,7 +70,7 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 
 [官方提示指南 ↗](https://docs.synthesia.io/docs/script) · [Synthesia ↗](https://www.synthesia.io)
 
-## 社区案例（3）
+## 社区案例（5）
 
 ### 🚀 产品发布与广告
 
@@ -80,11 +80,27 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 </tr>
 </table>
 
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2122335099211620492"><img src="https://pbs.twimg.com/amplify_video_thumb/2122334887487164416/img/hKL266lAUmRfBsvk?format=webp&amp;name=small" alt="风暴帆船与美人鱼开场的入职短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-620492&amp;lang=zh">风暴帆船与美人鱼开场的入职短片</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 1</sub><br>雾海礁石上的美人鱼、云雾中的黑色船影、风雨里昏暗的甲板和办公室里的两名同事，都出现在这支电影感的新员工入职片里。Synthesia 用自家 AI 视频智能体 Syren 制作。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### ✨ 动效设计与作品集
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="Syren 混剪：从电视购物到像素格斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746&amp;lang=zh">Syren 混剪：从电视购物到像素格斗</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>混剪从马卡龙色的电视购物主持人、1940 年代黑白电台播音员，一路切到动态大字、雨夜霓虹街、播客对谈和像素风选角界面。Synthesia 称整条视频都由按提示词做视频的工具 Syren 生成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="同一座灯塔，Syren 的十种动画风格" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044&amp;lang=zh">同一座灯塔，Syren 的十种动画风格</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>竖屏卡片里灯塔、帆船和落日不变，依次换成黏土、蓝图、合成波霓虹、剪纸、热成像、字符画、孔版印刷、赛璐璐动画、液态铬和皮影风。Synthesia 称各版本之间只改了对画风的描述。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🧠 科普与讲解
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/vriparbelli/status/2108557441529229803"><img src="https://pbs.twimg.com/amplify_video_thumb/2108556450561716224/img/umR3MgrSAscSO5gg?format=webp&amp;name=small" alt="黏土风小人分步讲解抹茶" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vriparbelli-229803&amp;lang=zh">黏土风小人分步讲解抹茶</a></b><br><sub>Synthesia Syren · @vriparbelli · 🔖 1</sub><br>系着围裙的黏土风小人依次讲抹茶的好处、要用的器具和打抹茶的步骤，暖色微缩场景上叠着文字标签。这是用 Synthesia 视频智能体 Syren 做的示例。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

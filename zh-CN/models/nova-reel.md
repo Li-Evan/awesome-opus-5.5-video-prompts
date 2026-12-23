@@ -21,6 +21,8 @@ AWS 的写法建议对很多模型仍适用：像写图片说明那样写，别�
 
 [官方提示指南 ↗](https://docs.aws.amazon.com/nova/latest/userguide/prompting-video-generation.html) · [Amazon Nova Reel ↗](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-reel.html)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 浪中贝壳特写推近
@@ -250,6 +252,78 @@ First-person view inside a spacecraft cockpit entering hyperspace.
 </details>
 
 <sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 棕榈图案草图与滚动的铅笔
+
+产品分镜的第二镜（每镜一条提示词）：用草图、滚动的铅笔和窗光讲设计阶段。
+
+```text
+Close-up of design sketches of palm tree patterns spread on a wooden table, a pencil rolls slowly across the paper. Soft, natural lighting from a nearby window.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+特写：一张木桌上铺着棕榈树图案的设计草图，一支铅笔在纸上缓缓滚过。附近窗户透进柔和的自然光。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L216) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 车间里裁剪白色 T 恤布料
+
+同一分镜的第三镜：生产环节保持整洁素雅，与品牌片调性一致。
+
+```text
+Wide shot of a clothing workshop with fabric being cut by machine into white t-shirt patterns. Clean, organized space with muted colors and professional equipment in operation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+服装车间的全景：机器正把布料裁成白色 T 恤的裁片。空间整洁有序，色调柔和，专业设备正在运转。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L219) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 店内掠过棕榈 T 恤陈列
+
+图生视频分镜：产品由图片给定，文字只动镜头并说明陈列静止。
+
+```text
+Slow tracking shot moving across the retail display, focusing on the palm tree t-shirt. Static clothing display with soft store lighting. Camera gradually moves from left to right, revealing more of the store environment in the background.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+缓慢的跟拍镜头掠过零售陈列，聚焦棕榈树 T 恤。服装陈列静止不动，柔和的店内照明。镜头从左向右缓缓移动，逐渐露出背景中更多的店内环境。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L329) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+
+### 后拉镜头展现泳池全景
+
+后拉运镜加上水波、反光等少量环境动态，让产品照活起来。
+
+```text
+Slow dolly back shot revealing the entire poolside scene. Water ripples gently in the pool, reflective light plays across the t-shirt fabric. A tranquil resort atmosphere with subtle ambient movement.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+缓慢后拉镜头，展现整个泳池边场景。池水轻轻荡漾，反射的光在 T 恤面料上晃动。宁静的度假村氛围，带着细微的环境动态。
+```
+
+</details>
+
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/workshop-sample/NovaReel/03-video-storyboarding.ipynb?plain=1#L343) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
 
 ## 社区案例（4）
 

@@ -63,7 +63,211 @@ Wide shot of a night laundromat, cold fluorescent light on pale green tiles. A y
 
 [官方提示指南 ↗](https://docs.ltx.io/api-documentation/implementation-guides/prompting-guide) · [LTX ↗](https://ltx.io/model/ltx-2-5)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 驴子踩冲浪板从熔岩滑到冰湖
+
+为首尾帧插值而写：点明起点世界、终点世界，以及两者之间要平滑过渡。
+
+```text
+A donkey gracefully rides a surfboard, going from a fiery volcanic wave to a frozen, icy landscape. Initially, the dark brown donkey stands on a surfboard amidst a wave of lava, the intense orange flames illuminating its silhouette. The camera maintains a medium shot, slightly angled, capturing the donkey's determined expression. The scene shifts smoothly to a wide shot of the donkey on the same surfboard, now gliding across a frozen lake with scattered ice floes and snow-covered rocks. The lighting changes to a bright, clear winter day. The donkey's expression remains calm; its movement is smooth and controlled. The video is computer-generated imagery.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一头驴优雅地踩着冲浪板，从炽热的火山巨浪滑进冰天雪地。开始时，深棕色的驴站在熔岩浪中的冲浪板上，浓烈的橙色火焰映出它的轮廓。镜头保持略带角度的中景，捕捉驴子坚定的表情。画面平滑过渡到远景：同一头驴仍踩着那块冲浪板，如今滑过漂着碎冰、岸边是积雪岩石的冰湖。光线变成明亮晴朗的冬日。驴子表情依旧平静，动作流畅而稳健。画面为电脑生成影像。
+```
+
+</details>
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-frame-interpolation.json#L1087) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 黑猩猩走路、吃东西、躺下
+
+长视频分段提示：用 | 分开三个短动作，让同一主体依次完成。
+
+```text
+a chimpanzee walks in the jungle |
+a chimpanzee stops and eats a snack |
+a chimpanzee lays on the ground
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只黑猩猩在丛林里走 |
+一只黑猩猩停下来吃零食 |
+一只黑猩猩躺在地上
+```
+
+</details>
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/ltxv-13b-i2v-long-multi-prompt.json#L2845) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 雪地里呼出白气的红狐
+
+图生视频提示词补上静图里看不出的感官细节：呼出的白气、雪的静默、冰下的水声。
+
+```text
+A red fox moving gracefully, its russet coat vibrant against the white landscape, leaving perfect star-shaped prints behind as steam rises from its breath in the crisp winter air. The scene is wrapped in snow-muffled silence, broken only by the gentle murmur of water still flowing beneath the ice.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只红狐优雅地走动，赤褐色的皮毛在白色大地上格外鲜艳，身后留下完美的星形脚印，呼出的气息在清冽的冬日空气里升腾成白雾。整个场景被积雪吸去了声音，只剩冰面下流水的轻声低语。
+```
+
+</details>
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/low_level/ltxvideo-i2v-distilled.json#L327) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 大猩猩走进来给了个拥抱
+
+图生视频可以只写新增内容：一句话引入新角色，并说清它对画面里的人做什么。
+
+```text
+gorilla enters the scene and hugs the man
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只大猩猩走进画面，拥抱了那个男人
+```
+
+</details>
+
+<sub>[ComfyUI-LTXVideo example workflows](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/example_workflows/13b-distilled/ltxv-13b-dist-i2v-base.json#L1146) · [Apache-2.0](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/08f892eace7a20ea441440f320dfa92f6d2abf5f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 宇航员在月球上破壳而出
+
+低重力扬尘、前景与星空的视差、缓慢推镜都写清楚，超现实题材也有电影质感。
+
+```text
+An astronaut hatches from a fragile egg on the surface of the Moon, the shell cracking and peeling apart in gentle low-gravity motion. Fine lunar dust lifts and drifts outward with each movement, floating in slow arcs before settling back onto the ground. The astronaut pushes free in a deliberate, weightless motion, small fragments of the egg tumbling and spinning through the air. In the background, the deep darkness of space subtly shifts as stars glide with the camera's movement, emphasizing vast depth and scale. The camera performs a smooth, cinematic slow push-in, with natural parallax between the foreground dust, the astronaut, and the distant starfield. Ultra-realistic detail, physically accurate low-gravity motion, cinematic lighting, and a breath-taking, movie-like shot.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+月球表面，一名宇航员从一枚易碎的蛋中破壳而出，蛋壳在低重力下缓缓裂开、剥落。每个动作都扬起细细的月尘，向外飘散，划出缓慢的弧线后落回地面。宇航员以从容的失重动作挣脱出来，细小的蛋壳碎片在空中翻滚旋转。背景里，随着镜头移动，深邃的太空微微变化，星星随之滑动，凸显出辽阔的纵深与尺度。镜头做一个平滑的电影感慢推，前景的尘埃、宇航员和远处星野之间有自然的视差。超写实细节、符合物理的低重力运动、电影级布光，如大片般令人屏息的一镜。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers LTX-2 docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L390) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 晴天公路切到雪中山路
+
+用 “And then the camera switch to” 串起两段描述，直白地要求片中切换场景。
+
+```text
+The video depicts a long, straight highway stretching into the distance, flanked by metal guardrails. The road is divided into multiple lanes, with a few vehicles visible in the far distance. The surrounding landscape features dry, grassy fields on one side and rolling hills on the other. The sky is mostly clear with a few scattered clouds, suggesting a bright, sunny day. And then the camera switch to a winding mountain road covered in snow, with a single vehicle traveling along it. The road is flanked by steep, rocky cliffs and sparse vegetation. The landscape is characterized by rugged terrain and a river visible in the distance. The scene captures the solitude and beauty of a winter drive through a mountainous region.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+画面是一条笔直的长公路伸向远方，两侧是金属护栏。路面分为多条车道，远处能看到几辆车。周围的地貌，一侧是干燥的草地，另一侧是起伏的丘陵。天空基本晴朗，飘着几朵云，看得出是个阳光明媚的日子。然后镜头切换到一条被雪覆盖的蜿蜒山路，只有一辆车在行驶。道路两侧是陡峭的岩壁和稀疏的植被。地形崎岖，远处能看到一条河。画面呈现出冬日穿行山区的孤寂与壮美。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers LTX-2 docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/ltx2.md?plain=1#L314) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 夜里离开停着的车，上台阶敲门
+
+先用一句话概括，再用分号按顺序写出每个动作节拍，最后交代镜头停在哪里。
+
+```text
+A woman walks away from a white Jeep parked on a city street at night, then ascends a staircase and knocks on a door. The woman, wearing a dark jacket and jeans, walks away from the Jeep parked on the left side of the street, her back to the camera; she walks at a steady pace, her arms swinging slightly by her sides; the street is dimly lit, with streetlights casting pools of light on the wet pavement; a man in a dark jacket and jeans walks past the Jeep in the opposite direction; the camera follows the woman from behind as she walks up a set of stairs towards a building with a green door; she reaches the top of the stairs and turns left, continuing to walk towards the building; she reaches the door and knocks on it with her right hand; the camera remains stationary, focused on the doorway; the scene is captured in real-life footage.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+夜里，一名女子从停在城市街道上的一辆白色吉普车旁走开，随后走上楼梯去敲门。她穿深色外套和牛仔裤，背对镜头，从停在街道左侧的吉普车旁走开；她步速平稳，双臂在身侧微微摆动；街道光线昏暗，路灯在湿漉漉的路面上投下一团团光晕；一名穿深色外套和牛仔裤的男子朝相反方向从吉普车旁走过；镜头从身后跟着她走上一段台阶，走向一栋绿色大门的建筑；她走到台阶顶端向左转，继续朝建筑走去；她来到门前，用右手敲门；镜头静止不动，对着门口；画面为实拍影像。
+```
+
+</details>
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L35) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 老式转盘电话前的黯然通话
+
+靠具体道具和双手传情绪（哪只手拿听筒、酒杯、戒指），房间只用一个画外光源。
+
+```text
+A man in a dimly lit room talks on a vintage telephone, hangs up, and looks down with a sad expression. He holds the black rotary phone to his right ear with his right hand, his left hand holding a rocks glass with amber liquid. He wears a brown suit jacket over a white shirt, and a gold ring on his left ring finger. His short hair is neatly combed, and he has light skin with visible wrinkles around his eyes. The camera remains stationary, focused on his face and upper body. The room is dark, lit only by a warm light source off-screen to the left, casting shadows on the wall behind him. The scene appears to be from a movie.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+昏暗房间里，一名男子用老式电话通话，挂断后神情悲伤地低下头。他右手把黑色转盘电话听筒贴在右耳边，左手端着一只盛着琥珀色液体的威士忌杯。他身穿棕色西装外套和白衬衫，左手无名指戴着一枚金戒指。短发梳得整齐，肤色较浅，眼角有明显的皱纹。镜头静止，对准他的面部和上半身。房间很暗，只有画面左侧画外的一盏暖光照明，在他身后的墙上投下阴影。这一幕像是出自一部电影。
+```
+
+</details>
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 狱警打开牢门露出桌边两人
+
+一个固定镜头里调度三个人：逐一给出服装、位置和朝向，连机位都写准。
+
+```text
+A prison guard unlocks and opens a cell door to reveal a young man sitting at a table with a woman. The guard, wearing a dark blue uniform with a badge on his left chest, unlocks the cell door with a key held in his right hand and pulls it open; he has short brown hair, light skin, and a neutral expression. The young man, wearing a black and white striped shirt, sits at a table covered with a white tablecloth, facing the woman; he has short brown hair, light skin, and a neutral expression. The woman, wearing a dark blue shirt, sits opposite the young man, her face turned towards him; she has short blonde hair and light skin. The camera remains stationary, capturing the scene from a medium distance, positioned slightly to the right of the guard. The room is dimly lit, with a single light fixture illuminating the table and the two figures. The walls are made of large, grey concrete blocks, and a metal door is visible in the background. The scene is captured in real-life footage.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一名狱警开锁打开牢门，露出坐在桌边的一名年轻男子和一名女子。狱警身穿深蓝色制服，左胸佩戴徽章，右手拿钥匙开锁，把牢门拉开；他留着棕色短发，肤色较浅，表情平静。年轻男子身穿黑白条纹衬衫，坐在铺着白色桌布的桌边，面朝女子；他留着棕色短发，肤色较浅，表情平静。女子身穿深蓝色衬衫，坐在年轻男子对面，脸朝着他；她留着金色短发，肤色较浅。镜头静止，从中景距离拍摄，位置略偏狱警右侧。房间光线昏暗，只有一盏灯照亮桌子和两个人。墙壁由大块灰色混凝土砌成，背景中能看到一扇金属门。画面为实拍影像。
+```
+
+</details>
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L36) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 边走边说，随后切到门口大喊
+
+在一条提示词里要求切镜：先跟拍第一个人，再切到第二个人的特写。
+
+```text
+A woman with short brown hair, wearing a maroon sleeveless top and a silver necklace, walks through a room while talking, then a woman with pink hair and a white shirt appears in the doorway and yells. The first woman walks from left to right, her expression serious; she has light skin and her eyebrows are slightly furrowed. The second woman stands in the doorway, her mouth open in a yell; she has light skin and her eyes are wide. The room is dimly lit, with a bookshelf visible in the background. The camera follows the first woman as she walks, then cuts to a close-up of the second woman's face. The scene is captured in real-life footage.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一名棕色短发的女子穿着栗色无袖上衣、戴着银项链，一边说话一边穿过房间，接着一名粉色头发、穿白衬衫的女子出现在门口大喊。第一个女子从左走到右，表情严肃；她肤色较浅，眉头微蹙。第二个女子站在门口，张嘴大喊；她肤色较浅，眼睛睁得很大。房间光线昏暗，背景里能看到一个书架。镜头跟随第一个女子走动，然后切到第二个女子脸部的特写。画面为实拍影像。
+```
+
+</details>
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 两名警察走进昏暗房间
+
+写明进门先后、略低的固定机位和低调布光，气氛一开始就定住。
+
+```text
+Two police officers in dark blue uniforms and matching hats enter a dimly lit room through a doorway on the left side of the frame. The first officer, with short brown hair and a mustache, steps inside first, followed by his partner, who has a shaved head and a goatee. Both officers have serious expressions and maintain a steady pace as they move deeper into the room. The camera remains stationary, capturing them from a slightly low angle as they enter. The room has exposed brick walls and a corrugated metal ceiling, with a barred window visible in the background. The lighting is low-key, casting shadows on the officers' faces and emphasizing the grim atmosphere. The scene appears to be from a film or television show.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+两名身穿深蓝色制服、头戴配套帽子的警察，从画面左侧的门口走进一间昏暗的房间。第一个警察留着棕色短发和小胡子，先走进来，后面跟着他的搭档，剃着光头、留着山羊胡。两人表情严肃，迈着稳定的步子往房间深处走。镜头静止，从略低的角度拍他们进门。房间是裸露的砖墙和波纹铁皮天花板，背景里有一扇装着铁栏的窗户。低调布光，警察脸上投下阴影，强化了肃杀的气氛。这一幕像是出自电影或电视剧。
+```
+
+</details>
+
+<sub>[LTX-Video repository README](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/README.md?plain=1#L38) · [Apache-2.0](https://github.com/Lightricks/LTX-Video/blob/07a483104cd7c1b037aa657da6f454f5c03ce855/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 对镜头夸“最好用的工具”
 
@@ -155,7 +359,79 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L232) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
 
-## 社区案例（15）
+### 暖光录音室里弹吉他的音乐人
+
+音频驱动视频的训练示例：声音由音频文件给出，文字只写手部动作、台灯暖光和录音室陈设。
+
+```text
+A musician plays an acoustic guitar in a dimly lit recording studio, fingers moving across the fretboard with practiced ease. The warm amber light from a desk lamp illuminates the wooden guitar body. Sound-absorbing panels line the walls, and a microphone stands nearby on a boom arm.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位音乐人在光线昏暗的录音室里弹奏木吉他，手指在指板上娴熟地移动。台灯温暖的琥珀色光照亮木质琴身。墙上铺着吸音板，旁边的悬臂支架上立着一支麦克风。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/a2v_lora.yaml#L211) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 黄昏细雨中的鹅卵石老街
+
+音频驱动的风景只写雨造成的画面（积水、涟漪、砖墙反光），而不写声音本身。
+
+```text
+Rain falls steadily on a cobblestone street in a European town at dusk. Puddles form between the stones, creating ripples as new drops land. Old brick buildings line both sides of the narrow street, their facades glistening with moisture under warm streetlights.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+黄昏时分，雨不停地落在一座欧洲小镇的鹅卵石街道上。石缝间积起水洼，新的雨滴落下，荡开一圈圈涟漪。窄街两侧是老旧的砖楼，外墙在暖黄路灯下泛着湿润的光。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/a2v_lora.yaml#L219) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 一刀切开：盆栽原来是蛋糕
+
+特效 LoRA 先写触发词 CAKEIFY，再用一句话写动作：刀切下去发现物体是蛋糕。
+
+```text
+CAKEIFY a person using a knife to cut a cake shaped like potted plant
+```
+
+<details><summary>中文译文</summary>
+
+```text
+CAKEIFY 一个人用刀切开一个盆栽造型的蛋糕
+```
+
+</details>
+
+<sub>[LTX-Video-Trainer effect LoRA configs](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_cakeify.yaml#L54) · [Apache-2.0](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+### 双手捏扁热气球造型的解压玩具
+
+触发词 SQUISH 加一个简单的物体名，就能得到挤压解压效果。
+
+```text
+SQUISH two hands squeezing a squeezable object that is shaped like a hot air balloon
+```
+
+<details><summary>中文译文</summary>
+
+```text
+SQUISH 两只手挤压一个热气球造型、可以捏扁的物体
+```
+
+</details>
+
+<sub>[LTX-Video-Trainer effect LoRA configs](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_squish.yaml#L55) · [Apache-2.0](https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/LICENSE.txt) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（18）
 
 ### 🎬 故事与短片
 
@@ -180,7 +456,7 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/"><img src="https://external-preview.redd.it/cXpvZnQwemd4c2NnMZwB9rY3vv_wVvyDyHFnqKF8-61C7a8m8Asg44S7FFSI.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35696019bc1fd15bc2644ffe787f71a1e210d909" alt="16G 显存本地跑出的对口型短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanokusnir-1qae922&amp;lang=zh">16G 显存本地跑出的对口型短片</a></b><br><sub>LTX 2 · u/yanokusnir · ♥ 2.6k</sub><br>本地用 LTX-2 跑的一组图生视频：对视的情侣、抽雪茄的猪老大、对着镜子自拍聊天的两个女生等，首帧都用 Z-Image Turbo 生成。作者公开了 ComfyUI 工作流，以及让 16G 显卡正常出片的启动设置。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/StableDiffusion/comments/1qae922/ltx2_i2v_isnt_perfect_but_its_still_awesome_my/"><img src="https://external-preview.redd.it/cXpvZnQwemd4c2NnMZwB9rY3vv_wVvyDyHFnqKF8-61C7a8m8Asg44S7FFSI.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35696019bc1fd15bc2644ffe787f71a1e210d909" alt="16G 显存本地跑出的对口型短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanokusnir-1qae922&amp;lang=zh">16G 显存本地跑出的对口型短片</a></b><br><sub>LTX 2 · u/yanokusnir · ♥ 2.6k</sub><br>本地用 LTX-2 跑的一组图生视频：对视的情侣、抽雪茄的猪老大、对着镜子自拍聊天的两个女生等，首帧都用 Z-Image Turbo 生成。作者公开了 ComfyUI 工作流，以及让 16G 显卡正常出片的启动设置。</td><td width="33%" valign="top"><a href="https://x.com/nakazakifam/status/2111929310256984210"><img src="https://pbs.twimg.com/amplify_video_thumb/2111929028416331776/img/uAfNsYzKkYz83nHl?format=webp&amp;name=small" alt="数字人视频播客穿插测试对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nakazakifam-984210&amp;lang=zh">数字人视频播客穿插测试对比</a></b><br><sub>LTX 2.3 · @nakazakifam · 🔖 370</sub><br>白衣主持人对着话筒聊天，画面插入对比图、测试编号和大字标题。这档双数字人节目由 Opus 5.5 串起 LTX-2.3、GPT-Image-2.5 和语音合成；作者说视线和脸部一致性有点难控。</td><td width="33%" valign="top"><a href="https://x.com/nakazakifam/status/2115421296662036905"><img src="https://pbs.twimg.com/amplify_video_thumb/2115408391342370816/img/kWbKehDkPBgrZ9Z2?format=webp&amp;name=small" alt="两个 AI 主播的多语言视频播客" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nakazakifam-036905&amp;lang=zh">两个 AI 主播的多语言视频播客</a></b><br><sub>LTX 2.3 · @nakazakifam · 🔖 183</sub><br>两个 AI 生成的女主播对着麦克风聊 AI 虚拟人能不能赚钱，中途切换英语、韩语和西班牙语，画面叠数据卡。GPT-Image-2.5 出图、LTX-2.3 对口型、ElevenLabs 配音，Opus 5.5 写稿剪辑。</td>
 </tr>
 </table>
 
@@ -196,7 +472,7 @@ A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx?format=webp&amp;name=small" alt="红衣女歌手在暖光舞台献唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247&amp;lang=zh">红衣女歌手在暖光舞台献唱</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/taku_studio/status/2120487739800068571"><img src="https://pbs.twimg.com/amplify_video_thumb/2120487637438148608/img/kDT5mMsEWcjkLuX1?format=webp&amp;name=small" alt="撕纸拼贴风歌舞 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taku_studio-068571&amp;lang=zh">撕纸拼贴风歌舞 MV</a></b><br><sub>LTX 2.5 · @taku_studio · 🔖 36</sub><br>女子在层层撕纸背景前起舞，多语歌词和剪纸人物铺满画面，其中一幕是几只手在桌上摆图片卡。图像出自 Midjourney，视频用 LTX-2.5 和 Blender，歌曲由 Suno 生成，作词和剪辑交给 Claude Opus 5.5 与 Fable 5.2。</td><td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx?format=webp&amp;name=small" alt="红衣女歌手在暖光舞台献唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247&amp;lang=zh">红衣女歌手在暖光舞台献唱</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。</td><td width="33%"></td>
 </tr>
 </table>
 

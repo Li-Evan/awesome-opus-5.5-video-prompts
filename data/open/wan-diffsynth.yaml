@@ -1,0 +1,47 @@
+model: wan
+source_name: DiffSynth-Studio (ModelScope)
+source_url: https://github.com/modelscope/DiffSynth-Studio
+license: Apache-2.0
+license_url: https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-diffsynth-001
+  title: Puppy in sunglasses sprinting on grass
+  title_zh: 戴墨镜的小狗草地狂奔
+  category: remix
+  styles:
+  - documentary
+  - photoreal
+  techniques: []
+  note: 'Video-to-video example: the puppy prompt from the text-to-video step above it, with black sunglasses added, run over that first clip (denoising strength 0.7).'
+  note_zh: 视频生视频示例：在上一步的小狗提示词里加上黑色墨镜，用第一段视频做底再生成（重绘强度 0.7）。
+  url: https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-T2V-1.3B.py#L29
+  prompt: 纪实摄影风格画面，一只活泼的小狗戴着黑色墨镜在绿茵茵的草地上迅速奔跑。小狗毛色棕黄，戴着黑色墨镜，两只耳朵立起，神情专注而欢快。阳光洒在它身上，使得毛发看上去格外柔软而闪亮。背景是一片开阔的草地，偶尔点缀着几朵野花，远处隐约可见蓝天和几片白云。透视感鲜明，捕捉小狗奔跑时的动感和四周草地的生机。中景侧面移动视角。
+  prompt_en: 'Documentary-photography style: a lively puppy wearing black sunglasses runs fast across a lush green lawn. The puppy has a tan coat, wears black sunglasses, has both ears pricked up and looks focused and cheerful. Sunlight falls on it, making its fur look especially soft and shiny. Behind it is an open meadow dotted with a few wildflowers, with blue sky and a few white clouds faintly visible in the distance. Strong sense of perspective, capturing the energy of the puppy''s run and the liveliness of the surrounding grass. Medium shot, tracking from the side.'
+- id: wan-diffsynth-002
+  title: Astronaut rides a robot horse on Mars
+  title_zh: 宇航员在火星上骑机械马
+  category: action
+  styles:
+  - photoreal
+  techniques: []
+  note: States that the rider faces the camera, then layers ground, gait detail, sky and mood into one clear sci-fi image.
+  note_zh: 先说骑手面朝镜头，再一层层加地表、步伐细节、天空和情绪。
+  url: https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-T2V-14B.py#L20
+  prompt: 一名宇航员身穿太空服，面朝镜头骑着一匹机械马在火星表面驰骋。红色的荒凉地表延伸至远方，点缀着巨大的陨石坑和奇特的岩石结构。机械马的步伐稳健，扬起微弱的尘埃，展现出未来科技与原始探索的完美结合。宇航员手持操控装置，目光坚定，仿佛正在开辟人类的新疆域。背景是深邃的宇宙和蔚蓝的地球，画面既科幻又充满希望，让人不禁畅想未来的星际生活。
+  prompt_en: An astronaut in a spacesuit rides a mechanical horse toward the camera across the surface of Mars. The barren red ground stretches into the distance, dotted with huge craters and strange rock formations. The mechanical horse strides steadily, kicking up faint dust, a perfect blend of future technology and raw exploration. The astronaut holds a control device, eyes resolute, as if opening up a new frontier for humankind. In the background are deep space and the blue Earth; the image is both science fiction and full of hope, inviting daydreams of interstellar life.
+- id: wan-diffsynth-003
+  title: Pull back from a withered flower
+  title_zh: 从枯花拉远到整座花园
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - camera
+  note: 'With both end frames given, one short line only needs to name the move between them: a gradual pull-back.'
+  note_zh: 首尾帧已给定，一句话只需说明两帧之间怎么走：镜头慢慢拉远。
+  url: https://github.com/modelscope/DiffSynth-Studio/blob/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3/examples/wanvideo/model_inference/Wan2.1-FLF2V-14B-720P.py#L28
+  prompt: 写实风格，一个女生手持枯萎的花站在花园中，镜头逐渐拉远，记录下花园的全貌。
+  prompt_en: 'Realistic style: a girl holding a withered flower stands in a garden; the camera gradually pulls back to take in the whole garden.'

@@ -74,6 +74,8 @@ Sound: chair creak, ceramic scrape, a relieved laugh. No music, no added text.
 
 [官方提示指南 ↗](https://pixverse.ai/en/blog/pixverse-v7-prompt-guide) · [PixVerse ↗](https://pixverse.ai/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 太空漂浮的猫宇航员
@@ -273,6 +275,260 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 </details>
 
 <sub>[PixVerse skills](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md) · [MIT](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/LICENSE) · 版权归 PixVerse（MIT）；提示词从命令示例和表格中原样摘录，部分写给 PixVerse 上提供的其他模型（Seedance）。另附中文翻译。</sub>
+
+### 让猫跳参考视频里的舞
+
+给每个参考素材分配单一职责，并说明只取它的动作和节奏。
+
+```text
+The cat from @image1 performs the dance from @video1. Take only the movement and rhythm from @video1.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+@image1 里的猫跳 @video1 里的舞蹈。只从 @video1 取动作和节奏。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L55) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 纸船在离荷叶一线处停住
+
+不只写“漂过去停下”，而是写出精确的结束状态：还隔着一线水。
+
+```text
+Fixed camera. The orange paper boat drifts toward the lotus leaf, gradually slowing. When it stops, a thin line of bright water still separates its bow from the edge of the leaf.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+固定机位。橙色纸船朝荷叶漂去，逐渐减速。停下时，船头与叶缘之间仍隔着一线发亮的水面。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L120) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 红色出租车旁的三镜头告别
+
+带时间的镜头标签、一致的人物特征、台词语气和音乐提示，把模糊的告别写成 15 秒戏。
+
+```text
+15 seconds, 21:9 widescreen, realistic drama.
+In soft daylight, a young man and woman talk across the open door of a red taxi.
+A slow, gentle piano melody plays throughout.
+
+shot1 | 0–4 s
+Medium shot over the man's shoulder. He stands at frame left with his back to the camera, in a dark blue sweater. The woman, in a camel coat, looks down at the ground. Distant street noise fades.
+She frowns slightly and says softly in English, "I don't want to get hurt again."
+
+shot2 | 4–8.5 s
+Cut to a reverse medium-wide shot. She reaches her right hand past the open door, and he takes it gently in his left.
+He looks at her face and answers in English, calm and warm, "You won't, I promise."
+
+shot3 | 8.5–15 s
+Cut to a wider shot from the same side. They still hold hands. She walks toward frame right, and their arms stretch as the distance grows.
+She looks back once, lets go, and exits past the right edge.
+His hand drops to his side. The camera slowly pushes in on him as he watches her leave. The piano fades on his still face.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+15 秒，21:9 宽银幕，写实剧情。
+柔和日光下，一对年轻男女隔着一辆红色出租车敞开的车门交谈。
+舒缓轻柔的钢琴旋律贯穿全程。
+
+shot1 | 0–4 秒
+越过男子肩膀的中景。他背对镜头站在画面左侧，穿深蓝色毛衣。穿驼色大衣的女子低头看着地面。远处街道的噪音渐弱。
+她微微皱眉，用英语轻声说：“我不想再受伤了。”
+
+shot2 | 4–8.5 秒
+切到反打中远景。她的右手越过敞开的车门伸出，他用左手轻轻握住。
+他看着她的脸，用英语平静而温暖地回答：“不会的，我保证。”
+
+shot3 | 8.5–15 秒
+切到同侧的更广镜头。两人仍牵着手。她向画面右侧走去，距离拉开，手臂随之伸直。
+她回头看了一眼，松开手，从右侧出画。
+他的手垂回身侧。镜头缓缓推近，他目送她离开。钢琴声在他静止的脸上渐隐。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L129-L144) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 盘龙石柱昼夜一镜延时
+
+写明一镜到底、只用时间段不标镜头号，延时就保持为单个镜头。
+
+```text
+12 seconds, 16:9, realistic day-to-night timelapse, one continuous take. Fixed low angle, unchanged framing.
+
+0–4 s: A pale stone pillar carved with a coiling dragon stands slightly right of center against a deep red wall. Clouds race past and the daylight warms.
+4–8 s: The clouds turn pink, then orange-purple. The pillar and wall darken as the sky fades to deep blue.
+8–12 s: Warm light rises from below. The dragon reappears and casts a wide shadow on the wall. Hold on the lit carving against the night sky.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+12 秒，16:9，写实的昼夜延时摄影，一镜到底。固定低角度，构图不变。
+
+0–4 秒：一根盘龙雕刻的浅色石柱立在画面中心偏右，背靠深红色墙面。云朵飞掠而过，日光渐暖。
+4–8 秒：云层先变粉，再转橙紫。天空褪成深蓝，石柱和墙面随之变暗。
+8–12 秒：暖光自下方升起。盘龙重新显现，在墙上投下大片影子。定格在夜空下被照亮的雕刻上。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L153-L157) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 面色平静，指尖捏皱信纸
+
+让表情不动、只改一个小动作，演出暗藏的情绪。
+
+```text
+Her expression stays calm, but her fingertips slowly tighten, creasing the letter.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+她神情依旧平静，指尖却慢慢收紧，把信纸捏出了褶皱。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L72) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 翻过照片露出白色灯塔
+
+把观众看到的和角色看到的分开写，来安排一次揭示。
+
+```text
+The back of the photo faces the camera. He freezes, then turns it to reveal a white lighthouse.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+照片背面朝向镜头。他愣住了，随后把照片翻过来，露出一座白色灯塔。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L79) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 穿过拱门弧移上升
+
+复合运镜要写清镜头往哪走、朝哪看、主体停在画面哪里。
+
+```text
+Past the arch, the camera arcs right and rises while turning left to keep the red sail centered.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+穿过拱门后，镜头向右弧移并升起，同时向左转，让红帆始终居中。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L85) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 窄光束依次扫过徽记
+
+用光源、路径和宽度定义移动光，并写出某一刻哪里亮、哪里暗。
+
+```text
+A narrow beam from the upper right sweeps left to right. When the middle emblem is lit, the left is dark again and the right is not yet lit.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一道来自右上方的窄光束从左向右扫过。中间的徽记被照亮时，左侧已重归黑暗，右侧还没亮起。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L88) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 抛接雪克壶的精确卡点
+
+连续动作归为一个时间段，关键声响精确到 0.1 秒。
+
+```text
+0–2.4 s: he tosses, catches, and lowers the shaker. 2.4 s: its base hits the bar with a crisp knock.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+0–2.4 秒：他抛起、接住并放下雪克壶。2.4 秒：壶底清脆地磕在吧台上。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L93) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 有重量感的提箱动作
+
+重量感来自起步前的滞后和停下后继续晃动的部分。
+
+```text
+The handle pulls taut before the case leaves the ground. When he stops, the tag swings on, then settles.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+箱子离地前，提手先绷紧。他停下时，行李牌仍在继续晃动，随后才静止。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L95) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 街上横幅依次扬起
+
+让物体依次反应，把看不见的力呈现出来。
+
+```text
+The nearest banner lifts first, then the next, down the street. When the farthest rises, the nearest has fallen.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+最近的横幅先扬起，接着是下一面，沿街依次传开。当最远的那面扬起时，最近的已经落下。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L101) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 霜花成形、停留、融化
+
+用三个时间段写成形、停留、消散，并交代留下什么。
+
+```text
+0–2 s: a frost flower forms. 2–5 s: it holds. 5–7 s: it melts, leaving a thin wet trail.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+0–2 秒：一朵霜花成形。2–5 秒：保持不变。5–7 秒：融化，留下一道细细的水痕。
+```
+
+</details>
+
+<sub>[PixVerse V7 prompting skill](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/skills/capabilities/pixverse-v7-prompting/SKILL.md?plain=1#L102) · [MIT](https://github.com/PixVerseAI/skills/blob/e58a7dee1eb9fe1f8a980c669e935bccdcbb12a6/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ## 社区案例（13）
 

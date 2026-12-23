@@ -1,0 +1,153 @@
+model: gemini-omni
+source_name: Gemini API Omni docs
+source_url: https://aistudio.google.com/docs/omni
+license: CC-BY-4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gemini-omni-api-docs-001
+  title: Tabby cat on a sunny windowsill, one take
+  title_zh: 晒太阳的虎斑猫一镜到底
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - soundtrack
+  note: Asks for one continuous shot up front, since Omni otherwise tends to cut, then lists sounds and rules out dialogue.
+  note_zh: 开头就要求连续单镜头（否则 Omni 倾向切镜），末尾列出声音并写明不要对白。
+  url: https://aistudio.google.com/docs/omni#single-scene
+  prompt: 'Continuous, unbroken handheld shot of a fluffy tabby cat sitting on a sunny windowsill, looking out into a leafy garden. The cat''s tail twitches slowly, and its ears rotate slightly toward ambient noises. Sunbeams illuminate dust motes in the air. Sound design: Gentle breeze, distant bird chirps. No dialogue.'
+  prompt_zh: 连续不间断的手持镜头：一只毛茸茸的虎斑猫坐在洒满阳光的窗台上，望向枝叶繁茂的花园。猫尾缓缓抽动，耳朵微微转向周围的声响。阳光照亮空气中的浮尘。声音设计：轻柔微风、远处鸟鸣。没有对白。
+- id: gemini-omni-api-docs-002
+  title: Timecoded walk into a glowing doorway
+  title_zh: 时间码编排：走向发光之门
+  category: story
+  styles: []
+  techniques:
+  - timeline
+  note: Bracketed timecodes give each five-second block one action, with no special syntax needed.
+  note_zh: 用方括号时间码给每 5 秒安排一个动作，不需要任何专门语法。
+  url: https://aistudio.google.com/docs/omni#timing-events
+  prompt: |-
+    [0-5s] A person is walking down a quiet street
+    [5-10s] They stop and turn around toward a glowing doorway
+    [10-15s] They start running into the portal
+  prompt_zh: |-
+    [0-5s] 一个人走在安静的街道上
+    [5-10s] 这人停下脚步，转身面向一扇发光的门
+    [10-15s] 这人跑了起来，冲进传送门
+- id: gemini-omni-api-docs-003
+  title: Paper airplane glides through a busy library
+  title_zh: 纸飞机穿行热闹的图书馆
+  category: worlds
+  styles: []
+  techniques:
+  - onetake
+  - camera
+  note: An unbroken tracking shot with one moving target gives the camera a clear path.
+  note_zh: 一镜到底跟拍一个移动目标，镜头路线自然清晰。
+  url: https://aistudio.google.com/docs/omni#control-video-duration
+  prompt: A single unbroken tracking shot following a paper airplane gliding through a bustling library.
+  prompt_zh: 一个不间断的跟拍镜头，跟随一架纸飞机滑翔穿过熙熙攘攘的图书馆。
+- id: gemini-omni-api-docs-004
+  title: Turn a motion sketch into realistic footage
+  title_zh: 把运动草图变成写实影像
+  category: remix
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: Uses a drawing purely as a motion guide and says plainly that the drawing itself must not appear.
+  note_zh: 只把草图当作运动指引，并明确要求成片里不能出现草图。
+  url: https://aistudio.google.com/docs/omni#image-to-video-generation
+  prompt: turn this into realistic footage, using the drawing only as a guide for movement, do not show the drawing in the final video
+  prompt_zh: 把它变成写实影像，这幅图只用作动作参考，最终视频里不要出现这幅图
+- id: gemini-omni-api-docs-005
+  title: Sunrise forest melts into a starry snow night
+  title_zh: 日出森林过渡到星空雪夜
+  category: worlds
+  styles: []
+  techniques:
+  - keyframes
+  - transition
+  note: With both frames supplied, the prompt only names the two states and asks for a smooth cinematic transition.
+  note_zh: 首尾两帧已给定，提示词只需点明两种状态并要求平滑的电影感过渡。
+  url: https://aistudio.google.com/docs/omni#first-and-last-frame-interpolation
+  prompt: A smooth cinematic transition from a lush green forest at sunrise to a snowy forest under a starry night sky.
+  prompt_zh: 从日出时分葱郁的绿色森林，平滑而富有电影感地过渡到星空下的积雪森林。
+- id: gemini-omni-api-docs-006
+  title: Mirror ripples like liquid when touched
+  title_zh: 触碰镜面即泛起液体涟漪
+  category: remix
+  styles:
+  - surreal
+  techniques:
+  - transition
+  note: 'A video edit keyed to an event already in the footage: at the touch, the mirror and arm transform.'
+  note_zh: 把特效绑定到原片里的事件上：手一碰，镜面和手臂随之变化。
+  url: https://aistudio.google.com/docs/omni#edit-your-own-videos
+  prompt: When the person touches the mirror, make the mirror ripple beautifully like liquid, and the person's arm turns into reflective mirror material
+  prompt_zh: 当这个人触碰镜子时，让镜面像液体一样漾起优美的涟漪，同时这个人的手臂变成反光的镜面材质
+- id: gemini-omni-api-docs-007
+  title: New character walks in and waves
+  title_zh: 新角色走进画面挥手
+  category: remix
+  styles: []
+  techniques:
+  - reference
+  note: 'Extension with a reference image: say that the pictured character should enter and what they do.'
+  note_zh: 带参考图续写：说明让图中角色入画，以及做什么动作。
+  url: https://aistudio.google.com/docs/omni#extending-with-reference-media
+  prompt: 'Extend this video: have the character shown in the reference image enter the scene and wave.'
+  prompt_zh: 续写这段视频：让参考图中的角色走进场景并挥手。
+- id: gemini-omni-api-docs-008
+  title: Add a lap cat, keep everything else
+  title_zh: 加一只跳上腿的猫，其余不变
+  category: remix
+  styles: []
+  techniques: []
+  note: The docs' simplified edit names only the change and locks everything else, replacing a long description.
+  note_zh: 官方推荐的精简编辑写法：只说要改什么，其余锁定不变，取代冗长描述。
+  url: https://aistudio.google.com/docs/omni#prompts-for-editing
+  prompt: Add a cat that jumps onto his lap, he begins to pet it. Keep everything else the same.
+  prompt_zh: 添加一只跳到他腿上的猫，他开始抚摸它。其他一切保持不变。
+- id: gemini-omni-api-docs-009
+  title: One animated word on screen at a time
+  title_zh: 逐词切换的动态文字
+  category: showreel
+  styles:
+  - motion
+  techniques:
+  - timeline
+  note: 'Kinetic type: exact words, one per second, each in a different animation style, with no dialogue.'
+  note_zh: 动态文字写法：给出确切词句、每秒一词、每词换一种动画，并且不要对白。
+  url: https://aistudio.google.com/docs/omni#text-in-videos
+  prompt: 'One word on the screen at a time: "did, you, know, that, Omni, can, do, awesome, text?" Each word appears for 1s with a different animated style. No dialogue.'
+  prompt_zh: 屏幕上一次只出现一个词：“did, you, know, that, Omni, can, do, awesome, text?”每个词以不同的动画风格出现 1 秒。没有对白。
+- id: gemini-omni-api-docs-010
+  title: Readable text on sign, storefront and plate
+  title_zh: 路牌、店招和车牌上的清晰文字
+  category: showreel
+  styles: []
+  techniques: []
+  note: Spells out the text for every background surface so signs do not come out as gibberish.
+  note_zh: 逐个指定背景里每处文字载体的内容，避免招牌变成乱码。
+  url: https://aistudio.google.com/docs/omni#text-in-videos
+  prompt: 'There is a street sign that says: "This is an AI generation by Omni", there is a storefront that says: "All you need AI", there''s a car with the number plate: "OMNI1.2"'
+  prompt_zh: 有一块写着“This is an AI generation by Omni”的街道标牌，有一家招牌写着“All you need AI”的店面，还有一辆车牌号为“OMNI1.2”的汽车
+- id: gemini-omni-api-docs-011
+  title: Rapid-fire montage of rare things, labelled
+  title_zh: 快切展示稀有事物并配标签
+  category: explainer
+  styles: []
+  techniques:
+  - multishot
+  - timeline
+  - soundtrack
+  note: 'A fill-in-the-blank template: a new item every second, upbeat music and an on-screen label.'
+  note_zh: 填空式模板：每秒一个新事物，配欢快音乐和文字标签。
+  url: https://aistudio.google.com/docs/omni#meta-prompting
+  prompt: Make a rapid fire video that shows a different rare [thing] every 1s, upbeat music, include text to label the thing.
+  prompt_zh: 制作一段快节奏视频，每 1 秒展示一种不同的稀有[事物]，配欢快音乐，并用文字标注该事物。

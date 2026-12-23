@@ -1,0 +1,57 @@
+model: claude-opus
+source_name: Generative Manim benchmark and datasets
+source_url: https://github.com/marcelo-earth/generative-manim
+license: Apache-2.0
+license_url: https://github.com/marcelo-earth/generative-manim/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-generative-manim-001
+  title: Tangent line sliding along a parabola
+  title_zh: 切线沿抛物线滑动
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Names the mechanism (a tracker) so the slope updates live instead of being drawn as a few still tangent lines.
+  note_zh: 点名实现机制（数值追踪器），让斜率实时变化，而不是画几条静止的切线。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/training/benchmarks/tasks/core_v1.jsonl#L3
+  prompt: Build a Manim scene that shows a parabola on axes with a tangent line moving along the curve, using a tracker so the slope changes dynamically.
+  prompt_zh: 做一个 Manim 场景：坐标轴上画一条抛物线，一条切线沿曲线移动，用数值追踪器（tracker）让斜率动态变化。
+- id: claude-opus-generative-manim-002
+  title: Unit circle angle traces the sine wave
+  title_zh: 单位圆上的角画出正弦曲线
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Asks for the link between two views, a moving angle projected onto a graph, rather than two separate pictures.
+  note_zh: 要的是两个视图之间的联系——角在动、值投到图上，而不是两张各画各的图。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/training/benchmarks/tasks/core_v1.jsonl#L5
+  prompt: Explain the link between the unit circle and the sine graph by animating an angle on the circle and projecting its sine value onto a graph.
+  prompt_zh: 通过动画展示圆上的一个角，并把它的正弦值投影到函数图像上，讲清单位圆和正弦曲线之间的关系。
+- id: claude-opus-generative-manim-003
+  title: Riemann rectangles refine toward the true area
+  title_zh: 黎曼矩形越分越细逼近面积
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Says what changes over time and what it should teach, which is all a limit animation needs from its brief.
+  note_zh: 说清随时间变化的是什么、要让人看懂什么，做极限动画有这两点就够了。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/training/benchmarks/tasks/core_v1.jsonl#L6
+  prompt: Create a scene that graphs a positive function and refines Riemann rectangles over time to show how the area estimate improves.
+  prompt_zh: 做一个场景：画出一个正函数的图像，随时间不断细分黎曼矩形，展示面积估计如何越来越准。
+- id: claude-opus-generative-manim-004
+  title: Orbiting camera reveals a 3D surface
+  title_zh: 环绕运镜看清一张三维曲面
+  category: explainer
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  note: Gives the camera move a purpose (seeing the shape from several angles) instead of asking for generic rotation.
+  note_zh: 给运镜一个目的（从多个角度看清形状），而不是泛泛要求旋转。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/training/benchmarks/tasks/core_v1.jsonl#L8
+  prompt: Render a 3D surface on axes and move the camera so the viewer can appreciate the shape from multiple angles.
+  prompt_zh: 在坐标轴上渲染一张三维曲面，并移动相机，让观众能从多个角度看清它的形状。

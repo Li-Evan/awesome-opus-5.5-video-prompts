@@ -66,3 +66,36 @@ entries:
     bookmarks: 180
     likes: 213
     views: 777473
+- id: creatify_labs-433875
+  model: boreal
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Duckling in a blue jacket explores the world
+  title_zh: 穿蓝外套的小鸭子出门闯世界
+  url: https://x.com/Creatify_Labs/status/2100366073644433875
+  author: Creatify_Labs
+  author_name: Creatify Labs
+  platform: x
+  date: '2026-09-16'
+  description: A tiny duckling in a blue jacket goes from a windowsill to a wicker basket, waddles down a dirt path past a backpack, paddles a tub across a pond and ends up gnawing a long fry in a diner. A Boreal showcase from its maker.
+  description_zh: 穿蓝色小外套的小鸭子从窗台出发，坐进藤篮，沿土路摇摇摆摆经过一个背包，又划着小盆穿过池塘，最后在餐馆里啃起长薯条。官方用 Boreal 生成。
+  craft: A bold, simple costume keeps a small animal character recognisable across very different locations.
+  craft_zh: 给小动物穿一件颜色鲜明的衣服，换多少场景都认得出是同一个角色。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2100365724044943360/img/pKhDS3iRP3YQMh61.jpg
+    video: https://video.twimg.com/amplify_video/2100365724044943360/vid/avc1/480x270/S32xp5VfT-BZ1BJi.mp4?tag=29
+    duration: 25
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2100365724044943360/vid/avc1/1280x720/bUNOhkkBjjSWQp0s.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 8
+    views: 284

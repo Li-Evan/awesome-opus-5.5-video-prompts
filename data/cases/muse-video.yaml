@@ -1101,3 +1101,590 @@ entries:
     bookmarks: 35
     likes: 33
     views: 14985
+- id: 29meat_ai-570564
+  model: muse-video
+  version: ''
+  category: music
+  mode: image
+  access: partial
+  title: Anime stage dance with code-added camerawork and lights
+  title_zh: 二次元少女舞台热舞，运镜灯效拉满
+  url: https://x.com/29meat_ai/status/2115038221801570564
+  author: 29meat_ai
+  author_name: にく
+  platform: x
+  date: '2026-10-27'
+  description: An anime girl in a white jacket dances under purple stage light, then splits into mirrored copies amid laser lines and a giant title card. GPT Image 2.5 drew her, Muse animated the dance, and Opus 5.5 was asked to max out the camera moves and sound.
+  description_zh: 穿白外套的二次元少女在紫色舞台上跳舞，接着分出左右分身，激光线交错，大字标题砸到画面上。角色图用 GPT Image 2.5 画，舞蹈由 Muse 生成，再让 Opus 5.5 把运镜和声音推到高潮。
+  craft: Generate the performance with a video model, then let a code model layer camera moves, stage effects and sound on top.
+  craft_zh: 先用视频模型生成舞蹈，再让代码模型叠加运镜、舞台特效和声音，分工清楚。
+  styles:
+  - anime
+  techniques:
+  - camera
+  - soundtrack
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115037823107735552/img/vc_9BFT_XoWYxtCu.jpg
+    video: https://video.twimg.com/amplify_video/2115037823107735552/vid/avc1/480x270/qpWvAljK9QseTeij.mp4?tag=29
+    duration: 20
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115037823107735552/vid/avc1/1280x720/RrVEs9QPO66gfF3H.mp4?tag=29
+  metrics:
+    bookmarks: 820
+    likes: 909
+    views: 69543
+- id: 7998l201-462871
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: refs
+  access: post
+  title: She Proudly Unveils a Silly Portrait of You
+  title_zh: 认真画完亮出一张搞笑肖像
+  url: https://x.com/7998l201/status/2107353193579462871
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-06'
+  description: 'A first-person Muse clip in warm afternoon light: a woman sketches with mock seriousness, holds up a chubby doodle meant to be her boyfriend, then puffs her cheeks to match it.'
+  description_zh: Muse 生成的男友视角小短剧：午后阳光里她一本正经地画完，举起一张胖乎乎的涂鸦肖像，再鼓起腮帮学画里的样子。
+  craft: Building toward one visual punchline, the drawing reveal, turns a pretty point-of-view clip into a tiny comedy.
+  craft_zh: 把节奏都压在亮画这一个笑点上，好看的第一视角片段就成了小喜剧。
+  styles:
+  - photoreal
+  techniques:
+  - vertical
+  - reference
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107353141691994112/img/7NYRMBFHTO9wxcKe.jpg
+    video: https://video.twimg.com/amplify_video/2107353141691994112/vid/avc1/320x568/QiCcYqDKRHGeDzc4.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2107353141691994112/vid/avc1/720x1280/pr7JsjFXfIoUYWsH.mp4?tag=29
+  metrics:
+    bookmarks: 28
+    likes: 12
+    views: 6699
+- id: soranlan-909638
+  model: muse-video
+  version: ''
+  category: story
+  mode: image
+  access: post
+  title: Ultra-close portrait with flash and textured skin
+  title_zh: 带毛孔质感的超近距时尚人像
+  url: https://x.com/Soranlan/status/2106005674169909638
+  author: Soranlan
+  author_name: 𝕊𝖔ʳᵃɴ
+  platform: x
+  date: '2026-10-02'
+  description: The camera stays inches from a young woman's face on a show floor as brief photo flashes pop and blurred lights glow behind. A long prompt built on an uploaded photo spells out pores, small blemishes, lip lines and how the flashes behave.
+  description_zh: 镜头贴着一位年轻女性的脸移动，现场闪光灯偶尔一闪，背后是虚化的展厅光斑。以上传照片为参考的长提示词，把毛孔、小瑕疵、唇纹和闪光逻辑都写得很细。
+  craft: Naming specific flaws and giving flashes a reason pushes portrait video away from the plastic look.
+  craft_zh: 点名写出真实瑕疵、给闪光灯找好理由，人像就不显塑料。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106005428429811713/img/xLXvwslRhdVEJC7g.jpg
+    video: https://video.twimg.com/amplify_video/2106005428429811713/vid/avc1/320x568/bYU0lF_HQyjuTy1J.mp4?tag=29
+    duration: 35
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106005428429811713/vid/avc1/720x1280/8OycJRkGLp-mmHty.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 45
+    views: 14443
+- id: li9292-639671
+  model: muse-video
+  version: ''
+  category: music
+  mode: text
+  access: post
+  title: Phone-camera dance take with deliberate imperfections
+  title_zh: 故意拍糙的手机固定机位舞蹈
+  url: https://x.com/li9292/status/2105706754474639671
+  author: li9292
+  author_name: 李韭二
+  platform: x
+  date: '2026-10-01'
+  description: A woman hits beat-timed poses in a plain room with a pale wall and wooden floor, as if filmed on a propped-up phone. Muse made it from a Chinese prompt that times each pose and asks for sensor noise, motion blur and exposure drift.
+  description_zh: 素色房间里，女生随鼓点做一连串卡点动作，像手机架着直接拍的。用 Muse 按一份分段计时的中文提示词生成，里面专门要求噪点、运动模糊和曝光漂移。
+  craft: Request phone flaws (ISO noise, motion blur, edge warp, exposure drift, real-time speed) and ban cinematic polish so AI dance reads as real.
+  craft_zh: 主动要求手机瑕疵（噪点、拖影、边缘畸变、曝光漂移、一倍速），并禁掉电影级打光，舞蹈才像实拍。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - timeline
+  - onetake
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105706675432747009/img/Xw51-_2HwOSZ1K7p.jpg
+    video: https://video.twimg.com/amplify_video/2105706675432747009/vid/avc1/320x568/3o2II5HGlAsh0Dlp.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2105706675432747009/vid/avc1/720x1280/8cK1iuCmczlbNvzT.mp4?tag=29
+  metrics:
+    bookmarks: 37
+    likes: 13
+    views: 12670
+- id: drizzlenotes-652691
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Blue-hour portrait above a snowy lit village
+  title_zh: 蓝调时刻雪中村庄旁的女子特写
+  url: https://x.com/DrizzleNotes/status/2132303114103652691
+  author: DrizzleNotes
+  author_name: 大雄
+  platform: x
+  date: '2026-12-14'
+  description: A woman in a knit beanie looks toward a snowbound village dotted with warm windows, then faces the lens in deep blue twilight. It is straight Muse output, with the prompt offered in the replies.
+  description_zh: 戴毛线帽的女生在深蓝暮色里望向亮着暖灯的雪中村庄，随后转头直视镜头。Muse 直出，提示词放在回复里。
+  craft: Grade everything deep blue and leave only distant window lights warm to give a quiet close-up depth.
+  craft_zh: 整体压成深蓝调，只留远处窗灯的暖色，安静的特写就有了纵深。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132303068771614720/img/FHZ7uQO7DGvFI4rH.jpg
+    video: https://video.twimg.com/amplify_video/2132303068771614720/vid/avc1/492x270/56PahT4coYRG8KS1.mp4?tag=29
+    duration: 10
+    width: 1168
+    height: 640
+    video_hd: https://video.twimg.com/amplify_video/2132303068771614720/vid/avc1/1168x640/pWtv2rLz_7j2BagL.mp4?tag=29
+  metrics:
+    bookmarks: 25
+    likes: 46
+    views: 9963
+- id: li9292-341602
+  model: muse-video
+  version: ''
+  category: music
+  mode: refs
+  access: post
+  title: Magazine-layout lookbook MV with rapid outfit changes
+  title_zh: 杂志版式里的卡点换装短片
+  url: https://x.com/li9292/status/2105727318291341602
+  author: li9292
+  author_name: 李韭二
+  platform: x
+  date: '2026-10-01'
+  description: One woman stays centred while outfits, poses and bold magazine typography swap on the beat, from a ONE HIT cover to a tailored-suit page. Muse made it from reference images and a second-by-second Chinese prompt.
+  description_zh: 同一位女生始终居中，服装、姿势和大号杂志字体跟着节拍切换，从 ONE HIT 封面一直换到西装版面。用 Muse，以参考图加逐秒中文提示词生成。
+  craft: Hold the subject dead centre and swap clothes, palette and type about every 1.5 seconds so the edit reads as a living magazine.
+  craft_zh: 人物钉在画面中央，约每 1.5 秒换一次衣服、配色和版式文字，像翻一本会动的杂志。
+  styles:
+  - photoreal
+  - motion
+  techniques:
+  - timeline
+  - transition
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105727270090407936/img/RiQaLXxnXv3_ilPO.jpg
+    video: https://video.twimg.com/amplify_video/2105727270090407936/vid/avc1/480x270/U3hZFH4RmeRHcou2.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2105727270090407936/vid/avc1/1280x720/e8SS8ThDLXIfUoQb.mp4?tag=29
+  metrics:
+    bookmarks: 33
+    likes: 17
+    views: 7827
+- id: bobolv235824-281657
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Pink-haired girl aboard a harbour ferry
+  title_zh: 港口渡轮上的粉发女孩
+  url: https://x.com/bobolv235824/status/2128877695782281657
+  author: bobolv235824
+  author_name: bobolv
+  platform: x
+  date: '2026-12-04'
+  description: A young woman leans at a porthole facing the harbour, pushes open a metal door and sits by a window as light shifts across her profile. Muse generated it, with the prompt posted in the comments.
+  description_zh: 粉发女孩倚着舷窗看港口，起身推开金属舱门，又坐回窗边，侧脸光影随之变化。用 Muse 生成，提示词放在评论区。
+  craft: Specify window side light and drifting hair, then add one physical action such as pushing a door to test continuity.
+  craft_zh: 把舷窗侧光和发丝飘动写清楚，再加一个推门之类的实体动作检验连贯性。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128876264329269248/img/2j3DL8zwZHxJq_PY.jpg
+    video: https://video.twimg.com/amplify_video/2128876264329269248/vid/avc1/360x270/ouhVK_K4rAmdGU9I.mp4?tag=29
+    duration: 7
+    width: 960
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2128876264329269248/vid/avc1/960x720/bXyavYHIOMuuI1k8.mp4?tag=29
+  metrics:
+    bookmarks: 26
+    likes: 25
+    views: 6909
+- id: 0xbawan-760636
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Cosy close-up of a laughing girl who winks
+  title_zh: 戴眼镜女孩歪头眨眼的近景
+  url: https://x.com/0xbawan/status/2131235953859760636
+  author: 0xbawan
+  author_name: 八万
+  platform: x
+  date: '2026-12-11'
+  description: A young woman in thin glasses laughs, tilts her head and winks at the camera in a vertical selfie-style close-up. Muse made it from a prompt that scripts her micro-expressions second by second.
+  description_zh: 戴细框眼镜的女孩大笑、歪头、对镜头眨眼，是一段竖屏自拍视角近景。用 Muse 按逐秒写微表情的提示词生成。
+  craft: Script a small facial change for every two-second slot and ask for pores and fine hairs with no smoothing.
+  craft_zh: 每两秒安排一个细微表情，同时要求保留毛孔和绒毛、拒绝磨皮。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - onetake
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131235914458484736/img/q_iv3N5DjySIlWBC.jpg
+    video: https://video.twimg.com/amplify_video/2131235914458484736/vid/avc1/320x424/hZIBQpGw2IiwjMuE.mp4?tag=29
+    duration: 10
+    width: 832
+    height: 1104
+    video_hd: https://video.twimg.com/amplify_video/2131235914458484736/vid/avc1/720x954/ScUJfjNHd900KhoF.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 26
+    views: 6260
+- id: andyfeng2016-389670
+  model: muse-video
+  version: ''
+  category: worlds
+  mode: text
+  access: none
+  title: One ink drop unfolds into Chinese scenery
+  title_zh: 一滴墨晕开的国风山水与金龙
+  url: https://x.com/andyfeng2016/status/2133435605774389670
+  author: andyfeng2016
+  author_name: 安富佳（Andy feng）
+  platform: x
+  date: '2026-12-17'
+  description: Ink spreads on paper into rivers and peaks, a koi painted on a porcelain plate reappears among silk embroidery, a lantern festival glows and a golden dragon sweeps over night mountains. The creator says a single sentence got Muse to make all 30 seconds, transitions included.
+  description_zh: 墨色在纸上铺成山河，青花瓷盘上手绘的锦鲤又出现在绸缎绣面间，再到灯会和掠过夜色群山的金龙。作者说只给了 Muse 一句话，30 秒内容连同转场都由它安排。
+  craft: Let shapes and materials hand one image to the next, so the transitions themselves carry the story.
+  craft_zh: 让形状和材质一环扣一环地接力，转场本身就在讲故事。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133434116909789184/img/QXF8Z4r_aInaYfxO.jpg
+    video: https://video.twimg.com/amplify_video/2133434116909789184/vid/avc1/480x270/HlKs5IeyljnGPf-r.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133434116909789184/vid/avc1/1280x720/ITQLR_-_DbQ74g1a.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 31
+    views: 1808
+- id: bobolv235824-329117
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Extreme beauty macro of lashes, skin and lips
+  title_zh: 睫毛、皮肤与红唇的超近微距
+  url: https://x.com/bobolv235824/status/2128119887948329117
+  author: bobolv235824
+  author_name: bobolv
+  platform: x
+  date: '2026-12-02'
+  description: A tight vertical camera glides over closed lashes, pores, the nose and glossy red lips of a blonde woman, putting skin texture up front. Generated with Muse from a roughly 4,000-character prompt posted in the replies.
+  description_zh: 竖屏超近景缓缓掠过金发女子的睫毛、毛孔、鼻尖和红润嘴唇，把皮肤质感推到最前面。用 Muse 生成，约 4000 字的长提示词贴在评论里。
+  craft: Filling the frame with lashes, pores and lip gloss is a demanding test of a model's skin rendering.
+  craft_zh: 让睫毛、毛孔、唇釉填满画面，最能考验模型的皮肤质感。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128118578335608833/img/Tuszm7dosM5VUQpl.jpg
+    video: https://video.twimg.com/amplify_video/2128118578335608833/vid/avc1/320x568/1hLFi6BDr1wge71w.mp4?tag=29
+    duration: 9
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2128118578335608833/vid/avc1/720x1280/_zlWYklmarb87l-4.mp4?tag=29
+  metrics:
+    bookmarks: 391
+    likes: 434
+    views: 57382
+- id: mzixioxio155612-904952
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: Earphone portrait at a windy seaside station
+  title_zh: 海边车站戴耳机少女的风中特写
+  url: https://x.com/mzixioxio155612/status/2133007196929904952
+  author: mzixioxio155612
+  author_name: 实习生白菲菲
+  platform: x
+  date: '2026-12-16'
+  description: A young woman in a yellow ribbed top waits on a seaside platform, turning toward the camera as wind sweeps hair across her face. Made with Muse after many prompt revisions, with an 8,000-character prompt offered below.
+  description_zh: 穿黄色针织衫的年轻女子在海边站台回头看向镜头，海风把发丝吹过脸庞。作者用 Muse 反复改提示词生成，8000 字提示词放在下面免费用。
+  craft: Let wind drag loose hair across the face under soft overcast light to sell a photoreal close-up.
+  craft_zh: 柔和阴天光下让风把碎发吹过脸，写实特写的可信度大增。
+  styles:
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133007162905657344/img/UhoB1GNefHZ9_38r.jpg
+    video: https://video.twimg.com/amplify_video/2133007162905657344/vid/avc1/480x270/5tQMqoaSAktN0Q1W.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133007162905657344/vid/avc1/1280x720/F0CdSAWQ_DuaQNNi.mp4?tag=29
+  metrics:
+    bookmarks: 309
+    likes: 430
+    views: 52724
+- id: 7998l201-483529
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Cosy Late-Night Crayfish Date on the Sofa
+  title_zh: 深夜沙发上的小龙虾约会
+  url: https://x.com/7998l201/status/2105680036309483529
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-01'
+  description: A woman in an oversized T-shirt pulls her partner to the sofa, peels crayfish for him, jokes around and leans in, all in warm phone-camera footage. Generated with Muse as a vertical sequel that ends on a spoken line.
+  description_zh: 换上宽松男款 T 恤的女生把男友拉到沙发上，剥虾投喂、打闹、靠进怀里，整段是暖光下手机随手拍的质感。用 Muse 直接生成的竖屏续集，结尾有一句台词。
+  craft: Ask for handheld phone behaviour, timed beats and a list of banned glamour moves to keep intimacy natural.
+  craft_zh: 指定手机手持质感、按秒写动作，再列出禁止项，亲昵感才自然。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - timeline
+  - onetake
+  - vertical
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105679642275495936/img/X3AcGfpWk4Etxlbd.jpg
+    video: https://video.twimg.com/amplify_video/2105679642275495936/vid/avc1/320x568/H8s8NtF0oW3TDCSF.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2105679642275495936/vid/avc1/720x1280/FcZM23NI72_m16yr.mp4?tag=29
+  metrics:
+    bookmarks: 143
+    likes: 131
+    views: 44240
+- id: 7998l201-978451
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Morning POV of fixing her misbuttoned shirt
+  title_zh: 清晨第一视角：帮她重系衬衫扣子
+  url: https://x.com/7998l201/status/2106398601324978451
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-03'
+  description: 'A single handheld 10-second take from her partner''s point of view: a young woman in an oversized white shirt has a wrong button redone, then leans in to kiss his cheek. Made with Muse from a second-by-second Chinese prompt.'
+  description_zh: 10 秒手持一镜，恋人视角：穿超大白衬衫的女生让对方帮忙重系扣错的扣子，接着凑过来亲了一下脸颊。提示词按秒用中文写成，Muse 一次生成。
+  craft: Write two-to-three-second beats with one small reaction each, and ask for ordinary phone footage with slight breathing shake instead of cinematic blur.
+  craft_zh: 两三秒一拍，每拍写一个小反应；要普通手机录像的轻微呼吸感，不要电影浅景深。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  - vertical
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106398427294932993/img/Ep9DqyHcx7_8W4Ak.jpg
+    video: https://video.twimg.com/amplify_video/2106398427294932993/vid/avc1/320x568/HZocT0ssc7I2N4mH.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106398427294932993/vid/avc1/720x1280/yThq9V6wuv-EH9va.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 111
+    views: 21818
+- id: 7998l201-457928
+  model: muse-video
+  version: ''
+  category: history
+  mode: text
+  access: post
+  title: Painted Tang poet gazing from a city tower
+  title_zh: 古风画卷里的咸阳城楼怀古
+  url: https://x.com/7998l201/status/2105634195863457928
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-01'
+  description: A robed scholar looks from an old tower over the river, reeds and ruined palaces as a storm gathers, following a classic Tang poem. Generated with Muse from a text prompt in five ten-second parts.
+  description_zh: 照着许浑《咸阳城东楼》做的古风彩绘短片：文士登上城楼，看渭水、芦苇和秦汉旧苑，山雨欲来。用 Muse 纯文字生成，提示词分五段、每段十秒。
+  craft: Fix the style and character rules up front, give each couplet its own ten-second part, and ban on-screen text so captions go in later.
+  craft_zh: 画风和人物设定先统一写好，一联诗配一段十秒画面，画面禁止出字，字幕留到后期加。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105633414774951936/img/Rf_ezkMyRL1KXCVx.jpg
+    video: https://video.twimg.com/amplify_video/2105633414774951936/vid/avc1/320x568/Aw7TWI4-la5jx5dN.mp4?tag=29
+    duration: 50
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2105633414774951936/vid/avc1/720x1280/_kBg3sQXNCiUjV8u.mp4?tag=29
+  metrics:
+    bookmarks: 30
+    likes: 22
+    views: 9677
+- id: cgnot996-350754
+  model: muse-video
+  version: ''
+  category: music
+  mode: refs
+  access: partial
+  title: Ink-wash music video retelling the Xuandi legend
+  title_zh: 水墨水彩讲述玄帝传说的MV
+  url: https://x.com/cgnot996/status/2108157846005350754
+  author: cgnot996
+  author_name: 铁柱AGI
+  platform: x
+  date: '2026-10-08'
+  description: A watercolor-and-ink music video for the song Xuandi Gong, moving through festive street life and a snake-riding figure above the clouds, rooted in a Jingzhou legend. An agent ran Claude Opus 5.5 to direct it, while Muse generated the pictures and animation.
+  description_zh: 为歌曲《玄帝宫》做的水墨水彩风MV，有市井烟火，也有乘蛇腾云的身影，故事源自荆州的玄帝传说。创作者让 Grok Bot 调用本机 Claude Opus 5.5 编排，图片和动画由 Muse 生成。
+  craft: Start from a reusable end-to-end music video prompt, then add your own reading of the song and the mood you want.
+  craft_zh: 在通用的端到端MV提示词之上，补充你自己对这首歌的理解和想要的感觉。
+  styles:
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108154098436681728/img/tXmcL2f0oA4hcPgh.jpg
+    video: https://video.twimg.com/amplify_video/2108154098436681728/vid/avc1/480x270/DPOyyZY8hQVUA8LN.mp4?tag=29
+    duration: 339
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2108154098436681728/vid/avc1/1280x720/2TO_OS9mpXAN9Gbo.mp4?tag=29
+  metrics:
+    bookmarks: 19
+    likes: 22
+    views: 2667
+- id: 7998l201-561412
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: refs
+  access: post
+  title: 'POV date: she leaves a lipstick kiss on lens'
+  title_zh: 第一视角：隔着镜头亲出口红印
+  url: https://x.com/7998l201/status/2107277645419561412
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-06'
+  description: A ten-second first-person vertical clip in which a woman leans in, kisses the lens, leaves a soft lipstick print and playfully refuses to let it be wiped away. It is a single Muse generation with a character reference and spoken lines.
+  description_zh: 10秒竖屏第一视角短片：女生凑过来亲了一下镜头，画面上糊出一个唇印，她笑着不让对方擦。由 Muse 一次生成，用角色参考图固定长相，带现场对白。
+  craft: Define the camera as the partner's eyes and let only a hand or forearm enter frame, so the first-person illusion holds.
+  craft_zh: 把镜头设定为对方的眼睛，只让手或小臂偶尔入画，第一视角才不会穿帮。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - dialogue
+  - vertical
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107277602683817984/img/boMuddVEgS8sURdL.jpg
+    video: https://video.twimg.com/amplify_video/2107277602683817984/vid/avc1/320x568/Tvz2o0mycN2JiKRk.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2107277602683817984/vid/avc1/720x1280/SmzAOYevSNRcrWhB.mp4?tag=29
+  metrics:
+    bookmarks: 18
+    likes: 22
+    views: 4102
+- id: supereasyit-023217
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: A woman's quiet ferry crossing, shot like film
+  title_zh: 渡轮上独自出神的女孩，胶片情绪片
+  url: https://x.com/supereasyit/status/2115445144636023217
+  author: supereasyit
+  author_name: 山上有松
+  platform: x
+  date: '2026-10-28'
+  description: Slatted shadows fall across a woman's face in a ferry cabin; later she watches another ferry from the rail and wanders along the deck. The creator says Muse produced it straight from a short prompt shared in the comments.
+  description_zh: 渡轮船舱里，条纹光影落在一个女孩脸上；随后她靠着栏杆看远处另一艘渡轮，又沿着甲板走远。作者说是 Muse 直出，提示词不长，放在评论区。
+  craft: Striped window light, open sea and unposed from-behind framing carry mood without a line of dialogue.
+  craft_zh: 条纹窗光、开阔海面和背后跟拍，不用一句台词情绪就到了。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115445100218298368/img/czhQQ0Ke3kr1-CTH.jpg
+    video: https://video.twimg.com/amplify_video/2115445100218298368/vid/avc1/480x270/0c4yU0irwcH45Yb4.mp4?tag=29
+    duration: 28
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2115445100218298368/vid/avc1/1280x720/IXpSdHEfPnYyuc3i.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 21
+    views: 2486

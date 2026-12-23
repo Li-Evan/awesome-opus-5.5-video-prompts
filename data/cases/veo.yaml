@@ -1240,3 +1240,319 @@ entries:
     bookmarks: 42
     likes: 77
     views: 3798
+- id: salmaaboukarr-839573
+  model: veo
+  version: '3'
+  category: launch
+  mode: text
+  access: partial
+  title: Clear suitcase fills with smoke and turns yellow
+  title_zh: 透明行李箱灌满黄烟后变成黄色
+  url: https://x.com/Salmaaboukarr/status/1946929763030839573
+  author: Salmaaboukarr
+  author_name: Salma
+  platform: x
+  date: '2025-07-20'
+  description: Under a studio softbox, yellow smoke billows inside a clear ribbed suitcase until the shell turns solid yellow and the last puffs drift away. A Veo 3 product-ad test, with the prompt shared under the post.
+  description_zh: 纯白棚拍、顶上一盏柔光灯，黄色烟雾在透明拉杆箱里翻涌，最后箱体变成实心的黄色，余烟向四周散开。这是作者用 Veo 3 做的产品广告测试，提示词放在帖子下面。
+  craft: Let colored smoke fill a clear shell and become the product's color, so the reveal reads as a transformation.
+  craft_zh: 让彩色烟雾灌满透明外壳、变成产品本身的颜色，揭幕就成了一次变身。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1946929304631148544/img/DXl36UhsSdVGji9W.jpg
+    video: https://video.twimg.com/amplify_video/1946929304631148544/vid/avc1/476x270/sbGPkjG4WooDrAtQ.mp4?tag=21
+    duration: 8
+    width: 1920
+    height: 1088
+    video_hd: https://video.twimg.com/amplify_video/1946929304631148544/vid/avc1/1270x720/P8b35T9X312VjQU6.mp4?tag=21
+  metrics:
+    bookmarks: 2370
+    likes: 2427
+    views: 278460
+- id: iamemily2050-938275
+  model: veo
+  version: '3'
+  category: ugc
+  mode: text
+  access: post
+  title: Yeti Films a Selfie Vlog in the Forest
+  title_zh: 雪怪在森林里举自拍杆拍 Vlog
+  url: https://x.com/IamEmily2050/status/1940631726507938275
+  author: IamEmily2050
+  author_name: Emily
+  platform: x
+  date: '2025-07-03'
+  description: A shaggy white Yeti in a roomy T-shirt holds a phone on a stick and chatters to camera, ending in a scream. Veo 3 Fast generated it from a JSON prompt that spells out shot, subject, scene and lighting.
+  description_zh: 一只毛茸茸的白色雪怪穿着宽大 T 恤，举着自拍杆对镜头说个不停，最后一声尖叫。由 Veo 3 Fast 生成，提示词用 JSON 分别写清镜头、主体、场景和光线。
+  craft: Splitting the prompt into JSON blocks for camera, subject, scene and lighting keeps a vlog shot consistent.
+  craft_zh: 把镜头、主体、场景、光线拆成 JSON 分块写，Vlog 画面更稳定。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1940631694110810113/pu/img/c67vr_F6Dgklap5a.jpg
+    video: https://video.twimg.com/ext_tw_video/1940631694110810113/pu/vid/avc1/480x270/kE1aX05cQKDprYaS.mp4?tag=12
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1940631694110810113/pu/vid/avc1/1280x720/DB2GBB-zErCurZjt.mp4?tag=12
+  metrics:
+    bookmarks: 1237
+    likes: 823
+    views: 68906
+- id: fujimoto_hina-372359
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: text
+  access: post
+  title: Cocoa Pod Transforms Into a Finished Chocolate Bar
+  title_zh: 可可果一路变成巧克力的广告短片
+  url: https://x.com/Fujimoto_hina/status/2094803500488372359
+  author: Fujimoto_hina
+  author_name: Aegon
+  platform: x
+  date: '2026-09-01'
+  description: A 10-second Veo 3.1 food commercial moves from a rain-beaded cocoa pod through swirling beans and molten chocolate to a hand lifting the finished bar.
+  description_zh: Veo 3.1 生成的 10 秒食品广告：从挂着雨珠的可可果，到漩涡里的可可豆和融化的巧克力，最后一只手拿起成品。
+  craft: A JSON brief with timecoded shot types packs a whole origin story into ten seconds.
+  craft_zh: 用 JSON 按时间码写清每个镜头的类型，10 秒就能讲完一个产品的来历。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - timeline
+  - slowmo
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094803438379184128/img/YNSmgwsvvJgccIN6.jpg
+    video: https://video.twimg.com/amplify_video/2094803438379184128/vid/avc1/480x270/WQ2yQb6ckylb_i-d.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2094803438379184128/vid/avc1/1280x720/2toDo6x6NPyqWcVy.mp4?tag=29
+  metrics:
+    bookmarks: 58
+    likes: 79
+    views: 2847
+- id: iamemily2050-724371
+  model: veo
+  version: '3'
+  category: social
+  mode: text
+  access: post
+  title: Winking claw pose copied by a pixel sidekick
+  title_zh: 女生眨眼比爪爪，像素小人跟着学
+  url: https://x.com/IamEmily2050/status/1941717275628724371
+  author: IamEmily2050
+  author_name: Emily
+  platform: x
+  date: '2025-07-06'
+  description: A woman in a white shirt and black tie throws a claw pose and winks as a blushing pixel creature pops into the corner and mimics her. Made with Veo 3 Fast from a JSON prompt with dialogue and sound cues.
+  description_zh: 穿白衬衫黑领带的女生比出爪爪手势并眨眼，角落冒出红脸蛋的像素小家伙跟着模仿。用 Veo 3 Fast 按 JSON 提示词生成，台词和音效都写在里面。
+  craft: Ask the pixel character to mirror the performer's gesture, locking two art styles to one beat.
+  craft_zh: 让像素角色照抄真人动作，两种画风就卡在同一个点上。
+  styles:
+  - photoreal
+  - pixel
+  techniques:
+  - structured
+  - dialogue
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1941717257475751936/pu/img/q9d0JOMsOf7cLESe.jpg
+    video: https://video.twimg.com/ext_tw_video/1941717257475751936/pu/vid/avc1/480x270/JcjOM-YvBQR1Gimo.mp4?tag=12
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1941717257475751936/pu/vid/avc1/1280x720/TRKXjT7ya29ytWbD.mp4?tag=12
+  metrics:
+    bookmarks: 289
+    likes: 298
+    views: 40183
+- id: azed_ai-871273
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Gesture ripples across a neon high-rise apartment
+  title_zh: 霓虹高空公寓里隔空划出光波涟漪
+  url: https://x.com/azed_ai/status/1966509746107871273
+  author: azed_ai
+  author_name: Amira Zairi
+  platform: x
+  date: '2025-09-12'
+  description: A person in sleek loungewear touches thin air in a glass home above a cyberpunk city, sending rings of light outward. The full Veo 3 JSON prompt is shared in the post.
+  description_zh: 身穿利落居家服的人在俯瞰赛博都市的玻璃公寓里隔空一点，光环层层扩散。帖子里公开了完整的 Veo 3 JSON 提示词。
+  craft: A JSON shot sheet that assigns a lens to each beat (24mm room, 50mm orbit, 90mm macro) steers coverage.
+  craft_zh: 用 JSON 给每段镜头指定焦段（24mm 全景、50mm 环绕、90mm 微距），景别控制更准。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - structured
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1966509694790606848/img/42rMq1pIM3SPw3Rq.jpg
+    video: https://video.twimg.com/amplify_video/1966509694790606848/vid/avc1/480x270/isYqN0nddFppAwO9.mp4?tag=14
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1966509694790606848/vid/avc1/1280x720/9zTimYePzgglYO27.mp4?tag=14
+  metrics:
+    bookmarks: 249
+    likes: 311
+    views: 23141
+- id: charaspowerai-649943
+  model: veo
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Panicking bee races through a crowded university hallway
+  title_zh: 慌张蜜蜂狂飙穿过大学走廊
+  url: https://x.com/CharaspowerAI/status/1970163711185649943
+  author: CharaspowerAI
+  author_name: Pierrick Chevallier | IA
+  platform: x
+  date: '2025-09-22'
+  description: The camera rides just behind an oversized bee as it tears down a school corridor, students smearing past through a fisheye lens. The creator shares it as structured JSON for Veo 3, run through Leonardo.
+  description_zh: 镜头紧贴在一只大蜜蜂身后，它在学校走廊里狂飞，两旁学生在鱼眼镜头下糊成一片。提示词以 JSON 结构给出，在 Leonardo 平台上用 Veo 3 生成。
+  craft: Break a chaotic point-of-view shot into separate fields for composition, lens, frame rate and camera movement.
+  craft_zh: 把构图、镜头、帧率和运镜拆成独立字段，混乱的主观视角也能控得很准。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1970163682039431171/pu/img/vfmWcckcdBK4AvuV.jpg
+    video: https://video.twimg.com/ext_tw_video/1970163682039431171/pu/vid/avc1/480x270/I6-xfuz3vn8eHPv0.mp4?tag=12
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/1970163682039431171/pu/vid/avc1/1280x720/5rIzcWemSLAdawOv.mp4?tag=12
+  metrics:
+    bookmarks: 232
+    likes: 280
+    views: 25349
+- id: heyglif-238817
+  model: veo
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Soot-stained hands typing on a burning keyboard
+  title_zh: 敲击燃烧键盘的双手微距
+  url: https://x.com/heyglif/status/1947035392496238817
+  author: heyglif
+  author_name: GLIF
+  platform: x
+  date: '2025-07-20'
+  description: An extreme close-up of grimy hands typing while each key flares, smokes and cools back to a glow. Lens, grain, lighting and action are all spelled out as a JSON prompt for Veo 3.
+  description_zh: 沾满烟灰的双手在键盘上敲击，每按一下键帽就燃起、冒烟、再冷却成暗红。焦距、胶片颗粒、光线和动作全写进一份给 Veo 3 的 JSON 提示词。
+  craft: Break the prompt into JSON blocks for shot, subject, scene and visual details, including lens and grain.
+  craft_zh: 把提示词按镜头、主体、场景、画面细节拆成 JSON 字段，连焦距和颗粒都写明。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - slowmo
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1947033507596775424/img/jCRRdHFBBcBGHMb8.jpg
+    video: https://video.twimg.com/amplify_video/1947033507596775424/vid/avc1/480x270/2s3G2kG1D62UAAiX.mp4?tag=21
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1947033507596775424/vid/avc1/1280x720/axgxGStXW-18skeX.mp4?tag=21
+  metrics:
+    bookmarks: 458
+    likes: 389
+    views: 76555
+- id: iamemily2050-589314
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: post
+  title: Woman lifts an arc of golden light
+  title_zh: 黑衣女子托起一道金色光弧
+  url: https://x.com/IamEmily2050/status/1968877704876589314
+  author: IamEmily2050
+  author_name: Emily
+  platform: x
+  date: '2025-09-19'
+  description: On a black stage with drifting dust, a woman in a long dark dress holds a glowing crescent of light overhead. The creator ran a JSON prompt on Veo 3 Fast in the Gemini app.
+  description_zh: 漆黑舞台上浮着微尘，身穿黑色长裙的女子把一道发光的新月弧托过头顶。用 Gemini 应用里的 Veo 3 Fast 跑 JSON 提示词生成。
+  craft: Split the brief into shot, subject and scene blocks in JSON, and ask to hold the last frames so autoplay loops cleanly.
+  craft_zh: 用 JSON 把镜头、主体、场景分块写，并要求末尾几帧定住，方便干净地循环播放。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - structured
+  - camera
+  - loop
+  tools:
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1968877679773720576/pu/img/uzgZwyO7BpYJnOgB.jpg
+    video: https://video.twimg.com/ext_tw_video/1968877679773720576/pu/vid/avc1/480x270/QflIwmvo_CVt5cv8.mp4?tag=12
+    duration: 8
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/1968877679773720576/pu/vid/avc1/1280x720/8kSa6dLNV1J1bB83.mp4?tag=12
+  metrics:
+    bookmarks: 194
+    likes: 327
+    views: 22030
+- id: azed_ai-939993
+  model: veo
+  version: '3'
+  category: action
+  mode: text
+  access: post
+  title: Squad wakes sleeping ice beasts under the aurora
+  title_zh: 极光下的小队惊醒冰原巨兽
+  url: https://x.com/azed_ai/status/1969079543286939993
+  author: azed_ai
+  author_name: Amira Zairi
+  platform: x
+  date: '2025-09-19'
+  description: Soldiers cross a frozen ridge strewn with wreckage, spot creatures curled around a ruined mech carrier, then scatter as red eyes open and the pack charges. A Veo 3 shot made in the Gemini app.
+  description_zh: 士兵穿过布满残骸的冰脊，发现巨兽盘踞在损毁的机甲运输车旁，红眼睁开后兽群猛冲，小队四散应战。用 Veo 3 在 Gemini 应用生成。
+  craft: Write tension as a chain of reactions (a raised scope, one creature's eyes lighting, ice cracking) with a camera that tracks forward then lifts at the climax.
+  craft_zh: 把紧张写成连锁反应：有人举镜观察、一头巨兽睁眼发光、冰面开裂，镜头先前推，高潮时拉起。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  tools:
+  - gemini-app
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1969079489583071233/img/Mt68z8g9bYD5Npz_.jpg
+    video: https://video.twimg.com/amplify_video/1969079489583071233/vid/avc1/480x270/qmeVtjzkfzTam5lg.mp4?tag=14
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1969079489583071233/vid/avc1/1280x720/KN440rISd9Ato-Kj.mp4?tag=14
+  metrics:
+    bookmarks: 72
+    likes: 153
+    views: 8363

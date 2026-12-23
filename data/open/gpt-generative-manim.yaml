@@ -1,0 +1,32 @@
+model: gpt
+source_name: Generative Manim benchmark and datasets
+source_url: https://github.com/marcelo-earth/generative-manim
+license: Apache-2.0
+license_url: https://github.com/marcelo-earth/generative-manim/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gpt-generative-manim-001
+  title: Chaotic double pendulum that traces its path
+  title_zh: 画出轨迹的混沌双摆
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Fixes every colour (orange balls, white rods, blue trail, black ground), leaving only the physics to solve.
+  note_zh: 颜色全部写死（橙球、白杆、蓝色轨迹、黑底），剩下要解决的只有物理。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/datasets/physics-01.jsonl#L4
+  prompt: Make a video of a double pendulum with orange balls and white rods on a black background. Animate the pendulum swinging in a chaotic motion, and show blue lines tracing its path.
+  prompt_zh: 做一段黑色背景上的双摆视频，小球为橙色、连杆为白色。让摆做混沌运动，并用蓝线画出它的轨迹。
+- id: gpt-generative-manim-002
+  title: Light rays bending through two lenses
+  title_zh: 光线穿过两种透镜发生折射
+  category: explainer
+  styles:
+  - motion
+  techniques: []
+  note: Puts a convex and a concave lens in one video for comparison and assigns each element its own colour.
+  note_zh: 凸透镜和凹透镜放进同一段视频对照，并给每类元素指定颜色。
+  url: https://github.com/marcelo-earth/generative-manim/blob/1c29130b516ffa492914b63be3049a6c92716a1d/datasets/physics-01.jsonl#L36
+  prompt: Create a video showing light rays passing through a convex and a concave lens on a black background. Show how the rays bend as they pass through the lenses. Use purple for the rays and yellow for the lenses.
+  prompt_zh: 做一段视频：黑色背景上，光线分别穿过一个凸透镜和一个凹透镜，展示光线经过透镜时如何弯折。光线用紫色，透镜用黄色。

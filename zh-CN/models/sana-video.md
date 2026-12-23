@@ -60,7 +60,27 @@ non_diegetic_music: N/A
 
 [官方提示指南 ↗](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5#prompt-format) · [SANA-Video ↗](https://nvlabs.github.io/Sana/Video25/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 关键词开头的逆光森林人像
+
+开头用逗号列出光线和构图关键词，后面再用完整句子写人物。
+
+```text
+Evening, backlight, side lighting, soft light, high contrast, mid-shot, centered composition, clean solo shot, warm color. A young Caucasian man stands in a forest, golden light glimmers on his hair as sunlight filters through the leaves. He wears a light shirt, wind gently blowing his hair and collar, light dances across his face with his movements. The background is blurred, with dappled light and soft tree shadows in the distance. The camera focuses on his lifted gaze, clear and emotional.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+傍晚，逆光，侧光，柔光，高对比，中景，居中构图，干净的单人镜头，暖色调。一名年轻白人男子站在森林里，阳光透过树叶洒下，金色光线在他发间闪烁。他穿着浅色衬衫，风轻轻吹动他的头发和衣领，光影随着他的动作在脸上舞动。背景虚化，远处是斑驳的光和柔和的树影。镜头聚焦在他抬起的目光上，清澈而动情。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers SANA-Video docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/sana_video.md?plain=1#L156) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 后厨里主厨和副厨一问一答
 
@@ -166,6 +186,114 @@ non_diegetic_music: N/A
 
 <sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T14_g20144.mp4)</sub>
 
+### 彩色烟雾环绕中的女子
+
+短提示词配方：主体、特效、光线，再写景别和焦点。
+
+```text
+A woman surrounded by swirling smoke of vibrant colors, warm light bathing her figure. Medium shot, soft focus.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一名女子周身缭绕着彩色烟雾，暖光洒在她身上。中景，柔焦。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 船甲板上回眸的动画少女
+
+先定风格，再依次写主体、背景和构图，三句话搞定。
+
+```text
+Japanese animated film style, a young woman standing on a ship's deck, looking back at the camera with a serene expression. The background shows the ocean and sky stretching out behind her. Medium shot focusing on her profile.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+日本动画电影风格，一位年轻女子站在船甲板上，回头看向镜头，神情恬静。背景是她身后延展开的海天。中景，聚焦她的侧脸。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L4) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 东京小巷里冲向镜头的粉色小猪
+
+朝镜头冲来的动作加上 “Close-up, dynamic shot”，两句话就有冲击力。
+
+```text
+A lively pink pig running swiftly towards the camera in a bustling Tokyo alleyway, surrounded by neon lights and signs. Close-up, dynamic shot.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一头活泼的粉色小猪在热闹的东京小巷里朝镜头飞奔过来，周围是霓虹灯和招牌。特写，动感镜头。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L8) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 穿牛仔裤的玩具机器人漫步南极
+
+用穿着、步态、表情和广角尺度，把反差组合写得具体可信。
+
+```text
+A toy robot in blue jeans and a white t-shirt leisurely walking in Antarctica as the sun sets beautifully. The robot has a friendly expression, moving with smooth steps. Wide shot capturing the vast icy landscape and colorful sky.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个穿蓝色牛仔裤和白色 T 恤的玩具机器人在南极悠闲地散步，身后是美丽的日落。机器人表情友好，步伐平稳。远景镜头，展现辽阔的冰原和绚丽的天空。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/video_prompts_samples.txt?plain=1#L10) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 蓝天下的日用品之雨
+
+超现实点子配清晰的运镜：先鸟瞰，再缓缓下摇到一件落地的物品。
+
+```text
+A surreal and dreamlike sequence where thousands of random everyday objects fall from a clear blue sky against a vast open landscape. Objects such as umbrellas, bicycles, books, and toys descend gracefully, creating a chaotic yet harmonious rain of items. The camera captures this magical scene from a bird's-eye view, slowly tilting down to focus on a single object landing softly on the ground. The objects vary in size, shape, and color, adding vibrant detail to the composition. The video maintains a continuous flow of falling objects throughout, emphasizing their natural motion and the serene beauty of the moment.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段超现实、梦幻般的画面：成千上万件各式日常物品从晴朗蓝天落向辽阔的旷野。雨伞、自行车、书本、玩具等优雅地下落，形成一场杂乱又和谐的物品之雨。镜头以鸟瞰视角拍下这奇幻一幕，缓缓下摇，聚焦一件轻轻落地的物品。这些物品大小、形状、颜色各异，为构图增添鲜活细节。视频从头到尾保持物品持续下落，突出它们自然的运动和此刻的静美。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/longsana_val.txt?plain=1#L4) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 弯角棕牛慢动作飞奔
+
+图生视频：低角度加慢动作，让奔牛几乎像腾空。
+
+```text
+A majestic brown cow with large curved horns gallops across a dusty field under a clear blue sky. The cow's powerful strides kick up clouds of dust, creating a dynamic sense of motion. The camera captures the animal from a low angle, emphasizing its imposing presence against the vast, open landscape. The sunlight highlights the cow's glossy coat, adding depth and vibrancy to the scene. A slow-motion effect enhances the fluidity of the cow's movement, making it appear almost airborne.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一头长着巨大弯角的雄健棕牛在晴朗蓝天下飞奔过尘土飞扬的田野。牛有力的步伐扬起团团尘土，动感十足。镜头从低角度拍摄，用辽阔的旷野衬出它威风的身姿。阳光照亮它油亮的皮毛，为画面增添层次与鲜活。慢动作让牛的动作更加流畅，几乎像腾空飞起。
+```
+
+</details>
+
+<sub>[SANA-Video and LongSANA sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sample_i2v.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ### 夕阳下喷火的霸王龙
 
 单个固定镜头：力量感全靠主体；声音和音乐各有单独字段。
@@ -256,7 +384,15 @@ integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全
 
 <sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T22_s6022.mp4)</sub>
 
-## 社区案例（2）
+## 社区案例（3）
+
+### ⚡ 动作与特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/1972865626399285693"><img src="https://pbs.twimg.com/amplify_video_thumb/1972865558258630656/img/JkzdEUOmu9o962vA?format=webp&amp;name=small" alt="沙漠里三枚火箭齐齐升空" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-285693&amp;lang=zh">沙漠里三枚火箭齐齐升空</a></b><br><sub>SANA-Video · @xieenze_jr · 🔖 65</sub><br>三枚火箭在橙色烟尘与火焰中同时升空，旁边停着卡车，远处是群山。这是 SANA-Video 发布时放出的样片。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### ✨ 动效设计与作品集
 

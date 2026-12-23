@@ -42,7 +42,7 @@ motion_text: [Shot 1] Static Shot. <Subject 1>, [same look]. [One action] and ho
 
 [Official guide ↗](https://github.com/OpenSenseNova/SenseNova-Realita/blob/main/docs/prompt_switching.md) · [SenseNova-Realita ↗](https://www.sensenova.ai/realita)
 
-## Community cases (3)
+## Community cases (4)
 
 ### 🚀 Product Launches and Ads
 
@@ -56,7 +56,7 @@ motion_text: [Shot 1] Static Shot. <Subject 1>, [same look]. [One action] and ho
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/kiAI_stable/status/2132311112205152542"><img src="https://pbs.twimg.com/amplify_video_thumb/2132310914594742272/img/vs2xhgZkkYORgQ6j?format=webp&amp;name=small" alt="One illustration becomes a talking snow fairy" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kiai_stable-152542">One illustration becomes a talking snow fairy</a></b><br><sub>SenseNova-Realita 1.0 · @kiAI_stable · 🔖 3</sub><br>An anime snow fairy made from a single illustration, shown in the corner, talks and gestures for 23 seconds. The creator says they gave SenseNova-Realita the picture and a Japanese TTS voice and directed motions in 0.7-second steps, rendering in about 2.5 minutes on one cloud RTX PRO 6000.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/kiAI_stable/status/2132311112205152542"><img src="https://pbs.twimg.com/amplify_video_thumb/2132310914594742272/img/vs2xhgZkkYORgQ6j?format=webp&amp;name=small" alt="One illustration becomes a talking snow fairy" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kiai_stable-152542">One illustration becomes a talking snow fairy</a></b><br><sub>SenseNova-Realita 1.0 · @kiAI_stable · 🔖 3</sub><br>An anime snow fairy made from a single illustration, shown in the corner, talks and gestures for 23 seconds. The creator says they gave SenseNova-Realita the picture and a Japanese TTS voice and directed motions in 0.7-second steps, rendering in about 2.5 minutes on one cloud RTX PRO 6000.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sensetime_ai-644838">Virtual performer changes moves on live commands</a></b><br><sub>SenseNova-Realita · @SenseTime_AI · ♥ 1</sub><br>A digital dancer in a white top and pink shorts shifts poses as new instructions appear above her. SenseTime uses it to show SenseNova-Realita changing motion in under a second.</td><td width="33%"></td>
 </tr>
 </table>
 

@@ -34,7 +34,7 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>HappyHorse</h1>
 <p class="sum">Makes 3-15 s videos with sound from text, a first frame or up to nine reference images; video editing still runs on 1.0. Alibaba Cloud&#x27;s docs now recommend the newer HappyWan first.</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=happyhorse">See all 16 cases in the gallery</a><a href="https://www.happyhorse.com" target="_blank" rel="noopener">HappyHorse ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=happyhorse">See all in the gallery: 16 cases + 1 official sample</a><a href="https://www.happyhorse.com" target="_blank" rel="noopener">HappyHorse ↗</a></div>
 <table><tr><td>Latest</td><td>1.1</td></tr><tr><td>Released</td><td>2026-06-16</td></tr><tr><td>Where to use</td><td>Alibaba Cloud Model Studio API, or happyhorse.com</td></tr><tr><td>Pricing</td><td>Beijing API: ¥0.45 / ¥0.9 / ¥1.2 per second (480p / 720p / 1080p)</td></tr><tr><td>Clip length</td><td>3-15 s</td></tr><tr><td>Resolution</td><td>480p, 720p or 1080p, 24 fps</td></tr><tr><td>Sound</td><td>Generated with the video</td></tr><tr><td>Inputs</td><td>Text only, Image to video, Multiple references, Video editing</td></tr></table>
 <p class="sum">Video editing uses the 1.0 model: input of 3-60 s, output of 3-15 s. happyhorse.com shows an upgrade prompt pointing to HappyWan.</p>
 <h2>How to prompt HappyHorse</h2>
@@ -45,6 +45,24 @@ Sound: [ambience and effects].
 With references: the [person] in [Image 1] [action] in the [place] of [Image 2].</span></div>
 <h3>Do</h3><ul><li>Refer to references as [Image 1], [Image 2] in upload order and name what is in each, e.g. “the woman in the red dress in [Image 1]”.</li><li>Set ratio, resolution and length in the request settings, not only in the prompt.</li><li>Use clear reference images: at least 400 px on the short side, ideally 720p or more.</li><li>For image-to-video, write what happens next; the frame shape follows your first image.</li><li>Set watermark to false if you do not want the default “Happy Horse” mark.</li><li>Put spoken lines in quotes and say who speaks (general practice).</li></ul>
 <h3>Avoid</h3><ul><li>Prompts longer than 5,000 characters (2,500 Chinese); the rest is cut off.</li><li>Small, blurry or heavily compressed reference images.</li><li>Asking for more than 15 s in one clip.</li></ul>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Rooftop hello from a pink-haired schoolgirl</summary><div class="pre"><button type="button">Copy</button><span>昼休みの学校の屋上、青空と白い雲、風が心地よい。
+桜色のロングヘアの少女がフェンスに寄りかかり、こちらを見て笑っている。
+
+少女が手を振り、カメラがゆっくり寄る。
+[少女、ネイティブな日本語、明るく元気な若い女性声、嬉しそう] 言う：
+「ねえ！来てくれたんだ！」
+
+背景に風の音、遠くで校庭のざわめき、明るいピアノの BGM。
+映画級質感、キャラの顔・髪・制服が変わらない。</span></div><details><summary>English translation</summary><div class="pre"><button type="button">Copy</button><span>School rooftop at lunch break, blue sky and white clouds, a pleasant breeze.
+A girl with long cherry-blossom-pink hair leans on the fence, looking this way and smiling.
+
+The girl waves; the camera slowly moves closer.
+[Girl, native Japanese, bright and lively young female voice, happy] says:
+“Hey! You came!”
+
+Wind in the background, distant bustle from the schoolyard, cheerful piano music.
+Film-quality texture; the character&#x27;s face, hair and uniform stay unchanged.</span></div></details><p><small>Alibaba Cloud Model Studio skills · Apache-2.0 · <a href="https://github.com/modelstudioai/skills/blob/4945a1b823a33f47615b18abcd87e9d7f8623389/skills/happyhorse-prompt-studio/SKILL.md?plain=1#L412" target="_blank" rel="noopener">↗</a></small></p></details>
 <h2>Community cases (16)</h2>
 <div class="g">
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-ysvws404j6m"><img src="https://i.ytimg.com/vi/ySVWS404J6M/maxresdefault.jpg" alt="" loading="lazy"><b>A Boy Made of Newspaper Drifts Through a Dream</b><small>@brainbustertv5179 · <span style="white-space:nowrap">2026-08-06</span></small></a>
@@ -55,11 +73,11 @@ With references: the [person] in [Image 1] [action] in the [place] of [Image 2].
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1medgbje1j"><img src="https://i1.hdslb.com/bfs/archive/65ab8fe8f01694561af72e24bd5bdc975abe539e.jpg@640w.webp" alt="" loading="lazy"><b>Absurd forum jokes staged like 90s Hong Kong cinema</b><small>火花狐狸 · <span style="white-space:nowrap">2026-05-08</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithjessica-226113"><img src="https://pbs.twimg.com/amplify_video_thumb/2079355458398396416/img/IDVISZwvZ3Ujbq9c?format=webp&amp;name=small" alt="" loading="lazy"><b>Stone statues wake up to play football</b><small>@AIwithJessica · <span style="white-space:nowrap">2026-07-20</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-bma1lofflae"><img src="https://i.ytimg.com/vi/Bma1loFFlAE/maxresdefault.jpg" alt="" loading="lazy"><b>Old Horse Breeder and Wild Stallion on the Steppe</b><small>@GHOSTENGINEFILMS · <span style="white-space:nowrap">2026-06-23</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-436632"><img src="https://pbs.twimg.com/amplify_video_thumb/2085703289014820864/img/-bUctPJ8i6LxLi_P?format=webp&amp;name=small" alt="" loading="lazy"><b>Old-iPhone look: waiting at a seaside bus stop</b><small>@Just_sharon7 · <span style="white-space:nowrap">2026-08-07</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ek9ebcevg"><img src="https://i1.hdslb.com/bfs/archive/c1fdbfdc1127614649baad13e2fcacfb15c9d3ae.jpg@640w.webp" alt="" loading="lazy"><b>Deadpan tent strategist answers warlords&#x27; everyday wishes</b><small>泰裤辣C总 · <span style="white-space:nowrap">2026-04-30</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv12vby6cekb"><img src="https://i1.hdslb.com/bfs/archive/873d0325bfe703bd85baed5d3479a772d21e5e34.jpg@640w.webp" alt="" loading="lazy"><b>Seven advanced camera moves shown with HappyHorse</b><small>AIGC作业本NO1 · <span style="white-space:nowrap">2026-08-17</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-985375"><img src="https://pbs.twimg.com/amplify_video_thumb/2081763647085559808/img/GdjwVUH0UwMlkovK?format=webp&amp;name=small" alt="" loading="lazy"><b>Sitcom scene recast with new faces and set</b><small>@umesh_ai · <span style="white-space:nowrap">2026-07-27</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-436632"><img src="https://pbs.twimg.com/amplify_video_thumb/2085703289014820864/img/-bUctPJ8i6LxLi_P?format=webp&amp;name=small" alt="" loading="lazy"><b>Old-iPhone look: waiting at a seaside bus stop</b><small>@Just_sharon7 · <span style="white-space:nowrap">2026-08-07</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4pkfjo1cjvy"><img src="https://i.ytimg.com/vi/4pKFjO1cjVY/maxresdefault.jpg" alt="" loading="lazy"><b>One Courier Sprints Through Five Movie Genres</b><small>@DouglasClemens · <span style="white-space:nowrap">2026-07-01</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-985375"><img src="https://pbs.twimg.com/amplify_video_thumb/2081763647085559808/img/GdjwVUH0UwMlkovK?format=webp&amp;name=small" alt="" loading="lazy"><b>Sitcom scene recast with new faces and set</b><small>@umesh_ai · <span style="white-space:nowrap">2026-07-27</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stonic_ai-862334"><img src="https://pbs.twimg.com/amplify_video_thumb/2071461251335757824/img/gvJ_dF1Va4PjE69e?format=webp&amp;name=small" alt="" loading="lazy"><b>Carousel horse breaks loose and becomes a dragon</b><small>@Stonic_AI · <span style="white-space:nowrap">2026-06-29</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liluocheng13-874938"><img src="https://pbs.twimg.com/amplify_video_thumb/2099025799508860928/img/4M5fJkRBsKbZxZpY?format=webp&amp;name=small" alt="" loading="lazy"><b>Wuxia heroine skims a karst river among petals</b><small>@Zidanstudio777 · <span style="white-space:nowrap">2026-09-13</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diplomeme-575162"><img src="https://pbs.twimg.com/amplify_video_thumb/2087121144738697216/img/gdVXJaR9gHTH3Rdx?format=webp&amp;name=small" alt="" loading="lazy"><b>Phone-style footage of pirates raiding a redcoat ship</b><small>@Diplomeme · <span style="white-space:nowrap">2026-08-11</span></small></a>

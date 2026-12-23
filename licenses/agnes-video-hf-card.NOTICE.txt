@@ -1,0 +1,7 @@
+Agnes-Video-2.0-MoE
+
+This release contains Agnes-Video-2.0-MoE model weights and release documentation.
+
+Agnes-Video-2.0-MoE is based on DaVinci-MagiHuman. We acknowledge the DaVinci-MagiHuman authors and project: https://github.com/GAIR-NLP/daVinci-MagiHuman. The upstream project is licensed under Apache License 2.0; its license and notices apply to upstream-covered materials.
+
+This release does not redistribute pretrained DaVinci-MagiHuman base checkpoints, T5Gemma weights, OmniVAE assets, or Wan2.2 VAE assets. Those components must be obtained separately and remain subject to their own license terms.

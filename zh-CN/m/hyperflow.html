@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/hyperflow.html">
 <meta property="og:title" content="HyperFlow H3 视频提示词、案例与参数">
 <meta property="og:description" content="Video Rebirth 做的 MiniMax H3 加速版，4–8 步出片，提供 INT8 和 GGUF 权重。按文字、首尾帧或最多 12 个参考素材生成 5–15 秒立体声视频。">
-<meta property="og:image" content="https://external-preview.redd.it/YWpzbXdpMnl2azJpMYhC5_PCcLYcls9kZMfjXATEdoxu-FNOPuPNytlnmOqG.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17b2781d20b6e902fcbe226c8ac64f10ba2ec9f7">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2114330231914070016/img/-id25l5Nwnn0QNQW.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
@@ -34,16 +34,24 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>HyperFlow H3</h1>
 <p class="sum">Video Rebirth 做的 MiniMax H3 加速版，4–8 步出片，提供 INT8 和 GGUF 权重。按文字、首尾帧或最多 12 个参考素材生成 5–15 秒立体声视频。</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=hyperflow&amp;lang=zh">在画廊里看这个案例</a><a href="https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash#prompts" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash" target="_blank" rel="noopener">HyperFlow H3 ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=hyperflow&amp;lang=zh">在画廊里看全部：7 个案例 + 1 条官方示例</a><a href="https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash#prompts" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash" target="_blank" rel="noopener">HyperFlow H3 ↗</a></div>
 <table><tr><td>最新版本</td><td>Flash</td></tr><tr><td>发布时间</td><td>2026-11</td></tr><tr><td>哪里能用</td><td>Hugging Face 开放权重；支持 ComfyUI</td></tr><tr><td>价格</td><td>权重免费，自行部署</td></tr><tr><td>单条时长</td><td>5.2–15 秒</td></tr><tr><td>分辨率</td><td>默认 1344×768，24 fps</td></tr><tr><td>声音</td><td>32 kHz 立体声</td></tr><tr><td>输入方式</td><td>纯文字、图生视频、多参考素材</td></tr></table>
 <p class="sum">沿用 MiniMax H3 许可：欧盟、英国、韩国和美国需先经 MiniMax 授权，产品界面要标明“MiniMax H3”。24 GB 显存可跑；并非 MiniMax 官方产品。</p>
 <h2>HyperFlow H3 提示词怎么写</h2>
 <div class="pre"><button type="button">复制</button><span>[场景]里，[主体][动作]。镜头：[运镜]。声音：[台词、音效、环境声]。</span></div>
 <h3>要这样写</h3><ul><li>主体、动作、场景、镜头、声音写进同一条提示词。</li><li>参考素材按顺序叫 &lt;Picture 1&gt;、&lt;Video 1&gt;、&lt;Audio 1&gt;。</li><li>步数：4 步求快，6 步（默认）均衡，8 步求质量。</li></ul>
 <h3>别这样写</h3><ul><li>写负向提示词（模型不用 CFG）。</li><li>只给音频参考，不带任何图片或视频参考。</li></ul>
-<h2>社区案例（1）</h2>
+<h2>官方公开、可直接复制的提示词</h2>
+<details><summary>雨声中厨师推来一碗拉面</summary><div class="pre"><button type="button">复制</button><span>A chef slides a steaming bowl of ramen across a wooden counter; rain taps on the window.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>厨师把一碗热气腾腾的拉面沿木质柜台推过来；雨点敲打着窗户。</span></div></details><p><small>HyperFlow-H3-Flash repository · Apache-2.0 · <a href="https://github.com/Video-Rebirth/hyperflow-h3-flash/blob/dc67ea77de7795a570a41f98dc97e48f66a5828b/README.md?plain=1#L92" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>社区案例（7）</h2>
 <div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=video_rebirth-592422&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2114330231914070016/img/-id25l5Nwnn0QNQW?format=webp&amp;name=small" alt="" loading="lazy"><b>智能体接力续拍的长片版爱丽丝</b><small>@video_rebirth · <span style="white-space:nowrap">2026-10-25</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=video_rebirth-801098&amp;lang=zh"><video src="https://video.twimg.com/amplify_video/2103007773952974848/vid/avc1/476x270/WHmKPm54gnch6VDs.mp4?tag=29#t=5" preload="metadata" muted playsinline></video><b>黑白酒吧里唯一的一抹红裙</b><small>@video_rebirth · <span style="white-space:nowrap">2026-09-24</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=video_rebirth-969078&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2118729547126616064/img/RB74bUo6ImtMmYNR?format=webp&amp;name=small" alt="" loading="lazy"><b>HyperFlow H3 Flash 开源混剪：飞舞、宫殿与歌手</b><small>@video_rebirth · <span style="white-space:nowrap">2026-11-06</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=video_rebirth-098907&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2101007001371484160/img/ur_bEsYRJKpFMnA-?format=webp&amp;name=small" alt="" loading="lazy"><b>HyperFlow 开源混剪：高塔、格斗与舞会</b><small>@video_rebirth · <span style="white-space:nowrap">2026-09-18</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deepforest_inc-244894&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2118802491894902786/img/cIkQSCq21HtSPRF2?format=webp&amp;name=small" alt="" loading="lazy"><b>雨中橱窗人像，25 步对比 6 步</b><small>@DeepForest_Inc · <span style="white-space:nowrap">2026-11-06</span></small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cgpixel23-1y0antl&amp;lang=zh"><img src="https://external-preview.redd.it/YWpzbXdpMnl2azJpMYhC5_PCcLYcls9kZMfjXATEdoxu-FNOPuPNytlnmOqG.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17b2781d20b6e902fcbe226c8ac64f10ba2ec9f7" alt="" loading="lazy"><b>6GB显存跑出维京海滩和海港骑行</b><small>u/cgpixel23 · <span style="white-space:nowrap">2026-11-19</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=video_rebirth-107041&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2104878977819213824/img/aj-ZuYarSIwkd_jU?format=webp&amp;name=small" alt="" loading="lazy"><b>高草荒原上的旅人与远方巨龙</b><small>@video_rebirth · <span style="white-space:nowrap">2026-09-29</span> · 厂商演示</small></a>
 </div>
 <footer>提示词、视频和封面归原作者所有，这里引用并附原帖链接。最后更新于 2026-12-22。</footer>
 </main>

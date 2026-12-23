@@ -245,3 +245,440 @@ entries:
     bookmarks: 1
     likes: 15
     views: 945
+- id: fikkkfx-013508
+  model: p-video
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Moonlit meeting on a seaside promenade at night
+  title_zh: 月光海边步道上的静默相遇
+  url: https://x.com/FikkkFX/status/2132450242260013508
+  author: FikkkFX
+  author_name: Fikkkfx
+  platform: x
+  date: '2026-12-14'
+  description: A night-time mood piece cuts from two people facing each other by the railing to a lone man and a close shot of his upturned face, with moonlight on the water. It was generated with P-Video-2-Pro-Reference.
+  description_zh: 夜色短片从步道上相对而立的两人，切到独行的男子和他仰望夜空的特写，海面铺着月光。用 P-Video-2-Pro-Reference 制作。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132448590991863808/img/-4Akv09vmNO1MauL.jpg
+    video: https://video.twimg.com/amplify_video/2132448590991863808/vid/avc1/472x270/WS23b2dd8ogHw_jK.mp4?tag=29
+    duration: 29
+    width: 2518
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2132448590991863808/vid/avc1/1258x720/5NK-xHTbhijF8hfl.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 18
+    views: 648
+- id: fikkkfx-573976
+  model: p-video
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Muted seaside vignette told through close details
+  title_zh: 用细节特写讲述的灰调海边片段
+  url: https://x.com/FikkkFX/status/2132089980344573976
+  author: FikkkFX
+  author_name: Fikkkfx
+  platform: x
+  date: '2026-12-13'
+  description: Washed-out shots move between a curving stone embankment, close-ups of a young man's face, his hand on a stone ledge and his seated silhouette before a pale sea, a quiet, reflective short built with P-Video-2-Pro-Reference.
+  description_zh: 低饱和画面在弯曲的石砌海堤、年轻男子的面部特写、搭在石台上的手和面向苍白海面的坐姿剪影之间切换，组成一段安静的沉思短片，由 P-Video-2-Pro-Reference 生成。
+  craft: Alternate wide shots of the curving shore with tight shots of a face and a hand, all drained to near monochrome, so stillness itself carries the mood.
+  craft_zh: 弯曲海岸的大全景与脸、手的特写交替，画面压到近乎黑白，让静止本身撑起情绪。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132089489304776704/img/V9q0U5CcNzB2stK3.jpg
+    video: https://video.twimg.com/amplify_video/2132089489304776704/vid/avc1/472x270/tEpBOJIukHCk49cV.mp4?tag=29
+    duration: 29
+    width: 2518
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2132089489304776704/vid/avc1/1258x720/PgD6_EepsUgnA1go.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 16
+    views: 587
+- id: plangtoni-221200
+  model: p-video
+  version: '2'
+  category: music
+  mode: text
+  access: partial
+  title: Blackout dance routine in a neon-lined studio
+  title_zh: 灯带排练室里的黑衣群舞
+  url: https://x.com/PlangtonI/status/2104837932402221200
+  author: PlangtonI
+  author_name: plangtonID
+  platform: x
+  date: '2026-09-29'
+  description: A woman in black leads an ensemble through sharp, rippling moves in a studio striped with white light tubes, set to lyrics the creator wrote. Generated with P-Video-2-Pro, with the prompt in a reply.
+  description_zh: 黑衣女领舞带着舞者们在布满白色灯管的排练室里做出利落、层层扩散的动作，配作者自己写的歌词。用 P-Video-2-Pro 生成，提示词在回复里。
+  craft: Start with one crisp gesture from the lead and let the others answer around it, so group choreography reads as a spreading pulse.
+  craft_zh: 先让领舞做出一个利落动作，其他人再围着回应，群舞就像脉冲一样扩散开。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104824249571848192/img/ieXp20J-Tg4_229V.jpg
+    video: https://video.twimg.com/amplify_video/2104824249571848192/vid/avc1/480x270/-9S316eQfQVJX5jk.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104824249571848192/vid/avc1/1280x720/AYgu7ULb7KhDSf1B.mp4?tag=29
+  metrics:
+    likes: 13
+    views: 1322
+    bookmarks: 0
+- id: moriakungc-065029
+  model: p-video
+  version: ''
+  category: game
+  mode: image
+  access: none
+  title: Mock fantasy RPG with menus and dragon flight
+  title_zh: 虚构奇幻游戏的菜单与骑龙画面
+  url: https://x.com/moriakunGC/status/2084899452545065029
+  author: moriakunGC
+  author_name: Moriakun Studio
+  platform: x
+  date: '2026-08-05'
+  description: A pretend game reveal moves from a title menu to a torchlit loading screen and a dragon ride over hazy forests with a HUD. The creator made the stills with P-Image-Ideogram and animated them with P-Video.
+  description_zh: 一段虚构游戏展示：从标题菜单到火光摇曳的加载页，再到带界面元素的骑龙飞越雾林。静帧用 P-Image-Ideogram 生成，再交给 P-Video 动起来。
+  craft: Design separate stills for poster, menu, loading screen and gameplay before animating, so the fake game feels like a single product.
+  craft_zh: 先分别做好海报、菜单、加载页和游戏画面的静帧，再让它们动起来，假游戏就像一款完整产品。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084894534744637440/img/bzymk8CPeUuQz2_w.jpg
+    video: https://video.twimg.com/amplify_video/2084894534744637440/vid/avc1/460x270/_pY40lSeZrsaBw4M.mp4?tag=29
+    duration: 32
+    width: 1842
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2084894534744637440/vid/avc1/1228x720/XOMdEQjhu7MW03Xr.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 8
+    views: 256
+- id: zeng_wt-970706
+  model: p-video
+  version: '2'
+  category: story
+  mode: text
+  access: none
+  title: Anime girl savors a warm drink at Christmas
+  title_zh: 圣诞街头捧着热饮的动漫少女
+  url: https://x.com/zeng_wt/status/2130301969117970706
+  author: zeng_wt
+  author_name: Zeng 💜
+  platform: x
+  date: '2026-12-08'
+  description: Snow falls as a girl in a red scarf and mittens enjoys a cream-topped drink and beams beneath festive lights and a decorated tree. Made with P-Video-2-Pro.
+  description_zh: 雪花飘落的圣诞街头，围红围巾、戴手套的少女喝着奶油热饮露出笑容，身后是彩灯和装饰好的圣诞树。用 P-Video-2-Pro 制作。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130301804004921345/img/d-g727Se7uE43O_e.jpg
+    video: https://video.twimg.com/amplify_video/2130301804004921345/vid/avc1/480x270/LJT9gIeYbN5hh4pM.mp4?tag=16
+    duration: 35
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130301804004921345/vid/avc1/1280x720/cc2-gldl8AGpM1Kw.mp4?tag=16
+  metrics:
+    likes: 7
+    views: 217
+    bookmarks: 0
+- id: lordartcry-615404
+  model: p-video
+  version: '2'
+  category: worlds
+  mode: refs
+  access: none
+  title: Solarpunk city perched above waterfalls and clouds
+  title_zh: 瀑布云海之上的太阳朋克城市
+  url: https://x.com/lordartcry/status/2122548133993615404
+  author: lordartcry
+  author_name: LordArtCry
+  platform: x
+  date: '2026-11-17'
+  description: A concept film glides from a sleek sailing ship to a white spired city over cascading falls, then to a woman on a terrace above the clouds. Made with P-Video-2-Pro-Reference.
+  description_zh: 概念短片从一艘流线型帆船滑向瀑布之上的白色尖塔城市，再到云层上方露台边的女子。用 P-Video-2-Pro-Reference 制作。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122546919276974080/img/wYBSPxmHh1tWyfra.jpg
+    video: https://video.twimg.com/amplify_video/2122546919276974080/vid/avc1/480x270/ZAJqAzrc6O93S9E0.mp4?tag=29
+    duration: 19
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2122546919276974080/vid/avc1/1280x720/tt9ljNavftwiQ1_H.mp4?tag=29
+  metrics:
+    likes: 6
+    views: 1173
+    bookmarks: 0
+- id: lordartcry-279234
+  model: p-video
+  version: '2'
+  category: launch
+  mode: text
+  access: none
+  title: Modest fashion film jumps from court to desert
+  title_zh: 从球场到沙漠的头纱时装快剪短片
+  url: https://x.com/lordartcry/status/2125082920931279234
+  author: lordartcry
+  author_name: LordArtCry
+  platform: x
+  date: '2026-11-24'
+  description: A fast-cut fashion piece jumps from a woman in a magenta satin hijab and jacket on a court to a skateboard wheel in close-up, a camel loaded with bright boxes beside a black car and a red gown in a wheat field. Made with P-Video-2-Pro and P-Video-Upscale.
+  description_zh: 这支快剪时装短片从球场上戴紫红缎面头巾、穿缎面外套的女子，跳到滑板轮子特写、驮着彩色盒子的骆驼和黑色轿车，再到麦田里的红色长袍。用 P-Video-2-Pro 和 P-Video-Upscale 完成。
+  craft: Put modest garments into sport and street action so the movement of fabric carries the fashion story.
+  craft_zh: 把保守穿搭放进运动和街头动作里，让衣料的摆动来讲时尚。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125082665011564544/img/WHSLEvxwpf1oGJfP.jpg
+    video: https://video.twimg.com/amplify_video/2125082665011564544/vid/avc1/480x270/y2LRiAs2niwwrKrK.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2125082665011564544/vid/avc1/1280x720/HDl-j8OoFqxxW_vH.mp4?tag=29
+  metrics:
+    likes: 6
+    views: 818
+    bookmarks: 0
+- id: danzeronero-349586
+  model: p-video
+  version: '2'
+  category: social
+  mode: refs
+  access: none
+  title: Two kittens scream and sob through movie night
+  title_zh: 两只小猫追剧又尖叫又大哭
+  url: https://x.com/Danzeronero/status/2132096408048349586
+  author: Danzeronero
+  author_name: razornero
+  platform: x
+  date: '2026-12-13'
+  description: A gray and an orange kitten share a couch, fretting aloud at a horror movie and then crying over a sad show. Character references kept them consistent across two 15-second p-video-2 clips that were joined and upscaled.
+  description_zh: 灰猫和橘猫窝在沙发上，看恐怖片时碎碎念惊叫，转头又对着苦情剧掉眼泪。两段 15 秒片段靠角色参考图保持一致，再拼接放大。
+  craft: Reuse the same character references for each separately generated clip, then join them, to keep two characters steady across a longer gag.
+  craft_zh: 每段单独生成时都喂同一套角色参考图，再拼起来，笑点拉长了两只角色也不走样。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132096277756481536/img/eebHbTgJqUhSr_ra.jpg
+    video: https://video.twimg.com/amplify_video/2132096277756481536/vid/avc1/480x270/hJWpzUdKUe_x7M0W.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132096277756481536/vid/avc1/1280x720/ZLA95ib0k4CAkWXU.mp4?tag=29
+  metrics:
+    likes: 6
+    views: 372
+    bookmarks: 0
+- id: apilpirman-810840
+  model: p-video
+  version: '2'
+  category: launch
+  mode: refs
+  access: none
+  title: Fifteen runway looks in thirty seconds
+  title_zh: 三十秒连换十五套的时装大片
+  url: https://x.com/apilpirman/status/2135580985693810840
+  author: apilpirman
+  author_name: Apil
+  platform: x
+  date: '2026-12-23'
+  description: A model poses in black leather, liquid silver, purple tailoring, sculpted navy and feathers against concrete and studio walls, cycling through fifteen outfits under a steady camera. Keyframes came from P Image 2 and the motion from P Video 2 Pro Ref.
+  description_zh: 模特在混凝土墙和影棚布景前依次换上黑色皮裙、银色短裙、紫色套装、藏蓝廓形外套、羽翼造型等十五套，镜头始终沉稳。关键帧来自 P Image 2，视频用 P Video 2 Pro Ref 生成。
+  craft: Lock every outfit as its own keyframe and keep the camera restrained, so the clothes set the rhythm.
+  craft_zh: 每套造型先定好关键帧，镜头保持克制，节奏全交给衣服。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135580867640827904/img/s6gn7CmpCUdYwDQX.jpg
+    video: https://video.twimg.com/amplify_video/2135580867640827904/vid/avc1/480x270/IAER8WrZSZPq7VoG.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135580867640827904/vid/avc1/1280x720/PZEaK7PLHTDMz870.mp4?tag=29
+  metrics:
+    likes: 3
+    views: 218
+    bookmarks: 0
+- id: teesjnr-069968
+  model: p-video
+  version: '2'
+  category: social
+  mode: text
+  access: none
+  title: Smart fridge confronts a midnight snacker
+  title_zh: 深夜偷吃被智能冰箱当场抓包
+  url: https://x.com/teesjnr/status/2120220591253069968
+  author: teesjnr
+  author_name: Taheer
+  platform: x
+  date: '2026-11-10'
+  description: A man creeps into a dim kitchen for a late bite, and the refrigerator screen lights up with a glowing cartoon face to call him out. A comedy beat made with P-Video-2-Pro.
+  description_zh: 男子半夜摸进厨房找吃的，冰箱屏幕亮起一张发光的卡通脸，当场把他抓了个正着。一个用 P-Video-2-Pro 做的小喜剧。
+  craft: Give an appliance a simple glowing face so a one-joke skit lands without adding another character.
+  craft_zh: 给家电一张发光的简笔脸，不用多加角色，一个梗就能立住。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120219866074316800/img/1GTPBKwXyWbKmWgZ.jpg
+    video: https://video.twimg.com/amplify_video/2120219866074316800/vid/avc1/472x270/aK16B6vsXw0SECDL.mp4?tag=29
+    duration: 29
+    width: 1890
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120219866074316800/vid/avc1/1260x720/ZYXxqScNF4hs2uj9.mp4?tag=29
+  metrics:
+    likes: 3
+    views: 13235
+    bookmarks: 0
+- id: lordartcry-338202
+  model: p-video
+  version: '2'
+  category: worlds
+  mode: refs
+  access: none
+  title: Woman, whale and pyramid from seventeen angles
+  title_zh: 十七个机位看女子、巨鲸与金字塔
+  url: https://x.com/lordartcry/status/2135269920636338202
+  author: lordartcry
+  author_name: LordArtCry
+  platform: x
+  date: '2026-12-22'
+  description: A dreamlike piece keeps returning to a crowned woman, a floating whale and a pyramid from wildly different viewpoints, including inside a chest, beneath her shoe and from orbit-like heights. Made with P-Video-2-Pro-Reference.
+  description_zh: 戴冠女子、天上的鲸和一座金字塔反复出现，视角从木箱内部、鞋底下方一直换到卫星高度。用 P-Video-2-Pro-Reference 制作。
+  craft: Keep a small set of subjects fixed and change only the vantage point, from inside objects up to orbit, to turn one idea into a full sequence.
+  craft_zh: 主体固定不变，只换视角，从物件内部一直拉到高空，一个点子就能撑起整段片子。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  - reference
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135269609427423232/img/HrsMWacaoZx9Nb0T.jpg
+    video: https://video.twimg.com/amplify_video/2135269609427423232/vid/avc1/480x270/bxP4lABegsZYgPWS.mp4?tag=14
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135269609427423232/vid/avc1/1280x720/nkeYwJ1jog0jWbih.mp4?tag=14
+  metrics:
+    likes: 2
+    views: 60
+    bookmarks: 0
+- id: plangtoni-754253
+  model: p-video
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: A tearful search for a lost cat ends happily
+  title_zh: 苦寻走失猫咪后的含泪重逢
+  url: https://x.com/PlangtonI/status/2121161754197754253
+  author: PlangtonI
+  author_name: plangtonID
+  platform: x
+  date: '2026-11-13'
+  description: In this vertical short a woman carries a missing-cat flyer through evening streets, breaks down in tears and finally clutches her cat again. Generated with P-Video-2-Pro-Reference.
+  description_zh: 竖屏短片里，女子举着寻猫启事走过傍晚的街道，崩溃大哭，最后终于把猫紧紧抱回怀里。用 P-Video-2-Pro-Reference 生成。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121161094760898560/img/ICjPxLOkJ7NxgrPA.jpg
+    video: https://video.twimg.com/amplify_video/2121161094760898560/vid/avc1/320x568/jDJAcj6SDw3l3HCT.mp4?tag=29
+    duration: 23
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2121161094760898560/vid/avc1/720x1280/ZCO7mwVced5ReyWg.mp4?tag=29
+  metrics:
+    likes: 2
+    views: 108
+    bookmarks: 0
+- id: trivier_web3-495623
+  model: p-video
+  version: ''
+  category: ugc
+  mode: image
+  access: none
+  title: Anime hero delivers a voiced, captioned monologue
+  title_zh: 动漫热血少年的配音独白
+  url: https://x.com/trivier_web3/status/2077418846848495623
+  author: trivier_web3
+  author_name: aangnaw
+  platform: x
+  date: '2026-07-15'
+  description: A fiery-haired original character stares into the lens and gives an impassioned speech while short captions flash on screen, made from anime artwork run through P-Video-Avatar.
+  description_zh: 黑发橙梢的原创动漫少年直视镜头说出一段热血独白，短字幕随语音弹出；画面由动漫插画经 P-Video-Avatar 生成。
+  craft: Pair a voiced portrait with oversized word-by-word captions to give a single still the punch of a trailer.
+  craft_zh: 让单张肖像配音开口，再逐词打出大字幕，一张静图也能有预告片的冲击力。
+  styles:
+  - anime
+  techniques:
+  - dialogue
+  - vertical
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2077418786328907776/img/7_0Nb120VEbt1Ese.jpg
+    video: https://video.twimg.com/amplify_video/2077418786328907776/vid/avc1/320x580/IIJeWFJkutaqpD7L.mp4?tag=28
+    duration: 23
+    width: 704
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2077418786328907776/vid/avc1/704x1280/qnZz26tppne9awLh.mp4?tag=28
+  metrics:
+    likes: 2
+    views: 153
+    bookmarks: 0

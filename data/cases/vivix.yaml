@@ -150,3 +150,247 @@ entries:
   note_zh: 正文里顺带推广了一个平台。
   metrics:
     views: 236231
+- id: vivixlabs_hq-582982
+  model: vivix
+  version: '1'
+  category: explainer
+  mode: text
+  access: none
+  title: One seated man restyled through ten lighting looks
+  title_zh: 一个坐着的男人换遍十种光影调色
+  url: https://x.com/VivixLabs_HQ/status/2122725228585582982
+  author: VivixLabs_HQ
+  author_name: Vivix.AI
+  platform: x
+  date: '2026-11-17'
+  description: A man in glasses sits on a chair while the light and color around him change with each labeled look, such as backlight, moonlight, golden hour and top light. Vivix made the set with W1 to show looks you can request in plain words.
+  description_zh: 戴眼镜的男人坐在椅子上，周围的光线和色调在一个个标了名字的风格间切换，比如逆光、月光、黄金时刻和顶光。Vivix 官方用 W1 制作，展示用文字描述就能指定想要的风格。
+  craft: Keep the actor and pose fixed and change only the named lighting look to compare styles fairly.
+  craft_zh: 人物和姿势不动，只换光影风格，差别一眼就能比出来。
+  styles:
+  - photoreal
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122718940464099328/img/KnCIoXb4K4diLcLF.jpg
+    video: https://video.twimg.com/amplify_video/2122718940464099328/vid/avc1/320x568/PsCb8CLPbJ6qnB51.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2122718940464099328/vid/avc1/720x1280/13ZXzdH-cTksWjzv.mp4?tag=29
+  metrics:
+    bookmarks: 8713
+    likes: 14001
+    views: 2599255
+- id: vivixlabs_hq-992349
+  model: vivix
+  version: '1.2'
+  category: explainer
+  mode: text
+  access: none
+  title: Western duel paired shot by shot with camera diagrams
+  title_zh: 西部对决逐镜配机位示意图
+  url: https://x.com/VivixLabs_HQ/status/2134866649492992349
+  author: VivixLabs_HQ
+  author_name: Vivix.AI
+  platform: x
+  date: '2026-12-21'
+  description: A vertical frame runs a western standoff on top and, below, a diagram of where the camera sits and which lens it uses, labeled long lens, over the shoulder, push-in and so on. The footage comes from Vivix W1.2, cut into ten shots in under half a minute.
+  description_zh: 竖屏画面上半是西部决斗，下半同步画出机位和焦距，标着长焦、过肩、推近等镜头名。决斗画面由 Vivix W1.2 生成，不到半分钟切了 10 个镜头。
+  craft: Write a scene as a shot list with lens and camera position for every cut, then check footage and diagram side by side.
+  craft_zh: 把一场戏写成镜头清单，逐条标明焦距和机位，再对着画面检查。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  - vertical
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134866335989673984/img/oUdd0XeJCx1Suhq6.jpg
+    video: https://video.twimg.com/amplify_video/2134866335989673984/vid/avc1/320x568/2QT310bN51M_oTS2.mp4?tag=29
+    duration: 28
+    width: 1440
+    height: 2560
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2134866335989673984/vid/avc1/720x1280/qBdZC-9rPI7NrIeE.mp4?tag=29
+  metrics:
+    bookmarks: 3968
+    likes: 8765
+    views: 277242
+- id: vivixlabs_hq-716897
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: text
+  access: none
+  title: Comedy short about a man who asks AI everything
+  title_zh: 喜剧短片：事事都问 AI 的男人
+  url: https://x.com/VivixLabs_HQ/status/2129962856313716897
+  author: VivixLabs_HQ
+  author_name: Vivix.AI
+  platform: x
+  date: '2026-12-07'
+  description: A young man consults AI about everything, even what a test card looks like to him, and ends up aboard a jump plane where skipping the parachute sounds fine. This is Simon Meyer's subtitled comedy, published by Vivix, which says W1.2 produced each shot along with its audio.
+  description_zh: 一个年轻人事事都问 AI，连测试卡片在自己眼里像什么都要问，最后上了跳伞飞机，连不背伞往下跳都成了好主意。这是 Simon Meyer 的喜剧短片，由 Vivix 官方发布，称每个镜头和声音都由 W1.2 生成。
+  craft: Escalating a single habit scene by scene gives a dialogue comedy a clear spine.
+  craft_zh: 让同一个毛病一场比一场离谱，对白喜剧自然就有了主线。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129953566706335744/img/5zHleOAWtKbZWfGM.jpg
+    video: https://video.twimg.com/amplify_video/2129953566706335744/vid/avc1/360x270/1z7mSY5JWuLkMdVH.mp4?tag=29
+    duration: 134
+    width: 1440
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2129953566706335744/vid/avc1/960x720/SL6Tueaj6v9fKLYX.mp4?tag=29
+  metrics:
+    bookmarks: 1769
+    likes: 7176
+    views: 1481174
+- id: vivixlabs_hq-085451
+  model: vivix
+  version: '1.2'
+  category: worlds
+  mode: text
+  access: none
+  title: Seaside bell ringer inside a surreal stage-set dream
+  title_zh: 海边敲钟女子的超现实梦境
+  url: https://x.com/VivixLabs_HQ/status/2128527801104085451
+  author: VivixLabs_HQ
+  author_name: Vivix.AI
+  platform: x
+  date: '2026-12-03'
+  description: A woman in a yellow dress pulls a rope to ring a huge bell under a starry sky, her red shoes stand at the tide line, and a giant eye looms over the water. Vivix made the dream sequence with W1.2 and saves a reveal for the end.
+  description_zh: 星空下，穿黄裙的女人拉绳敲响一口大钟，红鞋踩在浪边，海面上还浮现出一只巨大的眼睛。这是 Vivix 官方用 W1.2 做的梦境短片，结尾另藏玄机。
+  craft: Staging everything like a handmade theatre set makes impossible things, such as a giant eye over the sea, feel intentional.
+  craft_zh: 把画面做成手工舞台布景的质感，海上浮现巨眼这种离谱景象也显得顺理成章。
+  styles:
+  - surreal
+  - retro
+  techniques:
+  - multishot
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128526243511644160/img/IS63qv38LTSPjoYJ.jpg
+    video: https://video.twimg.com/amplify_video/2128526243511644160/vid/avc1/320x568/nKeMJl0-JwMx4TuP.mp4?tag=29
+    duration: 30
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2128526243511644160/vid/avc1/720x1280/5fHkm_bu6F5Fk1k0.mp4?tag=29
+  metrics:
+    bookmarks: 845
+    likes: 5117
+    views: 608723
+- id: vivixlabs_hq-833297
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: image
+  access: none
+  title: Painterly boxer's weary face breaks into a smile
+  title_zh: 油画风女拳手倦容里露出笑意
+  url: https://x.com/VivixLabs_HQ/status/2132036506579833297
+  author: VivixLabs_HQ
+  author_name: Vivix.AI
+  platform: x
+  date: '2026-12-13'
+  description: A braid-haired boxer rests by the ropes in a painterly 3D style as a man leans close, and her weariness gives way to a grin. Vivix animated a Midjourney V9 still with W1.2.
+  description_zh: 油画质感的 3D 画风里，编发的女拳手靠在围绳边，一名男子凑近，她脸上的倦意慢慢化成笑。Vivix 官方用 W1.2 让一张 Midjourney V9 图片动了起来。
+  craft: Ask a still for one small change of expression and let that carry the shot.
+  craft_zh: 给静图只安排一处细微的表情变化，就足以撑起整个镜头。
+  styles:
+  - illustration
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132020493565960192/img/r3-9etj7xf-5KnjQ.jpg
+    video: https://video.twimg.com/amplify_video/2132020493565960192/vid/avc1/480x270/6PN_FYYiNdoS2adn.mp4?tag=29
+    duration: 10
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2132020493565960192/vid/avc1/1280x720/zQ86XXSHzDSh-Zkx.mp4?tag=29
+  metrics:
+    bookmarks: 421
+    likes: 2100
+    views: 372169
+- id: daimajinart-117224
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: image
+  access: none
+  title: Original heroine's origami comes alive across the seasons
+  title_zh: 原创少女的折纸在四季里活了起来
+  url: https://x.com/daimajinart/status/2133286533671117224
+  author: daimajinart
+  author_name: Daimajin大魔神
+  platform: x
+  date: '2026-12-16'
+  description: The artist's own character gets folded paper moving as the seasons turn, with shots such as a paper crane lifting from an open palm, a moonlit inn beside a koi pond and a snowy winter close-up. The minute-long short was made with Vivix W1.2 in 2K, which the artist says stayed true to their style.
+  description_zh: 作者的原创角色让折纸动了起来，四季轮换：纸鹤从掌心飞起，月下是临着锦鲤池的和风宅院，冬日里还有一个落雪特写。一分钟短片由 Vivix W1.2 以 2K 生成，作者说画风保留得很到位。
+  craft: Anchor your own character with a reference image and let one motif, here folded paper, link the seasons.
+  craft_zh: 用参考图锁住原创角色，再用折纸这一个意象串起四季。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133284001381056512/img/5VFXaLV2ru75esGN.jpg
+    video: https://video.twimg.com/amplify_video/2133284001381056512/vid/avc1/480x270/YNc1GSmHtjMgAcdf.mp4?tag=29
+    duration: 69
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133284001381056512/vid/avc1/1280x720/eRn2JjYBxsFPY2gM.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 17
+    views: 1613
+- id: knightama-418310
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: text
+  access: none
+  title: Old fisherman's quiet, intimate moment on a grey sea
+  title_zh: 老渔民在灰色海面的安静片刻
+  url: https://x.com/knightama/status/2133262744753418310
+  author: knightama
+  author_name: Knightama
+  platform: x
+  date: '2026-12-16'
+  description: An old fisherman in a yellow oilskin sorts his net in a small boat, glances aside, and later a tall fin cuts the flat grey sea. Made with Vivix W1.2 in 2K as a deliberately unhurried piece, it leans on small smiles, side looks and a whispered send-off.
+  description_zh: 穿黄色雨衣的老渔民在小船上理网、侧头张望，随后一道高高的背鳍划开平静的灰色海面。作者用 Vivix W1.2 以 2K 做了支节奏很慢的短片，靠浅笑、侧目和一句低声道别传情。
+  craft: Slow the cutting down and let a side glance or a whisper carry the emotion instead of action.
+  craft_zh: 放慢剪辑节奏，用一个侧目、一声低语代替大动作来传情绪。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133260654710829056/img/4MxVDlJDZJxNUHox.jpg
+    video: https://video.twimg.com/amplify_video/2133260654710829056/vid/avc1/480x270/HCxHyxHhN3du1QDx.mp4?tag=29
+    duration: 62
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2133260654710829056/vid/avc1/1280x720/4BguAv5p37QepJDw.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 10
+    views: 2437

@@ -70,3 +70,33 @@ entries:
     bookmarks: 219
     likes: 353
     views: 25951
+- id: xieenze_jr-285693
+  model: sana-video
+  version: ''
+  category: action
+  mode: text
+  access: none
+  title: Three rockets lift off from a desert base
+  title_zh: 沙漠里三枚火箭齐齐升空
+  url: https://x.com/xieenze_jr/status/1972865626399285693
+  author: xieenze_jr
+  author_name: Enze Xie
+  platform: x
+  date: '2025-09-30'
+  description: Flame and orange dust billow as three rockets rise together beside parked trucks with mountains behind. It accompanied the SANA-Video release as a sample of its fast video generation.
+  description_zh: 三枚火箭在橙色烟尘与火焰中同时升空，旁边停着卡车，远处是群山。这是 SANA-Video 发布时放出的样片。
+  styles:
+  - cg3d
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1972865558258630656/img/JkzdEUOmu9o962vA.jpg
+    video: https://video.twimg.com/amplify_video/1972865558258630656/vid/avc1/468x270/obk40rtmuO47nhYf.mp4?tag=21
+    duration: 5
+    width: 832
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/1972865558258630656/vid/avc1/832x480/yvcQgUDMvL2WUcK4.mp4?tag=21
+  metrics:
+    bookmarks: 65
+    likes: 128
+    views: 47061

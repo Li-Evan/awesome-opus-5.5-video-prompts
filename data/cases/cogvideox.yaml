@@ -34,3 +34,69 @@ entries:
     bookmarks: 178
     likes: 403
     views: 28773
+- id: risingsayak-893398
+  model: cogvideox
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Fine-tuned effects crush, crumble and slice objects
+  title_zh: 微调出的压扁、崩塌和切开特效
+  url: https://x.com/RisingSayak/status/1884916047779893398
+  author: RisingSayak
+  author_name: Sayak Paul
+  platform: x
+  date: '2025-01-30'
+  description: 'A grid of short clips from CogVideoX fine-tunes trained on small datasets: a press crushes a burger, a knife reveals cake inside a red cup, and other objects crumble or burst.'
+  description_zh: 作者用小数据集微调 CogVideoX 做特效：液压机压扁汉堡、刀切开红杯子露出蛋糕层，还有物体崩散和爆燃。
+  craft: Training a small fine-tune for each effect gives a repeatable look that plain prompting struggles to hit.
+  craft_zh: 每种特效用少量素材单独微调，比光写提示词更容易稳定复现。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar.jpg
+    video: https://video.twimg.com/ext_tw_video/1884914947278417920/pu/vid/avc1/404x270/hfXRHkpfxAoFo1SD.mp4?tag=12
+    duration: 3
+    width: 1536
+    height: 1024
+    video_hd: https://video.twimg.com/ext_tw_video/1884914947278417920/pu/vid/avc1/1080x720/FTNqHm4zAageVWCe.mp4?tag=12
+  metrics:
+    bookmarks: 57
+    likes: 116
+    views: 18631
+- id: ingi_erlingsson-746954
+  model: cogvideox
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Rough mockup edits become live-action motion
+  title_zh: 粗糙草稿动画变成实拍质感画面
+  url: https://x.com/ingi_erlingsson/status/1881751662135746954
+  author: ingi_erlingsson
+  author_name: Ingi Erlingsson 🪄
+  platform: x
+  date: '2025-01-21'
+  description: Side-by-side tests pair crude mockup edits, such as a moving hand, a tumbling car and a smiley ball on water, with the realistic video NoiseWarp and CogVideoX make from them in ComfyUI.
+  description_zh: 左边是在实拍素材上粗略摆出的动作草稿，右边是 NoiseWarp 配 CogVideoX 在 ComfyUI 里生成的结果：手、翻滚的汽车、水上的笑脸球都照着草稿动。
+  craft: Lay out the motion you want as a crude overlay and let noise warping carry it into the generated footage instead of describing it in words.
+  craft_zh: 想要什么运动就直接在素材上粗略摆出来，让噪声扭曲把运动带进生成画面，比用文字描述准。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv.jpg
+    video: https://video.twimg.com/ext_tw_video/1881748995384430592/pu/vid/avc1/320x320/CCr0LmiuRv5PvS_Q.mp4?tag=12
+    duration: 2
+    width: 1440
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/1881748995384430592/pu/vid/avc1/720x720/7KP9e_OzxEKUDQ3E.mp4?tag=12
+  metrics:
+    bookmarks: 33
+    likes: 55
+    views: 2591

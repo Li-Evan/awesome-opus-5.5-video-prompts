@@ -133,3 +133,102 @@ entries:
     bookmarks: 7
     likes: 13
     views: 2978
+- id: zekun_hao-781362
+  model: cosmos
+  version: '3'
+  category: social
+  mode: image
+  access: none
+  title: Boiling pot foams over to reveal glowing lettering
+  title_zh: 沸锅溢出泡沫露出发光大字
+  url: https://x.com/zekun_hao/status/2061334037151781362
+  author: zekun_hao
+  author_name: Zekun Hao
+  platform: x
+  date: '2026-06-01'
+  description: A pot boils over on a gas stove, and as foam pours down its side a neon-green COSMOS3 sign lights up. Shared by a researcher who says they led Cosmos3-Super's image-to-video work.
+  description_zh: 煤气灶上的锅沸腾溢出，泡沫顺着锅身淌下时，发绿光的 COSMOS3 字样亮了出来。发布者称自己牵头做了 Cosmos3-Super 的图生视频模型。
+  craft: Hiding a title inside a physical event such as a boil-over makes the reveal feel earned rather than pasted on.
+  craft_zh: 把标题藏进沸水溢锅这样的物理过程里，露字比直接叠字幕有意思得多。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO.jpg
+    video: https://video.twimg.com/amplify_video/2061329899680567296/vid/avc1/468x270/vqdaYlU6-N8u3N2l.mp4?tag=14
+    duration: 8
+    width: 832
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2061329899680567296/vid/avc1/832x480/rWwlTCSLTVQsW6jN.mp4?tag=14
+  metrics:
+    bookmarks: 8
+    likes: 60
+    views: 4754
+- id: artificialanlys-040838
+  model: cosmos
+  version: '3'
+  category: story
+  mode: image
+  access: post
+  title: Darkroom crane-up test, one prompt on four models
+  title_zh: 暗房升镜头：同一提示词对比四个模型
+  url: https://x.com/ArtificialAnlys/status/2061494728278040838
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-06-01'
+  description: A man checks a film negative in a red-lit darkroom as the camera is told to rise overhead. Cosmos3-Super runs beside LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 on the same request.
+  description_zh: 红光暗房里男人查看底片，提示词要求镜头缓缓升起转为俯拍。Cosmos3-Super 与 LTX-2 Pro、Wan 2.2、HunyuanVideo-1.5 用同一条提示词并排对比。
+  craft: Testing one clearly named camera move on a shared start frame quickly shows which model actually obeys camera direction.
+  craft_zh: 拿同一张首帧测一个明确的运镜指令，很快就能看出哪个模型真听镜头指挥。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - camera
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061494039564951552/img/jNvEYJ-XB_MFf1lz.jpg
+    video: https://video.twimg.com/amplify_video/2061494039564951552/vid/avc1/480x270/fLKGUFn0AlODxx1K.mp4?tag=27
+    duration: 6
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2061494039564951552/vid/avc1/1280x720/b_tMBg_646wizBIz.mp4?tag=27
+  metrics:
+    bookmarks: 1
+    likes: 12
+    views: 1136
+- id: prithvijitch-271860
+  model: cosmos
+  version: '3'
+  category: explainer
+  mode: image
+  access: partial
+  title: Model plans a robot pick, then renders it
+  title_zh: 模型先规划机械臂动作再生成画面
+  url: https://x.com/prithvijitch/status/2061316933367271860
+  author: prithvijitch
+  author_name: Prithvijit
+  platform: x
+  date: '2026-06-01'
+  description: On a table full of toy vehicles, the reasoning side of Cosmos 3 labels objects and plots a gripper path to take a block from a drawer, and its video generator then renders that plan.
+  description_zh: 摆满玩具车和小人的桌面上，Cosmos 3 的推理模块先标出物体、规划机械臂从抽屉取积木的轨迹，再交给生成模块把动作画出来。
+  craft: Have a reasoning pass write an explicit plan with labelled objects and a path, then condition the video generation on it.
+  craft_zh: 先让推理步骤给出带物体标注和运动轨迹的计划，再按计划生成视频。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l.jpg
+    video: https://video.twimg.com/amplify_video/2061316633369686016/vid/avc1/480x270/fsb81eSkmcHVpCo2.mp4?tag=27
+    duration: 37
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2061316633369686016/vid/avc1/1280x720/t2yI8iuFIsvQsAVZ.mp4?tag=27
+  metrics:
+    likes: 3
+    views: 287
+    bookmarks: 0

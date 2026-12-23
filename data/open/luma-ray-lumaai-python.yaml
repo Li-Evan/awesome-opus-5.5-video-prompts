@@ -1,0 +1,19 @@
+model: luma-ray
+source_name: Luma Python SDK
+source_url: https://github.com/lumalabs/lumaai-python/tree/a58d384ed8eecb845e9b68397451938cf237d17b
+license: Apache-2.0
+license_url: https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: luma-ray-lumaai-python-001
+  title: Rock-star teddy bear by a jungle waterfall
+  title_zh: 瀑布前弹电吉他的摇滚泰迪熊
+  category: social
+  styles: []
+  techniques: []
+  note: Stacks subject, accessory, actions and a backdrop into one playful sentence for a Ray 2 clip.
+  note_zh: 一句话写齐主体、配饰、动作和背景，用 Ray 2 做趣味短片。
+  url: https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/README.md?plain=1#L37
+  prompt: A teddy bear in sunglasses playing electric guitar, dancing and headbanging in the jungle in front of a large beautiful waterfall
+  prompt_zh: 一只戴墨镜的泰迪熊在丛林中一座壮丽的大瀑布前弹着电吉他，又跳又甩头

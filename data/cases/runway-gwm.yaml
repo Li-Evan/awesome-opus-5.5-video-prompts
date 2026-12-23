@@ -101,3 +101,36 @@ entries:
     bookmarks: 137
     likes: 356
     views: 80791
+- id: c_valenzuelab-042144
+  model: runway-gwm
+  version: '2'
+  category: worlds
+  mode: text
+  access: partial
+  title: Rainy street walk driven by timed action cues
+  title_zh: 按时间轴指令推进的雨中漫步
+  url: https://x.com/c_valenzuelab/status/2095548906281042144
+  author: c_valenzuelab
+  author_name: Cristóbal Valenzuela
+  platform: x
+  date: '2026-09-03'
+  description: A woman strolls a wet city pavement past a street cleaner while tracks below show which actions are being prompted. It demonstrates GWM Worlds 2 and its WorldPrompt method of separating lasting conditions from events over time.
+  description_zh: 女子走在湿漉漉的街上，身旁有清扫工，下方轨道显示当前触发的动作指令。演示的是 GWM Worlds 2 的 WorldPrompt：把持续状态和随时间发生的事件分开描述。
+  craft: Describe persistent conditions like light and physics apart from timed actions and sounds, so the world stays coherent while things happen.
+  craft_zh: 把光线、物理这类不变条件和按时间发生的动作、声音分开写，世界更稳定，事件也更好控制。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095547675772895235/img/fWdZaVxnZE-XYpRK.jpg
+    video: https://video.twimg.com/amplify_video/2095547675772895235/vid/avc1/316x270/UchiyUGdwsqUgPZp.mp4?tag=29
+    duration: 15
+    width: 2000
+    height: 1708
+    video_hd: https://video.twimg.com/amplify_video/2095547675772895235/vid/avc1/842x720/s3kINbqdq4IAn5AJ.mp4?tag=29
+  metrics:
+    bookmarks: 1483
+    likes: 2258
+    views: 250858

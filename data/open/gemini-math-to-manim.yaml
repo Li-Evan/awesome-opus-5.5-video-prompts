@@ -1,0 +1,26 @@
+model: gemini
+source_name: Math-To-Manim showcase and prompts
+source_url: https://github.com/HarleyCoops/Math-To-Manim
+license: MIT
+license_url: https://github.com/HarleyCoops/Math-To-Manim/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: gemini-math-to-manim-001
+  title: Diffusion score fields and one-step consistency in 3D
+  title_zh: 三维讲解扩散得分场与一步一致性
+  category: explainer
+  styles:
+  - cg3d
+  techniques: []
+  note: Writes the storyline as one chain of 'how, why, how', with every equation given in plain text so nothing is left to guess.
+  note_zh: 把整条故事线写成一串「如何、为什么、又如何」，每个公式直接用纯文本给出，不留猜测空间。
+  url: https://github.com/HarleyCoops/Math-To-Manim/blob/121600d0b3236bfc81f6dd791e2a1ea56eea08a2/docs/showcase/score-sde-consistency/prompt.txt#L1-L3
+  prompt: |-
+    Explain Continuous-Time Score SDEs, the Probability Flow ODE, and OpenAI's Consistency Models in 3D space.
+
+    Show how a bimodal data distribution p_0(x) dissolves under a forward continuous-time SDE dx = f(x,t)dt + g(t)dw_t into a wide Gaussian marginal p_t(x), why the score vector field grad_x log p_t(x) points back toward the data modes, how the deterministic Probability Flow ODE dx = [f(x,t) - 1/2 g(t)^2 grad_x log p_t(x)] dt shares the exact same marginals p_t(x) without stochastic jitter, and how OpenAI's Consistency Models (Song, Dhariwal, Chen, & Sutskever, 2023) collapse every entire Probability Flow ODE trajectory into a single one-step consistency map f_theta(x_t, t) = f_theta(x_t', t') = x_epsilon with exact boundary parametrization c_skip(epsilon) = 1, c_out(epsilon) = 0.
+  prompt_zh: |-
+    在三维空间中讲解连续时间得分 SDE、概率流 ODE，以及 OpenAI 的一致性模型。
+
+    展示一个双峰数据分布 p_0(x) 如何在前向连续时间 SDE dx = f(x,t)dt + g(t)dw_t 作用下溶解为宽阔的高斯边缘分布 p_t(x)；为什么得分向量场 grad_x log p_t(x) 指回数据的峰值；确定性的概率流 ODE dx = [f(x,t) - 1/2 g(t)^2 grad_x log p_t(x)] dt 如何在没有随机抖动的情况下拥有完全相同的边缘分布 p_t(x)；以及 OpenAI 的一致性模型（Song、Dhariwal、Chen、Sutskever，2023）如何把每一整条概率流 ODE 轨迹压缩成单步一致性映射 f_theta(x_t, t) = f_theta(x_t', t') = x_epsilon，并满足精确的边界参数化 c_skip(epsilon) = 1、c_out(epsilon) = 0。

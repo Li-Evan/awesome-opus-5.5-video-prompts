@@ -63,6 +63,46 @@ A 1970s diner painted in thick gouache: teal booths, cream tile, amber ceiling l
 
 [官方提示指南 ↗](https://lumalabs.ai/learning-center/articles/ray-3-2-video-to-video) · [Luma Ray ↗](https://lumalabs.ai/ray)
 
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 暴雨中忧心的女水手大特写
+
+一句话写清景别、人物、情绪和天气，就是一个有张力的特写。
+
+```text
+Extreme closeup footage of a young sailor woman with a concerned expression during a rainstorm.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+暴雨中一位神情忧虑的年轻女水手的大特写镜头。
+```
+
+</details>
+
+<sub>[Luma ComfyUI nodes](https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/workflows/Text2Video.json#L79) · [MIT](https://github.com/lumalabs/ComfyUI-LumaAI-API/blob/d783188eeb4664db1e44fd2d897e788a7d2a3d75/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 瀑布前弹电吉他的摇滚泰迪熊
+
+一句话写齐主体、配饰、动作和背景，用 Ray 2 做趣味短片。
+
+```text
+A teddy bear in sunglasses playing electric guitar, dancing and headbanging in the jungle in front of a large beautiful waterfall
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只戴墨镜的泰迪熊在丛林中一座壮丽的大瀑布前弹着电吉他，又跳又甩头
+```
+
+</details>
+
+<sub>[Luma Python SDK](https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/README.md?plain=1#L37) · [Apache-2.0](https://github.com/lumalabs/lumaai-python/blob/a58d384ed8eecb845e9b68397451938cf237d17b/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ## 社区案例（16）
 
 ### 🎬 故事与短片
@@ -110,7 +150,7 @@ A 1970s diner painted in thick gouache: teal booths, cream tile, amber ceiling l
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/ring_hyacinth/status/2002959587432136962"><img src="https://pbs.twimg.com/amplify_video_thumb/2002953372220235776/img/5HPxaPO1A-uw8-YS?format=webp&amp;name=small" alt="PPT 草稿动画变成圣诞大片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ring_hyacinth-136962&amp;lang=zh">PPT 草稿动画变成圣诞大片</a></b><br><sub>Luma Ray 3 · @ring_hyacinth · 🔖 197</sub><br>上下对照：PPT 里沿着柱状图滑动的雪橇、简单的实拍走位，被 Luma Ray3 Modify 改成精细的圣诞场景，首帧用 Nano Banana 画。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/ring_hyacinth/status/2002959587432136962"><img src="https://pbs.twimg.com/amplify_video_thumb/2002953372220235776/img/5HPxaPO1A-uw8-YS?format=webp&amp;name=small" alt="PPT 草稿动画变成圣诞大片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ring_hyacinth-136962&amp;lang=zh">PPT 草稿动画变成圣诞大片</a></b><br><sub>Luma Ray 3 · @ring_hyacinth · 🔖 197</sub><br>上下对照：PPT 里用图形拼出的高塔和滑过的雪橇、简单的实拍走位，被 Luma Ray3 Modify 改成精细的圣诞场景，首帧用 Nano Banana 画。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

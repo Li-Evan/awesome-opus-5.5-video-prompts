@@ -1,0 +1,21 @@
+model: runway
+source_name: Runway CLI
+source_url: https://github.com/runwayml/cli/tree/cab1e43aaf747afb7ee162e95693be52e25e61dc
+license: Apache-2.0
+license_url: https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: runway-cli-001
+  title: Foggy coastal lighthouse on 35mm film
+  title_zh: 35mm 胶片里的雾中灯塔
+  category: worlds
+  styles:
+  - photoreal
+  - retro
+  techniques: []
+  note: Ending a scene sentence with a film gauge (35mm) sets the image's texture.
+  note_zh: 在场景句末加一个胶片规格（35mm），就定下了影像质感。
+  url: https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/README.md?plain=1#L105
+  prompt: A lighthouse in coastal fog as waves crash against the rocks, 35mm film
+  prompt_zh: 海岸雾气中的灯塔，海浪拍打着礁石，35mm 胶片

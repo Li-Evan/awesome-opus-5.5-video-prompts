@@ -68,3 +68,215 @@ entries:
     bookmarks: 52
     likes: 118
     views: 9565
+- id: theworldlabs-902927
+  model: atlas
+  version: ''
+  category: action
+  mode: video
+  access: none
+  title: Bullet-time orbit around a strawberry splashing into milk
+  title_zh: 草莓砸进牛奶的子弹时间环绕
+  url: https://x.com/theworldlabs/status/2094839764335902927
+  author: theworldlabs
+  author_name: World Labs
+  platform: x
+  date: '2026-09-01'
+  description: A strawberry drops into a bowl of milk and the splash hangs frozen while the viewpoint swings around it. World Labs says Atlas built these angles from just a few ordinary cameras.
+  description_zh: 草莓落进一碗牛奶，飞溅的瞬间定格住，视角绕着它转。World Labs 称只靠几台普通相机，Atlas 就补出了这些新角度。
+  craft: A fast liquid impact on a simple set makes an ideal bullet-time subject, since every frozen droplet shows whether new angles hold together.
+  craft_zh: 干净布景里的高速液体撞击最适合做子弹时间，每一滴定格的液体都能看出新视角稳不稳。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094838566400753664/img/mrwhsWaIhXSTV4Ml.jpg
+    video: https://video.twimg.com/amplify_video/2094838566400753664/vid/avc1/480x270/HcbM7Lw9oE6WBb2f.mp4?tag=29
+    duration: 11
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2094838566400753664/vid/avc1/1280x720/ziXjjhAEJXRaZnmZ.mp4?tag=29
+  metrics:
+    bookmarks: 290
+    likes: 1337
+    views: 283025
+- id: theworldlabs-866969
+  model: atlas
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Hand-plotted camera path tours seven reference views
+  title_zh: 手工画运镜路线串起七张参考图
+  url: https://x.com/theworldlabs/status/2094839761290866969
+  author: theworldlabs
+  author_name: World Labs
+  platform: x
+  date: '2026-09-01'
+  description: World Labs laid out a camera route by hand and had Atlas turn seven pictures into a one-minute 1440p flight past a village well, a high-tech control room and a giant hollow tree.
+  description_zh: 团队手工画好镜头路线，让 Atlas 根据七张参考图生成一分钟 1440p 视频，依次飞过村庄水井、科幻控制室和巨大的树洞。
+  craft: Plan the camera route first and pin key places with reference views, so the model only has to fill in the travel between them.
+  craft_zh: 先定好镜头路线，再用参考图钉住几个关键地点，让模型只管补中间的过渡。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094830673563619328/img/IxKcaB6X77F6adxE.jpg
+    video: https://video.twimg.com/amplify_video/2094830673563619328/vid/avc1/480x270/xHpqvs1qMZZo8KU9.mp4?tag=29
+    duration: 60
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2094830673563619328/vid/avc1/1280x720/E4OXzenSOTq0HYy5.mp4?tag=29
+  metrics:
+    bookmarks: 201
+    likes: 1114
+    views: 255215
+- id: theworldlabs-740747
+  model: atlas
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: One image grows into a flyable point-cloud world
+  title_zh: 一张图扩成能飞着逛的大场景
+  url: https://x.com/theworldlabs/status/2113324421406740747
+  author: theworldlabs
+  author_name: World Labs
+  platform: x
+  date: '2026-10-22'
+  description: World Labs walks through how Atlas expands a single picture into a large 3D space, then renders a flythrough along a route drawn through its point cloud.
+  description_zh: 官方演示全流程：Atlas 从一张图扩出大型 3D 空间，在点云里画好路线，再沿着路线生成飞行镜头。
+  craft: Draw the camera path on the reconstructed geometry before rendering, so the move is planned against real space instead of prompted blind.
+  craft_zh: 先在重建出来的立体结构上画好镜头路线再生成，比单靠文字描述运镜靠谱得多。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2113324118997405697/img/Y_8XEJ8OkKNDPz6x.jpg
+    video: https://video.twimg.com/amplify_video/2113324118997405697/vid/avc1/480x270/bFZku-CrSv7H3BL5.mp4?tag=29
+    duration: 64
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2113324118997405697/vid/avc1/1280x720/3SqtGueV-W94gYQn.mp4?tag=29
+  metrics:
+    bookmarks: 231
+    likes: 390
+    views: 26493
+- id: theworldlabs-684577
+  model: atlas
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Walk through an overgrown greenhouse city from one image
+  title_zh: 一张图走进藤蔓覆盖的钢架街区
+  url: https://x.com/theworldlabs/status/2128900950471684577
+  author: theworldlabs
+  author_name: World Labs
+  platform: x
+  date: '2026-12-04'
+  description: A stroll under foliage and metal framing that Atlas viewfinder extended from one picture. The scene can also be exported as a Gaussian splat with a collision mesh and explored in a web browser.
+  description_zh: 镜头在藤蔓和钢架间穿行，整个场景由一张图经 Atlas viewfinder 向外扩展而成，还能导出高斯泼溅和碰撞网格，放进浏览器里走动。
+  craft: Turning one concept image into a splat with collision geometry lets you reuse it for camera renders and for a walkable web scene.
+  craft_zh: 把一张概念图做成带碰撞体的高斯泼溅场景，既能渲染运镜，也能做成网页里可走动的空间。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128895646069620737/img/zR08cdMecA9e0I3J.jpg
+    video: https://video.twimg.com/amplify_video/2128895646069620737/vid/avc1/480x270/ljO4cTI-GvPjDy3f.mp4?tag=29
+    duration: 34
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128895646069620737/vid/avc1/1280x720/AOun1jMwxmaNLgTb.mp4?tag=29
+  metrics:
+    bookmarks: 118
+    likes: 237
+    views: 26501
+- id: smallfly-864855
+  model: atlas
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Glowing portal opens from a real hallway
+  title_zh: 真实走廊里打开一扇发光传送门
+  url: https://x.com/smallfly/status/2114005935999864855
+  author: smallfly
+  author_name: Hugues Bruyère
+  platform: x
+  date: '2026-10-24'
+  description: A blue ring of light appears in a view of the creator's hallway and reveals an alternate version behind it, generated with World Labs models and lined up with the real space in Vitre.
+  description_zh: 自家走廊的画面里亮起一圈蓝光，圈里是走廊的另一个版本。场景用 World Labs 的模型生成，再在 Vitre 里和实地对齐。
+  craft: Generating the alternate room from the same real space and aligning it precisely lets a screen pass as a window into another world.
+  craft_zh: 异世界版本从同一个真实空间生成并精确对齐，屏幕就能假装成通往别处的窗口。
+  styles:
+  - surreal
+  - cyber
+  techniques:
+  - reference
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114005415193178112/img/t7TE-028TwKqsiFw.jpg
+    video: https://video.twimg.com/amplify_video/2114005415193178112/vid/avc1/480x270/Yny3wg79SRX31V2F.mp4?tag=29
+    duration: 43
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2114005415193178112/vid/avc1/1280x720/FQqB0jz0iEGtyNnZ.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 34
+    views: 7113
+- id: smallfly-162117
+  model: atlas
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Real hallway redecorated as a vivid alternate interior
+  title_zh: 真实走廊被改造成彩色新版本
+  url: https://x.com/smallfly/status/2118433214247162117
+  author: smallfly
+  author_name: Hugues Bruyère
+  platform: x
+  date: '2026-11-05'
+  description: From a Gaussian-splat scan of the actual corridor, the creator used Atlas through a self-built tool to produce a brightly coloured redesign at true scale, then displayed it lined up with the physical space.
+  description_zh: 作者先把自家走廊扫描成高斯泼溅模型，再用自己开发的工具调用 Atlas，生成配色鲜艳的翻新版，尺寸和位置都和实地对得上。
+  craft: Scan the real space first and keep its measurements, so the generated redesign can be laid back over the original.
+  craft_zh: 先扫描实景并保住真实尺寸，生成的改造版才能原样叠回现场。
+  styles:
+  - surreal
+  - cg3d
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118432950450561024/img/b8l64L841UcPapnC.jpg
+    video: https://video.twimg.com/amplify_video/2118432950450561024/vid/avc1/480x270/UgrHpCKnujiLINF8.mp4?tag=29
+    duration: 42
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2118432950450561024/vid/avc1/1280x720/X1aiVbxFMxMbymT8.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 22
+    views: 1290

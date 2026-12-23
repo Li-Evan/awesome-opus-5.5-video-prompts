@@ -39,42 +39,6 @@ entries:
     bookmarks: 303
     likes: 195
     views: 34523
-- id: mengto-478619
-  model: gemini
-  version: '3.1'
-  category: showreel
-  mode: code
-  access: none
-  title: Moody title cards animated from an HTML page
-  title_zh: 一句提示把网页做成暗调电影感动效
-  url: https://x.com/MengTo/status/2046591491066478619
-  author: MengTo
-  author_name: Meng To
-  platform: x
-  date: '2026-04-21'
-  description: Elegant title cards, a drifting golden line and spinning rings make up a dark, cinematic motion piece. The creator says Gemini 3.1 Pro turned an HTML page into it with a single prompt.
-  description_zh: 雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。
-  craft: Starting from an existing HTML page hands the model finished type and layout to animate.
-  craft_zh: 从现成的 HTML 页面起步，字体和版式已经定好，模型专心做动画就行。
-  styles:
-  - motion
-  techniques:
-  - transition
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2046590370667270144/img/-kvFvLnHFx9uMcVl.jpg
-    video: https://video.twimg.com/amplify_video/2046590370667270144/vid/avc1/360x270/jimlLhGh_7P65WKk.mp4?tag=21
-    duration: 58
-    width: 2880
-    height: 2160
-    dark: true
-    video_hd: https://video.twimg.com/amplify_video/2046590370667270144/vid/avc1/960x720/9b11nkPgsiskt3PS.mp4?tag=21
-  note: A reply from the creator adds a promo or referral link.
-  note_zh: 作者在回复里附了推广或返佣链接。
-  metrics:
-    bookmarks: 1075
-    likes: 988
-    views: 65403
 - id: chetaslua-718647
   model: gemini
   version: '4'
@@ -141,38 +105,6 @@ entries:
     bookmarks: 158
     likes: 282
     views: 13064
-- id: cheerselflin-634996
-  model: gemini
-  version: '4'
-  category: showreel
-  mode: code
-  access: none
-  title: Kinetic type promo with a particle ring
-  title_zh: 动态文字配粒子光环的宣传短片
-  url: https://x.com/cheerselflin/status/2110333207929634996
-  author: cheerselflin
-  author_name: 林悦己Cheer
-  platform: x
-  date: '2026-10-14'
-  description: An 18-second promo types a line onto white, then flies words through a ring of colored particles and sets them beside a social-post card. The creator says Gemini 4 produced it from a single prompt.
-  description_zh: 18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。
-  craft: Cutting from plain typing on white to a dense particle field gives each phrase its own beat.
-  craft_zh: 从干净白底打字切到浓密的粒子场，每句话都有自己的节奏点。
-  styles:
-  - motion
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2110332751048310784/img/3kGbTPhWNNaVksWz.jpg
-    video: https://video.twimg.com/amplify_video/2110332751048310784/vid/avc1/480x270/Ghu1T68ho8bOT3qL.mp4?tag=29
-    duration: 18
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2110332751048310784/vid/avc1/1280x720/jtmhG1Nqo3VPQRGH.mp4?tag=29
-    dark: true
-  metrics:
-    bookmarks: 227
-    likes: 206
-    views: 23876
 - id: som_samantray-1ybi0lt
   model: gemini
   version: Neon
@@ -500,3 +432,138 @@ entries:
     bookmarks: 1
     likes: 17
     views: 746
+- id: simonw-037732
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: post
+  title: Yonkers stands up as a mech over NYC
+  title_zh: 扬克斯市变身机甲踏遍纽约
+  url: https://x.com/simonw/status/2120258951594037732
+  author: simonw
+  author_name: Simon Willison
+  platform: x
+  date: '2026-11-10'
+  description: 'A Three.js animation on real OpenStreetMap data: the city of Yonkers hauls itself up into a giant robot and walks through Manhattan, Queens and Brooklyn, with district names and playback controls. Written by Gemini 4 Carbon.'
+  description_zh: 用真实 OpenStreetMap 地图数据做的 Three.js 动画：扬克斯整座城站起来变成巨型机甲，踏过曼哈顿、皇后区和布鲁克林，画面有区名标注和播放控件。代码由 Gemini 4 Carbon 编写。
+  craft: Feeding real map data grounds an absurd premise in recognizable geography.
+  craft_zh: 接上真实地图数据，再荒诞的脑洞也有了认得出的地理。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120258832077299712/img/1GY5-KLgbJxo6MtU.jpg
+    video: https://video.twimg.com/amplify_video/2120258832077299712/vid/avc1/384x270/XTbYYdPnNpfcRTwz.mp4?tag=29
+    duration: 60
+    width: 1028
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120258832077299712/vid/avc1/1028x720/TJOyl7zVHKzTVakr.mp4?tag=29
+  metrics:
+    bookmarks: 75
+    likes: 397
+    views: 92067
+- id: cfenghub-242885
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: partial
+  title: Floating Pagoda Islands of a Celestial Palace
+  title_zh: 代码搭出的浮空九重天宫
+  url: https://x.com/cfenghub/status/2123162154132242885
+  author: cfenghub
+  author_name: CF长风
+  platform: x
+  date: '2026-11-18'
+  description: Lantern-lit halls and pagodas sit on floating rock islands as the sky moves from amber dusk to deep night, with a glowing ring behind the main palace. Gemini 4 Neon wrote the Three.js and GLSL scene in 2 minutes 40 seconds.
+  description_zh: 亮着灯的楼阁宝塔立在浮空岩岛上，天色从琥珀色黄昏转入深夜，主殿后方有一圈发光的巨环。Gemini 4 Neon 用 Three.js 和 GLSL 直接写出，耗时 2 分 40 秒。
+  craft: Expose live lighting and effect controls so one built scene can be re-lit into several distinct shots.
+  craft_zh: 给场景配上实时调节面板，同一套模型能换出几种完全不同的光线画面。
+  styles:
+  - cg3d
+  - fantasy
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123161112254308352/img/ixGrQsRXxcZAoOdd.jpg
+    video: https://video.twimg.com/amplify_video/2123161112254308352/vid/avc1/516x270/a1JIb0BG05YFYoDf.mp4?tag=29
+    duration: 44
+    width: 2880
+    height: 1504
+    video_hd: https://video.twimg.com/amplify_video/2123161112254308352/vid/avc1/1378x720/lxsJ4E8TftyOwxm0.mp4?tag=29
+  metrics:
+    bookmarks: 44
+    likes: 93
+    views: 10895
+- id: lemomo_ai-937733
+  model: gemini
+  version: Neon
+  category: story
+  mode: code
+  access: none
+  title: Ink café street blooms into soft watercolor
+  title_zh: 钢笔线稿咖啡馆晕成水彩
+  url: https://x.com/lemomo_ai/status/2123403304868937733
+  author: lemomo_ai
+  author_name: Lemomo
+  platform: x
+  date: '2026-11-19'
+  description: A French café street appears as pen lines, fills with warm washes and comes alive with passers-by set to music. The creator made it with Gemini Neon in Antigravity CLI using a video style library, after one round of changes.
+  description_zh: 法式咖啡馆街景先以钢笔线稿出现，再铺上暖色水彩，行人随音乐走过。作者在 Antigravity CLI 里用 Gemini Neon 配合视频风格库制作，改了一轮。
+  craft: Reveal the line drawing first and wash colour in afterwards so the picture feels painted live.
+  craft_zh: 先出线稿再上色，画面像当场画出来的一样。
+  styles:
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123402595935162368/img/mfv1TL60NEIYPpne.jpg
+    video: https://video.twimg.com/amplify_video/2123402595935162368/vid/avc1/480x270/wqbygCS8LGVs5pPZ.mp4?tag=29
+    duration: 52
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2123402595935162368/vid/avc1/1280x720/ARu4IFUwKAY9-hIO.mp4?tag=29
+  metrics:
+    bookmarks: 37
+    likes: 55
+    views: 5119
+- id: abhinavflac-551527
+  model: gemini
+  version: '4'
+  category: game
+  mode: code
+  access: none
+  title: Finely drawn pelican pedaling a bicycle by the sea
+  title_zh: 海边骑车的精细鹈鹕动画
+  url: https://x.com/abhinavflac/status/2120930722307551527
+  author: abhinavflac
+  author_name: Synopsis
+  platform: x
+  date: '2026-11-12'
+  description: A richly feathered pelican pedals a teal bike with fish in the basket past a lighthouse at sunset, then appears against a plain studio backdrop. It is the creator's go at the classic pelican test with Gemini 4 Hydrogen.
+  description_zh: 羽毛细致的鹈鹕蹬着青绿色自行车，车筐里放着鱼，身后是灯塔和夕阳海面，之后又换到纯色背景。这是作者用 Gemini 4 Hydrogen 跑经典鹈鹕骑车测试的结果。
+  craft: Draw the rider separately from the backdrop so one character can be restaged in several settings.
+  craft_zh: 角色和背景分开画，同一只鹈鹕可以随时换场景。
+  styles:
+  - illustration
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120930410763014144/img/5BNCd8k93fy1-Hud.jpg
+    video: https://video.twimg.com/amplify_video/2120930410763014144/vid/avc1/480x270/kipf-Wv_CeWOBlmy.mp4?tag=29
+    duration: 23
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120930410763014144/vid/avc1/1280x720/9mjBN4g9HBdFYg2V.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 46
+    views: 21904

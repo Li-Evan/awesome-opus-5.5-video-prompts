@@ -1,0 +1,32 @@
+model: ltx
+source_name: LTX-Video-Trainer effect LoRA configs
+source_url: https://github.com/Lightricks/LTX-Video-Trainer/tree/e055182fa36dba6f48eb0919aef09d277da30fbd/configs
+license: Apache-2.0
+license_url: https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/LICENSE.txt
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: ltx-video-trainer-001
+  title: Knife reveals a potted plant made of cake
+  title_zh: 一刀切开：盆栽原来是蛋糕
+  category: social
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Effect LoRAs start with a trigger word (CAKEIFY) followed by one plain action: a knife cuts an object that turns out to be cake.'
+  note_zh: 特效 LoRA 先写触发词 CAKEIFY，再用一句话写动作：刀切下去发现物体是蛋糕。
+  url: https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_cakeify.yaml#L54
+  prompt: CAKEIFY a person using a knife to cut a cake shaped like potted plant
+  prompt_zh: CAKEIFY 一个人用刀切开一个盆栽造型的蛋糕
+- id: ltx-video-trainer-002
+  title: Hands squeeze a squishy hot air balloon
+  title_zh: 双手捏扁热气球造型的解压玩具
+  category: social
+  styles:
+  - photoreal
+  techniques: []
+  note: The SQUISH trigger word plus a simple object name is all the squeeze effect needs.
+  note_zh: 触发词 SQUISH 加一个简单的物体名，就能得到挤压解压效果。
+  url: https://github.com/Lightricks/LTX-Video-Trainer/blob/e055182fa36dba6f48eb0919aef09d277da30fbd/configs/ltxv_13b_lora_squish.yaml#L55
+  prompt: SQUISH two hands squeezing a squeezable object that is shaped like a hot air balloon
+  prompt_zh: SQUISH 两只手挤压一个热气球造型、可以捏扁的物体

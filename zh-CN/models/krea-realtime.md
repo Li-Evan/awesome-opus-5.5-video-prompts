@@ -45,7 +45,7 @@ Hugging Face 上权重标的是 Apache-2.0，但 GitHub 里的推理代码是 CC
 
 [官方提示指南 ↗](https://www.krea.ai/blog/krea-realtime-14b) · [Krea Realtime ↗](https://huggingface.co/krea/krea-realtime-video)
 
-## 社区案例（3）
+## 社区案例（4）
 
 ### 🚀 产品发布与广告
 
@@ -63,11 +63,19 @@ Hugging Face 上权重标的是 Apache-2.0，但 GitHub 里的推理代码是 CC
 </tr>
 </table>
 
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ericxtang/status/1997722690921136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="实时生成小狗，加风格 LoRA 前后对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericxtang-136165&amp;lang=zh">实时生成小狗，加风格 LoRA 前后对比</a></b><br><sub>Krea Realtime 14B · @ericxtang · 🔖 2</sub><br>草坡上的小狗左右两版对照，右边变成了圆润的卡通风。作者在 Daydream Scope 里用 Krea Realtime 14B 套了一个皮克斯风 LoRA。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### 🔁 改编与视频编辑
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="实时画布演示：拖动椭圆控制跑车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663&amp;lang=zh">实时画布演示：拖动椭圆控制跑车</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>在双色画布上拖动一个红色椭圆，旁边生成画面里的红色跑车就慢半拍地跟着在赛道上走。Krea 研究员在发布前一周贴出这段，称是自己训练的 14B 实时视频模型；摄像头换风格、林间漂移和骑士奔驰是另外几段视频。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="实时画布演示：拖动椭圆控制跑车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663&amp;lang=zh">实时画布演示：拖动椭圆控制跑车</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>在双色画布上拖动一个红色椭圆，旁边生成画面里的红色跑车就慢半拍地跟着在赛道上走。Krea 研究员在发布前一周贴出这段，称是自己训练的 14B 实时视频模型。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

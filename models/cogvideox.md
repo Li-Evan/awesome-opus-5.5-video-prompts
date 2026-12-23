@@ -60,6 +60,8 @@ An orange tabby cat sits on a sunny windowsill beside a small pot of basil. It w
 
 [Official guide ↗](https://github.com/zai-org/CogVideo#prompt-optimization) · [CogVideoX ↗](https://github.com/zai-org/CogVideo)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
 
 ### Butterfly garden with a fountain and a wooden chair
@@ -152,6 +154,46 @@ A street artist, clad in a worn-out denim jacket and a colorful bandana, stands 
 
 <sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841)</sub>
 
+### A boy runs home through a downpour
+
+Builds a story beat from weather: the child's effort, the rain's motion and a warm house far back as the goal (the original mixes in Chinese words for lightning and thunder).
+
+```text
+A small boy, head bowed and determination etched on his face, sprints through the torrential downpour as闪电 crackles and 雷鸣 rumbles in the distance. The relentless rain pounds the ground, creating a chaotic dance of water droplets that mirror the Dramatic sky's anger. In the far background, the silhouette of a cozy home beckons, a faint beacon of safety and warmth amidst the fierce weather. The scene is one of perseverance and the unyielding spirit of a child braving the elements.
+```
+
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L7) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+
+### Astronaut on a peak under a cartoon sky
+
+Mixes styles on purpose (a cartoon galaxy sky over an otherwise realistic scene) and names the accent colours.
+
+```text
+An astronaut stands triumphantly at the peak of a towering mountain. Panorama of rugged peaks and valleys. Very futuristic vibe and animated aesthetic. Highlights of purple and golden colors in the scene. The sky is looks like an animated/cartoonish dream of galaxies, nebulae, stars, planets, moons, but the remainder of the scene is mostly realistic.
+```
+
+<sub>[Hugging Face Diffusers CogVideoX examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cogvideo/pipeline_cogvideox_fun_control.py#L63) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Twilight ocean waves with gulls overhead
+
+A scenery prompt that layers motion (waves, glints, gulls) from the wide view down to close-up detail.
+
+```text
+A vast, shimmering ocean flows gracefully under a twilight sky, its waves undulating in a mesmerizing dance of blues and greens. The surface glints with the last rays of the setting sun, casting golden highlights that ripple across the water. Seagulls soar above, their cries blending with the gentle roar of the waves. The horizon stretches infinitely, where the ocean meets the sky in a seamless blend of hues. Close-ups reveal the intricate patterns of the waves, capturing the fluidity and dynamic beauty of the sea in motion.
+```
+
+<sub>[Hugging Face Diffusers CogVideoX examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/training/cogvideox.md?plain=1#L243) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Beach woman caption grown from six words
+
+The CogVideoX demo's example of expanding "a girl is on the beach": outfit and setting first, then Moments later, Then and Finally.
+
+```text
+A radiant woman stands on a deserted beach, arms outstretched, wearing a beige trench coat, white blouse, light blue jeans, and chic boots, against a backdrop of soft sky and sea. Moments later, she is seen mid-twirl, arms exuberant, with the lighting suggesting dawn or dusk. Then, she runs along the beach, her attire complemented by an off-white scarf and black ankle boots, the tranquil sea behind her. Finally, she holds a paper airplane, her pose reflecting joy and freedom, with the ocean's gentle waves and the sky's soft pastel hues enhancing the serene ambiance.
+```
+
+<sub>[CogVideo Gradio demo prompt-enhancer examples](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/inference/gradio_composite_demo/app.py#L189) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
 ### Vintage SUV kicking up dust on a mountain road
 
 Fixes the camera behind the car first, then builds road, trees and sky around that view.
@@ -182,13 +224,29 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L222) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · Prompts copied unchanged from the CogVideoX-2b model card (a leading space in one caption is trimmed). Prompts already listed from the GitHub gallery are not repeated. © Zhipu AI, Apache-2.0.</sub>
 
-## Community cases (1)
+## Community cases (3)
 
 ### 🌍 Worlds, 3D and Scenery
 
 <table>
 <tr>
 <td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="Camera Orbits a Painted Autumn Cabin From One Image" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kijaidesign-484527">Camera Orbits a Painted Autumn Cabin From One Image</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>A single picture of a riverside cabin in golden woods becomes an eight-second vertical orbit. Made with CogVideoX 1.5 image-to-video plus the DimensionX orbit LoRA, starting from an older Lumina-generated image.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="Fine-tuned effects crush, crumble and slice objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=risingsayak-893398">Fine-tuned effects crush, crumble and slice objects</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>A grid of short clips from CogVideoX fine-tunes trained on small datasets: a press crushes a burger, a knife reveals cake inside a red cup, and other objects crumble or burst.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🔁 Editing and Transformation
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="Rough mockup edits become live-action motion" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ingi_erlingsson-746954">Rough mockup edits become live-action motion</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>Side-by-side tests pair crude mockup edits, such as a moving hand, a tumbling car and a smiley ball on water, with the realistic video NoiseWarp and CogVideoX make from them in ComfyUI.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

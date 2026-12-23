@@ -66,3 +66,33 @@ entries:
     bookmarks: 38
     likes: 132
     views: 19289
+- id: stepfun_ai-391148
+  model: step-video
+  version: ''
+  category: worlds
+  mode: text
+  access: none
+  title: Glowing water takes the shape of a dolphin
+  title_zh: 发光水花化作跃起的海豚
+  url: https://x.com/StepFun_ai/status/1891527027624391148
+  author: StepFun_ai
+  author_name: StepFun
+  platform: x
+  date: '2025-02-17'
+  description: A luminous splash forms a leaping dolphin against black, followed by a dolphin diving through clear blue water. StepFun shared the footage when it opened free access to Step-Video-T2V.
+  description_zh: 发光的水花在黑暗中聚成跃起的海豚，随后是海豚潜入清澈蓝水的画面。阶跃星辰开放 Step-Video-T2V 免费使用时发布。
+  styles:
+  - surreal
+  - photoreal
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1891525794939416576/pu/img/jmyTctZpCwbtDq6K.jpg
+    video: https://video.twimg.com/ext_tw_video/1891525794939416576/pu/vid/avc1/480x270/Mzgp2KAjdL8STKoo.mp4?tag=12
+    duration: 14
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1891525794939416576/pu/vid/avc1/1280x720/m-N0zSp_aOezvo5m.mp4?tag=12
+  metrics:
+    bookmarks: 8
+    likes: 39
+    views: 6786

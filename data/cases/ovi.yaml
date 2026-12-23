@@ -33,3 +33,73 @@ entries:
     bookmarks: 2
     likes: 4
     views: 470
+- id: alexgnewmedia-657314
+  model: ovi
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Woman in amber shades speaks on a street
+  title_zh: 街头戴琥珀墨镜的女子对镜开口
+  url: https://x.com/alexgnewmedia/status/1974819655798657314
+  author: alexgnewmedia
+  author_name: '@alexgnewmedia'
+  platform: x
+  date: '2025-10-05'
+  description: A woman with wavy hair and a red jacket addresses the lens as it eases toward her on a sunny city street, with voice and picture generated together. The creator shared the prompt used with the open-source Ovi model.
+  description_zh: 戴琥珀色墨镜、穿红外套的卷发女子在阳光街头对着缓缓推近的镜头说话，画面和人声一起生成。作者公开了在开源模型 Ovi 上用的提示词。
+  craft: Wrap the spoken line in Ovi's speech tags inside the visual description so the voice is generated in step with the action.
+  craft_zh: 把台词用 Ovi 的语音标签嵌进画面描述里，声音和动作就能同步生成。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1974813227427962880/img/T500oysrVWiVeMki.jpg
+    video: https://video.twimg.com/amplify_video/1974813227427962880/vid/avc1/476x270/J54Pu0XdnBdfw-VT.mp4?tag=21
+    duration: 5
+    width: 960
+    height: 544
+    video_hd: https://video.twimg.com/amplify_video/1974813227427962880/vid/avc1/960x544/-wkyOlkctflecCmp.mp4?tag=21
+  metrics:
+    bookmarks: 99
+    likes: 125
+    views: 12728
+- id: alexgnewmedia-760330
+  model: ovi
+  version: ''
+  category: story
+  mode: text
+  access: post
+  title: Weary knight murmurs on a misty forest path
+  title_zh: 迷雾林间低声独白的疲惫骑士
+  url: https://x.com/alexgnewmedia/status/1974819663377760330
+  author: alexgnewmedia
+  author_name: '@alexgnewmedia'
+  platform: x
+  date: '2025-10-05'
+  description: An armored knight in a red cloak stands on a fog-bound woodland trail and speaks one quiet, weary line over matching forest ambience. The full Ovi prompt is posted.
+  description_zh: 披红斗篷的盔甲骑士站在雾气弥漫的林间小路上，低声说出一句疲惫的独白，林中声响同步出现。完整的 Ovi 提示词已公开。
+  craft: Put the spoken line and a separate description of voice and ambience in their own tags, so the model gets both script and soundscape.
+  craft_zh: 台词和声音描述分别放进独立标签，模型就能同时拿到剧本和声音氛围。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - dialogue
+  - soundtrack
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1974815375633043457/img/lbULwj8fTlPdDKXp.jpg
+    video: https://video.twimg.com/amplify_video/1974815375633043457/vid/avc1/476x270/fX6Zaif-nIZ-IURL.mp4?tag=21
+    duration: 5
+    width: 960
+    height: 544
+    video_hd: https://video.twimg.com/amplify_video/1974815375633043457/vid/avc1/960x544/WMeh2cchjUhJlIlv.mp4?tag=21
+  metrics:
+    likes: 4
+    views: 458
+    bookmarks: 0

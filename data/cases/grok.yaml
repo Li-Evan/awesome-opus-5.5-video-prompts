@@ -166,3 +166,212 @@ entries:
     bookmarks: 171
     likes: 493
     views: 66133
+- id: cb_doge-886827
+  model: grok
+  version: '4.7'
+  category: worlds
+  mode: code
+  access: none
+  title: Raptor rocket engines modeled through Blender
+  title_zh: 用 Blender 建出猛禽火箭发动机模型
+  url: https://x.com/cb_doge/status/2102955587218886827
+  author: cb_doge
+  author_name: DogeDesigner
+  platform: x
+  date: '2026-09-24'
+  description: Models of Raptor rocket engines turn on a dark stage, with tabs that switch between versions. The creator built them with Grok 4.7 and Blender and calls them rough, early work.
+  description_zh: 猛禽火箭发动机的三维模型在深色展台上转动，顶部标签可以切换版本。作者用 Grok 4.7 配合 Blender 做出来，说目前还是粗糙的早期版本。
+  craft: Put generated hard-surface models in a turntable viewer with version tabs so variants compare at a glance.
+  craft_zh: 把生成的硬表面模型放进可旋转的查看器，加版本标签，差别一眼就能比出来。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102955496852656128/img/SeUYmcw69bFtzzXY.jpg
+    video: https://video.twimg.com/amplify_video/2102955496852656128/vid/avc1/564x270/uYYFuA4nTFfWSZ4M.mp4?tag=29
+    duration: 13
+    width: 2256
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2102955496852656128/vid/avc1/1504x720/xcSvpJdy-r7-oEf_.mp4?tag=29
+  metrics:
+    bookmarks: 255
+    likes: 2423
+    views: 558775
+- id: xfreeze-874592
+  model: grok
+  version: '4.7'
+  category: explainer
+  mode: code
+  access: partial
+  title: Interactive 3D dive from a cell to DNA
+  title_zh: 从细胞一路钻进 DNA 的三维旅程
+  url: https://x.com/XFreeze/status/2102384453238874592
+  author: XFreeze
+  author_name: X Freeze
+  platform: x
+  date: '2026-09-22'
+  description: The view travels from a glassy cell to a beaded strand and ends on a color-coded double helix. Grok 4.7 handled scenes and transitions in Grok Build, then recorded the result and sent the video to the creator on Telegram.
+  description_zh: 视角从半透明的细胞一路推进到串珠状的链条，最后停在彩色的 DNA 双螺旋上。场景和转场由 Grok 4.7 在 Grok Build 里完成，它还自己录好视频，用 Telegram 发给了作者。
+  craft: Ask for one continuous journey across scales and let the agent record it, so the explainer arrives as a video.
+  craft_zh: 让模型做一段跨尺度的连续旅程，再让它自己录下来，讲解片直接就有了。
+  styles:
+  - cg3d
+  techniques:
+  - transition
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102383677045100544/img/G38aAoY3y4jiLTg2.jpg
+    video: https://video.twimg.com/amplify_video/2102383677045100544/vid/avc1/480x270/4W_9vR1hwZynBL9l.mp4?tag=29
+    duration: 20
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2102383677045100544/vid/avc1/1280x720/7pi_sdUN0R4Mae6B.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 369
+    views: 17478
+- id: kr0der-650686
+  model: grok
+  version: '4.7'
+  category: worlds
+  mode: code
+  access: post
+  title: Golden Gate Bridge modeled from scratch in Blender
+  title_zh: Blender 里从零搭出的金门大桥
+  url: https://x.com/kr0der/status/2102071585104650686
+  author: kr0der
+  author_name: Anthony Kroeger
+  platform: x
+  date: '2026-09-21'
+  description: The camera takes in a red suspension bridge from below the towers, along the deck and from across the water. Grok 4.7 modeled it through the Blender MCP in 17 minutes with no downloaded meshes or textures, then made this video.
+  description_zh: 镜头从桥塔下方、桥面和海面远处打量这座红色悬索桥。Grok 4.7 通过 Blender MCP 用 17 分钟建好模型，没下载任何网格或贴图，还自己出了这段视频。
+  craft: Add one hard constraint, such as banning downloads, to see what the model can build from geometry alone.
+  craft_zh: 加一条硬限制，比如禁止下载素材，就能看出模型单靠几何能搭到什么程度。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102071559838109697/img/wKDjR8AeKcuI0A6T.jpg
+    video: https://video.twimg.com/amplify_video/2102071559838109697/vid/avc1/480x270/ZwoubmI9XyllqC2D.mp4?tag=16
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2102071559838109697/vid/avc1/1280x720/8Kbk_6851y7gk8EA.mp4?tag=16
+  metrics:
+    bookmarks: 15
+    likes: 63
+    views: 11914
+- id: old_pgmrs_will-289339
+  model: grok
+  version: '4.7'
+  category: showreel
+  mode: code
+  access: none
+  title: Code-made particle motion graphics ending on a title
+  title_zh: 纯代码粒子动效，收尾亮出发光标题
+  url: https://x.com/old_pgmrs_will/status/2104615096337289339
+  author: old_pgmrs_will
+  author_name: いにしえ@高信頼AIニュース"NeuralWire.org"運営｜Will Oldgram
+  platform: x
+  date: '2026-09-28'
+  description: Letters, placeholder text, small cubes and a red sphere drift through dark 3D space before a glowing title card. The creator had Grok 4.7 animate it in Three.js instead of calling a video model.
+  description_zh: 字母、占位文字、小方块和一颗红球在黑色空间里飘过，最后亮出发光的标题。作者没用视频生成模型，让 Grok 4.7 直接用 Three.js 写出了这段动效。
+  craft: Depth of field and drifting particles give plain code-rendered type a sense of space.
+  craft_zh: 给代码生成的文字加上景深和飘动的粒子，画面马上有了空间感。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104614603019952128/img/OspFX502xXQRLIZX.jpg
+    video: https://video.twimg.com/amplify_video/2104614603019952128/vid/avc1/480x270/3sRkP1xFd8QI6u-X.mp4?tag=29
+    duration: 14
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2104614603019952128/vid/avc1/1280x720/YO4Pba9_JB4ZFUuW.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 23
+    views: 1084
+- id: rookiericardor-073632
+  model: grok
+  version: '4.7'
+  category: social
+  mode: code
+  access: post
+  title: Pelican pedals a bike along the seaside
+  title_zh: SVG 鹈鹕沿着海边公路蹬单车
+  url: https://x.com/RookieRicardoR/status/2102181308395073632
+  author: RookieRicardoR
+  author_name: 耳朵
+  platform: x
+  date: '2026-09-21'
+  description: A white pelican rides a green bicycle beside the sea under a bright sun, drawn in flat SVG. The creator asked Grok 4.7 Xhigh in Cursor for the animation plus an automatic screen recording and posted the prompt.
+  description_zh: 白鹈鹕蹬着绿色自行车沿海边前行，头顶大太阳，整幅画是扁平风格的 SVG。作者在 Cursor 里用 Grok 4.7 Xhigh 做动画并让它自动录屏保存，提示词写在原帖里。
+  craft: Have the coding agent screen-record its own SVG animation so the result comes back as a video file.
+  craft_zh: 让编程智能体顺手把 SVG 动画录屏保存，交到手上直接就是视频。
+  styles:
+  - illustration
+  - motion
+  tools:
+  - svg
+  - cursor
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102180666221965312/img/QtSuJ-T6ZXOs20TA.jpg
+    video: https://video.twimg.com/amplify_video/2102180666221965312/vid/avc1/480x270/vMyczIhWAeAFaZWK.mp4?tag=29
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2102180666221965312/vid/avc1/1280x720/Ok9SEKtI9MALoh0g.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 11
+    views: 6845
+- id: buildfastwithai-515259
+  model: grok
+  version: '4.7'
+  category: game
+  mode: code
+  access: partial
+  title: Papercraft fighters duel in a one-shot game
+  title_zh: 一次生成的纸偶格斗小游戏
+  url: https://x.com/BuildFastWithAI/status/2102363250306515259
+  author: BuildFastWithAI
+  author_name: Build Fast with AI
+  platform: x
+  date: '2026-09-22'
+  description: Two faceted, paper-like fighters trade blows on a dim stage hung with banners as damage numbers pop up. The team handed Grok 4.7 its Three.js skill plus a one-shot prompt inspired by Street Fighter, both shared in the replies.
+  description_zh: 两个折纸质感的斗士在挂着条幅的暗色舞台上对打，伤害数字不停弹出。作者给 Grok 4.7 配上自家的 Three.js 技能，再加一条参照《街头霸王》写的提示词，让它一次从零做出来，两样都放在回复里。
+  craft: Hand the model a reusable Three.js skill along with a genre brief to get a playable match in one pass.
+  craft_zh: 把 Three.js 经验打包成技能，再说清想做哪类游戏，一次就能做出能打起来的对局。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102363117250592768/img/CWUQ_vyxOQyw5KQa.jpg
+    video: https://video.twimg.com/amplify_video/2102363117250592768/vid/avc1/450x270/mZvlB9RturE2BaNF.mp4?tag=29
+    duration: 98
+    width: 1920
+    height: 1152
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2102363117250592768/vid/avc1/1200x720/3ZZhAR5h5d-cQkwS.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 4
+    views: 456
+  code_url: https://github.com/buildfastwithai/buildfast-skills

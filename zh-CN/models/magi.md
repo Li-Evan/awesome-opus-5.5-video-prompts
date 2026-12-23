@@ -66,6 +66,8 @@ Same stall, same lantern light and same yellow helmet in every shot.
 
 [官方提示指南 ↗](https://sand.ai/resource/magi-2-prompt-guide/) · [MAGI ↗](https://sand.ai/blog/magi-2/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 动画少女走出森林看见大海
@@ -1200,7 +1202,7 @@ JSON 写法：固定不变的和随时间变化的分开写，动作、运镜、
 
 <sub>[MAGI-2 preview sample prompts](https://github.com/SandAI-org/MAGI-2-preview/blob/f68a0f9bbccbea56e0177a9bd912abc3b18ffe61/assets/sample_enhanced_t2v.json) · [Apache-2.0](https://github.com/SandAI-org/MAGI-2-preview/blob/f68a0f9bbccbea56e0177a9bd912abc3b18ffe61/LICENSE) · 每条提示词就是一个完整的示例文件，原样复制。</sub>
 
-## 社区案例（11）
+## 社区案例（13）
 
 ### 🎬 故事与短片
 
@@ -1209,10 +1211,10 @@ JSON 写法：固定不变的和随时间变化的分开写，动作、运镜、
 <td width="33%" valign="top"><a href="https://x.com/MiraMusic_AI/status/2126907369246642185"><img src="https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX?format=webp&amp;name=small" alt="夜城高处开场的电影感动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miramusic_ai-642185&amp;lang=zh">夜城高处开场的电影感动画</a></b><br><sub>MAGI 2 · @MiraMusic_AI · 🔖 158</sub><br>两分多钟的动画开场：少女先站在高处俯瞰夜城，随后在有大鱼缸的房间里打电话谈一单送货委托。约三小时做完，Niji8 出图、MAGI-2 生成视频、Suno 配乐，用 Three.js 和 Blender 做预演、Atlas 稳定背景，花费约 3000 日元。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=HzD6VKU6dCs"><img src="https://i.ytimg.com/vi/HzD6VKU6dCs/maxresdefault.jpg" alt="撞了900次的假人，没人看时才动" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-hzd6vku6dcs&amp;lang=zh">撞了900次的假人，没人看时才动</a></b><br><sub>MAGI 2 · @Second Take Studio</sub><br>一个被撞毁又修好900次的碰撞测试假人，只在没人看的时候才会动，直到新假人到来。视频由MAGI-2生成，静帧来自多个图像模型，配音音效用ElevenLabs，歌曲用Suno。</td><td width="33%" valign="top"><a href="https://x.com/AiNamanari33743/status/2127776478335299608"><img src="https://pbs.twimg.com/amplify_video_thumb/2127775824090894337/img/euan5qD131RkBAJA?format=webp&amp;name=small" alt="把动画少女合成进 3D 夕阳电车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ainamanari33743-299608&amp;lang=zh">把动画少女合成进 3D 夕阳电车</a></b><br><sub>MAGI 2 · @AiNamanari33743 · 🔖 73</sub><br>夕阳下，少女穿过通勤电车车厢；镜头切到车外，列车在高架线上飞驰；随后她站在车门边回头望来。车厢用 Gemini 4 Neon 通过 Blender MCP 建模，再把 MAGI-2 生成的动画融进去。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2125791629982437711"><img src="https://pbs.twimg.com/amplify_video_thumb/2125791576421269504/img/dH8RXyOWVysRpVZx?format=webp&amp;name=small" alt="雨夜和风怪谈：盲剑客与红伞少女" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-437711&amp;lang=zh">雨夜和风怪谈：盲剑客与红伞少女</a></b><br><sub>MAGI 2 · @oggii_0 · 🔖 40</sub><br>雨夜的日式村落里，撑红伞的少女、长着枯枝般肢体的黑影和盲眼剑客先后登场，15秒二维手绘动画还带反转结尾。帖子里给了完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/gillesguerraz/status/2126620061158834414"><img src="https://pbs.twimg.com/amplify_video_thumb/2126619777787424768/img/_oh8mFBPHf4Uigug?format=webp&amp;name=small" alt="圣诞老人做心理咨询，一镜到底破防" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gillesguerraz-834414&amp;lang=zh">圣诞老人做心理咨询，一镜到底破防</a></b><br><sub>MAGI 2 · @gillesguerraz · 🔖 23</sub><br>白胡子圣诞老人坐在心理诊室里，聊到礼物没拆就进了垃圾桶，情绪一点点垮掉，全程固定特写。作者把同一份按秒写的表演提示词分别交给 MAGI-2 和 Seedance 2.5，觉得前者演得更好。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RVFfVqMv_nc"><img src="https://i.ytimg.com/vi/RVFfVqMv_nc/maxresdefault.jpg" alt="话痨浣熊和臭脸小豹的丛林冒险" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rvffvqmv_nc&amp;lang=zh">话痨浣熊和臭脸小豹的丛林冒险</a></b><br><sub>MAGI 2 · @MSGF FILMS</sub><br>三分钟的3D动画短片：话多的浣熊和闷闷不乐的小美洲豹要赶在天亮前穿过丛林。画面用Higgsfield上的MAGI-2生成，图片、配音和音乐也在同一平台完成。</td>
+<td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2125791629982437711"><img src="https://pbs.twimg.com/amplify_video_thumb/2125791576421269504/img/dH8RXyOWVysRpVZx?format=webp&amp;name=small" alt="雨夜和风怪谈：盲剑客与红伞少女" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-437711&amp;lang=zh">雨夜和风怪谈：盲剑客与红伞少女</a></b><br><sub>MAGI 2 · @oggii_0 · 🔖 40</sub><br>雨夜的日式村落里，撑红伞的少女、长着枯枝般肢体的黑影和盲眼剑客先后登场，15秒二维手绘动画还带反转结尾。帖子里给了完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/gillesguerraz/status/2126620061158834414"><img src="https://pbs.twimg.com/amplify_video_thumb/2126619777787424768/img/_oh8mFBPHf4Uigug?format=webp&amp;name=small" alt="圣诞老人做心理咨询，一镜到底破防" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gillesguerraz-834414&amp;lang=zh">圣诞老人做心理咨询，一镜到底破防</a></b><br><sub>MAGI 2 · @gillesguerraz · 🔖 23</sub><br>白胡子圣诞老人坐在心理诊室里，聊到礼物没拆就进了垃圾桶，情绪一点点垮掉，全程固定特写。作者把同一份按秒写的表演提示词分别交给 MAGI-2 和 Seedance 2.5，觉得前者演得更好。</td><td width="33%" valign="top"><a href="https://x.com/Ciri_ai/status/2125795679201304780"><img src="https://pbs.twimg.com/amplify_video_thumb/2125795597865406464/img/URNAdtAMQymfKsJQ?format=webp&amp;name=small" alt="雨中巴黎女子淡定化解街头小意外" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ciri_ai-304780&amp;lang=zh">雨中巴黎女子淡定化解街头小意外</a></b><br><sub>MAGI 2 · @Ciri_ai · 🔖 63</sub><br>穿黑色长大衣的女子端着咖啡走在巴黎雨中，不慌不忙地把一个个街头小状况摆平。用 Higgsfield 上的 MAGI-2 按角色设定图和详细提示生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/caravfxaigc/status/2125872332745134469"><img src="https://pbs.twimg.com/amplify_video_thumb/2125869767735279616/img/mOjaG4qP8otu6lpD?format=webp&amp;name=small" alt="同一套电影分镜，四款模型横评" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caravfxaigc-134469&amp;lang=zh">同一套电影分镜，四款模型横评</a></b><br><sub>Seedance 2.5 · @caravfxaigc · 🔖 51</sub><br>作者拿 PJ Accetturo 公开的 30 秒分镜提示词和参考图，分别在 Seedance 2.5、Wan 3、Seedance 2.5 Flash、MAGI-2 上复跑并附点评，还放了原版当对照。30 秒的 API 价格从约 15.3 美元到 2.4 美元不等。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RVFfVqMv_nc"><img src="https://i.ytimg.com/vi/RVFfVqMv_nc/maxresdefault.jpg" alt="话痨浣熊和臭脸小豹的丛林冒险" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rvffvqmv_nc&amp;lang=zh">话痨浣熊和臭脸小豹的丛林冒险</a></b><br><sub>MAGI 2 · @MSGF FILMS</sub><br>三分钟的3D动画短片：话多的浣熊和闷闷不乐的小美洲豹要赶在天亮前穿过丛林。画面用Higgsfield上的MAGI-2生成，图片、配音和音乐也在同一平台完成。</td><td width="33%" valign="top"><a href="https://x.com/caravfxaigc/status/2125872332745134469"><img src="https://pbs.twimg.com/amplify_video_thumb/2125869767735279616/img/mOjaG4qP8otu6lpD?format=webp&amp;name=small" alt="同一套电影分镜，四款模型横评" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caravfxaigc-134469&amp;lang=zh">同一套电影分镜，四款模型横评</a></b><br><sub>Seedance 2.5 · @caravfxaigc · 🔖 51</sub><br>作者拿 PJ Accetturo 公开的 30 秒分镜提示词和参考图，分别在 Seedance 2.5、Wan 3、Seedance 2.5 Flash、MAGI-2 上复跑并附点评，还放了原版当对照。30 秒的 API 价格从约 15.3 美元到 2.4 美元不等。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -1221,6 +1223,14 @@ JSON 写法：固定不变的和随时间变化的分开写，动作、运镜、
 <table>
 <tr>
 <td width="33%" valign="top"><p align="center"><a href="https://x.com/tsukuyomi2021/status/2125787327113105863"><img src="https://pbs.twimg.com/amplify_video_thumb/2125787247442296832/img/ssnfnwJzuk_FjPcA?format=webp&amp;name=small" alt="Q版单板滑雪手30秒一次成片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tsukuyomi2021-105863&amp;lang=zh">Q版单板滑雪手30秒一次成片</a></b><br><sub>MAGI 2 · @tsukuyomi2021 · 🔖 8</sub><br>从大眼睛特写切到雪山上的腾空和刻滑，Q版滑雪手形象前后一致。作者没画分镜，只靠一段长提示词一次生成约30秒，提示词里只要音效，配乐后期用Suno补上。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎤 口播、UGC 与 Vlog
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Ciri_ai/status/2125844812167569730"><img src="https://pbs.twimg.com/amplify_video_thumb/2125844410609131520/img/XBRo93sGpqWsy7ab?format=webp&amp;name=small" alt="雪天手持家庭录像，边走边唠" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ciri_ai-569730&amp;lang=zh">雪天手持家庭录像，边走边唠</a></b><br><sub>MAGI 2 · @Ciri_ai · 🔖 63</sub><br>戴红色毛线帽的年轻女孩端着热饮走在积雪的街上，跟拿镜头的人说笑，后来在栅栏柱上发现一只不知谁落下的红手套。用 Higgsfield 上的 MAGI-2 按带台词的 30 秒提示词生成。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

@@ -42,7 +42,7 @@ templates:
     category: launch
     techniques: [multishot, timeline]
     match: [["ad", "ads", "commercial", "advert", "brand film", "广告", "品牌片"]]
-    examples: ["shamiweb3-919829", "genel_ai-733012", "maercihh-805571"]
+    examples: ["bfavicky-561195", "genel_ai-733012", "maercihh-805571"]
     engine: generate
     models: [seedance, kling, wan, hailuo]
     use: A complete small ad with a hook, a use moment and a payoff.

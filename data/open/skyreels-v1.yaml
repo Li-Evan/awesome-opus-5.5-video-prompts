@@ -1,0 +1,19 @@
+model: skyreels
+source_name: SkyReels-V1 README
+source_url: https://github.com/SkyworkAI/SkyReels-V1/tree/cb0ceaa2bef25772ba3096d740922f596b660c17
+license: Apache-2.0
+license_url: https://github.com/SkyworkAI/SkyReels-V1/blob/cb0ceaa2bef25772ba3096d740922f596b660c17/LICENSE.txt
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: skyreels-v1-001
+  title: Cat in sunglasses works as lifeguard
+  title_zh: 戴墨镜的猫当救生员
+  category: social
+  styles: []
+  techniques: []
+  note: SkyReels V1 prompts start with 'FPS-24, ' because the frame rate was part of its training conditioning.
+  note_zh: SkyReels V1 的提示词要以“FPS-24, ”开头，因为训练时把帧率当作条件写进了提示词。
+  url: https://github.com/SkyworkAI/SkyReels-V1/blob/cb0ceaa2bef25772ba3096d740922f596b660c17/README.md?plain=1#L141
+  prompt: FPS-24, A cat wearing sunglasses and working as a lifeguard at a pool
+  prompt_zh: FPS-24，一只戴墨镜的猫在泳池边当救生员

@@ -61,7 +61,7 @@ Written for this list to show the syntax; results will vary.
 
 [Official guide ↗](https://cloud.baidu.com/doc/qianfan-docs/s/hmes3gwe3) · [MuseSteamer ↗](https://cloud.baidu.com/doc/qianfan-docs/s/rmejr4y27)
 
-## Community cases (4)
+## Community cases (5)
 
 ### 🚀 Product Launches and Ads
 
@@ -75,7 +75,7 @@ Written for this list to show the syntax; results will vary.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="A Driver Outruns Dinosaurs to Get Home" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww">A Driver Outruns Dinosaurs to Get Home</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>In this two-minute sci-fi short, a driver escapes storms and tyrannosaurs, then faces a giant spider at a control station until his hack breaks the monsters apart and he gets home to his family. Director Yao Qi&#x27;s end credits name Baidu MuseSteamer as the video model; at Baidu&#x27;s 2.0 launch he said the 40-plus shots came from more than 120 generated clips.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="A Driver Outruns Dinosaurs to Get Home" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww">A Driver Outruns Dinosaurs to Get Home</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>In this two-minute sci-fi short, a driver escapes storms and tyrannosaurs, then faces a giant spider at a control station until his hack breaks the monsters apart and he gets home to his family. Director Yao Qi&#x27;s end credits name Baidu MuseSteamer as the video model; at Baidu&#x27;s 2.0 launch he said the 40-plus shots came from more than 120 generated clips.</td><td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1958771224072659407"><img src="https://pbs.twimg.com/amplify_video_thumb/1958753154612568064/img/eFqxDDNL_BO0U8Oc?format=webp&amp;name=small" alt="Straw-hatted swordsman in a cold-toned wuxia scene" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-659407">Straw-hatted swordsman in a cold-toned wuxia scene</a></b><br><sub>MuseSteamer 2.0 · @Baidu_Inc · 🔖 166</sub><br>A swordsman in a broad woven hat moves through a cold blue-grey rocky world: arms spread in mid-air, a glowing fissure splitting the ground, a horned giant looming, then a leap through flying rocks. Baidu used it to show off MuseSteamer 2.0 image-to-video.</td><td width="33%"></td>
 </tr>
 </table>
 

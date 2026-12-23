@@ -1,0 +1,35 @@
+model: claude-sonnet
+source_name: Digital Samba video toolkit examples
+source_url: https://github.com/digitalsamba/agent-video-toolkit
+license: MIT
+license_url: https://github.com/digitalsamba/agent-video-toolkit/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-sonnet-video-toolkit-001
+  title: Beginner cycling explainer returned as scene JSON
+  title_zh: 以 JSON 分镜交付的骑行入门讲解
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - structured
+  - multishot
+  - compare
+  note: Caps the word count, bans filler and dashes, and fixes a JSON scene shape, so plans from different models render the same way.
+  note_zh: 限定词数、禁止套话和破折号、固定 JSON 分镜结构，不同模型的方案就能用同一套流程渲染。
+  url: https://github.com/digitalsamba/agent-video-toolkit/blob/b8e01af0c2bfd58ee8a6000d306573b12f11bc52/examples/agent-video-comparison/brief.txt#L1-L6
+  prompt: |-
+    Create a 35 to 45 second landscape explainer for someone who has just started cycling. Explain how a lower gear makes climbing a hill easier. Start with a moment a beginner will recognize. Explain that in a lower gear, one pedal turn moves the bike less distance, so it takes less force at the pedals, and that the rider trades speed for an effort they can sustain. End with one specific tip about shifting before the hill while pedaling lightly.
+
+    Write four distinct scenes with 82 to 94 narrated words in total. Narration should sound natural when read aloud. Use a short, legible headline and an optional very short subline per scene. Avoid generic filler, em dashes, promises, and quotes that require attribution. The video uses the toolkit's text scenes, shared local backgrounds, and shared voice and caption settings supplied by the operator.
+
+    Return a single valid JSON object, with no Markdown or surrounding commentary. Write the narration and screen copy yourself. Use this shape with four scenes:
+    {"title":"Short title","scenes":[{"slug":"short-lowercase-slug","text":"Spoken narration for this scene.","visual":{"kind":"text","headline":"Short headline","subline":"Short supporting text"}}]}
+  prompt_zh: |-
+    为一个刚开始骑车的人做一支 35 到 45 秒的横屏讲解视频。解释为什么低挡位让爬坡更轻松。从新手一看就懂的一个瞬间开始。解释在低挡位下，踏板转一圈车走的距离更短，所以踏板上需要的力更小，骑手用速度换取能持续下去的发力。最后给一条具体建议：上坡前、趁踩得还轻松时就换挡。
+
+    写四个内容各异的场景，旁白总共 82 到 94 个词。旁白读出来要自然。每个场景配一个简短易读的标题和一行可选的、很短的副标题。避免空话套话、破折号、承诺，以及需要署名的引语。视频使用工具包的文字场景、共享的本地背景，以及由操作者提供的共享配音和字幕设置。
+
+    返回一个合法的 JSON 对象，不要 Markdown，也不要任何额外说明。旁白和屏幕文案由你自己写。按下面的结构给出四个场景：
+    {"title":"Short title","scenes":[{"slug":"short-lowercase-slug","text":"Spoken narration for this scene.","visual":{"kind":"text","headline":"Short headline","subline":"Short supporting text"}}]}

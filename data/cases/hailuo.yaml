@@ -821,8 +821,8 @@ entries:
   author_name: MLShih
   platform: reddit
   date: '2026-12-11'
-  description: Split screens show a parkour run, a violinist and a kitesurfer next to generated point-of-view versions of each. The authors built the method on MiniMax H3 and released code, weights and a local demo.
-  description_zh: 分屏对比跑酷、拉小提琴、风筝冲浪的第三人称原片和生成出的第一视角画面。作者基于 MiniMax H3 做了这套方法，并开源了代码、权重和本地演示。
+  description: Split screens show a parkour run, a show jumper, a kitesurfer and a soccer player next to generated point-of-view versions of each. The authors built the method on MiniMax H3 and released code, weights and a local demo.
+  description_zh: 分屏对比跑酷、马术越障、风筝冲浪和踢足球的第三人称原片，以及各自生成出的第一视角画面。作者基于 MiniMax H3 做了这套方法，并开源了代码、权重和本地演示。
   craft: Estimate where the subject is looking from, then let the video model re-render the scene through their eyes, even from a moving source camera.
   craft_zh: 先估出画面中人物的视点和朝向，再让模型从他的眼睛重新生成画面，原片镜头在动也能做。
   styles:
@@ -6668,3 +6668,3613 @@ entries:
     height: 1080
   metrics:
     views: 205
+- id: jasondainter-099515
+  model: hailuo
+  version: H3
+  category: music
+  mode: image
+  access: none
+  title: Subtitled music video for a blonde singer
+  title_zh: 黑衣金发歌手的字幕版 MV
+  url: https://x.com/jasondainter/status/2120429993755099515
+  author: jasondainter
+  author_name: Jason Dainter
+  platform: x
+  date: '2026-11-11'
+  description: A blonde singer in black performs with on-screen lyrics on an overcast rooftop, at a microphone, under stage lights and beside copies of herself in a white studio. Midjourney v8 stills were animated in MiniMax H3, Claude Opus 5.5 helped with lyrics and editing, and Suno v6 made the music.
+  description_zh: 黑衣金发歌手配着字幕歌词演唱：阴天的天台、麦克风前、舞台灯下，还有白色影棚里和自己的分身同框。Midjourney v8 出静帧、MiniMax H3 生成视频，歌词和剪辑有 Claude Opus 5.5 参与，音乐来自 Suno v6。
+  craft: Holding one singer and one black outfit across very different sets keeps a long AI music video reading as one piece.
+  craft_zh: 场景换得再多，歌手和那身黑衣不变，几分钟的 AI MV 看起来仍是一支片子。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  tools:
+  - midjourney
+  - davinci
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120429783439847424/img/vzooQbuB0G3IgT74.jpg
+    video: https://video.twimg.com/amplify_video/2120429783439847424/vid/avc1/480x270/ECkUoXFvbiFUKaHe.mp4?tag=29
+    duration: 217
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120429783439847424/vid/avc1/1280x720/Um1llbDUTpsP5V52.mp4?tag=29
+  metrics:
+    bookmarks: 2513
+    likes: 3433
+    views: 421725
+- id: aicreataro-221819
+  model: hailuo
+  version: H3
+  category: music
+  mode: refs
+  access: none
+  title: Dance skeleton data drives lyrics in After Effects
+  title_zh: 舞蹈骨骼数据驱动歌词动效
+  url: https://x.com/aicreataro/status/2103757144789221819
+  author: aicreataro
+  author_name: aicreataro
+  platform: x
+  date: '2026-09-26'
+  description: 'An anime dancer moves through bold type: lyrics hang from her raised hands and fire from her fists, while colour bursts where her feet land. MiniMax H3 animated her to a Suno track; Opus 5.5 then pulled a frame-by-frame skeleton to drive text, light and camera inside After Effects.'
+  description_zh: 二次元舞者跳动时，歌词从举起的手上垂下、从拳头射出，落脚处漫开色彩。舞蹈由 MiniMax H3 跟着 Suno 歌曲生成，Opus 5.5 再逐帧提取骨骼，在 After Effects 里驱动文字、光和镜头。
+  craft: Extract a pose skeleton from the generated dance and pin type and light to its joints instead of tracking by hand.
+  craft_zh: 从生成的舞蹈里逐帧提取骨骼，让文字和光贴着关节走，省掉手动跟踪。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - reference
+  tools:
+  - after-effects
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2103756555460247552/img/WWeKDoWPDICKUl7l.jpg
+    video: https://video.twimg.com/amplify_video/2103756555460247552/vid/avc1/480x270/gMIFZjykbtv8Sp5l.mp4?tag=29
+    duration: 32
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2103756555460247552/vid/avc1/1280x720/blLT_HQZPlc2X-nI.mp4?tag=29
+  metrics:
+    bookmarks: 1550
+    likes: 1408
+    views: 383349
+- id: aimikoda-705303
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: partial
+  title: Character reveal with giant type behind poses
+  title_zh: 大字排版衬托的角色登场秀
+  url: https://x.com/aimikoda/status/2087828526577705303
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-08-13'
+  description: A woman with a long braid, cropped top and beige jacket strikes poses before oversized words such as ACTIVE and MAXIMUM on a white set. The creator's MiniMax H3 template takes a character sheet, with the on-screen text set by prompt parameters.
+  description_zh: 长辫女生穿短上衣和米色外套，在白色背景的巨大单词（如 ACTIVE、MAXIMUM）前摆造型。作者的 MiniMax H3 模板吃一张角色设定图，画面文字用提示词里的参数改。
+  craft: Expose the on-screen words as prompt parameters so one intro template fits any character.
+  craft_zh: 把画面文字做成提示词参数，一套登场模板能套任何角色。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - reference
+  - structured
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087827783841890304/img/OS1kM3UHSbl8LPMx.jpg
+    video: https://video.twimg.com/amplify_video/2087827783841890304/vid/avc1/480x270/Qu-9HjbUDyD_sjCc.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2087827783841890304/vid/avc1/1280x720/omgY-AsKw1PgV-Ii.mp4?tag=29
+  metrics:
+    bookmarks: 1419
+    likes: 1255
+    views: 201716
+- id: ponzponz15-560115
+  model: hailuo
+  version: H3
+  category: launch
+  mode: text
+  access: partial
+  title: Curry Delivery App Promo in Flat Motion
+  title_zh: 扁平动效风的咖喱外卖 App 宣传
+  url: https://x.com/ponzponz15/status/2087108170271560115
+  author: ponzponz15
+  author_name: ぽんず | AI映像
+  platform: x
+  date: '2026-08-11'
+  description: 'A flat-style app promo follows a woman craving curry on a night off: lazing on her sofa, then a phone, a delivery scooter and a meal, under bold Japanese headlines. MiniMax H3 generated the motion design through OpenArt.'
+  description_zh: 扁平风 App 宣传片：女生休息日夜里想吃咖喱又懒得出门，手机下单、小摩托送到、开吃，配大字日文标题。动效由 MiniMax H3 生成，在 OpenArt 上制作。
+  craft: A video model can draft flat motion graphics with a limited palette and big shapes, though text still needs checking.
+  craft_zh: 视频模型也能用大色块和有限配色做扁平动效，但画面里的文字要逐一检查。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087107638647795713/img/FlnF8EggTXkVWy8X.jpg
+    video: https://video.twimg.com/amplify_video/2087107638647795713/vid/avc1/480x270/ty_FJ--jn-mD8KHy.mp4?tag=29
+    duration: 12
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2087107638647795713/vid/avc1/1280x720/PRfQ1B57ffJ37DvZ.mp4?tag=29
+  metrics:
+    bookmarks: 1179
+    likes: 763
+    views: 206486
+- id: keety2591756-765882
+  model: hailuo
+  version: H3
+  category: music
+  mode: refs
+  access: post
+  title: Neon-city rapper lip-syncs to an uploaded track
+  title_zh: 霓虹街头说唱歌手对口型表演
+  url: https://x.com/KEETY2591756/status/2085918684879765882
+  author: KEETY2591756
+  author_name: KEETY｜AIクリエイター
+  platform: x
+  date: '2026-08-08'
+  description: A rapper wearing a gold KEETY chain performs in a neon-lit city with rapid close-ups and sharp angle changes. Made in MiniMax H3's Omni Reference mode from one character image plus an audio track that drives the lip sync.
+  description_zh: 戴着 KEETY 金链的说唱歌手在霓虹街头表演，镜头不停切特写、换角度。作者用 MiniMax H3 的 Omni Reference 模式制作，只给了一张角色图和一段音频，口型跟着声音走。
+  craft: Hand the model a character still and the audio track as its timing guide, then ask for multi-cut close-ups and extreme angles.
+  craft_zh: 把角色图和音频一起交给模型当节奏参照，再要求多机位特写和极端角度。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085918347028557824/img/NZ3u6miPof13r5A2.jpg
+    video: https://video.twimg.com/amplify_video/2085918347028557824/vid/avc1/472x270/4N3jk7rkufllU7NF.mp4?tag=29
+    duration: 30
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2085918347028557824/vid/avc1/1260x720/tPI3jDDHfpkZoihP.mp4?tag=29
+  metrics:
+    bookmarks: 48
+    likes: 59
+    views: 3862
+- id: lianaalane-708458
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Jungle warrior woman duels a Tyrannosaurus with a sword
+  title_zh: 雨林女战士持剑对决暴龙
+  url: https://x.com/Lianaalane/status/2085625652829708458
+  author: Lianaalane
+  author_name: liana
+  platform: x
+  date: '2026-08-07'
+  description: A mud-streaked woman with a sword faces a huge T. rex in a misty jungle, cutting between tense close-ups and clashes. A 14-second clip from MiniMax H3 driven by a second-by-second action prompt.
+  description_zh: 满脸泥污的持剑女子在雾气弥漫的雨林里迎战巨大的暴龙，紧张特写和正面交锋交替出现。MiniMax H3 按逐秒动作提示词生成的 14 秒短片。
+  craft: Split the fight into two-second beats and open on a wide establishing shot so the action stays readable.
+  craft_zh: 把打斗切成两秒一拍，先给大远景交代环境，动作就清楚了。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - timeline
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085625070651899905/img/Lh8SaKrOk3GHTe_2.jpg
+    video: https://video.twimg.com/amplify_video/2085625070651899905/vid/avc1/408x270/dM4MIS2hmWahkOXm.mp4?tag=29
+    duration: 15
+    width: 1088
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2085625070651899905/vid/avc1/1088x720/NPh_-PzPl5brCnwW.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 155
+    views: 12500
+- id: simplyannisa-303513
+  model: hailuo
+  version: H3
+  category: ugc
+  mode: image
+  access: post
+  title: Morning matcha UGC ad in a sunlit kitchen
+  title_zh: 晨光厨房里的抹茶带货口播
+  url: https://x.com/SimplyAnnisa/status/2084241879097303513
+  author: SimplyAnnisa
+  author_name: Anissa
+  platform: x
+  date: '2026-08-03'
+  description: A woman shows a matcha starter set to camera, water pours into a ceramic bowl and she takes a slow sip in warm morning light. Generated with MiniMax H3 from one reference image that fixes her appearance.
+  description_zh: 女生对着镜头展示抹茶入门套装，热水注入陶碗，她在温暖的晨光里慢慢喝下一口。用 MiniMax H3 生成，靠一张参考图锁定人物长相。
+  craft: Alternate a talk-to-camera hold, a tight product pour and a reaction sip, all with phone-style handheld motion.
+  craft_zh: 口播展示、产品特写和喝一口的反应三段交替，配手机手持的晃动感。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084241771903524864/img/OBkwVUvJb-w50CYs.jpg
+    video: https://video.twimg.com/amplify_video/2084241771903524864/vid/avc1/480x270/j3ESIx3XOLGG5eV9.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084241771903524864/vid/avc1/1280x720/GDbT7ELoWYloyV6s.mp4?tag=29
+  metrics:
+    bookmarks: 23
+    likes: 111
+    views: 11897
+- id: sipteaandcoffee-799762
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Blue-skinned streetwear character explodes out of giant type
+  title_zh: 蓝皮肤潮流角色踏着大字登场
+  url: https://x.com/sipteaandcoffee/status/2094068060059799762
+  author: sipteaandcoffee
+  author_name: kold Coffee
+  platform: x
+  date: '2026-08-30'
+  description: Huge cut-out words split apart as a blue-skinned figure in a beanie and hoodie strides among flat shards and pink rings. A MiniMax H3 character reveal built from a reference still, with most of the running time given to graphic design.
+  description_zh: 超大号英文字母不断裂开，戴针织帽、穿卫衣的蓝皮肤角色在扁平碎片和粉色圆环间登场。这支 MiniMax H3 角色亮相短片用一张参考图锁定角色，大部分时长是动态平面设计。
+  craft: Lock the character from a still, then spend most of the runtime on kinetic type and flat shapes, saving the character for key beats.
+  craft_zh: 先用静帧锁住角色，再把大部分时长给动态大字和色块，角色只在关键处亮相。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - reference
+  - transition
+  - multishot
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094067330846527488/img/9UPNzhNvuHANBdTL.jpg
+    video: https://video.twimg.com/amplify_video/2094067330846527488/vid/avc1/470x270/Ziadwr1-TrTLUypA.mp4?tag=29
+    duration: 15
+    width: 2544
+    height: 1456
+    video_hd: https://video.twimg.com/amplify_video/2094067330846527488/vid/avc1/1258x720/17GVKKzIuwtJF1Kx.mp4?tag=29
+  metrics:
+    bookmarks: 60
+    likes: 107
+    views: 15324
+- id: madmax_series-186452
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Dark-fantasy dragon shots, two models compared
+  title_zh: 黑红巨龙分镜的双模型对比
+  url: https://x.com/MadMax_Series/status/2083855654205186452
+  author: MadMax_Series
+  author_name: MadMax
+  platform: x
+  date: '2026-08-02'
+  description: A horned black-and-crimson dragon roars in a cave mouth, an armoured rider clings to its scales and it sweeps over misty cliffs, with MiniMax H3 shown above Seedance 2.0. Both ran one text prompt, which is included in the post.
+  description_zh: 带角的黑红巨龙在洞口咆哮，盔甲骑士伏在龙背，随后掠过雾中峭壁，上为 MiniMax H3，下为 Seedance 2.0。两者用同一段纯文字提示词，原帖已附。
+  craft: Fix the creature's design in a master description and split the action into three hard-cut shots.
+  craft_zh: 先用一段总描述固定龙的外形，再把动作拆成三个硬切镜头。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - compare
+  - multishot
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083854886878212096/img/s7LIuJsFO3sykAL0.jpg
+    video: https://video.twimg.com/amplify_video/2083854886878212096/vid/avc1/320x320/KVfzT5oZGn-kmv1C.mp4?tag=29
+    duration: 15
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2083854886878212096/vid/avc1/720x720/AvT8H6Ib7ieiGYqh.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 89
+    views: 14899
+- id: noorwithwifi-810731
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Cyberpunk Samurai Draws a Glowing Blade in Rain
+  title_zh: 霓虹雨夜里赛博武士缓缓拔刀
+  url: https://x.com/noorwithwifi/status/2084289809359810731
+  author: noorwithwifi
+  author_name: Noura
+  platform: x
+  date: '2026-08-03'
+  description: 'A MiniMax H3 slow-motion shot: an armored samurai in a wide hat pulls out a blue-lit katana in a downpour while neon signs blur behind and the view moves around him.'
+  description_zh: MiniMax H3 生成的慢动作镜头：戴斗笠的装甲武士在大雨中拔出发蓝光的武士刀，背后霓虹虚化，镜头绕着他移动。
+  craft: Naming one slow action, the draw, and moving the camera around it keeps a single shot dense and stable.
+  craft_zh: 只写一个慢动作（拔刀），让镜头绕着它走，单镜头既耐看又稳定。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - onetake
+  - slowmo
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084289599069933569/img/sdtncKpmDm-K299b.jpg
+    video: https://video.twimg.com/amplify_video/2084289599069933569/vid/avc1/480x270/jyfwb2mCHo6sUzXz.mp4?tag=29
+    duration: 12
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084289599069933569/vid/avc1/1280x720/m-GZFkmuGRFvw-hw.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 76
+    views: 2025
+- id: i_amshiti-903017
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: none
+  title: Open-Heart Watch Commercial With Black-Tie Styling
+  title_zh: 镂空机械表的晚宴风广告
+  url: https://x.com/I_amShiti/status/2083051609953903017
+  author: I_amShiti
+  author_name: Kuria | AI
+  platform: x
+  date: '2026-07-31'
+  description: 'A 15-second MiniMax H3 ad made with multiple references: macro shots of an open-heart dial give way to a man in evening dress fastening and showing off the watch under chandeliers.'
+  description_zh: 用 MiniMax H3 多参考生成的 15 秒腕表广告：先是镂空机芯的微距，再到水晶灯下穿礼服的男士戴表、亮表。
+  craft: Giving the mechanism its own macro shots before the wearer takes over keeps the product as the hero.
+  craft_zh: 在人物抢戏之前先给机芯单独的微距镜头，让产品始终是主角。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - slowmo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083051589032660992/img/iWJaoMFiOxD8Biqv.jpg
+    video: https://video.twimg.com/amplify_video/2083051589032660992/vid/avc1/480x270/PstY4_rTZxwDtmfU.mp4?tag=14
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083051589032660992/vid/avc1/1280x720/du8uSKrRjkJl9Feo.mp4?tag=14
+  metrics:
+    bookmarks: 3
+    likes: 60
+    views: 19775
+- id: imastudio_ai-241208
+  model: hailuo
+  version: H3
+  category: music
+  mode: image
+  access: post
+  title: K-pop fashion MV among giant 3D lettering
+  title_zh: 巨型立体字环绕的韩系时尚MV
+  url: https://x.com/ImaStudio_ai/status/2092457346526241208
+  author: ImaStudio_ai
+  author_name: Ima Studio
+  platform: x
+  date: '2026-08-26'
+  description: A model in black moves among giant pink chrome, shadow and ribbon letters while the camera sweeps fast around her. The prompt locks one reference photo as the character and treats the words as solid objects sharing her space.
+  description_zh: 黑衣女生在粉色金属字、投影大字和缎带字之间走位，镜头快速绕着她转。提示词用一张参考图锁定人物，并要求文字像实物一样和她处在同一空间。
+  craft: Let solid 3D type pass in front of and behind the subject so words become set design.
+  craft_zh: 让立体字在人物前后穿插，文字就成了布景。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092457018967949312/img/xC21eU08rdZz0ais.jpg
+    video: https://video.twimg.com/amplify_video/2092457018967949312/vid/avc1/480x270/DwsuK_kZRT2CPrFc.mp4?tag=29
+    duration: 14
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2092457018967949312/vid/avc1/1280x720/6hv9-v5PTZjAeCcC.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 63
+    views: 7664
+- id: endfolding79421-087323
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Moody morning routine told as plain story
+  title_zh: 用讲故事写法拍的清晨起床
+  url: https://x.com/EndFolding79421/status/2109820369662087323
+  author: EndFolding79421
+  author_name: FoldingEnd A.I.
+  platform: x
+  date: '2026-10-13'
+  description: A man wakes beside a sleeping partner, sits up in the dim room and dresses by lamplight. Instead of listing shots, the creator tells H3 a short story and lets it choose the angles, using a ComfyUI workflow.
+  description_zh: 男人在昏暗卧室里醒来，身边人还睡着，他坐起身借着台灯穿衣服。作者不写分镜，只把故事讲给 H3，让它自己挑机位，走的是 ComfyUI 工作流。
+  craft: Prose storytelling can yield varied coverage without naming camera angles; budget time to redo the audio.
+  craft_zh: 用叙述文讲故事，不写机位也能拍出变化；音频最好另做。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109819977087774720/img/GJvCmOgnMTeGtf6R.jpg
+    video: https://video.twimg.com/amplify_video/2109819977087774720/vid/avc1/476x270/a7vLTylldpv0Gf07.mp4?tag=29
+    duration: 12
+    width: 1920
+    height: 1088
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2109819977087774720/vid/avc1/1270x720/XJT0m_cZYUSgB2zU.mp4?tag=29
+  metrics:
+    bookmarks: 54
+    likes: 35
+    views: 9141
+- id: influencer_seo-108362
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: post
+  title: Desert-highway fashion film with a vintage car
+  title_zh: 荒漠公路上的复古车时尚大片
+  url: https://x.com/influencer_seo/status/2084355335222108362
+  author: influencer_seo
+  author_name: Bennett | Generative Media | AI SEO @ fal
+  platform: x
+  date: '2026-08-03'
+  description: Under a violet dusk a woman opens a vintage car's trunk, lifts out a black bag and walks off, in a restrained fashion campaign. Four reference images separately handle setting and mood, the model, the bag and the end logo.
+  description_zh: 紫色黄昏下，女人打开老爷车后备箱，拎出黑色手袋离开，整支时尚大片冷静克制。提示词用四张参考图分别管氛围场景、模特、包和片尾标识。
+  craft: Give every reference image one job (setting, talent, product, end mark) so they do not blend.
+  craft_zh: 每张参考图只管一件事：场景、人物、商品、片尾标识，互不串味。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084354950340255744/img/JCjArJlnZlzOMMBI.jpg
+    video: https://video.twimg.com/amplify_video/2084354950340255744/vid/avc1/480x270/2xf0QjOnfLZfbdzr.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2084354950340255744/vid/avc1/1280x720/a0Ik-SDBrHvkKaUM.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 21
+    views: 1852
+- id: sebatheepan-599712
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: post
+  title: Runner bursts past giant words of doubt
+  title_zh: 跑者冲破写满借口的巨型大字
+  url: https://x.com/sebatheepan/status/2084311486277599712
+  author: sebatheepan
+  author_name: Pan
+  platform: x
+  date: '2026-08-03'
+  description: On a grey, noisy street a slumped runner laces up glowing sneakers, charges past huge words like TOO TIRED and erupts into light. The prompt is written as JSON with title, style and pacing.
+  description_zh: 布满噪点的灰白街头，垂头丧气的跑者系好发光鞋带，一路闯过 TOO TIRED（太累了）之类的巨型大字，最后从一团强光里冲出。提示词用 JSON 写明标题、风格和节奏。
+  craft: Making doubts monochrome and momentum neon turns an abstract theme into something readable at a glance.
+  craft_zh: 负面念头做成黑白大字、冲劲做成霓虹光，抽象主题一眼看懂。
+  styles:
+  - cg3d
+  techniques:
+  - structured
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084311159742586883/img/LFmPXsijfYhSzW5B.jpg
+    video: https://video.twimg.com/amplify_video/2084311159742586883/vid/avc1/480x270/J3DYNVCkCEB3G3pC.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084311159742586883/vid/avc1/1280x720/1N9MzVHp4f7OEfbQ.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 33
+    views: 1580
+- id: krevixai-565341
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: First-person mage fights ogre, two models compared
+  title_zh: 第一人称法师战巨怪双模型对比
+  url: https://x.com/KrevixAi/status/2085759071047565341
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-08-07'
+  description: Only the hero's hands show as cold spell lines light up and a hulking brute charges through a ruined quarry. One detailed first-person, single-take prompt is run on both MiniMax H3 and Seedance 2.0, stacked for comparison.
+  description_zh: 画面只露出主角双手，冷白色法纹亮起，一头壮硕怪物在废弃采石场里冲来。同一段第一人称一镜到底提示词分别交给 MiniMax H3 和 Seedance 2.0，上下对照。
+  craft: Describing the hands' look and motion in detail anchors a first-person fight where no face appears.
+  craft_zh: 把双手的外形和动作写细，不露脸的第一人称打斗也立得住。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - compare
+  - onetake
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085758749021544450/img/Q8EV6je8GZI1pBzW.jpg
+    video: https://video.twimg.com/amplify_video/2085758749021544450/vid/avc1/320x400/m9Ij2qc6aYK34W0w.mp4?tag=29
+    duration: 15
+    width: 2160
+    height: 2700
+    video_hd: https://video.twimg.com/amplify_video/2085758749021544450/vid/avc1/720x900/G4s9K28k7Bpr_Rxz.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 19
+    views: 9440
+- id: tomw852-195837
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: partial
+  title: Quiet love story generated on a 12GB GPU
+  title_zh: 12GB显卡生成的温柔爱情短片
+  url: https://x.com/Tomw852/status/2107679859422195837
+  author: Tomw852
+  author_name: Tom𝕎
+  platform: x
+  date: '2026-10-07'
+  description: In cool blue light a young woman leans in behind a troubled young man until he slowly smiles, with bilingual subtitles. It was generated with MiniMax H3 in ComfyUI on a 12GB RTX 5070, with the setup and prompt posted in replies.
+  description_zh: 冷蓝色光线里，女孩从身后凑近心事重重的男生，他慢慢露出笑意，画面带中英字幕。用 ComfyUI 跑 MiniMax H3，显卡是 12GB 的 RTX 5070，模型、LoRA 和提示词放在回复里。
+  craft: Holding one close two-shot and letting expressions shift can carry a whole emotional beat.
+  craft_zh: 守住一个近景双人构图，只靠表情变化就能撑起一段情绪。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107679378352025600/img/xaEmoQCDfAgWdGux.jpg
+    video: https://video.twimg.com/amplify_video/2107679378352025600/vid/avc1/486x270/KhQ-9_vuJD9sv9rf.mp4?tag=29
+    duration: 15
+    width: 1944
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2107679378352025600/vid/avc1/1296x720/XtdLlLb-bfkcX6BV.mp4?tag=29
+  metrics:
+    bookmarks: 18
+    likes: 19
+    views: 3423
+- id: opener_ai-330229
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: partial
+  title: Sword dancer poses before giant chrome lettering
+  title_zh: 剑舞者与巨型金属立体字
+  url: https://x.com/opener_ai/status/2085159317578330229
+  author: opener_ai
+  author_name: Jin.B
+  platform: x
+  date: '2026-08-06'
+  description: A braided fighter in white swings a long blade on a warm studio set while huge metallic letters spelling MiniMax and H3 stand behind her. The creator uses it to show H3's knack for type animation, with the prompt posted separately.
+  description_zh: 扎辫子的白衣女剑客在暖色影棚里挥舞长刃，身后是拼出 MiniMax 和 H3 的巨型金属立体字。作者借此展示 H3 做文字动效的功力，提示词另行贴出。
+  craft: Choreographing poses around large 3D type makes the title part of the action.
+  craft_zh: 让人物围着立体大字出招，标题就成了动作的一部分。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085159265564831744/img/53qlH1Xqa0Qn_eYO.jpg
+    video: https://video.twimg.com/amplify_video/2085159265564831744/vid/avc1/480x270/nvNdPbn7r2GGNznq.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2085159265564831744/vid/avc1/1280x720/LWdqOUNTGAm-raCd.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 35
+    views: 1561
+- id: i_muhammadali44-773704
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: image
+  access: post
+  title: Endless underwater fall seen from directly above
+  title_zh: 俯视视角的无尽深海坠落
+  url: https://x.com/I_Muhammadali44/status/2085234595784773704
+  author: I_Muhammadali44
+  author_name: Muhammad Ali
+  platform: x
+  date: '2026-08-06'
+  description: A man sinks on his back toward the depths, arms raised to the lens, passing a research dome, sunken ruins and lava vents. MiniMax H3 made it, with his look locked to one uploaded character sheet.
+  description_zh: 一个男人仰面向深海下坠、双臂伸向镜头，依次掠过水下研究站、沉没古城和海底火山口。用 MiniMax H3 生成，人物外形靠一张角色设定图固定。
+  craft: Lock the camera straight above a falling subject and change only the environment beneath, so one continuous move carries a whole journey.
+  craft_zh: 镜头固定在下坠主体正上方，只换他身后的场景，一个连续运动就能串起整段旅程。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - onetake
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085234295082475520/img/ZtiaapjvKs3_fNvc.jpg
+    video: https://video.twimg.com/amplify_video/2085234295082475520/vid/avc1/480x270/mE3gplAK2LdSOyGX.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2085234295082475520/vid/avc1/1280x720/uKmUIF4HZOKiT3wx.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 35
+    views: 6375
+- id: aiwithjessica-317082
+  model: hailuo
+  version: H3
+  category: launch
+  mode: image
+  access: post
+  title: Night skincare ritual with a glowing LED mask
+  title_zh: 夜间护肤：发红光的 LED 面罩
+  url: https://x.com/AIwithJessica/status/2083013658230317082
+  author: AIwithJessica
+  author_name: Jessica Collins
+  platform: x
+  date: '2026-07-31'
+  description: A woman presses a remote and a red LED face mask lights up in a cool blue room, in a quiet concept spot for a skincare mask. MiniMax H3 produced it from a written creative brief shared in the post.
+  description_zh: 女生按下遥控器，冷蓝色房间里 LED 面罩亮起红光，是一支静谧的护肤面罩概念广告。用 MiniMax H3 按原帖给出的创意简报生成。
+  craft: 'Ask for practical light: the mask''s glow should spill through its openings onto skin rather than sit on top like an effect layer.'
+  craft_zh: 要求面罩的光从眼口开孔透出、在皮肤上自然漫射，而不是像后期叠上去的光效。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083012032279064576/img/QvG1RJ-3ZOfkL6S9.jpg
+    video: https://video.twimg.com/amplify_video/2083012032279064576/vid/avc1/480x270/tVdXZQXsyN53AQjM.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2083012032279064576/vid/avc1/1280x720/0IBODw49941KJ1Jo.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 95
+    views: 41546
+- id: techiebysa-972483
+  model: hailuo
+  version: H3
+  category: social
+  mode: image
+  access: partial
+  title: Giant hands assemble a stadium piece by piece
+  title_zh: 一双巨手一块块搭出体育场
+  url: https://x.com/TechieBySA/status/2096606005068972483
+  author: TechieBySA
+  author_name: TechieSA
+  platform: x
+  date: '2026-09-06'
+  description: Over a city aerial view, two enormous hands fit stands and red-and-blue seating into a football stadium as if it were a model kit. Made with MiniMax H3 using another creator's shared hand-crafting prompt, credited through a quoted post.
+  description_zh: 城市航拍画面上，一双巨手像拼模型一样把看台和红蓝座椅装进足球场。用 MiniMax H3，套用引用帖里另一位创作者分享的「手工打造」提示词。
+  craft: 'Show a real-world-scale subject being built by giant hands: a single reference image becomes a satisfying making-of clip.'
+  craft_zh: 让巨手从零搭出一个实景尺度的东西，一张参考图就能变成解压的制作过程。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HRij-2AWcAYinkt.jpg
+    video: https://video.twimg.com/amplify_video/2096605926791024640/vid/avc1/480x270/kPLd7L20_vZIKebl.mp4?tag=29
+    duration: 15
+    width: 2048
+    height: 1152
+    video_hd: https://video.twimg.com/amplify_video/2096605926791024640/vid/avc1/1280x720/bPGeAJUWg8KxBFps.mp4?tag=29
+  metrics:
+    bookmarks: 32
+    likes: 53
+    views: 4969
+- id: yourplugai-621325
+  model: hailuo
+  version: H3
+  category: music
+  mode: refs
+  access: post
+  title: Neon J-pop opening titles with cyber-anime girls
+  title_zh: 霓虹赛博风的 J-pop MV 片头
+  url: https://x.com/yourPlugAI/status/2090773583668621325
+  author: yourPlugAI
+  author_name: Gilbert Odera | Your AI Plug
+  platform: x
+  date: '2026-08-21'
+  description: A hyper-bright 15-second MV opening cuts between anime girls, neon skylines, HUD overlays and big type such as NEON PULSE. Made with MiniMax H3 in MiniMax Design from reference images and a shared prompt.
+  description_zh: 一段 15 秒的高饱和 MV 片头，在动漫少女、霓虹天际线、HUD 界面和 NEON PULSE 等大字之间快速切换。用 MiniMax Design 里的 MiniMax H3，配参考图和帖中提示词生成。
+  craft: Prompt in title-sequence grammar (laser frames, glitch wipes, big type lockups) and state the mood mix as a ratio.
+  craft_zh: 按片头语法来写（镭射框、故障转场、大标题版式），情绪用比例说清，比如八成燃、两成悬念。
+  styles:
+  - anime
+  - cyber
+  - motion
+  techniques:
+  - reference
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090772885543505920/img/cPDExnmXYZPN2zJg.jpg
+    video: https://video.twimg.com/amplify_video/2090772885543505920/vid/avc1/480x270/taMTVr8njz0N3-pD.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2090772885543505920/vid/avc1/1280x720/d20vMv5ik1IdAITE.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 111
+    views: 8120
+- id: iamrealsnow-178598
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: partial
+  title: A drought village grows a giant fruit tree
+  title_zh: 旱灾村庄种出一棵硕果巨树
+  url: https://x.com/iamrealsnow/status/2088492634755178598
+  author: iamrealsnow
+  author_name: Snow
+  platform: x
+  date: '2026-08-15'
+  description: Villagers on cracked earth plant a strange seed that becomes a vast fruit-laden tree above their homes, in a 90-second fable. Made with MiniMax H3 through Hailuo AI.
+  description_zh: 龟裂大地上的村民种下一颗神秘种子，它长成荫蔽全村的硕果巨树，是一则约 90 秒的寓言。用 Hailuo AI 上的 MiniMax H3 生成。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2088492398330650624/img/i9BDWBwGR_B_njne.jpg
+    video: https://video.twimg.com/amplify_video/2088492398330650624/vid/avc1/480x270/66511kPxoxYt8kp5.mp4?tag=29
+    duration: 91
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2088492398330650624/vid/avc1/1280x720/eNOGWxTetcqZCrPk.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 131
+    views: 2244
+- id: monetizationdon-231027
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Original candy-land heroine in a 3D short
+  title_zh: 原创女主角闯进糖果王国
+  url: https://x.com/MonetizationDon/status/2105971557772231027
+  author: MonetizationDon
+  author_name: LAPTOP LIFESTYLE BLOGGER
+  platform: x
+  date: '2026-10-02'
+  description: A dark-haired adventurer named Maya dashes past candy castles, giant lollipops, cupcakes and gummy bears in a 65-second family animation. Made with MiniMax H3 on Pollo AI from a 13-panel storyboard prompt.
+  description_zh: 原创角色 Maya 穿过糖果城堡、巨型棒棒糖、纸杯蛋糕和软糖小熊，是一支约 65 秒的合家欢 3D 动画。用 Pollo AI 上的 MiniMax H3，按 13 格分镜提示词生成。
+  craft: Write the film as numbered storyboard panels and require the same face, hair and outfit in every panel.
+  craft_zh: 把短片写成编号分镜格，每一格都要求主角的脸、发型和服装保持不变。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105970346193022977/img/DxLLHlyslBOpQG3x.jpg
+    video: https://video.twimg.com/amplify_video/2105970346193022977/vid/avc1/320x320/km_33SvRJTYD0G3Z.mp4?tag=29
+    duration: 65
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105970346193022977/vid/avc1/720x720/o3NQOsoP6Vyvr5xh.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 124
+    views: 3992
+- id: shamiweb3-814722
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Ink-smoke warriors duel on a white void
+  title_zh: 纯白背景上的墨烟武士对决
+  url: https://x.com/ShamiWeb3/status/2094575793615814722
+  author: ShamiWeb3
+  author_name: Shami
+  platform: x
+  date: '2026-08-31'
+  description: Two armoured fighters condense out of black smoke and clash nonstop on blank white, with smoke as the only transition. MiniMax H3 made it from a JSON prompt that times each exchange.
+  description_zh: 两名披甲战士从黑烟中凝形，在纯白空间里一刻不停地交锋，转场全靠烟雾。用 MiniMax H3 按逐段计时的 JSON 提示词生成。
+  craft: Require each beat to finish an attack or a counter, never an idle pose, and let one material, smoke, handle all the transitions.
+  craft_zh: 要求每一拍都打完一次攻防、不许摆造型，转场只用烟这一种材质。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - structured
+  - timeline
+  - onetake
+  - transition
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094575706571497472/img/aMZJJzHaZkHMyeXn.jpg
+    video: https://video.twimg.com/amplify_video/2094575706571497472/vid/avc1/472x270/uppIWt2FjHmQCiH4.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2094575706571497472/vid/avc1/1260x720/39XtdxWboDM-Qk-f.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 95
+    views: 16368
+- id: taliaaariz-947525
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Queen's gown bursts into battle armour
+  title_zh: 女王礼服红光一闪变战甲
+  url: https://x.com/TaliaAariz/status/2090330350668947525
+  author: TaliaAariz
+  author_name: Talia
+  platform: x
+  date: '2026-08-20'
+  description: A crowned queen walks through a gothic throne room until red magic engulfs her, turning gown and sceptre into armour, sword and shield. Made with MiniMax H3 from one prompt.
+  description_zh: 戴王冠的女王走过哥特式王座大厅，红色魔光一裹，长裙和权杖变成战甲、长剑和盾。用 MiniMax H3 按一段提示词生成。
+  craft: Hide the costume swap inside a burst of light while the character faces away, then have her turn back already changed.
+  craft_zh: 趁角色背身时用一团强光盖住换装，转回身时已经变好。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - transition
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090330262857007104/img/bcSaYTwfDFyx9bJF.jpg
+    video: https://video.twimg.com/amplify_video/2090330262857007104/vid/avc1/320x568/bvSWGG2_elekYr7-.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2090330262857007104/vid/avc1/720x1280/BGx42ZUcIJRHplQ0.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 106
+    views: 7479
+- id: itscosmicants-211198
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Spaceship escape that ends with waking up
+  title_zh: 飞船逃命：星球爆炸后惊醒
+  url: https://x.com/ItsCosmicAnts/status/2087839534155211198
+  author: ItsCosmicAnts
+  author_name: Cosmic Ants
+  platform: x
+  date: '2026-08-13'
+  description: A woman sprints along a red-lit ship corridor, presses against a round window as a planet explodes, then wakes with a start in her own bed. Made text-to-video in MiniMax H3 from one shared prompt.
+  description_zh: 女人在红色警报灯下沿飞船走廊狂奔，扑到圆形舷窗前看着星球爆炸，强光一闪，她在昏暗卧室里惊醒。用 MiniMax H3 纯文字生成，提示词全公开。
+  craft: Let the explosion's white-out cover the hard cut into the bedroom, turning a spectacle into a dream reveal.
+  craft_zh: 借爆炸的强白光硬切到卧室，大场面瞬间反转成一场梦。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087838437130850304/img/aZePdfHSEF8dgI3c.jpg
+    video: https://video.twimg.com/amplify_video/2087838437130850304/vid/avc1/480x270/r4rwNxS-45cl3tYh.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2087838437130850304/vid/avc1/1280x720/igmjX4pYulQZk3SB.mp4?tag=29
+  metrics:
+    bookmarks: 33
+    likes: 31
+    views: 2476
+- id: nexus_to_nova-224793
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: partial
+  title: Tense living-room confrontation between a couple
+  title_zh: 客厅里的摊牌：情侣对峙戏
+  url: https://x.com/NEXUS_TO_NOVA/status/2082548512286224793
+  author: NEXUS_TO_NOVA
+  author_name: NΞXUS
+  platform: x
+  date: '2026-07-29'
+  description: In a dusk-lit living room a man holding a phone and a woman face each other in a dialogue scene that moves from wide shot to close-ups. Made with early access to MiniMax H3, aiming for steady emotion and physical continuity.
+  description_zh: 傍晚的客厅里，男人握着手机与女人对峙，是一场从全景切到特写的对白戏。作者用抢先体验的 MiniMax H3 制作，重点锁住情绪线和动作连贯。
+  craft: Set both positions in a wide shot first, then cut to close-ups that keep eyelines and the handheld prop consistent.
+  craft_zh: 先用全景交代两人站位，再切特写，并让视线和手里道具保持一致。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082547031676014592/img/Z7cGjkHpS19_35ja.jpg
+    video: https://video.twimg.com/amplify_video/2082547031676014592/vid/avc1/480x270/yYfBu4TPVLWuTVDS.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082547031676014592/vid/avc1/1280x720/FGgFZsh_wCWXYuW7.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 62
+    views: 3443
+- id: ou_zhen599-720924
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Two women chat while driving a loaded muscle car
+  title_zh: 两个女子开着满载行李的老肌肉车边走边聊
+  url: https://x.com/ou_zhen599/status/2096508304918720924
+  author: ou_zhen599
+  author_name: Loriel.AI
+  platform: x
+  date: '2026-09-06'
+  description: Two blonde women chat in a rust-red muscle car with gear strapped to the roof as grey city streets and traffic pass the windows, with subtitled dialogue. Made with MiniMax H3 in ComfyUI from four reference pictures bound to named subjects.
+  description_zh: 两个金发女子坐在车顶绑着行李的锈红色肌肉车里聊天，窗外掠过灰蒙蒙的街道和车流，带对白字幕。用 ComfyUI 跑 MiniMax H3，四张参考图分别绑定给两个人物、环境和车。
+  craft: Declare each person, the setting and the car as separate references with fixed seats so they do not swap mid-scene.
+  craft_zh: 人物、环境、车分别声明参考图，并固定各自座位，中途就不会串位。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - structured
+  - dialogue
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2096507847102386177/img/7otPAR7o7QAkbKvF.jpg
+    video: https://video.twimg.com/amplify_video/2096507847102386177/vid/avc1/480x270/tVDghgVH4FNJT0Vy.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2096507847102386177/vid/avc1/1280x720/ejKsE0i-4k_X2zaw.mp4?tag=29
+  metrics:
+    bookmarks: 27
+    likes: 26
+    views: 2783
+- id: hey_leomartin-665060
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: post
+  title: Avant-garde eyewear ad on a white backdrop
+  title_zh: 白棚里的前卫眼镜广告
+  url: https://x.com/hey_leomartin/status/2082820121882665060
+  author: hey_leomartin
+  author_name: Leo Martin
+  platform: x
+  date: '2026-07-30'
+  description: Close-ups of sleek wraparound sunglasses cut to two models in sharp black and white outfits against a seamless white studio. MiniMax H3 made it from two reference images and a reference video that set the editing rhythm.
+  description_zh: 先是未来感包裹式墨镜特写，再切到无缝白棚里两位黑白造型的模特。用 MiniMax H3，以两张参考图定造型、一段参考视频定剪辑节奏。
+  craft: 'Give each reference a job: a video for pacing, one image for the full look and another for facial detail.'
+  craft_zh: 参考素材分工明确：视频定节奏，一张图定整体造型，另一张定面部细节。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082820088584167424/img/w9No1fv9fd-hgj1C.jpg
+    video: https://video.twimg.com/amplify_video/2082820088584167424/vid/avc1/320x568/W0TbbV1HXqux1L6k.mp4?tag=14
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2082820088584167424/vid/avc1/720x1280/MtjwbjW4wDiVfCTQ.mp4?tag=14
+  metrics:
+    bookmarks: 4
+    likes: 28
+    views: 40910
+- id: alexgnewmedia-347863
+  model: hailuo
+  version: H3
+  category: music
+  mode: text
+  access: post
+  title: Grey city dances to one man's headphones
+  title_zh: 戴上耳机，整条灰街跟着节拍动
+  url: https://x.com/alexgnewmedia/status/2090161526380347863
+  author: alexgnewmedia
+  author_name: '@alexgnewmedia'
+  platform: x
+  date: '2026-08-19'
+  description: 'Once a man starts a track, the drab street answers the beat: the road ripples, traffic lights lean in and building windows light up around him. MiniMax H3, run on Runway, made it from the prompt in the post.'
+  description_zh: 男子一放歌，灰扑扑的街道就跟着节拍回应：路面起伏、红绿灯往中间倾斜、楼上窗户一片片亮起。用 Runway 上的 MiniMax H3 按帖中提示词生成。
+  craft: Give every drum hit and instrument its own physical event so the music visibly drives the world.
+  craft_zh: 给每个鼓点和声部各配一个实体变化，画面就像真被音乐带着走。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - soundtrack
+  tools:
+  - runway
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090161026234732545/img/11pXjRSJowvzFKBQ.jpg
+    video: https://video.twimg.com/amplify_video/2090161026234732545/vid/avc1/480x270/FKnhJbmtTKPIfEnR.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2090161026234732545/vid/avc1/1280x720/6xMobyM6Xiju07pX.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 11
+    views: 47710
+- id: cocktailpeanut-317172
+  model: hailuo
+  version: H3
+  category: explainer
+  mode: text
+  access: post
+  title: Giant soup dumpling made step by step
+  title_zh: 一步步做出超大号灌汤包
+  url: https://x.com/cocktailpeanut/status/2092363865619317172
+  author: cocktailpeanut
+  author_name: cocktail peanut
+  platform: x
+  date: '2026-08-25'
+  description: Hands roll an oversized wrapper, load it with pork and jellied broth, pleat it shut, steam it and lift it with chopsticks in a minute-long recipe film. The creator chained five generation windows in MiniMax H3 and posted the prompt.
+  description_zh: 一双手擀出大面皮，包进肉馅和汤冻，捏褶收口、上笼蒸熟，最后用筷子夹起汤汁四溢的大汤包，全程一分多钟。作者用 MiniMax H3 分 5 个窗口接续生成，并公开了提示词。
+  craft: Write the recipe as ordered hand actions with texture and weight cues, then split it into consecutive windows for length.
+  craft_zh: 把做法写成带质感和重量的手部步骤，长片分成几个窗口接着生成。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - slowmo
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092362597622312960/img/_6bo3MnVds2rtjKJ.jpg
+    video: https://video.twimg.com/amplify_video/2092362597622312960/vid/avc1/486x270/07pan1rXRe8Kfpt1.mp4?tag=29
+    duration: 65
+    width: 864
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2092362597622312960/vid/avc1/864x480/TVy4tz2ORBTTxbfm.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 29
+    views: 3882
+- id: auqibhabib-646502
+  model: hailuo
+  version: H3 Max
+  category: social
+  mode: text
+  access: post
+  title: Blue furry monster wrestles pink goo off its face
+  title_zh: 蓝毛大怪兽被粉色黏胶糊了脸
+  url: https://x.com/auqibhabib/status/2099458295916646502
+  author: auqibhabib
+  author_name: Harleston
+  platform: x
+  date: '2026-09-14'
+  description: A small sidekick flings stretchy pink goo at a big blue monster, who yanks at it until his face stretches, before the prank rebounds on the culprit. It comes from a second-by-second prompt run on Pollo AI with MiniMax H3 Max.
+  description_zh: 小跟班把一坨弹力粉胶甩到蓝毛大怪兽脸上，怪兽越扯脸拉得越长，最后恶作剧反弹到始作俑者身上。用 Pollo AI 上的 MiniMax H3 Max 按逐秒提示词生成。
+  craft: Break a gag into two or three second beats so the setup, struggle and payback each get clear timing.
+  craft_zh: 把笑点拆成两三秒一拍，铺垫、挣扎和反转各有各的节奏。
+  styles:
+  - cg3d
+  techniques:
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HSLGLDCakAACJUS.jpg
+    video: https://video.twimg.com/amplify_video/2099458224760270848/vid/avc1/320x480/AjeVD8YsnKXpC6Np.mp4?tag=29
+    duration: 15
+    width: 768
+    height: 1152
+    video_hd: https://video.twimg.com/amplify_video/2099458224760270848/vid/avc1/720x1080/QRru8VN6v3kOI_w1.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 44
+    views: 2373
+- id: aianddesign-288619
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Little robot flees soldiers through neon alleys
+  title_zh: 小机器人在霓虹巷道里躲避追兵
+  url: https://x.com/AIandDesign/status/2082522979339288619
+  author: AIandDesign
+  author_name: ⭕ AI & Design (Marco)
+  platform: x
+  date: '2026-07-29'
+  description: The camera trails a small white robot sprinting through grimy cyberpunk streets while armed figures close in, with glances over its shoulder at them. MiniMax H3 generated it from the short prompt in the post.
+  description_zh: 镜头追在白色小机器人身后，看它在脏乱的赛博朋克街巷里狂奔，追兵步步逼近，它不时回头张望。用 MiniMax H3 按帖中的简短提示词生成。
+  craft: Have the hero look back now and then, giving the model a natural reason to show what is chasing it.
+  craft_zh: 让主角时不时回头看，模型就有理由自然地切到身后的追兵。
+  styles:
+  - cyber
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082522530787831808/img/R3Sy47vUgypGeuRA.jpg
+    video: https://video.twimg.com/amplify_video/2082522530787831808/vid/avc1/480x270/Ut0I3dIu5hAb0a9_.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082522530787831808/vid/avc1/1280x720/VRcZTBmGphY3bQh4.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 43
+    views: 1832
+- id: naonekozamurai-149442
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Silhouette gymnast spins a hoop among neon type
+  title_zh: 黑色剪影艺术体操配霓虹大字
+  url: https://x.com/Naonekozamurai/status/2093474780683149442
+  author: Naonekozamurai
+  author_name: なお｜AI動画・AI音楽
+  platform: x
+  date: '2026-08-28'
+  description: A solid black gymnast dances with a rose-gold hoop while giant neon lettering, dollar amount included, pulses over a dimmed payout notification. MiniMax H3 made the 15 seconds from that screenshot as a reference and a time-coded Japanese prompt.
+  description_zh: 纯黑剪影的体操选手舞动玫瑰金色的圈，巨大的霓虹数字和感谢字样叠在压暗的收益到账通知上。用 MiniMax H3 以那张截图作参考，按分时段的日文提示词生成 15 秒。
+  craft: Keep a reference image as a dimmed, barely moving backdrop so rim-lit figures and new typography stay legible.
+  craft_zh: 参考图只当压暗、微动的背景，人物加轮廓光，新加的大字和剪影都清楚。
+  styles:
+  - motion
+  techniques:
+  - reference
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2093473775908253696/img/WuGDvKrYfJIay6PN.jpg
+    video: https://video.twimg.com/amplify_video/2093473775908253696/vid/avc1/480x270/KSrd4eZpfSQgOGo0.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2093473775908253696/vid/avc1/1280x720/cmr2b_rwgrCRotdj.mp4?tag=29
+  metrics:
+    likes: 59
+    views: 3685
+    bookmarks: 0
+- id: luxaios-103224
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: partial
+  title: Silver-haired model in a monochrome studio lookbook
+  title_zh: 银发男模的黑白影棚穿搭大片
+  url: https://x.com/luxaios/status/2083024913322103224
+  author: luxaios
+  author_name: LUCY2.5
+  platform: x
+  date: '2026-07-31'
+  description: A silver-haired man stands, crouches and strides through several black-and-white outfits on a reflective studio floor cut by hard light. MiniMax H3 worked from five reference images, and the prompt sits in the replies.
+  description_zh: 银发男子换着几套黑白造型，在打着硬光的反光影棚里站、蹲、走。用 MiniMax H3 参考 5 张图生成，提示词放在回复区。
+  craft: Several reference images let one face and body carry multiple outfits in a consistent lookbook.
+  craft_zh: 用多张参考图锁住同一张脸和身形，换装合集也不走样。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083024654567112705/img/-MpDPkPOzIkiKwDi.jpg
+    video: https://video.twimg.com/amplify_video/2083024654567112705/vid/avc1/320x568/b21rW3zjAaNf7gfW.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083024654567112705/vid/avc1/720x1280/0aLkshD0Ne8nNiWl.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 45
+    views: 814
+- id: haruuraeadss-064531
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: image
+  access: post
+  title: Pouring tea opens a wonderland inside the cup
+  title_zh: 倒杯红茶，镜头滑进杯中小奇境
+  url: https://x.com/haruuraeadss/status/2082798959014064531
+  author: haruuraeadss
+  author_name: mayv
+  platform: x
+  date: '2026-07-30'
+  description: An anime girl pours tea in a sunlit glasshouse, then the view glides into a flower-lined glass tunnel and an amber whirlpool inside the cup. MiniMax H3 used a single character image and a very detailed Japanese prompt shared in the post.
+  description_zh: 动漫少女在阳光温室里倒红茶，镜头滑入开满白花的玻璃长廊，又卷进杯中琥珀色的漩涡。用 MiniMax H3 凭一张角色图生成，帖中公开了非常细致的日文提示词。
+  craft: Bridge the real room and the dream world with light effects through the drink, keeping one locked character.
+  craft_zh: 借茶水里的光学效果连接现实和梦境，同一个角色设定全程锁定。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - transition
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082798918262550528/img/lu7BdCU3X0FrX9ar.jpg
+    video: https://video.twimg.com/amplify_video/2082798918262550528/vid/avc1/480x270/pz4YhjCWB6ui_92O.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082798918262550528/vid/avc1/1280x720/h5s2WuF2x3jZbdVa.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 13
+    views: 17227
+- id: haruuraeadss-738298
+  model: hailuo
+  version: H3
+  category: game
+  mode: image
+  access: post
+  title: Anime game trailer with grimoire, sky castle, dragon
+  title_zh: 魔导书、浮空城与龙的动漫游戏预告
+  url: https://x.com/haruuraeadss/status/2083736220635738298
+  author: haruuraeadss
+  author_name: mayv
+  platform: x
+  date: '2026-08-02'
+  description: After an opening close-up of a jewel-like eye, a hand traces constellations in an old spellbook and a purple dragon flies by a waterfall castle in the clouds, leading to a fantasy game title card. MiniMax H3 worked from one character image and a long Japanese prompt posted with it.
+  description_zh: 开场是宝石般眼睛的特写，接着手指在旧魔导书上连起星图，紫色巨龙掠过云海中的瀑布城堡，随后亮出游戏标题画面。用 MiniMax H3 以一张角色图和长篇日文提示词生成。
+  craft: Pull the colors of magic, architecture and creatures from the character art so the whole trailer feels like one game.
+  craft_zh: 魔法、建筑和龙的配色都从角色图里取，整支预告像出自同一款游戏。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083736184728309761/img/GxPis6N8F0WpWsc2.jpg
+    video: https://video.twimg.com/amplify_video/2083736184728309761/vid/avc1/480x270/MOGjpDFqqlXbtKMf.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083736184728309761/vid/avc1/1280x720/7ph71BbtPB3bf6pV.mp4?tag=29
+  metrics:
+    likes: 11
+    views: 13877
+    bookmarks: 0
+- id: manuagi01-470161
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: Skeleton-filled quest to carry a moon shard home
+  title_zh: 少年护送月亮碎片的暗夜奇幻动画
+  url: https://x.com/ManuAGI01/status/2086323087092470161
+  author: ManuAGI01
+  author_name: ManuAGI 🤖 - ( ManuIn )
+  platform: x
+  date: '2026-08-09'
+  description: A dark-haired boy in a black suit carries a glowing shard across a night-time rope bridge and sets it into a doorway. A curly-haired child waits at the end of a path lined with skeletons, and the boy comes face to face with a horned dragon under a huge moon. MiniMax H3 on Higgsfield animated this fourth part from a storyboard sheet.
+  description_zh: 黑衣少年捧着发光碎片走过夜里的吊桥，把它嵌进门上的凹槽；骷髅夹道的尽头站着一个卷发小孩，少年还在巨大的月亮下与带角的龙对视。用 Higgsfield 上的 MiniMax H3 按分镜稿生成，为系列第四段。
+  craft: Open each part by recapping the last ending and state that the storyboard sheet itself must never appear.
+  craft_zh: 每段开头复述上一段结尾，并写明画面里不能出现分镜稿本身。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086322864614191104/img/VmnazNI8Y196rCRL.jpg
+    video: https://video.twimg.com/amplify_video/2086322864614191104/vid/avc1/480x270/hpFrF8NUZicKLS6h.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2086322864614191104/vid/avc1/1280x720/FaWTXSqBvVKWYy19.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 1
+    views: 2302
+- id: manuagi01-477564
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: Tiny florist decorates a sleeping giant's beard
+  title_zh: 小花匠往熟睡巨人胡子里插花
+  url: https://x.com/ManuAGI01/status/2086051214425477564
+  author: ManuAGI01
+  author_name: ManuAGI 🤖 - ( ManuIn )
+  platform: x
+  date: '2026-08-08'
+  description: A little girl with a flower basket and a nervous bee fill a mountain giant's beard with blossoms until he yawns awake. MiniMax H3 on Higgsfield generated this second chapter from a storyboard sheet.
+  description_zh: 挎着花篮的小女孩带着紧张兮兮的蜜蜂，把山巨人的大胡子插满鲜花，直到他打着哈欠醒来。用 Higgsfield 上的 MiniMax H3 按分镜稿生成，是故事第二段。
+  craft: Keep the giant and the tiny heroine in frame together so the scale contrast carries the comedy.
+  craft_zh: 让巨人和小主角同框，靠体型反差撑起笑点。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086051165759021056/img/kHr7rh8aIU3ehfxa.jpg
+    video: https://video.twimg.com/amplify_video/2086051165759021056/vid/avc1/480x270/qovJ8GGkTf-Dzi0o.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2086051165759021056/vid/avc1/1280x720/c5fey0YhOEew6Ori.mp4?tag=29
+  metrics:
+    views: 1622
+    bookmarks: 0
+    likes: 0
+- id: noel_ai_lab-063208
+  model: hailuo
+  version: H3
+  category: music
+  mode: text
+  access: none
+  title: Shrine dancer spinning through torii with graphic cuts
+  title_zh: 鸟居长廊里旋舞的神乐舞者
+  url: https://x.com/noel_ai_lab/status/2127747713014063208
+  author: noel_ai_lab
+  author_name: のえる｜AI動画クリエイター
+  platform: x
+  date: '2026-12-01'
+  description: An anime shrine performer in black and red whirls through endless torii, inset frames and gold flakes under title-card graphics. MiniMax H3, run on Google Colab, made the footage and Opus 5.5 did the edit.
+  description_zh: 黑红装束的动漫舞者在无尽鸟居间旋转，画面叠着画中画、金箔和标题版式。画面用 Google Colab 上跑的 MiniMax H3 生成，Opus 5.5 负责剪辑包装。
+  craft: Layer inset frames and brush bars over generated footage to give it title-sequence energy.
+  craft_zh: 在生成画面上叠画中画和笔刷色条，片头的劲头就出来了。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127747656823042049/img/hlwh_WFSthNd1u8m.jpg
+    video: https://video.twimg.com/amplify_video/2127747656823042049/vid/avc1/480x270/dZMaPxiOuLZkiWsY.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2127747656823042049/vid/avc1/1280x720/4w0L3-xFhISpQ0TX.mp4?tag=29
+  metrics:
+    bookmarks: 282
+    likes: 281
+    views: 28871
+- id: ruzainameer-714552
+  model: hailuo
+  version: H3
+  category: history
+  mode: text
+  access: post
+  title: Vintage-film war scene in a fictional 1947 town
+  title_zh: 仿老胶片的架空 1947 美国小镇战斗
+  url: https://x.com/RuzainaMeer/status/2087117707816714552
+  author: RuzainaMeer
+  author_name: Ruzaina
+  platform: x
+  date: '2026-08-11'
+  description: Soldiers crouch behind period trucks and move through smoky streets, graded to resemble 1940s camera footage of an invented battle. The detailed MiniMax H3 prompt is in the post.
+  description_zh: 士兵躲在老式卡车后面、穿过硝烟弥漫的街道，色调仿照四十年代老摄影机的画面，但这场战斗是虚构的。帖子里有详细的 MiniMax H3 提示词。
+  craft: Specify the camera era, overcast light, fog and period props together to get a coherent archival look.
+  craft_zh: 把拍摄年代、阴天光线、薄雾和年代道具一起写清，老影像质感更统一。
+  styles:
+  - retro
+  - photoreal
+  - documentary
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087117579680919552/img/8glLVhmTlHt6oxYd.jpg
+    video: https://video.twimg.com/amplify_video/2087117579680919552/vid/avc1/480x270/6-7lSxCSc4Ly3ey_.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2087117579680919552/vid/avc1/1280x720/C9lIsdadTf-TcctG.mp4?tag=29
+  metrics:
+    bookmarks: 199
+    likes: 338
+    views: 33360
+- id: strength04_x-362785
+  model: hailuo
+  version: '2.3'
+  category: launch
+  mode: image
+  access: partial
+  title: Iced coffee splits into floating ingredient layers
+  title_zh: 冰咖啡分层悬浮展开的产品短片
+  url: https://x.com/Strength04_X/status/2049082049995362785
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-04-28'
+  description: A glass of iced coffee on a white studio backdrop pulls apart into foam, coffee, ice, milk and the empty glass, hovering in a labelled column. The stills came from GPT Image 2 and Hailuo 2.3 animated them.
+  description_zh: 白色影棚背景上的一杯冰咖啡向上拆开，奶沫、咖啡、冰块、牛奶和空杯悬浮成带标注的一列。静帧由 GPT Image 2 生成，再交给 Hailuo 2.3 让它动起来。
+  craft: Generate the assembled shot and the exploded view as separate stills, then let the video model bridge them.
+  craft_zh: 成品照和分层图分别生成静帧，再让视频模型把两者衔接起来。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2049081969959751680/pu/img/ltxL23TYWDLqE_fc.jpg
+    video: https://video.twimg.com/ext_tw_video/2049081969959751680/pu/vid/avc1/320x426/brpQmrKxk_85uWZl.mp4?tag=19
+    duration: 6
+    width: 768
+    height: 1024
+    video_hd: https://video.twimg.com/ext_tw_video/2049081969959751680/pu/vid/avc1/720x960/6zbZjf8GD5Dnj6FU.mp4?tag=19
+  metrics:
+    bookmarks: 471
+    likes: 612
+    views: 31446
+- id: aicreataro-326609
+  model: hailuo
+  version: H3
+  category: remix
+  mode: text
+  access: none
+  title: Jelly clip re-edited with effects inside After Effects
+  title_zh: 给果冻小怪短片自动叠加特效
+  url: https://x.com/aicreataro/status/2102656273112326609
+  author: aicreataro
+  author_name: aicreataro
+  platform: x
+  date: '2026-09-23'
+  description: A split screen shows a 15-second MiniMax H3 clip of a glossy button and jelly creature beside a processed copy. Opus 5.5 drove After Effects to retime cuts to the beat and add particles, light rays, kaleidoscope and datamosh section by section.
+  description_zh: 左右分屏对照：左边是 MiniMax H3 生成的 15 秒按钮与果冻小怪短片，右边是处理后的版本。Opus 5.5 操控 After Effects 按节拍调整快慢，再逐段叠加粒子、光束、万花筒和数据损坏效果。
+  craft: Let the model do the beat retiming and effects, then keep the .aep project so a person can finish by hand.
+  craft_zh: 节拍和特效交给模型，保留 .aep 工程文件，方便人手继续修。
+  styles:
+  - cg3d
+  - surreal
+  tools:
+  - after-effects
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102656011614162944/img/jBG_jkOUnlaU7x3h.jpg
+    video: https://video.twimg.com/amplify_video/2102656011614162944/vid/avc1/302x270/rgAC-NbIyJm14XvX.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2102656011614162944/vid/avc1/810x720/fI8GmX4h_wJkz0UY.mp4?tag=29
+  metrics:
+    bookmarks: 433
+    likes: 460
+    views: 50868
+- id: ponzponz15-230462
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: partial
+  title: Japanese flat motion graphics from a video model
+  title_zh: 视频模型做出的日文扁平动效
+  url: https://x.com/ponzponz15/status/2087455628621230462
+  author: ponzponz15
+  author_name: ぽんず | AI映像
+  platform: x
+  date: '2026-08-12'
+  description: Flat illustrations, speech bubbles, info cards and large Japanese headlines break down what goes into an announcement video. It was generated with MiniMax H3 through Flova.
+  description_zh: 扁平插画、对话气泡、信息卡片和大号日文标题轮番登场，拆解告知类视频的做法。作者在 Flova 上用 MiniMax H3 生成。
+  craft: Ask a video model for flat shapes and oversized headlines to get clean, readable explainer motion.
+  craft_zh: 让视频模型做扁平色块加超大标题，能得到干净易读的讲解动效。
+  styles:
+  - motion
+  - illustration
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087455183282622465/img/nVIqvv-axbeEs2H8.jpg
+    video: https://video.twimg.com/amplify_video/2087455183282622465/vid/avc1/472x270/C0BbZ5SDBYWL0eSa.mp4?tag=29
+    duration: 10
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2087455183282622465/vid/avc1/1260x720/RDWYGUMSSgN0wbFz.mp4?tag=29
+  metrics:
+    bookmarks: 357
+    likes: 298
+    views: 60470
+- id: aichof21-973915
+  model: hailuo
+  version: H3
+  category: remix
+  mode: refs
+  access: partial
+  title: Three.js previs steers a photoreal walking shot
+  title_zh: 三维预演带出写实行走镜头
+  url: https://x.com/aichof21/status/2121863059664973915
+  author: aichof21
+  author_name: aichof
+  platform: x
+  date: '2026-11-15'
+  description: A grey mannequin previs on top is mirrored below by a woman walking through a deserted amusement park with the same turn and pause. Opus 5.5 built the previs in Three.js; MiniMax H3 followed it using a character sheet and a very brief instruction.
+  description_zh: 上方是灰色人偶预演，下方女子在空无一人的游乐园里走出同样的步伐、回身和停顿。预演由 Opus 5.5 用 Three.js 制作，再连同角色设定图交给 MiniMax H3，提示词只提了两点要求。
+  craft: Send a blockout previs with a character sheet and only say to follow its motion and where it happens, which saves credits spent hunting for the move.
+  craft_zh: 把预演视频和角色设定图一起交给模型，提示词只写“动作照视频”和场景，省下反复试动作的额度。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  tools:
+  - threejs
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121862961937719296/img/6feXqSeIqOJqBu8h.jpg
+    video: https://video.twimg.com/amplify_video/2121862961937719296/vid/avc1/320x360/C6lBOYu3Md25xlF8.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2121862961937719296/vid/avc1/720x810/IzsYI7LG3nr5jia7.mp4?tag=29
+  metrics:
+    bookmarks: 186
+    likes: 217
+    views: 23057
+- id: umesh_ai-885414
+  model: hailuo
+  version: H3
+  category: explainer
+  mode: text
+  access: post
+  title: The word Butterfly morphs into a butterfly
+  title_zh: 单词变蝴蝶的儿童字母课
+  url: https://x.com/umesh_ai/status/2084892304582885414
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-08-05'
+  description: 'A 15-second letter lesson for young children: the candy-colored word Butterfly slowly turns into a smiling cartoon butterfly. The prompt also calls for the stylized world to shift into a realistic nature scene.'
+  description_zh: 给小朋友的 15 秒字母课：彩色单词 Butterfly 慢慢变成一只笑眯眯的卡通蝴蝶。提示词还要求画面从动画世界过渡到写实的自然场景。
+  craft: Make one slow, clearly staged transformation the centerpiece so young viewers can follow it.
+  craft_zh: 让一次放慢、步骤清楚的变形当主角，小朋友才跟得上、记得住。
+  styles:
+  - cg3d
+  techniques:
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084892138207313920/img/drgjWyYCmzypr4IC.jpg
+    video: https://video.twimg.com/amplify_video/2084892138207313920/vid/avc1/480x270/bQu2pXWIjDuZOWV0.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084892138207313920/vid/avc1/1280x720/zoiSNnJ2ad6hdsjR.mp4?tag=29
+  metrics:
+    bookmarks: 194
+    likes: 186
+    views: 13493
+- id: umesh_ai-588916
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Speeder chase through a carved cliffside city
+  title_zh: 悬崖石城飞车追逐一镜到底
+  url: https://x.com/umesh_ai/status/2082499539735588916
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-29'
+  description: A hover speeder skims a narrow ledge road past falling debris and laundry lines, then the camera bursts out over a misty valley of waterfalls. Generated with MiniMax H3 from one dense prompt asking for an uncut shot.
+  description_zh: 悬浮飞车贴着悬崖窄道狂飙，躲过坠物、穿过晾衣绳，最后镜头冲出去俯瞰水雾里的瀑布山谷。提示词是一段细节很密的一镜到底描述，画面由 MiniMax H3 生成。
+  craft: Ending a frantic uncut chase on a sudden calm wide reveal gives the speed somewhere to land.
+  craft_zh: 一镜到底的狂飙收在突然安静的大远景上，速度感才有落点。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - onetake
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082499279680405504/img/sccNuuy1xWEtEzVo.jpg
+    video: https://video.twimg.com/amplify_video/2082499279680405504/vid/avc1/480x270/nx9T2bCHtvK98U0b.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082499279680405504/vid/avc1/1280x720/rrvQ2jog8cBK565B.mp4?tag=29
+  metrics:
+    bookmarks: 125
+    likes: 306
+    views: 19331
+- id: hoko525-608425
+  model: hailuo
+  version: H3
+  category: social
+  mode: image
+  access: partial
+  title: Doodled toddler habits in a vertical comedy short
+  title_zh: 手绘萌娃日常迷惑行为合集
+  url: https://x.com/hoko525/status/2110292964270608425
+  author: hoko525
+  author_name: ほこ｜初月168万！AI×LINEスタンプ攻略
+  platform: x
+  date: '2026-10-14'
+  description: Simple drawings show a toddler running off with mum's phone, tipping things out of a basket, dodging a change of clothes and throwing a ball only to chase it, each with a Japanese caption. GPT Image drew the character sheet, MiniMax H3 animated and Claude Code edited, for about 116 yen.
+  description_zh: 简笔画小宝宝拿着妈妈的手机摇摇晃晃逃跑、把篮子里的东西全扔出来、一换衣服就跑、自己扔球自己追，每段配一句日文说明。GPT Image 出角色设定图、MiniMax H3 做动画、Claude Code 剪辑，成本约 116 日元。
+  craft: A blank white background and one relatable behaviour per scene keep a cheap short instantly readable and repeatable.
+  craft_zh: 纯白背景、一段只演一个有共鸣的行为，低成本短视频一看就懂，还能批量做。
+  styles:
+  - illustration
+  techniques:
+  - reference
+  - vertical
+  tools:
+  - gpt-image
+  - elevenlabs
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2110292946151243776/img/saEiEXdvI0oe4XSp.jpg
+    video: https://video.twimg.com/amplify_video/2110292946151243776/vid/avc1/320x568/Wd0A7HLO-48mJF-v.mp4?tag=29
+    duration: 11
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2110292946151243776/vid/avc1/720x1280/MTO7DvkUAohvowVr.mp4?tag=29
+  metrics:
+    bookmarks: 170
+    likes: 123
+    views: 24421
+- id: servasyy_ai-893791
+  model: hailuo
+  version: H3
+  category: music
+  mode: text
+  access: none
+  title: Xiang Yu vs Liu Bang Rap Battle
+  title_zh: 项羽刘邦古风说唱对决 MV
+  url: https://x.com/servasyy_ai/status/2114311579277893791
+  author: servasyy_ai
+  author_name: huangserva
+  platform: x
+  date: '2026-10-25'
+  description: The ancient rivals, in armour and robes, trade rap verses into microphones before a crowd, with round cards and lyric captions. The creator generated it with MiniMax H3 together with Opus 5.5.
+  description_zh: 项羽和刘邦身披铠甲、长袍，当着满场观众手持麦克风说唱对决，画面配回合字卡和歌词字幕。作者用 MiniMax H3 和 Opus 5.5 做出这支 MV。
+  craft: Round cards and big captions turn a historical feud into an instantly readable battle format.
+  craft_zh: 回合字卡加大字幕，把历史恩怨变成一看就懂的对战。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114310813494419456/img/nzAQNUe0J2XVBilx.jpg
+    video: https://video.twimg.com/amplify_video/2114310813494419456/vid/avc1/480x270/6gXtaQl59L3WdMRv.mp4?tag=29
+    duration: 110
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2114310813494419456/vid/avc1/1280x720/xFiY4K-hJOdqoEAd.mp4?tag=29
+  metrics:
+    bookmarks: 154
+    likes: 142
+    views: 22212
+- id: charaspowerai-605442
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Fire vortex forges IGNITE in blazing letters
+  title_zh: 火焰旋风锻出 IGNITE 大字
+  url: https://x.com/CharaspowerAI/status/2089291191447605442
+  author: CharaspowerAI
+  author_name: Pierrick Chevallier | IA
+  platform: x
+  date: '2026-08-17'
+  description: Flames race over glowing embers, spin into a towering twister and harden into a single word before bursting toward the viewer. Hailuo H3 made the title shot from a posted text prompt.
+  description_zh: 火墙掠过满地余烬，卷成冲天火旋风，凝出 IGNITE 几个大字，再朝镜头炸开。Hailuo H3 按帖子里的文字提示词生成。
+  craft: Have the word form out of the effect itself, then end on a shockwave that fills the frame.
+  craft_zh: 让文字从特效里长出来，最后用铺满画面的冲击波收尾。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2089291158501425152/pu/img/Z3yPIVkpAJI_4eFN.jpg
+    video: https://video.twimg.com/ext_tw_video/2089291158501425152/pu/vid/avc1/480x270/zh0gDmO5ClMOBfGl.mp4?tag=12
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/2089291158501425152/pu/vid/avc1/1280x720/eswBAGsHTsLgwHWD.mp4?tag=12
+  metrics:
+    bookmarks: 131
+    likes: 154
+    views: 7561
+- id: cocktailpeanut-495564
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Calm home video meets a towering wall of cloud
+  title_zh: 平静家庭录像里云墙扑面而来
+  url: https://x.com/cocktailpeanut/status/2086879654116495564
+  author: cocktailpeanut
+  author_name: cocktail peanut
+  platform: x
+  date: '2026-08-10'
+  description: An ordinary handheld shot of a quiet suburb holds until a towering cloud wall surges up behind the trees and swallows the street. MiniMax H3 generated it on the creator's own Windows machine from a posted prompt.
+  description_zh: 一段平平无奇的郊区手持录像，忽然一堵巨大的云墙从树后翻涌而起，整条街瞬间被吞没。作者在自己的 Windows 电脑上用 MiniMax H3，按帖子里的提示词生成。
+  craft: Hold several seconds of mundane normality before the impossible event so the shock lands.
+  craft_zh: 怪事发生前先老老实实拍几秒日常，冲击才够猛。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086878515744669696/img/-jjYBSEiZo_2M_eS.jpg
+    video: https://video.twimg.com/amplify_video/2086878515744669696/vid/avc1/468x270/9D1bkRP-SuaEkySF.mp4?tag=29
+    duration: 14
+    width: 832
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2086878515744669696/vid/avc1/832x480/SWq-SdbO4yoiFzOO.mp4?tag=29
+  metrics:
+    bookmarks: 86
+    likes: 138
+    views: 25882
+- id: itxabdullaa-689457
+  model: hailuo
+  version: H3
+  category: launch
+  mode: image
+  access: partial
+  title: Strawberry cheesecake ice cream in macro commercial
+  title_zh: 草莓芝士冰淇淋微距广告
+  url: https://x.com/itxabdullaa/status/2096555195618689457
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-09-06'
+  description: Scoops, sauce pours and spoonfuls of strawberry cheesecake ice cream fill tight macro shots. A storyboard sheet from Nano Banana 2 was turned into video with MiniMax H3 on Hailuo AI.
+  description_zh: 挖球、淋酱、一勺舀起，草莓芝士冰淇淋全程微距特写。先用 Nano Banana 2 做分镜图，再在 Hailuo AI 上用 MiniMax H3 生成视频。
+  craft: Design a one-page storyboard of distinct product shots first, then hand it to the video model.
+  craft_zh: 先做一张每格镜头都不同的分镜图，再交给视频模型生成。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - slowmo
+  - vertical
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2096555124483313664/img/MMiT6EqaCe6CFkcV.jpg
+    video: https://video.twimg.com/amplify_video/2096555124483313664/vid/avc1/320x568/yAsHjwNpiYKEOfb7.mp4?tag=29
+    duration: 10
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2096555124483313664/vid/avc1/720x1280/CGT5v23J0JIj6axE.mp4?tag=29
+  metrics:
+    bookmarks: 101
+    likes: 173
+    views: 4352
+- id: glitterpixely-328598
+  model: hailuo
+  version: H3
+  category: ugc
+  mode: text
+  access: partial
+  title: AI streamer with a rendered live chat
+  title_zh: 带实时聊天框的 AI 女主播直播间
+  url: https://x.com/GlitterPixely/status/2084481873158328598
+  author: GlitterPixely
+  author_name: Glitter Gal
+  platform: x
+  date: '2026-08-04'
+  description: A virtual host chats in a pink gaming room while the clip also generates the whole stream page, with chat messages and a new-follower alert. Made with MiniMax H3 as a text-rendering test.
+  description_zh: 虚拟女主播在粉色游戏房里聊天，视频把整个直播页面一起生成，聊天消息和新关注提示都在上面。用 MiniMax H3 做的文字渲染测试。
+  craft: Have the video model draw the interface and chat text together with the host to stress-test its on-screen lettering.
+  craft_zh: 让视频模型连直播界面和聊天文字一起画，正好检验画面内文字的渲染能力。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084480365276643328/img/DQVJKGrx3vkMs1y6.jpg
+    video: https://video.twimg.com/amplify_video/2084480365276643328/vid/avc1/480x270/ImPUcfLlD4OBr1XA.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084480365276643328/vid/avc1/1280x720/tE9OIWIaWC9WAIua.mp4?tag=29
+  metrics:
+    bookmarks: 31
+    likes: 214
+    views: 25371
+- id: stellakjbk-449246
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: text
+  access: partial
+  title: Moonlit Chinese water town and glowing tree
+  title_zh: 月下水乡与发光的蓝色巨树
+  url: https://x.com/Stellakjbk/status/2084691296472449246
+  author: Stellakjbk
+  author_name: 九尾狐-FoxFairy🦊
+  platform: x
+  date: '2026-08-04'
+  description: Lantern-lit pagodas line a canal under a full moon before the view shifts to a town bathed in the light of a huge blue tree. A Chinese fantasy piece from MiniMax H3.
+  description_zh: 满月下灯笼映着水乡楼阁，随后转到一棵发蓝光的巨树照亮的夜城。用 MiniMax H3 生成的国风奇幻短片。
+  craft: 'Leave the model some room: the creator got better results from a looser prompt than an exhaustive one.'
+  craft_zh: 提示词别写得太细，给 H3 留点想象空间反而更出效果。
+  styles:
+  - fantasy
+  techniques:
+  - camera
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084689737877442560/img/kFIi4hViKheIyF0E.jpg
+    video: https://video.twimg.com/amplify_video/2084689737877442560/vid/avc1/360x270/6OoFLfxMM3Z5SBkA.mp4?tag=29
+    duration: 10
+    width: 1920
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084689737877442560/vid/avc1/960x720/_THiiVHdFIqJ84oN.mp4?tag=29
+  metrics:
+    bookmarks: 64
+    likes: 104
+    views: 19917
+- id: just_sharon7-103678
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Anime streetwear girl in a kinetic type trailer
+  title_zh: 动态大字间蹦跳的街头风少女
+  url: https://x.com/Just_sharon7/status/2094085208027103678
+  author: Just_sharon7
+  author_name: Sharon Riley
+  platform: x
+  date: '2026-08-30'
+  description: A mint-haired girl in big headphones leaps through huge lettering, a music-player frame and brush shapes in a 13-cut, 15-second reveal. Made with MiniMax H3 on DomoAI from one still, with the prompt in the post.
+  description_zh: 戴大耳机的薄荷绿发少女在巨型字母、播放器画框和笔刷图形间跳跃，15 秒切 13 个镜头。作者在 DomoAI 上用 MiniMax H3 从一张图生成，原帖附提示词。
+  craft: Lock the character to the still and let only the graphic language and typography change from cut to cut.
+  craft_zh: 把角色外形锁死在参考图上，只让版式和字体语言逐镜变化。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - multishot
+  - reference
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094084870742159360/img/GIzJRac3prAGA1eo.jpg
+    video: https://video.twimg.com/amplify_video/2094084870742159360/vid/avc1/470x270/gt4X00ICdEBiZB6Z.mp4?tag=29
+    duration: 15
+    width: 2544
+    height: 1456
+    video_hd: https://video.twimg.com/amplify_video/2094084870742159360/vid/avc1/1258x720/hlWzVnc9HFLNWAAR.mp4?tag=29
+  metrics:
+    bookmarks: 228
+    likes: 276
+    views: 21107
+- id: mayz1169-333455
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: partial
+  title: Anime Character PV With Neon Graphic Cuts
+  title_zh: 高饱和图形快切的二次元角色 PV
+  url: https://x.com/Mayz1169/status/2090701318625333455
+  author: Mayz1169
+  author_name: Kiki
+  platform: x
+  date: '2026-08-21'
+  description: Anime women with silver, orange and teal hair cut in against collage panels, paint splashes and flat neon colour blocks in a fast character promo. Made with MiniMax H3, with the prompt posted separately by the creator.
+  description_zh: 银发、橙发、青绿发的动漫女角色轮番登场，背景是拼贴分格、颜料飞溅和荧光色块，快切得像一支角色宣传片。用 MiniMax H3 生成，作者另贴了提示词。
+  craft: Alternate detailed face close-ups with loud flat layouts to give a short PV its rhythm.
+  craft_zh: 细腻的面部特写和张扬的平面版式交替，短片节奏就出来了。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - multishot
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090700142051786752/img/VHSrkza1HQGjenkz.jpg
+    video: https://video.twimg.com/amplify_video/2090700142051786752/vid/avc1/480x270/WSBHDmlqifJjdDwU.mp4?tag=29
+    duration: 11
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2090700142051786752/vid/avc1/1280x720/1Et-OBkBa8r8d1ho.mp4?tag=29
+  metrics:
+    bookmarks: 164
+    likes: 227
+    views: 19494
+- id: mayz1169-247409
+  model: hailuo
+  version: H3
+  category: game
+  mode: text
+  access: partial
+  title: Silhouette Swordswoman Under a Moon in Violet Graphics
+  title_zh: 紫白撞色的月下剑士游戏 PV
+  url: https://x.com/Mayz1169/status/2086427292755247409
+  author: Mayz1169
+  author_name: Kiki
+  platform: x
+  date: '2026-08-09'
+  description: A silhouetted swordswoman, a crow and a cloaked figure before an eclipse move through flat violet-and-white compositions like a game promo. The creator says MiniMax H3 made it from text alone and posts the prompt separately.
+  description_zh: 持刀少女的剪影、乌鸦、日食前的斗篷人影，在紫白两色的平面构图间流转，像一支游戏宣传片。作者说是 MiniMax H3 纯文字生成，提示词另贴。
+  craft: Holding the palette to black, white and violet makes generated footage look like designed key art.
+  craft_zh: 颜色只用黑、白、紫，生成的画面就像精心设计的主视觉。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086425100283412480/img/MSOI63vVDw2TNiDA.jpg
+    video: https://video.twimg.com/amplify_video/2086425100283412480/vid/avc1/472x270/zpaXBTMK9BbrqBCv.mp4?tag=29
+    duration: 11
+    width: 1890
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2086425100283412480/vid/avc1/1260x720/R00lyNKJ9TKqaKuG.mp4?tag=29
+  metrics:
+    bookmarks: 164
+    likes: 203
+    views: 30068
+- id: charaspowerai-731416
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: post
+  title: High-Speed Metal Parts Assemble a Title Card
+  title_zh: 金属部件高速飞来拼成片头大字
+  url: https://x.com/CharaspowerAI/status/2093715484910731416
+  author: CharaspowerAI
+  author_name: Pierrick Chevallier | IA
+  platform: x
+  date: '2026-08-29'
+  description: Blurred metal and sparks streak past a hurtling camera until chrome letters lock together into VELOCITY with a fiery trail. A detailed MiniMax H3 prompt is built around speed, lettering and violent camera moves.
+  description_zh: 镜头贴着飞驰的金属部件和火花猛冲，最后铬色字母扣合成带火焰尾迹的 VELOCITY。MiniMax H3 的详细提示词主打速度、文字和激烈运镜。
+  craft: Have each part brake hard and click into place so extreme speed still reads as deliberate design.
+  craft_zh: 让每个部件急刹后精准扣合，再快的画面也显得是设计过的。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - camera
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2093715460093038592/pu/img/-5SgcoQeIqm0ZPcK.jpg
+    video: https://video.twimg.com/ext_tw_video/2093715460093038592/pu/vid/avc1/480x270/WA5c1fIL5GOU9XoV.mp4?tag=12
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/2093715460093038592/pu/vid/avc1/1280x720/TKmilywBlOQmK5zA.mp4?tag=12
+  metrics:
+    bookmarks: 129
+    likes: 126
+    views: 7623
+- id: ludoviccreator-006428
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Sci-Fi Movie Poster Assembling Itself Layer by Layer
+  title_zh: 科幻电影海报一层层自己拼出来
+  url: https://x.com/LudovicCreator/status/2087116928473006428
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2026-08-11'
+  description: A dim frame with a woman's profile, a skyline and interface marks brightens as a glowing ring and a portal appear, then a spacecraft surges forward and the title appears letter by letter. MiniMax H3 animated a still poster with a staged-reveal prompt.
+  description_zh: 昏暗画面里先是女子侧脸、城市天际线和界面线条，接着亮起光环和传送门，飞船冲到前景，最后片名逐字浮现。用 MiniMax H3 让一张静态海报分层揭开。
+  craft: Prompt a still poster as a build order (frame marks, background, hero, focal object) while insisting the original layout stays intact.
+  craft_zh: 把静态海报写成出场顺序：框线、背景、主角、焦点物体依次登场，同时要求版式保持原样。
+  styles:
+  - cyber
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2087116911293136896/pu/img/yLE-1A_TUrSZIO0P.jpg
+    video: https://video.twimg.com/ext_tw_video/2087116911293136896/pu/vid/avc1/320x426/q3-s-jbJZ5scLrRe.mp4?tag=12
+    duration: 10
+    width: 1440
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/2087116911293136896/pu/vid/avc1/720x960/71LtOWFsLmXlP9L4.mp4?tag=12
+  metrics:
+    bookmarks: 84
+    likes: 135
+    views: 6082
+- id: zarairahh-716345
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: post
+  title: Villain Lounges in a Yellow Graphic-Poster City
+  title_zh: 黄黑海报风城市里的反派
+  url: https://x.com/ZaraIrahh/status/2087762931777716345
+  author: ZaraIrahh
+  author_name: Zara
+  platform: x
+  date: '2026-08-13'
+  description: A 15-second cel-shaded 3D piece rushes through a blocky yellow, black and white city, finds a white-suited villain on a red sofa and swoops along ribbon-like forms. MiniMax H3 generated it on OpenArt from a prompt that fixes style, palette and timing.
+  description_zh: 15 秒三渲二短片：镜头冲进黄、黑、白的方块城市，红沙发上坐着白西装反派，随后沿飘带般的造型俯冲翻转。用 OpenArt 上的 MiniMax H3，提示词写死了画风、配色和分段节奏。
+  craft: 'Ration colour by role: a yellow, black and white world, with red saved for the villain''s corner and warning lights.'
+  craft_zh: 按角色分配颜色：世界只用黄黑白，红色留给反派和警示元素。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - timeline
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087762334387462144/img/bBIutgCu1zLiozys.jpg
+    video: https://video.twimg.com/amplify_video/2087762334387462144/vid/avc1/480x270/pOG1oF1nhVD-IOSJ.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2087762334387462144/vid/avc1/1280x720/6-gEn4Ls5_-ZmOb1.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 117
+    views: 20821
+- id: mayz1169-142588
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: partial
+  title: Y2K Game-Style Anime Intro With Giant Type
+  title_zh: Y2K 游戏风二次元角色片头
+  url: https://x.com/Mayz1169/status/2095875210562142588
+  author: Mayz1169
+  author_name: Kiki
+  platform: x
+  date: '2026-09-04'
+  description: A neon-haired girl with twin buns sprawls among handhelds, hearts and speech bubbles, then points at the lens under huge LEVEL UP lettering. MiniMax H3 built the opening from a single character reference, and the prompt is shared in the thread.
+  description_zh: 荧光黄绿发、双丸子头的女孩躺在掌机、爱心和对话框中间，随后冲镜头一指，背后是超大的 LEVEL UP 字样。MiniMax H3 靠一张角色参考图生成片头，提示词在评论串里。
+  craft: Surround one character reference with game props, stickers and oversized type to get a promo-ready title sequence.
+  craft_zh: 单张角色图配上游戏道具、贴纸和超大字排版，就是能直接做宣传的片头。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095873342603681792/img/BRcLrn0kDH8HIxz_.jpg
+    video: https://video.twimg.com/amplify_video/2095873342603681792/vid/avc1/480x270/dyqGDJfn9bpxh-tU.mp4?tag=29
+    duration: 14
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2095873342603681792/vid/avc1/1280x720/tdXfsd3wmA-91_n1.mp4?tag=29
+  metrics:
+    bookmarks: 60
+    likes: 91
+    views: 6501
+- id: itxabdullaa-872509
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: partial
+  title: Emerald Necklace Commercial from a Storyboard Sheet
+  title_zh: 一页故事板生成祖母绿项链广告
+  url: https://x.com/itxabdullaa/status/2082667261718872509
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-07-30'
+  description: Macro views of an emerald necklace in its velvet case lead to a woman in a cream gown and a close-up at her collarbone. GPT Image 2 laid out a one-page storyboard that MiniMax H3 turned into footage with Omni Reference.
+  description_zh: 先是丝绒盒中祖母绿项链的微距特写，再到身穿米色礼服的女士和锁骨处的近景。作者先用 GPT Image 2 排出一页故事板，再交给 MiniMax H3 以多参考方式生成视频。
+  craft: Design the whole spot as one storyboard image first, then feed it to the video model to keep product and mood consistent.
+  craft_zh: 先把整支广告画成一页故事板再喂给视频模型，产品和氛围在各镜头间更统一。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - slowmo
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082667162238439424/img/QgRHvmJ3RLfeocrW.jpg
+    video: https://video.twimg.com/amplify_video/2082667162238439424/vid/avc1/320x426/H9w85-pf20b75mlX.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2082667162238439424/vid/avc1/720x960/X_KUPGXsSa8rx7wq.mp4?tag=29
+  metrics:
+    bookmarks: 41
+    likes: 134
+    views: 6350
+- id: itxabdullaa-564094
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Woman in a Hoodie Takes On Seven in One Take
+  title_zh: 雨巷一镜到底：卫衣少女以一敌七
+  url: https://x.com/itxabdullaa/status/2101269716568564094
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-09-19'
+  description: A young woman in a black hoodie fights a ring of men in a wet Korean market lane, among food carts, scooters and shutters. The MiniMax H3 prompt calls for a single unbroken shot, unarmed Sanda, Muay Thai and Silat, and heavy, grounded impacts.
+  description_zh: 穿黑色卫衣的年轻女子在韩国市场湿漉漉的小巷里被一圈男人围住，餐车、摩托和卷帘门都成了打斗的一部分。提示词要求一镜到底，只用散打、泰拳和马来武术，拳脚要有扎实的分量。
+  craft: Name the fighting styles and tie every crack and splash to an exact point of contact so impacts read as physical.
+  craft_zh: 写明武术流派，并让裂纹和水花都从接触点开始，打击感才扎实。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2101269636432183296/img/325bse327dQmTc99.jpg
+    video: https://video.twimg.com/amplify_video/2101269636432183296/vid/avc1/480x270/Ag1ByjL9hrmPEBgy.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2101269636432183296/vid/avc1/1280x720/xv4WNGCAuswqrrLg.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 92
+    views: 4329
+- id: itxabdullaa-249079
+  model: hailuo
+  version: H3
+  category: ugc
+  mode: refs
+  access: post
+  title: Photo-booth sticker moment with old-iPhone grain
+  title_zh: 旧手机画质的大头贴机日常
+  url: https://x.com/itxabdullaa/status/2085656146363249079
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-08-07'
+  description: A laughing young woman collects sticker prints beside a purikura booth, among capsule-toy machines and bright store shelves. Hailuo's MiniMax H3 generated it from a face reference and a timed prompt demanding grain and compression.
+  description_zh: 女生在大头贴机旁笑着取贴纸，身边是扭蛋机和灯光明亮的货架。用 MiniMax H3 生成，以参考图锁定长相，提示词按时间段写动作，并要求重噪点和压缩痕迹。
+  craft: Ask for noise, compression and unreadable signage to sell an everyday phone-video look.
+  craft_zh: 主动要求噪点、压缩痕迹和看不清的招牌字，随手拍的旧手机感就出来了。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - reference
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085655241081438208/img/wmA-ZjbSgJo0XrYd.jpg
+    video: https://video.twimg.com/amplify_video/2085655241081438208/vid/avc1/480x270/IJv6k1Pm7snh50iW.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2085655241081438208/vid/avc1/1280x720/EUg3bpye-XyoStVo.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 71
+    views: 2107
+- id: itxabdullaa-300930
+  model: hailuo
+  version: H3
+  category: history
+  mode: text
+  access: post
+  title: 1998 Seoul rainy bus stop as lost home video
+  title_zh: 1998年首尔雨中车站家庭录像
+  url: https://x.com/itxabdullaa/status/2082747126497300930
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-07-30'
+  description: Locals wait at a wet bus stop, a woman crouches to pet a cat and the bus pulls in, as if a relative had casually taped it. MiniMax H3 generated it from a prompt detailing tape grain, interlacing, focus hunting and loose framing.
+  description_zh: 湿漉漉的站台上，人们等车，女生蹲下逗猫，公交缓缓进站，像家人随手录下的旧带子。用 MiniMax H3 生成，提示词细写了磁带颗粒、隔行扫描、对焦呼吸和随意构图。
+  craft: Name the exact consumer camcorder format and its flaws, and state that the camera itself is never seen.
+  craft_zh: 点名具体的家用摄像机格式和它的毛病，并写明摄像机本身绝不出现。
+  styles:
+  - retro
+  - documentary
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082747028283719680/img/2ZOpzhqz3Lu8DZko.jpg
+    video: https://video.twimg.com/amplify_video/2082747028283719680/vid/avc1/480x270/C3NFYq7EmT402tlG.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082747028283719680/vid/avc1/1280x720/xbyLeCO_OoY0iGEu.mp4?tag=29
+  metrics:
+    bookmarks: 26
+    likes: 124
+    views: 6145
+- id: charaspowerai-039920
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: post
+  title: Lake droplets rise into a liquid dawn title
+  title_zh: 湖面水珠升起凝成晨光大字
+  url: https://x.com/CharaspowerAI/status/2085622021812039920
+  author: CharaspowerAI
+  author_name: Pierrick Chevallier | IA
+  platform: x
+  date: '2026-08-07'
+  description: Ripples on a misty mountain lake lift into hovering droplets that assemble MORNING in clear water, then fall back as golden light spreads. Hailuo H3 generated it from a short macro-shot prompt.
+  description_zh: 晨雾山湖的水面溅起水花，在半空拼成透明的 MORNING 水字，又在金色晨光里落回湖中。用 Hailuo H3 按一段微距提示词生成。
+  craft: Build the title from the scene's own material, here lake water, and let it collapse back afterwards.
+  craft_zh: 让标题用场景本身的材质凝出来，最后再散回原状。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2085621999859015680/pu/img/N1LpgtmG9d_Xo30U.jpg
+    video: https://video.twimg.com/ext_tw_video/2085621999859015680/pu/vid/avc1/480x270/GERqZ7ZpVEkDYryn.mp4?tag=12
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/2085621999859015680/pu/vid/avc1/1280x720/bA9ODpoghNrHLnnZ.mp4?tag=12
+  metrics:
+    bookmarks: 10
+    likes: 22
+    views: 3150
+- id: chaemate_-401562
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Tabby kitten inside a bold typography reel
+  title_zh: 橘色小猫闯进大字动效短片
+  url: https://x.com/Chaemate_/status/2099698470500401562
+  author: Chaemate_
+  author_name: Mira Sterling
+  platform: x
+  date: '2026-09-15'
+  description: A fluffy orange tabby poses, pounces and plays among huge kinetic words, pastel hard-edged shapes and split panels while keeping its face and fur consistent. It is a 15-second MiniMax H3 run from one reference image.
+  description_zh: 橘色小猫在超大动态文字、硬边粉彩色块和分屏里扑腾卖萌，脸和毛色始终一致。用一张参考图让 MiniMax H3 生成的 15 秒短片。
+  craft: State the mix up front, three quarters graphic design to one quarter character acting, and require a new pose in every shot.
+  craft_zh: 提示词里直接定好比例：75% 给动态平面设计、25% 给角色表演，并要求每个镜头换姿势。
+  styles:
+  - motion
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099327889401651200/img/44Ew8l149qlS6L1M.jpg
+    video: https://video.twimg.com/amplify_video/2099327889401651200/vid/avc1/472x270/bCEvYAb7OLj37pff.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2099327889401651200/vid/avc1/1260x720/M8l5KMJMI6Z71f_h.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 105
+    views: 26954
+- id: chaemate_-128023
+  model: hailuo
+  version: H3
+  category: remix
+  mode: image
+  access: post
+  title: Generated art-app timelapse of a steampunk owl
+  title_zh: 蒸汽朋克猫头鹰的绘画过程
+  url: https://x.com/Chaemate_/status/2095770134313128023
+  author: Chaemate_
+  author_name: Mira Sterling
+  platform: x
+  date: '2026-09-04'
+  description: A cursor sketches construction lines in a drawing program and layers up a brass owl to a finished render. The whole painting session is generated by the video model from a character reference.
+  description_zh: 画图软件里，光标从草稿线一路画到黄铜猫头鹰成品，整段作画过程都是视频模型照着角色参考图生成的。
+  craft: Write timed steps and insist every visible change comes from the cursor, so a generated process reads like a real session.
+  craft_zh: 按时间分步写，并要求每处变化都由光标触发，生成的作画过程才像真的。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - timeline
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095769543339847680/img/v2Y7IPk2NeB_I2l1.jpg
+    video: https://video.twimg.com/amplify_video/2095769543339847680/vid/avc1/472x270/MwdiQTVgekRGPM0Z.mp4?tag=29
+    duration: 15
+    width: 1888
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2095769543339847680/vid/avc1/1258x720/HX9MHzneN_vCFk9y.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 103
+    views: 26861
+- id: opener_ai-735905
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: post
+  title: Stealth jet fading into optical camouflage mid-flight
+  title_zh: 隐形战机高速飞行中启动光学迷彩
+  url: https://x.com/opener_ai/status/2084441225667735905
+  author: opener_ai
+  author_name: Jin.B
+  platform: x
+  date: '2026-08-04'
+  description: A dark stealth jet races across a sky above the clouds as the camera pans with it, then turns translucent and all but vanishes. It is a 10-second MiniMax H3 shot from a beat-by-beat prompt.
+  description_zh: 深色隐形战机在云层上方高速掠过，镜头跟摇，机身逐渐透明直到几乎消失。10 秒 MiniMax H3 片段，提示词按秒写节拍。
+  craft: Lock the object's rigid shape in its own prompt block and schedule the effect by seconds so the geometry does not morph.
+  craft_zh: 单独一段锁定机体的刚性外形，再按秒安排特效，能防止模型把机身变形。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - timeline
+  - structured
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084441205258219520/img/YMF59rgGYrP7oR2Y.jpg
+    video: https://video.twimg.com/amplify_video/2084441205258219520/vid/avc1/480x270/MN-XBREf8UTbq2in.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2084441205258219520/vid/avc1/1280x720/S9VXYTWEquoJfPP7.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 16
+    views: 989
+- id: charaspowerai-469270
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: post
+  title: Energy slashes carve a metal BLADE title
+  title_zh: 能量刀光劈出金属片名
+  url: https://x.com/CharaspowerAI/status/2101265127584469270
+  author: CharaspowerAI
+  author_name: Pierrick Chevallier | IA
+  platform: x
+  date: '2026-09-19'
+  description: Glowing cuts rip a dark titanium wall, the freed plates fly together and lock into ember-edged letters, a 15-second action-movie title made with a video model.
+  description_zh: 发光刀痕劈开暗色钛墙，碎板飞旋拼合成边缘烧红的金属字母，用视频模型做出 15 秒动作片片头。
+  craft: 'Script the title as cause and effect: cuts free the pieces, then a force assembles them into the word.'
+  craft_zh: 把片名写成因果链：先劈开，再被磁力吸拢拼字，字出现得有理由。
+  styles:
+  - cg3d
+  techniques:
+  - transition
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2101265106063556608/pu/img/sHBIYazln3DKYGyB.jpg
+    video: https://video.twimg.com/ext_tw_video/2101265106063556608/pu/vid/avc1/480x270/XCyr7S1Ni4qa1E25.mp4?tag=12
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/2101265106063556608/pu/vid/avc1/1280x720/ATZlCGel1cuZi72u.mp4?tag=12
+  metrics:
+    bookmarks: 31
+    likes: 49
+    views: 3867
+- id: abulu8-808615
+  model: hailuo
+  version: H3
+  category: music
+  mode: text
+  access: post
+  title: Beat-cut rap video on a city rooftop
+  title_zh: 城市天台的卡点说唱 MV
+  url: https://x.com/abulu8/status/2085253978166808615
+  author: abulu8
+  author_name: Syed Abuthahir ∞
+  platform: x
+  date: '2026-08-06'
+  description: A rapper with long braids delivers a fast verse with synced lips over quick cuts, from tight close-ups to a skyline silhouette, in grainy 35mm-style color, generated from text alone.
+  description_zh: 长辫说唱歌手在天台对口型唱快嘴段落，快切镜头从特写到天际线剪影，胶片颗粒色调，纯文生视频。
+  craft: Put tempo, shot count, sync type and film look into a JSON prompt so the cuts land on the beat.
+  craft_zh: 用 JSON 写清速度、镜头数、卡点方式和胶片质感，剪辑才能踩在拍子上。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - structured
+  - multishot
+  - dialogue
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085253509637947393/img/n9g62r9bDEIQG-9j.jpg
+    video: https://video.twimg.com/amplify_video/2085253509637947393/vid/avc1/320x568/JYq3SpJA-KCX4dHY.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2085253509637947393/vid/avc1/720x1280/WZoxcHi6ibUvvu1u.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 15
+    views: 1568
+- id: caliraval-454000
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: 1970s New York portrait in warm film grain
+  title_zh: 七十年代纽约女性胶片短片
+  url: https://x.com/CaliraVal/status/2110604934039454000
+  author: CaliraVal
+  author_name: Calira
+  platform: x
+  date: '2026-10-15'
+  description: A woman with a full afro rides in a vintage car, crosses a sunlit lot of period sedans and strides down the street in a gold top. Each shot has its own still prompt and motion prompt.
+  description_zh: 爆炸头女性坐在老式轿车里、走过停满复古车的停车场、穿着金色上衣大步走在街头，每个镜头分别写了画面提示词和运动提示词。
+  craft: Write a still-image prompt and a separate motion prompt for each shot to keep the period look consistent.
+  craft_zh: 每个镜头分开写画面提示词和运动提示词，年代质感更稳。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2110604213583765504/img/TTXsxE_eU8Mdv6dZ.jpg
+    video: https://video.twimg.com/amplify_video/2110604213583765504/vid/avc1/360x270/fsX6xYX9ooZ6Wak7.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2110604213583765504/vid/avc1/960x720/GET1Qxqo5I4wGptT.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 107
+    views: 11129
+- id: umesh_ai-452380
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: text
+  access: post
+  title: Cliff-edge camera move ending straight above the surf
+  title_zh: 悬崖运镜一路拉高到俯视海浪
+  url: https://x.com/umesh_ai/status/2082700637444452380
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-30'
+  description: Starting close on a woman at a cliff edge, the camera lifts over her head, moves out past the edge and finishes looking straight down on crashing waves. Generated with MiniMax H3 in early access.
+  description_zh: 镜头从悬崖边女人的脸部特写起步，升到她头顶上方，再越过崖边向外移出，最后垂直俯瞰海浪拍岸。用抢先体验版 MiniMax H3 生成。
+  craft: Describe the camera path as one continuous chain and end on an overhead that makes the figure tiny against the sea.
+  craft_zh: 把运镜写成一条不断开的路线，最后定格俯拍，用人的渺小衬出海的气势。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082700212683022336/img/Be5dh9dZtKe1bPos.jpg
+    video: https://video.twimg.com/amplify_video/2082700212683022336/vid/avc1/480x270/jmPRqM_iAmtY8NgQ.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082700212683022336/vid/avc1/1280x720/vmZK83oAEsSsUo6w.mp4?tag=29
+  metrics:
+    bookmarks: 20
+    likes: 75
+    views: 2979
+- id: ruinolab-873091
+  model: hailuo
+  version: H3
+  category: music
+  mode: refs
+  access: none
+  title: Anime duo music video with color-block lyrics
+  title_zh: 撞色背景上的二次元双人MV
+  url: https://x.com/ruinolab/status/2103120880796873091
+  author: ruinolab
+  author_name: るい
+  platform: x
+  date: '2026-09-24'
+  description: Two anime girls sing and dance against bold color blocks while lyrics slam in on the beat. From only character notes, Claude Opus 5.5 planned shots, acting and lyrics and ran the tools, including Suno and MiniMax H3.
+  description_zh: 两个二次元女孩在撞色大色块前又唱又跳，歌词大字跟着节拍砸出来。作者只给了人设，分镜、表演、作词、指挥 Suno、卡点和后期都是 Claude Opus 5.5 自己操作工具完成的，还用到了 MiniMax H3。
+  craft: Give the agent just a character brief, let it own storyboard, song and typography, then act as the reviewer.
+  craft_zh: 只交人设，分镜、写歌、字幕动画都让代理做，自己只负责验收挑毛病。
+  styles:
+  - anime
+  - motion
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - claude-code
+  - suno
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2103120666304364545/img/tLbNJnsjj59Jiahk.jpg
+    video: https://video.twimg.com/amplify_video/2103120666304364545/vid/avc1/486x270/856eJiAeibmeYiO4.mp4?tag=29
+    duration: 50
+    width: 864
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2103120666304364545/vid/avc1/864x480/zNR-pjxC0MpXil_k.mp4?tag=29
+  metrics:
+    bookmarks: 30
+    likes: 37
+    views: 3658
+- id: diplomeme-943156
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Dawn thriller of a lookout watching a bridge
+  title_zh: 黎明天台上，女子紧盯大桥动静
+  url: https://x.com/Diplomeme/status/2082770042630943156
+  author: Diplomeme
+  author_name: ᴍᴜʀᴘʜʏ
+  platform: x
+  date: '2026-07-30'
+  description: A woman with an earpiece and satchel keeps watch from a rooftop over a crowded bridge and dry riverbed in an invented Sahel city. MiniMax H3 made it with one reference image locking her look and another the location.
+  description_zh: 虚构的萨赫勒城市天蒙蒙亮，一位戴耳机、背帆布包的女子在天台上盯着干涸河床上人来人往的大桥。用 MiniMax H3 生成，两张参考图分别固定人物和场景。
+  craft: Supply one reference for identity and wardrobe and another for the environment, then list what to keep from each.
+  craft_zh: 人物和环境各给一张参考图，并列清每张里哪些细节必须保留。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - structured
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082769960955498496/img/bc4LSx9Usd7HKCiT.jpg
+    video: https://video.twimg.com/amplify_video/2082769960955498496/vid/avc1/480x270/Ifq12v35Shr92RPK.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2082769960955498496/vid/avc1/1280x720/Iw2ydzNJbnKy_kzw.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 58
+    views: 3826
+- id: craftian_keskin-137433
+  model: hailuo
+  version: H3
+  category: action
+  mode: image
+  access: post
+  title: Warrior woman grapples an orc in a candlelit tavern
+  title_zh: 烛光酒馆里女战士肉搏绿皮兽人
+  url: https://x.com/craftian_keskin/status/2082658222247137433
+  author: craftian_keskin
+  author_name: Keskin
+  platform: x
+  date: '2026-07-30'
+  description: A woman in leather armour and a huge green orc square off and wrestle among tables and onlookers. The MiniMax H3 prompt in the post ties both fighters to a reference image and demands weighty, believable physics.
+  description_zh: 穿皮甲的女战士和高大的绿皮兽人在桌椅与看客之间对峙扭打。帖子附了 MiniMax H3 提示词，用参考图锁住两个角色，并要求动作有分量、讲物理。
+  craft: Ban the failure modes outright, such as floating or anime flips, and describe weight and recovery to ground a fantasy fight.
+  craft_zh: 直接写明不许飘浮、不许动漫式翻跟头，再描述惯性和收招，奇幻打斗就落地了。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - timeline
+  - reference
+  - structured
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082658121625788416/img/nLwZ1WrlRjqOUlBo.jpg
+    video: https://video.twimg.com/amplify_video/2082658121625788416/vid/avc1/480x270/dFLS9OJbd9BVQATc.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082658121625788416/vid/avc1/1280x720/WrCtG7eJSFw0RFzf.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 15
+    views: 13547
+- id: beginnersblog1-410508
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Lone explorer approaches a giant red ring gate
+  title_zh: 独行者走向荒原尽头的红色光环门
+  url: https://x.com/beginnersblog1/status/2082782535252410508
+  author: beginnersblog1
+  author_name: Beginnersblog
+  platform: x
+  date: '2026-07-30'
+  description: A short-haired woman in a long dark coat crosses wet black rock toward a vast circle of red light, with a tight close-up of her eyes catching the glow. MiniMax H3 worked from an identity image, three keyframe images and a timed shot plan.
+  description_zh: 身穿深色长外套的短发女子踩着湿漉漉的黑色岩地走向巨大的红色光环，中间插入映着红光的面部特写。用 MiniMax H3，一张人物参考图加三张关键帧，再按秒写分镜。
+  craft: Lock identity with one image and pass others as numbered sequential keyframes to pin each beat of the shot.
+  craft_zh: 一张图锁住人物，另外几张按顺序当关键帧，每个节点就卡住了。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - reference
+  - keyframes
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082782131005333504/img/VZRSpwGRCnPRgN7t.jpg
+    video: https://video.twimg.com/amplify_video/2082782131005333504/vid/avc1/480x270/IndNf5IllBgX8Yoy.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082782131005333504/vid/avc1/1280x720/wLK7tb25j8yLS16w.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 14
+    views: 1635
+- id: abulu8-943073
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: partial
+  title: Stormy-shore perfume spot with ice shards hanging midair
+  title_zh: 冷海岸上的香水广告，碎冰悬在半空
+  url: https://x.com/abulu8/status/2082919486399943073
+  author: abulu8
+  author_name: Syed Abuthahir ∞
+  platform: x
+  date: '2026-07-30'
+  description: A dark-coated figure walks a storm-lashed black beach, ice fragments float around a stern short-haired woman, and after a close-up of her face the film ends on the perfume bottle. MiniMax H3 built this fragrance spot from four reference images and one voice clip.
+  description_zh: 披长衣的身影走过风浪翻涌的黑色海滩，碎冰悬浮在短发女子周围，镜头给出她的面部特写后，最后定格在香水瓶上。MiniMax H3 用 4 张参考图和 1 段语音生成了这支香水广告。
+  craft: Supply several stills plus a voice clip so face, wardrobe and tone stay consistent across cuts.
+  craft_zh: 几张参考图配一段语音一起给，人物、造型和气质在镜头之间保持一致。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082918243002695680/img/a7ztEfHR51KLKlzI.jpg
+    video: https://video.twimg.com/amplify_video/2082918243002695680/vid/avc1/636x270/fzisvfHa_IQlBX0B.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1084
+    video_hd: https://video.twimg.com/amplify_video/2082918243002695680/vid/avc1/1700x720/vCQLdQPzZ6Tnqmn4.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 29
+    views: 10588
+- id: dheepanratnam-455917
+  model: hailuo
+  version: H3
+  category: launch
+  mode: refs
+  access: partial
+  title: Bakery morning told through clock-stamped vertical shots
+  title_zh: 用时间戳串起面包房清晨的广告
+  url: https://x.com/Dheepanratnam/status/2086199653922455917
+  author: Dheepanratnam
+  author_name: Dheepan Ratnam
+  platform: x
+  date: '2026-08-08'
+  description: Flour bursts across the counter of a dark bakery just after four, a crusty loaf is out by quarter past six, and the bag waits on a doorstep soon after seven. The Instagram ad was made with GPT Image stills and MiniMax H3.
+  description_zh: 凌晨四点多，昏暗的面包房里有人揉面、面粉飞扬；六点一刻面包出炉，七点刚过纸袋已经放在家门口。先用 GPT 生图，再交给 MiniMax H3 做成 Instagram 广告。
+  craft: Stamp a clock time and a short line on each shot to turn product footage into a story of unseen effort.
+  craft_zh: 每个镜头打上钟点和一句短话，产品画面就成了一段默默付出的故事。
+  styles:
+  - photoreal
+  techniques:
+  - vertical
+  - multishot
+  - reference
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086197911453380609/img/4UY0_zZGrp0SHZH5.jpg
+    video: https://video.twimg.com/amplify_video/2086197911453380609/vid/avc1/320x568/_iO55ys-9mU85NbY.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2086197911453380609/vid/avc1/720x1280/vfAfoUWzFB0CzbGq.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 19
+    views: 1410
+- id: derek_wall90176-855938
+  model: hailuo
+  version: H3
+  category: history
+  mode: text
+  access: partial
+  title: Xiamen lacquer-thread sculpture shown step by step
+  title_zh: 厦门漆线雕工序逐道呈现
+  url: https://x.com/derek_wall90176/status/2086464559439855938
+  author: derek_wall90176
+  author_name: Derek Wen｜德里克文
+  platform: x
+  date: '2026-08-09'
+  description: A 15-second film walks through Xiamen lacquer-thread sculpture, from working paste into fine threads to coiling golden dragons onto a red vase and a final check, each stage captioned. MiniMax H3 made it from text prompts, which the creator shared in the replies.
+  description_zh: 15 秒看完厦门漆线雕：把漆泥搓成细线，在红瓶上盘出金龙，最后验看成品，每道工序都配字幕。MiniMax H3 只靠提示词生成，提示词放在评论区。
+  craft: Break a craft into numbered, captioned steps so even a 15-second clip teaches something.
+  craft_zh: 把手艺拆成带序号的工序字幕，15 秒也能让人看懂。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086463809670311936/img/SXeCKtUpzE1sPyBY.jpg
+    video: https://video.twimg.com/amplify_video/2086463809670311936/vid/avc1/480x270/nH0GwM31Teta2xzC.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2086463809670311936/vid/avc1/1280x720/RWwAPqooRqlzuD-3.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 12
+    views: 4942
+- id: glennhasabeard-027971
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: partial
+  title: Power washing a patio reveals the night sky
+  title_zh: 高压水枪冲出地砖下的星空
+  url: https://x.com/GlennHasABeard/status/2107141106576027971
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-10-05'
+  description: Seen from a locked overhead camera, each pass of a pressure washer strips grime off a patio and uncovers bands of starry sky beneath. The clip was run locally on open-weight MiniMax H3 in ComfyUI and upscaled to 4K with Topaz.
+  description_zh: 固定俯拍下，高压水枪每扫过一道，露台污垢下就露出一条星空。用开放权重的 MiniMax H3 在本地 ComfyUI 生成，再用 Topaz 放大到 4K。
+  craft: Run every reveal pass in the same direction and the boundary between old and new stays sharp.
+  craft_zh: 揭开画面时每一下都朝同一个方向扫，新旧交界才干净利落。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - onetake
+  tools:
+  - comfyui
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107141057938923520/img/gj-_Rz3a_WcaT9yn.jpg
+    video: https://video.twimg.com/amplify_video/2107141057938923520/vid/avc1/486x270/jLKb4LTQif8Xr2ZZ.mp4?tag=29
+    duration: 15
+    width: 3456
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2107141057938923520/vid/avc1/1296x720/FzKKwPRpp33qrxwZ.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 28
+    views: 908
+- id: curieuxexplorer-942674
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: image
+  access: post
+  title: Monsoon FPV flight over Mumbai along a drawn line
+  title_zh: 沿手绘路线穿越雨季孟买
+  url: https://x.com/CurieuxExplorer/status/2082747871103942674
+  author: CurieuxExplorer
+  author_name: Dev Khanna
+  platform: x
+  date: '2026-07-30'
+  description: A drone view in monsoon weather sweeps past a highway interchange, climbs over dense towers and spirals up above Mumbai. MiniMax H3 got a reference still as the opening frame, with a green line drawn on it purely to mark the flight route.
+  description_zh: 雨季阴云下，穿越机掠过立交桥、越过密集楼群、在孟买上空盘旋拉高。给 MiniMax H3 的首帧参考图上画了一条绿线，只用来指示飞行路线，成片里不出现。
+  craft: Sketch the camera path right on the reference image and say it is a guide that must never show.
+  craft_zh: 直接在参考图上画出运镜路线，并说明它只是指引、不能出现在画面里。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082737859489046528/img/dZcqqC0uYg7jfVgJ.jpg
+    video: https://video.twimg.com/amplify_video/2082737859489046528/vid/avc1/320x426/_VKpn0TOfsu2rC0o.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2082737859489046528/vid/avc1/720x960/0-0wXG5lR-JLYBEo.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 11
+    views: 2602
+- id: aiehon_aya-428159
+  model: hailuo
+  version: H3
+  category: social
+  mode: refs
+  access: post
+  title: Anime ASMR unboxing of a foreign snack parcel
+  title_zh: 动漫风进口零食开箱 ASMR
+  url: https://x.com/aiehon_aya/status/2082768164413428159
+  author: aiehon_aya
+  author_name: 妖精アーヤ
+  platform: x
+  date: '2026-07-30'
+  description: A pink-haired woman slowly unpacks a box of imported sweets under a lamp, cut by cut, with only the sounds of tape, cardboard and wrappers. The shot-by-shot MiniMax H3 prompt in the post demands locked cameras, hard cuts and fidelity to an attached illustration.
+  description_zh: 粉发女生在台灯下一镜一镜地拆进口零食礼包，只听得见胶带、纸箱和包装纸的声响。帖子里的 MiniMax H3 分镜提示词要求固定机位、硬切，并严格还原附图角色。
+  craft: Keep the face and the fine handwork in separate locked shots joined by hard cuts.
+  craft_zh: 脸和手上的细活分开拍，机位固定、直接硬切，细节更稳。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - soundtrack
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082752049545093121/img/D_xhD-SJmyyg4IkT.jpg
+    video: https://video.twimg.com/amplify_video/2082752049545093121/vid/avc1/480x270/tyPkgRROQhioa0vJ.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082752049545093121/vid/avc1/1280x720/nQe_c3ETYY4uGuMO.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 14
+    views: 2175
+- id: haruuraeadss-773075
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Two anime friends split bread on a campus bench
+  title_zh: 校园长椅上分面包聊天的动漫少女
+  url: https://x.com/haruuraeadss/status/2082652041709773075
+  author: haruuraeadss
+  author_name: mayv
+  platform: x
+  date: '2026-07-30'
+  description: Two anime students sit on a bench sharing a bun and chatting in Japanese, with close-ups on their shifting expressions. Hailuo H3 worked from two character reference images and a long Japanese prompt.
+  description_zh: 两个动漫少女坐在长椅上掰开面包分着吃、用日语闲聊，镜头给到表情变化的特写。海螺 H3 用两张角色参考图加一段很长的日语提示词生成。
+  craft: 'The prompt directs every expression in a fixed order: eyes, brows, lids, mouth, then gaze.'
+  craft_zh: 提示词规定表情一律按眼睛、眉毛、眼皮、嘴、视线的顺序来写。
+  styles:
+  - anime
+  techniques:
+  - dialogue
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082652014715215872/img/hTOfKimFG5UVYkwM.jpg
+    video: https://video.twimg.com/amplify_video/2082652014715215872/vid/avc1/480x270/PJSiGk-27B0_3sS9.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082652014715215872/vid/avc1/1280x720/Ccm4XkSH8uFQ4-aP.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 17
+    views: 8870
+- id: bmx_ai13-229978
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Calm underdog clears the bar at a keg toss
+  title_zh: 扔啤酒桶大赛上的沉稳逆袭
+  url: https://x.com/bmx_ai13/status/2085584972778229978
+  author: bmx_ai13
+  author_name: BMX
+  platform: x
+  date: '2026-08-07'
+  description: Three heavyweights fail in quick succession at a packed indoor keg toss before one composed athlete sends it over the bar, framed like live sports coverage. Hailuo H3 followed a second-by-second prompt.
+  description_zh: 室内扔桶赛场上，三名大力士接连失手，随后一位沉着的选手把桶抛过横杆，画面像体育直播。海螺 H3 按逐秒写好的提示词生成。
+  craft: Open with three sub-second failures, each failing differently, so the one success reads instantly.
+  craft_zh: 开头用三次各不相同、不到一秒的失手做铺垫，后面那一次成功一眼就懂。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085469740915728384/img/myZ_a-EebX335RAC.jpg
+    video: https://video.twimg.com/amplify_video/2085469740915728384/vid/avc1/472x270/cm8NB2ctm9PFRVRE.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2085469740915728384/vid/avc1/1260x720/_vret2fCJZvH41x-.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 12
+    views: 1780
+- id: tanabe_fragm-917120
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Colored-pencil girl dissolves into a spiraling eye
+  title_zh: 彩铅少女化作旋涡之眼
+  url: https://x.com/tanabe_fragm/status/2085323195301917120
+  author: tanabe_fragm
+  author_name: タナベ | AI動画 × マーケティング
+  platform: x
+  date: '2026-08-06'
+  description: A hand-drawn close-up of a girl with ringed irises shifts from rust-brown to pink hair and ends swallowed by a swirling eye in one unbroken shot. Hailuo H3 followed a prompt fixing pencil grain, wobbly ink and a four-colour palette.
+  description_zh: 手绘特写里，虹膜一圈套一圈的少女头发从红棕变成粉色，最后画面整个卷进一只旋涡之眼，全程一镜到底。海螺 H3 生成，提示词锁定了彩铅颗粒、抖动墨线和四色配色。
+  craft: Describe the medium itself (grain, wobbling line, flat fills, a short palette), not just a style name.
+  craft_zh: 别只写画风名，直接描述画材：颗粒感、抖动的线条、平涂和有限配色。
+  styles:
+  - illustration
+  - surreal
+  techniques:
+  - onetake
+  - transition
+  - structured
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085323039982723072/img/vEqBt27e6GuqvIDa.jpg
+    video: https://video.twimg.com/amplify_video/2085323039982723072/vid/avc1/480x270/47VTqSjM1nekYK5R.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2085323039982723072/vid/avc1/1280x720/szlOY3vIf2pS-tqR.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 11
+    views: 1667
+- id: glennhasabeard-316365
+  model: hailuo
+  version: H3 Max
+  category: social
+  mode: text
+  access: partial
+  title: A feather drifts twelve seconds past a lamplit window
+  title_zh: 一根羽毛花十二秒飘过亮灯的窗前
+  url: https://x.com/GlennHasABeard/status/2099526136468316365
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-09-14'
+  description: A single blue-grey feather drifts slowly down past a window with a lit lamp behind it while the camera stays put. The Hailuo H3 Max prompt spelled out exactly how many seconds the drop should take.
+  description_zh: 一根蓝灰色羽毛慢慢飘过亮着台灯的窗子，机位全程不动。给海螺 H3 Max 的提示词直接写明这段下落要花多少秒。
+  craft: Instead of writing "slow motion", give a distance and the number of seconds it should take to cover it.
+  craft_zh: 别只写“慢动作”，要写清走多长的距离、花多少秒。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099526099071852544/img/XjzWvR_kEnS66Im9.jpg
+    video: https://video.twimg.com/amplify_video/2099526099071852544/vid/avc1/468x270/wT4HptPIucMTU45x.mp4?tag=29
+    duration: 15
+    width: 3328
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2099526099071852544/vid/avc1/1248x720/O93TDctxPPtR7TJ8.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 16
+    views: 476
+- id: glennhasabeard-130121
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: partial
+  title: Wood shavings gather and carve into RENDER
+  title_zh: 刨花聚拢雕成 RENDER 字样
+  url: https://x.com/GlennHasABeard/status/2094755037826130121
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-09-01'
+  description: On a workshop bench, curled shavings pile into six upright letters from left to right until a carved wooden RENDER stands finished, in one locked low shot made with Hailuo H3.
+  description_zh: 木工台上，卷曲的刨花从左到右堆成六个立着的字母，最后变成雕好的木字 RENDER，机位固定。用海螺 H3 生成。
+  craft: Spell the word letter by letter, in order, inside the prompt; naming it once gave the wrong letter count.
+  craft_zh: 在提示词里按顺序把字母一个个拼出来，只写一遍单词容易多字或少字。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094755021048905728/img/aLy33EyquuYqhc9n.jpg
+    video: https://video.twimg.com/amplify_video/2094755021048905728/vid/avc1/472x270/8I739xh5YOnxQGDW.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2094755021048905728/vid/avc1/1260x720/Nv6yzQZPFL2yX2KK.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 18
+    views: 658
+- id: gumvue-878083
+  model: hailuo
+  version: H3
+  category: launch
+  mode: text
+  access: post
+  title: A strawberry morphs into a splashing drink can
+  title_zh: 一颗草莓变身草莓奶油饮料罐
+  url: https://x.com/GumVue/status/2083189719827878083
+  author: GumVue
+  author_name: Gumvue Studio
+  platform: x
+  date: '2026-07-31'
+  description: A dull strawberry turns vivid, becomes a white-and-pink drink can, and liquid and fruit splash around it against a pink backdrop. Hailuo H3 followed a JSON shot list with timings, angles and sound cues.
+  description_zh: 一颗暗淡的草莓变得鲜红，再化作粉白相间的饮料罐，果汁和草莓在粉色背景里四处飞溅。海螺 H3 按 JSON 分镜表生成，逐镜写明时间、机位和声音。
+  craft: A JSON shot list with start and end times, camera angle and audio cue keeps a product morph on schedule.
+  craft_zh: 用 JSON 给每个镜头写清起止时间、机位和声音提示，产品变形的节奏就不会乱。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083189657689309184/img/0QRnAmUguoG3eCns.jpg
+    video: https://video.twimg.com/amplify_video/2083189657689309184/vid/avc1/480x270/Y1LuTR3VRvaPI6TP.mp4?tag=29
+    duration: 7
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2083189657689309184/vid/avc1/1280x720/TCVCKkDNlpzqUZ90.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 8
+    views: 1239
+- id: underwoodxie96-867462
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: post
+  title: Glowing doodle creatures peek from a kitchen mug
+  title_zh: 厨房马克杯里冒出发光涂鸦精灵
+  url: https://x.com/underwoodxie96/status/2082850740603867462
+  author: underwoodxie96
+  author_name: underwood
+  platform: x
+  date: '2026-07-30'
+  description: At dusk, a handheld phone catches little neon line-drawn creatures popping up in a mug and beside a glass bottle on a worn wooden table. Hailuo H3 blends a live-action look with hand-drawn glow.
+  description_zh: 黄昏的厨房里，手持手机拍到发光线条小生物从旧木桌的马克杯和玻璃瓶旁冒出来。海螺 H3 把实拍质感和手绘荧光动画融在了一起。
+  craft: Ask for phone-camera flaws (hand tremor, focus hunting, exposure breathing) so drawn creatures feel caught by accident.
+  craft_zh: 主动要手机拍摄的瑕疵：手抖、对焦来回找、曝光忽明忽暗，手绘小东西就像真被撞见。
+  styles:
+  - photoreal
+  - illustration
+  techniques:
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082849664173539328/img/YpLlIlqh6MOzNf25.jpg
+    video: https://video.twimg.com/amplify_video/2082849664173539328/vid/avc1/480x270/0dCE3ozJXgjl6m85.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2082849664173539328/vid/avc1/1280x720/OImhS8EzFiWXkqfo.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 13
+    views: 5136
+- id: bmx_ai13-425131
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Porcelain woman inside a living gothic paper collage
+  title_zh: 哥特纸拼贴房间里的瓷肤女子
+  url: https://x.com/bmx_ai13/status/2097133820382425131
+  author: bmx_ai13
+  author_name: BMX
+  platform: x
+  date: '2026-09-08'
+  description: An inked stroke turns into an eyelid, the eye opens to flecks of gold, and the shot eases back onto a porcelain-skinned woman in a room of torn paper and dripping ink. Made with MiniMax H3 on WaveSpeed from a timed prompt designed as one take.
+  description_zh: 一笔墨线变成眼睑，眼睛睁开露出金色光点，镜头慢慢拉远，现出一位瓷白皮肤的女子，站在满是撕纸和滴墨的房间里。用 WaveSpeed 上的 MiniMax H3 生成，提示词按时间段来写，要求一镜到底。
+  craft: Open on one drawn line that becomes a facial feature, then reveal the whole world with a single slow pull-back.
+  craft_zh: 从一笔线条变成五官开场，再用一次缓慢拉远交代整个世界。
+  styles:
+  - surreal
+  - fantasy
+  techniques:
+  - onetake
+  - timeline
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2097025649777209344/img/ZBKWlkhquK3L8UHw.jpg
+    video: https://video.twimg.com/amplify_video/2097025649777209344/vid/avc1/468x270/cQQi8tIOsy7Ug764.mp4?tag=29
+    duration: 15
+    width: 3746
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2097025649777209344/vid/avc1/1248x720/FKUpdE5eLR8A__BW.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 13
+    views: 596
+- id: drjoetw-333827
+  model: hailuo
+  version: H3
+  category: explainer
+  mode: text
+  access: post
+  title: Tiny figurines act out an AI filmmaking pipeline
+  title_zh: 微缩小人演示 AI 短片制作流水线
+  url: https://x.com/drjoetw/status/2083774630767333827
+  author: drjoetw
+  author_name: The Anxious Mind
+  platform: x
+  date: '2026-08-02'
+  description: A tabletop diorama pans sideways across five little workstations, from story ideas through storyboard and character art to the finished video, with Chinese narration. The creator made it with MiniMax H3 to show how they build AI microdramas.
+  description_zh: 镜头在桌面微缩场景上横移，依次经过五个小工位，从找故事点子、写分镜、做角色一直到出片，配中文旁白。作者用 MiniMax H3 生成，用来讲自己做 AI 短剧的流程。
+  craft: Explain a process as a row of miniature stations and let one sideways camera move visit the steps in order.
+  craft_zh: 把流程摆成一排微缩工位，用一个横移镜头按顺序走完每一步。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083774462286295040/img/IlfXrIbOQNxqGT5z.jpg
+    video: https://video.twimg.com/amplify_video/2083774462286295040/vid/avc1/480x270/6KyqAUI2Ri_Nptlb.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2083774462286295040/vid/avc1/1280x720/rbBiB7rbrypQ_FbT.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 6
+    views: 8772
+- id: ozuozuai99-960451
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: post
+  title: Anime ginger pork sizzling in six close-ups
+  title_zh: 手绘动画生姜烧肉六连特写
+  url: https://x.com/ozuozuai99/status/2082828444484960451
+  author: ozuozuai99
+  author_name: オズ
+  platform: x
+  date: '2026-07-30'
+  description: Thick pork slices are cut, seared in an iron pan, glazed in bubbling ginger-soy sauce and heaped onto steaming rice in cel-shaded close-ups with no faces. Made with MiniMax H3 from a six-shot Japanese prompt.
+  description_zh: 厚切猪里脊下刀、入铁锅煎出焦色、浇上生姜酱油收汁，最后堆到热腾腾的米饭上，全是赛璐璐风的近景特写，不露脸。用 MiniMax H3 按六个镜头的日语提示词生成。
+  craft: Give each cut an angle and one appetizing change to show, such as fat melting or sauce thickening, and ban faces, text and music.
+  craft_zh: 每个镜头写清机位和一个勾食欲的变化，比如油脂化开、酱汁收浓，并明确不要人脸、文字和配乐。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082826179753697281/img/h3J3psiaTa6yg7A1.jpg
+    video: https://video.twimg.com/amplify_video/2082826179753697281/vid/avc1/480x270/sZ90FUWRxorWY3cI.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082826179753697281/vid/avc1/1280x720/RJ-ODEBGdWuQkZcT.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 16
+    views: 1277
+- id: pewdenai-555943
+  model: hailuo
+  version: H3
+  category: launch
+  mode: text
+  access: post
+  title: Dark editorial coffee ad with type inside shots
+  title_zh: 暗调咖啡广告里的大字排版
+  url: https://x.com/pewdenai/status/2083298802413555943
+  author: pewdenai
+  author_name: pewden AI
+  platform: x
+  date: '2026-07-31'
+  description: Poured espresso, a black cup and a dark bottle share each frame with huge headlines that ride on the coffee or stand behind the product, for a brand the prompt calls Insomnia. Made with MiniMax H3 on OpenArt.
+  description_zh: 倒咖啡的特写、黑色咖啡杯和深色瓶子都配着超大标题，字有的浮在咖啡表面，有的衬在产品后面；提示词里的品牌叫 Insomnia。用 OpenArt 上的 MiniMax H3 生成。
+  craft: Ask for type that lives inside the scene, on the liquid or behind the product, and hold the palette to near-black, coffee brown and amber.
+  craft_zh: 要求文字长在场景里，浮在液面上或躲在产品后面，配色压在近黑、咖啡棕和琥珀色之内。
+  styles:
+  - photoreal
+  - motion
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083298193245343744/img/KLFelmHXkqJmdqoo.jpg
+    video: https://video.twimg.com/amplify_video/2083298193245343744/vid/avc1/636x270/blVanuYkHK2mgqGa.mp4?tag=29
+    duration: 15
+    width: 2944
+    height: 1248
+    video_hd: https://video.twimg.com/amplify_video/2083298193245343744/vid/avc1/1698x720/n8qZsBguZ6WWLLNZ.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 13
+    views: 1096
+- id: zhongying14-313955
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Mechanical butterfly wakes in a moonlit museum
+  title_zh: 月夜博物馆里苏醒的机械蝴蝶
+  url: https://x.com/zhongying14/status/2083615699260313955
+  author: zhongying14
+  author_name: 麻酱AI实验室
+  platform: x
+  date: '2026-08-01'
+  description: A metal butterfly stirs inside its case, flies past a dinosaur skeleton in moonlight and settles on an outstretched hand. Made as a 9:16 clip with MiniMax H3 from three reference images and a prompt laid out in timed segments.
+  description_zh: 机械蝴蝶在展柜里苏醒，借着月光飞过恐龙骨架，最后停在一只伸出的手上。用 MiniMax H3 生成 9:16 竖屏短片，输入是三张参考图和一段分时间段写的提示词。
+  craft: 'Give each reference image exactly one job: one for the place, one for the object''s look, one for the closing hand pose.'
+  craft_zh: 每张参考图只管一件事：场景、主体外观、结尾的手部动作各用一张。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - timeline
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083615282140987392/img/iCLuIENdxufFQryb.jpg
+    video: https://video.twimg.com/amplify_video/2083615282140987392/vid/avc1/320x568/iazFuUVj-9m0niiG.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 2560
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083615282140987392/vid/avc1/720x1280/CjMSJjTVy6yIWx5M.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 3
+    views: 2867
+- id: lukasersil-854152
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: text
+  access: partial
+  title: Empty suit grows a surreal collaged head
+  title_zh: 空西装长出万物拼成的脑袋
+  url: https://x.com/lukasersil/status/2082727329390854152
+  author: lukasersil
+  author_name: Lukáš Eršil
+  platform: x
+  date: '2026-07-30'
+  description: Above a vacant shirt collar under a blue sky, an elephant, red lips, branching coral and mossy earth pile up into a head, in one unmoving shot with native audio. Made with early access to MiniMax H3.
+  description_zh: 蓝天白云下的空衣领上，泥土、苔藓、珊瑚、嘴唇和大象一点点堆成一颗脑袋，全程固定机位一个镜头，声音由模型直接生成。用 MiniMax H3 抢先版制作。
+  craft: Lock the camera off and give all the change to the subject; the stillness is what makes the build-up read.
+  craft_zh: 机位钉死，只让主体变化，画面越稳，堆叠的过程越好看。
+  styles:
+  - surreal
+  - illustration
+  techniques:
+  - onetake
+  - transition
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082725788206456832/img/HXT2Zxl_6ESWJ3Oe.jpg
+    video: https://video.twimg.com/amplify_video/2082725788206456832/vid/avc1/320x384/QoHymZXIi9l1UOPL.mp4?tag=29
+    duration: 12
+    width: 1440
+    height: 1728
+    video_hd: https://video.twimg.com/amplify_video/2082725788206456832/vid/avc1/720x864/SJp6P-FqvxGQjjpN.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 6
+    views: 839
+- id: abulu8-894447
+  model: hailuo
+  version: H3
+  category: music
+  mode: text
+  access: partial
+  title: Paper-relief dancer twirls among giant red peonies
+  title_zh: 剪纸浮雕里的舞者与红牡丹
+  url: https://x.com/abulu8/status/2089309241072894447
+  author: abulu8
+  author_name: Syed Abuthahir ∞
+  platform: x
+  date: '2026-08-17'
+  description: A woman's profile fills with clouds, blossoms and a tiny dancer, who then twirls over carved red rings and beside an oversized peony in a layered paper-relief look. Made with MiniMax H3.
+  description_zh: 女子侧脸剪影里装着云、花和一个小舞者，随后舞者在层层红色浮雕圆环上旋转，又在巨大的牡丹旁起舞，整体是立体剪纸浮雕的质感。用 MiniMax H3 生成。
+  craft: Keep to red, black and ivory and let one small silhouette lead the eye across very different compositions.
+  craft_zh: 只用红、黑、米白三色，让一个小小的剪影带着视线穿过几幅差异很大的构图。
+  styles:
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2089308200927387648/img/50MSXvK0LrRh6NPK.jpg
+    video: https://video.twimg.com/amplify_video/2089308200927387648/vid/avc1/480x270/kGMFwZsCh9FWPSop.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2089308200927387648/vid/avc1/1280x720/NT9rlShdhWmTtu7F.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 15
+    views: 449
+- id: vkuoo-961590
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: partial
+  title: Architecture presentation board that animates itself
+  title_zh: 建筑方案展板自己动了起来
+  url: https://x.com/vkuoo/status/2086254335021961590
+  author: vkuoo
+  author_name: vkuoo
+  platform: x
+  date: '2026-08-09'
+  description: A rendered courtyard housing block stays on top while isometric diagrams and floor plans build in below, turning a static presentation board into a short motion piece. Made with MiniMax H3 on Krea.
+  description_zh: 上方是带庭院的住宅效果图，下方轴测分析图和平面图依次长出来，一张静态展板变成了动态演示。用 Krea 上的 MiniMax H3 制作。
+  craft: Keep the hero render alive up top and reveal diagrams in reading order underneath, so the board narrates itself.
+  craft_zh: 上面让主效果图保持动感，下面按阅读顺序放出分析图，展板就能自己讲方案。
+  styles:
+  - motion
+  - photoreal
+  techniques:
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HPPdXsIacAAtqdy.jpg
+    video: https://video.twimg.com/amplify_video/2086253876504895488/vid/avc1/320x426/6XlnCQOIs3HIG0qU.mp4?tag=29
+    duration: 15
+    width: 480
+    height: 640
+    video_hd: https://video.twimg.com/amplify_video/2086253876504895488/vid/avc1/720x960/4J0HR5GwpgulSe9T.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 5
+    views: 801
+- id: cia0_exe-876535
+  model: hailuo
+  version: H3
+  category: showreel
+  mode: image
+  access: post
+  title: Gold-mended sword shatters and reforms in a loop
+  title_zh: 金继长剑碎了又合的无限循环
+  url: https://x.com/Cia0_exe/status/2083525568377876535
+  author: Cia0_exe
+  author_name: Cia0
+  platform: x
+  date: '2026-08-01'
+  description: A blue-haired swordswoman in a red robe moves through huge lettering, ink bursts and mirror shards as her blade cracks along golden seams and pours back together. Made with MiniMax H3 from a character image and a very strict seamless-loop prompt in Chinese.
+  description_zh: 蓝灰短发的红衣女剑客穿行在大字标题、墨迹飞溅和镜面碎片之间，长剑沿着金色裂纹碎开又熔铸复原。用 MiniMax H3 生成，输入是一张角色图加一段要求无缝循环、限制极严的中文提示词。
+  craft: List what must never change, from hair and hands to blade shape and crack lines, and require the last frame to match the first.
+  craft_zh: 把绝不能变的东西逐条锁死（发型、手、剑形、裂纹走向），再要求首尾帧完全一致。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - loop
+  - reference
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083521236609716224/img/HiYTJaR8LOtAT2Kd.jpg
+    video: https://video.twimg.com/amplify_video/2083521236609716224/vid/avc1/480x270/jpdm9PSc-YjDaWc4.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2083521236609716224/vid/avc1/1280x720/45xp9TKzi7OzT_bx.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 3
+    views: 4958
+- id: tanabe_fragm-795780
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: One steady walk through changing eras
+  title_zh: 匀速走过廊柱穿越不同年代
+  url: https://x.com/tanabe_fragm/status/2084855587540795780
+  author: tanabe_fragm
+  author_name: タナベ | AI動画 × マーケティング
+  platform: x
+  date: '2026-08-05'
+  description: 'A woman keeps an even stride along a stone colonnade while the city behind her jumps between periods: a gaslit horse-and-carriage street, mid-century cars and diners, neon-lit rain, present-day traffic and a holographic future. Made with MiniMax H3 from text alone.'
+  description_zh: 女子沿着石柱长廊匀速走着，身后的城市在不同年代间切换：煤气灯下的马车街道、复古汽车和小餐馆、霓虹雨夜、当代车流、全息未来。用 MiniMax H3 纯文字生成。
+  craft: Keep her pace and face fixed, track sideways and use the passing columns to cover each switch of era.
+  craft_zh: 步速和长相锁定，镜头侧面平移，借掠过的柱子遮挡来换时代。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - transition
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084854742820532224/img/WjIUrr9smvu1pQcI.jpg
+    video: https://video.twimg.com/amplify_video/2084854742820532224/vid/avc1/480x270/LKglcVXWhsC_fhN0.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2084854742820532224/vid/avc1/1280x720/VQmexIPY4yO9jSc9.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 7
+    views: 1099
+- id: xianshi666123-378626
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Pangu splits chaos in lacquer-inlay animation
+  title_zh: 漆画螺钿风格的盘古开天地
+  url: https://x.com/xianshi666123/status/2085294852804378626
+  author: xianshi666123
+  author_name: 闲适
+  platform: x
+  date: '2026-08-06'
+  description: A black cosmic egg flecked with shell inlay splits under the giant's axe, and the world parts into a starry sky above red-and-black mountains and rivers. Made with MiniMax H3 from a timed Chinese prompt with sound cues.
+  description_zh: 嵌着螺钿的黑色混沌巨卵被盘古一斧劈开，轻的升上去成了星空，重的落下来变成朱黑色的山河。用 MiniMax H3 生成，中文提示词按秒分段，连声音也写了。
+  craft: Name a specific traditional craft and its materials, here lacquer, shell inlay and gold leaf, instead of a vague style label.
+  craft_zh: 别只写“国风”，直接点名漆、螺钿、金箔这类工艺材料，画面辨识度高很多。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - timeline
+  - multishot
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085294780838514688/img/PqB7blndNbApUMRg.jpg
+    video: https://video.twimg.com/amplify_video/2085294780838514688/vid/avc1/468x270/ufeX-KrLd3PNebWp.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 736
+    video_hd: https://video.twimg.com/amplify_video/2085294780838514688/vid/avc1/1280x736/K76XAOQ1nEFxdYJg.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 2
+    views: 2395
+- id: manuagi01-951530
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: Watercolor girl, snail and a tiny rain cloud
+  title_zh: 水彩绘本里的女孩和小雨云
+  url: https://x.com/ManuAGI01/status/2085986114800951530
+  author: ManuAGI01
+  author_name: ManuAGI 🤖 - ( ManuIn )
+  platform: x
+  date: '2026-08-08'
+  description: In a rooftop greenhouse, a girl in a straw hat and a wide-eyed snail fuss over a drooping sunflower and find a small cloud hiding in a watering can. Made with MiniMax H3 on Higgsfield from a storyboard sheet.
+  description_zh: 屋顶温室里，戴草帽的小女孩和大眼睛蜗牛围着蔫掉的向日葵忙活，在水壶里发现一朵躲着的小雨云。用 Higgsfield 上的 MiniMax H3，按一张故事板图生成。
+  craft: Feed one storyboard sheet as the locked source for characters and sets, and forbid its borders and captions from showing up.
+  craft_zh: 用一张故事板锁定角色和场景，同时写明成片里不许出现分格边框和说明文字。
+  styles:
+  - illustration
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085985975143186432/img/yJXRgiQyldh48YLI.jpg
+    video: https://video.twimg.com/amplify_video/2085985975143186432/vid/avc1/480x270/6dPVMKtKDlxdJBsM.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2085985975143186432/vid/avc1/1280x720/mqL3fdHQvPPg0mKH.mp4?tag=29
+  metrics:
+    views: 2098
+    bookmarks: 0
+    likes: 0

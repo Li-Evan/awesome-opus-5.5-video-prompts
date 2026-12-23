@@ -1,0 +1,23 @@
+model: cosmos
+source_name: Hugging Face Diffusers Cosmos examples
+source_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cosmos/pipeline_cosmos2_5_predict.py
+license: Apache-2.0
+license_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: cosmos-diffusers-001
+  title: Aerial view of a sand mining operation
+  title_zh: 采砂作业航拍
+  category: history
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - camera
+  - timeline
+  note: Aerial documentary shot described from the first view to the final frame, with a bulldozer entering partway.
+  note_zh: 从开场到最后一帧描述航拍纪录镜头，中途让推土机入画。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cosmos/pipeline_cosmos2_5_predict.py#L157
+  prompt: The video opens with an aerial view of a large-scale sand mining construction operation, showcasing extensive piles of brown sand meticulously arranged in parallel rows. A central water channel, fed by a water pipe, flows through the middle of these sand heaps, creating ripples and movement as it cascades down. The surrounding area features dense green vegetation on the left, contrasting with the sandy terrain, while a body of water is visible in the background on the right. As the video progresses, a piece of heavy machinery, likely a bulldozer, enters the frame from the right, moving slowly along the edge of the sand piles. This machinery's presence indicates ongoing construction work in the operation. The final frame captures the same scene, with the water continuing its flow and the bulldozer still in motion, maintaining the dynamic yet steady pace of the construction activity.
+  prompt_zh: 视频以大型采砂施工作业的航拍开场，大片棕色砂堆整齐地排成平行的行列。一条由水管供水的中央水渠从砂堆间流过，水流倾泻而下，激起涟漪和动感。左侧是茂密的绿色植被，与砂质地面形成对比，右侧背景中能看到一片水域。随着视频推进，一台重型机械（很可能是推土机）从右侧进入画面，沿砂堆边缘缓慢移动，表明施工仍在进行。最后一帧呈现同样的场景，水继续流淌，推土机仍在移动，施工节奏活跃而平稳。

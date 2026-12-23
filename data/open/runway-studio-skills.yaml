@@ -1,0 +1,99 @@
+model: runway
+source_name: Runway Studio Skills
+source_url: https://github.com/runwayml/runway-studio-skills/tree/c1c0348fda3acf4ef864393b6485afb4600eedda
+license: MIT
+license_url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: runway-studio-skills-001
+  title: Orbiting product reveal for a vertical ad
+  title_zh: 竖屏广告里的环绕产品亮相
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - transition
+  - vertical
+  note: With the product photo as reference (Seedance 2), the text describes motion and light and lets the background change mid-shot.
+  note_zh: 产品照作参考（Seedance 2）时，文字只写运镜和光线，并让背景中途过渡到生活场景。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L41
+  prompt: Smooth camera orbit around the product, soft studio lighting, clean white background fading to lifestyle setting, elegant product reveal
+  prompt_zh: 镜头平滑环绕产品，柔和影棚光，干净的白色背景渐变为生活场景，优雅地呈现产品
+- id: runway-studio-skills-002
+  title: Golden-hour push-in ending on product detail
+  title_zh: 黄金时刻推近产品细节
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Ends the camera move on a named close-up, so the clip has a clear final frame.
+  note_zh: 让推镜落在产品细节特写上，给短片一个明确的收尾画面。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L52
+  prompt: Slow dolly push-in on the product, warm golden hour lighting, premium feel, camera settles on a close-up of the product details
+  prompt_zh: 镜头缓慢推向产品，黄金时刻的暖光，高级质感，最后停在产品细节的特写上
+- id: runway-studio-skills-003
+  title: Product turning on a marble pedestal
+  title_zh: 大理石底座上旋转的产品
+  category: launch
+  styles:
+  - photoreal
+  techniques: []
+  note: 'A square product shot: the subject rotates on a pedestal while light and background stay calm.'
+  note_zh: 方形产品镜头：产品在底座上旋转，光线和背景保持素净。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L63
+  prompt: Product slowly rotating on a marble pedestal, soft ambient light, clean minimal background, studio photography feel
+  prompt_zh: 产品在大理石底座上缓缓旋转，柔和的环境光，干净极简的背景，影棚摄影质感
+- id: runway-studio-skills-004
+  title: Lifestyle product shot with natural interaction
+  title_zh: 生活场景里的自然使用镜头
+  category: launch
+  styles:
+  - photoreal
+  techniques: []
+  note: A lifestyle preset asks for natural use of the product rather than a studio orbit.
+  note_zh: 生活场景预设要的是自然使用产品，而不是影棚环绕。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L105
+  prompt: Product in a real-world setting, natural lighting, person interacting with the product naturally, warm and inviting atmosphere
+  prompt_zh: 产品置于真实场景中，自然光，人物自然地使用产品，温暖亲切的氛围
+- id: runway-studio-skills-005
+  title: Dark tech reveal with accent lighting
+  title_zh: 暗背景科技产品亮相
+  category: launch
+  styles:
+  - cyber
+  techniques:
+  - camera
+  note: A gadget preset pairs a dark background and accent light with a slow push-in.
+  note_zh: 数码产品预设：深色背景加点缀光，配缓慢推近。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L108
+  prompt: Dramatic lighting on the product, slow camera push-in revealing details, dark background with accent lighting, futuristic feel
+  prompt_zh: 戏剧性灯光打在产品上，镜头缓慢推近展现细节，深色背景配点缀光，未来感
+- id: runway-studio-skills-006
+  title: Dewy skincare close-up with soft bokeh
+  title_zh: 挂露珠的护肤品特写
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  note: Texture cues such as dewdrops and soft bokeh carry the premium skincare feel.
+  note_zh: 露珠、柔和虚化这类质感细节撑起护肤品的高级感。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L111
+  prompt: Close-up of the product with soft bokeh background, dewdrops on the surface, gentle camera movement, spa-like atmosphere, luxurious
+  prompt_zh: 产品特写，柔和虚化的背景，表面挂着露珠，镜头轻柔移动，水疗般的氛围，奢华感
+- id: runway-studio-skills-007
+  title: Steaming food on a styled table
+  title_zh: 餐桌上热气腾腾的美食
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Writes steam or condensation into the shot as the sensory cue that makes food look appetising.
+  note_zh: 把热气或冷凝水珠写进画面，让食物看起来诱人。
+  url: https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L114
+  prompt: Product on a styled table setting, steam or condensation visible, warm ambient lighting, appetizing presentation, slow camera dolly
+  prompt_zh: 产品摆在精心布置的餐桌上，可见热气或冷凝水珠，温暖的环境光，令人垂涎的呈现，镜头缓慢推移

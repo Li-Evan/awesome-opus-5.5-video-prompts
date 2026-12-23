@@ -1,0 +1,19 @@
+model: firefly
+source_name: Adobe Firefly API docs
+source_url: https://github.com/AdobeDocs/ffs-firefly-api/tree/756f0aa144b240e95da40017f17a99d199004f94
+license: Apache-2.0
+license_url: https://github.com/AdobeDocs/ffs-firefly-api/blob/756f0aa144b240e95da40017f17a99d199004f94/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: firefly-adobe-docs-001
+  title: Lone figure gazing up in a desert
+  title_zh: 沙漠中仰望天空的孤影
+  category: story
+  styles: []
+  techniques: []
+  note: A lone figure, a huge space and a named feeling make a simple cinematic opening.
+  note_zh: 孤身人物、辽阔空间加一种明确情绪，就是简洁的电影式开场。
+  url: https://github.com/AdobeDocs/ffs-firefly-api/blob/756f0aa144b240e95da40017f17a99d199004f94/static/firefly-api.json#L4461
+  prompt: A lone figure stands in the middle of a vast desert, looking up at the sky, with a sense of awe and wonder.
+  prompt_zh: 一个孤独的身影站在辽阔沙漠中央，抬头仰望天空，满怀敬畏与惊叹。

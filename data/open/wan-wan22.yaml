@@ -1,172 +1,194 @@
 model: wan
-source_name: "Wan 2.2 repository"
+source_name: Wan 2.2 repository
 source_url: https://github.com/Wan-Video/Wan2.2
 license: Apache-2.0
 license_url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt
-change_note: "Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped)."
-change_note_zh: "提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。"
+change_note: Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped).
+change_note_zh: 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。
 prompts:
-  - id: wan-wan22-001
-    title: "Boxing cats under a stage spotlight"
-    title_zh: "聚光灯下的拳击猫"
-    category: social
-    styles: [photoreal]
-    techniques: []
-    note: "Subject, outfit, action and lighting in one sentence are enough for a quick text-to-video test."
-    note_zh: "一句话交代主体、穿着、动作和灯光，就够跑一次文生视频。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147"
-    clip: {"video": "https://github.com/user-attachments/assets/3fe3b273-2702-4297-855d-c040aebbc385", "from": "https://github.com/huggingface/diffusers/pull/12074", "license": "not stated"}
-    prompt: |-
-      Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.
-    prompt_zh: |-
-      两只拟人化的猫穿着舒适的拳击装备、戴着亮色拳套，在打着聚光灯的舞台上激烈对打。
-  - id: wan-wan22-002
-    title: "Cat in sunglasses on a surfboard"
-    title_zh: "冲浪板上戴墨镜的猫"
-    category: social
-    mode: image
-    styles: [photoreal]
-    techniques: [reference]
-    note: "Image-to-video prompt that opens with the style, then covers subject, background, posture and shot size in order."
-    note_zh: "图生视频写法：开头先定风格，再依次写主体、背景、姿态和景别。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198"
-    clip: {"video": "https://github.com/user-attachments/assets/0c9b1e36-6f3a-440b-8cb6-092a810c3136", "from": "https://github.com/xdit-project/xDiT/pull/590", "license": "not stated"}
-    prompt: |-
-      Summer beach vacation style, a white cat wearing sunglasses sits on a surfboard. The fluffy-furred feline gazes directly at the camera with a relaxed expression. Blurred beach scenery forms the background featuring crystal-clear waters, distant green hills, and a blue sky dotted with white clouds. The cat assumes a naturally relaxed posture, as if savoring the sea breeze and warm sunlight. A close-up shot highlights the feline's intricate details and the refreshing atmosphere of the seaside.
-    prompt_zh: |-
-      夏日海滩度假风格，一只戴墨镜的白猫坐在冲浪板上。毛茸茸的猫咪直视镜头，神情放松。模糊的海滩景色构成背景：清澈见底的海水、远处的青山，以及点缀着白云的蓝天。猫咪姿态自然放松，仿佛在享受海风和暖阳。近景特写突出猫咪的细节和海边清爽的氛围。
-  - id: wan-wan22-003
-    title: "Pose and audio driven singing"
-    title_zh: "姿态视频和音频驱动的唱歌"
-    category: music
-    mode: image
-    styles: [photoreal]
-    techniques: [reference, soundtrack]
-    note: "With an image, a pose video and an audio track doing the driving, the speech-to-video prompt only names the action."
-    note_zh: "有参考图、姿态视频和音频一起驱动时，提示词只需点出动作。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L282"
-    prompt: |-
-      a person is singing
-    prompt_zh: |-
-      一个人在唱歌
-  - id: wan-wan22-004
-    title: "Girl with two donkeys in tall grass"
-    title_zh: "高草地里的小女孩和两头小毛驴"
-    category: story
-    styles: [photoreal]
-    techniques: []
-    note: "Wan's cinematic formula: lighting, shot size and composition tags first, then a concrete scene description."
-    note_zh: "Wan 的电影感写法：先排光线、景别、构图标签，再写具体画面。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L54"
-    prompt: |-
-      Edge lighting, medium close-up shot, daylight, left-heavy composition. A young girl around 11-12 years old sits in a field of tall grass, with two fluffy small donkeys standing behind her. She wears a simple floral dress with hair in twin braids, smiling innocently while cross-legged and gently touching wild flowers beside her. The sturdy donkeys have perked ears, curiously gazing toward the camera. Sunlight bathes the field, creating a warm natural atmosphere.
-    prompt_zh: |-
-      边缘光，中近景，日光，左侧重构图。一个约 11、12 岁的小女孩坐在高草丛生的田野里，身后站着两头毛茸茸的小毛驴。她穿着简单的碎花裙子，头发扎成两条麻花辫，盘腿坐着，天真地笑着，轻轻抚摸身边的野花。健壮的小毛驴竖着耳朵，好奇地望向镜头。阳光洒满田野，营造出温暖自然的氛围。
-  - id: wan-wan22-005
-    title: "Overhead shot of a woman floating in dark water"
-    title_zh: "俯拍暗水中仰面漂浮的女子"
-    category: story
-    styles: [photoreal]
-    techniques: [camera]
-    note: "Chinese tag preamble (time, light, angle, lens, colour), then a tilt-down that leads into the head turn."
-    note_zh: "中文标签开头（时间、光源、角度、镜头、色调），再用下摇镜头带出转头动作。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L26"
-    prompt: |-
-      黎明，顶光，俯视角度拍摄，日光，长焦，中心构图，近景，高角度拍摄，荧光，柔光，冷色调，在昏暗的环境中，一个外国白人女子在水中仰面漂浮。俯拍近景镜头中，她有着棕色的短发，脸上有几颗雀斑。随着镜头下摇，她转过头来，面向右侧，水面上泛起一圈涟漪。虚化的背景一片漆黑，只有微弱的光线照亮了女子的脸庞和水面的一部分区域，水面呈现蓝色。女子穿着一件蓝色的吊带，肩膀裸露在外。
-    prompt_en: |-
-      Dawn, top light, shot from an overhead angle, daylight, telephoto lens, center composition, medium close-up, high-angle shot, fluorescent light, soft light, cool color tones, in a dim environment, a foreign white woman floats on her back in the water. In the overhead medium close-up, she has short brown hair and a few freckles on her face. As the camera tilts down, she turns her head to face the right, and a ring of ripples spreads across the water. The blurred background is pitch black, with only faint light illuminating the woman's face and part of the water's surface, which appears blue. The woman is wearing a blue camisole, her shoulders bare.
-  - id: wan-wan22-006
-    title: "Candlelit woman talking at a table"
-    title_zh: "烛光桌前说话的女子"
-    category: story
-    styles: [photoreal]
-    techniques: []
-    note: "Over-the-shoulder firelight portrait that names hands, mouth and props so the gesture has something to act on."
-    note_zh: "过肩火光人像：把手、嘴和道具逐一写出来，动作才有落点。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L56"
-    prompt: |-
-      Right-heavy composition, warm colors, night time, firelight, over-the-shoulder angle. An eye-level close-up of a foreign woman indoors wearing brown clothes with colorful necklace and pink hat. She sits on a charcoal-gray chair, hands on black table, eyes looking left of camera while mouth moves and left hand gestures up/down. White candles with yellow flames sit on the table. Background shows black walls, with blurred black mesh shelf nearby and black crate containing dark items in front.
-    prompt_zh: |-
-      右侧重构图，暖色调，夜晚，火光，过肩角度。室内一位外国女子的平视特写，她穿棕色衣服，戴彩色项链和粉色帽子。她坐在深灰色椅子上，双手放在黑色桌子上，眼睛看向镜头左侧，嘴巴在动，左手上下比划。桌上放着几支燃着黄色火焰的白蜡烛。背景是黑色墙壁，附近是虚化的黑色网状架子，前面是装着深色物品的黑色箱子。
-  - id: wan-wan22-007
-    title: "Two men struggle over a blue object"
-    title_zh: "两个男人争抢蓝色物件"
-    category: action
-    mode: image
-    styles: [photoreal]
-    techniques: [camera, onetake, reference]
-    note: "Image-to-video choreography: each camera move is tied to a change in what the people are doing."
-    note_zh: "图生视频的调度写法：每一次运镜都对应人物的一个动作变化。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L90"
-    prompt: |-
-      The camera captures two men fighting. They start lying on the ground, then the camera moves upward as they stand up. The camera shifts left, showing the man on the left holding a blue object while the man on the right tries to grab it, resulting in a fierce back-and-forth struggle.
-    prompt_zh: |-
-      镜头拍摄两个男人打斗。他们一开始躺在地上，随后镜头向上移动，拍他们站起来。镜头向左移，左边的男人拿着一个蓝色的东西，右边的男人试图去抢，两人激烈地来回争夺。
-  - id: wan-wan22-008
-    title: "Pull-back reveals two men on the stairs"
-    title_zh: "后拉露出楼梯上的两个男人"
-    category: story
-    mode: image
-    styles: [photoreal]
-    techniques: [camera, reference]
-    note: "Short image-to-video pattern: one camera move, one action, and who is on which side."
-    note_zh: "图生视频短句套路：一个运镜、一个动作，再点明谁在左谁在右。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L95"
-    prompt: |-
-      The camera pulls back to show two foreign men walking up the stairs. The man on the left supports the man on the right with his right hand.
-    prompt_zh: |-
-      镜头后拉，露出两个正在上楼梯的外国男人。左边的男人用右手搀扶着右边的男人。
-  - id: wan-wan22-009
-    title: "A man's changing expressions while talking"
-    title_zh: "说话男子的表情变化"
-    category: ugc
-    mode: image
-    styles: [photoreal]
-    techniques: [reference]
-    note: "For talking-head image-to-video, spell out the expression changes in order instead of describing the face."
-    note_zh: "让人像开口说话时，按顺序写表情变化，不用描述长相。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L97"
-    prompt: |-
-      A man talks, his expression shifting from smiling to closing his eyes, reopening them, and finally smiling with closed eyes. His gestures are lively, making various hand motions while speaking.
-    prompt_zh: |-
-      一个男人在说话，表情从微笑变成闭眼，又睁开眼睛，最后闭着眼微笑。他手势活跃，说话时做出各种手部动作。
-  - id: wan-wan22-010
-    title: "Hand ruling a line on paper"
-    title_zh: "用尺子在纸上画线的手"
-    category: explainer
-    styles: [photoreal]
-    techniques: [reference]
-    note: "Tutorial-style close-up: name the tool, the hand and the stroke so the motion stays physical."
-    note_zh: "教学类特写：点名工具、用哪只手、画什么线，动作才不会飘。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L98"
-    prompt: |-
-      A close-up of someone measuring with a ruler and pen, drawing a straight line on paper with a black marker in their right hand.
-    prompt_zh: |-
-      特写：有人用尺子和笔测量，右手用黑色记号笔在纸上画出一条直线。
-  - id: wan-wan22-011
-    title: "Model car crossing a wooden board"
-    title_zh: "驶过木板的模型车"
-    category: worlds
-    mode: image
-    styles: [photoreal]
-    techniques: [reference]
-    note: "Give the travel direction and the ground it crosses; the still image already supplies the look."
-    note_zh: "只交代移动方向和经过的地面即可，画面质感由首帧图提供。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L99"
-    prompt: |-
-      A model car moves on a wooden board, traveling from right to left across grass and wooden structures.
-    prompt_zh: |-
-      一辆模型车在木板上移动，从右向左驶过草地和木制结构。
-  - id: wan-wan22-012
-    title: "Camera slides left, then pushes in on a breakwater"
-    title_zh: "左移后推近防波堤上的人"
-    category: worlds
-    styles: [photoreal]
-    techniques: [camera, reference]
-    note: "Two chained camera moves in a single sentence, with no static description at all."
-    note_zh: "一句话串起两个运镜，完全不写静态场景。"
-    url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L100"
-    prompt: |-
-      The camera moves left, then pushes forward to capture a person sitting on a breakwater.
-    prompt_zh: |-
-      镜头左移，然后向前推进，拍到一个坐在防波堤上的人。
+- id: wan-wan22-001
+  title: Boxing cats under a stage spotlight
+  title_zh: 聚光灯下的拳击猫
+  category: social
+  styles:
+  - photoreal
+  techniques: []
+  note: Subject, outfit, action and lighting in one sentence are enough for a quick text-to-video test.
+  note_zh: 一句话交代主体、穿着、动作和灯光，就够跑一次文生视频。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147
+  clip:
+    video: https://github.com/user-attachments/assets/3fe3b273-2702-4297-855d-c040aebbc385
+    from: https://github.com/huggingface/diffusers/pull/12074
+    license: not stated
+  prompt: Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.
+  prompt_zh: 两只拟人化的猫穿着舒适的拳击装备、戴着亮色拳套，在打着聚光灯的舞台上激烈对打。
+- id: wan-wan22-002
+  title: Cat in sunglasses on a surfboard
+  title_zh: 冲浪板上戴墨镜的猫
+  category: social
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: Image-to-video prompt that opens with the style, then covers subject, background, posture and shot size in order.
+  note_zh: 图生视频写法：开头先定风格，再依次写主体、背景、姿态和景别。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198
+  clip:
+    video: https://github.com/user-attachments/assets/0c9b1e36-6f3a-440b-8cb6-092a810c3136
+    from: https://github.com/xdit-project/xDiT/pull/590
+    license: not stated
+  prompt: Summer beach vacation style, a white cat wearing sunglasses sits on a surfboard. The fluffy-furred feline gazes directly at the camera with a relaxed expression. Blurred beach scenery forms the background featuring crystal-clear waters, distant green hills, and a blue sky dotted with white clouds. The cat assumes a naturally relaxed posture, as if savoring the sea breeze and warm sunlight. A close-up shot highlights the feline's intricate details and the refreshing atmosphere of the seaside.
+  prompt_zh: 夏日海滩度假风格，一只戴墨镜的白猫坐在冲浪板上。毛茸茸的猫咪直视镜头，神情放松。模糊的海滩景色构成背景：清澈见底的海水、远处的青山，以及点缀着白云的蓝天。猫咪姿态自然放松，仿佛在享受海风和暖阳。近景特写突出猫咪的细节和海边清爽的氛围。
+- id: wan-wan22-003
+  title: Pose and audio driven singing
+  title_zh: 姿态视频和音频驱动的唱歌
+  category: music
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - soundtrack
+  note: With an image, a pose video and an audio track doing the driving, the speech-to-video prompt only names the action.
+  note_zh: 有参考图、姿态视频和音频一起驱动时，提示词只需点出动作。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L282
+  prompt: a person is singing
+  prompt_zh: 一个人在唱歌
+- id: wan-wan22-004
+  title: Girl with two donkeys in tall grass
+  title_zh: 高草地里的小女孩和两头小毛驴
+  category: story
+  styles:
+  - photoreal
+  techniques: []
+  note: 'Wan''s cinematic formula: lighting, shot size and composition tags first, then a concrete scene description.'
+  note_zh: Wan 的电影感写法：先排光线、景别、构图标签，再写具体画面。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L54
+  prompt: Edge lighting, medium close-up shot, daylight, left-heavy composition. A young girl around 11-12 years old sits in a field of tall grass, with two fluffy small donkeys standing behind her. She wears a simple floral dress with hair in twin braids, smiling innocently while cross-legged and gently touching wild flowers beside her. The sturdy donkeys have perked ears, curiously gazing toward the camera. Sunlight bathes the field, creating a warm natural atmosphere.
+  prompt_zh: 边缘光，中近景，日光，左侧重构图。一个约 11、12 岁的小女孩坐在高草丛生的田野里，身后站着两头毛茸茸的小毛驴。她穿着简单的碎花裙子，头发扎成两条麻花辫，盘腿坐着，天真地笑着，轻轻抚摸身边的野花。健壮的小毛驴竖着耳朵，好奇地望向镜头。阳光洒满田野，营造出温暖自然的氛围。
+- id: wan-wan22-005
+  title: Overhead shot of a woman floating in dark water
+  title_zh: 俯拍暗水中仰面漂浮的女子
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Chinese tag preamble (time, light, angle, lens, colour), then a tilt-down that leads into the head turn.
+  note_zh: 中文标签开头（时间、光源、角度、镜头、色调），再用下摇镜头带出转头动作。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L26
+  prompt: 黎明，顶光，俯视角度拍摄，日光，长焦，中心构图，近景，高角度拍摄，荧光，柔光，冷色调，在昏暗的环境中，一个外国白人女子在水中仰面漂浮。俯拍近景镜头中，她有着棕色的短发，脸上有几颗雀斑。随着镜头下摇，她转过头来，面向右侧，水面上泛起一圈涟漪。虚化的背景一片漆黑，只有微弱的光线照亮了女子的脸庞和水面的一部分区域，水面呈现蓝色。女子穿着一件蓝色的吊带，肩膀裸露在外。
+  prompt_en: Dawn, top light, shot from an overhead angle, daylight, telephoto lens, center composition, medium close-up, high-angle shot, fluorescent light, soft light, cool color tones, in a dim environment, a foreign white woman floats on her back in the water. In the overhead medium close-up, she has short brown hair and a few freckles on her face. As the camera tilts down, she turns her head to face the right, and a ring of ripples spreads across the water. The blurred background is pitch black, with only faint light illuminating the woman's face and part of the water's surface, which appears blue. The woman is wearing a blue camisole, her shoulders bare.
+- id: wan-wan22-006
+  title: Candlelit woman talking at a table
+  title_zh: 烛光桌前说话的女子
+  category: story
+  styles:
+  - photoreal
+  techniques: []
+  note: Over-the-shoulder firelight portrait that names hands, mouth and props so the gesture has something to act on.
+  note_zh: 过肩火光人像：把手、嘴和道具逐一写出来，动作才有落点。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L56
+  prompt: Right-heavy composition, warm colors, night time, firelight, over-the-shoulder angle. An eye-level close-up of a foreign woman indoors wearing brown clothes with colorful necklace and pink hat. She sits on a charcoal-gray chair, hands on black table, eyes looking left of camera while mouth moves and left hand gestures up/down. White candles with yellow flames sit on the table. Background shows black walls, with blurred black mesh shelf nearby and black crate containing dark items in front.
+  prompt_zh: 右侧重构图，暖色调，夜晚，火光，过肩角度。室内一位外国女子的平视特写，她穿棕色衣服，戴彩色项链和粉色帽子。她坐在深灰色椅子上，双手放在黑色桌子上，眼睛看向镜头左侧，嘴巴在动，左手上下比划。桌上放着几支燃着黄色火焰的白蜡烛。背景是黑色墙壁，附近是虚化的黑色网状架子，前面是装着深色物品的黑色箱子。
+- id: wan-wan22-007
+  title: Two men struggle over a blue object
+  title_zh: 两个男人争抢蓝色物件
+  category: action
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  - reference
+  note: 'Image-to-video choreography: each camera move is tied to a change in what the people are doing.'
+  note_zh: 图生视频的调度写法：每一次运镜都对应人物的一个动作变化。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L90
+  prompt: The camera captures two men fighting. They start lying on the ground, then the camera moves upward as they stand up. The camera shifts left, showing the man on the left holding a blue object while the man on the right tries to grab it, resulting in a fierce back-and-forth struggle.
+  prompt_zh: 镜头拍摄两个男人打斗。他们一开始躺在地上，随后镜头向上移动，拍他们站起来。镜头向左移，左边的男人拿着一个蓝色的东西，右边的男人试图去抢，两人激烈地来回争夺。
+- id: wan-wan22-008
+  title: Pull-back reveals two men on the stairs
+  title_zh: 后拉露出楼梯上的两个男人
+  category: story
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: 'Short image-to-video pattern: one camera move, one action, and who is on which side.'
+  note_zh: 图生视频短句套路：一个运镜、一个动作，再点明谁在左谁在右。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L95
+  prompt: The camera pulls back to show two foreign men walking up the stairs. The man on the left supports the man on the right with his right hand.
+  prompt_zh: 镜头后拉，露出两个正在上楼梯的外国男人。左边的男人用右手搀扶着右边的男人。
+- id: wan-wan22-009
+  title: A man's changing expressions while talking
+  title_zh: 说话男子的表情变化
+  category: ugc
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: For talking-head image-to-video, spell out the expression changes in order instead of describing the face.
+  note_zh: 让人像开口说话时，按顺序写表情变化，不用描述长相。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L97
+  prompt: A man talks, his expression shifting from smiling to closing his eyes, reopening them, and finally smiling with closed eyes. His gestures are lively, making various hand motions while speaking.
+  prompt_zh: 一个男人在说话，表情从微笑变成闭眼，又睁开眼睛，最后闭着眼微笑。他手势活跃，说话时做出各种手部动作。
+- id: wan-wan22-010
+  title: Hand ruling a line on paper
+  title_zh: 用尺子在纸上画线的手
+  category: explainer
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: 'Tutorial-style close-up: name the tool, the hand and the stroke so the motion stays physical.'
+  note_zh: 教学类特写：点名工具、用哪只手、画什么线，动作才不会飘。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L98
+  prompt: A close-up of someone measuring with a ruler and pen, drawing a straight line on paper with a black marker in their right hand.
+  prompt_zh: 特写：有人用尺子和笔测量，右手用黑色记号笔在纸上画出一条直线。
+- id: wan-wan22-011
+  title: Model car crossing a wooden board
+  title_zh: 驶过木板的模型车
+  category: worlds
+  mode: image
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  note: Give the travel direction and the ground it crosses; the still image already supplies the look.
+  note_zh: 只交代移动方向和经过的地面即可，画面质感由首帧图提供。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L99
+  prompt: A model car moves on a wooden board, traveling from right to left across grass and wooden structures.
+  prompt_zh: 一辆模型车在木板上移动，从右向左驶过草地和木制结构。
+- id: wan-wan22-012
+  title: Camera slides left, then pushes in on a breakwater
+  title_zh: 左移后推近防波堤上的人
+  category: worlds
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: Two chained camera moves in a single sentence, with no static description at all.
+  note_zh: 一句话串起两个运镜，完全不写静态场景。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L100
+  prompt: The camera moves left, then pushes forward to capture a person sitting on a breakwater.
+  prompt_zh: 镜头左移，然后向前推进，拍到一个坐在防波堤上的人。
+- id: wan-wan22-013
+  title: Annoyed cat-eared girl with a folder
+  title_zh: 拿文件夹的不高兴猫耳娘
+  category: story
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - camera
+  note: Sets the 2D style first and skips cinematic lighting tags, then lists outfit, the exact name on the badge, background and framing.
+  note_zh: 先定二次元画风、不套电影打光词，再写服装、名牌上的确切字样、背景和景别。
+  url: https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L28
+  prompt: 二次元厚涂动漫插画，一个猫耳兽耳白人少女手持文件夹摇晃，神情略带不满。她深紫色长发，红色眼睛，身穿深灰色短裙和浅灰色上衣，腰间系着白色系带，胸前佩戴名牌，上面写着黑体中文"紫阳"。淡黄色调室内背景，隐约可见一些家具轮廓。少女头顶有一个粉色光圈。线条流畅的日系赛璐璐风格。近景半身略俯视视角。
+  prompt_en: 'Anime illustration with thick painterly shading: a white girl with cat ears waves a folder in her hand, looking slightly annoyed. She has long deep-purple hair and red eyes, wears a dark grey short skirt and a light grey top with a white tie at the waist, and a name badge on her chest that reads “紫阳” (Ziyang) in bold Chinese type. A pale-yellow indoor background with faint outlines of furniture. A pink halo floats above her head. Clean-lined Japanese cel-shaded style. Close half-body shot from a slightly high angle.'

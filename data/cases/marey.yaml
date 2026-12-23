@@ -35,3 +35,234 @@ entries:
     bookmarks: 243
     likes: 328
     views: 21653
+- id: moonvalley-552163
+  model: marey
+  version: ''
+  category: launch
+  mode: text
+  access: none
+  title: Chimp on the moon leads Marey's launch film
+  title_zh: 月球黑猩猩领衔的 Marey 发布片
+  url: https://x.com/moonvalley/status/1942570142430552163
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-07-08'
+  description: A chimpanzee crouches by an old TV on the lunar surface, a saucer streaks over a mountain highway and the ape raises a hand to a distant glowing figure. Moonvalley introduced Marey, billed as fully licensed and made for production work, with this film.
+  description_zh: 黑猩猩蹲在月面一台旧电视旁，飞碟掠过山间公路，随后黑猩猩向远处发光的身影抬起手。Moonvalley 用这支片子发布 Marey，称它素材全部授权、面向专业制作。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1942570051938181120/img/MMWHtuEauHcR1Wg9.jpg
+    video: https://video.twimg.com/amplify_video/1942570051938181120/vid/avc1/480x270/JivXOC-cKbAddyDb.mp4?tag=21
+    duration: 105
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/1942570051938181120/vid/avc1/1280x720/MHLmKF1PmeJP1hv0.mp4?tag=21
+  metrics:
+    bookmarks: 346
+    likes: 571
+    views: 91980
+- id: moonvalley-994064
+  model: marey
+  version: ''
+  category: remix
+  mode: image
+  access: none
+  title: Labeled doodles turn into photoreal footage
+  title_zh: 带文字标注的涂鸦变成写实镜头
+  url: https://x.com/moonvalley/status/1949908822488994064
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-07-28'
+  description: Crude drawings with labels like sky, sun, tree and city turn into cinematic shots, including a man in a hat with an explosion behind him. Moonvalley says the skill emerged in Marey and needs only text plus a sketch.
+  description_zh: 写着天空、太阳、树、城市等字样的潦草草图，变成电影感镜头，比如戴帽男子身后腾起爆炸。Moonvalley 说这是 Marey 自发出现的能力，只需文字加一张草图。
+  craft: Write labels straight onto a rough sketch to tell the model what each shape should become.
+  craft_zh: 直接在草图上写字标明每个形状是什么，模型就照着生成。
+  styles:
+  - photoreal
+  - illustration
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1949908194136117252/img/HmuIpY2ylIkqOqO8.jpg
+    video: https://video.twimg.com/amplify_video/1949908194136117252/vid/avc1/480x270/ZeYhy_95NN8uKPf6.mp4?tag=21
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1949908194136117252/vid/avc1/1280x720/Vfwkz-U1BFtEuMl8.mp4?tag=21
+  metrics:
+    bookmarks: 90
+    likes: 162
+    views: 18651
+- id: moonvalley-697611
+  model: marey
+  version: ''
+  category: launch
+  mode: image
+  access: partial
+  title: Marey camera control pushes stills into 3D
+  title_zh: Marey 运镜演示：静帧拉成三维
+  url: https://x.com/moonvalley/status/1943759077353697611
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-07-11'
+  description: A moon still is extruded into 3D to shift the viewpoint, a motorcycle shot gains a new camera move and a jellyfish dolly is shown beside its prompt. Moonvalley uses them to show film-set-style camera control in Marey.
+  description_zh: 月面静帧被拉出立体感后换了视角，摩托车镜头加上新的运镜，水母推镜则连提示词一起展示。Moonvalley 想说明：用 Marey 能像在片场一样设计镜头。
+  craft: Extrude one still into rough 3D and fly a virtual camera through it for shots that would need rigs on set.
+  craft_zh: 把一张静帧拉成粗略三维，让虚拟镜头在里面走，省下实拍要动用的器材。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1943747773024940036/img/aRgISlO0lJaMJGx6.jpg
+    video: https://video.twimg.com/amplify_video/1943747773024940036/vid/avc1/480x270/PeujKOC-EsYVzYbG.mp4?tag=14
+    duration: 42
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1943747773024940036/vid/avc1/1280x720/eBIOyS8EcDvC-ndg.mp4?tag=14
+  metrics:
+    bookmarks: 72
+    likes: 133
+    views: 7529
+- id: moonvalley-330026
+  model: marey
+  version: ''
+  category: remix
+  mode: video
+  access: partial
+  title: Reference motion carried into brand-new scenes
+  title_zh: 把参考视频的运动搬进全新画面
+  url: https://x.com/moonvalley/status/1944896425852330026
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-07-14'
+  description: A driving car's movement is reused for a bison, and other examples turn motion into smoke ribbons and swirling paint. Moonvalley says Marey's motion transfer keeps the original timing.
+  description_zh: 一辆行驶汽车的运动被套到野牛身上，另一些示例里则化作烟带和流动的颜料。Moonvalley 说 Marey 的运动迁移能保留原视频的节奏。
+  craft: Pick a reference clip with clean timing and swap the subject; the new scene keeps its rhythm.
+  craft_zh: 挑一段节奏干净的参考视频，换掉主体，新画面照样带着它的韵律。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - reference
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1944895985307504640/img/pz3nCjPiNnS8Z1Li.jpg
+    video: https://video.twimg.com/amplify_video/1944895985307504640/vid/avc1/480x270/RkBI9V-MMX_5vANZ.mp4?tag=14
+    duration: 33
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1944895985307504640/vid/avc1/1280x720/LU9ZiK80NuT0XS40.mp4?tag=14
+  metrics:
+    bookmarks: 13
+    likes: 25
+    views: 2348
+- id: moonvalley-001702
+  model: marey
+  version: ''
+  category: worlds
+  mode: text
+  access: post
+  title: Monochrome flight through a craggy lunar valley
+  title_zh: 黑白镜头掠过乱石嶙峋的月谷
+  url: https://x.com/moonvalley/status/1937659443766001702
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-06-24'
+  description: The camera sweeps low over rugged moon terrain in stark black and white toward a bright glow at the far end of the valley. Moonvalley posted it with the Marey prompt and render settings laid over the footage.
+  description_zh: 镜头在黑白影调中低空掠过崎岖的月面，朝谷底尽头的一团亮光飞去。Moonvalley 发布时把 Marey 的提示词和生成参数一起叠在画面上。
+  craft: A short prompt that names one camera move, the terrain and a specific quality of light, as shown on screen, is enough for a coherent flyover.
+  craft_zh: 提示词只写清一个运镜、地形和光线质感，就足以生成连贯的飞越镜头。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1937659371376529408/img/1YfbtWpiMRi7kSgz.jpg
+    video: https://video.twimg.com/amplify_video/1937659371376529408/vid/avc1/320x568/xEVjy-5DtT26Z0S3.mp4?tag=14
+    duration: 14
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1937659371376529408/vid/avc1/720x1280/56OvwLMCH13lUlYu.mp4?tag=14
+  metrics:
+    bookmarks: 3
+    likes: 8
+    views: 907
+- id: moonvalley-937872
+  model: marey
+  version: ''
+  category: action
+  mode: text
+  access: post
+  title: Abandoned car ablaze in an empty desert
+  title_zh: 荒漠暮色中燃烧的废弃汽车
+  url: https://x.com/moonvalley/status/1939803381796937872
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-06-30'
+  description: A weathered old car burns alone on the sand under a darkening sky, its flames lighting the ground around it. The Marey prompt and settings appear on screen with the shot.
+  description_zh: 一辆老旧汽车在暮色沙漠里独自燃烧，火光照亮周围的沙地。画面上同时展示了 Marey 的提示词和生成参数。
+  craft: Set one burning subject against empty space at twilight so the fire serves as both light source and focal point.
+  craft_zh: 让唯一的燃烧物立在空旷暮色里，火光既是光源也是视觉中心。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1939803316713869313/img/TmLIuylGC5vtOIzu.jpg
+    video: https://video.twimg.com/amplify_video/1939803316713869313/vid/avc1/320x568/VSjBQdUtfq7jeQtF.mp4?tag=14
+    duration: 10
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1939803316713869313/vid/avc1/720x1280/eqlxRQPWf6z5_8OR.mp4?tag=14
+  metrics:
+    bookmarks: 2
+    likes: 5
+    views: 773
+- id: moonvalley-586796
+  model: marey
+  version: ''
+  category: worlds
+  mode: text
+  access: none
+  title: Midday light beams inside a sandstone slot canyon
+  title_zh: 正午光束射入红色砂岩峡谷
+  url: https://x.com/moonvalley/status/1936152056781586796
+  author: moonvalley
+  author_name: Moonvalley
+  platform: x
+  date: '2025-06-20'
+  description: The view drifts through the swirling orange and violet walls of a sandstone slot canyon while a shaft of sunlight cuts in from above. Made with Marey and posted with a circular graphic overlay.
+  description_zh: 镜头穿行在橙紫交错的砂岩峡谷曲面岩壁间，一道阳光从狭缝上方直射下来。由 Marey 生成，画面叠加了一层圆环图形。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1936151972761214976/img/N1MuKY90Nd-MctaI.jpg
+    video: https://video.twimg.com/amplify_video/1936151972761214976/vid/avc1/320x568/fiYKoUoYw3F_fBIB.mp4?tag=14
+    duration: 11
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1936151972761214976/vid/avc1/720x1280/5LESlUYCuSmvd4Al.mp4?tag=14
+  metrics:
+    bookmarks: 2
+    likes: 3
+    views: 671

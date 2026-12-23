@@ -45,8 +45,8 @@ entries:
   author_name: Higgsfield AI 🧩
   platform: x
   date: '2025-04-10'
-  description: A fast montage labels motion presets on screen, from car explosions and a cracking lens to pairings such as timelapse with FPV and a crash zoom with tentacles. Higgsfield released it in April 2025 to launch Mix, which stacks presets in one shot on its own DoP image-to-video model.
-  description_zh: 节奏很快的混剪，画面上标着预设名字：从汽车爆炸、镜头碎裂，到延时加 FPV、急推加触手这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。
+  description: A fast montage labels motion presets on screen, from a building explosion, an eyes-in push and a lens flare to pairings such as timelapse with FPV and an overhead crane with a crash zoom. Higgsfield released it in April 2025 to launch Mix, which stacks presets in one shot on its own DoP image-to-video model.
+  description_zh: 节奏很快的混剪，画面上标着运镜预设名：从楼体爆炸、推进眼睛、镜头光晕，到延时加 FPV、头顶摇臂接急推这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。
   craft: Pair two presets, such as an overhead crane with a crash zoom, so one generated shot carries both moves.
   craft_zh: 把两个运镜预设叠起来（比如头顶摇臂接急推），一次生成的镜头里两个动作都有。
   styles:
@@ -95,3 +95,37 @@ entries:
     height: 1080
   metrics:
     views: 62784
+- id: solopopsss-130159
+  model: higgsfield
+  version: ''
+  category: story
+  mode: image
+  access: partial
+  title: A grotesque mutation short about egg protein
+  title_zh: 蛋白质引发的怪诞变异短片
+  url: https://x.com/Solopopsss/status/2008961579728130159
+  author: Solopopsss
+  author_name: Solo 🍿
+  platform: x
+  date: '2026-01-07'
+  description: A gaunt man with huge ears stares in a white-lit room, a glossy egg-like blob quivers on a table and a hulking mutant bares its teeth. The creator says Higgsfield Cinema Studio alone produced this deliberately strange short.
+  description_zh: 惨白灯光下，招风耳的干瘦男子瞪着眼，桌上一团蛋清状的东西微微颤动，接着出现龇牙的壮硕怪物。作者说这支故意做得很怪的短片全靠 Higgsfield Cinema Studio 完成。
+  craft: Stage grotesque creatures in a bland, brightly lit room; the ordinary setting makes them more unsettling.
+  craft_zh: 把怪物放进亮堂又平淡的房间里，越日常越让人发毛。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2008961175891968000/img/IP3gSCgOnlnk7Wzd.jpg
+    video: https://video.twimg.com/amplify_video/2008961175891968000/vid/avc1/480x270/SEx3ueCH_LGxbD75.mp4?tag=21
+    duration: 112
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2008961175891968000/vid/avc1/1280x720/P60_UvQGbbpUTBR7.mp4?tag=21
+  metrics:
+    bookmarks: 133
+    likes: 162
+    views: 24114

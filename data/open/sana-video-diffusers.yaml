@@ -1,0 +1,21 @@
+model: sana-video
+source_name: Hugging Face Diffusers SANA-Video docs
+source_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/sana_video.md
+license: Apache-2.0
+license_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: sana-video-diffusers-001
+  title: Keyword-prefixed portrait in a backlit forest
+  title_zh: 关键词开头的逆光森林人像
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  note: Starts with a comma list of light and framing keywords, then describes the person in full sentences.
+  note_zh: 开头用逗号列出光线和构图关键词，后面再用完整句子写人物。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/sana_video.md?plain=1#L156
+  prompt: Evening, backlight, side lighting, soft light, high contrast, mid-shot, centered composition, clean solo shot, warm color. A young Caucasian man stands in a forest, golden light glimmers on his hair as sunlight filters through the leaves. He wears a light shirt, wind gently blowing his hair and collar, light dances across his face with his movements. The background is blurred, with dappled light and soft tree shadows in the distance. The camera focuses on his lifted gaze, clear and emotional.
+  prompt_zh: 傍晚，逆光，侧光，柔光，高对比，中景，居中构图，干净的单人镜头，暖色调。一名年轻白人男子站在森林里，阳光透过树叶洒下，金色光线在他发间闪烁。他穿着浅色衬衫，风轻轻吹动他的头发和衣领，光影随着他的动作在脸上舞动。背景虚化，远处是斑驳的光和柔和的树影。镜头聚焦在他抬起的目光上，清澈而动情。

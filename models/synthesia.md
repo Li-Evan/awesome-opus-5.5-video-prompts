@@ -70,7 +70,7 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 
 [Official guide ↗](https://docs.synthesia.io/docs/script) · [Synthesia ↗](https://www.synthesia.io)
 
-## Community cases (3)
+## Community cases (5)
 
 ### 🚀 Product Launches and Ads
 
@@ -80,11 +80,27 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 </tr>
 </table>
 
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2122335099211620492"><img src="https://pbs.twimg.com/amplify_video_thumb/2122334887487164416/img/hKL266lAUmRfBsvk?format=webp&amp;name=small" alt="Storm-tossed ship and mermaid open an onboarding film" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-620492">Storm-tossed ship and mermaid open an onboarding film</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 1</sub><br>A mermaid on a rock, a dark ship in fog, a storm-lashed deck and two office colleagues all feature in a cinematic take on new-hire onboarding. Synthesia made it with Syren, its AI video agent.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### ✨ Motion Design and Showreels
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="One Syren Reel, From Teleshopping to Pixel Art" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746">One Syren Reel, From Teleshopping to Pixel Art</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>The montage jumps from a pastel teleshopping host and a 1940s black-and-white radio announcer to kinetic type, a rainy neon street, a podcast panel and a pixel-art fighter select screen. Synthesia says every part came from Syren, its prompt-driven video creation tool.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="One Lighthouse, Ten Animation Styles in Syren" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044">One Lighthouse, Ten Animation Styles in Syren</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>A vertical card keeps the same lighthouse, sailboat and setting sun while cycling through claymation, blueprint, synthwave, paper cutout, thermal, ASCII, risograph, cel anime, liquid chrome and shadow puppet looks. According to Synthesia, the versions differ only in how the look was described.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🧠 Explainers and Education
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/vriparbelli/status/2108557441529229803"><img src="https://pbs.twimg.com/amplify_video_thumb/2108556450561716224/img/umR3MgrSAscSO5gg?format=webp&amp;name=small" alt="Clay-style presenter teaches matcha with step labels" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vriparbelli-229803">Clay-style presenter teaches matcha with step labels</a></b><br><sub>Synthesia Syren · @vriparbelli · 🔖 1</sub><br>A clay-like little woman in an apron covers matcha&#x27;s benefits, the tools and the whisking step, with labeled cards over warm, handmade-looking sets. It was shared as a sample of what Syren, Synthesia&#x27;s video agent, can make.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

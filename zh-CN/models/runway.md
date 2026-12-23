@@ -62,7 +62,81 @@ Re-light the scene as late evening: the street lamps switch on and the sky turns
 
 [官方提示指南 ↗](https://help.runwayml.com/hc/en-us/articles/47313737321107-Text-to-Video-Prompting-Guide) · [Runway ↗](https://runway.com/research/introducing-runway-gen-4.5)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 35mm 胶片里的雾中灯塔
+
+在场景句末加一个胶片规格（35mm），就定下了影像质感。
+
+```text
+A lighthouse in coastal fog as waves crash against the rocks, 35mm film
+```
+
+<details><summary>中文译文</summary>
+
+```text
+海岸雾气中的灯塔，海浪拍打着礁石，35mm 胶片
+```
+
+</details>
+
+<sub>[Runway CLI](https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/README.md?plain=1#L105) · [Apache-2.0](https://github.com/runwayml/cli/blob/cab1e43aaf747afb7ee162e95693be52e25e61dc/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 给猫咪视频换上复活节装扮
+
+视频编辑配一张关键帧图，文字只点明要加什么。
+
+```text
+Add the easter elements to the cat video
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给这段猫咪视频加上复活节元素
+```
+
+</details>
+
+<sub>[Runway API spec (runwayml/openapi)](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L31732) · [Apache-2.0](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 宇航员发现异星发光森林
+
+一句故事梗概就是 Runway 多镜头视频配方的全部输入。
+
+```text
+A lone astronaut discovers a glowing forest on a distant planet
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位孤独的宇航员在遥远星球上发现了一片发光的森林
+```
+
+</details>
+
+<sub>[Runway API spec (runwayml/openapi)](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/openapi.with-code-samples.json#L33572) · [Apache-2.0](https://github.com/runwayml/openapi/blob/0e1a8daa5e22c1b921ac061cc393ad8605e3332c/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 镜头拉远，产品闪光
+
+广告图生视频（用 Seedance 2 运行）：一个运镜加产品上的一个小效果。
+
+```text
+Camera slowly zooms out, product sparkles
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头缓缓拉远，产品闪闪发光
+```
+
+</details>
+
+<sub>[Runway skills](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-generate-video/SKILL.md?plain=1#L83) · [MIT](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 日落花田里的金毛
 
@@ -153,6 +227,132 @@ Smooth transition from day to night in a cozy mountain cabin
 </details>
 
 <sub>[Runway skills](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/skills/rw-integrate-video/SKILL.md) · [MIT](https://github.com/runwayml/skills/blob/16353db3500ea5e346460755205991081567902a/LICENSE) · 版权归 RunwayML, Inc.（MIT）；提示词从提交 16353db 的 rw-integrate-video 技能代码示例中原样摘录（该技能现已被替换），另附中文翻译。</sub>
+
+### 竖屏广告里的环绕产品亮相
+
+产品照作参考（Seedance 2）时，文字只写运镜和光线，并让背景中途过渡到生活场景。
+
+```text
+Smooth camera orbit around the product, soft studio lighting, clean white background fading to lifestyle setting, elegant product reveal
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头平滑环绕产品，柔和影棚光，干净的白色背景渐变为生活场景，优雅地呈现产品
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L41) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 黄金时刻推近产品细节
+
+让推镜落在产品细节特写上，给短片一个明确的收尾画面。
+
+```text
+Slow dolly push-in on the product, warm golden hour lighting, premium feel, camera settles on a close-up of the product details
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头缓慢推向产品，黄金时刻的暖光，高级质感，最后停在产品细节的特写上
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L52) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 大理石底座上旋转的产品
+
+方形产品镜头：产品在底座上旋转，光线和背景保持素净。
+
+```text
+Product slowly rotating on a marble pedestal, soft ambient light, clean minimal background, studio photography feel
+```
+
+<details><summary>中文译文</summary>
+
+```text
+产品在大理石底座上缓缓旋转，柔和的环境光，干净极简的背景，影棚摄影质感
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L63) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 生活场景里的自然使用镜头
+
+生活场景预设要的是自然使用产品，而不是影棚环绕。
+
+```text
+Product in a real-world setting, natural lighting, person interacting with the product naturally, warm and inviting atmosphere
+```
+
+<details><summary>中文译文</summary>
+
+```text
+产品置于真实场景中，自然光，人物自然地使用产品，温暖亲切的氛围
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L105) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 暗背景科技产品亮相
+
+数码产品预设：深色背景加点缀光，配缓慢推近。
+
+```text
+Dramatic lighting on the product, slow camera push-in revealing details, dark background with accent lighting, futuristic feel
+```
+
+<details><summary>中文译文</summary>
+
+```text
+戏剧性灯光打在产品上，镜头缓慢推近展现细节，深色背景配点缀光，未来感
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L108) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 挂露珠的护肤品特写
+
+露珠、柔和虚化这类质感细节撑起护肤品的高级感。
+
+```text
+Close-up of the product with soft bokeh background, dewdrops on the surface, gentle camera movement, spa-like atmosphere, luxurious
+```
+
+<details><summary>中文译文</summary>
+
+```text
+产品特写，柔和虚化的背景，表面挂着露珠，镜头轻柔移动，水疗般的氛围，奢华感
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L111) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 餐桌上热气腾腾的美食
+
+把热气或冷凝水珠写进画面，让食物看起来诱人。
+
+```text
+Product on a styled table setting, steam or condensation visible, warm ambient lighting, appetizing presentation, slow camera dolly
+```
+
+<details><summary>中文译文</summary>
+
+```text
+产品摆在精心布置的餐桌上，可见热气或冷凝水珠，温暖的环境光，令人垂涎的呈现，镜头缓慢推移
+```
+
+</details>
+
+<sub>[Runway Studio Skills](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/COOKBOOK.md?plain=1#L114) · [MIT](https://github.com/runwayml/runway-studio-skills/blob/c1c0348fda3acf4ef864393b6485afb4600eedda/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ## 社区案例（22）
 

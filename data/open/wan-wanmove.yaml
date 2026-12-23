@@ -1,0 +1,22 @@
+model: wan
+source_name: Wan-Move repository
+source_url: https://github.com/ali-vilab/Wan-Move
+license: Apache-2.0
+license_url: https://github.com/ali-vilab/Wan-Move/blob/80c58a7d2ad175fa82a4d57f79f2a1415317dcfa/LICENSE.txt
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-wanmove-001
+  title: Laptop and hard drive on wood
+  title_zh: 木桌上的笔记本和移动硬盘
+  category: explainer
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  note: 'Trajectory-controlled video: drawn paths decide what moves, so the text names the objects, how they connect and the lens.'
+  note_zh: 轨迹控制视频：什么怎么动由画的轨迹决定，文字只写物体、连接关系和镜头。
+  url: https://github.com/ali-vilab/Wan-Move/blob/80c58a7d2ad175fa82a4d57f79f2a1415317dcfa/README.md?plain=1#L173
+  prompt: A laptop is placed on a wooden table. The silver laptop is connected to a small grey external hard drive and transfers data through a white USB-C cable. The video is shot with a downward close-up lens.
+  prompt_zh: 一台笔记本电脑放在木桌上。银色笔记本连着一个灰色小移动硬盘，通过一根白色 USB-C 线传输数据。视频用俯拍特写镜头拍摄。

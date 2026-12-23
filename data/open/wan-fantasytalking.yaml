@@ -1,0 +1,22 @@
+model: wan
+source_name: FantasyTalking (Fantasy-AMAP, Alibaba)
+source_url: https://github.com/Fantasy-AMAP/fantasy-talking
+license: Apache-2.0
+license_url: https://github.com/Fantasy-AMAP/fantasy-talking/blob/8c2d0c9ce2441eb02b5cf1c10d23dbab5ce06677/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-fantasytalking-001
+  title: Talking portrait with waving hands
+  title_zh: 手舞足蹈讲话的数字人
+  category: ugc
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  note: 'Audio-driven portrait: the speech comes from the audio file, and the text only directs how much the body moves while talking.'
+  note_zh: 音频驱动数字人：台词来自音频，文字只管说话时身体动得多大。
+  url: https://github.com/Fantasy-AMAP/fantasy-talking/blob/8c2d0c9ce2441eb02b5cf1c10d23dbab5ce06677/README.md?plain=1#L61
+  prompt: The person is speaking enthusiastically, with their hands continuously waving.
+  prompt_zh: 这个人热情洋溢地说着话，双手不停挥动。

@@ -31,6 +31,7 @@ COLUMNS = 3
 PICKS = 12
 TOP = 12
 PER_SECTION = 12
+PER_CATEGORY = 60  # cards per section on a category page; the site holds the rest
 
 KINDS = {
     "one-shot": ("One-shot", "一句话"),
@@ -93,7 +94,7 @@ T = {
     "en": {
         "back": "← Back to the list", "all_models": "← All models", "open_site": "▶ Open the Screening Room",
         "gallery": "Open in the gallery", "cases_n": "{n} cases", "sorted": "{n} cases, most saved first.",
-        "original": "Original post ↗", "watch": "Watch the video ↗", "partial": "The author shared only part of this prompt.",
+        "original": "Original post ↗", "watch": "Watch the video ↗", "src_code": "Source code ↗", "live_demo": "Live demo ↗", "partial": "The author shared only part of this prompt.",
         "prompt_from": "Prompt posted in [this reply]({u}).", "prompt_repo": "Prompts are in the creator's [GitHub repository]({u}).", "remakes": "Also rendered from this prompt by",
         "tools": "Tools", "inputs": "Inputs", "effort": "Effort", "updated": "Last updated {d}.",
         "from_models": "From video models", "from_code": "Code-rendered, with full prompts", "from_posts": "Code-rendered",
@@ -110,7 +111,7 @@ T = {
     },
     "zh": {
         "back": "← 返回首页", "all_models": "← 全部模型", "open_site": "▶ 打开放映厅（在线画廊）", "gallery": "在画廊里打开",
-        "cases_n": "{n} 个案例", "sorted": "共 {n} 个，按收藏数排序。", "original": "原帖 ↗", "watch": "观看视频 ↗",
+        "cases_n": "{n} 个案例", "sorted": "共 {n} 个，按收藏数排序。", "original": "原帖 ↗", "watch": "观看视频 ↗", "src_code": "源码 ↗", "live_demo": "在线体验 ↗",
         "partial": "作者只公开了这条提示词的一部分。", "prompt_from": "提示词发在[这条回复]({u})里。",
         "prompt_repo": "提示词在作者的 [GitHub 仓库]({u})里。",
         "remakes": "用同一条提示词做过的还有", "tools": "工具", "inputs": "素材", "effort": "推理强度", "updated": "最后更新于 {d}。",
@@ -282,6 +283,9 @@ def validate(d):
             fail(f"{where} says the full prompt is here but has none")
         if is_aggregator(e["url"]):
             fail(f"{where} links an aggregator")
+        for k in ("code_url", "demo_url"):
+            if e.get(k) and (not str(e[k]).startswith("https://") or is_aggregator(e[k])):
+                fail(f"{where} has a bad {k}")
     for s in d["open"]:
         for k in ("model", "source_name", "source_url", "license", "license_url"):
             if not str(s.get(k) or "").strip():
@@ -682,10 +686,15 @@ def render_category(d, c, lang, today):
     heads = category_headings(d, c["slug"], lang)
     if len(heads) > 1:
         L.append(f"{t['jump']}: " + " · ".join(f"[{h}](#{anchor(h)})" for h in heads) + "\n")
-    for head, group in ((t["from_models"], shots), (t["from_posts"], posts)):
+    engine_of = {m["slug"]: m["engine"] for m in d["models"]}
+    for head, group, engine in ((t["from_models"], shots, "generate"), (t["from_posts"], posts, "code")):
         if group:
             L.append(f"## {head}\n")
-            L.append(table([card(d, e, lang, detail_link(d, e, lang, src)) for e in group]) + "\n")
+            L.append(table([card(d, e, lang, detail_link(d, e, lang, src)) for e in group[:PER_CATEGORY]]) + "\n")
+            if len(group) > PER_CATEGORY:
+                total = sum(1 for e in category_entries(d, c["slug"]) if engine_of[e["model"]] == engine)
+                label = one(t["see_more"].format(n=total, c=pick(c, "title", lang)))
+                L.append(f"[{label}]({gallery(lang, c=c['slug'], e=engine)})\n")
     if full:
         L.append(f"## {t['from_code']}\n")
         for e in full:
@@ -733,6 +742,9 @@ def prompt_block(d, e, lang):
     links = [f"[{t['original']}]({e['url']})"]
     if e.get("watch_url"):
         links.append(f"[{t['watch']}]({e['watch_url']})")
+    for k, label in (("code_url", "src_code"), ("demo_url", "live_demo")):
+        if e.get(k):
+            links.append(f"[{t[label]}]({e[k]})")
     if e.get("prompt_url") and e["prompt_url"] != e["url"]:
         repo = e["prompt_url"].startswith("https://github.com/")
         links.append(t["prompt_repo" if repo else "prompt_from"].format(u=e["prompt_url"]))
@@ -839,6 +851,7 @@ def render_model(d, m, lang, today):
         L.append(" · ".join(ref) + "\n")
     opens = list(open_prompts(d, m["slug"]))
     if opens:
+        L.append('<a id="official-prompts"></a>\n')
         L.append(f"## {t['open_prompts']}\n")
         for s, p in opens:
             L.extend(render_open_block(s, p, lang))
@@ -881,7 +894,7 @@ README_T = {
         "saved_h": "Most saved", "saved_intro": "Ranked by bookmarks on the original post, the best signal of \"I want to reuse this\". Work already shown above is left out.",
         "copy_h": "Copy-ready prompts", "templates_more": "{k} fill-in prompt templates →", "moves_more": "{k} camera moves and shot sizes, animated →",
         "copy_intro": "Full prompts you can paste today: verbatim from creators for code-rendered video, and from model makers' openly licensed guides for video models.",
-        "copy_remix": " We also wrote {r} rewrites from watching video-model cases; they are marked as ours and untested, and you copy them from the case in the [web gallery]({g}).",
+        "copy_remix": " We also wrote {r} rewrites from watching cases whose creator shared no prompt: shot prompts for video models and build briefs for code-written videos. They are marked as ours and untested; copy them from the case in the [web gallery]({g}).",
         "try": "Three to start with", "all_open": "All openly licensed official prompts →",
         "all_code": "Code-rendered prompts by category →",
         "craft_h": "Prompting craft", "craft_intro": "Each model listens differently. The short version:",
@@ -924,7 +937,7 @@ README_T = {
         "saved_h": "收藏最多", "saved_intro": "按原帖收藏数排序。收藏数最能说明「我想拿来用」。上面出现过的作品不再重复。",
         "copy_h": "可直接复制的提示词", "templates_more": "{k} 个填空提示词模板 →", "moves_more": "{k} 种运镜与景别动画图鉴 →",
         "copy_intro": "今天就能粘贴的完整提示词：代码成片部分逐字摘自创作者本人，视频模型部分来自厂商开放授权的官方指南。",
-        "copy_remix": "另有 {r} 条本站看视频仿写的提示词（标明仿写、没实测过），在[在线画廊]({g})里打开对应案例就能复制。",
+        "copy_remix": "另有 {r} 条本站看视频仿写的提示词（给视频模型的镜头描述，和给写代码模型的制作需求），都标明仿写、没实测过，在[在线画廊]({g})里打开对应案例就能复制。",
         "try": "先试这三条", "all_open": "全部开放授权的官方提示词 →", "all_code": "按题材看代码成片提示词 →",
         "craft_h": "提示词手法", "craft_intro": "每个模型吃提示词的方式不一样，最短版本：",
         "craft_more": "运镜、景别、光线、声音和各模型写法 →", "matrix_more": "全部模型对照：时长、分辨率、声音、价格 →",
@@ -1240,20 +1253,32 @@ def render_prompting(d, lang, today):
 
 
 def render_open(d, lang, today):
+    """An index by model: the prompts themselves sit on each model's page, so no single page outgrows GitHub."""
     t = T[lang]
+    src = page("guide", "open-prompts", lang)
     title = "Openly licensed official prompts" if lang == "en" else "开放授权的官方提示词"
-    intro = ("Example prompts published by model makers under open licenses, grouped by model. Each keeps its source and license."
-             if lang == "en" else "模型厂商以开放协议发布的示例提示词，按模型分组，逐条注明来源和协议。")
-    where = rel(page("guide", "open-prompts", lang), "licenses/README.md")
+    intro = ("Example prompts published by model makers under open licenses. Pick a model to read them; each keeps its source and license."
+             if lang == "en" else "模型厂商以开放协议发布的示例提示词。点开模型即可阅读，逐条注明来源和协议。")
+    where = rel(src, "licenses/README.md")
     intro += f" [Licence texts]({where})." if lang == "en" else f"[各来源的协议原文]({where})。"
     L = guide_head(d, "open-prompts", title, intro, lang)
-    for m in d["models"]:
-        opens = list(open_prompts(d, m["slug"]))
-        if not opens:
-            continue
-        L.append(f"## {model_name(m, lang)}\n")
-        for s, p in opens:
-            L.extend(render_open_block(s, p, lang))
+    for group, names in MODEL_GROUPS.items():
+        rows = []
+        for m in d["models"]:
+            if m["group"] != group:
+                continue
+            opens = list(open_prompts(d, m["slug"]))
+            if not opens:
+                continue
+            sources = dict.fromkeys(f"[{s['source_name']}]({s['source_url']}) ({s['license']})" for s, _ in opens)
+            link = f"[{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))}#official-prompts)"
+            rows.append(f"| {cell(link)} | {len(opens)} | {cell(' · '.join(sources))} |")
+        if rows:
+            L.append(f"## {names[1 if lang == 'zh' else 0]}\n")
+            L.append("| " + ("Model | Prompts | Sources" if lang == "en" else "模型 | 条数 | 来源") + " |")
+            L.append("|---|---:|---|")
+            L.extend(rows)
+            L.append("")
     L.append(f"<sub>{t['updated'].format(d=today)}</sub>\n")
     return "\n".join(L)
 
@@ -1367,7 +1392,7 @@ def site_data(d, today):
     keys = ("id", "model", "version", "category", "mode", "access", "styles", "techniques", "title", "title_zh", "url",
             "watch_url", "author", "handle", "author_name", "platform", "date", "description", "description_zh", "craft", "craft_zh",
             "prompt_lang", "prompt_url", "partial", "kind", "tools", "inputs", "effort", "note", "note_zh", "media",
-            "metrics", "remakes", "quality", "pick", "also")
+            "metrics", "remakes", "quality", "pick", "also", "code_url", "demo_url")
     entries, prompts = [], {}
     for e in d["entries"]:
         row = {k: e.get(k) for k in keys}

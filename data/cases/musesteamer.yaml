@@ -132,3 +132,37 @@ entries:
     bookmarks: 209
     likes: 493
     views: 142873
+- id: baidu_inc-659407
+  model: musesteamer
+  version: '2.0'
+  category: story
+  mode: image
+  access: none
+  title: Straw-hatted swordsman in a cold-toned wuxia scene
+  title_zh: 冷色调武侠片里的斗笠剑客
+  url: https://x.com/Baidu_Inc/status/1958771224072659407
+  author: Baidu_Inc
+  author_name: Baidu Inc.
+  platform: x
+  date: '2025-08-22'
+  description: 'A swordsman in a broad woven hat moves through a cold blue-grey rocky world: arms spread in mid-air, a glowing fissure splitting the ground, a horned giant looming, then a leap through flying rocks. Baidu used it to show off MuseSteamer 2.0 image-to-video.'
+  description_zh: 戴宽檐斗笠的剑客置身青灰色的冷峻山石间：张臂腾空，地面裂开一道发光缝隙，头生巨角的庞然大物逼近，随后他在碎石飞溅中跃起。百度用它展示图生视频模型蒸汽机 2.0。
+  craft: Hold nearly everything in one cold blue-grey and let a single orange fissure break the palette, so the sense of threat registers instantly.
+  craft_zh: 整体压在冷青灰色里，只让一道橙红裂缝跳出来，危机感一下就到位。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1958753154612568064/img/eFqxDDNL_BO0U8Oc.jpg
+    video: https://video.twimg.com/amplify_video/1958753154612568064/vid/avc1/480x270/Syuw7kEHYC0otuzP.mp4?tag=21
+    duration: 42
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/1958753154612568064/vid/avc1/1280x720/l4GAb1Eu6Bv_cut6.mp4?tag=21
+  metrics:
+    bookmarks: 166
+    likes: 360
+    views: 70298

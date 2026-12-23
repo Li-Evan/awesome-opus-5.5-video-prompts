@@ -64,7 +64,27 @@ The girl in the picture pinches one end of her red ribbon and pulls it loose, le
 
 [Kandinsky Video ↗](https://kandinskylab.ai/en/models/)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 黄金时刻策马雪峰的宇航员
+
+送进工作流“提示词扩写”节点的原始提示词：主体与服装、动作细节、低角度、天空配色，最后是风格词。
+
+```text
+A heroic astronaut in a sleek, futuristic white-and-silver space suit with reflective visor down, galloping on a majestic black stallion through rugged, snow-capped mountain peaks at golden hour. The horse’s mane flows wildly as it leaps over a rocky ridge, kicking up dust, while the astronaut grips the reins tightly, their suit subtly illuminated by the warm glow of the setting sun. Dramatic low-angle shot, with vast misty valleys below and a sky shifting from deep orange to twilight purple. Cinematic lighting, hyper-detailed, with a sense of epic adventure and sci-fi wonder.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位英勇的宇航员身穿流线型、未来感十足的白银色宇航服，反光面罩放下，骑着一匹雄壮的黑色骏马，在黄金时刻穿越崎岖的雪峰。马儿跃过岩脊、扬起尘土，鬃毛狂舞，宇航员紧握缰绳，宇航服被夕阳暖光微微照亮。戏剧性的低角度镜头，下方是雾气弥漫的辽阔山谷，天空从深橙渐变为暮紫。电影级布光，超精细细节，充满史诗冒险与科幻奇观之感。
+```
+
+</details>
+
+<sub>[Kandinsky 5 ComfyUI workflow](https://github.com/kandinskylab/kandinsky-5/blob/3a74261b957df0446c1969c5cedf8bbb07969ac2/comfyui/kandinsky5_lite_T2V.json#L268) · [MIT](https://github.com/kandinskylab/kandinsky-5/blob/3a74261b957df0446c1969c5cedf8bbb07969ac2/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 霓虹城市上空引雷的石头武士
 
@@ -174,13 +194,31 @@ The person walks toward the doorway.
 
 <sub>[Kandinsky 6.0 examples](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/docs/generation_modes.md?plain=1#L86) · [MIT](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/LICENSE) · 提示词原样复制。001-002 来自 Hugging Face 模型卡（同样标注 MIT），003-006 来自 GitHub 仓库。002 在模型卡示例代码里分多行书写，这里已拼接。</sub>
 
-## 社区案例（4）
+### 泳池边戴墨镜的猫救生员
+
+动物、配饰、职业三要素拼出的一句话喜剧。
+
+```text
+A cat wearing sunglasses and working as a lifeguard at a pool.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只戴墨镜的猫在泳池边当救生员。
+```
+
+</details>
+
+<sub>[KandinskyVideo repository README](https://github.com/ai-forever/KandinskyVideo/blob/914eac1e5bd87c31eec8d2205199bf54b790e0f1/README.md?plain=1#L46) · [Apache-2.0](https://github.com/ai-forever/KandinskyVideo/blob/914eac1e5bd87c31eec8d2205199bf54b790e0f1/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（5）
 
 ### 🚀 产品发布与广告
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345&amp;lang=zh">Kandinsky 6.0 带声音的发布混剪</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>竖屏混剪：背后有飞碟和恐龙的新闻记者、理发的刺猬、在猫群前跳舞的老鼠、打鼓的巴哥和唱歌的贵宾犬、盖房子的积木小人、沙漠里的奔跑自拍，结尾打出 Kandinsky 6.0 Video 标题。Kandinsky Lab 发这条片子宣布开源 3B 的 Lite 和 29B 的 Pro 两个模型，称能生成带同步声音的视频。</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="水晶马摆件缓缓转身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940&amp;lang=zh">水晶马摆件缓缓转身</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>这里播放的是白色底座上的水晶马摆件缓缓转身。Kandinsky Lab 把它和另一段熔岩喷涌的片段一起发出，作为 Kandinsky 5.0 Video Lite 图生视频模型的两条 5 秒演示。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345&amp;lang=zh">Kandinsky 6.0 带声音的发布混剪</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>竖屏混剪：背后有飞碟和恐龙的新闻记者、理发的刺猬、在猫群前跳舞的老鼠、打鼓的巴哥和唱歌的贵宾犬、盖房子的积木小人、沙漠里的奔跑自拍，结尾打出 Kandinsky 6.0 Video 标题。Kandinsky Lab 发这条片子宣布开源 3B 的 Lite 和 29B 的 Pro 两个模型，称能生成带同步声音的视频。</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="水晶马摆件缓缓转身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940&amp;lang=zh">水晶马摆件缓缓转身</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>这里播放的是白色底座上的水晶马摆件缓缓转身。Kandinsky Lab 把它和另一段熔岩喷涌的片段一起发出，作为 Kandinsky 5.0 Video Lite 图生视频模型的两条 5 秒演示。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-276088&amp;lang=zh">沙漠单车与民族服装：Kandinsky 开源混剪</a></b><br><sub>Kandinsky Video 5.0 Pro · @kandinskylab_ai · 🔖 5</sub><br>沙漠里的山地车、穿民族服装微笑的女子等片段，和介绍物理表现、提示词理解的文字卡交替出现。这是 Kandinsky Lab 开源 19B 模型时放出的片子，该模型支持文生和图生 10 秒高清视频。</td>
 </tr>
 </table>
 

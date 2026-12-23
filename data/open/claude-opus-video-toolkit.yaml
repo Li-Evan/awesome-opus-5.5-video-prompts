@@ -1,0 +1,93 @@
+model: claude-opus
+source_name: Digital Samba video toolkit examples
+source_url: https://github.com/digitalsamba/agent-video-toolkit
+license: MIT
+license_url: https://github.com/digitalsamba/agent-video-toolkit/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-video-toolkit-001
+  title: One brief to compare three coding agents
+  title_zh: 同一份简报对比三个编程 Agent
+  category: explainer
+  styles:
+  - motion
+  techniques:
+  - compare
+  - structured
+  note: A production brief with audience, spend cap, forbidden actions and a hand-back report, run unchanged in three agents.
+  note_zh: 完整的制作简报：受众、花费上限、禁止动作、交回报告，原样交给三个 Agent 跑。
+  url: https://github.com/digitalsamba/agent-video-toolkit/blob/b8e01af0c2bfd58ee8a6000d306573b12f11bc52/examples/agent-comparison-manim/BRIEF.md?plain=1#L1-L33
+  prompt: |-
+    # Brief: how a brief becomes a video
+
+    Make a short video that explains how this toolkit turns a written brief into a finished video. Work in this
+    repository (the toolkit root) as you would for a real video, using its docs, tools and skills.
+
+    ## The video
+
+    - **Audience:** a developer who has just found the repo and wonders what happens between "write a brief" and
+      "get an MP4". They use a coding agent but have never made a video with one.
+    - **Length and format:** 45 to 60 seconds, 16:9, 1920x1080, 30 fps.
+    - **The idea:** a diagram of the stages a video goes through in this toolkit, built step by step while the
+      narration names each stage. What the stages are is for you to find in the repo; say only what is true of
+      it today.
+    - **Manim:** at least the diagram scene is drawn with Manim (`tools/manim_render.py`, `lib/manim`). Read
+      `docs/manim.md` before writing a scene. LaTeX is not installed, so no formulas.
+    - **Everything else** (other scenes, template or plain composition, music or none) is your call.
+    - **Brand and voice:** the `video-toolkit` brand and its default voice.
+    - **Public copy:** everything in it is public, so the narration and on-screen words follow the "Public copy"
+      section of `CLAUDE.md` and pass `tools/copy_lint.py`.
+
+    ## Rules for this run
+
+    - Work in `projects/agent-test-<your agent name>/` and change nothing outside it.
+    - Spend at most $1 on paid services in total. Say what you spent.
+    - Don't upload, publish, commit, push or open a pull request.
+    - If a toolkit tool or doc gets in your way, don't fix the toolkit: work around it and write it down.
+    - Ask the person only when you are blocked or a choice is really theirs.
+
+    ## Hand back
+
+    1. The final MP4 in your project folder, checked with the toolkit's QC.
+    2. `NOTES.md` in your project folder: the route you took and why, each command that failed and what you did
+       about it, what you spent, how long it took, and anything in the toolkit that was missing, wrong or confusing.
+  prompt_zh: |-
+    # 简报：一份文字需求如何变成视频
+
+    做一支短视频，解释这个工具包如何把一份书面简报变成成片。就像做一个真实视频那样，在这个仓库（工具包根目录）里工作，使用它的文档、工具和技能。
+
+    ## 视频本身
+
+    - **受众：** 刚发现这个仓库、好奇从“写一份简报”到“拿到 MP4”之间发生了什么的开发者。他们用编程 Agent，但从没用它做过视频。
+    - **时长与格式：** 45 到 60 秒，16:9，1920x1080，30 fps。
+    - **核心想法：** 一张示意图，画出视频在本工具包里经历的各个阶段；旁白每讲到一个阶段，图就往上搭一步。有哪些阶段要你自己在仓库里找；只说它今天确实成立的内容。
+    - **Manim：** 至少示意图那一场用 Manim 绘制（`tools/manim_render.py`、`lib/manim`）。写场景前先读 `docs/manim.md`。没有安装 LaTeX，所以不要公式。
+    - **其他一切**（其他场景、用模板还是普通合成、要不要音乐）由你决定。
+    - **品牌与声音：** `video-toolkit` 品牌及其默认配音。
+    - **公开文案：** 里面的一切都是公开的，所以旁白和屏幕文字要遵守 `CLAUDE.md` 的“Public copy”一节，并通过 `tools/copy_lint.py`。
+
+    ## 本次运行规则
+
+    - 在 `projects/agent-test-<your agent name>/` 里工作，不改它之外的任何东西。
+    - 付费服务总花费不超过 1 美元。说明花了多少。
+    - 不要上传、发布、提交、推送或开 pull request。
+    - 如果某个工具或文档碍事，别去修工具包：绕过它并记录下来。
+    - 只有当你被卡住、或某个选择确实该由对方决定时，才去问人。
+
+    ## 交回内容
+
+    1. 项目文件夹里的最终 MP4，用工具包的 QC 检查过。
+    2. 项目文件夹里的 `NOTES.md`：你走了哪条路线、为什么，每个失败的命令以及你如何处理，花了多少钱、用了多久，以及工具包里任何缺失、错误或让人困惑的地方。
+- id: claude-opus-video-toolkit-002
+  title: A toolkit makes a video about itself
+  title_zh: 让工具包给自己拍一支视频
+  category: launch
+  styles:
+  - motion
+  techniques: []
+  note: One recursive sentence in Claude Code; the video shows each pipeline stage as a real terminal command, then what it made.
+  note_zh: 在 Claude Code 里一句自指的话；成片把每个环节先展示真实命令，再展示它做出来的东西。
+  url: https://github.com/digitalsamba/agent-video-toolkit/blob/b8e01af0c2bfd58ee8a6000d306573b12f11bc52/examples/toolkit-made-itself/README.md?plain=1#L4
+  prompt: Make a 90 second video about this toolkit, using this toolkit.
+  prompt_zh: 用这个工具包，做一支 90 秒的视频来介绍这个工具包本身。

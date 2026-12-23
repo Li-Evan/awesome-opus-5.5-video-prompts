@@ -58,6 +58,8 @@ The paper boat drifts slowly toward the camera, turning in the current, and smal
 
 [Official guide ↗](https://github.com/hpcaitech/Open-Sora#motion-score) · [Open-Sora ↗](https://github.com/hpcaitech/Open-Sora)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
 
 ### Melancholic cyberpunk close-up at a carnival
@@ -149,6 +151,46 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 ```
 
 <sub>[Open-Sora example prompts](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/assets/texts/i2v.csv?plain=1#L2) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/LICENSE) · Prompts copied unchanged from the CSV rows of example.csv and i2v.csv.</sub>
+
+### Hot air balloons over snowy mountain roads
+
+A caption-style prompt organised by distance: balloons in the sky, snow below, a road with tiny cars for scale, then overall style and light.
+
+```text
+A vibrant scene of a snowy mountain landscape. The sky is filled with a multitude of colorful hot air balloons, each floating at different heights, creating a dynamic and lively atmosphere. The balloons are scattered across the sky, some closer to the viewer, others further away, adding depth to the scene.  Below, the mountainous terrain is blanketed in a thick layer of snow, with a few patches of bare earth visible here and there. The snow-covered mountains provide a stark contrast to the colorful balloons, enhancing the visual appeal of the scene.  In the foreground, a few cars can be seen driving along a winding road that cuts through the mountains. The cars are small compared to the vastness of the landscape, emphasizing the grandeur of the surroundings.  The overall style of the video is a mix of adventure and tranquility, with the hot air balloons adding a touch of whimsy to the otherwise serene mountain landscape. The video is likely shot during the day, as the lighting is bright and even, casting soft shadows on the snow-covered mountains.
+```
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_samples.txt?plain=1#L3) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Forest lake time-lapse from day to night
+
+Describes a time-lapse as three successive frames while keeping the lake and forest as a constant backdrop.
+
+```text
+A serene night scene in a forested area. The first frame shows a tranquil lake reflecting the star-filled sky above. The second frame reveals a beautiful sunset, casting a warm glow over the landscape. The third frame showcases the night sky, filled with stars and a vibrant Milky Way galaxy. The video is a time-lapse, capturing the transition from day to night, with the lake and forest serving as a constant backdrop. The style of the video is naturalistic, emphasizing the beauty of the night sky and the peacefulness of the forest.
+```
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_samples.txt?plain=1#L10) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Wizard appears in a flash of lightning
+
+One sentence with a trigger, an appearance and one moving detail is enough for a short fantasy beat.
+
+```text
+In a flash of lightning, a wizard appeared from thin air, his long robes billowing in the wind
+```
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/assets/texts/t2v_short.txt?plain=1#L15) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### One car, eight worlds with prompt switching
+
+Prompt switching with |segment| markers: the car is repeated word for word while only the setting changes, ending in space (the command also passes a reference clip).
+
+```text
+|0|a white jeep equipped with a roof rack driving on a dirt road in a coniferous forest.|2|a white jeep equipped with a roof rack driving on a dirt road in the desert.|4|a white jeep equipped with a roof rack driving on a dirt road in a mountain.|6|A white jeep equipped with a roof rack driving on a dirt road in a city.|8|a white jeep equipped with a roof rack driving on a dirt road on the surface of a river.|10|a white jeep equipped with a roof rack driving on a dirt road under the lake.|12|a white jeep equipped with a roof rack flying into the sky.|14|a white jeep equipped with a roof rack driving in the universe. Earth is the background.
+```
+
+<sub>[Open-Sora v1.2 sample prompts](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/docs/commands.md?plain=1#L80) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/17cce908b22283acc3c946816c81f46dd442a453/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ## Community cases (2)
 

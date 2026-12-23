@@ -1,0 +1,34 @@
+model: mochi
+source_name: Hugging Face Diffusers Mochi docs
+source_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md
+license: Apache-2.0
+license_url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: mochi-diffusers-001
+  title: Chameleon eye close-up as its skin shifts
+  title_zh: 变色龙眼部变色特写
+  category: history
+  styles:
+  - photoreal
+  techniques: []
+  note: Extreme close-up that names the change to show (skin shifting colour) and a resolution tag.
+  note_zh: 极近特写：点明要展示的变化（皮肤变色），再加分辨率标签。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L91
+  prompt: Close-up of a chameleon's eye, with its scaly skin changing color. Ultra high resolution 4k.
+  prompt_zh: 变色龙眼睛的特写，布满鳞片的皮肤正在变色。超高分辨率 4k。
+- id: mochi-diffusers-002
+  title: Elephant parade seen from above the savannah
+  title_zh: 航拍稀树草原上的象群
+  category: history
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - camera
+  note: 'Documentary aerial: say it is aerial, what moves and that the landscape should show too.'
+  note_zh: 纪录片航拍写法：说明是航拍、什么在动，以及要带出周围风景。
+  url: https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L144
+  prompt: An aerial shot of a parade of elephants walking across the African savannah. The camera showcases the herd and the surrounding landscape.
+  prompt_zh: 航拍镜头：一支大象队伍行走在非洲稀树草原上。镜头展现象群和周围的风景。

@@ -61,7 +61,7 @@
 
 [官方提示指南 ↗](https://cloud.baidu.com/doc/qianfan-docs/s/hmes3gwe3) · [MuseSteamer ↗](https://cloud.baidu.com/doc/qianfan-docs/s/rmejr4y27)
 
-## 社区案例（4）
+## 社区案例（5）
 
 ### 🚀 产品发布与广告
 
@@ -75,7 +75,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="闯过恐龙和风暴回家" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww&amp;lang=zh">闯过恐龙和风暴回家</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>两分钟科幻短片：男子开车躲过风暴和霸王龙，又在控制台前撞上巨型蜘蛛，直到电脑入侵把怪物打散，他终于回到家人身边。导演姚骐在片尾注明视频模型是百度蒸汽机；他在百度蒸汽机 2.0 发布会上介绍，全片 40 多个镜头出自 120 多段生成素材。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="闯过恐龙和风暴回家" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww&amp;lang=zh">闯过恐龙和风暴回家</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>两分钟科幻短片：男子开车躲过风暴和霸王龙，又在控制台前撞上巨型蜘蛛，直到电脑入侵把怪物打散，他终于回到家人身边。导演姚骐在片尾注明视频模型是百度蒸汽机；他在百度蒸汽机 2.0 发布会上介绍，全片 40 多个镜头出自 120 多段生成素材。</td><td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1958771224072659407"><img src="https://pbs.twimg.com/amplify_video_thumb/1958753154612568064/img/eFqxDDNL_BO0U8Oc?format=webp&amp;name=small" alt="冷色调武侠片里的斗笠剑客" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-659407&amp;lang=zh">冷色调武侠片里的斗笠剑客</a></b><br><sub>MuseSteamer 2.0 · @Baidu_Inc · 🔖 166</sub><br>戴宽檐斗笠的剑客置身青灰色的冷峻山石间：张臂腾空，地面裂开一道发光缝隙，头生巨角的庞然大物逼近，随后他在碎石飞溅中跃起。百度用它展示图生视频模型蒸汽机 2.0。</td><td width="33%"></td>
 </tr>
 </table>
 

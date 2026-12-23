@@ -247,3 +247,427 @@ entries:
     bookmarks: 32
     likes: 105
     views: 12598
+- id: bebuu_ai-174182
+  model: qwen
+  version: '4'
+  category: explainer
+  mode: code
+  access: none
+  title: Hypercar showcase with an exploding teardown view
+  title_zh: 可爆炸拆解的超跑 3D 展台
+  url: https://x.com/bebuu_ai/status/2131388129177174182
+  author: bebuu_ai
+  author_name: bebu
+  platform: x
+  date: '2026-12-11'
+  description: A white hypercar turns inside a panel-filled layout, then separates into labelled body, chassis and powertrain parts. Opus 5.5 planned and reviewed while a local Qwen 4 35B wrote the Three.js code, linked through MCP in Claude Code.
+  description_zh: 白色超跑在一圈控制面板中间转动，随后拆成带标注的车身、底盘和动力部件。Opus 5.5 只管规划和审查，Three.js 代码交给本地运行的 Qwen 4 35B 来写，两者在 Claude Code 里通过 MCP 连接。
+  craft: Have a premium model plan and review while a local model writes the code, cutting usage sharply.
+  craft_zh: 贵模型只管拆任务和审查，本地模型写代码，额度省很多。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131380294079123456/img/45UoDwto4Nh-VtdI.jpg
+    video: https://video.twimg.com/amplify_video/2131380294079123456/vid/avc1/480x270/vDBPGFXDbEOBVk2X.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131380294079123456/vid/avc1/1280x720/oE_Fw5MXuG1qVm--.mp4?tag=29
+  metrics:
+    bookmarks: 427
+    likes: 287
+    views: 26976
+- id: minlibuilds-790948
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Night-lit Roman Colosseum built from pure code
+  title_zh: 纯代码搭出的夜色罗马斗兽场
+  url: https://x.com/MinLiBuilds/status/2128786397582790948
+  author: MinLiBuilds
+  author_name: 实践哥 Li
+  platform: x
+  date: '2026-12-04'
+  description: Two single-attempt scenes of a torch-lit Colosseum from Qwen4-35B-A3B play side by side, contrasting Q8 and Q6 quantizations. The Q8 run has richer arches, stonework and warm-cool lighting.
+  description_zh: Qwen4-35B-A3B 的 Q8、Q6 两个量化版各生成一次夜色斗兽场，左右并排对照。Q8 版在拱门、石材细节和冷暖光线上更讲究。
+  craft: Batch repeated arches and columns with instanced meshes so a multi-tier monument stays detailed yet renders smoothly.
+  craft_zh: 把重复的拱门和立柱做实例化合批，多层建筑既有细节又跑得流畅。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128786038319681536/img/TYD5WKiHQLQ6Z0mw.jpg
+    video: https://video.twimg.com/amplify_video/2128786038319681536/vid/avc1/480x270/niLPTvd0Xx84wBzw.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128786038319681536/vid/avc1/1280x720/d6ZOaUDpjaoSi098.mp4?tag=29
+  metrics:
+    bookmarks: 145
+    likes: 286
+    views: 44644
+- id: loktar00-714160
+  model: qwen
+  version: '4'
+  category: game
+  mode: code
+  access: none
+  title: Torch-lit isometric roguelike dungeon written by Qwen
+  title_zh: 火把照亮的等距地牢小游戏
+  url: https://x.com/loktar00/status/2129996542903714160
+  author: loktar00
+  author_name: Loktar 🇺🇸
+  platform: x
+  date: '2026-12-07'
+  description: A tiny explorer moves through dim isometric rooms with hearts, coins and flickering torches, a playable roguelike that Qwen 4 35B generated from a prompt the creator had shared earlier.
+  description_zh: 小人在昏暗的等距房间里探索，有生命值、金币和摇曳的火把；这款可玩的肉鸽地牢由 Qwen 4 35B 按作者此前分享过的提示词生成。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129996381750181888/img/OiLOYt0FSjBl1SFa.jpg
+    video: https://video.twimg.com/amplify_video/2129996381750181888/vid/avc1/480x270/-YC1S-kvPJxqu9Iw.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2129996381750181888/vid/avc1/1280x720/gcwSH46qDqLt3wyM.mp4?tag=29
+  metrics:
+    bookmarks: 73
+    likes: 257
+    views: 9495
+- id: stevibe-722059
+  model: qwen
+  version: '4'
+  category: showreel
+  mode: code
+  access: none
+  title: Qwen 3.6 versus Qwen4 on four canvas scenes
+  title_zh: 四道画布题对比Qwen新旧两版
+  url: https://x.com/stevibe/status/2128800998747722059
+  author: stevibe
+  author_name: stevibe
+  platform: x
+  date: '2026-12-04'
+  description: A growing tree, a neon tram in the rain, a glass prism and a pop-up storybook are rendered side by side by both 35B models, showing how far the newer one has moved.
+  description_zh: 生长的树、雨中霓虹电车、玻璃棱镜和立体弹出书四道题，两代 35B 模型的画布动画左右并排，新版进步一目了然。
+  craft: Test a code model with visual canvas tasks such as growth, light refraction and page reveals, where quality gaps are obvious at a glance.
+  craft_zh: 用生长动画、光线折射、立体书翻页这类画布题测代码模型，差距一眼就能看出来。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - compare
+  tools:
+  - canvas
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128799758383038464/img/MjRreaQv9O7WeEXb.jpg
+    video: https://video.twimg.com/amplify_video/2128799758383038464/vid/avc1/416x270/lX2smax_Sz8qfNcH.mp4?tag=29
+    duration: 32
+    width: 3342
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128799758383038464/vid/avc1/1114x720/f5uSvQJedSsNdZNs.mp4?tag=29
+  metrics:
+    bookmarks: 62
+    likes: 198
+    views: 10810
+- id: itsmeajaykv-697367
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Koi pond hidden in an autumn forest
+  title_zh: 秋日森林深处的锦鲤池塘
+  url: https://x.com/ItsmeAjayKV/status/2121939161812697367
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-11-15'
+  description: Koi ripple an explorable 3D pond while leaves drift down and sunlight filters through orange trees. Qwen4-max-preview built it in one attempt, including controls that jump through time.
+  description_zh: 一方可探索的三维池塘里锦鲤泛起涟漪，落叶飘下，阳光穿过橙红树林。Qwen4-max-preview 一次生成，还带时间跳转控件。
+  craft: Add time-skip controls to a generated scene so one world can show several moods and lighting states.
+  craft_zh: 给场景加上时间跳转控件，一个世界就能呈现多种光线和氛围。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121937352197386240/img/SzGgQgFs_CEnQ-Dz.jpg
+    video: https://video.twimg.com/amplify_video/2121937352197386240/vid/avc1/480x270/5UM08P_6fkYZEK-i.mp4?tag=29
+    duration: 98
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2121937352197386240/vid/avc1/1280x720/3wSyyVVPzcsNEuBA.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 74
+    views: 2846
+- id: loktar00-155704
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Snowy outdoor skating rink glowing with lights
+  title_zh: 彩灯点亮的雪地溜冰场
+  url: https://x.com/loktar00/status/2129731866731155704
+  author: loktar00
+  author_name: Loktar 🇺🇸
+  platform: x
+  date: '2026-12-07'
+  description: Small skaters glide around an ice rink ringed by pines, a red cabin and strings of bulbs, a low-poly winter scene created by Qwen 4 35B.
+  description_zh: 小人们在松树、红色木屋和串灯环绕的冰场上滑行，是 Qwen 4 35B 做出的低模冬日场景。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129716819573215232/img/A0SSt0SaaulE0e9V.jpg
+    video: https://video.twimg.com/amplify_video/2129716819573215232/vid/avc1/480x270/hFPViy1Ly2QNM1ZK.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2129716819573215232/vid/avc1/1280x720/I9r7pXCRnPUfzRN-.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 62
+    views: 2494
+- id: kylehessling1-094669
+  model: qwen
+  version: '4'
+  category: explainer
+  mode: code
+  access: none
+  title: Comic-style motion explainer on recursive self-improvement
+  title_zh: 漫画风动效讲解AI递归自我改进
+  url: https://x.com/KyleHessling1/status/2129064181077094669
+  author: KyleHessling1
+  author_name: Kyle Hessling
+  platform: x
+  date: '2026-12-05'
+  description: Bright cards, a cheerful robot and charts explain how an AI writing code could keep improving itself and where hardware or data might stop it. Qwen 4 35B produced it in a single agent session on a local GPU.
+  description_zh: 明快的卡片、小机器人和曲线图讲解 AI 如何靠写代码循环改进自己，又可能撞上硬件和数据瓶颈。整片由 Qwen 4 35B 在本地显卡上跑一趟智能体任务做成。
+  craft: Give every idea its own bold header card with one simple diagram, so an abstract topic plays as a clear sequence.
+  craft_zh: 每个观点配一张大标题卡和一个简单图示，抽象话题就能顺着讲清楚。
+  styles:
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128918017505665025/img/t9R6tgMGvkyskoeH.jpg
+    video: https://video.twimg.com/amplify_video/2128918017505665025/vid/avc1/480x270/eRSd_CGvGTpiVP7C.mp4?tag=29
+    duration: 51
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2128918017505665025/vid/avc1/1280x720/4K8msIbFcopTchdR.mp4?tag=29
+  metrics:
+    bookmarks: 21
+    likes: 59
+    views: 2660
+- id: loktar00-628404
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Snowplow clearing a festive downtown street at night
+  title_zh: 节日夜晚街头清雪的扫雪车
+  url: https://x.com/loktar00/status/2130173275489628404
+  author: loktar00
+  author_name: Loktar 🇺🇸
+  platform: x
+  date: '2026-12-08'
+  description: A little plow pushes fresh snow along a lit city block with a decorated tree up ahead, a code-rendered winter vignette by Qwen 4 35B.
+  description_zh: 小扫雪车沿着亮灯的街区推开积雪，前方立着圣诞树，是 Qwen 4 35B 用代码渲染的冬日小景。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130143230033301505/img/vfMzH7faFdjGQNqj.jpg
+    video: https://video.twimg.com/amplify_video/2130143230033301505/vid/avc1/480x270/H0k6JTY0lZa8fM8Y.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130143230033301505/vid/avc1/1280x720/2rGqiY-JPl9L-pRb.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 48
+    views: 2565
+- id: superalesha-715706
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: post
+  title: Glowing jellyfish swarm pulses in deep water
+  title_zh: 深海里脉动发光的水母群
+  url: https://x.com/superalesha/status/2120718224031715706
+  author: superalesha
+  author_name: Alexey Fateev
+  platform: x
+  date: '2026-11-12'
+  description: Luminous jellyfish with pulsing bells and swaying tentacles float through the deep in a Three.js scene by Qwen4-Max. The creator ran it in two coding harnesses and included the prompt.
+  description_zh: 发光水母伞体一收一放、触手随水摇摆，缓缓游过深海。Qwen4-Max 用 Three.js 在两套编程框架里分别实现，帖中附了提示词。
+  craft: Specify the shader and physics method for each body part, then send one bug report per glitch so the model repairs its own code.
+  craft_zh: 提示词里给伞体和触手分别指定着色器和物理方案，出问题就丢一条 bug 反馈让它自己改。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120667425259638784/img/wtVbM_ZnaaVegWZI.jpg
+    video: https://video.twimg.com/amplify_video/2120667425259638784/vid/avc1/320x568/LbrmfPnC1XoDH6cy.mp4?tag=29
+    duration: 37
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120667425259638784/vid/avc1/720x1280/bWwAcDDsllL1FR5B.mp4?tag=29
+  metrics:
+    bookmarks: 20
+    likes: 41
+    views: 4374
+- id: aijoey-686854
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Detailed camera rebuilt as an interactive 3D model
+  title_zh: 可交互的高细节相机三维模型
+  url: https://x.com/aijoey/status/2129633388369686854
+  author: aijoey
+  author_name: Joey
+  platform: x
+  date: '2026-12-06'
+  description: A digital take on a Sony A7 III sits on a studio turntable with lens detail and viewing controls, refined by Qwen 4 35B with the creator's own Three.js skill over a long session.
+  description_zh: 索尼 A7 III 的数字模型摆在摄影棚转台上，镜头细节清晰、可切换视角，由 Qwen 4 35B 借作者自制的 Three.js 技能长时间打磨。
+  craft: Package modeling know-how into a reusable Three.js skill and iterate on one object to push detail well past a first pass.
+  craft_zh: 把建模经验做成可复用的 Three.js 技能，围着同一个物体反复迭代，细节远超一次生成。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129633358904778752/img/Cxn-_eVCFt_saDsR.jpg
+    video: https://video.twimg.com/amplify_video/2129633358904778752/vid/avc1/434x270/kStMHiWD4LAn-zSb.mp4?tag=29
+    duration: 26
+    width: 1328
+    height: 824
+    video_hd: https://video.twimg.com/amplify_video/2129633358904778752/vid/avc1/1160x720/3h_QyPlVF7rdfehb.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 23
+    views: 1074
+- id: analogalok-551530
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: post
+  title: One-shot tour of a 3D solar system
+  title_zh: 一句提示生成的三维太阳系
+  url: https://x.com/analogalok/status/2128898581436551530
+  author: analogalok
+  author_name: Alok
+  platform: x
+  date: '2026-12-04'
+  description: Planets, ringed Saturn and a blazing sun appear in a single-file simulation that a locally run Qwen4-35B-A3B wrote in one attempt, with the exact one-line prompt shared.
+  description_zh: 行星、带光环的土星和炽热的太阳出现在一个单文件模拟里，由本地运行的 Qwen4-35B-A3B 一次写成，原始的一句话提示词一并公开。
+  craft: With reasoning set to maximum, even a one-line brief lets the model plan orbits and shaders before writing, with no texture files needed.
+  craft_zh: 把推理开到最高档，一句话需求也够模型先规划好轨道和着色器，不用任何贴图文件。
+  styles:
+  - cg3d
+  techniques:
+  - vertical
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128897680516730880/img/kAOJKMp8h6841GOm.jpg
+    video: https://video.twimg.com/amplify_video/2128897680516730880/vid/avc1/320x568/7x5Prp203oGXIne7.mp4?tag=29
+    duration: 12
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128897680516730880/vid/avc1/720x1280/zLi1wfKhF5jMMITY.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 16
+    views: 1055
+- id: stevibe-273721
+  model: qwen
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Sushi animation refined across three feedback rounds
+  title_zh: 三轮反馈打磨出的捏寿司动画
+  url: https://x.com/stevibe/status/2122379791710273721
+  author: stevibe
+  author_name: stevibe
+  platform: x
+  date: '2026-11-16'
+  description: Hands shape rice and drape salmon in a procedural 3D sequence, with Qwen4-Max's first answer shown beside three revisions made after screenshot and code notes.
+  description_zh: 代码生成的双手捏米饭、铺三文鱼做寿司，Qwen4-Max 的首版与根据截图和代码意见改出的三版并排展示。
+  craft: Send back screenshots with precise notes on framing, food shape and hand motion instead of patching the code yourself.
+  craft_zh: 别自己动手改代码，把截图和针对构图、食材形状、手部动作的具体意见发回去让它改。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122379350763073537/img/z1TTkCz1vjxf8KC0.jpg
+    video: https://video.twimg.com/amplify_video/2122379350763073537/vid/avc1/480x270/L9oC_9_LrMpC09wG.mp4?tag=29
+    duration: 24
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2122379350763073537/vid/avc1/1280x720/HQ_IqCC3VzV8PmMe.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 15
+    views: 1563
+- id: aijoey-597748
+  model: qwen
+  version: '4'
+  category: game
+  mode: code
+  access: none
+  title: Pixel ranger scene animated entirely by physics
+  title_zh: 全靠物理模拟驱动的像素游侠
+  url: https://x.com/aijoey/status/2125994351574597748
+  author: aijoey
+  author_name: Joey
+  platform: x
+  date: '2026-11-26'
+  description: A side-view pixel world where the hero's cape, grass, hanging lanterns and water ripples all move through live simulation instead of sprite sheets, built by Qwen 4.
+  description_zh: 侧视像素世界里，主角的披风、草丛、吊灯链和水面涟漪全靠实时物理模拟运动，没用任何精灵图，由 Qwen 4 编写。
+  craft: Simulate in continuous space, then draw into a small fixed buffer and upscale, so organic motion keeps a crisp pixel look.
+  craft_zh: 物理在连续空间里算，画面先画到小尺寸缓冲区再放大，动作自然又保持像素锐利。
+  styles:
+  - pixel
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125994298596335616/img/-6b0M0CdGwZaiF2C.jpg
+    video: https://video.twimg.com/amplify_video/2125994298596335616/vid/avc1/362x270/YpBbGz-lDN-JUqYU.mp4?tag=29
+    duration: 48
+    width: 1116
+    height: 832
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2125994298596335616/vid/avc1/964x720/th4_7Xs9qwPSW2TB.mp4?tag=29
+  metrics:
+    likes: 12
+    views: 2222
+    bookmarks: 0

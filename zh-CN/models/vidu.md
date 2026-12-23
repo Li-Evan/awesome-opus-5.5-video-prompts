@@ -62,6 +62,60 @@ In a sunlit kitchen, [@reference_image_1] pours tea for [@reference_image_2], th
 
 [官方提示指南 ↗](https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide) · [Vidu ↗](https://www.vidu.com/vidu-q4)
 
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 时尚摄影风格的雾中宇航员
+
+先定摄影风格和两色调性，再写主体，最后写背景氛围。
+
+```text
+In an ultra-realistic fashion photography style featuring light blue and pale amber tones, an astronaut in a spacesuit walks through the fog. The background consists of enchanting white and golden lights, creating a minimalist still life and an impressive panoramic scene.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+以超写实时尚摄影风格呈现浅蓝与淡琥珀色调：一位身穿宇航服的宇航员穿行于雾中。背景是迷人的白色与金色灯光，营造出极简静物感和令人惊叹的全景画面。
+```
+
+</details>
+
+<sub>[Vidu MCP server](https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L127) · [MIT](https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 带明确参数的城市夜景请求
+
+向 AI 代理提需求时，把画面描述和时长、画幅、运动幅度等参数一起写清楚。
+
+```text
+Generate a night cityscape video with the following parameters:
+Prompt: Skyscraper lights twinkling under the night sky, with car lights forming streaks on the road
+Model: viduq1
+Style: general
+Duration: 5 seconds
+Aspect Ratio: 16:9
+Resolution: 1080p
+Movement Amplitude: middle
+```
+
+<details><summary>中文译文</summary>
+
+```text
+按以下参数生成一段城市夜景视频：
+提示词：夜空下摩天大楼灯光闪烁，车灯在路面拉出光轨
+模型：viduq1
+风格：general
+时长：5 秒
+画幅：16:9
+分辨率：1080p
+运动幅度：middle
+```
+
+</details>
+
+<sub>[Vidu MCP server](https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/README.md?plain=1#L132-L139) · [MIT](https://github.com/shengshu-ai/vidu-mcp/blob/3dac293c297f82997e28c571194e05f2235585a9/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ## 社区案例（24）
 
 ### 🎬 故事与短片
@@ -71,7 +125,7 @@ In a sunlit kitchen, [@reference_image_1] pours tea for [@reference_image_2], th
 <td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1YgCwBiEad/"><img src="https://i0.hdslb.com/bfs/archive/68e04f2ffb3b5a0f937c6222b8d357603958ee05.jpg@640w.webp" alt="黑白神话：黑暗缠住星河的终战" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ygcwbiead&amp;lang=zh">黑白神话：黑暗缠住星河的终战</a></b><br><sub>Vidu · @柔树特效 · 🔖 24k</sub><br>《十二神载》第十集，全程黑白辉光线条：噬灵把一片宇宙拖进黑暗，陨落的神明用自己的残躯设祭，召唤创世神降临。Midjourney 出分镜，PS 与 AE 修图，Vidu 生成，最后逐帧再修。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Z2g56YELp/"><img src="https://i1.hdslb.com/bfs/archive/5b4cec525b265e0c311bcf377dd5e35bb2cb78ec.jpg@640w.webp" alt="地铁、敞篷车与华尔兹：五种运镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1z2g56yelp&amp;lang=zh">地铁、敞篷车与华尔兹：五种运镜</a></b><br><sub>Vidu · @Vidu-AI · 🔖 4k</sub><br>一节 Vidu 运镜提示词课：从镜头跟着奔跑女子同速横移，到固定机位拍出舞者的拖影，五种动静关系逐一演示，画面上直接写出提示词。</td><td width="33%" valign="top"><a href="https://x.com/TomLikesRobots/status/2109770987319472311"><img src="https://pbs.twimg.com/amplify_video_thumb/2109769808153579520/img/laC2s9IygauX2DRw?format=webp&amp;name=small" alt="巨型步行机脚下的孩子和白色小兽" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tomlikesrobots-472311&amp;lang=zh">巨型步行机脚下的孩子和白色小兽</a></b><br><sub>Vidu Q4 · @TomLikesRobots · 🔖 16</sub><br>Vidu Q4 的上手测试：男孩和小女孩带着圆滚滚的白色小兽，走过雾蒙蒙的废土，头顶是生锈的巨型步行机。作者想要跳切却打错了一个词，对动画质量仍然很满意。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1o3VNz4EVd/"><img src="https://i1.hdslb.com/bfs/archive/8473565c68ca50d70cb20a6a63e3e99caa065a9a.jpg@640w.webp" alt="原创悬疑动画《观察者悖论》首集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1o3vnz4evd&amp;lang=zh">原创悬疑动画《观察者悖论》首集</a></b><br><sub>Vidu · @柔树特效 · 🔖 17.5k</sub><br>原创动画系列的第一话，从纯白空间里的发问转到警察上门问话，配中日双语字幕，画面用 Vidu 生成。</td><td width="33%" valign="top"><a href="https://x.com/genel_ai/status/1972619362738852281"><img src="https://pbs.twimg.com/amplify_video_thumb/1972614091660578816/img/STAIw8AjzYiSgx3n?format=webp&amp;name=small" alt="油画笔触少女揉面做面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-852281&amp;lang=zh">油画笔触少女揉面做面包</a></b><br><sub>Vidu Q2 · @genel_ai · 🔖 566</sub><br>柔和笔触的少女揉面、捧起可颂，用 Vidu Q2 的 Cinematic 模式生成。作者说它保住了画面质感、动作也自然，试过 Wan 2.5、Hailuo 和 PixVerse 都做不到。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1syJtzREQb/"><img src="https://i1.hdslb.com/bfs/archive/2d47207e32ef7fe0111aa2d8736fca6734229bd8.jpg@640w.webp" alt="动画第一话：观察者与圆周率" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1syjtzreqb&amp;lang=zh">动画第一话：观察者与圆周率</a></b><br><sub>Vidu · @柔树特效 · 🔖 7.1k</sub><br>原创剧集《观察者悖论》开篇，约六分半。先做人物三视图，导入 Vidu 当主体参考逐镜生成，再用 AE 修补，音乐借助 DeepSeek 和 Suno。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1o3VNz4EVd/"><img src="https://i1.hdslb.com/bfs/archive/8473565c68ca50d70cb20a6a63e3e99caa065a9a.jpg@640w.webp" alt="原创悬疑动画《观察者悖论》首集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1o3vnz4evd&amp;lang=zh">原创悬疑动画《观察者悖论》首集</a></b><br><sub>Vidu · @柔树特效 · 🔖 17.5k</sub><br>原创动画系列的第一话，从纯白空间里的发问转到警察上门问话，配中日双语字幕，画面用 Vidu 生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1syJtzREQb/"><img src="https://i1.hdslb.com/bfs/archive/2d47207e32ef7fe0111aa2d8736fca6734229bd8.jpg@640w.webp" alt="动画第一话：观察者与圆周率" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1syjtzreqb&amp;lang=zh">动画第一话：观察者与圆周率</a></b><br><sub>Vidu · @柔树特效 · 🔖 7.1k</sub><br>原创剧集《观察者悖论》开篇，约六分半。先做人物三视图，导入 Vidu 当主体参考逐镜生成，再用 AE 修补，音乐借助 DeepSeek 和 Suno。</td><td width="33%" valign="top"><a href="https://x.com/genel_ai/status/1972619362738852281"><img src="https://pbs.twimg.com/amplify_video_thumb/1972614091660578816/img/STAIw8AjzYiSgx3n?format=webp&amp;name=small" alt="油画笔触少女揉面做面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-852281&amp;lang=zh">油画笔触少女揉面做面包</a></b><br><sub>Vidu Q2 · @genel_ai · 🔖 566</sub><br>柔和笔触的少女揉面、捧起可颂，用 Vidu Q2 的 Cinematic 模式生成。作者说它保住了画面质感、动作也自然，试过 Wan 2.5、Hailuo 和 PixVerse 都做不到。</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/genel_ai/status/1971532122059128985"><img src="https://pbs.twimg.com/amplify_video_thumb/1971531685901873152/img/8v2YLTyHzoOTr6AZ?format=webp&amp;name=small" alt="速写风上班族女子的一天" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-128985&amp;lang=zh">速写风上班族女子的一天</a></b><br><sub>Vidu Q2 · @genel_ai · 🔖 440</sub><br>速写线稿风的女子伏案喝咖啡、起身走动、泡澡放松，用 Vidu Q2 的 Cinematic 模式动起来。作者认为这个模式最优先保住画风一致。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/seiiiiiiiiiiru/status/2017025846205435954"><img src="https://pbs.twimg.com/amplify_video_thumb/2017020726549811200/img/3ZQynfmbSdbZIdMW?format=webp&amp;name=small" alt="浮世绘风书法家的多角度运镜" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-435954&amp;lang=zh">浮世绘风书法家的多角度运镜</a></b><br><sub>Vidu Q3 · @seiiiiiiiiiiru · 🔖 163</sub><br>穿和服的书法家俯身挥毫，画面从笔尖特写转到俯视全身和长卷。作者想说明 Vidu Q3 除了切镜头，还能靠换角度控制运镜。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1s8L165ETs/"><img src="https://i0.hdslb.com/bfs/archive/a0a7d5427eeeb07e5f8f8aae36a71b6368388ec5.jpg@640w.webp" alt="首尾帧做变焦、甩镜和升降拉远" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1s8l165ets&amp;lang=zh">首尾帧做变焦、甩镜和升降拉远</a></b><br><sub>Vidu · @Vidu-AI · 🔖 1.1k</sub><br>用 Vidu 首尾帧示范三种经典运镜：扭曲空间的希区柯克变焦、衔接两处场景的甩镜、把人物留在原处的升降拉远。画面有粉色汽车旅馆、白色海崖等。</td>

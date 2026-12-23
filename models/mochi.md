@@ -28,7 +28,29 @@ Genmo Playground has closed; downloads end December 28, 2026 (PST). 'Mochi 2' is
 
 [Mochi ↗](https://www.genmo.ai/blog/mochi-1-a-new-sota-in-open-text-to-video)
 
+<a id="official-prompts"></a>
+
 ## Copy-ready prompts from official sources
+
+### Chameleon eye close-up as its skin shifts
+
+Extreme close-up that names the change to show (skin shifting colour) and a resolution tag.
+
+```text
+Close-up of a chameleon's eye, with its scaly skin changing color. Ultra high resolution 4k.
+```
+
+<sub>[Hugging Face Diffusers Mochi docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L91) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
+
+### Elephant parade seen from above the savannah
+
+Documentary aerial: say it is aerial, what moves and that the landscape should show too.
+
+```text
+An aerial shot of a parade of elephants walking across the African savannah. The camera showcases the herd and the surrounding landscape.
+```
+
+<sub>[Hugging Face Diffusers Mochi docs](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/api/pipelines/mochi.md?plain=1#L144) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · Prompts copied unchanged from the source; translations added.</sub>
 
 ### Hand tossing a lemon over a wooden bowl
 
@@ -90,7 +112,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L48) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0.</sub>
 
-## Community cases (3)
+## Community cases (5)
 
 ### 🚀 Product Launches and Ads
 
@@ -104,7 +126,15 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="A Whole City Runs Home to Create" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-knj31gwchks">A Whole City Runs Home to Create</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>Office workers, a police officer, a builder, a nurse and a waitress sprint through city streets until a crowd floods an avenue beneath a Genmo Mochi 1 card. AI Fiction Factory&#x27;s short plays on the idea that everyone is rushing to make videos with the new model.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="A Whole City Runs Home to Create" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-knj31gwchks">A Whole City Runs Home to Create</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>Office workers, a police officer, a builder, a nurse and a waitress sprint through city streets until a crowd floods an avenue beneath a Genmo Mochi 1 card. AI Fiction Factory&#x27;s short plays on the idea that everyone is rushing to make videos with the new model.</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1901768522495037650"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1901768376818823168/pu/img/pbY_zdWOpN5NVoip?format=webp&amp;name=small" alt="Steaming stew and crusty bread by candlelight" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-037650">Steaming stew and crusty bread by candlelight</a></b><br><sub>Mochi 1 · @genmoai · ♥ 3</sub><br>Steam curls off a bowl of stew beside a torn loaf while candles glow in the background. Genmo posted it as a St. Patrick&#x27;s Day clip rendered with Mochi v1.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 📜 History and Documentary
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1968696629059297558"><img src="https://pbs.twimg.com/amplify_video_thumb/1968694438944710659/img/MZwqjeL_CYNu3njn?format=webp&amp;name=small" alt="Bumblebee working a sunflower in tight macro" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-297558">Bumblebee working a sunflower in tight macro</a></b><br><sub>Mochi · @genmoai · 🔖 11</sub><br>A close-up stays on a bumblebee busy across a bright sunflower head, with fine floret texture and small body movements. Genmo shared it alongside a minor Mochi update.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

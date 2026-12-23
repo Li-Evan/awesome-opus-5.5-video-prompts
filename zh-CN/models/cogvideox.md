@@ -61,6 +61,8 @@ An orange tabby cat sits on a sunny windowsill beside a small pot of basil. It w
 
 [官方提示指南 ↗](https://github.com/zai-org/CogVideo#prompt-optimization) · [CogVideoX ↗](https://github.com/zai-org/CogVideo)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
 
 ### 蝴蝶纷飞的花园、喷泉与木椅
@@ -225,6 +227,78 @@ A street artist, clad in a worn-out denim jacket and a colorful bandana, stands 
 
 <sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841)</sub>
 
+### 暴雨中奔向家的男孩
+
+用天气撑起一个故事节拍：孩子的努力、雨的动势、远处温暖的家作为目标（原文里的“闪电”“雷鸣”本来就是中文）。
+
+```text
+A small boy, head bowed and determination etched on his face, sprints through the torrential downpour as闪电 crackles and 雷鸣 rumbles in the distance. The relentless rain pounds the ground, creating a chaotic dance of water droplets that mirror the Dramatic sky's anger. In the far background, the silhouette of a cozy home beckons, a faint beacon of safety and warmth amidst the fierce weather. The scene is one of perseverance and the unyielding spirit of a child braving the elements.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个小男孩低着头，脸上写满决心，冒着倾盆大雨奔跑，远处闪电噼啪、雷鸣滚滚。大雨无情地砸在地上，水花四处飞舞，像是在呼应天空的怒气。远处，一座温馨小屋的剪影在召唤他，像风雨里一盏微弱的灯，让人感到安全和温暖。这一幕讲的是坚持，是一个孩子迎着风雨不肯服输的劲头。
+```
+
+</details>
+
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L7) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+
+### 卡通星空下登顶的宇航员
+
+有意混搭风格（卡通星空配写实场景），并指定点缀色。
+
+```text
+An astronaut stands triumphantly at the peak of a towering mountain. Panorama of rugged peaks and valleys. Very futuristic vibe and animated aesthetic. Highlights of purple and golden colors in the scene. The sky is looks like an animated/cartoonish dream of galaxies, nebulae, stars, planets, moons, but the remainder of the scene is mostly realistic.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一名宇航员昂然站在高耸山峰之巅。群峰与山谷的全景。极具未来感的氛围与动画美学。画面点缀紫色与金色。天空像是动画/卡通般的梦境，布满星系、星云、恒星、行星和卫星，但其余场景大体写实。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers CogVideoX examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/src/diffusers/pipelines/cogvideo/pipeline_cogvideox_fun_control.py#L63) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 暮色中海鸥盘旋的海浪
+
+风景提示词把运动分层（海浪、闪光、海鸥），从全景一路写到特写。
+
+```text
+A vast, shimmering ocean flows gracefully under a twilight sky, its waves undulating in a mesmerizing dance of blues and greens. The surface glints with the last rays of the setting sun, casting golden highlights that ripple across the water. Seagulls soar above, their cries blending with the gentle roar of the waves. The horizon stretches infinitely, where the ocean meets the sky in a seamless blend of hues. Close-ups reveal the intricate patterns of the waves, capturing the fluidity and dynamic beauty of the sea in motion.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+暮色天空下，广阔而波光粼粼的大海优雅地流动，蓝绿交织的海浪如一场迷人的舞蹈起伏翻涌。海面映着夕阳最后的光线闪烁，金色高光在水面荡漾。海鸥在上空翱翔，叫声与海浪轻柔的轰鸣交融。地平线无尽延展，海与天在色彩中浑然一体。特写展现海浪精细的纹理，捕捉大海流动中的灵动与美。
+```
+
+</details>
+
+<sub>[Hugging Face Diffusers CogVideoX examples](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/docs/source/en/training/cogvideox.md?plain=1#L243) · [Apache-2.0](https://github.com/huggingface/diffusers/blob/e4de37173a69081565cd9f93feb7861351122423/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 从六个词扩写出的海滩女子
+
+CogVideoX 演示里把 “a girl is on the beach” 扩写成长描述的范例：先写穿着和场景，再用 Moments later、Then、Finally 推进。
+
+```text
+A radiant woman stands on a deserted beach, arms outstretched, wearing a beige trench coat, white blouse, light blue jeans, and chic boots, against a backdrop of soft sky and sea. Moments later, she is seen mid-twirl, arms exuberant, with the lighting suggesting dawn or dusk. Then, she runs along the beach, her attire complemented by an off-white scarf and black ankle boots, the tranquil sea behind her. Finally, she holds a paper airplane, her pose reflecting joy and freedom, with the ocean's gentle waves and the sky's soft pastel hues enhancing the serene ambiance.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位容光焕发的女子站在空无一人的海滩上，张开双臂，身穿米色风衣、白色衬衫、浅蓝牛仔裤和时髦短靴，背景是柔和的天空与大海。片刻之后，她正转圈到一半，双臂欢快扬起，光线像是黎明或黄昏。接着她沿着海滩奔跑，装束配上米白色围巾和黑色踝靴，身后是宁静的大海。最后她手持一架纸飞机，姿态透着喜悦与自由，轻柔的海浪和天空淡淡的粉彩色调让氛围更显恬静。
+```
+
+</details>
+
+<sub>[CogVideo Gradio demo prompt-enhancer examples](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/inference/gradio_composite_demo/app.py#L189) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ### 复古白色 SUV 扬尘爬山路
 
 先把机位固定在车后，再围着这个视角写土路、树和天空。
@@ -279,13 +353,29 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L222) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。</sub>
 
-## 社区案例（1）
+## 社区案例（3）
 
 ### 🌍 世界观、3D 与风景
 
 <table>
 <tr>
 <td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="单图环绕秋日河畔小木屋" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kijaidesign-484527&amp;lang=zh">单图环绕秋日河畔小木屋</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>一张金秋林间河畔小屋的静图，变成 8 秒竖屏环绕镜头。用 CogVideoX 1.5 图生视频加 DimensionX 环绕 LoRA 制作，底图是作者早前用 Lumina 生成的。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="微调出的压扁、崩塌和切开特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=risingsayak-893398&amp;lang=zh">微调出的压扁、崩塌和切开特效</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>作者用小数据集微调 CogVideoX 做特效：液压机压扁汉堡、刀切开红杯子露出蛋糕层，还有物体崩散和爆燃。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🔁 改编与视频编辑
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="粗糙草稿动画变成实拍质感画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ingi_erlingsson-746954&amp;lang=zh">粗糙草稿动画变成实拍质感画面</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>左边是在实拍素材上粗略摆出的动作草稿，右边是 NoiseWarp 配 CogVideoX 在 ComfyUI 里生成的结果：手、翻滚的汽车、水上的笑脸球都照着草稿动。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

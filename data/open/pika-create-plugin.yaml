@@ -1,0 +1,21 @@
+model: pika
+source_name: Pika create plugin
+source_url: https://github.com/Pika-Labs/pika-create-plugin/tree/2210616c3b947bd167d7ac24038015f597f74d5b
+license: MIT
+license_url: https://github.com/Pika-Labs/pika-create-plugin/blob/2210616c3b947bd167d7ac24038015f597f74d5b/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: pika-create-plugin-001
+  title: Surreal editorial portrait in a flower meadow
+  title_zh: 花海草甸上的超现实时装肖像
+  category: worlds
+  styles:
+  - surreal
+  - photoreal
+  techniques: []
+  note: 'Pika''s house style: editorial prose naming wardrobe, props, grade and framing, closed with clean-plate exclusions.'
+  note_zh: Pika 的写法：像杂志文案一样细写服装、道具、调色和构图，最后用排除项保证画面干净。
+  url: https://github.com/Pika-Labs/pika-create-plugin/blob/2210616c3b947bd167d7ac24038015f597f74d5b/plugins/pika/skills/prompt-video/references/pika-2.5.md?plain=1#L13
+  prompt: A surreal high-fashion full-figure portrait of a striking model with short cropped spiky black hair, seated on the mossy overgrown limbs of a twisting sculptural branch in a mountain meadow under a vivid blue sky with puffy white clouds. She wears a chartreuse-green knit mini turtleneck dress with matching long gloves, layered pearl necklaces, tall white knee socks and silver heeled shoes. Around her float oversized felted-wool flowers in coral, salmon and dusty pink on thorned vines. Clear silhouette, editorial and painterly, saturated and dreamlike. Warm analog film grade, lifted milky blacks, pigmented (not neon) midtones, fine 35mm grain and halation, premium retro-futurist creative-studio look. Square 1:1 composition. No text, no logos, no wordmarks, no watermarks.
+  prompt_zh: 一幅超现实的高级时装全身肖像：一位气质出众的模特，留着利落的黑色刺状短发，坐在高山草甸上一根扭曲如雕塑、爬满青苔的树枝上，头顶是湛蓝天空和蓬松白云。她穿黄绿色针织高领迷你裙，配同色长手套、层叠珍珠项链、白色长筒袜和银色高跟鞋。超大的羊毛毡花朵——珊瑚色、三文鱼色和灰粉色——缀在带刺藤蔓上，漂浮在她周围。轮廓清晰，兼具杂志大片与绘画感，色彩饱满、如梦似幻。温暖的模拟胶片调色，提亮的乳白暗部，浓郁而不荧光的中间调，细腻的 35mm 颗粒与光晕，高级复古未来主义创意工作室风格。1:1 方形构图。无文字、无 logo、无字标、无水印。

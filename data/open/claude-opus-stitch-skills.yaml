@@ -1,0 +1,21 @@
+model: claude-opus
+source_name: Google Stitch skills
+source_url: https://github.com/google-labs-code/stitch-skills
+license: Apache-2.0
+license_url: https://github.com/google-labs-code/stitch-skills/blob/main/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: claude-opus-stitch-skills-001
+  title: App walkthrough video built from design screens
+  title_zh: 用设计稿界面做应用演示视频
+  category: launch
+  styles:
+  - motion
+  techniques:
+  - reference
+  note: Points the agent at an existing design project, so the screens come from the source instead of being described.
+  note_zh: 直接指向现有设计项目取界面，而不是用文字去描述画面。
+  url: https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-build/skills/remotion/SKILL.md?plain=1#L359-L360
+  prompt: "Look up the screens in my Stitch project \"Calculator App\" and build a remotion video \nthat shows a walkthrough of the screens."
+  prompt_zh: 查看我的 Stitch 项目“Calculator App”里的各个界面，做一支 remotion 视频，逐屏演示一遍。

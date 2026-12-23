@@ -1,0 +1,34 @@
+model: boreal
+source_name: Creatify ad agent skill
+source_url: https://github.com/creatify-ai/creatify-ad-agent-skill/tree/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent
+license: MIT
+license_url: https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: boreal-creatify-skill-001
+  title: Keep a web page perfectly still on screen
+  title_zh: 让网页画面完全静止
+  category: launch
+  styles: []
+  techniques:
+  - reference
+  note: For showing a real web page in an ad, a long list of what must not happen keeps the interface untouched.
+  note_zh: 广告里展示真实网页时，用一长串“不许发生”的清单让界面保持原样。
+  url: https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/product-fidelity.md?plain=1#L13
+  prompt: flat, perfectly static screen capture of this exact page; nothing moves or changes; no people, no room, no reflections, no added graphics, no cursor, no typing
+  prompt_zh: 原样呈现本页面的平面录屏，画面完全静止；没有任何东西移动或变化；没有人、没有房间、没有反光、没有额外添加的图形、没有光标、没有打字
+- id: boreal-creatify-skill-002
+  title: Dolly push-in that never moves the product
+  title_zh: 只推镜头、产品不动
+  category: launch
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  note: 'A product-motion template: move the camera, not the product, and name the detail to push toward (<detail> is a slot).'
+  note_zh: 产品运镜模板：动镜头不动产品，并指明推向哪个细节（<detail> 是待填项）。
+  url: https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/dynamism.md?plain=1#L17
+  prompt: Smooth continuous dolly push-in toward <detail>, visible parallax, the product itself does not move or change
+  prompt_zh: 镜头朝<detail>平滑连续地推近，视差明显，产品本身不移动也不变化

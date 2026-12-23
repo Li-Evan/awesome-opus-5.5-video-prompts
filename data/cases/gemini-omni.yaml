@@ -892,3 +892,185 @@ entries:
     bookmarks: 1292
     likes: 1195
     views: 80867
+- id: strength04_x-801458
+  model: gemini-omni
+  version: ''
+  category: launch
+  mode: image
+  access: partial
+  title: Frying pan commercial built from a storyboard sheet
+  title_zh: 按分镜板做出的平底锅广告
+  url: https://x.com/Strength04_X/status/2078516405251801458
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-07-18'
+  description: A vertical kitchen ad shows a non-stick pan in close-up, fries an egg and flips the pan to reveal its base. GPT Image 2 laid out an eight-frame storyboard and Gemini Omni Flash made the video.
+  description_zh: 竖屏厨房广告：不粘锅特写、煎蛋、翻转露出锅底。先用 GPT Image 2 排出八格分镜板，再交给 Gemini Omni Flash 生成视频。
+  craft: Draft the whole ad as one storyboard image first, so shot order and product framing are settled before any video is generated.
+  craft_zh: 先把整条广告画成一张分镜图，镜头顺序和产品构图定好了再生成视频。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - structured
+  - vertical
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2078516364617412608/img/3ZkDsLc3WJdQHPwF.jpg
+    video: https://video.twimg.com/amplify_video/2078516364617412608/vid/avc1/320x568/I42qmL0C5dWezKO7.mp4?tag=29
+    duration: 19
+    width: 576
+    height: 1024
+    video_hd: https://video.twimg.com/amplify_video/2078516364617412608/vid/avc1/576x1024/AY9vbZvo0czRnlKH.mp4?tag=29
+  metrics:
+    bookmarks: 772
+    likes: 590
+    views: 36803
+- id: strength04_x-111843
+  model: gemini-omni
+  version: '1.1'
+  category: launch
+  mode: image
+  access: partial
+  title: Coconut water ad with condensation and splashing shells
+  title_zh: 水珠与椰壳飞溅的椰子水广告
+  url: https://x.com/Strength04_X/status/2094760813794111843
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-09-01'
+  description: A chilled bottle, its cap, flying coconut pieces and droplets fill a vertical beverage spot planned as an eight-scene storyboard. The creator used Nano Banana 2 and Gemini Omni Flash 1.1.
+  description_zh: 冰镇瓶身、瓶盖、飞起的椰壳和水花组成一条竖屏饮料广告，按八个场景的分镜板规划。作者用 Nano Banana 2 和 Gemini Omni Flash 1.1 制作。
+  craft: Keep the product as the hero of every storyboard panel, then generate from that sheet so the label and shape hold.
+  craft_zh: 分镜里每一格都让产品当主角，再照着这张板生成，瓶身和标签不容易跑偏。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - structured
+  - vertical
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094760684235988992/img/7mUMfjmVJ1sdE5XG.jpg
+    video: https://video.twimg.com/amplify_video/2094760684235988992/vid/avc1/320x568/yu8x6RucqZZP235Y.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2094760684235988992/vid/avc1/720x1280/cDPvskEIBCxsRBN4.mp4?tag=29
+  metrics:
+    bookmarks: 667
+    likes: 663
+    views: 48946
+- id: tanglele0318-092250
+  model: gemini-omni
+  version: '1.2'
+  category: history
+  mode: image
+  access: none
+  title: Misty nature shots captioned with Chinese solar terms
+  title_zh: 配节气题字的烟雨自然短片
+  url: https://x.com/tanglele0318/status/2130304376246092250
+  author: tanglele0318
+  author_name: 木渡川
+  platform: x
+  date: '2026-12-08'
+  description: Wet tea leaves, windblown branches and a dusk lake crossed by birds appear with calligraphy naming seasonal terms. An Opus 5.5 bot directed Google Flow, using Nano Banana 2.1 stills, Omni 1.2 Flash video and Lyria music.
+  description_zh: 带水珠的茶叶、风中枝条、暮色湖面上掠过的飞鸟，配节气题字。Opus 5.5 驱动的 Bot 调度 Google Flow：Nano Banana 2.1 出静帧，Omni 1.2 Flash 生视频，Lyria 配乐。
+  craft: Cut a fixed-tempo music master before generating picture, and have a second model blind-review the storyboard.
+  craft_zh: 先把配乐剪成定拍母带，再去生成画面；分镜另请一个模型盲审。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - flow
+  - nano-banana
+  - lyria
+  - ffmpeg
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130299651203178496/img/hEygATt75mDquM67.jpg
+    video: https://video.twimg.com/amplify_video/2130299651203178496/vid/avc1/480x270/iuetw8S9dNWCX6-I.mp4?tag=29
+    duration: 64
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2130299651203178496/vid/avc1/1280x720/T1s7fNYA81I3-g8W.mp4?tag=29
+  metrics:
+    bookmarks: 324
+    likes: 234
+    views: 18240
+- id: strength04_x-944937
+  model: gemini-omni
+  version: Flash
+  category: social
+  mode: image
+  access: partial
+  title: Miniature luxury treehouse built up piece by piece
+  title_zh: 树枝上一步步搭成迷你豪华树屋
+  url: https://x.com/Strength04_X/status/2086643354385944937
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-08-10'
+  description: A tiny wooden cabin takes shape on a branch, from bare framing and a spirit level to shingles, painted siding and lit windows, with fingers placing details. Stills came from Nano Banana 2 and motion from Gemini Omni Flash.
+  description_zh: 树枝上一座迷你小木屋逐步成形：先是木框架和水平尺，再铺木瓦、刷外墙、点亮窗灯，手指像做模型一样摆放细节。静帧用 Nano Banana 2 生成，动画用 Gemini Omni Flash。
+  craft: Show a miniature build in clear stages and let real-looking fingers give the sense of scale.
+  craft_zh: 分阶段呈现微缩搭建，让手指入画当比例尺。
+  styles:
+  - photoreal
+  - stopmotion
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086643004144828416/img/SVLu_dQVDmQ7ReY_.jpg
+    video: https://video.twimg.com/amplify_video/2086643004144828416/vid/avc1/480x270/EAslcv7IHoZQKMuF.mp4?tag=29
+    duration: 58
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2086643004144828416/vid/avc1/1280x720/62d2xNDRuRszMRa3.mp4?tag=29
+  metrics:
+    bookmarks: 461
+    likes: 517
+    views: 29659
+- id: xiaokooeye-630895
+  model: gemini-omni
+  version: ''
+  category: worlds
+  mode: text
+  access: partial
+  title: A cloud woman swings above the mountain peaks
+  title_zh: 云做的女子在雪山之上荡秋千
+  url: https://x.com/XiaoKooeye/status/2085747183446630895
+  author: XiaoKooeye
+  author_name: Xiao Yang
+  platform: x
+  date: '2026-08-07'
+  description: A figure sculpted from cloud sits on a rope swing high over snowy peaks and cradles a floating bubble, then a white bird takes off from her hands and flies toward the sun. It was generated from text alone with Gemini Omni, with the prompt left in the comments.
+  description_zh: 由云雾塑成的女子坐在高悬雪峰之上的秋千上，捧住飘来的气泡，随后一只白鸟从她手中飞起，飞向太阳。创作者用 Gemini Omni 文生视频完成，提示词放在评论里。
+  craft: Make the character out of the setting's own material, here cloud, so the fantasy stays coherent with the sky.
+  craft_zh: 让角色由环境本身的材质构成，云做的人与天空自然融为一体。
+  styles:
+  - surreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085747104887296000/img/3w6DUV3WNpI-NsO0.jpg
+    video: https://video.twimg.com/amplify_video/2085747104887296000/vid/avc1/480x270/863ddUs_MJZHzl6u.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2085747104887296000/vid/avc1/1280x720/Iw3N3KbYf4Yrzdtr.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 17
+    views: 6177

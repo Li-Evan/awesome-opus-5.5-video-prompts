@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/odyssey.html">
 <meta property="og:title" content="Odyssey-3 video prompts, examples and specs">
 <meta property="og:description" content="Odyssey&#x27;s real-time world model. Describe a scene, move through it with keys and mouse, and change what happens by typing while it runs.">
-<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2108718267296624640/img/dz4lyImpYTjbJEII.jpg">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2111589052428500992/img/CH3YgAYosD6Iyh_Y.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
@@ -34,15 +34,41 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <main class="w">
 <h1>Odyssey-3</h1>
 <p class="sum">Odyssey&#x27;s real-time world model. Describe a scene, move through it with keys and mouse, and change what happens by typing while it runs.</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=odyssey">See the case in the gallery</a><a href="https://documentation.api.odyssey.systems/interaction-tips" target="_blank" rel="noopener">Official guide ↗</a><a href="https://odyssey.systems/meet-odyssey-3" target="_blank" rel="noopener">Odyssey-3 ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=odyssey">See all in the gallery: 6 cases + 2 official samples</a><a href="https://documentation.api.odyssey.systems/interaction-tips" target="_blank" rel="noopener">Official guide ↗</a><a href="https://odyssey.systems/meet-odyssey-3" target="_blank" rel="noopener">Odyssey-3 ↗</a></div>
 <table><tr><td>Latest</td><td>3</td></tr><tr><td>Released</td><td>2026-10-08</td></tr><tr><td>Where to use</td><td>Web research preview; API</td></tr><tr><td>Pricing</td><td>Web preview is free</td></tr><tr><td>Clip length</td><td>Live; API streams up to 150 s</td></tr><tr><td>Resolution</td><td>832×480; Pro 1280×720</td></tr><tr><td>Inputs</td><td>Text only, Image to video</td></tr></table>
 <p class="sum">Comes as Odyssey-3, Pro and Flash. The linked tips were written for Odyssey-2 Pro.</p>
 <h2>How to prompt Odyssey-3</h2>
 <div class="pre"><button type="button">Copy</button><span>[Subject] [action or state] in [environment]. [Style]. [Camera position and movement], [framing], [lens]. [Lighting].</span></div>
 <h3>Do</h3><ul><li>Open with subject, action and environment, plus style, camera and lighting.</li><li>Mid-stream, describe a state (&quot;is wearing glasses&quot;), not a one-off action.</li></ul>
 <h3>Avoid</h3><ul><li>Mid-stream action verbs like &quot;puts on glasses&quot;; the action can loop.</li></ul>
-<h2>Community cases (1)</h2>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Sleeping cat script with timed wake-up prompts</summary><div class="pre"><button type="button">Copy</button><span>prompt: &quot;A cat sleeping on a couch&quot;
+portrait: true
+duration: 10s
+
+interactions:
+  - time: 3s
+    prompt: &quot;The cat wakes up and looks around&quot;
+  - time: 6s
+    prompt: &quot;The cat stretches and yawns&quot;</span></div><p><small>Odyssey Python client examples · MIT · <a href="https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/simulate/main.py#L515" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Robot dance script with two timed moves</summary><div class="pre"><button type="button">Copy</button><span>image: ./robot.jpg
+prompt: &quot;Robot starts dancing&quot;
+portrait: false
+duration: 10s
+output: robot_dance.mp4
+
+interactions:
+  - time: 3s
+    prompt: &quot;Robot does a spin move&quot;
+  - time: 6s
+    prompt: &quot;Robot strikes a dramatic pose&quot;</span></div><p><small>Odyssey Python client examples · MIT · <a href="https://github.com/odysseyml/odyssey-python-client-example/blob/0236dd738551f1fa584b9092fe019e74c38ed313/headless/main.py#L331" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>Community cases (6)</h2>
 <div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-749616"><img src="https://pbs.twimg.com/amplify_video_thumb/2111589052428500992/img/CH3YgAYosD6Iyh_Y?format=webp&amp;name=small" alt="" loading="lazy"><b>Fruit fly brain flies through an imagined harbor</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-17</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-323436"><img src="https://pbs.twimg.com/amplify_video_thumb/2108238087646248960/img/HATBq77ObTurHJJX?format=webp&amp;name=small" alt="" loading="lazy"><b>Exploring everyday scenes with live keyboard control</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-267799"><img src="https://pbs.twimg.com/amplify_video_thumb/2115534074559565824/img/GrMZueDujXJ-224L?format=webp&amp;name=small" alt="" loading="lazy"><b>Steering a rabbit, a dog and a shark dive live</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-28</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-767163"><img src="https://pbs.twimg.com/amplify_video_thumb/2108231202343899136/img/Z-mP3Hl-kdZe-nPz?format=webp&amp;name=small" alt="" loading="lazy"><b>An AI agent pursues goals inside generated scenes</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=odysseyml-592009"><img src="https://pbs.twimg.com/amplify_video_thumb/2108235797094940674/img/VczZfZMOXvYWNDyN?format=webp&amp;name=small" alt="" loading="lazy"><b>Playing a koala, dragon and beaver live</b><small>@odysseyml · <span style="white-space:nowrap">2026-10-08</span> · maker demo</small></a>
 <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cfryant-963548"><img src="https://pbs.twimg.com/amplify_video_thumb/2108718267296624640/img/dz4lyImpYTjbJEII?format=webp&amp;name=small" alt="" loading="lazy"><b>Endless drawers of 90s relics in a world model</b><small>@cfryant · <span style="white-space:nowrap">2026-10-10</span></small></a>
 </div>
 <footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>

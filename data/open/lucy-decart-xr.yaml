@@ -1,0 +1,53 @@
+model: lucy
+source_name: Decart XR for Quest
+source_url: https://github.com/DecartAI/Decart-XR/tree/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f
+license: MIT
+license_url: https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: lucy-decart-xr-001
+  title: Add a parrot on the shoulder
+  title_zh: 肩头添一只绿鹦鹉
+  category: remix
+  styles: []
+  techniques: []
+  note: An added object gets a colour, a position and a small behaviour so it looks alive.
+  note_zh: 新增物体写清颜色、位置和一个小动作，看起来才像活的。
+  url: https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L155
+  prompt: Add a parrot with bright green feathers sitting on the person's shoulder, tilting its head curiously.
+  prompt_zh: 在人物肩头加一只羽毛鲜绿的鹦鹉，好奇地歪着脑袋。
+- id: lucy-decart-xr-002
+  title: Icy platinum hair with metallic sheen
+  title_zh: 换成冰感铂金发色
+  category: remix
+  styles: []
+  techniques: []
+  note: A hair-colour edit specifies the shade and how it catches the light.
+  note_zh: 改发色时写清色调和反光质感。
+  url: https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L156
+  prompt: Change the hair color to icy platinum blonde, shimmering with metallic sheen.
+  prompt_zh: 把发色改成冰感铂金色，闪着金属般的光泽。
+- id: lucy-decart-xr-003
+  title: Swap a uniform for knight armour
+  title_zh: 制服换成骑士盔甲
+  category: remix
+  styles:
+  - fantasy
+  techniques: []
+  note: 'Names the garment to replace and adds material details: reflections and engraving.'
+  note_zh: 点名要替换的衣物，并补充反光、雕纹等材质细节。
+  url: https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L157
+  prompt: Change the uniform to a medieval knight's armor with metallic reflections and engraved details.
+  prompt_zh: 把制服换成带金属反光和雕刻细节的中世纪骑士盔甲。
+- id: lucy-decart-xr-004
+  title: Worn leather biker jacket swap
+  title_zh: 换上磨旧的机车皮衣
+  category: remix
+  styles: []
+  techniques: []
+  note: Goes beyond the garment to its wear, attitude and the sky it should sit under.
+  note_zh: 不止写衣服，还写磨损感、气质和与之相配的天色。
+  url: https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L158
+  prompt: Change the jacket to a leather biker jacket with silver zippers and worn textures, making it look rugged and rebellious under a cloudy sky.
+  prompt_zh: 把外套换成带银色拉链和磨旧质感的皮质机车夹克，让它在阴云天空下显得粗犷叛逆。

@@ -1,0 +1,53 @@
+model: wan
+source_name: MultiShotMaster (Kling Team research, built on Wan 2.1)
+source_url: https://github.com/KlingAIResearch/MultiShotMaster/tree/1df812dda262639e4a3ca6e4a1da9000b0a8e124
+license: Apache-2.0
+license_url: https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/LICENSE.txt
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: wan-multishotmaster-001
+  title: Five-shot castle wizard ritual outline
+  title_zh: 五镜头城堡巫师仪式
+  category: story
+  styles:
+  - fantasy
+  techniques:
+  - multishot
+  - structured
+  note: 'The short user-side input before recaptioning: global scene and style, then one action per numbered shot.'
+  note_zh: 改写前的用户简版输入：先给全局场景和风格，再让每个编号镜头只写一个动作。
+  url: https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/infer_multishot_with_recaption_example.py#L66
+  prompt: 'Global scene: Medieval Castle Magic Ritual. Global style: Moonlit magic, medieval gothic. Shot 1: The wizard stands in the moonlit castle courtyard, surrounded by ancient oil lamps. Shot 2: The wizard raises the staff, its crystal tip emitting blue light. Shot 3: The crystal''s light intensifies, forming a complex magical circle. Shot 4: The wizard plants the staff, cracks spreading across the ground. Shot 5: An energy vortex forms above as the staff illuminates the entire courtyard.'
+  prompt_zh: 全局场景：中世纪城堡的魔法仪式。整体风格：月光下的魔法、中世纪哥特。镜头 1：巫师站在月光照耀的城堡庭院里，周围摆着古老的油灯。镜头 2：巫师举起法杖，杖顶水晶发出蓝光。镜头 3：水晶的光越来越强，形成复杂的魔法阵。镜头 4：巫师将法杖插入地面，裂纹向四周蔓延。镜头 5：上空形成能量漩涡，法杖照亮整个庭院。
+- id: wan-multishotmaster-002
+  title: Kitchen scene with woman and tabby cat
+  title_zh: 厨房里的女子与橘猫五镜头
+  category: social
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - structured
+  - camera
+  note: Defines numbered subjects once in a global caption, then writes each shot's action, background and camera with the same labels.
+  note_zh: 全局描述里把主体编号定义一次，之后每个镜头都用同一编号写动作、背景和机位。
+  url: https://github.com/KlingAIResearch/MultiShotMaster/blob/1df812dda262639e4a3ca6e4a1da9000b0a8e124/toy_cases/toy_captions/test_case_4.json#L1-L8
+  prompt: |-
+    {
+        "global_caption": "Subject 1: A woman with shoulder-length brown hair wears a red, white, and black horizontally striped shirt and a dark skirt. Subject 2: A fluffy orange tabby cat with bright amber eyes, pink nose, and distinctive dark stripes across its round, chubby face. The whole scene takes place in a retro-style kitchen with patterned wallpaper and white cabinets. The visual style is modern television production, featuring clear imagery and naturalistic representation.",
+        "shot0": "Subject 1 walks into the kitchen from the left, holding plates. She places a plate on the counter by the sink, then picks up food from it with a focused expression. The retro-style kitchen background includes a stove with pots, a sink with dishes, and patterned wallpaper. The camera is static, capturing Subject 1 from a side angle as she performs her actions.",
+        "shot1": "Subject 1 is standing and moving slightly in a retro-style kitchen, holding a plate and appearing to be washing or handling dishes near the sink. She then moves towards a counter by the window, placing an item down. The background features patterned wallpaper, white cabinets, and a window revealing an outdoor fire escape. The camera remains static, providing a medium shot of Subject 1 and the kitchen.",
+        "shot2": "Subject 1 is looking down with a focused and slightly smile expression. The background reveals a retro-style kitchen featuring white cabinets and patterned wallpaper. The camera remains static, capturing Subject 1 in a medium close-up shot.",
+        "shot3": "Subject 2 is sitting on the ground, looking up at the camera. The camera is static, providing a close-up, overhead view of Subject 2. The background shows a patterned floor and the base of a white cabinet, consistent with a retro-style kitchen.",
+        "shot4": "Subject 1 is crouching on the ground and petting Subject 2. Subject 1 is looking at Subject 2 and smiling. The background shows the body of a white cabinet, consistent with a retro-style kitchen. The camera remains static, providing a close-up view of Subject 1 and Subject 2."
+    }
+  prompt_zh: |-
+    {
+        "global_caption": "主体 1：一位齐肩棕发的女子，穿红白黑横条纹上衣和深色裙子。主体 2：一只毛茸茸的橘色虎斑猫，琥珀色眼睛明亮，粉鼻子，圆胖的脸上有醒目的深色条纹。整个场景发生在一间复古风格的厨房，有花纹壁纸和白色橱柜。视觉风格是现代电视制作，画面清晰，呈现自然写实。",
+        "shot0": "主体 1 端着盘子从左侧走进厨房。她把一个盘子放在水槽边的台面上，然后神情专注地从盘里拿起食物。复古厨房的背景里有放着锅的炉灶、堆着碗碟的水槽和花纹壁纸。镜头固定，从侧面拍下主体 1 的动作。",
+        "shot1": "主体 1 站在复古厨房里微微走动，手里拿着盘子，像是在水槽边洗碗或收拾碗碟。接着她走向窗边的台面，把一样东西放下。背景是花纹壁纸、白色橱柜，以及一扇能看到室外防火梯的窗户。镜头保持固定，给出主体 1 与厨房的中景。",
+        "shot2": "主体 1 低头，神情专注、略带笑意。背景是有白色橱柜和花纹壁纸的复古厨房。镜头保持固定，以中近景拍摄主体 1。",
+        "shot3": "主体 2 坐在地上，抬头看着镜头。镜头固定，俯拍主体 2 的特写。背景是花纹地板和白色橱柜的底部，与复古厨房一致。",
+        "shot4": "主体 1 蹲在地上抚摸主体 2。主体 1 看着主体 2 微笑。背景是白色橱柜的柜身，与复古厨房一致。镜头保持固定，给出主体 1 和主体 2 的特写。"
+    }

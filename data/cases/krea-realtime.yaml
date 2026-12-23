@@ -44,8 +44,8 @@ entries:
   author_name: Erwann Millon
   platform: x
   date: '2025-10-13'
-  description: Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained; the webcam-restyle, forest-drift and knight clips are separate videos.
-  description_zh: 在双色画布上拖动一个红色椭圆，旁边生成画面里的红色跑车就慢半拍地跟着在赛道上走。Krea 研究员在发布前一周贴出这段，称是自己训练的 14B 实时视频模型；摄像头换风格、林间漂移和骑士奔驰是另外几段视频。
+  description: Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained.
+  description_zh: 在双色画布上拖动一个红色椭圆，旁边生成画面里的红色跑车就慢半拍地跟着在赛道上走。Krea 研究员在发布前一周贴出这段，称是自己训练的 14B 实时视频模型。
   craft: A crude shape on a canvas is enough of a live control signal to steer a photoreal subject.
   craft_zh: 画布上一个粗糙色块就足以当实时控制信号，驱动写实主体的位置。
   styles:
@@ -95,3 +95,36 @@ entries:
     bookmarks: 2
     likes: 6
     views: 919
+- id: ericxtang-136165
+  model: krea-realtime
+  version: 14B
+  category: social
+  mode: text
+  access: none
+  title: Real-time puppy with and without style LoRA
+  title_zh: 实时生成小狗，加风格 LoRA 前后对比
+  url: https://x.com/ericxtang/status/1997722690921136165
+  author: ericxtang
+  author_name: Eric
+  platform: x
+  date: '2025-12-07'
+  description: A puppy sits on a grassy hill in two side-by-side versions, the right one restyled into a rounded cartoon look. The creator ran Krea Realtime 14B with a Pixar-like style LoRA inside Daydream Scope.
+  description_zh: 草坡上的小狗左右两版对照，右边变成了圆润的卡通风。作者在 Daydream Scope 里用 Krea Realtime 14B 套了一个皮克斯风 LoRA。
+  craft: Show the plain and LoRA-styled takes of one scene side by side so the effect is unmistakable.
+  craft_zh: 同一场景的原版和套 LoRA 版并排放，风格变化一目了然。
+  styles:
+  - cg3d
+  techniques:
+  - compare
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN.jpg
+    video: https://video.twimg.com/amplify_video/1997722014967058432/vid/avc1/480x270/QpgfIlq-vLJ-HtBw.mp4?tag=21
+    duration: 14
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1997722014967058432/vid/avc1/1280x720/zvCp-v0eKb23_7KP.mp4?tag=21
+  metrics:
+    bookmarks: 2
+    likes: 11
+    views: 620

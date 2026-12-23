@@ -64,6 +64,28 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 [HappyHorse ↗](https://www.happyhorse.com)
 
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 天台上打招呼的樱色少女
+
+HappyHorse 公式：场景、主体、动作、带声线标签的台词、声音，最后写哪些不能变。
+
+```text
+昼休みの学校の屋上、青空と白い雲、風が心地よい。
+桜色のロングヘアの少女がフェンスに寄りかかり、こちらを見て笑っている。
+
+少女が手を振り、カメラがゆっくり寄る。
+[少女、ネイティブな日本語、明るく元気な若い女性声、嬉しそう] 言う：
+「ねえ！来てくれたんだ！」
+
+背景に風の音、遠くで校庭のざわめき、明るいピアノの BGM。
+映画級質感、キャラの顔・髪・制服が変わらない。
+```
+
+<sub>[Alibaba Cloud Model Studio skills](https://github.com/modelstudioai/skills/blob/4945a1b823a33f47615b18abcd87e9d7f8623389/skills/happyhorse-prompt-studio/SKILL.md?plain=1#L412) · [Apache-2.0](https://github.com/modelstudioai/skills/blob/4945a1b823a33f47615b18abcd87e9d7f8623389/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
 ## 社区案例（16）
 
 ### 🎬 故事与短片

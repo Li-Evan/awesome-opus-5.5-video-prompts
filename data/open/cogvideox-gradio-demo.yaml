@@ -1,0 +1,21 @@
+model: cogvideox
+source_name: CogVideo Gradio demo prompt-enhancer examples
+source_url: https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/inference/gradio_composite_demo/app.py
+license: Apache-2.0
+license_url: https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: cogvideox-gradio-demo-001
+  title: Beach woman caption grown from six words
+  title_zh: 从六个词扩写出的海滩女子
+  category: story
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  note: 'The CogVideoX demo''s example of expanding "a girl is on the beach": outfit and setting first, then Moments later, Then and Finally.'
+  note_zh: CogVideoX 演示里把 “a girl is on the beach” 扩写成长描述的范例：先写穿着和场景，再用 Moments later、Then、Finally 推进。
+  url: https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/inference/gradio_composite_demo/app.py#L189
+  prompt: A radiant woman stands on a deserted beach, arms outstretched, wearing a beige trench coat, white blouse, light blue jeans, and chic boots, against a backdrop of soft sky and sea. Moments later, she is seen mid-twirl, arms exuberant, with the lighting suggesting dawn or dusk. Then, she runs along the beach, her attire complemented by an off-white scarf and black ankle boots, the tranquil sea behind her. Finally, she holds a paper airplane, her pose reflecting joy and freedom, with the ocean's gentle waves and the sky's soft pastel hues enhancing the serene ambiance.
+  prompt_zh: 一位容光焕发的女子站在空无一人的海滩上，张开双臂，身穿米色风衣、白色衬衫、浅蓝牛仔裤和时髦短靴，背景是柔和的天空与大海。片刻之后，她正转圈到一半，双臂欢快扬起，光线像是黎明或黄昏。接着她沿着海滩奔跑，装束配上米白色围巾和黑色踝靴，身后是宁静的大海。最后她手持一架纸飞机，姿态透着喜悦与自由，轻柔的海浪和天空淡淡的粉彩色调让氛围更显恬静。

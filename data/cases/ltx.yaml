@@ -425,3 +425,116 @@ entries:
     bookmarks: 706
     likes: 1198
     views: 49320
+- id: taku_studio-068571
+  model: ltx
+  version: '2.5'
+  category: music
+  mode: image
+  access: none
+  title: Torn-paper collage music video with a dancer
+  title_zh: 撕纸拼贴风歌舞 MV
+  url: https://x.com/taku_studio/status/2120487739800068571
+  author: taku_studio
+  author_name: TAKU
+  platform: x
+  date: '2026-11-11'
+  description: A woman dances among layers of torn coloured paper while lyrics and cut-out figures fill the frame, with one scene of hands laying picture cards on a table. It combines Midjourney images, LTX-2.5 and Blender video and a Suno song, with lyrics and editing by Claude Opus 5.5 and Fable 5.2.
+  description_zh: 女子在层层撕纸背景前起舞，多语歌词和剪纸人物铺满画面，其中一幕是几只手在桌上摆图片卡。图像出自 Midjourney，视频用 LTX-2.5 和 Blender，歌曲由 Suno 生成，作词和剪辑交给 Claude Opus 5.5 与 Fable 5.2。
+  craft: Commit a whole music video to one material, torn paper, and rearrange it verse by verse.
+  craft_zh: 整支 MV 只用撕纸一种质感，每一段换一种拼法。
+  styles:
+  - illustration
+  - surreal
+  tools:
+  - midjourney
+  - suno
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120487637438148608/img/kDT5mMsEWcjkLuX1.jpg
+    video: https://video.twimg.com/amplify_video/2120487637438148608/vid/avc1/480x270/nc7oeXYN-3T_tnFo.mp4?tag=29
+    duration: 185
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120487637438148608/vid/avc1/1280x720/Gxn91tMlirgEbTY2.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 123
+    views: 32487
+- id: nakazakifam-984210
+  model: ltx
+  version: '2.3'
+  category: ugc
+  mode: image
+  access: none
+  title: AI avatar video podcast with test inserts
+  title_zh: 数字人视频播客穿插测试对比
+  url: https://x.com/nakazakifam/status/2111929310256984210
+  author: nakazakifam
+  author_name: 中崎工房 | AIで1時間の仕事を5分で終わらせる人
+  platform: x
+  date: '2026-10-18'
+  description: A host in white talks into a studio mic while comparison images, test numbers and bold captions cut in. The two-avatar show combines LTX-2.3, GPT-Image-2.5 and synthetic voices with Opus 5.5; the creator found eye lines and face consistency a little tricky.
+  description_zh: 白衣主持人对着话筒聊天，画面插入对比图、测试编号和大字标题。这档双数字人节目由 Opus 5.5 串起 LTX-2.3、GPT-Image-2.5 和语音合成；作者说视线和脸部一致性有点难控。
+  craft: Cut stills, numbers and headline text into avatar shots so a talking format stays watchable.
+  craft_zh: 在数字人镜头里穿插图例、编号和大标题，对话类视频才耐看。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  tools:
+  - gpt-image
+  - elevenlabs
+  - tts
+  - hyperframes
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111929028416331776/img/uAfNsYzKkYz83nHl.jpg
+    video: https://video.twimg.com/amplify_video/2111929028416331776/vid/avc1/480x270/rEZAwCrhDFRpGw7h.mp4?tag=29
+    duration: 124
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111929028416331776/vid/avc1/1280x720/cYmXR-dHT9RsWr8r.mp4?tag=29
+  metrics:
+    bookmarks: 370
+    likes: 335
+    views: 64409
+- id: nakazakifam-036905
+  model: ltx
+  version: '2.3'
+  category: ugc
+  mode: image
+  access: none
+  title: Two AI hosts run a multilingual video podcast
+  title_zh: 两个 AI 主播的多语言视频播客
+  url: https://x.com/nakazakifam/status/2115421296662036905
+  author: nakazakifam
+  author_name: 中崎工房 | AIで1時間の仕事を5分で終わらせる人
+  platform: x
+  date: '2026-10-28'
+  description: Two generated women talk at microphones about whether AI avatars make money, switching among Japanese, English, Korean and Spanish with stat overlays. LTX-2.3 lip-syncs GPT-Image-2.5 stills to ElevenLabs voices, with Opus 5.5 handling script and edit.
+  description_zh: 两个 AI 生成的女主播对着麦克风聊 AI 虚拟人能不能赚钱，中途切换英语、韩语和西班牙语，画面叠数据卡。GPT-Image-2.5 出图、LTX-2.3 对口型、ElevenLabs 配音，Opus 5.5 写稿剪辑。
+  craft: Add an automatic pass that corrects eye-line drift between the two hosts before final assembly.
+  craft_zh: 成片前加一步自动修正视线偏移，双人对话才对得上眼。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  tools:
+  - gpt-image
+  - elevenlabs
+  - hyperframes
+  - codex
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115408391342370816/img/kWbKehDkPBgrZ9Z2.jpg
+    video: https://video.twimg.com/amplify_video/2115408391342370816/vid/avc1/480x270/KydgGVyzOrp5nVDQ.mp4?tag=29
+    duration: 132
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115408391342370816/vid/avc1/1280x720/XP_3brzd4u8MWPv5.mp4?tag=29
+  metrics:
+    bookmarks: 183
+    likes: 137
+    views: 95641

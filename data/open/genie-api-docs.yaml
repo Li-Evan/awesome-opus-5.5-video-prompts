@@ -1,0 +1,142 @@
+model: genie
+source_name: Gemini API Genie 4 docs
+source_url: https://aistudio.google.com/docs/genie-prompting
+license: CC-BY-4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: genie-api-docs-001
+  title: Red lever launches the spaceship into hyperspace
+  title_zh: 拉下红色拉杆，飞船进入超空间
+  category: game
+  styles:
+  - cyber
+  techniques: []
+  note: A dormant 'Rule:' clause ties a distant object to a world change that the player triggers later.
+  note_zh: '用 Rule: 子句埋下因果：远处的物体被玩家触发后，世界随之改变。'
+  url: https://aistudio.google.com/docs/genie-prompting#causal-world-rules
+  prompt: 'A spaceship bridge with a big red lever on a console far away from me. Rule: Pulling the red lever makes the stars outside the window stretch into bright hyperspace streaks.'
+  prompt_zh: 一座飞船舰桥，离我很远的控制台上有一根红色大拉杆。规则：拉动红色拉杆会让窗外的星星拉伸成明亮的超空间光带。
+- id: genie-api-docs-002
+  title: Red door, waiting clown and confetti burst
+  title_zh: 红门、等待的小丑与彩纸爆发
+  category: game
+  styles: []
+  techniques: []
+  note: Chains two rules, keeping triggers far away and telling the character to wait so nothing fires early.
+  note_zh: 串联两条规则；触发物放得很远、让角色原地等待，避免提前触发。
+  url: https://aistudio.google.com/docs/genie-prompting#causal-world-rules
+  prompt: 'First-person POV in a long stone hallway with a heavy red wooden door far away from me at the end of the corridor. Rule: Opening the red door reveals a smiling clown standing far away from me who waits until a rule is triggered. Rule: Approaching the clown makes colorful paper confetti burst from the ceiling with crisp rustling paper sounds.'
+  prompt_zh: 第一人称视角，身处一条长长的石廊，走廊尽头离我很远的地方有一扇厚重的红色木门。规则：打开红门会露出一个面带笑容的小丑，他站在离我很远的地方，一直等到规则被触发。规则：靠近小丑会让彩色纸屑从天花板喷涌而下，伴随清脆的纸张沙沙声。
+- id: genie-api-docs-003
+  title: Walk into a living oil-painted canal village
+  title_zh: 走进会呼吸的油画运河村庄
+  category: worlds
+  styles:
+  - illustration
+  techniques:
+  - soundtrack
+  note: World setup with a first-person stance, painting style, moving brush textures and contact sounds; keys then add snow or fireworks.
+  note_zh: 世界初始化写明第一人称站位、画风、会动的笔触和接触类声音；之后再用按键加雪或烟花。
+  url: https://aistudio.google.com/docs/genie-prompting#key-bound-actions
+  prompt: 'Immersive first-person POV standing on a cobblestone canal bridge inside a vibrant, thick-impasto post-impressionist oil painting of a starry riverside village at twilight. Swirling cobalt-blue sky currents and glowing golden cafe lanterns shimmer with living, tactile brushstroke textures that ripple gently in the breeze, with a wooden rowboat moored at the stone steps ahead. Audio: Gentle water lapping against the stone steps, leaves rustling in a soft evening breeze, footsteps on cobblestone.'
+  prompt_zh: 沉浸式第一人称视角，站在一座鹅卵石运河桥上，身处一幅鲜活的厚涂后印象派油画：暮色中星光闪耀的河畔村庄。翻涌的钴蓝色天空气流和金光闪闪的咖啡馆灯笼，带着可触可感的鲜活笔触质感，在微风中轻轻起伏，前方石阶旁系着一条木划艇。音频：河水轻拍石阶、树叶在柔和晚风中沙沙作响、鹅卵石上的脚步声。
+- id: genie-api-docs-004
+  title: Cockpit view of a desert rally buggy
+  title_zh: 沙漠拉力越野车的驾驶舱视角
+  category: game
+  styles:
+  - photoreal
+  techniques:
+  - soundtrack
+  note: A driving world anchors hands on the wheel, maps the track ahead and asks for physical sounds rather than engine hum.
+  note_zh: 驾驶场景先让双手握住方向盘、描述前方赛道，再要实物声响而非引擎嗡鸣。
+  url: https://aistudio.google.com/docs/genie-prompting#key-bound-actions
+  prompt: 'Immersive first-person cockpit POV gripping the leather steering wheel of an open-frame desert rally buggy stationary on a sun-baked red sandstone canyon trail. Winding dirt hairpins, wooden jump ramps, and narrow rock arches stretch ahead along a cliffside track under golden late-afternoon sunlight. Audio: Crunching desert gravel beneath rubber tires, rushing canyon wind, and metallic suspension rattles.'
+  prompt_zh: 沉浸式第一人称驾驶舱视角，双手紧握一辆敞架沙漠拉力越野车的皮质方向盘，车停在一条被烈日晒烫的红砂岩峡谷小道上。蜿蜒的土路发夹弯、木制飞跃台和狭窄的岩石拱门沿着悬崖赛道向前延伸，沐浴在午后金色阳光里。音频：轮胎碾过沙砾的嘎吱声、峡谷呼啸的风声、金属悬挂的哐当声。
+- id: genie-api-docs-005
+  title: Walk a wheatfield under painted swirling skies
+  title_zh: 漩涡油画天空下的麦田漫步
+  category: worlds
+  styles:
+  - illustration
+  techniques:
+  - reference
+  - soundtrack
+  note: For an image-seeded world, a 16:9 painting fixes frame one and the prompt adds brushstroke motion and crisp sounds.
+  note_zh: 图像播种的世界：16:9 画作锁定首帧，提示词补充笔触流动和清脆声响。
+  url: https://aistudio.google.com/docs/genie-prompting#image-seeded-worlds
+  prompt: 'Immersive first-person walk along a sunlit wheatfield path beneath swirling painted clouds, with tactile impasto brushstrokes rippling across the tall stalks. Audio: Crisp dry wheat rustling in a steady breeze, footsteps on packed earth, distant skylark calls.'
+  prompt_zh: 沉浸式第一人称漫步，走在阳光照耀的麦田小径上，头顶是翻卷的油画云朵，可触可感的厚涂笔触在高高的麦秆间起伏流动。音频：干爽的麦子在和风中沙沙作响、夯实泥土上的脚步声、远处云雀的啼鸣。
+- id: genie-api-docs-006
+  title: Paddle a wooden canoe across an alpine lake
+  title_zh: 划木舟横渡高山湖泊
+  category: worlds
+  styles: []
+  techniques:
+  - soundtrack
+  note: States what propels the viewer, a paddle, and swaps the weak version's drone and piano music for foley.
+  note_zh: 写明靠船桨前进，并把弱版本里的嗡鸣和钢琴配乐换成实物音效。
+  url: https://aistudio.google.com/docs/genie-prompting#audio-foley-and-motion
+  prompt: 'First-person POV seated in a wooden canoe with a cedar paddle dipping into an alpine lake. Audio: Water lapping against wooden planks, droplets trickling off the paddle, wind in shoreline pines.'
+  prompt_zh: 第一人称视角，坐在一条木制独木舟里，雪松木桨探入高山湖泊。音频：湖水拍打木板、水珠从桨上滴落、岸边松林间的风声。
+- id: genie-api-docs-007
+  title: Rainy neon alley walk with foley sounds
+  title_zh: 霓虹雨巷漫步与实物音效
+  category: worlds
+  styles:
+  - cyber
+  techniques:
+  - soundtrack
+  note: Keeps the cyberpunk mood but trades neon hum and synthwave for footsteps, rain and tire hiss.
+  note_zh: 保留赛博氛围，但用脚步声、雨声和轮胎嘶声取代霓虹嗡鸣与合成器音乐。
+  url: https://aistudio.google.com/docs/genie-prompting#audio-foley-and-motion
+  prompt: 'First-person walk down a rain-slicked neon alleyway with steaming street grates. Audio: Footsteps splashing through puddles, steady rain pattering on metal awnings, distant tire hiss on wet asphalt.'
+  prompt_zh: 第一人称漫步穿过一条被雨水浸亮的霓虹小巷，街道格栅冒着蒸汽。音频：脚踩水洼的溅水声、雨点持续敲打金属雨棚、远处轮胎碾过湿沥青的嘶嘶声。
+- id: genie-api-docs-008
+  title: Walk through an archway into a courtyard
+  title_zh: 穿过石拱门走进阳光庭院
+  category: worlds
+  styles: []
+  techniques:
+  - onetake
+  note: World models cannot cut, so 'Cut to a wide shot' is rewritten as a continuous walk that reveals the courtyard.
+  note_zh: 世界模型不能切镜，于是把“切到广角”改写成走过去、让庭院自然展现。
+  url: https://aistudio.google.com/docs/genie-prompting#audio-foley-and-motion
+  prompt: Continuous first-person walk through a stone archway that opens onto a sunlit courtyard with a splashing fountain.
+  prompt_zh: 第一人称连续行走，穿过一道石拱门，来到一个阳光洒满、喷泉水花飞溅的庭院。
+- id: genie-api-docs-009
+  title: Locked-gaze espresso machine vignette
+  title_zh: 固定视线的咖啡机小场景
+  category: game
+  styles: []
+  techniques: []
+  note: A tabletop vignette names each object and a labelled button, then keeps looking at them so state stays consistent.
+  note_zh: 桌面小场景：点名每件物品和带字按钮，视线不移开，状态才稳定。
+  url: https://aistudio.google.com/docs/genie-prompting#locked-gaze-vignettes
+  prompt: First-person POV standing in front of an espresso machine. An empty ceramic mug rests on the drip tray beneath the spout. A glowing "brew" button is visible on the front panel.
+  prompt_zh: 第一人称视角，站在一台意式咖啡机前。出水口下方的滴水盘上放着一只空陶瓷杯。前面板上能看到一个发光的“brew”按钮。
+- id: genie-api-docs-010
+  title: Cliffside walk through post-impressionist brushstrokes
+  title_zh: 后印象派笔触里的悬崖小径
+  category: worlds
+  styles:
+  - illustration
+  techniques: []
+  note: 'A compact world setup: viewpoint, path and painting style, then three natural sounds.'
+  note_zh: 精简的世界设定：视角、路径和画风，再加三种自然声音。
+  url: https://aistudio.google.com/docs/genie#world-setup
+  prompt: 'First-person walk along a cliffside path painted in thick post-impressionist brushstrokes. Audio: Ocean wind through tall grass, distant gulls, gravel underfoot.'
+  prompt_zh: 第一人称漫步，走在用厚重后印象派笔触画成的悬崖小径上。音频：海风拂过高草、远处的鸥鸣、脚下的碎石声。
+- id: genie-api-docs-011
+  title: Press brew and watch the espresso pour
+  title_zh: 按下萃取键看咖啡流入杯中
+  category: game
+  styles: []
+  techniques: []
+  note: A mid-session command names both the action and its visible result.
+  note_zh: 会话中途的指令同时写出动作和看得见的结果。
+  url: https://aistudio.google.com/docs/genie#mid-session-input
+  prompt: Press the brew button so dark espresso pours into the ceramic mug
+  prompt_zh: 按下萃取按钮，让深色的浓缩咖啡流进陶瓷杯

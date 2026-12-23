@@ -45,7 +45,7 @@ Mid-run: [the same caption with one thing changed].
 
 [Official guide ↗](https://www.krea.ai/blog/krea-realtime-14b) · [Krea Realtime ↗](https://huggingface.co/krea/krea-realtime-video)
 
-## Community cases (3)
+## Community cases (4)
 
 ### 🚀 Product Launches and Ads
 
@@ -63,11 +63,19 @@ Mid-run: [the same caption with one thing changed].
 </tr>
 </table>
 
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ericxtang/status/1997722690921136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="Real-time puppy with and without style LoRA" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericxtang-136165">Real-time puppy with and without style LoRA</a></b><br><sub>Krea Realtime 14B · @ericxtang · 🔖 2</sub><br>A puppy sits on a grassy hill in two side-by-side versions, the right one restyled into a rounded cartoon look. The creator ran Krea Realtime 14B with a Pixar-like style LoRA inside Daydream Scope.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 ### 🔁 Editing and Transformation
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="Live canvas demo: dragging an oval steers a car" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663">Live canvas demo: dragging an oval steers a car</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained; the webcam-restyle, forest-drift and knight clips are separate videos.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="Live canvas demo: dragging an oval steers a car" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663">Live canvas demo: dragging an oval steers a car</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

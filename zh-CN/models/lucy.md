@@ -42,7 +42,189 @@
 
 [官方提示指南 ↗](https://docs.platform.decart.ai/models/realtime/lucy-2.6-prompting) · [Lucy ↗](https://decart.ai/lucy)
 
+<a id="official-prompts"></a>
+
 ## 官方公开、可直接复制的提示词
+
+### 动漫上色加霓虹高光
+
+改风格指令一句话写清目标上色方式和高光特点。
+
+```text
+Restyle this footage with anime shading and vibrant neon highlights
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把这段素材改成动漫上色风格，配鲜艳的霓虹高光
+```
+
+</details>
+
+<sub>[Decart Python SDK](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/README.md?plain=1#L38) · [MIT](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 青橙调色加胶片颗粒
+
+调色直接用行话：青橙调、轻微胶片颗粒。
+
+```text
+Add cinematic teal-and-orange grading and gentle film grain
+```
+
+<details><summary>中文译文</summary>
+
+```text
+加上电影感的青橙调色和轻微胶片颗粒
+```
+
+</details>
+
+<sub>[Decart Python SDK](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/README.md?plain=1#L57) · [MIT](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 改成定格微缩模型质感
+
+要求画面像定格微缩模型，并补上让它可信的光线。
+
+```text
+Restyle the scene to feel like stop-motion miniatures with soft practical lighting
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把画面改造成定格动画微缩模型的感觉，配柔和的实景光
+```
+
+</details>
+
+<sub>[Decart Python SDK](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/examples/queue_example.py#L38) · [MIT](https://github.com/DecartAI/decart-python/blob/a869a5a11ec3d33d740aa02ec78005a625bf5714/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 把参考图的帽子戴到人物头上
+
+有参考图时，文字只需指向它并说明放在哪里。
+
+```text
+Add the hat from the reference image to the person
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把参考图里的帽子戴到人物头上
+```
+
+</details>
+
+<sub>[Decart JavaScript SDK](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/video/video-to-video.ts#L28) · [MIT](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 参考图引导的超级英雄装
+
+直接描述想看到的人物而非编辑动作，并搭配参考图实时生效。
+
+```text
+A person wearing a superhero costume
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个穿着超级英雄服装的人
+```
+
+</details>
+
+<sub>[Decart JavaScript SDK](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/realtime/lucy-2.1.ts#L41) · [MIT](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 改成文艺复兴油画风
+
+实时风格迁移只写媒介和时代就够了。
+
+```text
+Oil painting, renaissance style
+```
+
+<details><summary>中文译文</summary>
+
+```text
+油画，文艺复兴风格
+```
+
+</details>
+
+<sub>[Decart JavaScript SDK](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/examples/sdk-core/realtime/lucy-restyle-basic.ts#L42) · [MIT](https://github.com/DecartAI/sdk/blob/d74178a2e9d013ae90fb8fcfd8b460ebd1d36277/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 肩头添一只绿鹦鹉
+
+新增物体写清颜色、位置和一个小动作，看起来才像活的。
+
+```text
+Add a parrot with bright green feathers sitting on the person's shoulder, tilting its head curiously.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在人物肩头加一只羽毛鲜绿的鹦鹉，好奇地歪着脑袋。
+```
+
+</details>
+
+<sub>[Decart XR for Quest](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L155) · [MIT](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 换成冰感铂金发色
+
+改发色时写清色调和反光质感。
+
+```text
+Change the hair color to icy platinum blonde, shimmering with metallic sheen.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把发色改成冰感铂金色，闪着金属般的光泽。
+```
+
+</details>
+
+<sub>[Decart XR for Quest](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L156) · [MIT](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 制服换成骑士盔甲
+
+点名要替换的衣物，并补充反光、雕纹等材质细节。
+
+```text
+Change the uniform to a medieval knight's armor with metallic reflections and engraved details.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把制服换成带金属反光和雕刻细节的中世纪骑士盔甲。
+```
+
+</details>
+
+<sub>[Decart XR for Quest](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L157) · [MIT](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 换上磨旧的机车皮衣
+
+不止写衣服，还写磨损感、气质和与之相配的天色。
+
+```text
+Change the jacket to a leather biker jacket with silver zippers and worn textures, making it look rugged and rebellious under a cloudy sky.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把外套换成带银色拉链和磨旧质感的皮质机车夹克，让它在阴云天空下显得粗犷叛逆。
+```
+
+</details>
+
+<sub>[Decart XR for Quest](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/DecartAI-Quest-Unity/LocalPackages/com.firedragongamestudio.simplewebrtc/Runtime/Scripts/Connections/WebRTCManager.cs#L158) · [MIT](https://github.com/DecartAI/Decart-XR/blob/c2d78d1a3c6ff08e7aae928b488f8363a3eb308f/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
 
 ### 换上白色缎面婚纱
 
@@ -260,15 +442,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L121) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · 提示词原样取自 README；配合一张服装图，驱动 Lucy 的实时试衣模型。© 2026 Decart AI，MIT。</sub>
 
-## 社区案例（4）
-
-### 🚀 产品发布与广告
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2118397449978913075"><img src="https://pbs.twimg.com/amplify_video_thumb/2118397362095755264/img/aJn8mKAaZ4FkWHhp?format=webp&amp;name=small" alt="Lucy 2.6 发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-913075&amp;lang=zh">Lucy 2.6 发布片</a></b><br><sub>Lucy 2.6 · @DecartAI · 🔖 389</sub><br>摄像头画面实时变出镜面金属脸、珊瑚色羽毛外套、穿缀花大衣的白狼，还能凭空添上吊灯等道具，并和 Lucy 2.5 左右对比。Decart 用它发布实时视频编辑模型 Lucy 2.6。</td><td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2019907959342370924"><img src="https://pbs.twimg.com/amplify_video_thumb/2019905651447611392/img/cCGd3_aRKunp2KWV?format=webp&amp;name=small" alt="拖一张商品图，马上实时试穿" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-370924&amp;lang=zh">拖一张商品图，马上实时试穿</a></b><br><sub>Lucy 2.0 · @DecartAI · 🔖 2.1k</sub><br>左边是网店商品页，右边摄像头里的人换上拖进来的毛衣、西装、连衣裙和外套，办公室的沙发也能换成商品页上的白沙发。这是 Decart 发布的 Lucy 2.0 实时试穿演示。</td><td width="33%"></td>
-</tr>
-</table>
+## 社区案例（2）
 
 ### 😂 爆款、搞笑与创意特效
 
@@ -282,7 +456,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/thesibilev/status/2081845871973425285"><img src="https://pbs.twimg.com/amplify_video_thumb/2081845035356635137/img/aMRW_OyG3lP-bYjY?format=webp&amp;name=small" alt="Lucy 给 Cinema 4D 视口实时出渲染" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thesibilev-425285&amp;lang=zh">Lucy 给 Cinema 4D 视口实时出渲染</a></b><br><sub>Lucy 2.5 · @thesibilev · 🔖 234</sub><br>左边是 Cinema 4D 里的素模，右边实时渲出绿色黏液里的汽车、头盔冒火的盔甲骑士和玻璃花，跟着场景一起动。作者 Denis Sibilev 写了 LucyLive 插件，经 fal 把视口画面连同提示词和参考图送给 Lucy 2.5。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Yokohara_h/status/2078133805320380672"><img src="https://pbs.twimg.com/amplify_video_thumb/2078132946201100288/img/JXTU2qNDydQntQIq?format=webp&amp;name=small" alt="一张图，摄像头前秒变虚拟主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yokohara_h-380672&amp;lang=zh">一张图，摄像头前秒变虚拟主播</a></b><br><sub>Lucy 2.5 · @Yokohara_h · 🔖 2.4k</sub><br>摄像头里的人实时变成棕发动漫少女，又变成写实的年轻女子，角落小窗保留原始画面。作者试用 Lucy 2.5 Realtime，只给一张图，延迟很低。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

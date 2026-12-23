@@ -1,0 +1,22 @@
+model: kandinsky
+source_name: Kandinsky 5 ComfyUI workflow
+source_url: https://github.com/kandinskylab/kandinsky-5/blob/3a74261b957df0446c1969c5cedf8bbb07969ac2/comfyui/kandinsky5_lite_T2V.json
+license: MIT
+license_url: https://github.com/kandinskylab/kandinsky-5/blob/3a74261b957df0446c1969c5cedf8bbb07969ac2/LICENSE
+change_note: Prompts copied unchanged from the source; translations added.
+change_note_zh: 提示词原样摘自来源，另附译文。
+prompts:
+- id: kandinsky-k5-001
+  title: Astronaut gallops a black horse at golden hour
+  title_zh: 黄金时刻策马雪峰的宇航员
+  category: action
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  note: 'The prompt fed into the workflow''s prompt-expansion node: costume and subject, motion details, low angle, sky colours, then style words.'
+  note_zh: 送进工作流“提示词扩写”节点的原始提示词：主体与服装、动作细节、低角度、天空配色，最后是风格词。
+  url: https://github.com/kandinskylab/kandinsky-5/blob/3a74261b957df0446c1969c5cedf8bbb07969ac2/comfyui/kandinsky5_lite_T2V.json#L268
+  prompt: A heroic astronaut in a sleek, futuristic white-and-silver space suit with reflective visor down, galloping on a majestic black stallion through rugged, snow-capped mountain peaks at golden hour. The horse’s mane flows wildly as it leaps over a rocky ridge, kicking up dust, while the astronaut grips the reins tightly, their suit subtly illuminated by the warm glow of the setting sun. Dramatic low-angle shot, with vast misty valleys below and a sky shifting from deep orange to twilight purple. Cinematic lighting, hyper-detailed, with a sense of epic adventure and sci-fi wonder.
+  prompt_zh: 一位英勇的宇航员身穿流线型、未来感十足的白银色宇航服，反光面罩放下，骑着一匹雄壮的黑色骏马，在黄金时刻穿越崎岖的雪峰。马儿跃过岩脊、扬起尘土，鬃毛狂舞，宇航员紧握缰绳，宇航服被夕阳暖光微微照亮。戏剧性的低角度镜头，下方是雾气弥漫的辽阔山谷，天空从深橙渐变为暮紫。电影级布光，超精细细节，充满史诗冒险与科幻奇观之感。

@@ -35,7 +35,47 @@
 
 [官方提示指南 ↗](https://docs.creatify.ai/api-documentation/boreal/model-boreal-h3) · [Boreal ↗](https://labs.creatify.ai/models/boreal-h3)
 
-## 社区案例（2）
+<a id="official-prompts"></a>
+
+## 官方公开、可直接复制的提示词
+
+### 让网页画面完全静止
+
+广告里展示真实网页时，用一长串“不许发生”的清单让界面保持原样。
+
+```text
+flat, perfectly static screen capture of this exact page; nothing moves or changes; no people, no room, no reflections, no added graphics, no cursor, no typing
+```
+
+<details><summary>中文译文</summary>
+
+```text
+原样呈现本页面的平面录屏，画面完全静止；没有任何东西移动或变化；没有人、没有房间、没有反光、没有额外添加的图形、没有光标、没有打字
+```
+
+</details>
+
+<sub>[Creatify ad agent skill](https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/product-fidelity.md?plain=1#L13) · [MIT](https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+### 只推镜头、产品不动
+
+产品运镜模板：动镜头不动产品，并指明推向哪个细节（&lt;detail> 是待填项）。
+
+```text
+Smooth continuous dolly push-in toward <detail>, visible parallax, the product itself does not move or change
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头朝<detail>平滑连续地推近，视差明显，产品本身不移动也不变化
+```
+
+</details>
+
+<sub>[Creatify ad agent skill](https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/ad-agent/skills/ad-agent/references/dynamism.md?plain=1#L17) · [MIT](https://github.com/creatify-ai/creatify-ad-agent-skill/blob/28517ce4e5e83eacaaacf34239bb3db2bd008dcb/LICENSE) · 提示词原样摘自来源，另附译文。</sub>
+
+## 社区案例（3）
 
 ### 🚀 产品发布与广告
 
@@ -50,6 +90,14 @@
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345835211030741"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v?format=webp&amp;name=small" alt="穿翼装跳崖，落地吃热狗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-030741&amp;lang=zh">穿翼装跳崖，落地吃热狗</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 5</sub><br>14 秒一镜到底：男子穿翼装跳下悬崖，贴着海面从帆船和游艇中间飞过，落在热闹的沙滩上，走到小推车旁拿起热狗就咬。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2100366073644433875"><img src="https://pbs.twimg.com/amplify_video_thumb/2100365724044943360/img/pKhDS3iRP3YQMh61?format=webp&amp;name=small" alt="穿蓝外套的小鸭子出门闯世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-433875&amp;lang=zh">穿蓝外套的小鸭子出门闯世界</a></b><br><sub>Boreal · @Creatify_Labs · 🔖 4</sub><br>穿蓝色小外套的小鸭子从窗台出发，坐进藤篮，沿土路摇摇摆摆经过一个背包，又划着小盆穿过池塘，最后在餐馆里啃起长薯条。官方用 Boreal 生成。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
