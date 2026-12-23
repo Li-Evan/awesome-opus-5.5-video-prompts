@@ -65,4 +65,30 @@ Actions:
 
 [Runway GWM Worlds ↗](https://runway.com/research/introducing-gwm-worlds-2)
 
+## Community cases (3)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-920040">GWM Worlds 2 launch: worlds played live</a></b><br><sub>Runway GWM Worlds 2 · @runwayml · 🔖 402</sub><br>Runway&#x27;s film cuts between playable scenes labelled as generated with GWM Worlds 2, including a dinosaur ride, a snow motorbike, a desert swordfighter, a soldier in a ruined city and a toy car race. Arrow-key overlays, action timelines and written world prompts show how scenes are steered while they stream.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/runwayml/status/1999190929815580731"><img src="https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg?format=webp&amp;name=small" alt="First GWM Worlds: explore a scene live" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-580731">First GWM Worlds: explore a scene live</a></b><br><sub>Runway GWM Worlds GWM-1 · @runwayml · 🔖 137</sub><br>A reel of explorable journeys, from a desert jeep and an ancient Greek-style street to a volcano flyover, a coral reef, a kayak and a neon city, mostly with arrow keys on screen. Runway introduced it as a world model that turns a static scene into a space you move through in real time, with geometry, lighting and physics.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎮 Games and Characters
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095639005974962554"><img src="https://pbs.twimg.com/amplify_video_thumb/2095638908885188610/img/ntt6q8oao34R_XTf?format=webp&amp;name=small" alt="Blue toy monster truck chases a red one" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=c_valenzuelab-962554">Blue toy monster truck chases a red one</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 23</sub><br>The clip here follows a blue toy monster truck chasing a red one around a low-poly backyard track; the post also has one of a green slime crashing into warehouse shelves, both watermarked GWM Worlds 2. Runway&#x27;s CEO says you define a world and then steer it with actions and camera moves.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

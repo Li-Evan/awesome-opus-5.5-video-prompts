@@ -2,7 +2,7 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/guide/open-prompts.md)
 
-Example prompts published by model makers under open licenses, grouped by model. Each keeps its source and license.
+Example prompts published by model makers under open licenses, grouped by model. Each keeps its source and license. [Licence texts](../licenses/README.md).
 
 ## Muse Video
 
@@ -31,7 +31,7 @@ References:
 @Image2: character sheet of Wren, the felt sparrow puppet.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=0,22)</sub>
 
 ### Redo only the ending as a continuation
 
@@ -49,7 +49,7 @@ References:
 @Image2: character sheet of Wren, the felt sparrow puppet.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=22)</sub>
 
 ### Split-screen moka pot vs siphon explainer
 
@@ -69,7 +69,7 @@ Sound: only the soft hiss of the gas flames, the bubbling and gurgling of the li
 References: @Image1 is stage 1 and the first frame; @Image2 is stage 2, at about 8 seconds; @Image3 is stage 3, at about 15 seconds; @Image4 is stage 4 and the last frame.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=0,15)</sub>
 
 ### Explainer continuation that lands on the final drawing
 
@@ -89,7 +89,7 @@ Sound: only the soft hiss of the left gas flame and the gurgling of the liquids.
 References: @Image1 is the final stage drawing and the last frame.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=15)</sub>
 
 ### One-take sparkling water ad from orchard to pool
 
@@ -105,7 +105,7 @@ Sound: upbeat instrumental music, rushing air, and the big splash. No speech.
 References: @Image1 is the product photo of the can; @Image2 shows the same can from three angles; @Image3 is the first frame; @Image4 is the final end card frame.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3)</sub>
 
 ### Seamless looping hero video of a snowy tea shop
 
@@ -115,7 +115,7 @@ For a web hero loop: locked camera, steady pour, steam and snow, and an empty da
 One continuous shot, no cuts, static locked-off camera. Inside the cozy miniature snowy tea shop: Pip from @Image1, a hand-stitched felt hedgehog with brown wool-loop spines, cream face and a mustard-yellow knit scarf, stands behind the wooden counter on the right of frame and gently pours steaming tea from a small copper kettle into a white teacup, a thin steady stream, steam curling upward. Wren from @Image2, a small grey felt sparrow in a red knit beanie with a cream pom-pom, sits on the counter watching the pour, head tilting softly. Snow drifts past the lace-curtained window behind them, warm lamplight glows, hanging lavender sways almost imperceptibly. Calm, slow, seamless motion that loops cleanly from end back to start: the pour, steam and snowfall hold steady throughout. Use @Image4 for the target composition and framing; the left third stays calm, dark and empty. No speech, no music, gentle teashop ambience only. References: Pip is the hedgehog from @Image1; Wren is the sparrow from @Image2; the snowy shop set is @Image3; the composition keyframe is @Image4.
 ```
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added.</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · © Meta Platforms, Inc. and affiliates (MIT). Video prompts copied unchanged from the cookbook READMEs; Chinese translations added. · [▶ Sample clip](https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c)</sub>
 
 ## Gemini Omni
 
@@ -128,7 +128,7 @@ Subject, material, a constraint (no hands) and an accuracy demand in two lines; 
     no hands, stop motion, accurate
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_claymation_protein.mp4)</sub>
 
 ### Alphabet shown as 26 unusual objects
 
@@ -143,7 +143,7 @@ A structured brief: one item per letter, matching lower thirds, frame-level paci
     Accompanied by calm smooth music.
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_alphabet_stop_motion.mp4)</sub>
 
 ### Woman opens a yellow umbrella in snow
 
@@ -153,7 +153,7 @@ Bracketed timecodes split one continuous handheld shot into two beats.
 [0-3s] A continuous handheld shot of a woman in a red coat standing still on a snowy city sidewalk looking forward. [3-6s] She slowly opens a bright yellow umbrella as soft snowflakes fall around her.
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_woman_walking_timing.mp4)</sub>
 
 ### Vertical neon rain on a cyberpunk corner
 
@@ -164,7 +164,7 @@ Place, light, reflections and traffic, then the shot type; the 9:16 aspect ratio
     wet pavement, and flying vehicles passing overhead. Cinematic vertical establishing shot.
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_cyberpunk_street_portrait.mp4)</sub>
 
 ### Puppy wizard and goggled owl by a campfire
 
@@ -229,7 +229,7 @@ Second-turn edit keyed to an on-screen action, not timecodes; the first clip has
 The style of the video changes every time the person touches the mirror
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_mirror_reflection_turn2.mp4)</sub>
 
 ### Pixel robot raises its lantern
 
@@ -239,7 +239,7 @@ Image-to-video on a generated pixel-art still: ask only for the gesture and the 
 Animate the robot raising its lantern high as shimmering crystal dust swirls gently around the cavern.
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_robot_raising_lantern.mp4)</sub>
 
 ### Quiet campfire with no speech or text
 
@@ -249,7 +249,7 @@ States unwanted speech and on-screen text as plain 'No ...' sentences inside the
 A peaceful campfire glowing softly in a misty forest at dusk. No dialogue or voiceover. No text overlay on screen.
 ```
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added.</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · © 2026 Google LLC; prompt strings copied unchanged from the notebook's code cells (code indentation kept, leading and trailing blank lines dropped; strings split across code lines are joined), Chinese translations added. · [▶ Sample clip](https://storage.googleapis.com/generativeai-downloads/videos/omni_campfire_misty_forest.mp4)</sub>
 
 ## Veo
 
@@ -531,6 +531,232 @@ reveal the entire landscape in epic proportions"
 
 ## Wan
 
+### Tiny sailboat fighting a storm
+
+One subject, then storm details stacked around it, ending with a push-in and a close-up.
+
+```text
+狂风巨浪的大海，镜头缓缓推进，一艘渺小的帆船在汹涌的波涛中挣扎漂荡。海面上白沫翻滚，帆船时隐时现，仿佛随时可能被巨浪吞噬。天空乌云密布，雷声轰鸣，海鸥在空中盘旋尖叫。帆船上的人们紧紧抓住缆绳，努力保持平衡。画面风格写实，充满紧张和动感。近景特写，强调风浪的冲击力和帆船的摇晃
+```
+
+<details><summary>English translation</summary>
+
+```text
+A sea with raging winds and giant waves, the camera slowly pushes in, a tiny sailboat struggles and drifts among the surging swells. White foam churns across the surface, and the sailboat keeps vanishing and reappearing, as if it could be swallowed by a huge wave at any moment. The sky is thick with dark clouds, thunder rumbles, and seagulls circle and screech in the air. The people on the sailboat cling tightly to the ropes, struggling to keep their balance. Realistic visual style, full of tension and movement. Tight close-up, emphasizing the impact of the wind and waves and the rocking of the sailboat.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L6) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/txt2vid/out_video.mp4)</sub>
+
+### Off-road radio call, extended from a first frame
+
+Describes the man and the dusty car already in the first frame, then moves the camera to his face.
+
+```text
+纪实摄影风格，前景是一位中国越野爱好者坐在越野车上，手持车载电台正在进行通联。他五官清晰，表情专注，眼神坚定地望向前方。越野车停在户外，车身略显脏污，显示出经历过的艰难路况。镜头从车外缓缓拉近，最后定格在人物的面部特写上，展现出他的坚定与热情。中景到近景，动态镜头运镜。
+```
+
+<details><summary>English translation</summary>
+
+```text
+Documentary photography style, in the foreground a Chinese off-road enthusiast sits in an off-road vehicle, holding a vehicle-mounted radio and making radio contact. His facial features are distinct, his expression focused, his eyes gazing resolutely ahead. The off-road vehicle is parked outdoors, its body somewhat dirty, showing the rough road conditions it has been through. The camera slowly moves in from outside the vehicle and finally freezes on a close-up of his face, showing his determination and passion. Medium shot to medium close-up, dynamic camera movement.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_pipeline.sh#L3) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/firstframe/out_video.mp4)</sub>
+
+### Golden phoenix over a neon city
+
+Inpainting: the new creature is described in detail, then how the city below reacts to it.
+
+```text
+一只巨大的金色凤凰从繁华的城市上空展翅飞过，羽毛如火焰般璀璨，闪烁着温暖的光辉，翅膀雄伟地展开。凤凰高昂着头，目光炯炯，轻轻扇动翅膀，散发出淡淡的光芒。下方是熙熙攘攘的市中心，人群惊叹，车水马龙，红蓝两色的霓虹灯在夜空下闪烁。镜头俯视城市街道，捕捉这一壮丽的景象，营造出既神秘又辉煌的氛围。
+```
+
+<details><summary>English translation</summary>
+
+```text
+A giant golden phoenix spreads its wings and flies over a bustling city, its feathers as dazzling as flames, shimmering with a warm radiance, its wings majestically unfurled. The phoenix holds its head high, its eyes bright and piercing, gently beating its wings and giving off a faint glow. Below is a teeming city center, where the crowds gasp in awe, traffic streams endlessly, and red and blue neon lights flash beneath the night sky. The camera looks down on the city streets, capturing this magnificent sight and creating an atmosphere that is both mysterious and glorious.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L12) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/inpainting/out_video.mp4)</sub>
+
+### Xi'an city wall rebuilt as ancient Chang'an
+
+Outpainting that chains a transformation: style, drone view, a trigger moment, then a wide-to-close move.
+
+```text
+赛博朋克风格，无人机俯瞰视角下的现代西安城墙，镜头穿过永宁门时泛起金色涟漪，城墙砖块化作数据流重组为唐代长安城。周围的街道上流动的人群和飞驰的机械交通工具交织在一起，现代与古代的交融，城墙上的灯光闪烁，形成时空隧道的效果。全息投影技术展现历史变迁，粒子重组特效细腻逼真。大远景逐渐过渡到特写，聚焦于城门特效。
+```
+
+<details><summary>English translation</summary>
+
+```text
+Cyberpunk style, the modern Xi'an City Wall seen from a drone's bird's-eye view; as the camera passes through Yongning Gate, golden ripples spread, and the bricks of the wall turn into data streams that reassemble into the Tang-dynasty city of Chang'an. On the surrounding streets, flowing crowds and speeding mechanical vehicles interweave, a fusion of the modern and the ancient, and the lights on the city wall flicker, forming a time-tunnel effect. Holographic projection technology presents the changes of history, and the particle reassembly effects are delicate and lifelike. An extreme long shot gradually transitions to a close-up, focusing on the city gate effects.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L15) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/outpainting/out_video.mp4)</sub>
+
+### Cherry tomato splashing into milk
+
+Locks one instant with slow motion, red-on-white contrast, a plain backdrop and a top-down view.
+
+```text
+纪实摄影风格，一颗鲜红的小番茄缓缓落入盛着牛奶的玻璃杯中，溅起晶莹的水花。画面以慢镜头捕捉这一瞬间，水花在空中绽放，形成美丽的弧线。玻璃杯中的牛奶纯白，番茄的鲜红与之形成鲜明对比。背景简洁，突出主体。近景特写，垂直俯视视角，展现细节之美。
+```
+
+<details><summary>English translation</summary>
+
+```text
+Documentary photography style, a bright red cherry tomato slowly drops into a glass filled with milk, kicking up a glistening splash. The footage captures this instant in slow motion, the splash blooming in midair and forming beautiful arcs. The milk in the glass is pure white, and the bright red of the tomato stands in sharp contrast to it. A simple, clean background makes the subject stand out. Tight close-up, straight top-down view, showing the beauty of the details.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L21) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/flow/out_video.mp4)</sub>
+
+### Colourising a smiling girl among autumn leaves
+
+For colourising grey footage the prompt names every colour, from the yellow dress to the red leaves.
+
+```text
+镜头缓缓向右平移，身穿淡黄色坎肩长裙的长发女孩面对镜头露出灿烂的漏齿微笑。她的长发随风轻扬，眼神明亮而充满活力。背景是秋天红色和黄色的树叶，阳光透过树叶的缝隙洒下斑驳光影，营造出温馨自然的氛围。画面风格清新自然，仿佛夏日午后的一抹清凉。中景人像，强调自然光效和细腻的皮肤质感。
+```
+
+<details><summary>English translation</summary>
+
+```text
+The camera slowly trucks to the right as a long-haired girl in a pale yellow sleeveless long dress faces the camera and flashes a radiant, toothy smile. Her long hair lifts gently in the wind, and her eyes are bright and full of vitality. The background is red and yellow autumn leaves, with sunlight filtering through gaps in the foliage and casting dappled light and shadow, creating a warm, natural atmosphere. The visual style is fresh and natural, like a touch of coolness on a summer afternoon. Medium-shot portrait, emphasizing natural lighting effects and delicate skin texture.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L24) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/gray/out_video.mp4)</sub>
+
+### Family party under the palm trees
+
+A pose video drives the movement, so the text covers who is there, what each age group does and the light.
+
+```text
+在一个热带的庆祝派对上，一家人围坐在椰子树下的长桌旁。桌上摆满了异国风味的美食。长辈们愉悦地交谈，年轻人兴奋地举杯碰撞，孩子们在沙滩上欢乐奔跑。背景中是湛蓝的海洋和明亮的阳光，营造出轻松的气氛。镜头以动态中景捕捉每个开心的瞬间，温暖的阳光映照着他们幸福的面庞。
+```
+
+<details><summary>English translation</summary>
+
+```text
+At a tropical celebration party, a family sits around a long table under the coconut palms. The table is laden with exotic delicacies. The elders chat happily, the young people excitedly raise and clink their glasses, and the children run joyfully on the beach. In the background are the azure ocean and bright sunshine, creating a relaxed mood. The camera captures every happy moment in dynamic medium shots, with warm sunlight shining on their blissful faces.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L27) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/pose/out_video.mp4)</sub>
+
+### Parent bird feeding its chick at the nest
+
+Tells the actions as an ordered sequence with a fixed camera, which suits box-layout control.
+
+```text
+视频展示了一只成鸟在树枝上的巢中喂养它的幼鸟。成鸟在喂食的过程中，幼鸟张开嘴巴等待食物。随后，成鸟飞走，幼鸟继续等待。成鸟再次飞回，带回食物喂养幼鸟。整个视频的拍摄角度固定，聚焦于巢穴和鸟类的互动，背景是模糊的绿色植被，强调了鸟类的自然行为和生态环境。
+```
+
+<details><summary>English translation</summary>
+
+```text
+The video shows an adult bird feeding its young in a nest on a tree branch. As the adult bird feeds them, the young open their mouths, waiting for food. Then the adult bird flies away, and the young keep waiting. The adult bird flies back again, bringing food to feed the young. The camera angle is fixed throughout the video, focusing on the nest and the interaction between the birds, with a blurred background of green vegetation, highlighting the birds' natural behavior and ecological environment.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L33) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/layout/out_video.mp4)</sub>
+
+### Silver-haired elf elder waving in a palace
+
+With a reference face, the text restates the key looks and adds the setting and an orbiting camera.
+
+```text
+视频展示了一位长着尖耳朵的老人，他有一头银白色的长发和小胡子，穿着一件色彩斑斓的长袍，内搭金色衬衫，散发出神秘与智慧的气息。背景为一个华丽宫殿的内部，金碧辉煌。灯光明亮，照亮他脸上的神采奕奕。摄像机旋转动态拍摄，捕捉老人轻松挥手的动作。
+```
+
+<details><summary>English translation</summary>
+
+```text
+The video shows an old man with pointed ears. He has long silver-white hair and a small mustache, and wears a multicolored long robe over a golden shirt, exuding an air of mystery and wisdom. The background is the interior of an ornate palace, gleaming with golden magnificence. The lighting is bright, illuminating the glowing vitality on his face. The camera rotates in a dynamic shot, capturing the old man's relaxed wave.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L36) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/face/out_video.mp4)</sub>
+
+### Swap in a lavender-haired rider on the grassland
+
+Names the outfit, the 3D-model look and a fixed camera so the swapped-in rider blends in.
+
+```text
+视频展示了一个人在宽阔的草原上骑马。他有淡紫色长发，穿着传统服饰白上衣黑裤子，动画建模画风，看起来像是在进行某种户外活动或者是在进行某种表演。背景是壮观的山脉云的天空，给人一种宁静而广阔的感觉。整个视频的拍摄角度是固定的，重点展示了骑手和他的马。
+```
+
+<details><summary>English translation</summary>
+
+```text
+The video shows a person riding a horse on a wide grassland. He has long light purple hair and wears traditional attire, a white top and black trousers, in a 3D-modeled animation art style, and he appears to be engaged in some kind of outdoor activity or giving some kind of performance. The background is spectacular mountain ranges and a sky with clouds, giving a sense of tranquility and vastness. The camera angle is fixed throughout the video, focusing on the rider and his horse.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L45) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0.</sub>
+
+### Oil-painting woman puts on heart sunglasses
+
+One small, clear action with one new prop, kept in a classic oil-painting look with a locked camera.
+
+```text
+古典油画风格，背景是一条河边，画面中央一位成熟优雅的女人，穿着长裙坐在椅子上。她双手从怀里取出打开的红色心形墨镜戴上。固定机位。
+```
+
+<details><summary>English translation</summary>
+
+```text
+Classical oil painting style, the background is a riverside, in the center of the frame a mature, elegant woman in a long dress sits on a chair. With both hands she takes a pair of unfolded red heart-shaped sunglasses from her bosom and puts them on. Static camera.
+```
+
+</details>
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L48) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · Prompts copied unchanged from the example commands. The two examples built on copyrighted characters are left out. © the VACE authors (Alibaba), Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/expand_anything/out_video.mp4)</sub>
+
+### Little blue bird takes off (first and last frame)
+
+With both end frames given, the text only describes the flight in between and the low camera angle.
+
+```text
+CG animation style, a small blue bird takes off from the ground, flapping its wings. The bird’s feathers are delicate, with a unique pattern on its chest. The background shows a blue sky with white clouds under bright sunshine. The camera follows the bird upward, capturing its flight and the vastness of the sky from a close-up, low-angle perspective.
+```
+
+<sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L433) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · Prompts copied unchanged from the README commands. Examples shared with Wan 2.2 are not repeated here. © the Wan team (Alibaba), Apache-2.0. · [▶ Sample clip](https://github.com/user-attachments/assets/d37c589f-4b0f-4aef-bbf8-be854bee78b2)</sub>
+
+### Girl and a cartoon snake celebrate New Year
+
+A multi-reference prompt that joins both subjects in one action, then adds festive props and light.
+
+```text
+在一个欢乐而充满节日气氛的场景中，穿着鲜艳红色春服的小女孩正与她的可爱卡通蛇嬉戏。她的春服上绣着金色吉祥图案，散发着喜庆的气息，脸上洋溢着灿烂的笑容。蛇身呈现出亮眼的绿色，形状圆润，宽大的眼睛让它显得既友善又幽默。小女孩欢快地用手轻轻抚摸着蛇的头部，共同享受着这温馨的时刻。周围五彩斑斓的灯笼和彩带装饰着环境，阳光透过洒在她们身上，营造出一个充满友爱与幸福的新年氛围。
+```
+
+<details><summary>English translation</summary>
+
+```text
+In a joyful scene filled with a festive atmosphere, a little girl in a bright red Spring Festival outfit is playing with her cute cartoon snake. Her Spring Festival outfit is embroidered with golden auspicious patterns, giving off a festive air, and her face is beaming with a radiant smile. The snake's body is an eye-catching green, round and plump in shape, and its wide eyes make it look both friendly and humorous. The little girl cheerfully and gently strokes the snake's head with her hand as they enjoy this heartwarming moment together. Colorful lanterns and ribbons decorate the surroundings, and sunlight streams through onto them, creating a New Year atmosphere full of affection and happiness.
+```
+
+</details>
+
+<sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L518) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · Prompts copied unchanged from the README commands. Examples shared with Wan 2.2 are not repeated here. © the Wan team (Alibaba), Apache-2.0.</sub>
+
 ### Boxing cats under a stage spotlight
 
 Subject, outfit, action and lighting in one sentence are enough for a quick text-to-video test.
@@ -539,7 +765,7 @@ Subject, outfit, action and lighting in one sentence are enough for a quick text
 Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.
 ```
 
-<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped).</sub>
+<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped). · [▶ Sample clip](https://github.com/user-attachments/assets/3fe3b273-2702-4297-855d-c040aebbc385)</sub>
 
 ### Cat in sunglasses on a surfboard
 
@@ -549,7 +775,7 @@ Image-to-video prompt that opens with the style, then covers subject, background
 Summer beach vacation style, a white cat wearing sunglasses sits on a surfboard. The fluffy-furred feline gazes directly at the camera with a relaxed expression. Blurred beach scenery forms the background featuring crystal-clear waters, distant green hills, and a blue sky dotted with white clouds. The cat assumes a naturally relaxed posture, as if savoring the sea breeze and warm sunlight. A close-up shot highlights the feline's intricate details and the refreshing atmosphere of the seaside.
 ```
 
-<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped).</sub>
+<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped). · [▶ Sample clip](https://github.com/user-attachments/assets/0c9b1e36-6f3a-440b-8cb6-092a810c3136)</sub>
 
 ### Pose and audio driven singing
 
@@ -578,6 +804,14 @@ Chinese tag preamble (time, light, angle, lens, colour), then a tilt-down that l
 ```text
 黎明，顶光，俯视角度拍摄，日光，长焦，中心构图，近景，高角度拍摄，荧光，柔光，冷色调，在昏暗的环境中，一个外国白人女子在水中仰面漂浮。俯拍近景镜头中，她有着棕色的短发，脸上有几颗雀斑。随着镜头下摇，她转过头来，面向右侧，水面上泛起一圈涟漪。虚化的背景一片漆黑，只有微弱的光线照亮了女子的脸庞和水面的一部分区域，水面呈现蓝色。女子穿着一件蓝色的吊带，肩膀裸露在外。
 ```
+
+<details><summary>English translation</summary>
+
+```text
+Dawn, top light, shot from an overhead angle, daylight, telephoto lens, center composition, medium close-up, high-angle shot, fluorescent light, soft light, cool color tones, in a dim environment, a foreign white woman floats on her back in the water. In the overhead medium close-up, she has short brown hair and a few freckles on her face. As the camera tilts down, she turns her head to face the right, and a ring of ripples spreads across the water. The blurred background is pitch black, with only faint light illuminating the woman's face and part of the water's surface, which appears blue. The woman is wearing a blue camisole, her shoulders bare.
+```
+
+</details>
 
 <sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L26) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · Prompts copied unchanged. 001-003 come from the README; 004-012 are example outputs quoted inside wan/utils/system_prompt.py (list numbers dropped).</sub>
 
@@ -1022,6 +1256,178 @@ Landscape, neutral background, conversational tone.
 ```
 
 <sub>[Higgsfield skills](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md) · [MIT](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE) · © 2026 Higgsfield AI (MIT). Prompts copied unchanged (blockquote markers removed); some are requests to the Higgsfield agent. Chinese translations added.</sub>
+
+## P-Video
+
+### Night drift through a neon city
+
+One line covers subject, camera, road surface and sound.
+
+```text
+A sports car drifting through a neon-lit city at night, cinematic aerial shot, wet asphalt reflections, engine roar and tire screech.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L28) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Woman delivers one line to camera
+
+Puts the spoken words in quotes and adds a pause before and after for natural lip sync.
+
+```text
+A woman faces the camera and says "I'll be there in five." She pauses, delivers the line, then rests. Natural mouth motion, soft window light, camera holds steady.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L40) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Whisper in a 1970s Roman trattoria
+
+The locked-in version: era, light, film grain, blocking, one spoken line, camera move and audio cues.
+
+```text
+A narrative film scene, 1970s Roman trattoria at night, warm tungsten, cigarette haze, Super-8 grain. A man and a woman in period clothes sit at a small table with wine. She leans in and quietly says, "Then we leave before sunrise." The camera slowly dollies around the table. Audio: Italian radio pop from a small speaker, plates, low room tone, her line clear and close.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L62) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Lighthouse keeper in an Atlantic storm
+
+Orders the beats (close on the keeper, wave hits, pull back) and asks for water physics and scale.
+
+```text
+A dramatic cinematic shot of an isolated lighthouse standing on a rocky cliff during an enormous Atlantic storm at dusk. The camera begins close to the lighthouse keeper standing outside near the railing as violent wind pulls at his coat. He turns toward the ocean just as a massive wave crashes against the cliff and sends water high above the lighthouse. The camera rapidly pulls back to reveal the scale of the storm. Photorealistic water physics, heavy rain, turbulent clouds, realistic human movement, and epic scale.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L70) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Steaming pour-over kettle on a studio sweep
+
+The fast-pass version: subject, setting and one small motion, enough for a first draft.
+
+```text
+A matte stainless pour-over kettle sits on a seamless light-gray studio sweep. Thin steam rises from the spout.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L56) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Espresso machine B-roll in three beats
+
+OPEN, MID and CLOSE each say what stays and what moves, ending on a matching product angle.
+
+```text
+OPEN: hold on matte-black espresso machine on white marble bar, soft window daylight, steam wisps from portafilter, shallow depth of field, product hero framing.
+MID: same machine, slow dolly push-in along the bar; steam curls upward; chrome portafilter catches a soft highlight; marble grain readable.
+CLOSE: settle on same machine centered in frame, steam still rising, bokeh cafe window behind — match end product angle.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L62) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Bellhop walks from an elevator onto a terrace
+
+Names the same person in every beat and ends on a set pose.
+
+```text
+OPEN: hold on bellhop in elevator, eye-level, brass reflections, jaw set.
+MID: brass doors open; same bellhop walks forward in one shoulder-height track onto the terrace; coat catches wind; neon signs flicker once.
+CLOSE: he stops facing camera, city lights soft behind him — match end pose.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L52) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Swap a T-shirt for a white oxford shirt
+
+Names the item to replace, lists what to keep, and closes by saying nothing else changes.
+
+```text
+Replace the olive-green t-shirt the woman is wearing with the white oxford button-down from the reference.
+Preserve her face, hair, the earbuds case in her right hand, gestures, speech, studio, lighting, camera, and audio.
+Only the top she is wearing should change; everything else stays as the source.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L48) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Swap an earbuds case for a succulent
+
+The same preserve-list pattern for a handheld object.
+
+```text
+Replace the matte-black earbuds case in the woman's right hand with the terracotta succulent from the reference.
+Preserve her face, hair, olive t-shirt, gestures, speech, studio, lighting, camera, and audio.
+Only the object in her hand should change; everything else stays as the source.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L56) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+### Repaint only the SUV body
+
+'Change only X. Preserve ...' keeps glass, reflections and camera untouched.
+
+```text
+Change only the SUV body paint to deep metallic red. Preserve the vehicle geometry, glass, trim, headlights, tires, reflections and shadows. Keep the environment, lighting and camera movement unchanged.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L47) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0. · [▶ Sample clip](https://huggingface.co/datasets/pruna-test/documentation-media/resolve/e44745686f3074edb2d05093df969af5b848047f/prompt_guide/p-video-edit/automotive/auto_colorway/output_compressed.mp4)</sub>
+
+### Add a roof box from a reference image
+
+Asks the added part to stay rigidly aligned while the camera moves.
+
+```text
+Add the roof cargo box shown in the first reference to the SUV. Match its shape, matte-black material and proportions. Keep it rigidly attached and correctly aligned to the vehicle roof throughout the camera movement. Preserve the vehicle body, windows, trim, wheels, environment and lighting.
+```
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L59) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0.</sub>
+
+## LTX
+
+### Man praising a tool straight to camera
+
+Describes the frame first, then sounds and quoted lines in order, down to the sniffs between sentences.
+
+```text
+A medium close-up shot features a Caucasian man with a beard, wearing a green and white baseball cap without any letters on the front, and a light blue shirt over a white t-shirt. He is positioned in the center of the frame, looking intently directly at the camera, his eyes focused on camera. His facial expression is one of deep concentration, with his brow slightly raised. As he looks straight at the camera, a quick sniff sound is heard, and then he speaks with a deep male voice and a satisfied tone, saying, 'I think it's so good.' The camera remains static throughout, maintaining a shallow depth of field, which keeps the man in sharp focus while the background is softly blurred, showing a beige wall behind him. After a brief pause, another short, audible sniff is heard. The man then continues to speak, his voice maintaining the same quality, as he states, 'So good. So good.' He elaborates further, emphasizing his point with a final statement, 'This got to be, it's got to be the best tool I've ever seen.'
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md?plain=1#L59) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Working at a desk in a home office
+
+Action first, light second, then one dedicated sentence listing every sound.
+
+```text
+A woman with long brown hair sits at a wooden desk in a cozy home office, typing on a laptop while occasionally glancing at notes beside her. Soft natural light streams through a large window, casting warm shadows across the room. She pauses to take a sip from a ceramic mug, then continues working with focused concentration. The audio captures the gentle clicking of keyboard keys, the soft rustle of papers, and ambient room tone with occasional distant bird chirps from outside.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L201) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Chef plating a dish with tweezers
+
+Pairs precise hand movements with matching kitchen sounds.
+
+```text
+A chef in a white uniform stands in a professional kitchen, carefully plating a gourmet dish with precise movements. Steam rises from freshly cooked vegetables as he arranges them with tweezers. The stainless steel surfaces gleam under bright overhead lights, and various pots simmer on the stove behind him. The audio features the sizzling of pans, the clinking of utensils against plates, and the ambient hum of kitchen ventilation.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L208) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Stroll along a path in a sunny park
+
+Slow continuous motion plus layered outdoor sound; the repository uses it to validate video-to-video training.
+
+```text
+A man in a casual blue jacket walks along a winding path through a lush green park on a bright sunny afternoon. Tall oak trees line the pathway, their leaves rustling gently in the breeze. Dappled sunlight creates shifting patterns on the ground as he strolls at a relaxed pace, occasionally looking up at the scenery around him. The audio captures footsteps on gravel, birds singing in the trees, distant children playing, and the soft whisper of wind through the foliage.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L221) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
+
+### Orange tabby watching birds from a windowsill
+
+Small movements such as ear twitches keep a still subject alive, and the sound stays soft.
+
+```text
+A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green eyes intently tracking small birds hopping on a branch just outside the glass. The cat's ears twitch and rotate, following every movement. Warm afternoon light illuminates its fur, creating a soft golden glow. Behind the cat, a cozy living room with a bookshelf and houseplants is visible. The audio features gentle purring, occasional soft meows, muffled bird chirps through the window, and quiet ambient room sounds.
+```
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L232) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately.</sub>
 
 ## MAGI
 
@@ -1604,7 +2010,7 @@ Layers a scene front to back: moving butterflies, a fountain behind, a still cha
 A garden comes to life as a kaleidoscope of butterflies flutters amidst the blossoms, their delicate wings casting shadows on the petals below. In the background, a grand fountain cascades water with a gentle splendor, its rhythmic sound providing a soothing backdrop. Beneath the cool shade of a mature tree, a solitary wooden chair invites solitude and reflection, its smooth surface worn by the touch of countless visitors seeking a moment of tranquility in nature's embrace.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/cf5953ea-96d3-48fd-9907-c4708752c714)</sub>
 
 ### Astronaut shakes hands with an alien on Mars
 
@@ -1614,7 +2020,7 @@ Anchors one clear action, the handshake, then places the rocket and sky around i
 A suited astronaut, with the red dust of Mars clinging to their boots, reaches out to shake hands with an alien being, their skin a shimmering blue, under the pink-tinged sky of the fourth planet. In the background, a sleek silver rocket, a beacon of human ingenuity, stands tall, its engines powered down, as the two representatives of different worlds exchange a historic greeting amidst the desolate beauty of the Martian landscape.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/c182f606-8f8c-421d-b414-8487070fcfcb)</sub>
 
 ### Elderly painter by the sea at sunset
 
@@ -1624,7 +2030,7 @@ Small wind-driven details (hair, shirt, steam) give a seated subject enough moti
 An elderly gentleman, with a serene expression, sits at the water's edge, a steaming cup of tea by his side. He is engrossed in his artwork, brush in hand, as he renders an oil painting on a canvas that's propped up against a small, weathered table. The sea breeze whispers through his silver hair, gently billowing his loose-fitting white shirt, while the salty air adds an intangible element to his masterpiece in progress. The scene is one of tranquility and inspiration, with the artist's canvas capturing the vibrant hues of the setting sun reflecting off the tranquil sea.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/7db2bbce-194d-434d-a605-350254b6c298)</sub>
 
 ### Thoughtful face in purple bar light
 
@@ -1634,7 +2040,7 @@ A compact portrait formula: coloured key light, one micro-action, blurred backgr
 In a dimly lit bar, purplish light bathes the face of a mature man, his eyes blinking thoughtfully as he ponders in close-up, the background artfully blurred to focus on his introspective expression, the ambiance of the bar a mere suggestion of shadows and soft lighting.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/62b01046-8cab-44cc-bd45-4d965bb615ec)</sub>
 
 ### Golden retriever in sunglasses runs at the camera
 
@@ -1644,7 +2050,7 @@ Describes motion relative to the camera: the dog starts far away and grows large
 A golden retriever, sporting sleek black sunglasses, with its lengthy fur flowing in the breeze, sprints playfully across a rooftop terrace, recently refreshed by a light rain. The scene unfolds from a distance, the dog's energetic bounds growing larger as it approaches the camera, its tail wagging with unrestrained joy, while droplets of water glisten on the concrete behind it. The overcast sky provides a dramatic backdrop, emphasizing the vibrant golden coat of the canine as it dashes towards the viewer.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/d78e552a-4b3f-4b81-ac3f-3898079554f6)</sub>
 
 ### Swans on a willow-lined lake
 
@@ -1654,7 +2060,7 @@ A calm nature shot built from gentle motion verbs: swaying branches, gliding swa
 On a brilliant sunny day, the lakeshore is lined with an array of willow trees, their slender branches swaying gently in the soft breeze. The tranquil surface of the lake reflects the clear blue sky, while several elegant swans glide gracefully through the still water, leaving behind delicate ripples that disturb the mirror-like quality of the lake. The scene is one of serene beauty, with the willows' greenery providing a picturesque frame for the peaceful avian visitors.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/30894f12-c741-44a2-9e6e-ddcacc231e5b)</sub>
 
 ### Mother rocking a baby in a dim nursery
 
@@ -1664,7 +2070,7 @@ Night-light glow and mobile shadows set the mood; lines about scent or a soothin
 A Chinese mother, draped in a soft, pastel-colored robe, gently rocks back and forth in a cozy rocking chair positioned in the tranquil setting of a nursery. The dimly lit bedroom is adorned with whimsical mobiles dangling from the ceiling, casting shadows that dance on the walls. Her baby, swaddled in a delicate, patterned blanket, rests against her chest, the child's earlier cries now replaced by contented coos as the mother's soothing voice lulls the little one to sleep. The scent of lavender fills the air, adding to the serene atmosphere, while a warm, orange glow from a nearby nightlight illuminates the scene with a gentle hue, capturing a moment of tender love and comfort.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/926575ca-7150-435b-a0ff-4900a963297b)</sub>
 
 ### Toy ship sailing across a blue carpet
 
@@ -1674,7 +2080,7 @@ Turns an indoor object into an adventure by naming what the carpet stands in for
 A detailed wooden toy ship with intricately carved masts and sails is seen gliding smoothly over a plush, blue carpet that mimics the waves of the sea. The ship's hull is painted a rich brown, with tiny windows. The carpet, soft and textured, provides a perfect backdrop, resembling an oceanic expanse. Surrounding the ship are various other toys and children's items, hinting at a playful environment. The scene captures the innocence and imagination of childhood, with the toy ship's journey symbolizing endless adventures in a whimsical, indoor setting.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/ea3af39a-3160-4999-90ec-2f7863c5b0e9)</sub>
 
 ### Street artist spray-painting a bird
 
@@ -1684,7 +2090,37 @@ A short prompt that still fixes who, wearing what, where, holding what and doing
 A street artist, clad in a worn-out denim jacket and a colorful bandana, stands before a vast concrete wall in the heart, holding a can of spray paint, spray-painting a colorful bird on a mottled wall.
 ```
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped.</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · Prompts copied unchanged; list numbers dropped. · [▶ Sample clip](https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841)</sub>
+
+### Vintage SUV kicking up dust on a mountain road
+
+Fixes the camera behind the car first, then builds road, trees and sky around that view.
+
+```text
+The camera follows behind a white vintage SUV with a black roof rack as it speeds up a steep dirt road surrounded by pine trees on a steep mountain slope, dust kicks up from it’s tires, the sunlight shines on the SUV as it speeds along the dirt road, casting a warm glow over the scene. The dirt road curves gently into the distance, with no other cars or vehicles in sight. The trees on either side of the road are redwoods, with patches of greenery scattered throughout. The car is seen from the rear following the curve with ease, making it seem as if it is on a rugged drive through the rugged terrain. The dirt road itself is surrounded by steep hills and mountains, with a clear blue sky above with wispy clouds.
+```
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L70) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · Prompts copied unchanged from the CogVideoX-2b model card (a leading space in one caption is trimmed). Prompts already listed from the GitHub gallery are not repeated. © Zhipu AI, Apache-2.0. · [▶ Sample clip](https://github.com/user-attachments/assets/9de41efd-d4d1-4095-aeda-246dd834e91d)</sub>
+
+### Close-up of a girl in a war-torn city
+
+One sentence sets the ruined city; the rest goes to her face and eyes for an emotional close-up.
+
+```text
+In the haunting backdrop of a war-torn city, where ruins and crumbled walls tell a story of devastation, a poignant close-up frames a young girl. Her face is smudged with ash, a silent testament to the chaos around her. Her eyes glistening with a mix of sorrow and resilience, capturing the raw emotion of a world that has lost its innocence to the ravages of conflict.
+```
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L82) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · Prompts copied unchanged from the CogVideoX-2b model card (a leading space in one caption is trimmed). Prompts already listed from the GitHub gallery are not repeated. © Zhipu AI, Apache-2.0. · [▶ Sample clip](https://github.com/user-attachments/assets/938529c4-91ae-4f60-b96b-3c3947fa63cb)</sub>
+
+### Panda playing guitar in a bamboo forest
+
+Main character, small audience, light and background each get one clear sentence.
+
+```text
+A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool in a serene bamboo forest. The panda's fluffy paws strum a miniature acoustic guitar, producing soft, melodic tunes. Nearby, a few other pandas gather, watching curiously and some clapping in rhythm. Sunlight filters through the tall bamboo, casting a gentle glow on the scene. The panda's face is expressive, showing concentration and joy as it plays. The background includes a small, flowing stream and vibrant green foliage, enhancing the peaceful and magical atmosphere of this unique musical performance.
+```
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L222) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · Prompts copied unchanged from the CogVideoX-2b model card (a leading space in one caption is trimmed). Prompts already listed from the GitHub gallery are not repeated. © Zhipu AI, Apache-2.0.</sub>
 
 ## Open-Sora
 
@@ -1788,7 +2224,15 @@ Ends by limiting the clip to a single shot attempt, which keeps a short video fr
 篮球运动员运球过人，跳起投篮，篮球飞入篮筐，运动员庆祝进球。画面只专注于这一个投篮动作。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L2) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+A basketball player dribbles past a defender, jumps and shoots, the ball flies into the hoop, and the player celebrates the score. The video focuses solely on this one shooting action.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L2) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000001.mp4)</sub>
 
 ### High-heat stir-fry from wok to plate
 
@@ -1798,7 +2242,15 @@ Food-video structure: ingredients, wok close-up, slow-motion seasoning, freeze o
 展示厨师用大火炒菜的场景，食材有青菜、红椒、肉片等。特写炒勺翻炒时食材的色泽与油光，锅边飘出热气。慢镜头展示淋酱油或调味料的瞬间，最后定格在一道色香味俱全的成品热炒盘。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L13) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+Show a scene of a chef stir-frying over high heat, with ingredients including green vegetables, red peppers, sliced meat and more. Close-up on the color and glossy oil sheen of the ingredients as the wok ladle tosses them, with steam drifting up from the rim of the wok. Slow motion shows the moment soy sauce or seasoning is drizzled in, finally ending on a freeze-frame of a finished plate of hot stir-fry with perfect color, aroma and flavor.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L13) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000012.mp4)</sub>
 
 ### Golden Gate Bridge push-in, glide and pull-out
 
@@ -1808,7 +2260,15 @@ Chains a slow push-in, a pass under the deck and a pull-out into one camera path
 从远处缓慢推近，金门大桥红色的雄伟桥身在晨雾或夕阳下格外显眼。桥下的海水缓缓流动，偶尔有帆船经过，镜头平稳地从桥底滑过，展现其宏伟的结构，直至镜头缓慢拉远，将桥梁与海湾景观尽收眼底。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L30) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+A slow push-in from far away; the majestic red structure of the Golden Gate Bridge stands out strikingly in the morning mist or the setting sun. The seawater beneath the bridge flows gently, with the occasional sailboat passing by, and the camera glides smoothly past the underside of the bridge, revealing its magnificent structure, until the camera slowly pulls back, taking in the whole view of the bridge and the bay.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L30) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000029.mp4)</sub>
 
 ### Lion stalks, then pounces
 
@@ -1818,7 +2278,15 @@ Writes behaviour in beats (walk, stop, stare, spring) so the hunt builds.
 一只狮子在广袤的草原上缓慢前行，阳光洒在它的鬃毛上。它停下脚步，盯着前方的猎物，随后突然跃起，飞奔向猎物。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L36) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+A lion walks slowly across a vast grassland, sunlight spilling over its mane. It stops and stares at the prey ahead, then suddenly leaps up and races toward the prey.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L36) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000035.mp4)</sub>
 
 ### Walking on a desert that mirrors the stars
 
@@ -1828,7 +2296,15 @@ One impossible rule plus a cause and effect: each step makes the reflected stars
 无尽的沙漠中，地面像镜子一样清晰地倒映着星空，仿佛天地逆转。每当主角走过时，脚下的星星会如水纹般散开，营造出一种梦幻的效果。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L72) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+In an endless desert, the ground clearly reflects the starry sky like a mirror, as if heaven and earth had been flipped. Whenever the protagonist walks by, the stars underfoot spread out like ripples on water, creating a dreamlike effect.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L72) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000071.mp4)</sub>
 
 ### Morning street in one unbroken take
 
@@ -1838,7 +2314,15 @@ Asks explicitly for one continuous shot with no cuts and lists what should move 
 一个平静的早晨，镜头从街道的一端缓慢地移动，捕捉行人、车辆的自然运动。行人穿过街道，咖啡店外有人交谈，所有细节都在同一个连续镜头中，毫无剪辑痕迹，观众仿佛亲历其中。（场景：城市街道）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L106) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+On a calm morning, the camera moves slowly from one end of the street, capturing the natural movement of pedestrians and vehicles. Pedestrians cross the street, people chat outside a coffee shop, and every detail is contained in one continuous shot, with no trace of editing, as if the viewer were experiencing it firsthand. (Scene: city street)
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L106) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000105.mp4)</sub>
 
 ### Fast-cut gym montage
 
@@ -1848,7 +2332,15 @@ Directs the edit itself: rapid cuts between exercises, shoe close-ups and faces 
 镜头在每个锻炼动作间快速切换。举重、跑步机上的汗水飞溅、快速的俯卧撑，交替出现的短促镜头让观众感受到强烈的节奏和能量。画面在锻炼器材、运动鞋特写和人物表情之间不断切换，强化了紧张感。（场景：健身房锻炼）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L108) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+The camera cuts rapidly between each exercise movement. Weightlifting, sweat flying on the treadmill, fast push-ups; the alternating short, quick shots let the viewer feel an intense rhythm and energy. The picture keeps switching between workout equipment, close-ups of sneakers and facial expressions, heightening the sense of tension. (Scene: gym workout)
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L108) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000107.mp4)</sub>
 
 ### Pool jump frozen mid-splash
 
@@ -1858,7 +2350,15 @@ Uses a freeze frame as the payoff so every droplet and the pose can be read.
 人物跳入泳池的瞬间，水花四溅，突然定格在空中。观众可以仔细欣赏每滴水珠和人物的姿势，定格画面让这一刻永恒。（场景：人物跳入水中的瞬间）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L112) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+The instant a person jumps into a swimming pool, water splashes in all directions and suddenly freezes in midair. The viewer can closely admire every droplet and the person's pose, and the freeze-frame makes this moment eternal. (Scene: the moment a person jumps into the water)
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L112) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000111.mp4)</sub>
 
 ### City square from day to night
 
@@ -1868,7 +2368,15 @@ Time-lapse prompt that names the sky colour sequence and the moment the lights c
 广场上的人群和交通快速流动，日落时天空的色彩从明亮到橙红再到深蓝。时间流逝，城市从白天进入夜晚，城市的灯光点亮，整个过程无缝连接，呈现出城市的活力。（场景：繁忙的城市广场）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L113) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+Crowds and traffic in the square flow rapidly, and at sunset the colors of the sky shift from bright to orange-red and then to deep blue. Time passes, the city goes from day into night, the city lights come on, and the whole process connects seamlessly, showing the city's vitality. (Scene: busy city square)
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L113) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000112.mp4)</sub>
 
 ### First-person walk on a forest trail
 
@@ -1878,7 +2386,15 @@ Gets a handheld point of view by asking for branches brushing past, leaf sounds 
 观众以第一人称视角走在森林的小径上，树枝从身边擦过，地上的落叶发出沙沙的声音。视角自然摇晃，仿佛观众自己正在行走，带来沉浸式的体验。（场景：穿越森林的小路）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L114) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+The viewer walks along a forest trail from a first-person perspective, branches brushing past, fallen leaves on the ground rustling. The view sways naturally, as if the viewer were the one walking, delivering an immersive experience. (Scene: a small path through the forest)
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L114) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000113.mp4)</sub>
 
 ### 1950s sedan on a neon town street
 
@@ -1888,7 +2404,15 @@ The period look comes from consistent era details: car, neon signs, brickwork, c
 一辆经典的50年代轿车行驶在老式小镇街道上，夕阳照耀，橘黄色的光洒在复古的霓虹灯招牌和砖瓦建筑上，街边行人穿着复古服饰，背景有微微闪烁的霓虹灯。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L117) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+A classic 1950s sedan drives along the street of an old-fashioned small town, the setting sun shining, orange-yellow light spilling over retro neon signs and brick-and-tile buildings, passersby on the street dressed in vintage clothing, with faintly flickering neon lights in the background.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L117) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000116.mp4)</sub>
 
 ### Graffiti comes alive behind passers-by
 
@@ -1898,7 +2422,15 @@ A follow shot in which the wall art keeps changing behind the walkers, an effect
 街道两旁的墙上布满了涂鸦和壁画，行人走过时，涂鸦中的图案仿佛在他们背后活了过来。镜头跟随他们的步伐，墙上的艺术作品不断变化，呈现出一种街头与艺术交融的动态画面。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L125) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each.</sub>
+<details><summary>English translation</summary>
+
+```text
+The walls on both sides of the street are covered with graffiti and murals, and as pedestrians walk by, the designs in the graffiti seem to come to life behind them. The camera follows their steps, the artworks on the walls keep changing, presenting a dynamic picture of the street and art blending together.
+```
+
+</details>
+
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L125) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · Chinese prompts copied unchanged, one line of the benchmark file each. · [▶ Sample clip](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000124.mp4)</sub>
 
 ## Kandinsky Video
 
@@ -1934,7 +2466,7 @@ Two scarlet macaws with brilliant red, yellow and blue feathers perch on a mossy
 
 ### Woman says one line, then turns to the window
 
-Spoken words go in <S>…<E>; the paired audio caption reads "A clear, natural female voice. Quiet indoor ambience, no music."
+Spoken words go in &lt;S>…&lt;E>; the paired audio caption reads "A clear, natural female voice. Quiet indoor ambience, no music."
 
 ```text
 A cinematic close-up of a young adult woman in soft daylight. She looks into the camera and clearly says <S>Look there!<E>, her lips moving naturally with the words. After finishing the line, she smoothly turns her head to look toward the window beside her. Her hair moves naturally with the turn. She finishes with a warm smile, looking out of the window. Clearly visible, relaxed movement. Static camera, continuous shot.
@@ -1944,7 +2476,7 @@ A cinematic close-up of a young adult woman in soft daylight. She looks into the
 
 ### Cat turns to the camera and says hello
 
-The smallest talking-shot template: an action chain, then the spoken word wrapped in <S>…<E>.
+The smallest talking-shot template: an action chain, then the spoken word wrapped in &lt;S>…&lt;E>.
 
 ```text
 A cat is lying on a mat, turns toward the camera, opens its mouth and says <S>Hello<E>
@@ -1966,7 +2498,7 @@ The person walks toward the doorway.
 
 ### Chef and sous chef trade lines in a busy kitchen
 
-Two shots with a timestamped cut; dialogue sits in <d> tags tied to a described speaker and voice.
+Two shots with a timestamped cut; dialogue sits in &lt;d> tags tied to a described speaker and voice.
 
 ```text
 integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a medium shot frames a busy restaurant kitchen with steel counters and copper pans, where a head chef in his fifties with a white chef's jacket and a neat grey beard tastes a sauce from a wooden spoon, and the head chef with a deep, gravelly voice (S1) says: <d>[English] Almost there. It needs a pinch more salt.</d> The camera holds a static shot. [Shot 2] At 00:05.000, the camera cuts to a medium close-up of a young sous chef in her twenties with a black bandana, who stirs the pan and nods, and the young woman with a quick, confident voice (S2) says: <d>[English] Got it, chef. Plating it now.</d> Flames flicker on the stove behind her. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
@@ -1976,7 +2508,7 @@ overall_soundscape: Pans sizzling softly on a hot stove, plates and utensils cli
 non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T05_g20052.mp4)</sub>
 
 ### Boat ride under a bridge in a misty water town
 
@@ -1990,7 +2522,7 @@ overall_soundscape: A wooden oar creaking and dipping into calm water, small rip
 non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_Z04_g21042.mp4)</sub>
 
 ### Baby dragon's first flight
 
@@ -2004,7 +2536,7 @@ overall_soundscape: A soft morning breeze, small wings flapping hard, little fee
 non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T28_s7028.mp4)</sub>
 
 ### Rooftop promise at sunset, anime
 
@@ -2018,7 +2550,7 @@ overall_soundscape: A gentle evening breeze, cicadas buzzing in the distance, a 
 non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card.</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · Prompts copied unchanged from the gallery blocks of the model card. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T14_g20144.mp4)</sub>
 
 ### T-rex breathes fire at sunset
 
@@ -2028,7 +2560,7 @@ Single static shot: the energy comes from the subject, while sound and music get
 integrated_multimodal_description: [Shot 1] Cinematic, live-action, a close-up shot frames a Tyrannosaurus rex roaring fiercely against a dramatic sunset backdrop with rolling hills and scattered clouds. The dinosaur's mouth is agape as flames erupt from its jaws, sparks fly, and its eyes glow with intense prehistoric power. The camera holds a static shot to capture the raw energy and epic action of the moment. overall_soundscape: A deep, guttural roar fills the air as flames roar and crackle violently from the dinosaur's jaws. Sparks hiss and pop against the wind, accompanied by the distant rumble of thunder and the ambient whoosh of fire. non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0195_ours.mp4)</sub>
 
 ### Dogfight through an asteroid field
 
@@ -2038,7 +2570,7 @@ Colour-codes the two ships and states camera amplitude and speed.
 integrated_multimodal_description: [Shot 1] 3D CG, cinematic, a medium-wide shot captures a dynamic space battle between two sleek futuristic spacecraft amidst a field of asteroids with a distant planet in the background. The leading ship, emitting bright blue exhaust, maneuvers skillfully and fires blue energy beams at adversaries. The trailing ship, with red glowing thrusters, retaliates with red laser shots, creating a vivid display of light and motion. Explosions and debris fly as the ships weave through the asteroid field, their engines roaring with power. The camera tracks the action with large amplitude at fast speed to emphasize the high-speed combat. overall_soundscape: The roaring of powerful engines dominates the scene, punctuated by the sharp crackle of blue and red energy beams firing, the metallic clatter of debris flying, and the deep rumble of distant explosions. non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0172_ours.mp4)</sub>
 
 ### Dancer spinning among fire rings in slow motion
 
@@ -2048,7 +2580,7 @@ Names the camera rig, its height and its speed: steadicam, hip height, slow moti
 integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium-wide shot at dusk frames a cobblestone square illuminated by flickering torches casting intense orange flames. A dancer wearing a golden bodysuit and a flowing skirt performs graceful spins, her metal belt enhancing her fluid movements. Fire rings create spiraling patterns in the air around her. A steadicam captures her dance in slow motion at hip height, casting dramatic shadows on the ground. overall_soundscape: The crackle of torches and the rhythmic whoosh of fire rings fill the air, accompanied by the soft thud of cobblestones and the swish of the dancer's flowing skirt. non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0004_ours.mp4)</sub>
 
 ### A little robot asks what a flower is
 
@@ -2058,7 +2590,7 @@ Question and answer split across a timestamped cut, each voice described differe
 integrated_multimodal_description: [Shot 1] 3D animated, Pixar-style, a medium shot frames a sunny backyard garden full of colorful flowers, where a small round white robot with big glowing blue eyes kneels beside a little girl of about seven with red pigtails and green overalls. The robot points one metal finger at a tiny yellow flower, and the little robot with a gentle, curious, slightly electronic voice (S1) asks: <d>[English] What is this? It's so small.</d> [Shot 2] At 00:05.000, the camera cuts to a close-up of the little girl, who smiles widely, and the little girl with a sweet, high voice (S2) replies: <d>[English] It's a flower. Be gentle, it's alive.</d> Butterflies flutter in the soft-focus background. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Birds chirping in a sunny garden, bees buzzing softly around the flowers, the faint whir and click of the robot's motors and leaves rustling in a light breeze. non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T03_g20032.mp4)</sub>
 
 ### Keeper lights the lamp as a storm rolls in
 
@@ -2068,7 +2600,7 @@ Fifteen seconds in three shots, moving from the exterior to the lamp room to the
 integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a wide shot frames a white stone lighthouse on a rocky cliff at dusk, dark waves crashing against the rocks below and storm clouds rolling in over the sea. No one speaks, and the camera slowly pushes in toward the lighthouse. [Shot 2] At 00:05.000, the camera cuts to a medium shot inside the lamp room, where an old lighthouse keeper in his seventies with a thick white beard and a dark blue wool sweater turns a brass crank beside the great glass lens, and the old man with a deep, rough voice (S1) mutters: <d>[English] Steady now. Almost there.</d> [Shot 3] At 00:10.000, the shot cuts to a medium close-up of the keeper as the lamp flares to life and its bright beam sweeps out across the dark sea, the warm light passing over his face, and the old man (S1) smiles and says quietly: <d>[English] There. Now the ships can see us.</d> Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed. overall_soundscape: Waves crashing on the rocks, a strong sea wind howling around the tower, the creak and click of a brass crank and a low ship's horn far away. non_diegetic_music: N/A
 ```
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each.</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · Prompts copied unchanged, one line of the sample files each. · [▶ Sample clip](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T22_s6022.mp4)</sub>
 
 ## PAN
 
@@ -2111,6 +2643,68 @@ Adds camera-move codes and a separate action track for the cat and the train in 
 ```
 
 <sub>[PAN 2 example prompts](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/inference/prompts/examples.json#L13) · [Apache-2.0](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/LICENSE) · Prompts copied unchanged from examples.json: the plain-language originals and their structured rewrites.</sub>
+
+## Mochi
+
+### Hand tossing a lemon over a wooden bowl
+
+One small hand action, then every prop, the backdrop colour and the light, like a product still life.
+
+```text
+A hand with delicate fingers picks up a bright yellow lemon from a wooden bowl filled with lemons and sprigs of mint against a peach-colored background. The hand gently tosses the lemon up and catches it, showcasing its smooth texture. A beige string bag sits beside the bowl, adding a rustic touch to the scene. Additional lemons, one halved, are scattered around the base of the bowl. The even lighting enhances the vibrant colors and creates a fresh, inviting atmosphere.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/gradio_ui.py#L17) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0. · [▶ Sample clip](https://cdn-uploads.huggingface.co/production/uploads/647d3f9683cdb93baf76f963/83xA9RMgF4Rx3M1P-deav.mp4)</sub>
+
+### Porcelain teacup shattering on marble
+
+Calm setup, then one sudden verb; a sample prompt from the repository's effect-LoRA config.
+
+```text
+A delicate porcelain teacup sits on a marble countertop. The teacup suddenly shatters into hundreds of white ceramic shards that scatter through the air. The scene is bright and crisp with dramatic lighting.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L50) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0.</sub>
+
+### Porcelain teacup crumbling into powder
+
+Same cup as the shatter prompt, but 'begins to crumble' turns a burst into a slow dissolve.
+
+```text
+A delicate porcelain teacup sits on a marble countertop. The ceramic structure begins to crumble into a fine, chalk-like powder, breaking down into countless microscopic white particles that drift upward in graceful patterns. The scene is bright and crisp with dramatic lighting illuminating the cloud of porcelain dust.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L50) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0.</sub>
+
+### Snow globe exploding
+
+Lists what flies out (glass, water, fake snow) and asks for high-speed photography.
+
+```text
+A pristine snowglobe featuring a winter scene sits peacefully. The globe violently explodes, sending glass, water, and glittering fake snow in all directions. The scene is captured with high-speed photography.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L46) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0. · [▶ Sample clip](https://replicate.delivery/xezq/CfKnavergFottkJmh9Qzizc82XSjm3e081aoeETAyMEsSGcPB/output.mp4)</sub>
+
+### Pocket watch bursting into gears
+
+Names the parts that fly apart and fixes a warm brass colour palette.
+
+```text
+A vintage pocket watch ticks quietly on an antique desk. Suddenly, it explodes into gears, springs and metal fragments that scatter through the air. The scene is richly detailed with warm, brass tones.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L47) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0.</sub>
+
+### Cello decaying into sawdust
+
+Describes the breakdown in stages: wood, then body, then strings, under a single spotlight.
+
+```text
+A cello is propped up against a wall, a single spotlight illuminating it. The wooden surface begins to decay into fine sawdust, the instrument gradually breaking apart as its form disintegrates into a cloud of earthen particles. The strings unravel into delicate fibers that float amidst the swirling wooden dust. The scene is vibrant and colorful.
+```
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L48) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0.</sub>
 
 ## HeyGen
 
@@ -2251,6 +2845,128 @@ A wooden shop door opens ahead and a merchant waves, saying "Come in out of the 
 
 <sub>[Gemini Skills Genie 4 guide](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#3-mid-session-input-steering--dialogue) · [Apache-2.0](https://github.com/google-gemini/gemini-skills/blob/main/LICENSE) · Prompt strings copied unchanged from the skill's Python and JSON examples (decoded string values), Chinese translations added.</sub>
 
+## Lucy
+
+### Outfit into a white satin wedding gown
+
+After the change verb it lists fabric, fit, sleeves, hem and light, far clearer than 'change the clothes'.
+
+```text
+Change the outfit to a white wedding dress with flowing satin fabric, fitted bodice, lace sleeves, soft pleats, delicate embroidery along the neckline, subtle pearl sheen, floor-length hem, natural studio lighting, and centered composition.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/examples/basic-lucy-edit-dev.json) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Shirt into a patterned kimono
+
+Uses the 'Change' trigger word for clothing, then names the new garment's shape and fabric.
+
+```text
+Change the shirt to a kimono with wide sleeves and patterned fabric.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L187) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Person replaced by a striped tiger
+
+'Replace' swaps the whole subject; fur, build and eyes say what the new one looks like.
+
+```text
+Replace the person with a tiger, striped orange fur, muscular build, and glowing green eyes.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L192) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Person replaced by a 2D anime character
+
+A style word plus a few visible traits; the new character keeps the original motion.
+
+```text
+Replace the person with an 2D anime character, big eyes, blue gown and battle scars.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L193) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Apple becomes a glowing crystal ball
+
+An object swap at a similar size, which the guide says preserves structure best.
+
+```text
+Replace the apple with a glowing crystal ball emitting blue light.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L198) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Jacket recoloured to glossy deep red leather
+
+A colour change written with material and finish, which helps one of the less reliable edit types.
+
+```text
+Change the jacket color to deep red leather with a glossy finish.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L203) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Add a jewelled golden crown
+
+'Add' for a wearable prop, with its material and decoration named.
+
+```text
+Add a golden crown on the person’s head, decorated with ornate jewels.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L208) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Sunny beach turned into a snowy tundra
+
+'Transform' changes the whole scene; the guide warns it may change the person's look too.
+
+```text
+Transform the sunny beach into a snowy tundra with falling snowflakes.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L213) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT.</sub>
+
+### Man replaced by an alien in the same jacket
+
+Keeping 'the same leather jacket' in the sentence holds the outfit while the body changes.
+
+```text
+Replace the man with an alien wearing the same leather jacket.
+```
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L103) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT. · [▶ Sample clip](https://github.com/user-attachments/assets/0ac94178-ce03-4e9d-9326-676fe6146bc6)</sub>
+
+### Try on a blue denim jacket
+
+The official 'Substitute' pattern: what to replace, then the garment's colour, material and fit.
+
+```text
+Substitute the current top with a classic blue denim jacket with a relaxed fit
+```
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L92) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · Prompts copied unchanged from the README; they drive Lucy's real-time try-on model together with a garment image. © 2026 Decart AI, MIT.</sub>
+
+### Try on a red plaid flannel shirt
+
+Names pattern and fabric; 'the current top' works even when you don't know what the person wears.
+
+```text
+Substitute the current top with a red plaid flannel shirt with a relaxed fit
+```
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L120) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · Prompts copied unchanged from the README; they drive Lucy's real-time try-on model together with a garment image. © 2026 Decart AI, MIT.</sub>
+
+### Add a wide-brimmed straw hat
+
+'Add' is for items the person isn't wearing yet, with one clear shape detail.
+
+```text
+Add a wide-brimmed straw hat to the person's head
+```
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L121) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · Prompts copied unchanged from the README; they drive Lucy's real-time try-on model together with a garment image. © 2026 Decart AI, MIT.</sub>
+
 ## Atlas
 
 ### Move into a photographed room and circle the table
@@ -2292,6 +3008,314 @@ From evals/files/bookshop.jpg, make a 4-second push toward the display table wit
 ```
 
 <sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
+
+## Cosmos
+
+### Molten metal pour in a foundry (JSON)
+
+Every element gets its own entry and the sound is described too, for a locked-off industrial shot with audio.
+
+```text
+{
+  "subjects": [
+    {
+      "description": "A large industrial crucible (ladle) made of heavy steel, blackened and scorched from repeated use, with a wide rim tilted to pour. Its interior glows incandescent orange-yellow from the molten metal it contains.",
+      "appearance_details": "Riveted metal body, reinforcement bands, heat-scarred exterior with rust and slag crust, bright emissive opening at the pouring lip",
+      "relationship": "Primary source of the molten metal stream flowing into the mold below",
+      "location": "Top-left of frame",
+      "relative_size": "Large within frame",
+      "orientation": "Tilted forward and downward, spout angled toward the mold",
+      "pose": "Suspended and tipped for pouring",
+      "action": "Pouring molten metal in a continuous stream",
+      "state_changes": "No significant change; steady pour maintained throughout.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "A long vertical stream of molten metal flowing from the crucible to the mold, glowing with fierce orange, yellow, and near-white hues, throwing off a constant shower of sparks.",
+      "appearance_details": "Liquid, ribbon-like stream with shimmering luminous surface, pulsing brightness, sparks arcing outward and falling in bright trails",
+      "relationship": "Connects crucible to mold; central visual element of the scene",
+      "location": "Center of frame, extending vertically",
+      "relative_size": "Large within frame",
+      "orientation": "Flowing downward",
+      "pose": "Elongated vertical column of liquid metal",
+      "action": "Cascading steadily into the mold with sparks scattering outward",
+      "state_changes": "No significant change; continuous flow and sparking.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "A heavy industrial mold receiving the molten metal, its rim glowing from the intense heat as the liquid fills it.",
+      "appearance_details": "Thick steel sides, scorched surfaces, incandescent pool forming at the top, splashes and sparks erupting on impact",
+      "relationship": "Receiver of the molten stream from the crucible above",
+      "location": "Lower center of frame",
+      "relative_size": "Medium within frame",
+      "orientation": "Facing upward to receive pour",
+      "pose": "Stationary, fixed in place",
+      "action": "Being filled with molten metal; emitting sparks at the impact point",
+      "state_changes": "No significant change; fill level rises imperceptibly.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    }
+  ],
+  "background_setting": "The interior of a heavy steel mill or foundry, filled with industrial machinery: support girders, catwalks, overhead gantries, conveyor belts, pipes, and control equipment. The space is cavernous and dim, with silhouetted structures receding into the darkness, all bathed in the warm orange glow cast by the molten metal. Residual smoke and heat haze drift through the air.",
+  "lighting": {
+    "conditions": "Low ambient industrial lighting dominated by the intense incandescent glow of the molten metal",
+    "direction": "Primary light source emanates from the pouring stream at center-left, radiating outward",
+    "shadows": "Deep, long shadows cast behind machinery; harsh contrast between glowing foreground and dark background",
+    "illumination_effect": "Dramatic chiaroscuro bathing the entire scene in warm orange and amber tones, with flickering highlights from sparks"
+  },
+  "aesthetics": {
+    "composition": "Diagonal flow from upper-left crucible down to lower-center mold, with the glowing stream as the visual spine of the frame; dark industrial structures frame the scene",
+    "color_scheme": "Dominant fiery oranges, yellows, and whites at the molten stream; deep blacks, charcoals, and rust browns in the surroundings",
+    "mood_atmosphere": "Intense, powerful, industrial, dangerous, hypnotic",
+    "patterns": ""
+  },
+  "cinematography": {
+    "camera_motion": "Static",
+    "framing": "Wide shot",
+    "camera_angle": "Eye-level",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus on the molten stream and pouring point",
+    "lens_focal_length": "Standard wide-angle, approximately 28-35mm equivalent"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic industrial documentary cinematography",
+  "context": "Documentation of a steel mill casting operation where molten metal is poured from a ladle into a mold",
+  "actions": [
+    {
+      "time": "0:00-0:05",
+      "description": "The crucible steadily pours a glowing stream of molten metal into the mold below, with sparks continuously scattering outward from the impact point."
+    }
+  ],
+  "text_and_signage_elements": [],
+  "segments": [
+    {
+      "segment_index": 0,
+      "time_range": "0:00-0:05",
+      "description": "A wide static view of a foundry interior as a tilted crucible pours a continuous stream of incandescent molten metal into a waiting mold. Sparks fly in bright arcs around the pouring point, and the surrounding machinery is silhouetted and lit by the fiery glow.",
+      "key_changes": "No significant changes; the pour and sparks continue uniformly throughout.",
+      "camera": "Static locked-off shot with no movement"
+    }
+  ],
+  "transitions": [],
+  "temporal_caption": "From 0:00 to 0:05, the scene remains a continuous, steady industrial pour: molten metal flows from the tilted crucible at the upper left in a glowing vertical stream down into the mold at the lower center. Sparks burst outward constantly from the point where the metal strikes the mold, radiating in bright arcs. The surrounding machinery, conveyor belt system, and structural supports remain bathed in warm orange light throughout, with no change in camera position or in the progress of the pour.",
+  "audio_description": "A low, constant roar of flowing molten metal dominates the soundscape, layered with crackling and hissing from sparks, the deep hum of industrial machinery, distant clanking of metal, and the faint whoosh of heat and air currents within the mill.",
+  "resolution": {
+    "W": 1280,
+    "H": 720
+  },
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24
+}
+```
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/t2v.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · Prompts copied from the example inputs; for JSON input files only the text of the prompt field is kept (JSON escapes decoded). © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
+
+### Robot arm pouring liquid into a glass
+
+A caption-style video-to-video prompt: what moves, what stays still and how the clip ends.
+
+```text
+A robotic arm, primarily white with black joints and cables, is shown in a clean, modern indoor setting with a white tabletop. The arm, equipped with a gripper holding a small, light green pitcher, is positioned above a clear glass containing a reddish-brown liquid and a spoon. The robotic arm is in the process of pouring a transparent liquid into the glass. To the left of the pitcher, there is an opened jar with a similar reddish-brown substance visible through its transparent body. In the background, a vase with white flowers and a brown couch are partially visible, adding to the contemporary ambiance. The lighting is bright, casting soft shadows on the table. The robotic arm's movements are smooth and controlled, demonstrating precision in its task. As the video progresses, the robotic arm completes the pour, leaving the glass half-filled with the reddish-brown liquid. The jar remains untouched throughout the sequence, and the spoon inside the glass remains stationary. The other robotic arm on the right side also stays stationary throughout the video. The final frame captures the robotic arm with the pitcher finishing the pour, with the glass now filled to a higher level, while the pitcher is slightly tilted but still held securely by the gripper.
+```
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/v2v.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · Prompts copied from the example inputs; for JSON input files only the text of the prompt field is kept (JSON escapes decoded). © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
+
+### Falling rocks and a sudden stop (short input)
+
+The plain input Cosmos's prompt upsampler turns into structured JSON, like the dashcam rockfall prompt.
+
+```text
+A car is driving fast. Rocks start falling from the mountains. The car makes a sudden stop.
+```
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/prompt_upsampler/prompts_i2v.txt#L1) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · Prompts copied from the example inputs; for JSON input files only the text of the prompt field is kept (JSON escapes decoded). © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
+
+### Dashcam rockfall and emergency stop (JSON)
+
+Splits the first-frame scene into subjects, light, camera and timed actions, and writes the sound second by second.
+
+```text
+{
+    "subjects": [
+      {
+        "description": "A car (viewed from the driver's perspective/dashcam) traveling along a coastal mountain road. The vehicle's grey dashboard and windshield frame are visible at the bottom of the frame.",
+        "appearance_details": "Grey/dark interior dashboard, windshield wipers visible, clean windshield providing clear view of the road ahead",
+        "relationship": "Primary subject and point-of-view vehicle navigating the mountain road",
+        "location": "Bottom foreground, providing the POV perspective",
+        "relative_size": "Large within frame (dashboard occupies bottom portion)",
+        "orientation": "Facing forward along the road direction",
+        "pose": "",
+        "action": "Driving fast along the curved coastal road, then making a sudden emergency stop",
+        "state_changes": "Transitions from fast forward motion to abrupt deceleration and complete stop",
+        "clothing": "",
+        "expression": "",
+        "gender": "",
+        "age": "",
+        "skin_tone_and_texture": "",
+        "facial_features": "",
+        "number_of_subjects": 1,
+        "number_of_arms": 0,
+        "number_of_legs": 0
+      },
+      {
+        "description": "Falling rocks and debris from the steep rocky mountain cliff face, creating a landslide that tumbles down toward the road surface",
+        "appearance_details": "Grey and brown angular rocks of various sizes, accompanied by dust and smaller debris, mixed with displaced green vegetation",
+        "relationship": "Obstacle that forces the car to make an emergency stop",
+        "location": "Center and center-right of frame, falling from the mountain cliff face toward the road",
+        "relative_size": "Medium within frame, growing larger as rocks approach the road",
+        "orientation": "Falling downward from the cliff face",
+        "pose": "",
+        "action": "Tumbling and cascading down the steep rocky mountainside toward the road",
+        "state_changes": "Begins as small movement on the cliff face, escalates into a significant rockfall with dust cloud",
+        "clothing": "",
+        "expression": "",
+        "gender": "",
+        "age": "",
+        "skin_tone_and_texture": "",
+        "facial_features": "",
+        "number_of_subjects": 0,
+        "number_of_arms": 0,
+        "number_of_legs": 0
+      }
+    ],
+    "background_setting": "A dramatic coastal mountain highway carved along steep rocky cliffs. The road is a well-maintained two-lane highway with white dashed center lines, solid white edge lines, and raised reflective road markers. A metal guardrail runs along the right side protecting from a drop toward the ocean. The mountain rises steeply on the left with exposed grey and brown rock faces partially covered with lush green native vegetation including ferns and shrubs. The ocean is visible in the distance to the right under a partly cloudy blue sky. The road curves sharply to the left around the mountain headland.",
+    "lighting": {
+      "conditions": "Bright natural daylight with partly cloudy skies, strong ambient illumination",
+      "direction": "Top-lit and slightly front-lit from the sun positioned high in the sky",
+      "shadows": "Moderate shadows cast by the mountain cliff creating areas of shade on the road and vegetation, soft shadows from clouds",
+      "illumination_effect": "Bright, clear visibility with good contrast between the sunlit road surface and shaded mountain areas, natural coastal light"
+    },
+    "aesthetics": {
+      "composition": "Driver's POV/dashcam perspective with the road curving ahead as the central leading line, mountain dominating the upper-left portion, ocean visible to the right, dashboard framing the bottom",
+      "color_scheme": "Dominant greens from vegetation, grey-brown rocky cliff faces, dark grey asphalt road with white markings, blue sky and ocean, yellow warning sign providing accent color",
+      "mood_atmosphere": "Initially scenic and adventurous, transitioning to tense and dangerous as the landslide occurs",
+      "patterns": "Repeating metal guardrail posts along the right side, dashed center line markings, layered rock strata on the cliff face"
+    },
+    "cinematography": {
+      "camera_motion": "Forward-moving dashcam perspective with slight vibration from vehicle speed, sudden forward lurch during emergency braking",
+      "framing": "Wide shot from driver's POV through windshield",
+      "camera_angle": "Eye-level from driver's seated position",
+      "depth_of_field": "Deep",
+      "focus": "Road ahead and mountain cliff face in sharp focus",
+      "lens_focal_length": "Wide-angle (approximately 28-35mm equivalent)"
+    },
+    "style_medium": "Live-action video",
+    "artistic_style": "Realistic dashcam footage, dramatic documentary style",
+    "context": "Dashcam footage capturing a dangerous landslide event on a coastal mountain highway, requiring emergency driving maneuver",
+    "actions": [
+      {
+        "time": "0:00-0:03",
+        "description": "The car drives fast along the winding coastal mountain road, approaching the left curve with the road rushing beneath"
+      },
+      {
+        "time": "0:03-0:05",
+        "description": "Rocks begin to dislodge from the steep cliff face ahead, tumbling down with increasing intensity as a landslide develops, dust rising from impacts"
+      },
+      {
+        "time": "0:05-0:07",
+        "description": "The car makes a sudden emergency stop, the camera lurching forward from the deceleration as rocks and debris continue falling onto the road ahead"
+      }
+    ],
+    "text_and_signage_elements": [
+      {
+        "text": "Left curve arrow",
+        "category": "scene_sign",
+        "appearance": "Black arrow on yellow diamond-shaped warning sign, mounted on a metal pole",
+        "spatial_temporal": "Left side of road, visible from 0:00 and passing by as car moves forward",
+        "context": "Road warning sign indicating a sharp left curve ahead, standard highway signage"
+      }
+    ],
+    "segments": [
+      {
+        "segment_index": 0,
+        "time_range": "0:00-0:03",
+        "description": "The car speeds along the scenic coastal mountain highway, navigating the curve. The road surface rushes beneath, white lines blur slightly from speed, and the mountain looms ahead.",
+        "key_changes": "Road perspective shifts as car navigates the curve, passing the warning sign, guardrail moves in peripheral view",
+        "camera": "Forward-moving dashcam with slight road vibration, steady forward momentum"
+      },
+      {
+        "segment_index": 1,
+        "time_range": "0:03-0:05",
+        "description": "Rocks begin breaking loose from the cliff face ahead. Small stones first, then larger boulders cascade down the mountainside creating a growing dust cloud and debris field on and near the road.",
+        "key_changes": "Mountain transitions from static backdrop to active hazard, dust cloud forms, debris appears on road surface ahead",
+        "camera": "Still moving forward but beginning to slow, slight camera shake increases"
+      },
+      {
+        "segment_index": 2,
+        "time_range": "0:05-0:07",
+        "description": "The car performs an emergency stop. The camera pitches forward from sudden braking force. The vehicle comes to a complete halt with the landslide debris visible on the road ahead, dust still settling.",
+        "key_changes": "Rapid deceleration, camera lurches forward then settles, motion stops completely, dust and small rocks still visible falling",
+        "camera": "Abrupt forward pitch from braking, then stabilizes to static as vehicle stops"
+      }
+    ],
+    "transitions": [],
+    "temporal_caption": "The video begins with a dashcam view of a car driving fast along a scenic coastal mountain road, the asphalt rushing beneath and a sharp left curve sign visible on the left. The car navigates the curve at speed with the steep rocky cliff towering above and the ocean visible to the right. Around the 3-second mark, small rocks begin to dislodge from the cliff face ahead, quickly escalating into a significant rockfall with larger boulders tumbling down the mountainside and a dust cloud forming. By second 5, the driver reacts with emergency braking - the camera lurches forward dramatically from the sudden deceleration. The car comes to a complete stop by second 6-7, with the road ahead partially blocked by fallen rocks and debris, dust still settling in the air around the landslide zone.",
+    "audio_description": "Initially the sound of a car engine at moderate-high RPM and tire noise on asphalt with wind passing over the vehicle. Around second 3, the rumbling and cracking sounds of rocks breaking loose begin, growing louder with impacts of stones hitting the road surface and each other. Loud thuds and crashes as larger rocks land. At second 5, the sharp screech of tires braking hard on asphalt, followed by the settling sounds of smaller pebbles and dust, with distant rumbling of the remaining rockfall subsiding.",
+    "resolution": {
+      "W": 1280,
+      "H": 720
+    },
+    "aspect_ratio": "16,9",
+    "duration": "7s",
+    "fps": 24
+  }
+```
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-generate-media/assets/prompts/image2video/car_driving.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1. · [▶ Sample clip](https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2vs_output.mp4)</sub>
+
+### Slow zoom onto a cliff lighthouse
+
+Only three facts: the shot angle, the sea under an overcast sky and one slow zoom target.
+
+```text
+Cinematic high-angle shot of a coastal lighthouse on a rugged cliff. The ocean ripples and shines under overcast light as the camera slowly zooms in on the red-roofed structure.
+```
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/lighthouse.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
+
+### Misty peak beyond still water
+
+Orders the view from foreground water to hills to peak, so the depth reads clearly.
+
+```text
+A serene landscape video of a calm body of water in the foreground, leading up to rolling green pastoral hills and a prominent mountain peak partially shrouded in low-hanging fog under a moody, overcast gray sky.
+```
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/mountain.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
+
+### Twilight terrace with a solar canopy
+
+Names each architectural part precisely, which keeps the structure coherent.
+
+```text
+An architectural video of a modern elevated terrace at twilight, characterized by a large, intricate white geometric canopy supporting integrated solar panels, slatted wooden benches, and a unique cylindrical wooden seating pod, overlooking a distant campus.
+```
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1.</sub>
 
 ## Claude Opus
 
@@ -2424,7 +3448,7 @@ To recreate a look, spell out colors, sizes, timings and the camera path as numb
 No audio.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/recreate-globe-oneshot.mp4)</sub>
 
 ### Silent three-frame storyboard with a callback
 
@@ -2442,7 +3466,7 @@ Frame 2 — Substance, **the breather** (4.0–10.0s), type: benefit_highlight, 
 Frame 3 — Landing (10.0–15.0s), type: cta, persuasion: callback + distillation, beat: resolve + inevitability, focal: the completed motif. At 10.0s: the accent dot from frames 1–2 expands and fills into the full Fernwell wordmark lockup — same motif, now complete, denser and larger. At 12.0s: tagline "Fernwell. Built for flow." stamps in below it. Hold 13.5–15.0s.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/storyboard-mini.mp4)</sub>
 
 ### Typing terminal shatters into kinetic titles
 
@@ -2452,7 +3476,7 @@ The basic skeleton: length and size, timestamped beats, quoted on-screen text, n
 Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx skills add heygen-com/hyperframes" character by character, then hold on the blinking cursor. Beat 2 (4-5s): the terminal shatters into fragments. Beat 3 (5-8s): bold white kinetic text on black slams in word by word, snappy: "YOU JUST MADE THIS / WITH HYPERFRAMES." Adapt the `code-typing` and `vfx-shatter` registry blocks; hand-author the kinetic text. No narration, no image or media files.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/validate-anatomy-terminal.mp4)</sub>
 
 ### Night mountain title card written as a spec
 
@@ -2462,7 +3486,7 @@ Turn a vague mood into a spec: every layer from back to front, with color, size,
 8-second 1920x1080 title card. Scene, back to front: #0a0e2a night sky with faint grain; an orange radial glow (#ff6a2b core ~150px, falling off to transparent by ~430px) igniting at the mountain peak's right shoulder from 2s, positioned so its upper falloff reaches the wordmark's baseline; over it a huge concentric ring system (5 rings, 1px strokes at 8% white opacity, innermost ring glowing #4a5fd9) centered 40% from the top; a low-poly mountain (6-8 dark navy facets, #141a3d–#1e2650) filling the lower third with its apex left of center, a white road S-curving up its face with a soft glow; thin horizontal cloud streaks (white, 6% opacity) drifting right at two heights; a man's silhouette, pure black, ~90px tall, bottom-right, fading in at 2.5s. At 3.5s "SHOWREEL" — thin geometric sans, ~140px, 0.35em tracking, white at 90% — fades in per letter across the ring center, the glow bleeding up through the letterforms above the peak. Slow 4% push-in across the full 8s. No audio.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/spec-showreel.mp4)</sub>
 
 ### Old CRT television look on existing footage
 
@@ -2472,7 +3496,7 @@ A look is several settings: say which go near maximum, which stay modest, and pi
 Make this look like it is being displayed on an old CRT television, not like it came off a worn tape. Bow the geometry with barrel curvature so the straight lines curve and the corners pull inward, lay scanlines across it at a fairly fine pitch, add phosphor bleed and enough chromatic aberration to give visible RGB fringing at the edges. Bleed and scanlines want to sit near the top of their range — bleed is subtle even at 0.9. Curvature and chromatic aberration are the exceptions: both read strongly, so hold curvature around half and keep the aberration modest, or the tube turns into a fisheye novelty. Grade the tone as well as the geometry: crush the shadows and blacks, lift the highlights and whites, nudge saturation up, and add a restrained bloom — a CRT has no true black and lets its top end halate. Add grain and a vignette. Use a test card or something with dead-straight lines: curvature is invisible on organic subject matter.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-crt-broadcast-b64dc1a8.mp4)</sub>
 
 ### Grade the room, keep the speaker natural
 
@@ -2482,7 +3506,7 @@ Direct two layers differently: a light touch on the person, animated halftone an
 Take the talking-head clip and separate the subject from the room. Leave the person photographic — a gentle skin-softening pass and about a third of a stop of extra exposure, nothing that reads as an effect on skin. Grade the room behind them instead: across the four seconds bring up a halftone screen so the space resolves into small colored dots, and let a restrained bloom build alongside it so the windows lift. Both start at zero so the shot opens ungraded.
 ```
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-matte-separation-b0ef8e73.mp4)</sub>
 
 ### Beat-synced slideshow of generated concrete art
 
@@ -2506,7 +3530,7 @@ Python 41, TypeScript 33, Rust 19, Go 14, Java 9
 Use the `data-chart` registry block. No audio.
 ````
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print.</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · Prompts copied unchanged (Markdown quote markers removed); they work with any coding agent. The examples page also ran its prompts with a motion preamble that it describes but does not print. · [▶ Sample clip](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4)</sub>
 
 ### Narrated vertical explainer from your own text
 
@@ -2752,7 +3776,7 @@ Nova Reel wants a caption, not a command: subject and motion, then the camera mo
 Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
 ```
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added. · [▶ Sample clip](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4)</sub>
 
 ### Camera move only, on a source image
 
@@ -2772,7 +3796,7 @@ Part one of a chained video: viewpoint, weather, light and a steady dolly forwar
 First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
 ```
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added. · [▶ Sample clip](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4)</sub>
 
 ### Continuation into a clearing with heavier snow
 

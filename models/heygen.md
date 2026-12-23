@@ -166,4 +166,25 @@ Smile warmly and use small, open-handed gestures.
 
 <sub>[HeyGen skills](https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-avatar/references/heygen-models.md) · [MIT](https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/LICENSE) · © 2026 HeyGen (MIT). Prompts copied unchanged (surrounding quote marks and code fences removed); Chinese translations added.</sub>
 
+## Community cases (5)
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2127477867978137913"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127477840488566784/pu/img/c1qf_qf2uIANtp_P?format=webp&amp;name=small" alt="Colleagues Clash Over a Layoff After Hours" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-137913">Colleagues Clash Over a Layoff After Hours</a></b><br><sub>HeyGen 1.0 · @LudovicCreator · 🔖 3</sub><br>A 30-second handheld drama in a dark open-plan office, where a woman confronts the coworker who sat on news of her layoff for two weeks as he packs up. Made with HeyGen Video 1, with the full second-by-second script posted in the first reply.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alfariesh-214148">A Dying Mother Records a Year of Videos</a></b><br><sub>HeyGen 1.0 · @alfariesh · 🔖 1</sub><br>An animated short about a mother with about a year to live who films daily messages for her son, while an AI withholds the final recording until he stops pushing for it. HeyGen Video 1.0 shots were generated via Claude Code, and the camera screen, recordings app and color grade were coded in HyperFrames.</td><td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2128018914932339162"><img src="https://pbs.twimg.com/amplify_video_thumb/2128017692481523712/img/XOAYMdguZFCEWNQK?format=webp&amp;name=small" alt="A Hungry Fluffball Swallows the Forest&#x27;s Glow" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-339162">A Hungry Fluffball Swallows the Forest&#x27;s Glow</a></b><br><sub>HeyGen 1.0 · @umesh_ai · 🔖 6</sub><br>A bright 3D-animated tale in which a round white creature mistakes a glowing fruit for a snack, puts out the forest&#x27;s light and needs a crew of animal friends to set things right. Codex drove HeyGen Video 1.0 through MCP to make it.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cinemadrien-380826">Torchlit Forest Uprising in 1829 France</a></b><br><sub>HeyGen 1.0 · @Cinemadrien · 🔖 1</sub><br>A misty period short about a woman who joins an uprising to win back her community&#x27;s woodland, told with torchlit ranks, fog and subtitled lines. It draws on the War of the Demoiselles and was generated through MCP by HeyGen Video 1.0.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 Music Videos and Lyrics
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jodessiah-573851">Masked Cat Hero Musical in a Neon City</a></b><br><sub>HeyGen 1.0 · @jodessiah · ♥ 8</sub><br>A teaser for an original animated musical: an antagonist&#x27;s rap number, a slow song from a caged cat high above and a masked white kitten keeping watch on the rooftops. All footage comes from HeyGen Video 1.0, driven by Claude Code over MCP alongside ElevenLabs, and the creator wrote the songs.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

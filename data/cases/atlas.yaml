@@ -1,0 +1,70 @@
+entries:
+- id: smallfly-483433
+  model: atlas
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Desk Monitor Becomes a Portal to Another Hallway
+  title_zh: 显示器变成通往异世界走廊的窗口
+  url: https://x.com/smallfly/status/2114837539542483433
+  author: smallfly
+  author_name: Hugues Bruyère
+  platform: x
+  date: '2026-10-26'
+  description: A moving camera watches an office monitor that seems to open, through a glowing blue edge, onto a reimagined version of the corridor behind it. World Labs Atlas and Marble 2 restyled the creator's own 3D capture, which renders live as Gaussian splats.
+  description_zh: 镜头绕着办公桌上的显示器移动，屏幕像一扇带蓝色光边的传送门，通向它背后那条走廊的另一个版本。作者用 World Labs 的 Atlas 和 Marble 2 改造自己扫描的走廊，再以高斯泼溅实时渲染。
+  craft: Align the generated 3D scene to the real room with markers and track the viewer's position so perspective updates live, and the screen reads like a hole in the wall.
+  craft_zh: 用标记点把生成的 3D 场景和真实房间对齐，再追踪观看位置实时更新透视，屏幕看上去就像墙上开了个洞。
+  styles:
+  - cyber
+  - surreal
+  techniques:
+  - reference
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114837143868555264/img/OS6Az8F4Li4O2whg.jpg
+    video: https://video.twimg.com/amplify_video/2114837143868555264/vid/avc1/480x270/c7NkLOfXhJXUt4qx.mp4?tag=29
+    duration: 48
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2114837143868555264/vid/avc1/1280x720/_a4Fl78_PM1l0Uiv.mp4?tag=29
+  metrics:
+    bookmarks: 241
+    likes: 451
+    views: 32896
+- id: smallfly-032583
+  model: atlas
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Office Hallway Recast as a Decaying Biotech Lab
+  title_zh: 办公室走廊变身老旧生物实验室
+  url: https://x.com/smallfly/status/2117805436246032583
+  author: smallfly
+  author_name: Hugues Bruyère
+  platform: x
+  date: '2026-11-04'
+  description: Through the same monitor-as-window setup, an office corridor turns into a worn-out biotech research site that still lines up with the real walls. The creator generated it from an existing splat scan with Ailleurs, a self-built tool on top of World Labs' Atlas and Marble 2.
+  description_zh: 还是那套把显示器当窗口的装置，办公室走廊变成了一座破旧的生物技术研究所，墙体位置仍和现实对得上。作者拿现有的走廊扫描，用自己开发的工具 Ailleurs（基于 World Labs 的 Atlas 和 Marble 2）生成。
+  craft: Start from a metric 3D scan of the real location so a full restyle keeps its geometry and scale and can be laid back over the room.
+  craft_zh: 从带真实尺度的场景扫描出发再整体换风格，几何和比例不变，能直接叠回现实空间。
+  styles:
+  - cyber
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117804885789782017/img/Pj5ccn0-p_388NZO.jpg
+    video: https://video.twimg.com/amplify_video/2117804885789782017/vid/avc1/480x270/_0_WtZS9246E2Wfa.mp4?tag=29
+    duration: 45
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2117804885789782017/vid/avc1/1280x720/syoUht-Hh-EGkDWP.mp4?tag=29
+  metrics:
+    bookmarks: 52
+    likes: 118
+    views: 9565

@@ -42,7 +42,7 @@ Audio: [sounds].
 
 - Expecting the word “cinematic” or a preset to direct the scene for you.
 - Trusting on-screen text or logos; check every frame before publishing.
-- Using @ tags in the API; references there are written like <<<image_1>>>.
+- Using @ tags in the API; references there are written like <<&lt;image_1>>>.
 
 ### Syntax examples
 
@@ -152,5 +152,23 @@ Landscape, neutral background, conversational tone.
 ```
 
 <sub>[Higgsfield skills](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md) · [MIT](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE) · © 2026 Higgsfield AI (MIT). Prompts copied unchanged (blockquote markers removed); some are requests to the Higgsfield agent. Chinese translations added.</sub>
+
+## Community cases (3)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix stacks camera moves in one shot" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499">Higgsfield Mix stacks camera moves in one shot</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>A fast montage labels motion presets on screen, from car explosions and a cracking lens to pairings such as timelapse with FPV and a crash zoom with tentacles. Higgsfield released it in April 2025 to launch Mix, which stacks presets in one shot on its own DoP image-to-video model.</td><td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 launch film tours its controls" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414">Cinema Studio 4 launch film tours its controls</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>A film crew shoots a jungle rope-bridge scene, then the film runs through camera-move presets, lighting setups, hex color palettes, an emotion wheel and a 30-second shot extended into a prequel and sequel. Higgsfield posted it as the launch film for Cinema Studio 4, and its title and end cards name the product.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9MlK5VTMD88"><img src="https://i.ytimg.com/vi/9MlK5VTMD88/maxresdefault.jpg" alt="Weary commuter starts noticing everything red" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9mlk5vtmd88">Weary commuter starts noticing everything red</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @EN FILM.</sub><br>A tired Tokyo office worker drifts through grey streets until a talk with an old man in a cafe sets him noticing red things and small kindnesses. Hiroki Shioya says all footage was generated inside Higgsfield Cinema Studio with no outside images or references, and only some sound came from Adobe Firefly.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>Last updated 2026-12-22.</sub>

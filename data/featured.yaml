@@ -5,6 +5,22 @@ hero:
   - anyreputation8118-1xw376f
   - umesh_ai-104085
   - dalucasgonzalez-972190
-  - nickfloats-948231
+  - keshiaiart-108358
   - diesol-028515
   - gillesguerraz-847404
+# README category tiles whose automatic cover (the best wide thumbnail) reads poorly; hand-picked instead.
+covers:
+  launch: hss1128_-802172
+  game: blendibyl-921976
+  remix: rayisdoingfilm-353784
+# Film strip on site/banner.png and site/og.png, left to right; the third frame is highlighted (scripts/render_cards.py).
+banner:
+  - bili-bv1xamrz1eqy
+  - bili-bv1jqadzjec3
+  - bili-bv16rspzredv
+  - tokengremlin-576035
+  - gillesguerraz-847404
+  - diesol-028515
+  - john_my07-789557
+  - techiebysa-354159
+  - felixrieseberg-211159

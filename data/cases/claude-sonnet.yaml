@@ -33,21 +33,24 @@ entries:
     bookmarks: 188
     likes: 410
     views: 23497
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: rezait00-364102
   model: claude-sonnet
   version: '5.6'
   category: action
   mode: code
-  access: none
+  access: post
   title: Rainbow fighter paints color into a grayscale brawl
   title_zh: 彩色斗士把黑白世界打出颜色
   url: https://x.com/RezAIT00/status/2126412815162364102
+  prompt_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/color-vs-monochrome-fight
   author: RezAIT00
   author_name: Rez
   platform: x
   date: '2026-11-27'
   description: A 50-second 3D fight where a rainbow-trailing character clashes with a monochrome opponent, splashing color over a grey city. Claude Sonnet 5.6 (next) produced every frame and sound in code, without imported assets, media generators or subagents.
-  description_zh: 50 秒 3D 打斗：拖着彩虹轨迹的角色对战黑白对手，把灰色城市打得色彩四溅。画面和声音全由 Claude Sonnet 5.6（next）写代码生成，没用任何素材、生成模型或子代理。
+  description_zh: 50 秒 3D 打斗：拖着彩虹轨迹的角色对战黑白对手，把灰色城市打得色彩四溅。画面和声音全由 Claude Sonnet 5.6（next）写代码生成，没用任何素材、生成模型或子 Agent。
   craft: Build a fight on one visual rule, color against no color, so every hit reads and reshapes the set.
   craft_zh: 给打斗定一条视觉规则：彩色对黑白，每一击都看得清，还能改变场景。
   styles:
@@ -69,12 +72,15 @@ entries:
     bookmarks: 140
     likes: 327
     views: 22562
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: snooptyx-810890
   model: claude-sonnet
   version: '5.6'
   category: worlds
   mode: code
-  access: none
+  access: post
+  prompt_url: https://x.com/SnooptyX/status/2134695796138283340
   title: Floating-island sakura city built entirely in Blender
   title_zh: Blender 搭出樱花浮空岛之城
   url: https://x.com/SnooptyX/status/2134376317298810890
@@ -105,12 +111,14 @@ entries:
     bookmarks: 94
     likes: 269
     views: 28388
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: babaohuang-449526
   model: claude-sonnet
   version: '5.6'
   category: history
   mode: code
-  access: none
+  access: partial
   title: Old Summer Palace rebuilt, then burned, in code
   title_zh: 代码复原圆明园，再现焚毁
   url: https://x.com/babaohuang/status/2132660321609449526
@@ -140,6 +148,8 @@ entries:
     bookmarks: 157
     likes: 252
     views: 45860
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: jimosax-063736
   model: claude-sonnet
   version: '5.6'
@@ -174,15 +184,18 @@ entries:
     bookmarks: 97
     likes: 181
     views: 12745
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: rezait00-489017
   model: claude-sonnet
   version: '5.6'
   category: history
   mode: code
-  access: none
+  access: post
   title: Army ants form a living bridge and nest
   title_zh: 行军蚁搭起活体桥梁与蚁巢
   url: https://x.com/RezAIT00/status/2128470679649489017
+  prompt_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/living-bridge
   author: RezAIT00
   author_name: Rez
   platform: x
@@ -209,6 +222,8 @@ entries:
     bookmarks: 47
     likes: 139
     views: 5295
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: filicroval-968096
   model: claude-sonnet
   version: '5.6'
@@ -244,15 +259,18 @@ entries:
     bookmarks: 24
     likes: 98
     views: 7411
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: rezait00-930518
   model: claude-sonnet
   version: '5.6'
   category: story
   mode: code
-  access: none
+  access: post
   title: Lonely tall ship through calm, fog and night
   title_zh: 孤帆穿越晴海、浓雾与夜色
   url: https://x.com/RezAIT00/status/2127825391544930518
+  prompt_url: https://github.com/RezAIT00/agent-demos/tree/main/prompts/photoreal-ship
   author: RezAIT00
   author_name: Rez
   platform: x
@@ -279,6 +297,8 @@ entries:
     bookmarks: 23
     likes: 98
     views: 7303
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: imjustnewatai-335466
   model: claude-sonnet
   version: '5.6'
@@ -312,6 +332,8 @@ entries:
     bookmarks: 6
     likes: 71
     views: 3850
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
 - id: exitcode0dev-260301
   model: claude-sonnet
   version: '5.6'
@@ -348,3 +370,294 @@ entries:
     bookmarks: 19
     likes: 64
     views: 2375
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+- id: noname847-1ypcl2q
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: post
+  title: Night train dining car in raw C++ and OpenGL
+  title_zh: 纯 C++ 写出的复古雪景餐车车厢
+  url: https://www.reddit.com/r/ClaudeCode/comments/1ypcl2q/no_threejs_no_game_engine_no_blender_no_reference/
+  author: NoName847
+  author_name: NoName847
+  platform: reddit
+  date: '2026-12-20'
+  description: The camera drifts through a lamp-lit dining car with green velvet booths, a stained-glass door and snow beyond the windows. Sonnet 5.5 built it in about 40 minutes with C++ and OpenGL, with no game engine, Blender or reference images, though the creator suspects a newer unreleased version handled it; the prompt is linked.
+  description_zh: 镜头穿过一节暖灯车厢：绿丝绒卡座、彩色玻璃门、窗外飘雪。创作者说 Sonnet 5.5 只用 C++ 和 OpenGL 约 40 分钟做出来，没用游戏引擎、Blender 或参考图，不过他怀疑背后可能是还没发布的新版本；提示词链接也给了。
+  craft: Warm lamps and wood against a cold, snowy view through the windows give a pure-code scene instant atmosphere.
+  craft_zh: 车内暖灯木色对上窗外冷色雪景，纯代码画面立刻有了氛围。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - camera
+  quality: 4
+  pick: true
+  watch_url: https://www.reddit.com/r/ClaudeCode/comments/1ypcl2q/no_threejs_no_game_engine_no_blender_no_reference/
+  media:
+    thumb: https://external-preview.redd.it/YXZlamRqbHo3cDhpMbaxAxHiB4vZKQvHc8BvAGLSpX37T6lQLBt72k9orfsg.png?format=pjpg&auto=webp&s=2eeb44d41b8945c2f3a1c370944d9aec4539b6a7
+    video: https://v.redd.it/zvfrw3lz7p8i1/CMAF_360.mp4
+    duration: 39
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/zvfrw3lz7p8i1/CMAF_1080.mp4
+  metrics:
+    likes: 505
+- id: jimosax-429420
+  model: claude-sonnet
+  version: ''
+  category: story
+  mode: code
+  access: none
+  title: Koi Climbs the Waterfall and Becomes a Dragon
+  title_zh: 锦鲤跃过瀑布化身为龙
+  url: https://x.com/Jimosax/status/2126166494736429420
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-11-27'
+  description: 'The carp-to-dragon legend in painterly layers: a koi drifts through deep blue water, climbs a waterfall toward a red sun and turns into a dragon. Claude Sonnet produced it in one shot from code, with the creator''s upcoming skill.'
+  description_zh: 鲤鱼跃龙门的故事：锦鲤先在深蓝水波里游动，再逆着瀑布冲向红日，最后化成一条龙。Claude Sonnet 一次生成，全靠代码，还用到作者即将发布的一个 skill。
+  craft: Give each stage its own palette, night blue, sunrise red and parchment, so the transformation reads without words.
+  craft_zh: 三个阶段换三套配色：夜空蓝、日出红、宣纸黄，不靠文字就能看懂蜕变。
+  styles:
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126163086621163520/img/9Bw6ut0WSc1BUR1l.jpg
+    video: https://video.twimg.com/amplify_video/2126163086621163520/vid/avc1/480x270/8pnCz4xvB-g4gxQu.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126163086621163520/vid/avc1/1280x720/N5S60q8kfD8noEBa.mp4?tag=29
+  metrics:
+    bookmarks: 912
+    likes: 1331
+    views: 101408
+- id: jimosax-200749
+  model: claude-sonnet
+  version: '5.5'
+  category: showreel
+  mode: code
+  access: partial
+  title: Code-Only Motion Reel of Tiles, Particles and Characters
+  title_zh: 纯代码动效集锦：图块、粒子、角色
+  url: https://x.com/Jimosax/status/2127763502379200749
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-12-01'
+  description: A 15-second reel that jumps from geometric tile patterns to a glowing particle sphere and a round red character. Claude Sonnet 5.5 produced it all in code with the Make The Film skill.
+  description_zh: 15 秒动效合集，从几何拼块跳到发光粒子球，再到蹦跳的红色小角色。全部由 Claude Sonnet 5.5 配合 Make The Film skill 用代码写成。
+  craft: Give each beat one discipline, a corner label and a fresh palette, so a very short reel stays readable.
+  craft_zh: 每段只秀一项能力，配角标、换配色，短短 15 秒也看得清清楚楚。
+  styles:
+  - motion
+  techniques:
+  - transition
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127763413787119616/img/4cHwARM7Bxdqylbt.jpg
+    video: https://video.twimg.com/amplify_video/2127763413787119616/vid/avc1/480x270/KRdORL2JkxOZUlud.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127763413787119616/vid/avc1/1280x720/HUx5wXjWIX6B6-cj.mp4?tag=29
+  metrics:
+    bookmarks: 793
+    likes: 775
+    views: 36836
+- id: vib3coded-227543
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: post
+  title: Pixel-art volleyball arena running full 6v6 matches
+  title_zh: 像素风排球馆里的六对六比赛
+  url: https://x.com/vib3coded/status/2117367865632227543
+  prompt_url: https://x.com/vib3coded/status/2117368516898865361
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-11-02'
+  description: Claude Sonnet 5.5 built a single-file Three.js arena on a little island, with AI players, rotations, liberos and a trophy ceremony; the creator reports 2 hours 40 minutes and $68 of API use.
+  description_zh: Claude Sonnet 5.5 用 Three.js 写出单个 HTML 文件，做出浮岛上的排球馆：AI 球员、轮转、自由人和颁奖仪式都有。作者称耗时 2 小时 40 分，API 花了约 68 美元。
+  craft: Offer both a whole-island view and a courtside view so the world's detail and the play both read.
+  craft_zh: 浮岛全景和场边近景都给到，场景细节和比赛过程一起看清。
+  styles:
+  - pixel
+  - cg3d
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117367762284683264/img/D3tTlienMDDpFaiC.jpg
+    video: https://video.twimg.com/amplify_video/2117367762284683264/vid/avc1/432x270/FcHLpT_L_7zyie_g.mp4?tag=29
+    duration: 17
+    width: 2560
+    height: 1600
+    video_hd: https://video.twimg.com/amplify_video/2117367762284683264/vid/avc1/1152x720/VxJsW9_DOM7aGlG-.mp4?tag=29
+  metrics:
+    bookmarks: 408
+    likes: 553
+    views: 23185
+- id: camperaigg-508099
+  model: claude-sonnet
+  version: '5.6'
+  category: worlds
+  mode: code
+  access: partial
+  title: Giant Turtle Carries Whole Biomes Toward a Black Hole
+  title_zh: 巨龟驮着各种地貌游向黑洞
+  url: https://x.com/camperaigg/status/2130668035719508099
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-12-09'
+  description: One looping shot crosses the biomes on a colossal turtle's back and dives into a black hole. The creator says their Sonnet 5.5 session was actually served by the then-unreleased Sonnet 5.6; prompt and three.js code are in the replies.
+  description_zh: 一个首尾相接的长镜头掠过巨龟背上的各种地貌，最后扎进黑洞。作者称自己选的是 Sonnet 5.5，实际被换成了当时还没发布的 5.6；提示词和 three.js 源码都贴在回复里。
+  craft: Putting whole landscapes on a creature's back and ending on a black hole gives a code render a clear journey and payoff.
+  craft_zh: 把整片地貌放到巨兽背上，再用黑洞收尾，代码动画就有了清楚的旅程和高潮。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - camera
+  - onetake
+  - loop
+  tools:
+  - threejs
+  - claude-code
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130658502775545856/img/Wt-TAUewKuVIV39W.jpg
+    video: https://video.twimg.com/amplify_video/2130658502775545856/vid/avc1/480x270/Elx347c51HiB9kPq.mp4?tag=29
+    duration: 50
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130658502775545856/vid/avc1/1280x720/Rn6cmD3F2ZbRZWlm.mp4?tag=29
+  metrics:
+    bookmarks: 2044
+    likes: 4069
+    views: 237383
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+- id: camperaigg-370811
+  model: claude-sonnet
+  version: '5.6'
+  category: worlds
+  mode: code
+  access: partial
+  title: Tornado Sweeps a Golden Farm Road and Leaves Wreckage
+  title_zh: 龙卷风扫过金色田野的农庄小路
+  url: https://x.com/camperaigg/status/2130214798994370811
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-12-08'
+  description: A twister bears down on a farmhouse among golden fields, the sky turns rust-dark, then snapped poles and puddles line the road. The creator says their 5.5 session was served by the then-unreleased Claude Sonnet 5.6, and posted the prompt and three.js code in replies.
+  description_zh: 龙卷风逼近金色田野里的农舍，天色变成暗红，风过之后只剩倒下的电线杆和一路水洼。作者称选的是 5.5，实际用上了当时还没发布的 Claude Sonnet 5.6；提示词和 three.js 源码都在回复里。
+  craft: Showing calm, peak and aftermath along the same road lets the environment tell the story.
+  craft_zh: 在同一条路上依次给出风暴前、风暴中和过后的样子，让环境自己讲故事。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - onetake
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130189501918334976/img/tWvd2yRQhnRjFJmu.jpg
+    video: https://video.twimg.com/amplify_video/2130189501918334976/vid/avc1/480x270/wBQ5Vr3Dp1k5OWmP.mp4?tag=29
+    duration: 42
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130189501918334976/vid/avc1/1280x720/x1zYHn4J1LRvweU1.mp4?tag=29
+  metrics:
+    bookmarks: 979
+    likes: 2351
+    views: 103227
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+- id: exitcode0dev-130335
+  model: claude-sonnet
+  version: '5.6'
+  category: action
+  mode: code
+  access: partial
+  title: Phoenix battles a many-headed hydra, all in code
+  title_zh: 代码渲染的凤凰大战九头蛇
+  url: https://x.com/exitcode0dev/status/2130016898654130335
+  author: exitcode0dev
+  author_name: ExitCode ZERO
+  platform: x
+  date: '2026-12-07'
+  description: A 90-second duel pits a firebird against a hydra that neither can finish off, with a cycling pelican hidden as an easter egg. Claude Sonnet 5.6 wrote about 12,000 lines from one prompt in under two hours; after it hit a usage limit, a different model polished a few shots.
+  description_zh: 90 秒里火凤凰和九头蛇缠斗，两边都打不死，画面里还藏了一只骑车的鹈鹕彩蛋。Claude Sonnet 5.6 靠一条提示词、不到两小时写出约 1.2 万行代码，画面和声音全是代码生成的；撞到用量上限后，最后几处镜头由另一个模型润色。
+  craft: Flood each impact with sparks and firelight so procedurally built creatures still hit hard.
+  craft_zh: 撞击瞬间把火花和火光叠满，纯程序建模的生物对打也很有冲击力。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - soundtrack
+  tools:
+  - ffmpeg
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130014653967376384/img/xRl1jsrLu6pkS2Jp.jpg
+    video: https://video.twimg.com/amplify_video/2130014653967376384/vid/avc1/480x270/2Pm11jvMfcmAQc9C.mp4?tag=29
+    duration: 90
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2130014653967376384/vid/avc1/1280x720/Cc5vqM6PItzxsw0X.mp4?tag=29
+  metrics:
+    bookmarks: 19
+    likes: 52
+    views: 1941
+  note: Posted before the public release (early access); the version is the creator's own claim.
+  note_zh: 这条帖子发在正式发布之前（抢先体验），版本号以作者自述为准。
+- id: claudeai-726410
+  model: claude-sonnet
+  version: '5.6'
+  category: explainer
+  mode: code
+  access: none
+  title: A 3D course that flies inside an animal cell
+  title_zh: 钻进动物细胞里的 3D 课程
+  url: https://x.com/claudeai/status/2135145206483726410
+  author: claudeai
+  author_name: Claude
+  platform: x
+  date: '2026-12-21'
+  description: The camera moves from a whole cell into its membrane and nuclear envelope, with a chapter title on each stop, then pulls back to show many cells together. Anthropic says @kevin_t_ngo built this 3D course with Sonnet 5.6.
+  description_zh: 镜头从整个细胞钻进细胞膜和核膜，每到一处打出章节标题，最后拉远成一片细胞。Anthropic 说这门 3D 课程是 @kevin_t_ngo 用 Sonnet 5.6 做的。
+  craft: Name each structure on screen as the camera reaches it, so the flight doubles as a table of contents.
+  craft_zh: 镜头到哪个结构就打出它的名字，飞行路线本身就是目录。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135139925351698433/img/Xya_P7YTapccgc2V.jpg
+    video: https://video.twimg.com/amplify_video/2135139925351698433/vid/avc1/480x270/9OJkAIbE9Ic2hsN9.mp4?tag=29
+    duration: 25
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135139925351698433/vid/avc1/1280x720/JnG0yPejagMyImRS.mp4?tag=29
+  metrics:
+    bookmarks: 60
+    likes: 186
+    views: 26958

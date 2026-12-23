@@ -45,7 +45,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **有声版：一个主体、一个动作、运动幅度、运镜，最后一句短台词。**
 
@@ -60,5 +60,39 @@
 ```
 
 [官方提示指南 ↗](https://cloud.baidu.com/doc/qianfan-docs/s/hmes3gwe3) · [MuseSteamer ↗](https://cloud.baidu.com/doc/qianfan-docs/s/rmejr4y27)
+
+## 社区案例（4）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1941151611755393210"><img src="https://pbs.twimg.com/amplify_video_thumb/1941050497521078272/img/nhXyWpjGbyZI2h-z?format=webp&amp;name=small" alt="雨夜爱情短片发布蒸汽机" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-393210&amp;lang=zh">雨夜爱情短片发布蒸汽机</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 222</sub><br>霓虹雨夜的街头，年轻男子在张望，女子在挂满雨珠的窗边喝咖啡，后来撑着透明伞走远，剧情配中文字幕，以片名卡收尾。百度用这支约半分钟的短片发布蒸汽机，称它能从一张图生成带中文对白和音效的视频。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="闯过恐龙和风暴回家" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww&amp;lang=zh">闯过恐龙和风暴回家</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>两分钟科幻短片：男子开车躲过风暴和霸王龙，又在控制台前撞上巨型蜘蛛，直到电脑入侵把怪物打散，他终于回到家人身边。导演姚骐在片尾注明视频模型是百度蒸汽机；他在百度蒸汽机 2.0 发布会上介绍，全片 40 多个镜头出自 120 多段生成素材。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ⚡ 动作与特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=uhRHUBN546w"><img src="https://i.ytimg.com/vi/uhRHUBN546w/maxresdefault.jpg" alt="斗笠侠客对决蓝色牛角巨兽" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-uhrhubn546w&amp;lang=zh">斗笠侠客对决蓝色牛角巨兽</a></b><br><sub>MuseSteamer 2.0 · @Baidu Inc.</sub><br>戴斗笠的侠客俯瞰巨大的阵台，在兵马俑般的士兵前压低身形，随后跃起迎战红眼蓝色牛角巨兽，地面裂开透出火光。百度官方频道把它作为蒸汽机 2.0 图生视频案例发布，画面全程带模型水印。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1978505872805658960"><img src="https://pbs.twimg.com/amplify_video_thumb/1978501491293093890/img/SWUcc3o-CRe-UppZ?format=webp&amp;name=small" alt="戴巫师帽的小狗骑扫帚飞过老街" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-658960&amp;lang=zh">戴巫师帽的小狗骑扫帚飞过老街</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 209</sub><br>戴尖帽披斗篷的小白狗骑着扫帚穿过雾气老街，升上半空，又来了第二只飞天小狗，从行人身边掠过。百度用它说明蒸汽机已能突破原来的 10 秒限制持续续写视频，画面带模型水印。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

@@ -1,0 +1,274 @@
+model: cosmos
+source_name: "NVIDIA Cosmos Framework example inputs"
+source_url: https://github.com/NVIDIA/cosmos-framework/tree/94656c316b493ce893f17962a53dcddf202ca49f/inputs
+license: OpenMDW-1.1
+license_url: https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE
+change_note: "Prompts copied from the example inputs; for JSON input files only the text of the prompt field is kept (JSON escapes decoded). © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1."
+change_note_zh: "提示词取自示例输入；JSON 输入文件只保留 prompt 字段的内容（已还原转义）。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。"
+prompts:
+  - id: cosmos-framework-001
+    title: "Molten metal pour in a foundry (JSON)"
+    title_zh: "铸造车间浇注铁水（结构化 JSON）"
+    category: history
+    styles: [documentary, photoreal]
+    techniques: [structured, timeline, soundtrack]
+    note: "Every element gets its own entry and the sound is described too, for a locked-off industrial shot with audio."
+    note_zh: "每个元素单独成条，声音也写进去，固定机位拍出带声音的工业画面。"
+    url: "https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/t2v.json"
+    prompt: |-
+      {
+        "subjects": [
+          {
+            "description": "A large industrial crucible (ladle) made of heavy steel, blackened and scorched from repeated use, with a wide rim tilted to pour. Its interior glows incandescent orange-yellow from the molten metal it contains.",
+            "appearance_details": "Riveted metal body, reinforcement bands, heat-scarred exterior with rust and slag crust, bright emissive opening at the pouring lip",
+            "relationship": "Primary source of the molten metal stream flowing into the mold below",
+            "location": "Top-left of frame",
+            "relative_size": "Large within frame",
+            "orientation": "Tilted forward and downward, spout angled toward the mold",
+            "pose": "Suspended and tipped for pouring",
+            "action": "Pouring molten metal in a continuous stream",
+            "state_changes": "No significant change; steady pour maintained throughout.",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          },
+          {
+            "description": "A long vertical stream of molten metal flowing from the crucible to the mold, glowing with fierce orange, yellow, and near-white hues, throwing off a constant shower of sparks.",
+            "appearance_details": "Liquid, ribbon-like stream with shimmering luminous surface, pulsing brightness, sparks arcing outward and falling in bright trails",
+            "relationship": "Connects crucible to mold; central visual element of the scene",
+            "location": "Center of frame, extending vertically",
+            "relative_size": "Large within frame",
+            "orientation": "Flowing downward",
+            "pose": "Elongated vertical column of liquid metal",
+            "action": "Cascading steadily into the mold with sparks scattering outward",
+            "state_changes": "No significant change; continuous flow and sparking.",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          },
+          {
+            "description": "A heavy industrial mold receiving the molten metal, its rim glowing from the intense heat as the liquid fills it.",
+            "appearance_details": "Thick steel sides, scorched surfaces, incandescent pool forming at the top, splashes and sparks erupting on impact",
+            "relationship": "Receiver of the molten stream from the crucible above",
+            "location": "Lower center of frame",
+            "relative_size": "Medium within frame",
+            "orientation": "Facing upward to receive pour",
+            "pose": "Stationary, fixed in place",
+            "action": "Being filled with molten metal; emitting sparks at the impact point",
+            "state_changes": "No significant change; fill level rises imperceptibly.",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          }
+        ],
+        "background_setting": "The interior of a heavy steel mill or foundry, filled with industrial machinery: support girders, catwalks, overhead gantries, conveyor belts, pipes, and control equipment. The space is cavernous and dim, with silhouetted structures receding into the darkness, all bathed in the warm orange glow cast by the molten metal. Residual smoke and heat haze drift through the air.",
+        "lighting": {
+          "conditions": "Low ambient industrial lighting dominated by the intense incandescent glow of the molten metal",
+          "direction": "Primary light source emanates from the pouring stream at center-left, radiating outward",
+          "shadows": "Deep, long shadows cast behind machinery; harsh contrast between glowing foreground and dark background",
+          "illumination_effect": "Dramatic chiaroscuro bathing the entire scene in warm orange and amber tones, with flickering highlights from sparks"
+        },
+        "aesthetics": {
+          "composition": "Diagonal flow from upper-left crucible down to lower-center mold, with the glowing stream as the visual spine of the frame; dark industrial structures frame the scene",
+          "color_scheme": "Dominant fiery oranges, yellows, and whites at the molten stream; deep blacks, charcoals, and rust browns in the surroundings",
+          "mood_atmosphere": "Intense, powerful, industrial, dangerous, hypnotic",
+          "patterns": ""
+        },
+        "cinematography": {
+          "camera_motion": "Static",
+          "framing": "Wide shot",
+          "camera_angle": "Eye-level",
+          "depth_of_field": "Deep",
+          "focus": "Sharp focus on the molten stream and pouring point",
+          "lens_focal_length": "Standard wide-angle, approximately 28-35mm equivalent"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Realistic industrial documentary cinematography",
+        "context": "Documentation of a steel mill casting operation where molten metal is poured from a ladle into a mold",
+        "actions": [
+          {
+            "time": "0:00-0:05",
+            "description": "The crucible steadily pours a glowing stream of molten metal into the mold below, with sparks continuously scattering outward from the impact point."
+          }
+        ],
+        "text_and_signage_elements": [],
+        "segments": [
+          {
+            "segment_index": 0,
+            "time_range": "0:00-0:05",
+            "description": "A wide static view of a foundry interior as a tilted crucible pours a continuous stream of incandescent molten metal into a waiting mold. Sparks fly in bright arcs around the pouring point, and the surrounding machinery is silhouetted and lit by the fiery glow.",
+            "key_changes": "No significant changes; the pour and sparks continue uniformly throughout.",
+            "camera": "Static locked-off shot with no movement"
+          }
+        ],
+        "transitions": [],
+        "temporal_caption": "From 0:00 to 0:05, the scene remains a continuous, steady industrial pour: molten metal flows from the tilted crucible at the upper left in a glowing vertical stream down into the mold at the lower center. Sparks burst outward constantly from the point where the metal strikes the mold, radiating in bright arcs. The surrounding machinery, conveyor belt system, and structural supports remain bathed in warm orange light throughout, with no change in camera position or in the progress of the pour.",
+        "audio_description": "A low, constant roar of flowing molten metal dominates the soundscape, layered with crackling and hissing from sparks, the deep hum of industrial machinery, distant clanking of metal, and the faint whoosh of heat and air currents within the mill.",
+        "resolution": {
+          "W": 1280,
+          "H": 720
+        },
+        "aspect_ratio": "16,9",
+        "duration": "5s",
+        "fps": 24
+      }
+    prompt_zh: |-
+      {
+        "subjects": [
+          {
+            "description": "一个大型工业坩埚（钢水包），厚钢制成，反复使用后被熏黑烤焦，宽大的口沿倾斜着准备浇注。里面的熔融金属让内壁发出炽热的橙黄色光。",
+            "appearance_details": "铆接金属外壳、加固箍带，外表受热损伤、结着锈和炉渣壳，浇注口处开口发出明亮的光",
+            "relationship": "向下方模具浇注的熔融金属流的主要来源",
+            "location": "画面左上",
+            "relative_size": "在画面中占比大",
+            "orientation": "向前下方倾斜，浇口对着模具",
+            "pose": "悬吊着、倾斜成浇注姿态",
+            "action": "以连续不断的一股浇出熔融金属",
+            "state_changes": "无明显变化，全程稳定浇注。",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          },
+          {
+            "description": "一道长长的竖直金属熔流从坩埚流向模具，发出炽烈的橙、黄和近乎白色的光，不断溅出火花。",
+            "appearance_details": "液态缎带状的金属流，表面闪烁发亮，亮度脉动，火花呈弧线向外飞、拖着亮尾落下",
+            "relationship": "连接坩埚和模具，是场景的视觉中心",
+            "location": "画面中央，竖直延伸",
+            "relative_size": "在画面中占比大",
+            "orientation": "向下流动",
+            "pose": "拉长的竖直液态金属柱",
+            "action": "稳定地倾泻进模具，火花向四周散开",
+            "state_changes": "无明显变化，持续流淌、冒火花。",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          },
+          {
+            "description": "接住熔融金属的重型工业模具，液体注入时边缘被高温烧得发红",
+            "appearance_details": "厚实的钢壁、焦黑的表面，顶部积起炽热的金属池，冲击处溅起液滴和火花",
+            "relationship": "接住上方坩埚流下的熔融金属",
+            "location": "画面中下部",
+            "relative_size": "在画面中大小适中",
+            "orientation": "开口朝上接料",
+            "pose": "固定不动",
+            "action": "正在被注入熔融金属，冲击点迸出火花",
+            "state_changes": "无明显变化，液面几乎察觉不到地上升。",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          }
+        ],
+        "background_setting": "重型钢铁厂或铸造车间内部，摆满工业设备：支撑钢梁、高架走道、头顶龙门架、传送带、管道和控制设备。空间高大昏暗，剪影般的结构向黑暗中延伸，全都笼罩在熔融金属投出的暖橙色光里。残余的烟和热浪在空气中飘动。",
+        "lighting": {
+          "conditions": "昏暗的工业环境光，主要靠熔融金属的炽热光芒照亮",
+          "direction": "主光源是画面中左的浇注流，向外辐射",
+          "shadows": "设备后方是又深又长的影子；发亮的前景和黑暗背景形成强烈反差",
+          "illumination_effect": "强烈的明暗对照，整个场景浸在暖橙和琥珀色调里，火花带来闪烁高光"
+        },
+        "aesthetics": {
+          "composition": "从左上的坩埚到中下方模具的对角线走势，发光的金属流是画面的视觉主干；黑暗的工业结构框住场景",
+          "color_scheme": "金属流处是炽烈的橙、黄、白；周围是浓黑、炭灰和铁锈棕",
+          "mood_atmosphere": "强烈、有力量、工业感、危险、让人看入迷",
+          "patterns": ""
+        },
+        "cinematography": {
+          "camera_motion": "固定机位",
+          "framing": "远景广角",
+          "camera_angle": "平视",
+          "depth_of_field": "大景深",
+          "focus": "焦点锐利地落在金属流和浇注点上",
+          "lens_focal_length": "标准广角，约等效 28-35mm"
+        },
+        "style_medium": "实拍视频",
+        "artistic_style": "写实的工业纪录片摄影风格",
+        "context": "记录钢铁厂的一次铸造作业：把熔融金属从钢水包浇进模具",
+        "actions": [
+          {
+            "time": "0:00-0:05",
+            "description": "坩埚稳定地把一股发光的熔融金属浇进下方模具，冲击点不断向外迸出火花。"
+          }
+        ],
+        "text_and_signage_elements": [],
+        "segments": [
+          {
+            "segment_index": 0,
+            "time_range": "0:00-0:05",
+            "description": "车间内部的固定广角画面：倾斜的坩埚把一股连续的炽热金属浇进等待的模具。浇注点周围火花呈明亮弧线飞溅，周围的设备在火光中呈剪影。",
+            "key_changes": "无明显变化，浇注和火花全程持续。",
+            "camera": "锁定机位，完全不动"
+          }
+        ],
+        "transitions": [],
+        "temporal_caption": "0:00 到 0:05，画面一直是连续平稳的工业浇注：熔融金属从左上方倾斜的坩埚以一道发光的竖直流，落进中下方的模具。金属撞击模具处不断迸出火花，呈明亮弧线散开。周围的设备、传送带和支撑结构全程笼罩在暖橙色光里，机位和浇注进度都没有变化。",
+        "audio_description": "熔融金属流动的低沉持续轰鸣是主要声音，夹杂火花的噼啪嘶嘶声、工业机械的低频嗡鸣、远处金属碰撞声，以及车间里热浪和气流的轻微呼呼声。",
+        "resolution": {
+          "W": 1280,
+          "H": 720
+        },
+        "aspect_ratio": "16,9",
+        "duration": "5s",
+        "fps": 24
+      }
+  - id: cosmos-framework-002
+    title: "Robot arm pouring liquid into a glass"
+    title_zh: "机械臂往玻璃杯倒液体"
+    category: remix
+    mode: video
+    styles: [photoreal]
+    techniques: []
+    note: "A caption-style video-to-video prompt: what moves, what stays still and how the clip ends."
+    note_zh: "像写画面说明的视频改视频提示词：什么在动、什么不动、最后停在哪。"
+    url: "https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/v2v.json"
+    prompt: |-
+      A robotic arm, primarily white with black joints and cables, is shown in a clean, modern indoor setting with a white tabletop. The arm, equipped with a gripper holding a small, light green pitcher, is positioned above a clear glass containing a reddish-brown liquid and a spoon. The robotic arm is in the process of pouring a transparent liquid into the glass. To the left of the pitcher, there is an opened jar with a similar reddish-brown substance visible through its transparent body. In the background, a vase with white flowers and a brown couch are partially visible, adding to the contemporary ambiance. The lighting is bright, casting soft shadows on the table. The robotic arm's movements are smooth and controlled, demonstrating precision in its task. As the video progresses, the robotic arm completes the pour, leaving the glass half-filled with the reddish-brown liquid. The jar remains untouched throughout the sequence, and the spoon inside the glass remains stationary. The other robotic arm on the right side also stays stationary throughout the video. The final frame captures the robotic arm with the pitcher finishing the pour, with the glass now filled to a higher level, while the pitcher is slightly tilted but still held securely by the gripper.
+    prompt_zh: |-
+      一只以白色为主、带黑色关节和线缆的机械臂，出现在干净现代的室内，桌面是白色的。机械臂的夹爪握着一个浅绿色小壶，停在一只盛着红棕色液体、插着勺子的透明玻璃杯上方，正在把透明液体倒进杯里。小壶左侧有一个打开的罐子，透过罐身能看到类似的红棕色物质。背景里能看到一个插着白花的花瓶和一张棕色沙发的一部分，增添了现代氛围。光线明亮，在桌上投下柔和的影子。机械臂动作平稳可控，展现出操作的精准。随着视频推进，机械臂倒完，杯里留下半杯红棕色液体。罐子全程没被动过，杯里的勺子保持不动。右侧的另一只机械臂也全程静止。最后一帧是拿着小壶的机械臂刚倒完，杯里液面更高了，小壶略微倾斜，仍被夹爪稳稳握着。
+  - id: cosmos-framework-003
+    title: "Falling rocks and a sudden stop (short input)"
+    title_zh: "落石急刹（一句话输入版）"
+    category: action
+    styles: [photoreal]
+    techniques: [reference]
+    note: "The plain input Cosmos's prompt upsampler turns into structured JSON, like the dashcam rockfall prompt."
+    note_zh: "Cosmos 的提示词扩写器会把这种大白话扩成结构化 JSON，就像行车记录仪落石那条。"
+    url: "https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/prompt_upsampler/prompts_i2v.txt#L1"
+    prompt: |-
+      A car is driving fast. Rocks start falling from the mountains. The car makes a sudden stop.
+    prompt_zh: |-
+      一辆车开得很快。山上开始掉石头。车猛地刹停。

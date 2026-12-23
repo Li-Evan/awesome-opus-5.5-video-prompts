@@ -46,7 +46,7 @@ Qwen-SVG 是另一个研究项目，用 SVG 代码生成图像、视频和声音
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **用阿里框架的 #分段# 写法，最后把交付物写死。**
 
@@ -64,5 +64,31 @@ Qwen-SVG 是另一个研究项目，用 SVG 代码生成图像、视频和声音
 ```
 
 [官方提示指南 ↗](https://www.alibabacloud.com/help/en/model-studio/prompt-engineering-guide) · [Qwen ↗](https://qwen.ai/blog?id=qwen4-max)
+
+## 社区案例（7）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/KyleHessling1/status/2130796339151946111"><img src="https://pbs.twimg.com/amplify_video_thumb/2130445997692362752/img/eJWoACMWrqzWSL0s?format=webp&amp;name=small" alt="小孩抱着显卡赶路的押韵童话" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kylehessling1-946111&amp;lang=zh">小孩抱着显卡赶路的押韵童话</a></b><br><sub>Qwen 4 · @KyleHessling1 · 🔖 35</sub><br>近三分钟的旁白动画，讲一个孩子带着显卡在雪地里赶路。画面和音效由本地运行的 Qwen 4 35B-A3B 写代码生成，押韵旁白也是它写的，再用 Qwen3-TTS 念出来；Opus 5.5 只负责转达修改意见，前后改了五轮。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🧠 科普与讲解
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aijoey-778722&amp;lang=zh">黏菌靠气味走出3D迷宫</a></b><br><sub>Qwen 4 Max · @aijoey · 🔖 1</sub><br>两百万个模拟黏菌个体在迷宫里扩散，在两处食物间长出通道，食物一挪网络就改道。代码里没有寻路算法，只靠追随化学气味，另叠加BFS最短路做对照。由Qwen 4 Max编写。</td><td width="33%" valign="top"><a href="https://x.com/ItsmeAjayKV/status/2120598391738818728"><img src="https://pbs.twimg.com/amplify_video_thumb/2120597469755301888/img/QWiY7EYDI6KiH1An?format=webp&amp;name=small" alt="一次生成的V8发动机剖面模拟" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itsmeajaykv-818728&amp;lang=zh">一次生成的V8发动机剖面模拟</a></b><br><sub>Qwen 4 Max · @ItsmeAjayKV · 🔖 11</sub><br>可旋转查看的V8发动机剖面模拟，带控制面板和点火顺序，引擎声也是代码合成的。Qwen 4 Max预览版一次生成，不用工具和外部素材，总共约8.5万token。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jensenloke-701761&amp;lang=zh">新加坡地铁站上的旅行商问题演示</a></b><br><sub>Qwen 4 Max · @jensenloke · 🔖 1</sub><br>一个离线网页用新加坡地铁站的真实坐标，依次演示穷举带来的组合爆炸、贪心、2-opt、模拟退火和精确动态规划，最后让BFS、Dijkstra和A*赛跑。由Claude Code里的Qwen 4 Max写成。</td>
+</tr>
+</table>
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/NFT_Chen/status/2122810717539893756"><img src="https://pbs.twimg.com/amplify_video_thumb/2122810024934473728/img/KqJRwyx_8NfVRsqN?format=webp&amp;name=small" alt="油画笔触的3D秋景风筝漫游" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nft_chen-893756&amp;lang=zh">油画笔触的3D秋景风筝漫游</a></b><br><sub>Qwen 4 Max · @NFT_Chen · 🔖 16</sub><br>第一人称放着燕子风筝走过红枫树林，爬上山坡远眺，还能一键换成星空。Qwen 4 Max只用Three.js代码、不靠任何素材文件，反复打磨两天做出这幅油画质感的场景。</td><td width="33%" valign="top"><a href="https://x.com/tanglele0318/status/2122264972889563391"><img src="https://pbs.twimg.com/amplify_video_thumb/2122264036305666048/img/cDZ_qmvX1DL1UGUz?format=webp&amp;name=small" alt="雾雨森林里的苔藓浮石微景观" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanglele0318-563391&amp;lang=zh">雾雨森林里的苔藓浮石微景观</a></b><br><sub>Qwen 4 Max · @tanglele0318 · 🔖 3</sub><br>可交互的3D苔藓盆景：悬浮石盘、薄雾细雨、光束和萤火虫，还能用滑块调天气。作者是景观设计师，在Qoder里让Qwen4-Max调用Blender，大约四轮调成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=superalesha-559213&amp;lang=zh">代码搭出的雨夜东京拉面摊</a></b><br><sub>Qwen 4 Max · @superalesha · 🔖 32</sub><br>迷你雨夜拉面摊：灯笼、自动贩卖机、积水反光和落雨，全由Qwen4-Max通过Blender MCP用代码建模。同一条提示词在两个编程工具里各跑一次，左右对比，帖子附提示词。</td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

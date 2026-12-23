@@ -17,3 +17,12 @@ jobs:
       - uses: astral-sh/setup-uv@v10.2.0
       - name: Data is valid and generated files are up to date
         run: uv run scripts/build.py --check
+      - name: The page script parses
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          page = pathlib.Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script(?![^>]*ld\+json)[^>]*>(.*?)</script>", page, re.S)
+          pathlib.Path("page-script.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check page-script.js

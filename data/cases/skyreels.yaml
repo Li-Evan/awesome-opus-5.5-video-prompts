@@ -1,0 +1,32 @@
+entries:
+- id: yt-fakpfehijoy
+  model: skyreels
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Strange creatures caught in shafts of light
+  title_zh: 黑暗中被光束照亮的奇异生物
+  url: https://www.youtube.com/watch?v=FaKpfEHijOY
+  author: Mauricio Tonon
+  handle: tonon_AI
+  author_name: Mauricio Tonon
+  platform: youtube
+  date: '2025-03-24'
+  description: A quiet series of odd animals, among them a blue-winged dragon, a glowing-eyed lemur and a luminous jellyfish, each alone against near-black. Google Imagen stills were animated with SkyReels, and the creator says no shot was rerun.
+  description_zh: 一组安静的奇异生物，有长着蓝色翅膀的龙、双眼发光的狐猴和通体荧光的水母，各自孤零零地待在近乎全黑的画面里。静帧用 Google Imagen 生成，再用 SkyReels 图生视频，作者说一次都没重抽。
+  craft: Isolate each creature against near-black with a single light source so separate generations feel like one series.
+  craft_zh: 让每只生物只受一束光、背景压到近黑，分开生成的镜头也能连成一套。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/FaKpfEHijOY/maxresdefault.jpg
+    duration: 114
+    width: 1920
+    height: 1080
+  metrics:
+    views: 54

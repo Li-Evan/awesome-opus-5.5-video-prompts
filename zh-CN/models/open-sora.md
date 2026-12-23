@@ -1,4 +1,4 @@
-# Open-Sora（Open-Sora）
+# Open-Sora
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/open-sora.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=open-sora&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 约 5 秒 |
 | **分辨率** | 256px 或 768px |
 | **声音** | 无声 |
-| **输入方式** | 纯文字, 图生视频, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、视频输入与编辑 |
 
 ## Open-Sora 提示词怎么写
 
@@ -42,7 +42,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **一段完整描述：主体、动作、运镜，最后是光线和色彩。**
 
@@ -221,5 +221,15 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 </details>
 
 <sub>[Open-Sora example prompts](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/assets/texts/i2v.csv?plain=1#L2) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/LICENSE) · 提示词原样取自 example.csv 和 i2v.csv 的单元格。</sub>
+
+## 社区案例（2）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195&amp;lang=zh">Open-Sora 1.2 混剪：野生动物、人像、霓虹城市</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>带水印的演示混剪：日落湖面、赤色海崖、老虎和小狗等动物、古装人像、3D 风的卷发女孩、霓虹城市、废墟高楼和林中的装甲人影。字卡依次点出任意画幅、720p、人像稳定等卖点，结尾给出 GitHub 地址。</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="提示词字卡配 Open-Sora 1.0 风景短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788&amp;lang=zh">提示词字卡配 Open-Sora 1.0 风景短片</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>片子先用字卡打出提示词，再放生成结果：俯拍的礁石海岸、瀑布、雪谷上空的热气球、向日葵田、星空下的湖和夜晚车流。潞晨科技把它作为 Open-Sora 的生成效果发布，模型权重放在 GitHub 上。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

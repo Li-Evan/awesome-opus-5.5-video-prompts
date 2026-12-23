@@ -1,4 +1,4 @@
-# CogVideoX（CogVideoX）
+# CogVideoX
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/cogvideox.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=cogvideox&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 5 或 10 秒 |
 | **分辨率** | 1360x768，16 帧 |
 | **声音** | 开源版无声 |
-| **输入方式** | 纯文字, 图生视频, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、视频输入与编辑 |
 
 CogVideoX-3（2025 年 7 月）最高 4K、30 或 60 帧。2B 权重是 Apache 2.0，5B 用 CogVideoX 自己的许可证。
 
@@ -45,7 +45,7 @@ CogVideoX-3（2025 年 7 月）最高 4K、30 或 60 帧。2B 权重是 Apache 2
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **开源版：一段完整的英文描述，动作按顺序写。**
 
@@ -79,7 +79,7 @@ A garden comes to life as a kaleidoscope of butterflies flutters amidst the blos
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/cf5953ea-96d3-48fd-9907-c4708752c714)</sub>
 
 ### 宇航员在火星上与外星人握手
 
@@ -97,7 +97,7 @@ A suited astronaut, with the red dust of Mars clinging to their boots, reaches o
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/c182f606-8f8c-421d-b414-8487070fcfcb)</sub>
 
 ### 夕阳海边作画的老人
 
@@ -115,7 +115,7 @@ An elderly gentleman, with a serene expression, sits at the water's edge, a stea
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/7db2bbce-194d-434d-a605-350254b6c298)</sub>
 
 ### 酒吧紫光里的沉思特写
 
@@ -133,7 +133,7 @@ In a dimly lit bar, purplish light bathes the face of a mature man, his eyes bli
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/62b01046-8cab-44cc-bd45-4d965bb615ec)</sub>
 
 ### 戴墨镜的金毛冲向镜头
 
@@ -151,7 +151,7 @@ A golden retriever, sporting sleek black sunglasses, with its lengthy fur flowin
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/d78e552a-4b3f-4b81-ac3f-3898079554f6)</sub>
 
 ### 柳岸湖面上的天鹅
 
@@ -169,7 +169,7 @@ On a brilliant sunny day, the lakeshore is lined with an array of willow trees, 
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/30894f12-c741-44a2-9e6e-ddcacc231e5b)</sub>
 
 ### 昏暗婴儿房里哄睡的母亲
 
@@ -187,7 +187,7 @@ A Chinese mother, draped in a soft, pastel-colored robe, gently rocks back and f
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/926575ca-7150-435b-a0ff-4900a963297b)</sub>
 
 ### 蓝地毯上航行的玩具船
 
@@ -205,7 +205,7 @@ A detailed wooden toy ship with intricately carved masts and sails is seen glidi
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/ea3af39a-3160-4999-90ec-2f7863c5b0e9)</sub>
 
 ### 喷画小鸟的街头艺术家
 
@@ -223,6 +223,70 @@ A street artist, clad in a worn-out denim jacket and a colorful bandana, stands 
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841)</sub>
+
+### 复古白色 SUV 扬尘爬山路
+
+先把机位固定在车后，再围着这个视角写土路、树和天空。
+
+```text
+The camera follows behind a white vintage SUV with a black roof rack as it speeds up a steep dirt road surrounded by pine trees on a steep mountain slope, dust kicks up from it’s tires, the sunlight shines on the SUV as it speeds along the dirt road, casting a warm glow over the scene. The dirt road curves gently into the distance, with no other cars or vehicles in sight. The trees on either side of the road are redwoods, with patches of greenery scattered throughout. The car is seen from the rear following the curve with ease, making it seem as if it is on a rugged drive through the rugged terrain. The dirt road itself is surrounded by steep hills and mountains, with a clear blue sky above with wispy clouds.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头跟在一辆带黑色车顶行李架的白色复古 SUV 后面，它沿着陡峭山坡上松树环绕的土路飞快爬升，车轮扬起尘土，阳光照在飞驰的 SUV 上，给整个画面镀上暖光。土路缓缓弯向远方，看不到其他车辆。路两旁是红杉，夹杂着一片片绿植。从车后方看去，车子轻松过弯，像是在崎岖地形上越野。土路周围是陡峭的丘陵和群山，上方是飘着薄云的清澈蓝天。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L70) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。 · [▶ 官方样片](https://github.com/user-attachments/assets/9de41efd-d4d1-4095-aeda-246dd834e91d)</sub>
+
+### 废墟城市里小女孩的特写
+
+一句交代废墟，剩下全写脸和眼神，特写的情绪就出来了。
+
+```text
+In the haunting backdrop of a war-torn city, where ruins and crumbled walls tell a story of devastation, a poignant close-up frames a young girl. Her face is smudged with ash, a silent testament to the chaos around her. Her eyes glistening with a mix of sorrow and resilience, capturing the raw emotion of a world that has lost its innocence to the ravages of conflict.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在一座饱受战火的城市里，废墟和残垣讲述着毁灭的故事，一个动人的特写对准了一个小女孩。她脸上沾着灰烬，无声地见证着周围的混乱。她的眼里闪着悲伤与坚韧，定格下一个在战争中失去纯真的世界最真实的情绪。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L82) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。 · [▶ 官方样片](https://github.com/user-attachments/assets/938529c4-91ae-4f60-b96b-3c3947fa63cb)</sub>
+
+### 竹林里弹吉他的熊猫
+
+主角、小观众、光线、背景，各用一句话交代清楚。
+
+```text
+A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool in a serene bamboo forest. The panda's fluffy paws strum a miniature acoustic guitar, producing soft, melodic tunes. Nearby, a few other pandas gather, watching curiously and some clapping in rhythm. Sunlight filters through the tall bamboo, casting a gentle glow on the scene. The panda's face is expressive, showing concentration and joy as it plays. The background includes a small, flowing stream and vibrant green foliage, enhancing the peaceful and magical atmosphere of this unique musical performance.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只穿着红色小外套、戴着小帽子的熊猫坐在宁静竹林里的木凳上。它毛茸茸的爪子拨弄一把迷你木吉他，弹出轻柔悦耳的旋律。旁边几只熊猫围过来好奇地看，有的还跟着节奏拍手。阳光从高高的竹子间洒下，给画面蒙上柔和的光。熊猫表情生动，弹奏时显得专注又开心。背景里有一条小溪和鲜绿的枝叶，让这场独特的演奏更显宁静又梦幻。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L222) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。</sub>
+
+## 社区案例（1）
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="单图环绕秋日河畔小木屋" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kijaidesign-484527&amp;lang=zh">单图环绕秋日河畔小木屋</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>一张金秋林间河畔小屋的静图，变成 8 秒竖屏环绕镜头。用 CogVideoX 1.5 图生视频加 DimensionX 环绕 LoRA 制作，底图是作者早前用 Lumina 生成的。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

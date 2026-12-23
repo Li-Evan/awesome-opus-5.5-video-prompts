@@ -108,4 +108,22 @@ A wooden shop door opens ahead and a merchant waves, saying "Come in out of the 
 
 <sub>[Gemini Skills Genie 4 guide](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#3-mid-session-input-steering--dialogue) · [Apache-2.0](https://github.com/google-gemini/gemini-skills/blob/main/LICENSE) · Prompt strings copied unchanged from the skill's Python and JSON examples (decoded string values), Chinese translations added.</sub>
 
+## Community cases (3)
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/levelsio/status/2017058034325901809"><img src="https://pbs.twimg.com/amplify_video_thumb/2017057646117818368/img/OPUuWkP3qzoBYZYd?format=webp&amp;name=small" alt="Sailing a Dutch Ship Past 17th-Century New Amsterdam" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=levelsio-901809">Sailing a Dutch Ship Past 17th-Century New Amsterdam</a></b><br><sub>Genie 3 · @levelsio · 🔖 671</sub><br>A period sailing ship under the Dutch flag is steered freely past windmills and wooden houses, a playable take on 17th-century New Amsterdam. The creator made the opening frame in Nano Banana Pro, had someone else run it in Genie 3, and added sound afterwards.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=emollick-334084">Genie Builds a Neogothic City, Then Adds Dragons</a></b><br><sub>Genie 4 · @emollick · 🔖 356</sub><br>A first-person stroll through a grey stone city of robots and horses that Genie 4 produced in about a minute from one typed line. The creator then requested dragons and an otter character while exploring it live.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎮 Games and Characters
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-568324">Playable Lantern-Lit Cavern With a Glowing Ghost</a></b><br><sub>Genie 4 · @venturetwins · 🔖 646</sub><br>Third-person exploration of a murky cavern where a lantern carrier comes across a purple light and a spectral figure, with audio from the model itself. The creator tried Genie 4 ahead of release, with one opening prompt setting the place and character and later prompts changing the world.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

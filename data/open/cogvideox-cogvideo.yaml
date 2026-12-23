@@ -15,6 +15,7 @@ prompts:
     note: "Layers a scene front to back: moving butterflies, a fountain behind, a still chair in the shade."
     note_zh: "按远近分层写场景：飞舞的蝴蝶、后面的喷泉、树荫下静止的木椅。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5"
+    clip: {"video": "https://github.com/user-attachments/assets/cf5953ea-96d3-48fd-9907-c4708752c714", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       A garden comes to life as a kaleidoscope of butterflies flutters amidst the blossoms, their delicate wings casting shadows on the petals below. In the background, a grand fountain cascades water with a gentle splendor, its rhythmic sound providing a soothing backdrop. Beneath the cool shade of a mature tree, a solitary wooden chair invites solitude and reflection, its smooth surface worn by the touch of countless visitors seeking a moment of tranquility in nature's embrace.
     prompt_zh: |-
@@ -28,6 +29,7 @@ prompts:
     note: "Anchors one clear action, the handshake, then places the rocket and sky around it."
     note_zh: "先定一个清楚的核心动作（握手），再把火箭和天空摆在周围。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9"
+    clip: {"video": "https://github.com/user-attachments/assets/c182f606-8f8c-421d-b414-8487070fcfcb", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       A suited astronaut, with the red dust of Mars clinging to their boots, reaches out to shake hands with an alien being, their skin a shimmering blue, under the pink-tinged sky of the fourth planet. In the background, a sleek silver rocket, a beacon of human ingenuity, stands tall, its engines powered down, as the two representatives of different worlds exchange a historic greeting amidst the desolate beauty of the Martian landscape.
     prompt_zh: |-
@@ -41,6 +43,7 @@ prompts:
     note: "Small wind-driven details (hair, shirt, steam) give a seated subject enough motion."
     note_zh: "用风吹银发、衬衫鼓起、茶冒热气这些细节，让坐着的人物也有动感。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11"
+    clip: {"video": "https://github.com/user-attachments/assets/7db2bbce-194d-434d-a605-350254b6c298", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       An elderly gentleman, with a serene expression, sits at the water's edge, a steaming cup of tea by his side. He is engrossed in his artwork, brush in hand, as he renders an oil painting on a canvas that's propped up against a small, weathered table. The sea breeze whispers through his silver hair, gently billowing his loose-fitting white shirt, while the salty air adds an intangible element to his masterpiece in progress. The scene is one of tranquility and inspiration, with the artist's canvas capturing the vibrant hues of the setting sun reflecting off the tranquil sea.
     prompt_zh: |-
@@ -54,6 +57,7 @@ prompts:
     note: "A compact portrait formula: coloured key light, one micro-action, blurred background."
     note_zh: "人像短公式：有色主光、一个细微动作、虚化背景。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13"
+    clip: {"video": "https://github.com/user-attachments/assets/62b01046-8cab-44cc-bd45-4d965bb615ec", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       In a dimly lit bar, purplish light bathes the face of a mature man, his eyes blinking thoughtfully as he ponders in close-up, the background artfully blurred to focus on his introspective expression, the ambiance of the bar a mere suggestion of shadows and soft lighting.
     prompt_zh: |-
@@ -67,6 +71,7 @@ prompts:
     note: "Describes motion relative to the camera: the dog starts far away and grows larger as it runs in."
     note_zh: "用相对镜头的方式写运动：狗从远处跑来，在画面里越来越大。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15"
+    clip: {"video": "https://github.com/user-attachments/assets/d78e552a-4b3f-4b81-ac3f-3898079554f6", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       A golden retriever, sporting sleek black sunglasses, with its lengthy fur flowing in the breeze, sprints playfully across a rooftop terrace, recently refreshed by a light rain. The scene unfolds from a distance, the dog's energetic bounds growing larger as it approaches the camera, its tail wagging with unrestrained joy, while droplets of water glisten on the concrete behind it. The overcast sky provides a dramatic backdrop, emphasizing the vibrant golden coat of the canine as it dashes towards the viewer.
     prompt_zh: |-
@@ -80,6 +85,7 @@ prompts:
     note: "A calm nature shot built from gentle motion verbs: swaying branches, gliding swans, spreading ripples."
     note_zh: "用摇摆、滑行、涟漪这类轻柔动词拼出安静的自然镜头。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17"
+    clip: {"video": "https://github.com/user-attachments/assets/30894f12-c741-44a2-9e6e-ddcacc231e5b", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       On a brilliant sunny day, the lakeshore is lined with an array of willow trees, their slender branches swaying gently in the soft breeze. The tranquil surface of the lake reflects the clear blue sky, while several elegant swans glide gracefully through the still water, leaving behind delicate ripples that disturb the mirror-like quality of the lake. The scene is one of serene beauty, with the willows' greenery providing a picturesque frame for the peaceful avian visitors.
     prompt_zh: |-
@@ -93,6 +99,7 @@ prompts:
     note: "Night-light glow and mobile shadows set the mood; lines about scent or a soothing voice will not show on screen."
     note_zh: "暖色夜灯和挂饰投影定下情绪；香味、嗓音这类描写在画面里是看不见的。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19"
+    clip: {"video": "https://github.com/user-attachments/assets/926575ca-7150-435b-a0ff-4900a963297b", "from": "https://huggingface.co/zai-org/CogVideoX-5b/blob/8fc5b281006c82b82d34fd2543d2f0ebb4e7e321/README.md", "license": "not stated"}
     prompt: |-
       A Chinese mother, draped in a soft, pastel-colored robe, gently rocks back and forth in a cozy rocking chair positioned in the tranquil setting of a nursery. The dimly lit bedroom is adorned with whimsical mobiles dangling from the ceiling, casting shadows that dance on the walls. Her baby, swaddled in a delicate, patterned blanket, rests against her chest, the child's earlier cries now replaced by contented coos as the mother's soothing voice lulls the little one to sleep. The scent of lavender fills the air, adding to the serene atmosphere, while a warm, orange glow from a nearby nightlight illuminates the scene with a gentle hue, capturing a moment of tender love and comfort.
     prompt_zh: |-
@@ -106,6 +113,7 @@ prompts:
     note: "Turns an indoor object into an adventure by naming what the carpet stands in for."
     note_zh: "点明地毯在扮演大海，室内静物就变成了一场冒险。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25"
+    clip: {"video": "https://github.com/user-attachments/assets/ea3af39a-3160-4999-90ec-2f7863c5b0e9", "from": "https://github.com/zai-org/CogVideo/blob/34dd61430eb49d180befbf747f823cf4e54aa6b5/README.md", "license": "not stated"}
     prompt: |-
       A detailed wooden toy ship with intricately carved masts and sails is seen gliding smoothly over a plush, blue carpet that mimics the waves of the sea. The ship's hull is painted a rich brown, with tiny windows. The carpet, soft and textured, provides a perfect backdrop, resembling an oceanic expanse. Surrounding the ship are various other toys and children's items, hinting at a playful environment. The scene captures the innocence and imagination of childhood, with the toy ship's journey symbolizing endless adventures in a whimsical, indoor setting.
     prompt_zh: |-
@@ -119,6 +127,7 @@ prompts:
     note: "A short prompt that still fixes who, wearing what, where, holding what and doing what."
     note_zh: "短提示词也把谁、穿什么、在哪、拿什么、做什么交代齐了。"
     url: "https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29"
+    clip: {"video": "https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841", "from": "https://github.com/zai-org/CogVideo/blob/34dd61430eb49d180befbf747f823cf4e54aa6b5/README.md", "license": "not stated"}
     prompt: |-
       A street artist, clad in a worn-out denim jacket and a colorful bandana, stands before a vast concrete wall in the heart, holding a can of spray paint, spray-painting a colorful bird on a mottled wall.
     prompt_zh: |-

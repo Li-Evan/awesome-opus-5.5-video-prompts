@@ -38,4 +38,14 @@ Comes as Odyssey-3, Pro and Flash. The linked tips were written for Odyssey-2 Pr
 
 [Official guide ↗](https://documentation.api.odyssey.systems/interaction-tips) · [Odyssey-3 ↗](https://odyssey.systems/meet-odyssey-3)
 
+## Community cases (1)
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/cfryant/status/2108718750534963548"><img src="https://pbs.twimg.com/amplify_video_thumb/2108718267296624640/img/dz4lyImpYTjbJEII?format=webp&amp;name=small" alt="Endless drawers of 90s relics in a world model" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cfryant-963548">Endless drawers of 90s relics in a world model</a></b><br><sub>Odyssey-3 · @cfryant · 🔖 14</sub><br>A keyboard-steered, first-person Odyssey-3 session where wooden drawers full of tangled cables, game cartridges and old handhelds keep sliding open. The scenario casts the player as a giant hand with no body, rummaging forever.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

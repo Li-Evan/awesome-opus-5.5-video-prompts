@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0a09'/><circle cx='32' cy='32' r='11' fill='%23ff5b35'/></svg>">
+<title>Cosmos 视频提示词、案例与参数 · Awesome AI Video Prompts</title>
+<meta name="description" content="英伟达开源的全模态世界模型，能生成和理解视频、声音和机器人动作，主要用于机器人和自动驾驶；有 4B、16B、64B 三档。">
+<link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/cosmos.html">
+<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/cosmos.html">
+<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/cosmos.html">
+<meta property="og:title" content="Cosmos 视频提示词、案例与参数">
+<meta property="og:description" content="英伟达开源的全模态世界模型，能生成和理解视频、声音和机器人动作，主要用于机器人和自动驾驶；有 4B、16B、64B 三档。">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}a{color:inherit}header{border-bottom:1px solid var(--line);padding:14px 0;font-size:13px;color:var(--muted)}
+header a{text-decoration:none}header b{color:var(--tally)}h1{font:700 clamp(34px,6vw,58px)/1.1 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:44px 0 6px}
+h2{font:600 26px/1.25 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:46px 0 14px}.sum{max-width:720px;color:#c9c1b4}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.cta a{border:1px solid var(--line);border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;font-size:14px}
+.cta a.p{background:var(--tally);border-color:var(--tally);color:#170904}table{border-collapse:collapse;width:100%;max-width:760px}
+td{border-top:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}td:first-child{color:var(--muted);width:130px}
+.pre{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:44px 16px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 "JetBrains Mono",Menlo,monospace}
+.pre button{position:absolute;right:8px;top:8px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:8px;font:600 12px sans-serif;padding:4px 10px;cursor:pointer}
+ul{padding-left:18px;max-width:760px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 18px}.g a{text-decoration:none;min-width:0}
+.g img,.g video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--panel);display:block}.g .ph{width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--panel);display:grid;place-items:center;color:var(--muted);font-size:13px}
+.g b{display:block;margin-top:8px;font-size:14px;line-height:1.4}.g small{color:var(--muted);font:12px "JetBrains Mono",monospace}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:700}details details{border:0;padding:0 0 4px}details details summary{font-weight:400;font-size:13.5px;color:var(--muted)}footer{margin:60px 0 40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}</style>
+</head>
+<body>
+<header><div class="w"><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?lang=zh"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/cosmos.html">English</a></div></header>
+<main class="w">
+<h1>Cosmos</h1>
+<p class="sum">英伟达开源的全模态世界模型，能生成和理解视频、声音和机器人动作，主要用于机器人和自动驾驶；有 4B、16B、64B 三档。</p>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=cosmos&amp;lang=zh">在画廊里看全部：4 个案例 + 7 条官方示例</a><a href="https://github.com/NVIDIA/cosmos-framework/blob/main/docs/prompt_upsampling.md" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://research.nvidia.com/labs/cosmos-lab/cosmos3/" target="_blank" rel="noopener">Cosmos ↗</a></div>
+<table><tr><td>最新版本</td><td>3</td></tr><tr><td>发布时间</td><td>2026-05</td></tr><tr><td>哪里能用</td><td>开源权重（Hugging Face）和 NIM 容器；可在 build.nvidia.com 试用</td></tr><tr><td>价格</td><td>免费（OpenMDW-1.1 许可证）</td></tr><tr><td>单条时长</td><td>5-400 帧（默认 189 帧，24 帧率下约 8 秒）</td></tr><tr><td>分辨率</td><td>256p 到 720p</td></tr><tr><td>声音</td><td>48kHz 立体声</td></tr><tr><td>输入方式</td><td>纯文字、图生视频、视频输入与编辑</td></tr></table>
+<p class="sum">三档分别是 Super 64B、Nano 16B、Edge 4B（2026 年 7 月加入）。</p>
+<h2>Cosmos 提示词怎么写</h2>
+<div class="pre"><button type="button">复制</button><span>[主体及外貌]在[地点][按顺序做什么]。
+[景别]，[机位角度]，[运镜]。
+[光线]和[风格]。
+声音：[音效、环境声、人声]。
+输出：[720p]、[16:9]、[5s]、[24 fps]。</span></div>
+<h3>要这样写</h3><ul><li>扩写成结构化 JSON 再生成，画质最好。</li><li>分辨率、画幅、时长、帧率直接写明。</li><li>JSON 里给动作标时间（如 0:00-0:05），再按秒叙述一遍全片。</li><li>带上模型示例附带的负向提示词。</li></ul>
+<h3>别这样写</h3><ul><li>别把生成结果当成物理上准确的仿真。</li><li>要求动作稳定时，别硬上长时长、高分辨率。</li><li>别指望被遮挡的物体再出现时一模一样。</li></ul>
+<h2>官方公开、可直接复制的提示词</h2>
+<details><summary>铸造车间浇注铁水（结构化 JSON）</summary><div class="pre"><button type="button">复制</button><span>{
+  &quot;subjects&quot;: [
+    {
+      &quot;description&quot;: &quot;A large industrial crucible (ladle) made of heavy steel, blackened and scorched from repeated use, with a wide rim tilted to pour. Its interior glows incandescent orange-yellow from the molten metal it contains.&quot;,
+      &quot;appearance_details&quot;: &quot;Riveted metal body, reinforcement bands, heat-scarred exterior with rust and slag crust, bright emissive opening at the pouring lip&quot;,
+      &quot;relationship&quot;: &quot;Primary source of the molten metal stream flowing into the mold below&quot;,
+      &quot;location&quot;: &quot;Top-left of frame&quot;,
+      &quot;relative_size&quot;: &quot;Large within frame&quot;,
+      &quot;orientation&quot;: &quot;Tilted forward and downward, spout angled toward the mold&quot;,
+      &quot;pose&quot;: &quot;Suspended and tipped for pouring&quot;,
+      &quot;action&quot;: &quot;Pouring molten metal in a continuous stream&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; steady pour maintained throughout.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;A long vertical stream of molten metal flowing from the crucible to the mold, glowing with fierce orange, yellow, and near-white hues, throwing off a constant shower of sparks.&quot;,
+      &quot;appearance_details&quot;: &quot;Liquid, ribbon-like stream with shimmering luminous surface, pulsing brightness, sparks arcing outward and falling in bright trails&quot;,
+      &quot;relationship&quot;: &quot;Connects crucible to mold; central visual element of the scene&quot;,
+      &quot;location&quot;: &quot;Center of frame, extending vertically&quot;,
+      &quot;relative_size&quot;: &quot;Large within frame&quot;,
+      &quot;orientation&quot;: &quot;Flowing downward&quot;,
+      &quot;pose&quot;: &quot;Elongated vertical column of liquid metal&quot;,
+      &quot;action&quot;: &quot;Cascading steadily into the mold with sparks scattering outward&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; continuous flow and sparking.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;A heavy industrial mold receiving the molten metal, its rim glowing from the intense heat as the liquid fills it.&quot;,
+      &quot;appearance_details&quot;: &quot;Thick steel sides, scorched surfaces, incandescent pool forming at the top, splashes and sparks erupting on impact&quot;,
+      &quot;relationship&quot;: &quot;Receiver of the molten stream from the crucible above&quot;,
+      &quot;location&quot;: &quot;Lower center of frame&quot;,
+      &quot;relative_size&quot;: &quot;Medium within frame&quot;,
+      &quot;orientation&quot;: &quot;Facing upward to receive pour&quot;,
+      &quot;pose&quot;: &quot;Stationary, fixed in place&quot;,
+      &quot;action&quot;: &quot;Being filled with molten metal; emitting sparks at the impact point&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; fill level rises imperceptibly.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    }
+  ],
+  &quot;background_setting&quot;: &quot;The interior of a heavy steel mill or foundry, filled with industrial machinery: support girders, catwalks, overhead gantries, conveyor belts, pipes, and control equipment. The space is cavernous and dim, with silhouetted structures receding into the darkness, all bathed in the warm orange glow cast by the molten metal. Residual smoke and heat haze drift through the air.&quot;,
+  &quot;lighting&quot;: {
+    &quot;conditions&quot;: &quot;Low ambient industrial lighting dominated by the intense incandescent glow of the molten metal&quot;,
+    &quot;direction&quot;: &quot;Primary light source emanates from the pouring stream at center-left, radiating outward&quot;,
+    &quot;shadows&quot;: &quot;Deep, long shadows cast behind machinery; harsh contrast between glowing foreground and dark background&quot;,
+    &quot;illumination_effect&quot;: &quot;Dramatic chiaroscuro bathing the entire scene in warm orange and amber tones, with flickering highlights from sparks&quot;
+  },
+  &quot;aesthetics&quot;: {
+    &quot;composition&quot;: &quot;Diagonal flow from upper-left crucible down to lower-center mold, with the glowing stream as the visual spine of the frame; dark industrial structures frame the scene&quot;,
+    &quot;color_scheme&quot;: &quot;Dominant fiery oranges, yellows, and whites at the molten stream; deep blacks, charcoals, and rust browns in the surroundings&quot;,
+    &quot;mood_atmosphere&quot;: &quot;Intense, powerful, industrial, dangerous, hypnotic&quot;,
+    &quot;patterns&quot;: &quot;&quot;
+  },
+  &quot;cinematography&quot;: {
+    &quot;camera_motion&quot;: &quot;Static&quot;,
+    &quot;framing&quot;: &quot;Wide shot&quot;,
+    &quot;camera_angle&quot;: &quot;Eye-level&quot;,
+    &quot;depth_of_field&quot;: &quot;Deep&quot;,
+    &quot;focus&quot;: &quot;Sharp focus on the molten stream and pouring point&quot;,
+    &quot;lens_focal_length&quot;: &quot;Standard wide-angle, approximately 28-35mm equivalent&quot;
+  },
+  &quot;style_medium&quot;: &quot;Live-action video&quot;,
+  &quot;artistic_style&quot;: &quot;Realistic industrial documentary cinematography&quot;,
+  &quot;context&quot;: &quot;Documentation of a steel mill casting operation where molten metal is poured from a ladle into a mold&quot;,
+  &quot;actions&quot;: [
+    {
+      &quot;time&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;The crucible steadily pours a glowing stream of molten metal into the mold below, with sparks continuously scattering outward from the impact point.&quot;
+    }
+  ],
+  &quot;text_and_signage_elements&quot;: [],
+  &quot;segments&quot;: [
+    {
+      &quot;segment_index&quot;: 0,
+      &quot;time_range&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;A wide static view of a foundry interior as a tilted crucible pours a continuous stream of incandescent molten metal into a waiting mold. Sparks fly in bright arcs around the pouring point, and the surrounding machinery is silhouetted and lit by the fiery glow.&quot;,
+      &quot;key_changes&quot;: &quot;No significant changes; the pour and sparks continue uniformly throughout.&quot;,
+      &quot;camera&quot;: &quot;Static locked-off shot with no movement&quot;
+    }
+  ],
+  &quot;transitions&quot;: [],
+  &quot;temporal_caption&quot;: &quot;From 0:00 to 0:05, the scene remains a continuous, steady industrial pour: molten metal flows from the tilted crucible at the upper left in a glowing vertical stream down into the mold at the lower center. Sparks burst outward constantly from the point where the metal strikes the mold, radiating in bright arcs. The surrounding machinery, conveyor belt system, and structural supports remain bathed in warm orange light throughout, with no change in camera position or in the progress of the pour.&quot;,
+  &quot;audio_description&quot;: &quot;A low, constant roar of flowing molten metal dominates the soundscape, layered with crackling and hissing from sparks, the deep hum of industrial machinery, distant clanking of metal, and the faint whoosh of heat and air currents within the mill.&quot;,
+  &quot;resolution&quot;: {
+    &quot;W&quot;: 1280,
+    &quot;H&quot;: 720
+  },
+  &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+  &quot;duration&quot;: &quot;5s&quot;,
+  &quot;fps&quot;: 24
+}</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>{
+  &quot;subjects&quot;: [
+    {
+      &quot;description&quot;: &quot;一个大型工业坩埚（钢水包），厚钢制成，反复使用后被熏黑烤焦，宽大的口沿倾斜着准备浇注。里面的熔融金属让内壁发出炽热的橙黄色光。&quot;,
+      &quot;appearance_details&quot;: &quot;铆接金属外壳、加固箍带，外表受热损伤、结着锈和炉渣壳，浇注口处开口发出明亮的光&quot;,
+      &quot;relationship&quot;: &quot;向下方模具浇注的熔融金属流的主要来源&quot;,
+      &quot;location&quot;: &quot;画面左上&quot;,
+      &quot;relative_size&quot;: &quot;在画面中占比大&quot;,
+      &quot;orientation&quot;: &quot;向前下方倾斜，浇口对着模具&quot;,
+      &quot;pose&quot;: &quot;悬吊着、倾斜成浇注姿态&quot;,
+      &quot;action&quot;: &quot;以连续不断的一股浇出熔融金属&quot;,
+      &quot;state_changes&quot;: &quot;无明显变化，全程稳定浇注。&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;一道长长的竖直金属熔流从坩埚流向模具，发出炽烈的橙、黄和近乎白色的光，不断溅出火花。&quot;,
+      &quot;appearance_details&quot;: &quot;液态缎带状的金属流，表面闪烁发亮，亮度脉动，火花呈弧线向外飞、拖着亮尾落下&quot;,
+      &quot;relationship&quot;: &quot;连接坩埚和模具，是场景的视觉中心&quot;,
+      &quot;location&quot;: &quot;画面中央，竖直延伸&quot;,
+      &quot;relative_size&quot;: &quot;在画面中占比大&quot;,
+      &quot;orientation&quot;: &quot;向下流动&quot;,
+      &quot;pose&quot;: &quot;拉长的竖直液态金属柱&quot;,
+      &quot;action&quot;: &quot;稳定地倾泻进模具，火花向四周散开&quot;,
+      &quot;state_changes&quot;: &quot;无明显变化，持续流淌、冒火花。&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;接住熔融金属的重型工业模具，液体注入时边缘被高温烧得发红&quot;,
+      &quot;appearance_details&quot;: &quot;厚实的钢壁、焦黑的表面，顶部积起炽热的金属池，冲击处溅起液滴和火花&quot;,
+      &quot;relationship&quot;: &quot;接住上方坩埚流下的熔融金属&quot;,
+      &quot;location&quot;: &quot;画面中下部&quot;,
+      &quot;relative_size&quot;: &quot;在画面中大小适中&quot;,
+      &quot;orientation&quot;: &quot;开口朝上接料&quot;,
+      &quot;pose&quot;: &quot;固定不动&quot;,
+      &quot;action&quot;: &quot;正在被注入熔融金属，冲击点迸出火花&quot;,
+      &quot;state_changes&quot;: &quot;无明显变化，液面几乎察觉不到地上升。&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    }
+  ],
+  &quot;background_setting&quot;: &quot;重型钢铁厂或铸造车间内部，摆满工业设备：支撑钢梁、高架走道、头顶龙门架、传送带、管道和控制设备。空间高大昏暗，剪影般的结构向黑暗中延伸，全都笼罩在熔融金属投出的暖橙色光里。残余的烟和热浪在空气中飘动。&quot;,
+  &quot;lighting&quot;: {
+    &quot;conditions&quot;: &quot;昏暗的工业环境光，主要靠熔融金属的炽热光芒照亮&quot;,
+    &quot;direction&quot;: &quot;主光源是画面中左的浇注流，向外辐射&quot;,
+    &quot;shadows&quot;: &quot;设备后方是又深又长的影子；发亮的前景和黑暗背景形成强烈反差&quot;,
+    &quot;illumination_effect&quot;: &quot;强烈的明暗对照，整个场景浸在暖橙和琥珀色调里，火花带来闪烁高光&quot;
+  },
+  &quot;aesthetics&quot;: {
+    &quot;composition&quot;: &quot;从左上的坩埚到中下方模具的对角线走势，发光的金属流是画面的视觉主干；黑暗的工业结构框住场景&quot;,
+    &quot;color_scheme&quot;: &quot;金属流处是炽烈的橙、黄、白；周围是浓黑、炭灰和铁锈棕&quot;,
+    &quot;mood_atmosphere&quot;: &quot;强烈、有力量、工业感、危险、让人看入迷&quot;,
+    &quot;patterns&quot;: &quot;&quot;
+  },
+  &quot;cinematography&quot;: {
+    &quot;camera_motion&quot;: &quot;固定机位&quot;,
+    &quot;framing&quot;: &quot;远景广角&quot;,
+    &quot;camera_angle&quot;: &quot;平视&quot;,
+    &quot;depth_of_field&quot;: &quot;大景深&quot;,
+    &quot;focus&quot;: &quot;焦点锐利地落在金属流和浇注点上&quot;,
+    &quot;lens_focal_length&quot;: &quot;标准广角，约等效 28-35mm&quot;
+  },
+  &quot;style_medium&quot;: &quot;实拍视频&quot;,
+  &quot;artistic_style&quot;: &quot;写实的工业纪录片摄影风格&quot;,
+  &quot;context&quot;: &quot;记录钢铁厂的一次铸造作业：把熔融金属从钢水包浇进模具&quot;,
+  &quot;actions&quot;: [
+    {
+      &quot;time&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;坩埚稳定地把一股发光的熔融金属浇进下方模具，冲击点不断向外迸出火花。&quot;
+    }
+  ],
+  &quot;text_and_signage_elements&quot;: [],
+  &quot;segments&quot;: [
+    {
+      &quot;segment_index&quot;: 0,
+      &quot;time_range&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;车间内部的固定广角画面：倾斜的坩埚把一股连续的炽热金属浇进等待的模具。浇注点周围火花呈明亮弧线飞溅，周围的设备在火光中呈剪影。&quot;,
+      &quot;key_changes&quot;: &quot;无明显变化，浇注和火花全程持续。&quot;,
+      &quot;camera&quot;: &quot;锁定机位，完全不动&quot;
+    }
+  ],
+  &quot;transitions&quot;: [],
+  &quot;temporal_caption&quot;: &quot;0:00 到 0:05，画面一直是连续平稳的工业浇注：熔融金属从左上方倾斜的坩埚以一道发光的竖直流，落进中下方的模具。金属撞击模具处不断迸出火花，呈明亮弧线散开。周围的设备、传送带和支撑结构全程笼罩在暖橙色光里，机位和浇注进度都没有变化。&quot;,
+  &quot;audio_description&quot;: &quot;熔融金属流动的低沉持续轰鸣是主要声音，夹杂火花的噼啪嘶嘶声、工业机械的低频嗡鸣、远处金属碰撞声，以及车间里热浪和气流的轻微呼呼声。&quot;,
+  &quot;resolution&quot;: {
+    &quot;W&quot;: 1280,
+    &quot;H&quot;: 720
+  },
+  &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+  &quot;duration&quot;: &quot;5s&quot;,
+  &quot;fps&quot;: 24
+}</span></div></details><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/t2v.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>机械臂往玻璃杯倒液体</summary><div class="pre"><button type="button">复制</button><span>A robotic arm, primarily white with black joints and cables, is shown in a clean, modern indoor setting with a white tabletop. The arm, equipped with a gripper holding a small, light green pitcher, is positioned above a clear glass containing a reddish-brown liquid and a spoon. The robotic arm is in the process of pouring a transparent liquid into the glass. To the left of the pitcher, there is an opened jar with a similar reddish-brown substance visible through its transparent body. In the background, a vase with white flowers and a brown couch are partially visible, adding to the contemporary ambiance. The lighting is bright, casting soft shadows on the table. The robotic arm&#x27;s movements are smooth and controlled, demonstrating precision in its task. As the video progresses, the robotic arm completes the pour, leaving the glass half-filled with the reddish-brown liquid. The jar remains untouched throughout the sequence, and the spoon inside the glass remains stationary. The other robotic arm on the right side also stays stationary throughout the video. The final frame captures the robotic arm with the pitcher finishing the pour, with the glass now filled to a higher level, while the pitcher is slightly tilted but still held securely by the gripper.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>一只以白色为主、带黑色关节和线缆的机械臂，出现在干净现代的室内，桌面是白色的。机械臂的夹爪握着一个浅绿色小壶，停在一只盛着红棕色液体、插着勺子的透明玻璃杯上方，正在把透明液体倒进杯里。小壶左侧有一个打开的罐子，透过罐身能看到类似的红棕色物质。背景里能看到一个插着白花的花瓶和一张棕色沙发的一部分，增添了现代氛围。光线明亮，在桌上投下柔和的影子。机械臂动作平稳可控，展现出操作的精准。随着视频推进，机械臂倒完，杯里留下半杯红棕色液体。罐子全程没被动过，杯里的勺子保持不动。右侧的另一只机械臂也全程静止。最后一帧是拿着小壶的机械臂刚倒完，杯里液面更高了，小壶略微倾斜，仍被夹爪稳稳握着。</span></div></details><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/v2v.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>落石急刹（一句话输入版）</summary><div class="pre"><button type="button">复制</button><span>A car is driving fast. Rocks start falling from the mountains. The car makes a sudden stop.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>一辆车开得很快。山上开始掉石头。车猛地刹停。</span></div></details><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/prompt_upsampler/prompts_i2v.txt#L1" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>行车记录仪拍到落石急刹（结构化 JSON） · 有样片</summary><video controls playsinline preload="none" poster="https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2v_input.jpg" src="https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2vs_output.mp4" style="width:100%;max-width:640px;border-radius:10px;background:#000"></video><div class="pre"><button type="button">复制</button><span>{
+    &quot;subjects&quot;: [
+      {
+        &quot;description&quot;: &quot;A car (viewed from the driver&#x27;s perspective/dashcam) traveling along a coastal mountain road. The vehicle&#x27;s grey dashboard and windshield frame are visible at the bottom of the frame.&quot;,
+        &quot;appearance_details&quot;: &quot;Grey/dark interior dashboard, windshield wipers visible, clean windshield providing clear view of the road ahead&quot;,
+        &quot;relationship&quot;: &quot;Primary subject and point-of-view vehicle navigating the mountain road&quot;,
+        &quot;location&quot;: &quot;Bottom foreground, providing the POV perspective&quot;,
+        &quot;relative_size&quot;: &quot;Large within frame (dashboard occupies bottom portion)&quot;,
+        &quot;orientation&quot;: &quot;Facing forward along the road direction&quot;,
+        &quot;pose&quot;: &quot;&quot;,
+        &quot;action&quot;: &quot;Driving fast along the curved coastal road, then making a sudden emergency stop&quot;,
+        &quot;state_changes&quot;: &quot;Transitions from fast forward motion to abrupt deceleration and complete stop&quot;,
+        &quot;clothing&quot;: &quot;&quot;,
+        &quot;expression&quot;: &quot;&quot;,
+        &quot;gender&quot;: &quot;&quot;,
+        &quot;age&quot;: &quot;&quot;,
+        &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+        &quot;facial_features&quot;: &quot;&quot;,
+        &quot;number_of_subjects&quot;: 1,
+        &quot;number_of_arms&quot;: 0,
+        &quot;number_of_legs&quot;: 0
+      },
+      {
+        &quot;description&quot;: &quot;Falling rocks and debris from the steep rocky mountain cliff face, creating a landslide that tumbles down toward the road surface&quot;,
+        &quot;appearance_details&quot;: &quot;Grey and brown angular rocks of various sizes, accompanied by dust and smaller debris, mixed with displaced green vegetation&quot;,
+        &quot;relationship&quot;: &quot;Obstacle that forces the car to make an emergency stop&quot;,
+        &quot;location&quot;: &quot;Center and center-right of frame, falling from the mountain cliff face toward the road&quot;,
+        &quot;relative_size&quot;: &quot;Medium within frame, growing larger as rocks approach the road&quot;,
+        &quot;orientation&quot;: &quot;Falling downward from the cliff face&quot;,
+        &quot;pose&quot;: &quot;&quot;,
+        &quot;action&quot;: &quot;Tumbling and cascading down the steep rocky mountainside toward the road&quot;,
+        &quot;state_changes&quot;: &quot;Begins as small movement on the cliff face, escalates into a significant rockfall with dust cloud&quot;,
+        &quot;clothing&quot;: &quot;&quot;,
+        &quot;expression&quot;: &quot;&quot;,
+        &quot;gender&quot;: &quot;&quot;,
+        &quot;age&quot;: &quot;&quot;,
+        &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+        &quot;facial_features&quot;: &quot;&quot;,
+        &quot;number_of_subjects&quot;: 0,
+        &quot;number_of_arms&quot;: 0,
+        &quot;number_of_legs&quot;: 0
+      }
+    ],
+    &quot;background_setting&quot;: &quot;A dramatic coastal mountain highway carved along steep rocky cliffs. The road is a well-maintained two-lane highway with white dashed center lines, solid white edge lines, and raised reflective road markers. A metal guardrail runs along the right side protecting from a drop toward the ocean. The mountain rises steeply on the left with exposed grey and brown rock faces partially covered with lush green native vegetation including ferns and shrubs. The ocean is visible in the distance to the right under a partly cloudy blue sky. The road curves sharply to the left around the mountain headland.&quot;,
+    &quot;lighting&quot;: {
+      &quot;conditions&quot;: &quot;Bright natural daylight with partly cloudy skies, strong ambient illumination&quot;,
+      &quot;direction&quot;: &quot;Top-lit and slightly front-lit from the sun positioned high in the sky&quot;,
+      &quot;shadows&quot;: &quot;Moderate shadows cast by the mountain cliff creating areas of shade on the road and vegetation, soft shadows from clouds&quot;,
+      &quot;illumination_effect&quot;: &quot;Bright, clear visibility with good contrast between the sunlit road surface and shaded mountain areas, natural coastal light&quot;
+    },
+    &quot;aesthetics&quot;: {
+      &quot;composition&quot;: &quot;Driver&#x27;s POV/dashcam perspective with the road curving ahead as the central leading line, mountain dominating the upper-left portion, ocean visible to the right, dashboard framing the bottom&quot;,
+      &quot;color_scheme&quot;: &quot;Dominant greens from vegetation, grey-brown rocky cliff faces, dark grey asphalt road with white markings, blue sky and ocean, yellow warning sign providing accent color&quot;,
+      &quot;mood_atmosphere&quot;: &quot;Initially scenic and adventurous, transitioning to tense and dangerous as the landslide occurs&quot;,
+      &quot;patterns&quot;: &quot;Repeating metal guardrail posts along the right side, dashed center line markings, layered rock strata on the cliff face&quot;
+    },
+    &quot;cinematography&quot;: {
+      &quot;camera_motion&quot;: &quot;Forward-moving dashcam perspective with slight vibration from vehicle speed, sudden forward lurch during emergency braking&quot;,
+      &quot;framing&quot;: &quot;Wide shot from driver&#x27;s POV through windshield&quot;,
+      &quot;camera_angle&quot;: &quot;Eye-level from driver&#x27;s seated position&quot;,
+      &quot;depth_of_field&quot;: &quot;Deep&quot;,
+      &quot;focus&quot;: &quot;Road ahead and mountain cliff face in sharp focus&quot;,
+      &quot;lens_focal_length&quot;: &quot;Wide-angle (approximately 28-35mm equivalent)&quot;
+    },
+    &quot;style_medium&quot;: &quot;Live-action video&quot;,
+    &quot;artistic_style&quot;: &quot;Realistic dashcam footage, dramatic documentary style&quot;,
+    &quot;context&quot;: &quot;Dashcam footage capturing a dangerous landslide event on a coastal mountain highway, requiring emergency driving maneuver&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;time&quot;: &quot;0:00-0:03&quot;,
+        &quot;description&quot;: &quot;The car drives fast along the winding coastal mountain road, approaching the left curve with the road rushing beneath&quot;
+      },
+      {
+        &quot;time&quot;: &quot;0:03-0:05&quot;,
+        &quot;description&quot;: &quot;Rocks begin to dislodge from the steep cliff face ahead, tumbling down with increasing intensity as a landslide develops, dust rising from impacts&quot;
+      },
+      {
+        &quot;time&quot;: &quot;0:05-0:07&quot;,
+        &quot;description&quot;: &quot;The car makes a sudden emergency stop, the camera lurching forward from the deceleration as rocks and debris continue falling onto the road ahead&quot;
+      }
+    ],
+    &quot;text_and_signage_elements&quot;: [
+      {
+        &quot;text&quot;: &quot;Left curve arrow&quot;,
+        &quot;category&quot;: &quot;scene_sign&quot;,
+        &quot;appearance&quot;: &quot;Black arrow on yellow diamond-shaped warning sign, mounted on a metal pole&quot;,
+        &quot;spatial_temporal&quot;: &quot;Left side of road, visible from 0:00 and passing by as car moves forward&quot;,
+        &quot;context&quot;: &quot;Road warning sign indicating a sharp left curve ahead, standard highway signage&quot;
+      }
+    ],
+    &quot;segments&quot;: [
+      {
+        &quot;segment_index&quot;: 0,
+        &quot;time_range&quot;: &quot;0:00-0:03&quot;,
+        &quot;description&quot;: &quot;The car speeds along the scenic coastal mountain highway, navigating the curve. The road surface rushes beneath, white lines blur slightly from speed, and the mountain looms ahead.&quot;,
+        &quot;key_changes&quot;: &quot;Road perspective shifts as car navigates the curve, passing the warning sign, guardrail moves in peripheral view&quot;,
+        &quot;camera&quot;: &quot;Forward-moving dashcam with slight road vibration, steady forward momentum&quot;
+      },
+      {
+        &quot;segment_index&quot;: 1,
+        &quot;time_range&quot;: &quot;0:03-0:05&quot;,
+        &quot;description&quot;: &quot;Rocks begin breaking loose from the cliff face ahead. Small stones first, then larger boulders cascade down the mountainside creating a growing dust cloud and debris field on and near the road.&quot;,
+        &quot;key_changes&quot;: &quot;Mountain transitions from static backdrop to active hazard, dust cloud forms, debris appears on road surface ahead&quot;,
+        &quot;camera&quot;: &quot;Still moving forward but beginning to slow, slight camera shake increases&quot;
+      },
+      {
+        &quot;segment_index&quot;: 2,
+        &quot;time_range&quot;: &quot;0:05-0:07&quot;,
+        &quot;description&quot;: &quot;The car performs an emergency stop. The camera pitches forward from sudden braking force. The vehicle comes to a complete halt with the landslide debris visible on the road ahead, dust still settling.&quot;,
+        &quot;key_changes&quot;: &quot;Rapid deceleration, camera lurches forward then settles, motion stops completely, dust and small rocks still visible falling&quot;,
+        &quot;camera&quot;: &quot;Abrupt forward pitch from braking, then stabilizes to static as vehicle stops&quot;
+      }
+    ],
+    &quot;transitions&quot;: [],
+    &quot;temporal_caption&quot;: &quot;The video begins with a dashcam view of a car driving fast along a scenic coastal mountain road, the asphalt rushing beneath and a sharp left curve sign visible on the left. The car navigates the curve at speed with the steep rocky cliff towering above and the ocean visible to the right. Around the 3-second mark, small rocks begin to dislodge from the cliff face ahead, quickly escalating into a significant rockfall with larger boulders tumbling down the mountainside and a dust cloud forming. By second 5, the driver reacts with emergency braking - the camera lurches forward dramatically from the sudden deceleration. The car comes to a complete stop by second 6-7, with the road ahead partially blocked by fallen rocks and debris, dust still settling in the air around the landslide zone.&quot;,
+    &quot;audio_description&quot;: &quot;Initially the sound of a car engine at moderate-high RPM and tire noise on asphalt with wind passing over the vehicle. Around second 3, the rumbling and cracking sounds of rocks breaking loose begin, growing louder with impacts of stones hitting the road surface and each other. Loud thuds and crashes as larger rocks land. At second 5, the sharp screech of tires braking hard on asphalt, followed by the settling sounds of smaller pebbles and dust, with distant rumbling of the remaining rockfall subsiding.&quot;,
+    &quot;resolution&quot;: {
+      &quot;W&quot;: 1280,
+      &quot;H&quot;: 720
+    },
+    &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+    &quot;duration&quot;: &quot;7s&quot;,
+    &quot;fps&quot;: 24
+  }</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>{
+  &quot;subjects&quot;: [
+    {
+      &quot;description&quot;: &quot;一辆汽车（从司机视角/行车记录仪看）行驶在沿海山路上。画面底部能看到车内灰色仪表台和挡风玻璃边框。&quot;,
+      &quot;appearance_details&quot;: &quot;灰色/深色内饰仪表台，能看到雨刮器，挡风玻璃干净，前方道路看得很清楚&quot;,
+      &quot;relationship&quot;: &quot;主要主体，也是视角所在的车，正沿山路行驶&quot;,
+      &quot;location&quot;: &quot;画面底部前景，提供第一人称视角&quot;,
+      &quot;relative_size&quot;: &quot;在画面中占比大（仪表台占了下方一部分）&quot;,
+      &quot;orientation&quot;: &quot;朝前，顺着道路方向&quot;,
+      &quot;pose&quot;: &quot;&quot;,
+      &quot;action&quot;: &quot;沿弯曲的海岸公路快速行驶，然后突然紧急刹车&quot;,
+      &quot;state_changes&quot;: &quot;从快速前进变成急减速，直到完全停下&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;陡峭岩石山崖上掉落的石块和碎屑，形成滑坡，朝路面滚下来&quot;,
+      &quot;appearance_details&quot;: &quot;大小不一的灰色和棕色棱角石块，夹着尘土和小碎石，还混着被带下来的绿色植物&quot;,
+      &quot;relationship&quot;: &quot;迫使汽车紧急刹车的障碍物&quot;,
+      &quot;location&quot;: &quot;画面中部和中右侧，从山崖面朝道路掉落&quot;,
+      &quot;relative_size&quot;: &quot;在画面中大小适中，石块越靠近路面显得越大&quot;,
+      &quot;orientation&quot;: &quot;从崖面向下坠落&quot;,
+      &quot;pose&quot;: &quot;&quot;,
+      &quot;action&quot;: &quot;沿陡峭的岩石山坡翻滚、倾泻到路上&quot;,
+      &quot;state_changes&quot;: &quot;开始只是崖面上的小动静，逐渐演变成扬起尘云的大落石&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 0,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    }
+  ],
+  &quot;background_setting&quot;: &quot;一条沿陡峭岩壁开凿出来的壮观沿海山路。路是维护良好的双车道公路，有白色虚线中线、白色实线边线和凸起的反光道钉。右侧有金属护栏，挡住通向大海的陡坡。左边山体陡峭，露出的灰色和棕色岩面上部分覆盖着茂盛的本地绿植，包括蕨类和灌木。右边远处能看到大海，天空蓝色、多云。道路在山岬处向左急转。&quot;,
+  &quot;lighting&quot;: {
+    &quot;conditions&quot;: &quot;明亮的自然日光，天空多云间晴，环境光充足&quot;,
+    &quot;direction&quot;: &quot;太阳高挂，光从顶部打下，略带正面光&quot;,
+    &quot;shadows&quot;: &quot;山崖投下中等强度的阴影，路面和植被有一部分在阴处，云层带来柔和阴影&quot;,
+    &quot;illumination_effect&quot;: &quot;能见度高、通透，阳光照亮的路面和背阴的山体对比清楚，自然的海岸光线&quot;
+  },
+  &quot;aesthetics&quot;: {
+    &quot;composition&quot;: &quot;司机视角/行车记录仪构图，弯向前方的道路是主引导线，山体占左上部分，右侧能看到大海，仪表台框住画面底部&quot;,
+    &quot;color_scheme&quot;: &quot;以植被的绿色、灰棕色岩壁、带白线的深灰沥青路、蓝天大海为主，黄色警示牌作点缀色&quot;,
+    &quot;mood_atmosphere&quot;: &quot;一开始风景好、有冒险感，落石发生后变得紧张危险&quot;,
+    &quot;patterns&quot;: &quot;右侧重复出现的金属护栏立柱、虚线中线标记、崖面上层叠的岩层&quot;
+  },
+  &quot;cinematography&quot;: {
+    &quot;camera_motion&quot;: &quot;向前行驶的行车记录仪视角，随车速轻微抖动，急刹时画面猛地前冲&quot;,
+    &quot;framing&quot;: &quot;透过挡风玻璃的司机视角广角镜头&quot;,
+    &quot;camera_angle&quot;: &quot;司机坐姿的平视高度&quot;,
+    &quot;depth_of_field&quot;: &quot;大景深&quot;,
+    &quot;focus&quot;: &quot;前方道路和山崖面清晰对焦&quot;,
+    &quot;lens_focal_length&quot;: &quot;广角（约等效 28-35mm）&quot;
+  },
+  &quot;style_medium&quot;: &quot;实拍视频&quot;,
+  &quot;artistic_style&quot;: &quot;写实的行车记录仪画面，带戏剧感的纪实风格&quot;,
+  &quot;context&quot;: &quot;行车记录仪拍下沿海山路上一次危险的滑坡，需要紧急避险驾驶&quot;,
+  &quot;actions&quot;: [
+    {
+      &quot;time&quot;: &quot;0:00-0:03&quot;,
+      &quot;description&quot;: &quot;汽车沿蜿蜒的沿海山路快速行驶，驶向左弯道，路面从车下飞快掠过&quot;
+    },
+    {
+      &quot;time&quot;: &quot;0:03-0:05&quot;,
+      &quot;description&quot;: &quot;前方陡崖开始掉石头，随着滑坡发展越滚越猛，落地处扬起尘土&quot;
+    },
+    {
+      &quot;time&quot;: &quot;0:05-0:07&quot;,
+      &quot;description&quot;: &quot;汽车突然紧急刹车，急减速让镜头往前一冲，石块和碎屑还在继续落到前方路面上&quot;
+    }
+  ],
+  &quot;text_and_signage_elements&quot;: [
+    {
+      &quot;text&quot;: &quot;左转弯箭头&quot;,
+      &quot;category&quot;: &quot;scene_sign&quot;,
+      &quot;appearance&quot;: &quot;黄色菱形警示牌上的黑色箭头，装在金属杆上&quot;,
+      &quot;spatial_temporal&quot;: &quot;路左侧，从 0:00 起可见，随汽车前进从旁掠过&quot;,
+      &quot;context&quot;: &quot;提示前方左急弯的道路警示牌，标准公路标志&quot;
+    }
+  ],
+  &quot;segments&quot;: [
+    {
+      &quot;segment_index&quot;: 0,
+      &quot;time_range&quot;: &quot;0:00-0:03&quot;,
+      &quot;description&quot;: &quot;汽车沿风景如画的沿海山路疾驰过弯。路面在车下飞掠，白线因车速略微模糊，山体在前方逼近。&quot;,
+      &quot;key_changes&quot;: &quot;随汽车过弯，道路透视不断变化，掠过警示牌，护栏在视野边缘移动&quot;,
+      &quot;camera&quot;: &quot;向前行驶的行车记录仪，路面带来轻微抖动，前进势头平稳&quot;
+    },
+    {
+      &quot;segment_index&quot;: 1,
+      &quot;time_range&quot;: &quot;0:03-0:05&quot;,
+      &quot;description&quot;: &quot;前方崖面开始松动掉石。先是小石子，接着更大的石块顺着山坡滚落，在路上和路边形成越来越大的尘云和碎石带。&quot;,
+      &quot;key_changes&quot;: &quot;山体从静止的背景变成眼前的危险，尘云升起，前方路面出现碎石&quot;,
+      &quot;camera&quot;: &quot;车仍在前进但开始减速，画面抖动略微加强&quot;
+    },
+    {
+      &quot;segment_index&quot;: 2,
+      &quot;time_range&quot;: &quot;0:05-0:07&quot;,
+      &quot;description&quot;: &quot;汽车紧急刹停。急刹的力让镜头向前一栽。车完全停下，前方路上能看到滑坡碎石，尘土还没落定。&quot;,
+      &quot;key_changes&quot;: &quot;急剧减速，镜头猛地前冲后回稳，运动完全停止，尘土和小石子还在往下掉&quot;,
+      &quot;camera&quot;: &quot;刹车时镜头猛地前倾，车停稳后画面静止&quot;
+    }
+  ],
+  &quot;transitions&quot;: [],
+  &quot;temporal_caption&quot;: &quot;视频开头是行车记录仪画面：一辆车沿风景优美的沿海山路快速行驶，沥青路面在车下掠过，左侧能看到急左弯警示牌。汽车高速过弯，陡峭的岩壁耸立在上方，右边能看到大海。大约第 3 秒，前方崖面开始掉下小石子，很快演变成大规模落石，更大的石块顺山坡滚下，尘云升起。第 5 秒司机紧急刹车，急减速让镜头猛地向前一冲。第 6-7 秒车完全停下，前方道路被落石和碎屑部分堵住，滑坡区域的尘土还在空中飘。&quot;,
+  &quot;audio_description&quot;: &quot;一开始是发动机中高转速声、轮胎碾过沥青声和车顶掠过的风声。大约第 3 秒，石头松动的轰隆声和开裂声响起，石块砸到路面和互相撞击的声音越来越响。大石头落地发出沉闷的重响和撞击声。第 5 秒，轮胎急刹摩擦沥青发出尖锐啸叫，随后是小石子和尘土落定的声音，远处剩余落石的轰隆声逐渐平息。&quot;,
+  &quot;resolution&quot;: {
+    &quot;W&quot;: 1280,
+    &quot;H&quot;: 720
+  },
+  &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+  &quot;duration&quot;: &quot;7s&quot;,
+  &quot;fps&quot;: 24
+}</span></div></details><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-generate-media/assets/prompts/image2video/car_driving.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>缓缓推向悬崖灯塔</summary><div class="pre"><button type="button">复制</button><span>Cinematic high-angle shot of a coastal lighthouse on a rugged cliff. The ocean ripples and shines under overcast light as the camera slowly zooms in on the red-roofed structure.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>电影感的高角度镜头：崎岖悬崖上的一座海岸灯塔。阴天的光线下海面波光粼粼，镜头慢慢推向那座红顶建筑。</span></div></details><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/lighthouse.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>静水尽头的雾中山峰</summary><div class="pre"><button type="button">复制</button><span>A serene landscape video of a calm body of water in the foreground, leading up to rolling green pastoral hills and a prominent mountain peak partially shrouded in low-hanging fog under a moody, overcast gray sky.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>一段宁静的风景视频：前景是平静的水面，往远处是起伏的绿色牧场丘陵和一座被低雾半遮的高耸山峰，天空阴沉灰暗、很有情绪。</span></div></details><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/mountain.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>黄昏露台与太阳能顶棚</summary><div class="pre"><button type="button">复制</button><span>An architectural video of a modern elevated terrace at twilight, characterized by a large, intricate white geometric canopy supporting integrated solar panels, slatted wooden benches, and a unique cylindrical wooden seating pod, overlooking a distant campus.</span></div><details><summary>中文译文</summary><div class="pre"><button type="button">复制</button><span>一段建筑视频：黄昏时分的现代高架露台，特点是一座撑着一体化太阳能板的大型白色几何顶棚、木条长椅和一个独特的圆筒形木质休息舱，远处可以俯瞰一片园区。</span></div></details><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>社区案例（4）</h2>
+<div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-120837&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="" loading="lazy"><b>一张图生成带声音的 F1 座舱追逐</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-06-01</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="" loading="lazy"><b>沸水溢锅：四个图生视频模型同场对比</b><small>@ArtificialAnlys · <span style="white-space:nowrap">2026-06-01</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-161354&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="" loading="lazy"><b>行车记录仪视角：海岸公路突发落石</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-06-02</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-702458&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="" loading="lazy"><b>深度视频变成写实机械手画面</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-11-02</span> · 厂商演示</small></a>
+</div>
+<footer>提示词、视频和封面归原作者所有，这里引用并附原帖链接。最后更新于 2026-12-22。</footer>
+</main>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.pre button');if(!b)return;navigator.clipboard.writeText(b.nextElementSibling.textContent).then(()=>{const t=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=t,1200)})})</script>
+</body>
+</html>

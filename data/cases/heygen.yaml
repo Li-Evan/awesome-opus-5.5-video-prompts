@@ -1,0 +1,190 @@
+entries:
+- id: cinemadrien-380826
+  model: heygen
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: Torchlit Forest Uprising in 1829 France
+  title_zh: 1829年法国森林里的火把起义
+  url: https://x.com/Cinemadrien/status/2127989922980380826
+  author: Cinemadrien
+  author_name: CINEMADRIEN 🎬🔥 AiStudios.ca
+  platform: x
+  date: '2026-12-02'
+  description: A misty period short about a woman who joins an uprising to win back her community's woodland, told with torchlit ranks, fog and subtitled lines. It draws on the War of the Demoiselles and was generated through MCP by HeyGen Video 1.0.
+  description_zh: 雾气弥漫的历史短片：一名女子加入起义，要夺回乡民的森林，有火把队列、浓雾和字幕台词。灵感来自法国的少女战争事件，通过 MCP 用 HeyGen Video 1.0 生成。
+  craft: Use fog, torchlight and a narrow muted palette to bind many generated shots into one period mood.
+  craft_zh: 靠雾气、火光和收窄的低饱和色调，把多段生成镜头统一成同一种年代感。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127989666930479104/img/9DGecxDd7-tngd18.jpg
+    video: https://video.twimg.com/amplify_video/2127989666930479104/vid/avc1/480x270/H3iL1Ho35W-CdhYQ.mp4?tag=14
+    duration: 96
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2127989666930479104/vid/avc1/1280x720/uFUmw3WoMdCV2JMs.mp4?tag=14
+  note: Entered in HeyGen's video contest (#HeyGenVideoContest).
+  note_zh: 这是参加 HeyGen 视频大赛的作品（#HeyGenVideoContest）。
+  metrics:
+    bookmarks: 1
+    likes: 14
+    views: 4191
+- id: alfariesh-214148
+  model: heygen
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: A Dying Mother Records a Year of Videos
+  title_zh: 只剩一年可活的妈妈录下365段视频
+  url: https://x.com/alfariesh/status/2128030240937214148
+  author: alfariesh
+  author_name: Salman Alfariesh
+  platform: x
+  date: '2026-12-02'
+  description: An animated short about a mother with about a year to live who films daily messages for her son, while an AI withholds the final recording until he stops pushing for it. HeyGen Video 1.0 shots were generated via Claude Code, and the camera screen, recordings app and color grade were coded in HyperFrames.
+  description_zh: 动画短片：只剩一年可活的妈妈每天给儿子录一段话，AI 把最后一段锁住，直到儿子不再追问。画面用 Claude Code 调 HeyGen Video 1.0 生成，摄像界面、录像列表和调色用 HyperFrames 写代码叠加。
+  craft: Let the video model handle performances and code the interfaces on top; a faceless AI character can be a cluster of dots that lights up as it talks and blinks out one by one.
+  craft_zh: 表演交给视频模型，界面用代码叠上去；没有脸的 AI 角色用一团光点表现，说话时发亮，最后一颗颗熄灭。
+  styles:
+  - cg3d
+  techniques:
+  - dialogue
+  - multishot
+  tools:
+  - claude-code
+  - hyperframes
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128029969599299584/img/2_XUmba4zy8osBuI.jpg
+    video: https://video.twimg.com/amplify_video/2128029969599299584/vid/avc1/480x270/efnZoEq4IvtpbeTk.mp4?tag=14
+    duration: 167
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128029969599299584/vid/avc1/1280x720/aBoLnRZ6rZ0Yr1nv.mp4?tag=14
+  note: Entered in HeyGen's video contest (#HeyGenVideoContest).
+  note_zh: 这是参加 HeyGen 视频大赛的作品（#HeyGenVideoContest）。
+  metrics:
+    bookmarks: 1
+    likes: 4
+    views: 1153
+- id: umesh_ai-339162
+  model: heygen
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: A Hungry Fluffball Swallows the Forest's Glow
+  title_zh: 小绒球一口吃掉森林之光
+  url: https://x.com/umesh_ai/status/2128018914932339162
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-12-02'
+  description: A bright 3D-animated tale in which a round white creature mistakes a glowing fruit for a snack, puts out the forest's light and needs a crew of animal friends to set things right. Codex drove HeyGen Video 1.0 through MCP to make it.
+  description_zh: 明亮的 3D 动画小故事：白色小毛球把发光的果子当零食，结果森林的灯出了问题，只好靠一群动物伙伴救场。用 Codex 通过 MCP 调 HeyGen Video 1.0 生成。
+  craft: Hang the story on one glowing object so the lighting alone tells viewers when things go wrong and recover.
+  craft_zh: 让整个故事围着一个发光道具转，光一暗一亮，观众就明白出事了、又解决了。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  tools:
+  - codex
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128017692481523712/img/XOAYMdguZFCEWNQK.jpg
+    video: https://video.twimg.com/amplify_video/2128017692481523712/vid/avc1/480x270/Gl6MfvC1aMoyDOHG.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2128017692481523712/vid/avc1/1280x720/URA0TiFJjDDCcKlm.mp4?tag=29
+  note: Entered in HeyGen's video contest (#HeyGenVideoContest).
+  note_zh: 这是参加 HeyGen 视频大赛的作品（#HeyGenVideoContest）。
+  metrics:
+    bookmarks: 6
+    likes: 38
+    views: 2066
+- id: ludoviccreator-137913
+  model: heygen
+  version: '1.0'
+  category: story
+  mode: text
+  access: partial
+  title: Colleagues Clash Over a Layoff After Hours
+  title_zh: 深夜办公室里的裁员对峙
+  url: https://x.com/LudovicCreator/status/2127477867978137913
+  author: LudovicCreator
+  author_name: LudovicCreator
+  platform: x
+  date: '2026-11-30'
+  description: A 30-second handheld drama in a dark open-plan office, where a woman confronts the coworker who sat on news of her layoff for two weeks as he packs up. Made with HeyGen Video 1, with the full second-by-second script posted in the first reply.
+  description_zh: 30 秒手持质感的对手戏：深夜办公室里，女人质问那个把她要被裁的事瞒了两周的同事，男人边收拾东西边回避。用 HeyGen Video 1.0 生成，按秒写好的完整脚本放在首条回复里。
+  craft: Script the scene in timed beats with each line and reaction, and ask for pauses, averted eyes and overlapping speech so it does not sound read aloud.
+  craft_zh: 按时间段写好每句台词和反应，再要求停顿、移开视线和抢话，表演就不像念稿。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - dialogue
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2127477840488566784/pu/img/c1qf_qf2uIANtp_P.jpg
+    video: https://video.twimg.com/ext_tw_video/2127477840488566784/pu/vid/avc1/472x270/Atwc5_axfDqcm609.mp4?tag=12
+    duration: 31
+    width: 2688
+    height: 1536
+    video_hd: https://video.twimg.com/ext_tw_video/2127477840488566784/pu/vid/avc1/1260x720/vWWoPBRC0H7Yvk4h.mp4?tag=12
+  metrics:
+    bookmarks: 3
+    likes: 23
+    views: 1313
+- id: jodessiah-573851
+  model: heygen
+  version: '1.0'
+  category: music
+  mode: text
+  access: none
+  title: Masked Cat Hero Musical in a Neon City
+  title_zh: 霓虹城里的蒙面猫咪歌舞片
+  url: https://x.com/jodessiah/status/2125402537230573851
+  author: jodessiah
+  author_name: joe sumpter
+  platform: x
+  date: '2026-11-25'
+  description: 'A teaser for an original animated musical: an antagonist''s rap number, a slow song from a caged cat high above and a masked white kitten keeping watch on the rooftops. All footage comes from HeyGen Video 1.0, driven by Claude Code over MCP alongside ElevenLabs, and the creator wrote the songs.'
+  description_zh: 原创动画歌舞片预告：反派的说唱、高处铁笼里的抒情曲，还有在屋顶守望的蒙面小白猫。画面全部来自 HeyGen Video 1.0，用 Claude Code 通过 MCP 调用并配合 ElevenLabs，歌曲是作者自己写的。
+  craft: Give each musical number its own color world, such as lantern-lit rooftops against a cold moonlit cage, so a short teaser suggests a larger story.
+  craft_zh: 每首歌配一套独立色调，比如灯笼屋顶对冷月铁笼，短短预告就能撑出一个大世界。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - dialogue
+  tools:
+  - claude-code
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125400981785436160/img/jflyPPWK6EX03xMg.jpg
+    video: https://video.twimg.com/amplify_video/2125400981785436160/vid/avc1/480x270/tA4WWWn695-r5jDG.mp4?tag=29
+    duration: 88
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2125400981785436160/vid/avc1/1280x720/x8ILwoJlsfshR_Qr.mp4?tag=29
+  note: Entered in HeyGen's video contest (#HeyGenVideoContest).
+  note_zh: 这是参加 HeyGen 视频大赛的作品（#HeyGenVideoContest）。
+  metrics:
+    likes: 8
+    views: 1543
+    bookmarks: 0

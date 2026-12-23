@@ -1,0 +1,103 @@
+entries:
+- id: emollick-334084
+  model: genie
+  version: '4'
+  category: worlds
+  mode: text
+  access: post
+  title: Genie Builds a Neogothic City, Then Adds Dragons
+  title_zh: 一句话生成哥特城市再放出巨龙
+  url: https://x.com/emollick/status/2115120818116334084
+  author: emollick
+  author_name: Ethan Mollick
+  platform: x
+  date: '2026-10-27'
+  description: A first-person stroll through a grey stone city of robots and horses that Genie 4 produced in about a minute from one typed line. The creator then requested dragons and an otter character while exploring it live.
+  description_zh: 第一人称走在一座灰色石城里，街上有机器人和马匹，Genie 4 大约一分钟就按一句话生成出来。之后作者边逛边让它加上巨龙和一个友善的水獭角色。
+  craft: Open with one line naming an architecture style and its inhabitants, then add creatures and characters one request at a time while the world runs.
+  craft_zh: 先用一句话交代建筑风格和居民，再在世界运行中一次次追加生物和角色。
+  styles:
+  - fantasy
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115120566482931712/img/0eTKXu-tfoIqWMG0.jpg
+    video: https://video.twimg.com/amplify_video/2115120566482931712/vid/avc1/470x270/SrnMcmDOLbbvSbm6.mp4?tag=29
+    duration: 53
+    width: 1880
+    height: 1078
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2115120566482931712/vid/avc1/1254x720/OUV3mIzn2fMKelIG.mp4?tag=29
+  metrics:
+    bookmarks: 356
+    likes: 1522
+    views: 90921
+- id: venturetwins-568324
+  model: genie
+  version: '4'
+  category: game
+  mode: text
+  access: none
+  title: Playable Lantern-Lit Cavern With a Glowing Ghost
+  title_zh: 提灯探洞遇幽灵的可玩世界
+  url: https://x.com/venturetwins/status/2115114238943568324
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2026-10-27'
+  description: Third-person exploration of a murky cavern where a lantern carrier comes across a purple light and a spectral figure, with audio from the model itself. The creator tried Genie 4 ahead of release, with one opening prompt setting the place and character and later prompts changing the world.
+  description_zh: 第三人称探索昏暗洞穴：提灯的冒险者先后撞见紫色光芒和幽灵身影，声音也由模型生成。这是作者用 Genie 4 早期体验版做的，开场提示词定下场景和角色，之后还能用提示词改变世界。
+  craft: Define the environment and the player character together up front, then use follow-up prompts to drop new events into the running world.
+  craft_zh: 开场把场景和角色一起定下来，之后再用追加提示往运行中的世界里丢新事件。
+  styles:
+  - photoreal
+  - fantasy
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115113026135392256/img/d9VX08ehiAo74R1M.jpg
+    video: https://video.twimg.com/amplify_video/2115113026135392256/vid/avc1/490x270/2t48Q_j7E9Ia5mr1.mp4?tag=29
+    duration: 40
+    width: 1662
+    height: 914
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2115113026135392256/vid/avc1/1308x720/-5g_DxZdniscwKpR.mp4?tag=29
+  metrics:
+    bookmarks: 646
+    likes: 2335
+    views: 210853
+- id: levelsio-901809
+  model: genie
+  version: '3'
+  category: worlds
+  mode: image
+  access: none
+  title: Sailing a Dutch Ship Past 17th-Century New Amsterdam
+  title_zh: 开着荷兰帆船游览17世纪新阿姆斯特丹
+  url: https://x.com/levelsio/status/2017058034325901809
+  author: levelsio
+  author_name: '@levelsio'
+  platform: x
+  date: '2026-01-30'
+  description: A period sailing ship under the Dutch flag is steered freely past windmills and wooden houses, a playable take on 17th-century New Amsterdam. The creator made the opening frame in Nano Banana Pro, had someone else run it in Genie 3, and added sound afterwards.
+  description_zh: 一艘挂荷兰国旗的古帆船自由航行，岸边是木屋和风车，像一个能开着玩的 17 世纪新阿姆斯特丹。作者用 Nano Banana Pro 生成首帧，请别人在 Genie 3 里运行，声音是事后自己配的。
+  craft: Design the exact opening frame in an image model first, so the vehicle and setting of the world model start the way you want.
+  craft_zh: 先用图像模型把首帧画到位再交给世界模型，载具和场景一开局就是你要的样子。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2017057646117818368/img/OPUuWkP3qzoBYZYd.jpg
+    video: https://video.twimg.com/amplify_video/2017057646117818368/vid/avc1/360x270/ffYHpQqh7rpfc9u9.mp4?tag=21
+    duration: 60
+    width: 1446
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2017057646117818368/vid/avc1/964x720/zzVoCJE5lfy3vI8M.mp4?tag=21
+  metrics:
+    bookmarks: 671
+    likes: 1745
+    views: 1129721

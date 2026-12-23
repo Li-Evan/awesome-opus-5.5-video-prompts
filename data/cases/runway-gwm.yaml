@@ -1,0 +1,103 @@
+entries:
+- id: runwayml-920040
+  model: runway-gwm
+  version: Worlds 2
+  category: launch
+  access: none
+  title: 'GWM Worlds 2 launch: worlds played live'
+  title_zh: GWM Worlds 2 发布片：边生成边玩
+  url: https://x.com/runwayml/status/2095540014645920040
+  author: runwayml
+  author_name: Runway
+  platform: x
+  date: '2026-09-03'
+  description: Runway's film cuts between playable scenes labelled as generated with GWM Worlds 2, including a dinosaur ride, a snow motorbike, a desert swordfighter, a soldier in a ruined city and a toy car race. Arrow-key overlays, action timelines and written world prompts show how scenes are steered while they stream.
+  description_zh: 画面在一个个标着“由 GWM Worlds 2 生成”的可玩场景之间切换：骑恐龙、雪地摩托、沙漠剑客、废墟里的士兵、玩具赛车。屏幕上叠着方向键、动作时间轴和世界设定文字，展示怎么边生成边操控。
+  craft: Describe the world once, then drive it with keys and timed actions addressed to each subject.
+  craft_zh: 世界设定写一次，之后用按键和带时间的动作指挥各个角色。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - timeline
+  - camera
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095539077462237187/img/lbOgPMCmIkfJUMSK.jpg
+    video: https://video.twimg.com/amplify_video/2095539077462237187/vid/avc1/480x270/2q5diYY20z1wRxs5.mp4?tag=29
+    duration: 144
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2095539077462237187/vid/avc1/1280x720/-PeGLWCsCf_pqi7i.mp4?tag=29
+  metrics:
+    bookmarks: 402
+    likes: 825
+    views: 308352
+- id: c_valenzuelab-962554
+  model: runway-gwm
+  version: Worlds 2
+  category: game
+  access: none
+  title: Blue toy monster truck chases a red one
+  title_zh: 蓝色玩具大脚车追红车
+  url: https://x.com/c_valenzuelab/status/2095639005974962554
+  author: c_valenzuelab
+  author_name: Cristóbal Valenzuela
+  platform: x
+  date: '2026-09-03'
+  description: The clip here follows a blue toy monster truck chasing a red one around a low-poly backyard track; the post also has one of a green slime crashing into warehouse shelves, both watermarked GWM Worlds 2. Runway's CEO says you define a world and then steer it with actions and camera moves.
+  description_zh: 这里播放的是蓝色玩具大脚车在低多边形后院赛道上追红车；原帖还有一段绿色史莱姆撞进仓库货架，两段都带 GWM Worlds 2 水印。Runway CEO 说先定义好世界，再用动作指令和镜头来操控。
+  craft: Pick a subject whose physics read at a glance, like a bouncing truck or stretchy slime, so every command visibly lands.
+  craft_zh: 挑一个物理特性一眼看得出的主角，比如会颠的卡车、能拉长的史莱姆，每个指令有没有生效都看得见。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095638908885188610/img/ntt6q8oao34R_XTf.jpg
+    video: https://video.twimg.com/amplify_video/2095638908885188610/vid/avc1/480x270/qNc8MTtiIENp8xH2.mp4?tag=29
+    duration: 12
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2095638908885188610/vid/avc1/1280x720/Q_xneCxUZKU256F6.mp4?tag=29
+  metrics:
+    bookmarks: 23
+    likes: 107
+    views: 7719
+- id: runwayml-580731
+  model: runway-gwm
+  version: GWM-1
+  category: worlds
+  mode: image
+  access: none
+  title: 'First GWM Worlds: explore a scene live'
+  title_zh: 初代 GWM Worlds：走进一张场景图
+  url: https://x.com/runwayml/status/1999190929815580731
+  author: runwayml
+  author_name: Runway
+  platform: x
+  date: '2025-12-11'
+  description: A reel of explorable journeys, from a desert jeep and an ancient Greek-style street to a volcano flyover, a coral reef, a kayak and a neon city, mostly with arrow keys on screen. Runway introduced it as a world model that turns a static scene into a space you move through in real time, with geometry, lighting and physics.
+  description_zh: 一串可以四处走动的场景：沙漠吉普、古希腊风格的街道、直升机掠过火山、珊瑚礁、划皮艇、霓虹城市，多数画面叠着方向键。Runway 发布时介绍，给它一张静态场景，它就实时生成能走进去的空间，带几何、光照和物理。
+  craft: Start from one strong still and let movement keys reveal the rest of the world.
+  craft_zh: 先用一张定好调子的画面开场，再靠移动键把其余的世界走出来。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg.jpg
+    video: https://video.twimg.com/amplify_video/1999184955969064960/vid/avc1/480x270/iwvvYrMCe7jJlmTl.mp4?tag=21
+    duration: 76
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1999184955969064960/vid/avc1/1280x720/nmT6dhnFGvHALvFY.mp4?tag=21
+  metrics:
+    bookmarks: 137
+    likes: 356
+    views: 80791

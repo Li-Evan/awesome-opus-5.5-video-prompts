@@ -9,7 +9,7 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | Model | Latest | Released | Status | Where to use | Pricing | Clip length | Resolution | Sound | Inputs |
 |---|---|---|---|---|---|---|---|---|---|
 | [Kling](../models/kling.md) | 4.5 Preview | 2026-12-14 | Preview | Kling web, desktop, CLI and API; 4.5 on mobile coming soon | Credits; API $0.066/s for 480p drafts, $0.246/s at 1080p | 3-45 s (4.0: 3-30 s) | 480p draft, then 1080p; 4.0 up to 4K | Stereo dialogue, music, SFX | Text only, Image to video, Multiple references, Video editing |
-| [Seedance](../models/seedance.md) | 2.6 | 2026-12-16 | Available | Jimeng, Doubao, Dreamina; Volcano Ark and BytePlus APIs | API about $0.25/s at 720p, $0.62 at 1080p, $1.01 at 4K | 4-30 s | 720p, 1080p, 4K | Dialogue (11 languages), music, SFX | Text only, Image to video, Multiple references, Video editing |
+| [Seedance](../models/seedance.md) | 2.6 | 2026-12-16 | Available | Jimeng, Doubao, Dreamina; Volcano Ark and BytePlus APIs | API about $0.25/s at 720p, $0.62 at 1080p, $1.01 at 4K; 2.6 Flash $0.102 at 720p | 4-30 s | 720p, 1080p, 4K | Dialogue (11 languages), music, SFX | Text only, Image to video, Multiple references, Video editing |
 | [Muse Video](../models/muse-video.md) | 2 | 2026-12-16 | Available | Muse app, Meta AI, Instagram, Edits; Meta Model API | API $0.08/s (input video billed too); app free with limits | 4-30 s | 720p | Dialogue, music, SFX | Text only, Image to video, Multiple references, Video editing |
 | [Gemini Omni](../models/gemini-omni.md) | 1.2 Flash | 2026-11-05 | Available | Gemini app, Flow, Google Vids; Gemini API (paid tier) | API $0.023/s (360p) to $0.209/s (4K); about $0.07/s at 720p | 3-15 s; extend to 30 s | 360p, 720p; upscaled 1080p and 4K | Dialogue, music, SFX | Text only, Image to video, Multiple references, Video editing |
 | [Veo](../models/veo.md) | 3.1 | 2025-10-15 | Available | Google Cloud API; Veo 3.1 Lite in Flow | With audio at 720p: Lite $0.05/s, Fast $0.10, Standard $0.40 | 4, 6 or 8 s | 720p, 1080p, 4K (Lite: no 4K) | Dialogue, SFX, ambience | Text only, Image to video, Multiple references, Video editing |
@@ -36,6 +36,21 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | [SkyReels](../models/skyreels.md) | V4 | 2026-03-27 | Available | skyreels.ai and its API; V3 weights on Hugging Face | $0.08-0.35 per second; $0.15-0.63 with video input | 3-15 s | 480p, 720p or 1080p | Optional and off by default; none with a video reference | Text only, Image to video, Multiple references, Video editing |
 | [MuseSteamer](../models/musesteamer.md) | 2.1 | — | Available | Baidu Qianfan API; Huixiang platform | Billed in points; only the older Air model is priced (¥1 per 5 s) | 5 s; audio model 5 or 10 s | 720p; 1080p on 2.0 Pro | Dialogue and ambient sound with the audio model | Image to video |
 
+## Code-rendered: the model writes the video
+
+| Model | Latest | Released | Status | Where to use | Pricing |
+|---|---|---|---|---|---|
+| [Claude Opus](../models/claude-opus.md) | 5.6 | 2026-12-21 | Available | Paid claude.ai plans, Claude Code, API claude-opus-5-6, AWS, Google Cloud, Microsoft Foundry | API $4 in / $20 out per 1M tokens |
+| [Claude Sonnet](../models/claude-sonnet.md) | 5.6 | 2026-12-21 | Available | All claude.ai plans including Free, Claude Code, API claude-sonnet-5-6, AWS, Google Cloud, Microsoft Foundry | API $2 in / $10 out per 1M tokens |
+| [Claude Fable](../models/claude-fable.md) | 5.2 | 2026-11-09 | Available | Max, Ultra, Team premium seats and Enterprise; Pro via usage credits; API claude-fable-5-2 | API $8 in / $40 out per 1M tokens |
+| [GPT](../models/gpt.md) | 6.3 Astra | 2026-12-11 | Available | ChatGPT and Codex (Plus gets Light and Medium effort); API gpt-6.3-astra | API $8 in / $40 out per 1M; GPT-6.2 Sol is $2 / $10 |
+| [Gemini](../models/gemini.md) | 4 Carbon | 2026-11-10 | Available | Gemini app (Google AI Ultra); AI Mode and Antigravity (AI Pro and Ultra); API and AI Studio (paid tier) | Carbon $4 in / $20 out per 1M; Helium $1.50 / $7.50 |
+| [Grok](../models/grok.md) | 4.7 | 2026-09-21 | Available | Cursor, Grok Build (default model, all plans), API grok-4.7 | $2 in / $6 out per 1M; $4 / $12 above 200K input |
+| [DeepSeek](../models/deepseek.md) | V4.1 Flash | 2026-09-10 | Available | DeepSeek web and app, API deepseek-flash (OpenAI and Anthropic formats), open weights | $0.15 in / $0.60 out per 1M off-peak; double at peak |
+| [Kimi](../models/kimi.md) | K3.1 Pro | 2026-10 | Available | kimi.ai, Kimi app, Kimi Work, Kimi Code, API kimi-k3.1-pro, open weights | $2 in / $10 out per 1M; K3.2 Flash $0.30 / $1.20 once its API opens |
+| [GLM](../models/glm.md) | 5.4 | 2026-11-23 | Available | Z.ai API glm-5.4 and GLM Coding Plan; no 5.4 weights yet | $1.40 in / $4.40 out per 1M; Coding Plan from $18 a month |
+| [Qwen](../models/qwen.md) | 4 | 2026-11-16 | Available | Alibaba Cloud Model Studio and Qwen Cloud APIs (OpenAI and Anthropic compatible); 35B weights on Hugging Face | Qwen4-Max $1.50 in / $4.50 out per 1M (Singapore) |
+
 ## Open-weight video models
 
 | Model | Latest | Released | Status | Where to use | Pricing | Clip length | Resolution | Sound | Inputs |
@@ -53,6 +68,8 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | [HyperFlow H3](../models/hyperflow.md) | Flash | 2026-11 | Available | Open weights on Hugging Face; ComfyUI | Free weights; self-host | 5.2–15 s | 1344×768 by default, 24 fps | 32 kHz stereo | Text only, Image to video, Multiple references |
 | [Mochi](../models/mochi.md) | 1 preview | 2024-10-22 | Retired | Official repos gone; ComfyUI's repackaged weights on Hugging Face | Free (Apache 2.0) | Up to 5.4 s | 480p, 30 fps | None | Text only |
 | [Stable Video](../models/stable-video.md) | SV4D 2.0 | 2025-05-20 | Available | Open weights (Community License); no hosted video API | Free under $1M yearly revenue | SV4D: 12-frame clip in; SVD-XT: 25 frames | 576x576 (SV4D), 1024x576 (SVD) | None | Image to video, Video editing |
+| [LongCat-Video](../models/longcat-video.md) | Base + Avatar 1.6 | 2026-11-15 | Available | Open weights on Hugging Face and ModelScope; run the GitHub code yourself | Free (MIT license) | About 6 s per segment, chained up to about 5 min; Meituan says Avatar 1.6 passes 10 min | 480p at 15 fps, refined to 720p at 30 fps; Avatar 480p or 720p | Base model silent; Avatar uses the speech or singing you supply | Text only, Image to video, Video editing |
+| [Ovi](../models/ovi.md) | 1.1 | 2025-11-10 | Available | GitHub code and Hugging Face weights; ComfyUI via WanVideoWrapper; the team also links runs on WaveSpeed and a Hugging Face Space | Free weights (Apache 2.0) | 10 s; 5 s models also available | 960×960-level, 24 fps; 9:16, 16:9, 1:1 and more | Lip-synced speech, sound effects, music | Text only, Image to video |
 
 ## Avatar and talking-head models
 
@@ -64,6 +81,7 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | [Tavus](../models/tavus.md) | Phoenix-4.5 | 2026-09-10 | Available | Developer API and PAL Maker | Free 25 min; $59/mo for 100 min; $397/mo for 1,250 min | Live calls, or as long as the script | — | Speech (TTS or your audio) | Text only, Image to video, Multiple references |
 | [Viggle Remake](../models/viggle.md) | Remake | 2026-10 | Available | Open LoRA on Hugging Face; Viggle app | Free weights; needs the H3 base and a GPU | About 12 s per render; longer videos split | 480p short edge; up to 1280×736 | Keeps the source soundtrack | Video editing, Multiple references |
 | [SenseNova-Realita](../models/sensenova-realita.md) | 1.0 | 2026-12 | Available | Open code and weights (GitHub, Hugging Face) | Free weights; self-host | Continuous; up to 24 h | 768p or 544p, 24 fps | Speech with lip sync | Image to video, Multiple references |
+| [Hedra](../models/hedra.md) | Avatar | 2026-02-13 | Available | Hedra developer API (model ID hedra-avatar) | Per second: $0.025 at 540p, $0.05 at 720p, $0.0625 at 1080p | Follows the audio, up to 10 minutes | 540p, 720p or 1080p; 1:1, 4:3, 3:4, 16:9, 9:16, 9:21 or 21:9 | You supply it (required); up to 4 files, one per speaker | Image to video, Multiple references |
 
 ## World models and real-time video
 
@@ -76,6 +94,7 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | [Lucy](../models/lucy.md) | 2.6 | 2026-11-05 | Available | Decart API; free credits for new accounts | Live $0.02 per s (fast $0.04); video jobs $0.04 per s | Real-time stream | 720p | — | Video editing, Multiple references |
 | [Atlas](../models/atlas.md) | Atlas | 2026-11-12 | Available | Atlas web app and developer API | Credits (1,000 per US$); Frameboy live session up to 1 min $0.50 | Up to 1 min per video | 720p-class via API; up to 1440p announced | None | Text only, Image to video, Multiple references, Video editing |
 | [Cosmos](../models/cosmos.md) | 3 | 2026-05 | Available | Open weights (Hugging Face) and NIM containers; try it on build.nvidia.com | Free (OpenMDW-1.1) | 5-400 frames (default 189, about 8 s at 24 fps) | 256p to 720p | 48 kHz stereo | Text only, Image to video, Video editing |
+| [Krea Realtime](../models/krea-realtime.md) | 14B | 2025-10-20 | Available | Open weights on Hugging Face; run them with Krea's server code or diffusers | Free weights; you need your own GPU (40 GB+ VRAM recommended) | No stated limit; streams block by block for long clips | 832×480 in Krea's code | — | Text only, Image to video, Video editing |
 
 ## Retired
 
@@ -84,20 +103,5 @@ Specs checked against model makers' pages. Prices and limits change often, so co
 | [Sora](../models/sora.md) | 2 | 2025-09-30 | Retired | Shut down | Not sold | — | — | — | Text only, Image to video, Video editing |
 | [Marey](../models/marey.md) | Realism v1.5 | 2025-07-08 | Retired | Closed to the public | Not sold | — | — | — | Text only, Image to video, Video editing |
 | [Amazon Nova Reel](../models/nova-reel.md) | 1.1 | 2025-04-07 | Retired | Shut down | Not sold | — | — | — | Text only, Image to video |
-
-## Code-rendered: the model writes the video
-
-| Model | Latest | Released | Status | Where to use | Pricing |
-|---|---|---|---|---|---|
-| [Claude Opus](../models/claude-opus.md) | 5.6 | 2026-12-21 | Available | Paid claude.ai plans, Claude Code, API claude-opus-5-6, AWS, Google Cloud, Microsoft Foundry | API $4 in / $20 out per 1M tokens |
-| [Claude Sonnet](../models/claude-sonnet.md) | 5.6 | 2026-12-21 | Available | All claude.ai plans including Free, Claude Code, API claude-sonnet-5-6, AWS, Google Cloud, Microsoft Foundry | API $2 in / $10 out per 1M tokens |
-| [Claude Fable](../models/claude-fable.md) | 5.2 | 2026-11-09 | Available | Max, Ultra, Team premium seats and Enterprise; Pro via usage credits; API claude-fable-5-2 | API $8 in / $40 out per 1M tokens |
-| [GPT](../models/gpt.md) | 6.3 Astra | 2026-12-11 | Available | ChatGPT and Codex (Plus gets Light and Medium effort); API gpt-6.3-astra | API $8 in / $40 out per 1M; GPT-6.2 Sol is $2 / $10 |
-| [Gemini](../models/gemini.md) | 4 Carbon | 2026-11-10 | Available | Gemini app, AI Mode and Antigravity (Google AI Ultra); API and AI Studio (paid tier) | Carbon $4 in / $20 out per 1M; Helium $1.50 / $7.50 |
-| [Grok](../models/grok.md) | 4.7 | 2026-09-21 | Available | Cursor, Grok Build (default model, all plans), API grok-4.7 | $2 in / $6 out per 1M; $4 / $12 above 200K input |
-| [DeepSeek](../models/deepseek.md) | V4.1 Flash | 2026-12-14 | Available | DeepSeek web and app, API deepseek-flash (OpenAI and Anthropic formats), open weights | $0.15 in / $0.60 out per 1M off-peak; double at peak |
-| [Kimi](../models/kimi.md) | K3.1 Pro | 2026-10 | Available | kimi.ai, Kimi app, Kimi Work, Kimi Code, API kimi-k3.1-pro, open weights | $2 in / $10 out per 1M; K3.2 Flash $0.30 / $1.20 once its API opens |
-| [GLM](../models/glm.md) | 5.4 | 2026-11-23 | Available | Z.ai API glm-5.4 and GLM Coding Plan; no 5.4 weights yet | $1.40 in / $4.40 out per 1M; Coding Plan from $18 a month |
-| [Qwen](../models/qwen.md) | 4 | 2026-11-16 | Available | Alibaba Cloud Model Studio and Qwen Cloud APIs (OpenAI and Anthropic compatible); 35B weights on Hugging Face | Qwen4-Max $1.50 in / $4.50 out per 1M (Singapore) |
 
 <sub>Last updated 2026-12-22.</sub>

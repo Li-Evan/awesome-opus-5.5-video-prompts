@@ -2,7 +2,7 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/history.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=history)
 
-Timelines, civilizations, period scenes, nature and documentary style. 32 cases, most saved first.
+Timelines, civilizations, period scenes, nature and documentary style. 62 cases, most saved first.
 
 Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
 
@@ -10,10 +10,25 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1mYd8BqELa/"><img src="https://i2.hdslb.com/bfs/archive/79d6c00ab5eb27bdb837c42b703f725476d37810.jpg@640w.webp" alt="Humanity&#x27;s flight dream told through close-up objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1myd8bqela">Humanity&#x27;s flight dream told through close-up objects</a></b><br><sub>Wan 2.7 · @冒牌行星 · 🔖 712</sub><br>A three-minute history short about reaching the sky, told through close-ups such as a feather dipped in ink, a tiny rocket held in hand and a camera beside a notebook. Made with Wan 2.7 in a collaboration with Tongyi Wanxiang.</td><td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_.jpg" alt="Ancient Travelers Journey All the Way to Chang&#x27;an" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952">Ancient Travelers Journey All the Way to Chang&#x27;an</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>A captioned journey runs from terraced waterfall gardens through India to Chang&#x27;an under the stars. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q.jpg" alt="Yak and red-robed walker on a Tibetan lane" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611">Yak and red-robed walker on a Tibetan lane</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>A handheld follow shot moves along a wet flagstone lane strung with prayer flags, a yak ambling beside a robed walker under snowy peaks, made with Muse. The creator worked the style backwards from popular Douyin clips and shares two complete prompts.</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1xtwJzXE4M/"><img src="https://i1.hdslb.com/bfs/archive/58bc882dee6e826bedd93b7fb0a9a4c21ed41917.jpg@640w.webp" alt="Northern Wei epic trailer woven around Mulan" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xtwjzxe4m">Northern Wei epic trailer woven around Mulan</a></b><br><sub>Seedance · @木蘭MULAN · 🔖 14.5k</sub><br>A concept trailer for a planned series set during the Northern Wei reforms, threading Mulan through the court of Emperor Xiaowen and Empress Dowager Feng. Built on and off over about a month, generated with Seedance.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qmoFBzEkF/"><img src="https://i0.hdslb.com/bfs/archive/4820f5dd218db00469f59c4925029ae8a5c7604e.jpg@640w.webp" alt="A famine-era father carries his children north" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qmofbzekf">A famine-era father carries his children north</a></b><br><sub>Kling · @梦象AIGC · 🔖 4.4k</sub><br>Set in famine-scarred Shandong in 1944, a father shoulders his children in baskets and heads for the northeast, making a brutal choice to stay alive. Tagged with Kling AI.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qBem6HEtk/"><img src="https://i2.hdslb.com/bfs/archive/1063f4314f23f5e8417c404c0d7e49f2c8a11f6e.jpg@640w.webp" alt="Song-dynasty Hangzhou unfolds line by line from verse" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qbem6hetk">Song-dynasty Hangzhou unfolds line by line from verse</a></b><br><sub>Kling · @世界草稿WD · 🔖 2.9k</sub><br>Liu Yong&#x27;s classic poem about Hangzhou becomes a tour of the city, with aerial views of halls, lakes and a mounted procession crossing a causeway while its lines appear on screen. Generated with Kling.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/"><img src="https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb" alt="Ancient Roman life presented as restored footage" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=frontbackend-1uo146e">Ancient Roman life presented as restored footage</a></b><br><sub>Midjourney Video · u/frontbackend · ♥ 1.1k</sub><br>A concept of about eight and a half minutes that treats ancient Rome like recovered film: army camps, painted street fronts and a man tending his donkey, with captions.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1mYd8BqELa/"><img src="https://i2.hdslb.com/bfs/archive/79d6c00ab5eb27bdb837c42b703f725476d37810.jpg@640w.webp" alt="Humanity&#x27;s flight dream told through close-up objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1myd8bqela">Humanity&#x27;s flight dream told through close-up objects</a></b><br><sub>Wan 2.7 · @冒牌行星 · 🔖 712</sub><br>A three-minute history short about reaching the sky, told through close-ups such as a feather dipped in ink, a tiny rocket held in hand and a camera beside a notebook. Made with Wan 2.7 in a collaboration with Tongyi Wanxiang.</td><td width="33%" valign="top"><a href="https://x.com/Goodmanprotocol/status/2107530733212590250"><img src="https://pbs.twimg.com/amplify_video_thumb/2107530636550696960/img/j4NLPPeejkGALu1K?format=webp&amp;name=small" alt="Camcorder follows a farm girl through 1800s Tuscany" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=goodmanprotocol-590250">Camcorder follows a farm girl through 1800s Tuscany</a></b><br><sub>Seedance 2.5 · @Goodmanprotocol · 🔖 432</sub><br>Seedance 2.5 imagines home-video footage from long before home video: a young woman wades past wheat, feeds hens, draws water from a stone well, greets a donkey and notices the camera at her door.</td><td width="33%" valign="top"><a href="https://x.com/zhu185178/status/2116558883405853182"><img src="https://pbs.twimg.com/amplify_video_thumb/2116558358933327872/img/h_0Te4n3e2AHTYtP?format=webp&amp;name=small" alt="Song Dynasty Street Life From a Famous Scroll" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zhu185178-853182">Song Dynasty Street Life From a Famous Scroll</a></b><br><sub>Muse Video · @zhu185178 · 🔖 337</sub><br>Dockside porters, a busy arched bridge and packed shop streets reimagine Northern Song daily life as photoreal footage, based on the Qingming Festival scroll. The creator made it with Muse.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2088220187682304079"><img src="https://pbs.twimg.com/amplify_video_thumb/2088219524495712256/img/StUhqc5A66MIJmSF?format=webp&amp;name=small" alt="One unbroken shot from Stone Age to future" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-304079">One unbroken shot from Stone Age to future</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 306</sub><br>A Seedance 2.5 text prompt takes one man from the Stone Age to a gleaming tower city in a single continuous 30-second shot, changing his look with each era. The full prompt is in the replies.</td><td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2097563915354063328"><img src="https://pbs.twimg.com/amplify_video_thumb/2097563776136687616/img/P2ZQumxVly26zx86?format=webp&amp;name=small" alt="AI-made 1989 West Berlin street footage with crowds" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-063328">AI-made 1989 West Berlin street footage with crowds</a></b><br><sub>Seedance 2.5 · @oggii_0 · 🔖 86</sub><br>Dense crowds cross West Berlin streets past a double-decker bus and period cars under flat grey light, like a digitised tape from the time. Seedance 2.5 generated the 30 seconds from a timed prompt asking for archive realism rather than a film recreation.</td><td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2092938748073849067"><img src="https://pbs.twimg.com/amplify_video_thumb/2092938310318800898/img/iWwpX5ylgih-7HH7?format=webp&amp;name=small" alt="Rush-hour train window travels back through history" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-849067">Rush-hour train window travels back through history</a></b><br><sub>Seedance 2.5 · @oggii_0 · 🔖 63</sub><br>From a jammed maglev carriage, the scenery outside slides back through the ages, past a burning walled city and mammoths on the ice to a jungle with dinosaurs. Made on Higgsfield with Seedance 2.5; the posted prompt is a 30-second version ending at ancient Giza, so the ice-age and dinosaur stretches aren&#x27;t in it.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_?format=webp&amp;name=small" alt="Ancient Travelers Journey All the Way to Chang&#x27;an" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952">Ancient Travelers Journey All the Way to Chang&#x27;an</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>A captioned Silk Road journey runs from Egypt&#x27;s pyramids past Babylon&#x27;s Hanging Gardens and India&#x27;s bazaars to the lantern-hung gates of Chang&#x27;an. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q?format=webp&amp;name=small" alt="Yak and red-robed walker on a Tibetan lane" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611">Yak and red-robed walker on a Tibetan lane</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>A handheld follow shot moves along a wet flagstone lane strung with prayer flags, a yak ambling beside a robed walker under snowy peaks, made with Muse. The creator worked the style backwards from popular Douyin clips and shares two complete prompts.</td><td width="33%" valign="top"><a href="https://x.com/PixelAigc/status/2106621355865133102"><img src="https://pbs.twimg.com/amplify_video_thumb/2106621271597551616/img/Idm18Yi071jFRdvH?format=webp&amp;name=small" alt="Li Bai raises his cup at a Tang banquet" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pixelaigc-133102">Li Bai raises his cup at a Tang banquet</a></b><br><sub>Muse Video · @PixelAigc · 🔖 45</sub><br>A 45-second live-action-style staging of Li Bai&#x27;s poem Invitation to Wine, with a crowded lantern-lit feast, changing shot sizes and a toast toward the night sky. Muse generated it from a short Chinese prompt.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ZephyraLeigh/status/2097919526432370965"><img src="https://pbs.twimg.com/amplify_video_thumb/2097919095299805184/img/7Adz3S_su_kk7G4v?format=webp&amp;name=small" alt="A 1906 Paris Market Morning as Silent Film" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zephyraleigh-370965">A 1906 Paris Market Morning as Silent Film</a></b><br><sub>Hailuo H3 · @ZephyraLeigh · 🔖 23</sub><br>Three invented women in 1900s dress browse a Paris market between intertitle cards. MiniMax H3 Max produced this faux archive footage from a sectioned prompt with a timeline in three-second blocks.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/FutureVibesAi/status/2096549119234085017"><img src="https://pbs.twimg.com/amplify_video_thumb/2096549009062322176/img/X52ZJReID7DSp7tr?format=webp&amp;name=small" alt="Rome Travel Reel with Magazine-Style Headlines" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=futurevibesai-085017">Rome Travel Reel with Magazine-Style Headlines</a></b><br><sub>Hailuo H3 · @FutureVibesAi · 🔖 19</sub><br>A scooter ride through old streets, a marble statue and the Colosseum are cut together with large serif headlines. The creator says MiniMax H3 produced the whole reel from one prompt, shared below the post.</td><td width="33%" valign="top"><a href="https://x.com/Yesandyou_/status/2088998841395921185"><img src="https://pbs.twimg.com/amplify_video_thumb/2088998792817459200/img/WBmU38vVpswUN8g8?format=webp&amp;name=small" alt="Macro time-lapse grows a seedling into flowering tomato" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yesandyou_-921185">Macro time-lapse grows a seedling into flowering tomato</a></b><br><sub>Seedance 2.5 · @Yesandyou_ · 🔖 16</sub><br>A locked-off macro view follows a seedling breaking out of dark soil until it becomes a leafy tomato plant dotted with yellow flowers. Seedance 2.5 works from a starting image and a second-by-second growth script.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/junwatu/status/2084840152715911311"><img src="https://pbs.twimg.com/amplify_video_thumb/2084838400956448768/img/AekGl1tUbBI5Jxd-?format=webp&amp;name=small" alt="Handheld one-take through a crowded Javanese market" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=junwatu-911311">Handheld one-take through a crowded Javanese market</a></b><br><sub>Hailuo H3 · @junwatu · 🔖 5</sub><br>The camera trails a meatball-soup seller as he threads tight aisles past vegetable piles, tarps and motorbikes toward a small food stall. MiniMax H3 built the Yogyakarta scene from text alone.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/"><img src="https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb" alt="Ancient Roman life presented as restored footage" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=frontbackend-1uo146e">Ancient Roman life presented as restored footage</a></b><br><sub>Midjourney · u/frontbackend · ♥ 1.1k</sub><br>A concept of about eight and a half minutes that treats ancient Rome like recovered film: army camps, painted street fronts and a man tending his donkey, with captions.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/generativeAI/comments/1ul8iw8/made_with_seedance_20_on_easypeasyai_singapore_in/"><img src="https://external-preview.redd.it/eGI5eHA0aGt5cWFoMVn-lQXofZ8sSDh-8sInA-_SjxSp4uHjpm13iWWuJNO8.png?format=pjpg&amp;auto=webp&amp;s=bdad436bc80714aee858db172c7b1c00344840af" alt="Y2K Camcorder Morning in a Singapore Housing Estate" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dimoff2000-1ul8iw8">Y2K Camcorder Morning in a Singapore Housing Estate</a></b><br><sub>Seedance 2.0 · u/DIMOFF2000 · ♥ 149</sub><br>A friend&#x27;s camcorder follows a young woman along the open corridors of an older public housing block as she hangs laundry and chats, evoking Singapore around 2000. The post shares the sectioned Seedance 2.0 prompt.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/agnesai_sapiens/status/2072209311640522886"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2072209281613459456/pu/img/Z7h5R-jz7JRRBQb2?format=webp&amp;name=small" alt="Snow leopard springs off a frozen ridge" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agnesai_sapiens-522886">Snow leopard springs off a frozen ridge</a></b><br><sub>Agnes Video 2.5 Preview · @agnesai_sapiens · ♥ 17</sub><br>Close on a snow leopard&#x27;s amber eyes and frosted paw among lichen-covered rocks, then a long leap off a snowy ridge with blue mountains behind, and paws landing in powder snow. The clip ends on a promo card for the Agnes API.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="One Prompt Follows a Lone Wolf" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rgfox8_5j18">One Prompt Follows a Lone Wolf</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>One wolf with a silver-tipped dark coat and amber eyes stands, drinks and rests through golden-lit forest and mountain shots for about two minutes. AWS made it in Nova Reel 1.1&#x27;s automated mode from a single prompt to show the character staying consistent across shots.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -21,13 +36,28 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-168580">Human invention as one day, then the future</a></b><br><sub>Claude Fable 5.5 · @imjustnewatai · 🔖 5.1k</sub><br>A starlit timeline treats human invention as a single day with a running clock, then continues into a future clearly labelled as imagined. The poster says Claude Fable 5.5 made the three-minute animation and its original score from one short request, without any footage.</td><td width="33%" valign="top"><a href="https://x.com/treyscalez/status/2129510962940072293"><img src="https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR.jpg" alt="Paper-map explainer of the American colonial revolt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=treyscalez-072293">Paper-map explainer of the American colonial revolt</a></b><br><sub>Claude Opus 5.5 · @treyscalez · 🔖 2.1k</sub><br>Animated vintage maps, ships and paper labels run through the taxes, the tea protest and the 1775 to 1783 war with a voice-over, built in code with Opus 5.5 and a skill the creator offers in a linked article.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kewai386772-046855">Lamp-lit museum tour of a painted Buddhist grotto</a></b><br><sub>Claude Opus 5.5 · @KeWai386772 · 🔖 1.7k</sub><br>A dim, museum-style walkthrough where a small light picks out walls of tiny Buddha murals and a floating seated statue, with bilingual captions, made with Opus 5.5 and running about two and a half minutes. The creator says the prompt has been shared.</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-168580">Human invention as one day, then the future</a></b><br><sub>Claude Fable · @imjustnewatai · 🔖 5.1k</sub><br>A starlit timeline treats human invention as a single day with a running clock, then continues into a future clearly labelled as imagined. The poster says Claude Fable 5.5 made the three-minute animation and its original score from one short request, without any footage. The post calls it Fable 5.5, a version Anthropic has not released.</td><td width="33%" valign="top"><a href="https://x.com/treyscalez/status/2129510962940072293"><img src="https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR?format=webp&amp;name=small" alt="Paper-map explainer of the American colonial revolt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=treyscalez-072293">Paper-map explainer of the American colonial revolt</a></b><br><sub>Claude Opus 5.5 · @treyscalez · 🔖 2.1k</sub><br>Animated vintage maps, ships and paper labels run through the taxes, the tea protest and the 1775 to 1783 war with a voice-over, built in code with Opus 5.5 and a skill the creator offers in a linked article.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=emollick-241122">Deep time, from Big Bang to universe&#x27;s end</a></b><br><sub>Claude Fable 5.2 · @emollick · 🔖 1.2k</sub><br>An eight-minute narrated epic runs from the Big Bang through a shifted Earth orbit to engineering among black holes, with year counts and paper citations on screen. Fable 5.2 built the visuals in code from the quoted brief plus light follow-ups, and ElevenLabs voiced its script.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/camperaigg/status/2132842466051244049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132838113181638656/img/lyxTLRKDm0qJnknN.jpg" alt="Human history up to AI takeover, in three.js" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=camperaigg-244049">Human history up to AI takeover, in three.js</a></b><br><sub>Claude Opus 5.6 · @camperaigg · 🔖 1.2k</sub><br>A one-minute cinematic timeline moves from grassland foragers through industrial streets to a fleet of rockets as AI supersedes people. The creator says Opus 5.6 made it purely in three.js in 122 minutes for $23.</td><td width="33%" valign="top"><a href="https://x.com/babaohuang/status/2132660321609449526"><img src="https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg" alt="Old Summer Palace rebuilt, then burned, in code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=babaohuang-449526">Old Summer Palace rebuilt, then burned, in code</a></b><br><sub>Claude Sonnet 5.6 · @babaohuang · 🔖 157</sub><br>A nine-and-a-half-minute captioned documentary flies over a 3D reconstruction of the Yuanmingyuan, from its maze and lakes to the fire that destroyed it. The creator says an early-access Sonnet 5.6 made it over two nights.</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2128470679649489017"><img src="https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz.jpg" alt="Army ants form a living bridge and nest" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-489017">Army ants form a living bridge and nest</a></b><br><sub>Claude Sonnet 5.6 · @RezAIT00 · 🔖 47</sub><br>A macro-style nature film follows swarming ants across the forest floor, builds toward their living bridge and shows a cut-away nest full of white brood. Claude Sonnet 5.6 (next) made the whole square video in code.</td>
+<td width="33%" valign="top"><a href="https://x.com/camperaigg/status/2132842466051244049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132838113181638656/img/lyxTLRKDm0qJnknN?format=webp&amp;name=small" alt="Human history up to AI takeover, in three.js" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=camperaigg-244049">Human history up to AI takeover, in three.js</a></b><br><sub>Claude Opus 5.6 · @camperaigg · 🔖 1.2k</sub><br>A one-minute cinematic timeline moves from grassland foragers through industrial streets to a fleet of rockets as AI supersedes people. The creator says Opus 5.6 made it purely in three.js in 122 minutes for $23.</td><td width="33%" valign="top"><a href="https://x.com/Jimosax/status/2132180309798183023"><img src="https://pbs.twimg.com/amplify_video_thumb/2132179645202345984/img/P5L839HZWjBZXhxb?format=webp&amp;name=small" alt="1848 Cincinnati Riverfront Rebuilt From One Daguerreotype" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jimosax-183023">1848 Cincinnati Riverfront Rebuilt From One Daguerreotype</a></b><br><sub>GPT 6.3 · @Jimosax · 🔖 966</sub><br>Starting from a single period photograph, a team of GPT-6.3 Astra agents rebuilt the city&#x27;s steamboat landing and streets, writing their own GPU path tracer and physics-based sound engine instead of using a video model or Blender.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-197771">One-prompt code film about humanity&#x27;s next 150 years</a></b><br><sub>Claude Fable · @imjustnewatai · 🔖 604</sub><br>Claude Fable 5.5 handled the writing, code-drawn animation and music for a four-minute timeline that revisits the Luddites and a 1986 calculator protest before jumping ahead to a child in 2176 unimpressed by fusion. The post calls it Fable 5.5, a version Anthropic has not released.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2135215369724055619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215231467208704/img/Vf2bq_2Djk0bjWtz.jpg" alt="Colosseum Ruins Rebuild Into Imperial Rome" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-055619">Colosseum Ruins Rebuild Into Imperial Rome</a></b><br><sub>Claude Opus 5.6 · @servasyy_ai · 🔖 24</sub><br>A 20-second 1080p flight over the Colosseum and Forum in which a sweep of golden light restores the ruins to ancient glory. Opus 5.6 on high wrote 3,698 lines of Python for Blender with 36 procedural materials and no external assets; the whole run, including six self-review rounds and about 1.5 hours of Colab L4 rendering, took 3h50m.</td><td width="33%" valign="top"><a href="https://x.com/KawaiiSamizu/status/2135205538409382114"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148795235041281/img/Qtw9pKxq8yNy-OIl.jpg" alt="Sand Painting Tells 250 Years of American History" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kawaiisamizu-382114">Sand Painting Tells 250 Years of American History</a></b><br><sub>Claude Opus 5.6 · @KawaiiSamizu · ♥ 7</sub><br>From a one-sentence request, Opus 5.6 produced a two-minute simulated sand-art performance covering moments such as the Trail of Tears, women&#x27;s suffrage and the Moon landing, without Blender or three.js. The poster compares it with an Opus 5.5 take made months earlier.</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanhua1010-680363">Chinese discoveries told as an animated typographic timeline</a></b><br><sub>Claude Opus 5.5 · @yanhua1010 · 🔖 232</sub><br>Milestones from early optics through a 1405 fleet to pulsar finds appear as large Chinese headlines and line drawings along a timeline. Claude Opus 5.5 coded it with HyperFrames, three.js and ffmpeg.</td><td width="33%" valign="top"><a href="https://x.com/babaohuang/status/2132660321609449526"><img src="https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj?format=webp&amp;name=small" alt="Old Summer Palace rebuilt, then burned, in code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=babaohuang-449526">Old Summer Palace rebuilt, then burned, in code</a></b><br><sub>Claude Sonnet 5.6 · @babaohuang · 🔖 157</sub><br>A nine-and-a-half-minute captioned documentary flies over a 3D reconstruction of the Yuanmingyuan, from its maze and lakes to the fire that destroyed it. The creator says an early-access Sonnet 5.6 made it over two nights.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fornyapayzeka-007331">Blender Nefertiti Bust, From Eye Macro to Profile</a></b><br><sub>Claude Opus 5.6 · @FornYapayZeka · 🔖 114</sub><br>A museum-style short that moves from a macro of one eye out to the full Nefertiti bust on black. Claude Opus 5.6 built the scene in Blender; the creator says setup took over an hour and a rented GPU finished the render.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ishuagra02/status/2125345032697999523"><img src="https://pbs.twimg.com/amplify_video_thumb/2125339691155390464/img/xrZ2wet6OhXfQ_K2?format=webp&amp;name=small" alt="One striped thread stitches folk art across cultures" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishuagra02-999523">One striped thread stitches folk art across cultures</a></b><br><sub>Claude Opus 5.6 · @ishuagra02 · 🔖 107</sub><br>A striped thread runs from Greek-vase weavers to an Inuit string game under the aurora and a painted ring of hands, celebrating human cultures through history. The creator believes pre-release routing sent the job to Opus 5.6 and puts the estimated API cost at $112.</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2128470679649489017"><img src="https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz?format=webp&amp;name=small" alt="Army ants form a living bridge and nest" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-489017">Army ants form a living bridge and nest</a></b><br><sub>Claude Sonnet 5.6 · @RezAIT00 · 🔖 47</sub><br>A macro-style nature film follows swarming ants across the forest floor, builds toward their living bridge and shows a cut-away nest full of white brood. Claude Sonnet 5.6 (next) made the whole square video in code.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1E6ng6EE6t"><img src="https://i1.hdslb.com/bfs/archive/a248049e6b44599bce3c979e0a3f0399969e5630.jpg@640w.webp" alt="Shenzhen&#x27;s 44 years along one 3D street" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1e6ng6ee6t">Shenzhen&#x27;s 44 years along one 3D street</a></b><br><sub>DeepSeek 4.1 · @MakerJackie · 🔖 46</sub><br>A 36-second glide along a 3D street runs from a 1978 fishing village to the 2024 Shenzhen Bay skyline. The creator says DeepSeek V4.1 Flash handled the modeling, camera work, code and final cut.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2135215369724055619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215231467208704/img/Vf2bq_2Djk0bjWtz?format=webp&amp;name=small" alt="Colosseum Ruins Rebuild Into Imperial Rome" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-055619">Colosseum Ruins Rebuild Into Imperial Rome</a></b><br><sub>Claude Opus 5.6 · @servasyy_ai · 🔖 24</sub><br>A 20-second 1080p flight over the Colosseum and Forum in which a sweep of golden light restores the ruins to ancient glory. Opus 5.6 on high wrote 3,698 lines of Python for Blender with 36 procedural materials and no external assets; the whole run, including six self-review rounds and about 1.5 hours of Colab L4 rendering, took 3h50m.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1VQSNz2E29/"><img src="https://i2.hdslb.com/bfs/archive/d405b415f9e5c464200183303bee4a195134fccc.jpg@640w.webp" alt="A pelican bikes through 6,000 years of art" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vqsnz2e29">A pelican bikes through 6,000 years of art</a></b><br><sub>Claude Opus 5.6 · @NoneXyz · 🔖 19</sub><br>One pelican on a bicycle is redrawn as an Egyptian tomb painting, Han rubbing, Song landscape, Mughal miniature, ukiyo-e, Starry Night, oscilloscope trace, 8-bit game, vaporwave and vertical short video, ending in a museum. The creator says it was made with Opus 5.6 at xhigh in about 1.5 hours.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leslienooteboom-563872">Lost Coventry Cathedral rebuilt as a 3D walkthrough</a></b><br><sub>Gemini 4 · @LeslieNooteboom · 🔖 17</sub><br>Rooftop views, an archive photo and a floor plan lead into a rebuilt nave with tall windows, pews and chandeliers. Gemini 4 Carbon reconstructed the destroyed cathedral after studying historic plans and photographs.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanliudesign-839698">Seattle History Drawn as Fine Line Animation</a></b><br><sub>Claude Opus 5.5 · @yanliudesign · 🔖 17</sub><br>A 15-second Seattle timeline in thin line art, from a flying salmon at Pike Place to a coffee cup and a 1994 Amazon box. Claude produced both picture and music purely in code.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shitunote-117349">Procedural Song-Dynasty River Market in Low Poly</a></b><br><sub>Kimi 3.1 · @shitunote · 🔖 10</sub><br>A low-poly Northern Song capital modelled after the Qingming scroll, with a winding river, arched bridge, boats and pedestrians written in Three.js by Kimi K3.1 Pro, then turned into a narrated Chinese tour. Both prompts are in the post.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hajimetwi3-479548">Countdown from the Big Bang to your desk</a></b><br><sub>Claude Opus 5.6 · @hajimetwi3 · 🔖 7</sub><br>A years-remaining counter runs as the film passes the Big Bang, galaxies, a black hole, the young Earth, oceans and blossoms to a person at a computer, with Japanese and English captions. The creator says Claude Code with Opus 5.6 Max answered one short request with this film and its music, all inside a single 285 KB HTML file.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/yoerendev/status/2135370333368770569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135369236411457536/img/GIaZLVGrFZmquxV8?format=webp&amp;name=small" alt="Short film of a giant pterosaur hunting" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yoerendev-770569">Short film of a giant pterosaur hunting</a></b><br><sub>Claude Opus 5.6 · @yoerendev · 🔖 3</sub><br>After an opening title card, a huge pterosaur soars over an ancient river valley, swoops on small animals on the mudflats and climbs back toward the sun. The creator says Claude Opus 5.6 made the film and its sound with three.js, without a video model or ready-made 3D assets, and the public repository says there are no texture or audio files.</td><td width="33%" valign="top"><a href="https://x.com/Michaelzsguo/status/2135149145966923778"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148795235041281/img/Qtw9pKxq8yNy-OIl?format=webp&amp;name=small" alt="Sand Painting Tells 250 Years of American History" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=michaelzsguo-923778">Sand Painting Tells 250 Years of American History</a></b><br><sub>Claude Opus 5.6 · @Michaelzsguo · ♥ 4</sub><br>From a one-sentence request, Opus 5.6 produced a two-minute simulated sand-art performance covering moments such as the Trail of Tears, women&#x27;s suffrage and the Moon landing, without Blender or three.js. The creator sets it beside the Opus 5.5 version they made in September.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1r3UrzdEqL/"><img src="https://i1.hdslb.com/bfs/archive/db30c028a14cc5f92fb5d9cc92ad9fb18b2df67b.jpg@640w.webp" alt="A goggled pelican rides through 5,000 years by motorbike" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1r3urzdeql">A goggled pelican rides through 5,000 years by motorbike</a></b><br><sub>Claude Opus 5.6 · @小徐未央 · ♥ 1</sub><br>A white pelican on a vintage motorcycle rides past pyramids and temple columns, a Tang-era Chang&#x27;an street, an Age of Sail harbour and a steam-engine yard. The uploader chose the idea and song and says Claude Opus 5.6 did modelling, animation, camera, sound and edit in code rendered by Blender (480 frames), with some CC0 Poly Haven assets.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4MXhYaKyyTU"><img src="https://i.ytimg.com/vi/4MXhYaKyyTU/maxresdefault.jpg" alt="Yingxian Wooden Pagoda taken apart piece by piece" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4mxhyakyytu">Yingxian Wooden Pagoda taken apart piece by piece</a></b><br><sub>Claude Opus 5.6 · @everfly不乱说</sub><br>The ancient pagoda&#x27;s wind bell, gilded Buddha and interlocking brackets appear up close before the tower lifts apart into tens of thousands of pieces, reassembles and lights up at dusk. The maker says Claude Code running Claude Opus 5.6 wrote the code, modelled and rendered it in Blender from published survey measurements, with no live footage or video model, and synced wooden joint sounds to the parts.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -67,7 +97,7 @@ You have complete creative control. Surprise me.
 
 </details>
 
-<sub>Inputs: Images · Author: 90 minutes to build, 4 hours to render, $40 in cloud agent credits.</sub>
+<sub>Inputs: Images · 90 minutes to build, 4 hours to render, $40 in cloud agent credits.</sub>
 
 <sub>Also rendered from this prompt by: [@WinterArc2125](https://x.com/WinterArc2125/status/2103116689944502720)</sub>
 
@@ -75,11 +105,37 @@ You have complete creative control. Surprise me.
 
 ---
 
+### 5,000 years of Chinese history in line art
+
+<a href="https://x.com/akokoi1/status/2102583898865873225"><img src="https://pbs.twimg.com/amplify_video_thumb/2102583173507158016/img/zZ_aW-t8p1L-0GLf?format=webp&amp;name=small" alt="5,000 years of Chinese history in line art" width="480"></a>
+
+[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 748 · ▶ 171.2k · `One-shot`
+
+A 2-minute-38-second line-art animation with music that races through five thousand years of Chinese history in a light, playful tone.
+
+```text
+做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
+```
+
+<details><summary>English translation</summary>
+
+```text
+Make an animation that quickly recaps five thousand years of Chinese history. Keep the style light and fun, use line art as the animation format, add fitting music, and make sure it is truly captivating
+```
+
+</details>
+
+<sub>On a Max (5x) plan it used 3% of the 5-hour quota and 1% of the weekly quota.</sub>
+
+[Original post ↗](https://x.com/akokoi1/status/2102583898865873225) · Prompt posted in [this reply](https://x.com/akokoi1/status/2102584165220962502).
+
+---
+
 ### 1906 San Francisco Market Street in Blender
 
-<a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="https://pbs.twimg.com/amplify_video_thumb/2102465460545675264/img/ILlgAuA7ctODSBai.jpg" alt="1906 San Francisco Market Street in Blender" width="480"></a>
+<a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="https://pbs.twimg.com/amplify_video_thumb/2102465460545675264/img/ILlgAuA7ctODSBai?format=webp&amp;name=small" alt="1906 San Francisco Market Street in Blender" width="480"></a>
 
-[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · **Claude Opus 5.5** · 🔖 433 · ▶ 169.9k · `Spec` · Blender · Python
+[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · **Claude Opus 5.5** · maker demo · 🔖 433 · ▶ 169.9k · `Spec` · Blender · Python
 
 A 10-second camera move up San Francisco's Market Street on the eve of the 1906 earthquake, modeled in Blender Python from fire-insurance maps, period film and photos.
 
@@ -133,7 +189,7 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 
 </details>
 
-<sub>Author: one prompt, no revisions; about 30% of a Pro plan&#x27;s 5-hour limit.</sub>
+<sub>One prompt, no revisions; about 30% of a Pro plan&#x27;s 5-hour limit.</sub>
 
 <sub>Also rendered from this prompt by: [@Michaelzsguo](https://x.com/Michaelzsguo/status/2102593579604377636)</sub>
 
@@ -142,8 +198,6 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 ---
 
 ### Epic chronicle of Chinese civilization
-
-<a href="https://x.com/dotey/status/2103964025683927166"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961534720360448/img/YAzcNoKyq4Tk0IsR.jpg" alt="Epic chronicle of Chinese civilization" width="480"></a>
 
 [@dotey](https://x.com/dotey) · 2026-09-26 · **Claude Opus 5.5** · 🔖 251 · ▶ 36.5k · `Brief` · ffmpeg
 
@@ -177,7 +231,7 @@ Maps are schematic only; do not draw real modern or contemporary people; check t
 
 ### Doodle history of humanity ending with Opus 5.5
 
-<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v.jpg" alt="Doodle history of humanity ending with Opus 5.5" width="480"></a>
+<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v?format=webp&amp;name=small" alt="Doodle history of humanity ending with Opus 5.5" width="480"></a>
 
 [@songkeys](https://x.com/songkeys) · 2026-09-23 · **Claude Opus 5.5** · 🔖 216 · ▶ 36.6k · `Brief`
 
@@ -195,7 +249,7 @@ Create a short origami / doodle-style animation showing humanity’s development
 
 </details>
 
-<sub>Effort: max · Author: 2 prompts (the second was notes on draft scenes), 3 hours, max effort, about 130M tokens (about $60 at API prices).</sub>
+<sub>Effort: max · 2 prompts (the second was notes on draft scenes), 3 hours, max effort, about 130M tokens (about $60 at API prices).</sub>
 
 [Original post ↗](https://x.com/songkeys/status/2102743212922384673) · Prompt posted in [this reply](https://x.com/songkeys/status/2102995593111163246).
 
@@ -219,19 +273,19 @@ make a video highlighting key moments in the history of AI.
 
 </details>
 
-<sub>Author: one prompt.</sub>
+<sub>One prompt.</sub>
 
 [Original post ↗](https://x.com/kloss_xyz/status/2103652674336067876)
 
 ---
 
-### 81 years of Indonesian history in a minute
+### Indonesia's 81 years: Opus 5.5 with and without Tesseract
 
-<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi.jpg" alt="81 years of Indonesian history in a minute" width="480"></a>
+<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi?format=webp&amp;name=small" alt="Indonesia&#x27;s 81 years: Opus 5.5 with and without Tesseract" width="480"></a>
 
 [@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-23 · **Claude Opus 5.5** · 🔖 118 · ▶ 10.7k · `One-shot` · ElevenLabs
 
-A 59-second, light-hearted line-drawing recap of 81 years of Indonesian history, with music and an ElevenLabs voiceover.
+A 59-second split-screen comparison of a light-hearted line-drawing recap of 81 years of Indonesian history, with music and an ElevenLabs voiceover. The top half is Opus 5.5 alone; the bottom half is Opus 5.5 with Tesseract, which has fuller, colored drawings.
 
 ```text
 Create an animation that quickly recaps the 81 years of Indonesian history. The style should be simple, lighthearted and fun, in a line drawing animation format, with suitable music and voiceover added. The video should be less than 1 minute
@@ -245,7 +299,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 
 </details>
 
-<sub>Author: about Rp 9,000 per video, including Rp 2,000 for ElevenLabs.</sub>
+<sub>About Rp 9,000 per video, including Rp 2,000 for ElevenLabs. A reply from the creator adds a promo or referral link.</sub>
 
 [Original post ↗](https://x.com/hanifproduktif/status/2102695622042411419)
 
@@ -273,7 +327,7 @@ Use Japanese as the language.
 
 </details>
 
-<sub>Author: about 20 minutes from sending the prompt to the finished video.</sub>
+<sub>About 20 minutes from sending the prompt to the finished video.</sub>
 
 [Original post ↗](https://x.com/mellow_neet2000/status/2103487198758834408)
 
@@ -281,7 +335,7 @@ Use Japanese as the language.
 
 ### Battle of Dan-no-ura as a 3D TV special
 
-<a href="https://x.com/tetumemo/status/2102652072252584046"><img src="https://pbs.twimg.com/amplify_video_thumb/2102650776539791360/img/Sadc4NxaayPoPP2D.jpg" alt="Battle of Dan-no-ura as a 3D TV special" width="480"></a>
+<a href="https://x.com/tetumemo/status/2102652072252584046"><img src="https://pbs.twimg.com/amplify_video_thumb/2102650776539791360/img/Sadc4NxaayPoPP2D?format=webp&amp;name=small" alt="Battle of Dan-no-ura as a 3D TV special" width="480"></a>
 
 [@tetumemo](https://x.com/tetumemo) · 2026-09-23 · **Claude Opus 5.5** · 🔖 45 · ▶ 14.7k · `Brief`
 
@@ -305,33 +359,11 @@ Add a low camera skimming the sea surface, an orbiting camera following the flee
 
 </details>
 
+<sub>A reply from the creator adds a promo or referral link.</sub>
+
 <sub>Also rendered from this prompt by: [@tetumemo](https://x.com/tetumemo/status/2102652076702716273)</sub>
 
 [Original post ↗](https://x.com/tetumemo/status/2102652072252584046) · Prompt posted in [this reply](https://x.com/tetumemo/status/2102652076702716273).
-
----
-
-### 5,000 years of Chinese history in line art
-
-[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 26 · ▶ 8.3k · `One-shot`
-
-A 2-minute-38-second line-art animation with music that races through five thousand years of Chinese history in a light, playful tone.
-
-```text
-做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
-```
-
-<details><summary>English translation</summary>
-
-```text
-Make an animation that quickly recaps five thousand years of Chinese history. Keep the style light and fun, use line art as the animation format, add fitting music, and make sure it is truly captivating
-```
-
-</details>
-
-<sub>Author: on a Max (5x) plan it used 3% of the 5-hour quota and 1% of the weekly quota.</sub>
-
-[Original post ↗](https://x.com/akokoi1/status/2102584165220962502)
 
 ---
 
@@ -353,7 +385,7 @@ make a video summarizing political life in Morocco since independence
 
 </details>
 
-<sub>Author: two or three prompts in total, starting from this one.</sub>
+<sub>Two or three prompts in total, starting from this one.</sub>
 
 [Original post ↗](https://x.com/TrigLyceee/status/2103804459986161719)
 
@@ -377,7 +409,7 @@ futuristic motion graphics about the evolution of cameras.
 
 </details>
 
-<sub>Author: barely dented the weekly usage limit.</sub>
+<sub>Barely dented the weekly usage limit.</sub>
 
 [Original post ↗](https://x.com/sachingmt/status/2104077647206821899)
 
@@ -385,11 +417,11 @@ futuristic motion graphics about the evolution of cameras.
 
 ### Sand animation of 100 years of Hong Kong
 
-<a href="https://x.com/harryworld/status/2103495753335460295"><img src="https://pbs.twimg.com/amplify_video_thumb/2103495077926707200/img/YYBGxFDPsxfA6HGx.jpg" alt="Sand animation of 100 years of Hong Kong" width="480"></a>
+<a href="https://x.com/harryworld/status/2103495753335460295"><img src="https://pbs.twimg.com/amplify_video_thumb/2103495077926707200/img/YYBGxFDPsxfA6HGx?format=webp&amp;name=small" alt="Sand animation of 100 years of Hong Kong" width="480"></a>
 
 [@harryworld](https://x.com/harryworld) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 545 · `One-shot`
 
-A 2-minute sand-animation-style story of a century of Hong Kong history with music and sound design, posted alongside a GPT-6 Astra version.
+A 2-minute sand-animation-style story of a century of Hong Kong history with music and sound design, shown in the lower half of the video, with GPT-6 Astra's version on top.
 
 ```text
 Make a 2-minute sand animation that tells the story of 100 years of Hong Kong history. Keep it lively, engaging, and tasteful. Add appropriate background music and sound design.
@@ -443,7 +475,7 @@ https://gsap.com/
 
 </details>
 
-<sub>Inputs: Images · Author: 25 minutes in one go, no questions asked.</sub>
+<sub>Inputs: Images · 25 minutes in one go, no questions asked.</sub>
 
 <sub>Also rendered from this prompt by: [@RetropunkAI](https://x.com/RetropunkAI/status/2103237991091060898)</sub>
 
@@ -475,7 +507,7 @@ Create an animation entirely in code featuring a growth montage of the history o
 
 ### History of Google, 1996–2026 explainer
 
-[@aakashbuildsAI](https://x.com/aakashbuildsAI) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 390 · `Spec` · Python · TTS
+[@aakashverma](https://x.com/aakashverma) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 390 · `Spec` · Python · TTS
 
 A 2–3 minute 4K documentary-style explainer on Google's history, animated in Python with the era-correct logo shown for every year and a code-made soundtrack.
 
@@ -611,13 +643,13 @@ http://google.com 于 1997 年注册。
 
 </details>
 
-[Original post ↗](https://x.com/aakashbuildsAI/status/2104141972135121079) · Prompt posted in [this reply](https://x.com/aakashbuildsAI/status/2104142785083285517).
+[Original post ↗](https://x.com/aakashverma/status/2104141972135121079) · Prompt posted in [this reply](https://x.com/aakashbuildsAI/status/2104142785083285517).
 
 ---
 
 ### Apple's history in apple.com style
 
-<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO.jpg" alt="Apple&#x27;s history in apple.com style" width="480"></a>
+<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO?format=webp&amp;name=small" alt="Apple&#x27;s history in apple.com style" width="480"></a>
 
 [@bhushanpawar_ai](https://x.com/bhushanpawar_ai) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 101 · `Brief`
 
@@ -661,7 +693,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 
 </details>
 
-<sub>Author: about 2 hours and 50% of weekly usage.</sub>
+<sub>About 2 hours and 50% of weekly usage.</sub>
 
 [Original post ↗](https://x.com/aimanhasnoname/status/2102547809140355250)
 
@@ -669,7 +701,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 
 ### Two-minute cinematic history of AI
 
-[@linke1427832](https://x.com/linke1427832) · 2026-09-27 · **Claude Opus 5.5** · ▶ 212 · `Brief`
+[@aimer17_x](https://x.com/aimer17_x) · 2026-09-27 · **Claude Opus 5.5** · ▶ 212 · `Brief`
 
 A 2-minute documentary-trailer-style history of AI at 1920x1080, 60fps, with every frame and the soundtrack synthesized in code.
 
@@ -693,13 +725,13 @@ Compose the soundtrack yourself, fully synthesized in code. No samples, no audio
 
 </details>
 
-[Original post ↗](https://x.com/linke1427832/status/2104099543839343079)
+[Original post ↗](https://x.com/aimer17_x/status/2104099543839343079)
 
 ---
 
 ### Dinosaur evolution told by a baby Triceratops
 
-<a href="https://x.com/moyingy66/status/2103110271711728101"><img src="https://pbs.twimg.com/amplify_video_thumb/2103110105273356289/img/pseEpmSeTXOYrOgF.jpg" alt="Dinosaur evolution told by a baby Triceratops" width="480"></a>
+<a href="https://x.com/moyingy66/status/2103110271711728101"><img src="https://pbs.twimg.com/amplify_video_thumb/2103110105273356289/img/pseEpmSeTXOYrOgF?format=webp&amp;name=small" alt="Dinosaur evolution told by a baby Triceratops" width="480"></a>
 
 [@moyingy66](https://x.com/moyingy66) · 2026-09-24 · **Claude Opus 5.5** · ▶ 69 · `One-shot`
 
@@ -717,7 +749,7 @@ Implement it purely in code: from the perspective of a little Triceratops, tell 
 
 </details>
 
-<sub>Author: one-shot.</sub>
+<sub>One-shot.</sub>
 
 [Original post ↗](https://x.com/moyingy66/status/2103110271711728101)
 

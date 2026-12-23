@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/music.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=music&lang=zh)
 
-MV、歌词视频、舞蹈和卡点作品。 共 29 个，按收藏数排序。
+MV、歌词视频、舞蹈和卡点作品。共 96 个，按收藏数排序。
 
 跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
 
@@ -10,16 +10,67 @@ MV、歌词视频、舞蹈和卡点作品。 共 29 个，按收藏数排序。
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2053053922332262547"><img src="https://pbs.twimg.com/amplify_video_thumb/2053052209110097922/img/hMyus08_fWHyO-g0.jpg" alt="彩色标注分镜驱动的边唱边跳表演" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-262547&amp;lang=zh">彩色标注分镜驱动的边唱边跳表演</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 2.1k</sub><br>绿发表演者在追光下边唱边跳，15 秒画面由 GPT Image 2 分镜板驱动、Seedance 2.0 生成。作者尝试用国际音标和面部动作编码来描述表演，两段提示词都在回复里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/wtry1102/status/2070046624374788277"><img src="https://pbs.twimg.com/amplify_video_thumb/2070043983066365952/img/fgSTg9Hoy-VGMXEF.jpg" alt="Blender 假人预演变成社团室吉他手" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wtry1102-788277&amp;lang=zh">Blender 假人预演变成社团室吉他手</a></b><br><sub>Seedance 2.0 · @wtry1102 · 🔖 1.2k</sub><br>上半部分是 Blender 里抱吉他的假人预演，下半部分是 Seedance 2.0 照着它的构图和运镜生成的社团室少女。作者第一次用 Blender，靠 MCP 跟 Claude 边聊边做，约一小时就搭好了。</td><td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx.jpg" alt="红衣女歌手在暖光舞台献唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247&amp;lang=zh">红衣女歌手在暖光舞台献唱</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV13pbfzCEix/"><img src="https://i2.hdslb.com/bfs/archive/bae0c672daba749f6831b35de6cf4d7bd9546b43.jpg@640w.webp" alt="黑白神战：暗神得胜永夜降临" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13pbfzceix&amp;lang=zh">黑白神战：暗神得胜永夜降临</a></b><br><sub>Vidu · @柔树特效 · 🔖 13.4k</sub><br>《十二神载》第三集 MV：善神与暗神的漫长争斗以暗神胜出收场，这方宇宙从此改叫永夜。分镜用 Midjourney 画，经 PS、AE 修整后交给 Vidu。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2052301045309509736"><img src="https://pbs.twimg.com/amplify_video_thumb/2052299831025041410/img/1p_ePQwNDfgVgFsN?format=webp&amp;name=small" alt="咖啡师踩着旋律拉花的 3D 动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-509736&amp;lang=zh">咖啡师踩着旋律拉花的 3D 动画</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 3.8k</sub><br>3D 卡通咖啡师伴着歌声转身、拉花，画面下方同时摆着手绘分镜。分镜由 GPT Image 2 画，Seedance 2.0 参考角色设定图和用 IPA 音标写的歌词生成；作者也说个别节拍没踩准。</td><td width="33%" valign="top"><a href="https://x.com/0xbisc/status/2051992429080064424"><img src="https://pbs.twimg.com/amplify_video_thumb/2051987139446083584/img/e-SqvAR7UbZZbD92?format=webp&amp;name=small" alt="街舞者抡大毛笔甩出水墨弧线" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=0xbisc-064424&amp;lang=zh">街舞者抡大毛笔甩出水墨弧线</a></b><br><sub>Seedance 2.0 · @0xbisc · 🔖 3k</sub><br>白衣舞者在留白空间里抡着超大毛笔边跳边画，甩出大片墨弧，下方同时展示火柴人动作分镜。分镜用 GPT Image 2 画，Seedance 2 按它生成，两步提示词都在回复里。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv.jpg" alt="按分轨演奏的多机位乐队 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261&amp;lang=zh">按分轨演奏的多机位乐队 MV</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2076186225921175727"><img src="https://pbs.twimg.com/amplify_video_thumb/2076185339052310528/img/OPKcIP1lR0suX2MR.jpg" alt="分镜板指挥的绸带现代舞" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-175727&amp;lang=zh">分镜板指挥的绸带现代舞</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 508</sub><br>舞者在泼着橙色的暗色舞台上甩动长绸。角色用 Midjourney v8.2 预览版设计，分镜板由 GPT Image 2 绘制，Seedance 2.0 生成视频，风格参考和提示词都已公开。</td><td width="33%" valign="top"><a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" alt="白衣歌手在日落海滩边走边唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miilesus-996543&amp;lang=zh">白衣歌手在日落海滩边走边唱</a></b><br><sub>Kling 4.5 · @miilesus · 🔖 293</sub><br>MV 从暖光里唱歌的女子特写，切到她身穿飘逸白裙走在海边、远处浪里摆着一架钢琴。图来自 Midjourney V9，提示词由 GPT Astra 写，再用可灵 4.5 Preview 生成对口型的视频。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2053053922332262547"><img src="https://pbs.twimg.com/amplify_video_thumb/2053052209110097922/img/hMyus08_fWHyO-g0?format=webp&amp;name=small" alt="彩色标注分镜驱动的边唱边跳表演" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-262547&amp;lang=zh">彩色标注分镜驱动的边唱边跳表演</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 2.1k</sub><br>绿发表演者在追光下边唱边跳，15 秒画面由 GPT Image 2 分镜板驱动、Seedance 2.0 生成。作者尝试用国际音标和面部动作编码来描述表演，两段提示词都在回复里。</td><td width="33%" valign="top"><a href="https://x.com/keshiAIart/status/2134619838220034158"><img src="https://pbs.twimg.com/amplify_video_thumb/2134582907683631104/img/OzIOk4_fzP4fQhPw?format=webp&amp;name=small" alt="少女抱着白猫踩点跳舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=keshiaiart-034158&amp;lang=zh">少女抱着白猫踩点跳舞</a></b><br><sub>Kling 4.5 · @keshiAIart · 🔖 1.3k</sub><br>纯白场景里，黑长发少女跳舞、迈步、抱起白猫，动作踩着 Suno 的曲子。作者先分析歌曲 BPM，再按秒写好舞步和运镜，用 Kling 4.5 Preview 图生视频。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/wtry1102/status/2070046624374788277"><img src="https://pbs.twimg.com/amplify_video_thumb/2070043983066365952/img/fgSTg9Hoy-VGMXEF?format=webp&amp;name=small" alt="Blender 假人预演变成社团室吉他手" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wtry1102-788277&amp;lang=zh">Blender 假人预演变成社团室吉他手</a></b><br><sub>Seedance 2.0 · @wtry1102 · 🔖 1.2k</sub><br>上半部分是 Blender 里抱吉他的假人预演，下半部分是 Seedance 2.0 照着它的构图和运镜生成的社团室少女。作者第一次用 Blender，靠 MCP 跟 Claude 边聊边做，约一小时就搭好了。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F.jpg" alt="原始人恐龙演唱会：七个模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179&amp;lang=zh">原始人恐龙演唱会：七个模型对比</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135173872207204415"><img src="https://pbs.twimg.com/amplify_video_thumb/2135169858384113664/img/VbDA8BRqYIleFANW.jpg" alt="越播放越消失的“再生”少女 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-204415&amp;lang=zh">越播放越消失的“再生”少女 MV</a></b><br><sub>Seedance 2.6 · @studio_yebisu · 🔖 168</sub><br>1 分 49 秒的动画 MV：主角是化身“再生”的少女，随着播放一点点消失。Claude Code 接到完全放手的指令，经 Nereo 调用 Seedance 2.6 Flash 和 OmniHuman 2.0，配上约 350 张 GPT Image 插画和 Suno 歌曲，最后用自写程序画出全部 6576 帧。</td><td width="33%" valign="top"><a href="https://x.com/alisaqqt/status/2020139210670567505"><img src="https://pbs.twimg.com/amplify_video_thumb/2020136023179857920/img/6vgosG-hedOUy8w_.jpg" alt="小镇一大家子随拉丁乐起舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alisaqqt-567505&amp;lang=zh">小镇一大家子随拉丁乐起舞</a></b><br><sub>Seedance 2.0 · @alisaqqt · 🔖 120</sub><br>3D 动画风的小镇上，一大家子在彩旗下拥抱、跳舞。作者经 Atlas Cloud 用同一条拉丁音乐提示词跑了 Seedance 2.0、Veo 3.1、Vidu Q3 和 LTX2，认为只有 Seedance 踩上了节拍。</td>
+<td width="33%" valign="top"><a href="https://x.com/deadsun_0/status/2088358218862899247"><img src="https://pbs.twimg.com/amplify_video_thumb/2088350412898222080/img/HIVG6q-ZzSwB5ZBx?format=webp&amp;name=small" alt="红衣女歌手在暖光舞台献唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deadsun_0-899247&amp;lang=zh">红衣女歌手在暖光舞台献唱</a></b><br><sub>LTX 2.5 · @deadsun_0 · 🔖 1.1k</sub><br>穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。</td><td width="33%" valign="top"><a href="https://x.com/hq4ai/status/1893121455535329684"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1893121116476166144/pu/img/im7YWq3E3ZKF3MlP?format=webp&amp;name=small" alt="数字人弹唱MV，侧脸也能对口型" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hq4ai-329684&amp;lang=zh">数字人弹唱MV，侧脸也能对口型</a></b><br><sub>OmniHuman 1 · @hq4ai · 🔖 1.1k</sub><br>作者受邀内测 OmniHuman-1 时剪的样片：几位不同的年轻女子弹钢琴开唱、纯侧脸特写、抱吉他弹唱，还有双人合唱。作者称 90 度侧脸的图约有一半识别不了，能识别的口型很清晰，手臂也能和乐器自然互动。</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2119341048367665201"><img src="https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr?format=webp&amp;name=small" alt="哥特剧院里唱懂 Transformer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-665201&amp;lang=zh">哥特剧院里唱懂 Transformer</a></b><br><sub>Grok Imagine 1.5 · @tetsuoai · 🔖 874</sub><br>五分多钟的音乐视频，在烛光歌剧院里把 Transformer 那篇论文唱了一遍，画面叠着 GPT-2 XL 的注意力数据和逐句歌词。作者让 AgenC 的一群 Agent 花约 27 小时完成，混用了 Grok Imagine、Seedance 2.5、MiniMax H3 和 Blender。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/nyxowithai/status/2134256693890486661"><img src="https://pbs.twimg.com/amplify_video_thumb/2134256587975909376/img/35SuRsdwxWv_Z9PC.jpg" alt="走秀途中外套秒换白色长裙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nyxowithai-486661&amp;lang=zh">走秀途中外套秒换白色长裙</a></b><br><sub>Seedance 2.6 · @nyxowithai · 🔖 26</sub><br>一名女子穿过舞台烟雾走来，两名伴舞顺势扯下她身上的藏青色军装风外套，露出白色挂脖长裙，身后大屏同步放出她的特写。整条 15 秒视频由 Seedance 2.6 生成，作者贴出了完整提示词。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/"><img src="https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=038357c54696dae44adf58cd3569c4fb7fc69a77" alt="逆光下的白衣啦啦队齐舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4jfgg&amp;lang=zh">逆光下的白衣啦啦队齐舞</a></b><br><sub>Veo 3 · u/Vegetable-Sky5543 · ♥ 51</sub><br>一群白衣舞者在雾气逆光里快速齐舞变队形，用来测试 Veo 3 在剧烈动作下能否保持人物一致。原帖给了一句话提示词，配乐来自 Suno。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv?format=webp&amp;name=small" alt="按分轨演奏的多机位乐队 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261&amp;lang=zh">按分轨演奏的多机位乐队 MV</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/aimikoda/status/2076186225921175727"><img src="https://pbs.twimg.com/amplify_video_thumb/2076185339052310528/img/OPKcIP1lR0suX2MR?format=webp&amp;name=small" alt="分镜板指挥的绸带现代舞" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-175727&amp;lang=zh">分镜板指挥的绸带现代舞</a></b><br><sub>Seedance 2.0 · @aimikoda · 🔖 508</sub><br>舞者在泼着橙色的暗色舞台上甩动长绸。角色用 Midjourney v8.2 预览版设计，分镜板由 GPT Image 2 绘制，Seedance 2.0 生成视频，风格参考和提示词都已公开。</td><td width="33%" valign="top"><a href="https://x.com/MrDavids1/status/2044696341033406498"><img src="https://pbs.twimg.com/amplify_video_thumb/2044693518111633408/img/HIu7o-EGo-XLHqt_?format=webp&amp;name=small" alt="蜂蜜女王在丛林光柱里歌唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mrdavids1-406498&amp;lang=zh">蜂蜜女王在丛林光柱里歌唱</a></b><br><sub>Seedance 2.0 · @MrDavids1 · 🔖 364</sub><br>给自己用 Suno 5.5 做的歌拍 MV：Grok Imagine 和 Nano Banana Pro 出图，把音频装进一段空白视频交给 Seedance 2.0 Omni 对口型，再续拍素材当空镜，最后用 CapCut 剪。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/sailorv321/status/2067796743354520050"><img src="https://pbs.twimg.com/amplify_video_thumb/2067795739485626368/img/iBlclBLyB9fK5Jx_?format=webp&amp;name=small" alt="涂鸦墙前街舞，霓虹随动作迸发" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sailorv321-520050&amp;lang=zh">涂鸦墙前街舞，霓虹随动作迸发</a></b><br><sub>Seedance 2.0 · @sailorv321 · 🔖 364</sub><br>用一张角色参考图生成 15 秒街舞片段，按 118 BPM 编排，涂鸦墙上的线条和粒子跟着脚步、手腕动作跳出来；逐拍分镜提示词全文公开。</td><td width="33%" valign="top"><a href="https://x.com/kellyeld/status/2013277289862041630"><img src="https://pbs.twimg.com/amplify_video_thumb/2013277125663424513/img/ZNqGM4g7Hf2v7Cpa?format=webp&amp;name=small" alt="红色拼贴装置里昆虫变人脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-041630&amp;lang=zh">红色拼贴装置里昆虫变人脸</a></b><br><sub>Pika · @kellyeld · 🔖 304</sub><br>为荣格主题视频做的另一版概念：红色综合材料画板上的昆虫与人脸靠 Pika 关键帧依次变化，配乐是 Suno 生成的《Transformation》。</td><td width="33%" valign="top"><a href="https://x.com/Mayz1169/status/2098050289819652321"><img src="https://pbs.twimg.com/amplify_video_thumb/2098049774884990976/img/GU-0i3hsmtmY3Us9?format=webp&amp;name=small" alt="用 4×4 舞步图让角色跳起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mayz1169-652321&amp;lang=zh">用 4×4 舞步图让角色跳起来</a></b><br><sub>Seedance 2.5 · @Mayz1169 · 🔖 303</sub><br>戴兔耳帽的二次元角色在纯白背景上跳舞。作者先用 GPT Image 2.5 把角色图变成 16 格舞步图，再交给 Seedance 2.5 动起来。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-?format=webp&amp;name=small" alt="白衣歌手在日落海滩边走边唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miilesus-996543&amp;lang=zh">白衣歌手在日落海滩边走边唱</a></b><br><sub>Kling 4.5 · @miilesus · 🔖 293</sub><br>MV 从暖光里唱歌的女子特写，切到她身穿飘逸白裙走在海边、远处浪里摆着一架钢琴。图来自 Midjourney V9，提示词由 GPT Astra 写，再用可灵 4.5 Preview 生成对口型的视频。</td><td width="33%" valign="top"><a href="https://x.com/dpigera/status/2131062945451028820"><img src="https://pbs.twimg.com/amplify_video_thumb/2131062860109258752/img/jZqZ-xOe9W0sHbkh?format=webp&amp;name=small" alt="金发歌手穿街而唱的动态歌词 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dpigera-028820&amp;lang=zh">金发歌手穿街而唱的动态歌词 MV</a></b><br><sub>Seedance 2.5 · @dpigera · 🔖 254</sub><br>三分半的歌词 MV：Midjourney v8.2 和 Nano Banana Pro 出图，经 Magnific 用 Seedance 2.5 生成画面，Suno v6 出歌，Claude Fable 5.2 帮写提示词和剪辑，歌词和剪辑另有真人把关。</td><td width="33%" valign="top"><a href="https://x.com/applete77191758/status/2087212818047340844"><img src="https://pbs.twimg.com/amplify_video_thumb/2087211183581609985/img/SE-htw9qxDA62T2j?format=webp&amp;name=small" alt="一镜到底：街头独舞跳成快闪群舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=applete77191758-340844&amp;lang=zh">一镜到底：街头独舞跳成快闪群舞</a></b><br><sub>Seedance 2.5 · @applete77191758 · 🔖 241</sub><br>霓虹闪烁的日本街头，女舞者边跳边朝后退的镜头走来，路人陆续加入她身后。作者在 Topview AI 上用 Seedance 2.5 生成，并贴出精确到半秒的完整编舞提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/egeberkina/status/2083301476206588086"><img src="https://pbs.twimg.com/amplify_video_thumb/2083300689606852608/img/vviCnuLIJP17YlBx?format=webp&amp;name=small" alt="蓝色影棚双人舞闯进一匹马" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=egeberkina-588086&amp;lang=zh">蓝色影棚双人舞闯进一匹马</a></b><br><sub>海螺 H3 · @egeberkina · 🔖 206</sub><br>纯蓝影棚里，举着菜刀的银发女士和面无表情的男人都穿一身粉，跳起越来越离谱的舞，一匹马不时闯进来又走开。用 MiniMax H3 的 Omni Reference 生成，只给了三个角色的参考图。</td><td width="33%" valign="top"><a href="https://x.com/Diplomeme/status/2102613869365772296"><img src="https://pbs.twimg.com/amplify_video_thumb/2102611765876166656/img/_p1EtDWMwogcM5mt?format=webp&amp;name=small" alt="虚构演唱会的第一排手机视角" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diplomeme-772296&amp;lang=zh">虚构演唱会的第一排手机视角</a></b><br><sub>Seedance 2.5 · @Diplomeme · 🔖 206</sub><br>护栏边的观众举着手机拍一位虚构的男歌手，红光和烟雾里画面又抖又虚，像刚传上网的现场视频。用 Seedance 2.5 按详细的多镜头提示词生成。</td><td width="33%" valign="top"><a href="https://x.com/ai_artworkgen/status/2083955876403040551"><img src="https://pbs.twimg.com/amplify_video_thumb/2083955530008059904/img/sz2J9Vd_WLNNBIDu?format=webp&amp;name=small" alt="编发女歌手唱自制歌曲特写" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_artworkgen-040551&amp;lang=zh">编发女歌手唱自制歌曲特写</a></b><br><sub>海螺 H3 · @ai_artworkgen · 🔖 198</sub><br>编着辫子、围着罗纹大围巾的女子在影棚里演唱，正脸和侧脸来回切。歌是作者用 Suno 做的，画面由 Hailuo H3 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/minmin_4410/status/2094551473531326626"><img src="https://pbs.twimg.com/amplify_video_thumb/2094551391377448960/img/HPt1ex22Rl7Trf4n?format=webp&amp;name=small" alt="巨型动态歌词绕着舞者翻飞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minmin_4410-326626&amp;lang=zh">巨型动态歌词绕着舞者翻飞</a></b><br><sub>海螺 H3 · @minmin_4410 · 🔖 183</sub><br>暗色舞台上，硕大的荧光日文歌词在粉发舞者四周拼合、弯曲、散开。作者做了一套 MiniMax H3 填空模板，填歌词、选文字特效即可套用，模板在回复里。</td><td width="33%" valign="top"><a href="https://x.com/ozansihay/status/2085420070952649179"><img src="https://pbs.twimg.com/amplify_video_thumb/2085419634270851072/img/AG3fNuGcYtKaTg8F?format=webp&amp;name=small" alt="原始人恐龙演唱会：七个模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-649179&amp;lang=zh">原始人恐龙演唱会：七个模型对比</a></b><br><sub>Seedance 2.5 · @ozansihay · 🔖 178</sub><br>用同一条土耳其语提示词，让 FLUX 3、Seedance 2.0 和 2.5、MiniMax H3、Kling 3.0、Gemini Omni Flash、Grok Imagine 1.5 依次生成一场纪录片质感的原始人演唱会，恐龙就在附近走动。原帖附完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/studio_yebisu/status/2135173872207204415"><img src="https://pbs.twimg.com/amplify_video_thumb/2135169858384113664/img/VbDA8BRqYIleFANW?format=webp&amp;name=small" alt="越播放越消失的“再生”少女 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=studio_yebisu-204415&amp;lang=zh">越播放越消失的“再生”少女 MV</a></b><br><sub>Seedance 2.6 · @studio_yebisu · 🔖 168</sub><br>1 分 49 秒的动画 MV：主角是化身“再生”的少女，随着播放一点点消失。Claude Code 接到完全放手的指令，经 Nereo 调用 Seedance 2.6 Flash 和 OmniHuman 2.0，配上约 350 张 GPT Image 插画和 Suno 歌曲，最后用自写程序画出全部 6576 帧。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/kellyeld/status/2017975296998457690"><img src="https://pbs.twimg.com/amplify_video_thumb/2017975067175706624/img/VeUTUp-Wld5NBPIZ?format=webp&amp;name=small" alt="超现实彩妆肖像与鱼鸟接力变身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-457690&amp;lang=zh">超现实彩妆肖像与鱼鸟接力变身</a></b><br><sub>Pika · @kellyeld · 🔖 120</sub><br>作者自己填词、Suno 作曲，再用 Pika 关键帧做成 MV：居中的人像不断换脸妆、换头饰，身边的鱼和鸟也跟着登场。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-004950&amp;lang=zh">混凝土大厅里被追踪框锁住的舞者</a></b><br><sub>海螺 H3 · @Artedeingenio · 🔖 108</sub><br>昏暗的混凝土大厅里，独舞者的肢体上一直跟着动作追踪框和连线。只用文字，由 MiniMax H3 生成，提示词在回复里。</td><td width="33%" valign="top"><a href="https://x.com/MissDelulu9/status/2123258038459273373"><img src="https://pbs.twimg.com/amplify_video_thumb/2123257980787519488/img/7gklhyKWvn7UNTrO?format=webp&amp;name=small" alt="夜晚街头按时间轴编排的街舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=missdelulu9-273373&amp;lang=zh">夜晚街头按时间轴编排的街舞</a></b><br><sub>Seedance 2.5 · @MissDelulu9 · 🔖 106</sub><br>穿短款卫衣和宽松长裤的舞者在亮灯的街头跳了 19 秒，全身入镜、中间不切。一张参考图定造型，动作按两秒一段写好。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/plasm0/status/2058121769773375617"><img src="https://pbs.twimg.com/amplify_video_thumb/2058120354850041856/img/Pe4BU51L6HalI044?format=webp&amp;name=small" alt="复古肖像角色对口型演唱的 MV" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=plasm0-375617&amp;lang=zh">复古肖像角色对口型演唱的 MV</a></b><br><sub>Seedance 2.0 · @plasm0 · 🔖 104</sub><br>歌曲《괜찮아...fine》的 MV：复古肖像里的角色大多是 2025 年用 Stable Diffusion 画的，再交给 Seedance 2.0 动起来、对口型。这条是从横版裁出的竖版。</td><td width="33%" valign="top"><a href="https://x.com/musicTube135/status/2061100349155635351"><img src="https://pbs.twimg.com/amplify_video_thumb/2061079893010702336/img/ZkQFuol0E1ul2yBL?format=webp&amp;name=small" alt="黑白红动漫 MV：花、眼与碎片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=musictube135-635351&amp;lang=zh">黑白红动漫 MV：花、眼与碎片</a></b><br><sub>Vidu · @musicTube135 · 🔖 96</sub><br>一支 50 秒左右的黑白红 MV，在红心白花、竖瞳红眼和碎片中旋转的少女之间来回切换。作者只用了 Vidu 的分镜网格功能。</td><td width="33%" valign="top"><a href="https://x.com/tetsuoai/status/2131253757338173780"><img src="https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU?format=webp&amp;name=small" alt="满地电视眼与沉睡巨像的歌词 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tetsuoai-173780&amp;lang=zh">满地电视眼与沉睡巨像的歌词 MV</a></b><br><sub>Grok Imagine · @tetsuoai · 🔖 81</sub><br>一大片播放着眼睛的老电视、水面小船旁的巨大石像头，超现实画面叠着歌词字幕，跟着一首舞曲推进。画面用 Grok Imagine 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/aisearchio/status/2082932693613043716"><img src="https://pbs.twimg.com/amplify_video_thumb/2082932476859858944/img/I1Ekax_d3V6ltDCL?format=webp&amp;name=small" alt="跟着上传歌曲卡点的男团 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aisearchio-043716&amp;lang=zh">跟着上传歌曲卡点的男团 MV</a></b><br><sub>海螺 H3 · @aisearchio · 🔖 76</sub><br>三名男团成员在马卡龙色布景前跳舞，随节拍硬切，画面左侧摆着用作输入的合照和字体参考。歌曲用 ACE-Step 做，图片用 Nano Banana 做，再一起交给 MiniMax H3。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/ivanka_humeniuk/status/2082854898907931081"><img src="https://pbs.twimg.com/amplify_video_thumb/2082853327927209984/img/kXZufT3tsmRomY-M?format=webp&amp;name=small" alt="三人暗黑流行MV，对口型一次生成" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ivanka_humeniuk-931081&amp;lang=zh">三人暗黑流行MV，对口型一次生成</a></b><br><sub>海螺 H3 · @ivanka_humeniuk · 🔖 74</sub><br>三个女生在暖沙色摄影棚里对着镜头唱跳，硬切不断，还打出大字标题。MiniMax H3 照着一张三人设定图和一张字体设定图一次生成，画面下方贴的就是这两张图。</td><td width="33%" valign="top"><a href="https://x.com/kellyeld/status/2032453281180725525"><img src="https://pbs.twimg.com/amplify_video_thumb/2032453042344460288/img/g-7pUXzoespuaOEy?format=webp&amp;name=small" alt="行人穿过层叠盒子堆成的怪城" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kellyeld-725525&amp;lang=zh">行人穿过层叠盒子堆成的怪城</a></b><br><sub>Pika · @kellyeld · 🔖 52</sub><br>三分钟 MV：小人走在房间层层堆叠的街道上，城市慢慢碎成灰色虚空里的一条岩石路。图片用 Midjourney，动画靠 Pika 关键帧，歌曲在 Suno 里重新做过。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ZaraIrahh/status/2125460637547409547"><img src="https://pbs.twimg.com/amplify_video_thumb/2125458820449046528/img/OVO4AVQyEFrYGk0u?format=webp&amp;name=small" alt="斑马线变琴键的整蛊风音乐短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zarairahh-409547&amp;lang=zh">斑马线变琴键的整蛊风音乐短片</a></b><br><sub>Seedance 2.5 · @ZaraIrahh · 🔖 49</sub><br>穿撞色风衣的女生走在糖果色街道上，楼房像立体书一样翻起，斑马线变成琴键，巨大的 3D 字母跟她捉迷藏。用 Seedance 2.5 生成，一张脸部参考图加一份全文公开的长提示词。</td><td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891524789442920741"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z?format=webp&amp;name=small" alt="蓝色舞台芭蕾群舞长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-920741&amp;lang=zh">蓝色舞台芭蕾群舞长镜头</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 38</sub><br>蓝色灯光的舞台上，穿白色舞裙的领舞在中间起舞，身后左右两排舞者整齐摆臂。这是阶跃星辰发布 Step-Video-T2V 时放出的 8 秒无声短片。</td><td width="33%" valign="top"><a href="https://x.com/Artedeingenio/status/2099492332944900560"><img src="https://pbs.twimg.com/amplify_video_thumb/2099492003813715968/img/xNZ0J3ZPF23WYoHk?format=webp&amp;name=small" alt="黑色剪影剑客劈开巨幅标语" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-900560&amp;lang=zh">黑色剪影剑客劈开巨幅标语</a></b><br><sub>海螺 H3 · @Artedeingenio · 🔖 34</sub><br>高反差动画 MV：黑衣剑客在楼梯间和城市高处挥剑，巨大的英文标语把红色和黑白画面撕开。用 MiniMax Design H3 和它的 AI 智能体制作。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/im_shahid7/status/2102273080685121659"><img src="https://pbs.twimg.com/amplify_video_thumb/2102266784128897024/img/VWxqIlUjowTCdTNa?format=webp&amp;name=small" alt="虚构女团三地连跳的夏日 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=im_shahid7-121659&amp;lang=zh">虚构女团三地连跳的夏日 MV</a></b><br><sub>Seedance 2.5 · @im_shahid7 · 🔖 33</sub><br>30 秒夏日 MV：虚构女团 5 人带着 12 名伴舞，从广场一路跳到集市和篮球场。先给一张首帧图，再把写死人数和造型的提示词交给 Seedance 2.5 生成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/seiiiiiiiiiiru/status/2012648596756164724"><img src="https://pbs.twimg.com/amplify_video_thumb/2012645826669993984/img/NecFySbtyAUu8iUL?format=webp&amp;name=small" alt="首尾帧接力的流动颜料动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-164724&amp;lang=zh">首尾帧接力的流动颜料动画</a></b><br><sub>Luma Ray 3 · @seiiiiiiiiiiru · 🔖 31</sub><br>约两分半钟、不断变形的颜料漩涡，素材图来自 Niji 7，用 Ray3 生成，Suno V5 配乐。作者在回复里说，每段给一张首帧和一张尾帧，提示词只写一个很短的风格词，再把尾帧当作下一段的首帧。</td><td width="33%" valign="top"><a href="https://x.com/songguoxiansen/status/2033175478765289598"><img src="https://pbs.twimg.com/amplify_video_thumb/2033175239644131328/img/Rewu681cWvjjhsrs?format=webp&amp;name=small" alt="八十岁奶奶在霓虹涂鸦墙前飙说唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=songguoxiansen-289598&amp;lang=zh">八十岁奶奶在霓虹涂鸦墙前飙说唱</a></b><br><sub>Seedance 2.0 · @songguoxiansen · 🔖 28</sub><br>银发奶奶穿着皮衣在涂鸦墙前唱中文说唱，还跳起街舞。作者给 Seedance 2.0 的是按秒分段的提示词，歌词和镜头变化都写在里面。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/nyxowithai/status/2134256693890486661"><img src="https://pbs.twimg.com/amplify_video_thumb/2134256587975909376/img/35SuRsdwxWv_Z9PC?format=webp&amp;name=small" alt="走秀途中外套秒换白色长裙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nyxowithai-486661&amp;lang=zh">走秀途中外套秒换白色长裙</a></b><br><sub>Seedance 2.6 · @nyxowithai · 🔖 26</sub><br>一名女子穿过舞台烟雾走来，两名伴舞顺势扯下她身上的藏青色军装风外套，露出白色挂脖长裙，身后大屏同步放出她的特写。整条 15 秒视频由 Seedance 2.6 生成，作者贴出了完整提示词。</td><td width="33%" valign="top"><a href="https://x.com/AI_EmeraldApple/status/2111546953368744257"><img src="https://pbs.twimg.com/amplify_video_thumb/2111541377830133761/img/b4mFtojvz4XQDphv?format=webp&amp;name=small" alt="纯本地模型做的赛博朋克 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_emeraldapple-744257&amp;lang=zh">纯本地模型做的赛博朋克 MV</a></b><br><sub>海螺 H3 · @AI_EmeraldApple · 🔖 25</sub><br>紫发女主角穿行在霓虹城市和全息屏幕之间，全长三分多钟。视频用 MiniMax H3，音乐用 Yue2，角色和场景参考图来自 HiDream O1，提示词交给 Qwen 整理，全部在本地跑，最后用达芬奇剪辑。</td><td width="33%" valign="top"><a href="https://x.com/haruuraeadss/status/2083875116900024386"><img src="https://pbs.twimg.com/amplify_video_thumb/2083875083714695169/img/UIymNfwzV4j3evvT?format=webp&amp;name=small" alt="五线谱转场的二次元歌词 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=haruuraeadss-024386&amp;lang=zh">五线谱转场的二次元歌词 MV</a></b><br><sub>海螺 H3 · @haruuraeadss · 🔖 25</sub><br>银发少女出现在玻璃温室和蓝铃花丛中，细白字标题和五线谱撑起整个画面。作者借用了别人的工作流，给 MiniMax H3 四张图、一段音频和一份非常细的日文提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Naonekozamurai/status/2087121611333980450"><img src="https://pbs.twimg.com/amplify_video_thumb/2087120800768040960/img/Eo_eCtG3R5FujYmd?format=webp&amp;name=small" alt="五机位可爱舞蹈配蜡笔手绘特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=naonekozamurai-980450&amp;lang=zh">五机位可爱舞蹈配蜡笔手绘特效</a></b><br><sub>Seedance 2.5 · @Naonekozamurai · 🔖 21</sub><br>明亮教室里的舞者跟着节拍跳舞，手绘爱心星星不断冒出，每两秒换一个机位。作者借用别人的提示词改写，用 Seedance 2.5 把一段 15 秒的 Seedance 2.0 视频扩成 30 秒。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kiber_alla-894024&amp;lang=zh">红衣女子与海报式大字歌词</a></b><br><sub>海螺 H3 · @Kiber_Alla · 🔖 20</sub><br>红衣女子站在巨大的红月前，海报级的大字歌词在她身旁出现。MiniMax H3 结合了音频、人物和字体版式三份参考，提示词和素材放在帖子下方。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=h64g_-516749&amp;lang=zh">巨幅动态歌词前的独唱MV</a></b><br><sub>海螺 H3 · @h64g_ · 🔖 17</sub><br>给一首歌和一张人像，就能生成演唱现场：人在暗棚里开唱，身后大屏滚动巨大的动态歌词，光亮地面映出倒影。提示词是作者在 MiniMax Design 上用的，放在回复里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/bennash/status/2083065653104107776"><img src="https://pbs.twimg.com/amplify_video_thumb/2083064633179467776/img/_q0bXQhlvvcFUIBq?format=webp&amp;name=small" alt="蓝雾老街上唱跳的机器人头歌手" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bennash-107776&amp;lang=zh">蓝雾老街上唱跳的机器人头歌手</a></b><br><sub>海螺 H3 · @bennash · 🔖 14</sub><br>一支 MV：一身白衣、顶着复古机器人头、双眼发光的角色，在蓝雾老街上边跳舞边对口型唱歌。作者把一段角色视频和按 15 秒切开的歌曲片段交给 Hailuo 上的 MiniMax H3 生成。</td><td width="33%" valign="top"><a href="https://x.com/Chaemate_/status/2107691578605322348"><img src="https://pbs.twimg.com/amplify_video_thumb/2107691099112538112/img/zjqWU0CfXHYCsrFg?format=webp&amp;name=small" alt="东京三场景双人卡点舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chaemate_-322348&amp;lang=zh">东京三场景双人卡点舞</a></b><br><sub>Seedance 2.5 · @Chaemate_ · 🔖 12</sub><br>两个女生在夕阳练舞室、霓虹小巷和傍晚天台上跳舞，脸和衣服始终不变。提示词配两张参考图，写清了音乐节拍和逐秒的动作。</td><td width="33%" valign="top"><a href="https://x.com/whorange__/status/2090671364281884983"><img src="https://pbs.twimg.com/amplify_video_thumb/2090670631692222464/img/02ffMrnWzJs7fWEn?format=webp&amp;name=small" alt="红发少年蓝焰斩击动漫MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=whorange__-884983&amp;lang=zh">红发少年蓝焰斩击动漫MV</a></b><br><sub>海螺 H3 · @whorange__ · 🔖 9</sub><br>作者想试 MiniMax H3 主要靠文字能把动漫 MV 做到什么程度：屋顶狂奔、面部特写、蓝色斩击，英文歌词直接排进画面。提示词放在回复里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/MireilleDartois/status/2085254169259311602"><img src="https://pbs.twimg.com/amplify_video_thumb/2085253648964304896/img/tC04UL-Qq1EJCR7H?format=webp&amp;name=small" alt="加一段表演提示，对口型不再面无表情" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mireilledartois-311602&amp;lang=zh">加一段表演提示，对口型不再面无表情</a></b><br><sub>海螺 H3 · @MireilleDartois · 🔖 3</sub><br>橙色伞下的女生在路口唱歌，笑起来、移开视线、跟着节拍晃头。作者发现只做对口型容易面无表情，于是在 MiniMax H3 的参考生视频里补上表演描述。</td><td width="33%" valign="top"><a href="https://x.com/tebasaki3D/status/2083032443226030578"><img src="https://pbs.twimg.com/amplify_video_thumb/2083032212849692672/img/f7-vkPSjS3qIey-c?format=webp&amp;name=small" alt="地下室复印机旁的粗粝嘻哈MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tebasaki3d-030578&amp;lang=zh">地下室复印机旁的粗粝嘻哈MV</a></b><br><sub>海螺 H3 · @tebasaki3D · 🔖 2</sub><br>破旧地下室里，戴兜帽的说唱者俯身盯着发光的复印机发狠，像一支地下 MV。MiniMax H3 纯文字生成，提示词只是很粗略的气质描述。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/Seedance_AI/comments/1vryy86/seedance_25_audio_to_video_is_insane_for_music/"><img src="https://external-preview.redd.it/bjhlZmc5MWduNmtoMVPV0rd9h0scedV8-zYfgELGR33AJt8TaIxg9l6Czbc5.png?format=pjpg&amp;auto=webp&amp;s=478cf746c3358f9c55ca450ca33557a317cc5257" alt="暴躁军官控诉被抄袭的喜剧 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mementomori2344323-1vryy86&amp;lang=zh">暴躁军官控诉被抄袭的喜剧 MV</a></b><br><sub>Seedance 2.5 · u/mementomori2344323 · ♥ 120</sub><br>喜剧风 MV：挂满勋章的军官怒骂所有人都抄他，穿黑色漆皮衣的女歌手在纸雕巴黎和月球控制室里接唱。创作者只给 Seedance 2.5 音频和文字，多数镜头能对上口型，最后拼接成片。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4jfgg/testing_veo_3_consistency_with_rapid_dance/"><img src="https://external-preview.redd.it/dmExcTdkN3NkZ2pnMT_BLOtE65wSaS43Wb9UiiMtlbewPyy3BgH0Ad9vMTzu.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=038357c54696dae44adf58cd3569c4fb7fc69a77" alt="逆光下的白衣啦啦队齐舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4jfgg&amp;lang=zh">逆光下的白衣啦啦队齐舞</a></b><br><sub>Veo 3 · u/Vegetable-Sky5543 · ♥ 51</sub><br>一群白衣舞者在雾气逆光里快速齐舞变队形，用来测试 Veo 3 在剧烈动作下能否保持人物一致。原帖给了一句话提示词，配乐来自 Suno。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/generativeAI/comments/1y805id/i_made_an_unofficial_music_video_for_my_favourite/"><img src="https://external-preview.redd.it/cmEzeDNva2Z3ZjRpMd5EnaBN4ATzSu25JvD5Zn8Oo8rUXkbmfgVv4KBV74xj.png?format=pjpg&amp;auto=webp&amp;s=3fafbcfb0830cabd959f7c7a0845d25ede1aeec4" alt="本地单卡做出的 MiniDV 怀旧 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=matcheal-1y805id&amp;lang=zh">本地单卡做出的 MiniDV 怀旧 MV</a></b><br><sub>海螺 H3 · u/matcheal · ♥ 41</sub><br>给喜欢的歌做的非官方 MV：画面跟着一个年轻女子，从黄昏的秋千旁，到与人相拥，再到鹅卵石海滩。整个项目做了约三个月：训练 MiniDV 画风 LoRA，用 Krea 2 出参考图，再在本地 RTX 4070 Ti Super 上用 MiniMax H3 生成 1829 个片段，显卡累计跑了约 150 小时。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1qxteq0/kore/"><img src="https://external-preview.redd.it/bmoxa2dvOTVzeGhnMTpw-_PZi0s4P9hKLn7NokDht5nPScoDaID0GKVLZO-L.png?format=pjpg&amp;auto=webp&amp;s=2318608219ac404c0a7bfd390d249563b1b900b8" alt="戴面具的都市人一路舞进雨林" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ranaviv-1qxteq0&amp;lang=zh">戴面具的都市人一路舞进雨林</a></b><br><sub>Veo 3.1 · u/RanAviv · ♥ 28</sub><br>一群戴面具、插羽毛的都市角色，从复古客厅一路跳进堆着音箱、生着篝火的夜间雨林。作者先用自建的 AI Studio 工具加 Nano Banana Pro 逐帧做图改图，定稿后交给 Veo 3.1 生成动态，最后在 Premiere 剪辑。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.reddit.com/r/VEO3/comments/1r4pf9w/testing_google_veos_consistency_1960s_fossestyle/"><img src="https://external-preview.redd.it/eGVvenBmeG1uaGpnMYx5L7rzV2Xr8fQlLduVSx5Ir3hOibRMbJdMJC7ku9k5.png?format=pjpg&amp;auto=webp&amp;s=950f1f3cf4d199fe6e335291f9d98753f0781abd" alt="六十年代餐厅里端着酒盘的高冷舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vegetablesky5543-1r4pf9w&amp;lang=zh">六十年代餐厅里端着酒盘的高冷舞</a></b><br><sub>Veo · u/Vegetable-Sky5543 · ♥ 27</sub><br>复古的曼哈顿餐厅里，抽烟的西装男和穿芥末黄短裙的女服务生摆出僵硬又有棱角的舞姿，她手里那盘酒始终端得稳稳的。作者用 Veo 测试角色和道具能不能保持一致。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jodessiah-573851&amp;lang=zh">霓虹城里的蒙面猫咪歌舞片</a></b><br><sub>HeyGen 1.0 · @jodessiah · ♥ 8</sub><br>原创动画歌舞片预告：反派的说唱、高处铁笼里的抒情曲，还有在屋顶守望的蒙面小白猫。画面全部来自 HeyGen Video 1.0，用 Claude Code 通过 MCP 调用并配合 ElevenLabs，歌曲是作者自己写的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zeng_wt-913695&amp;lang=zh">烛光窗前的圣诞守候MV</a></b><br><sub>P-Video 2 Pro · @zeng_wt · ♥ 3</sub><br>一分钟的35毫米胶片感MV，讲圣诞夜守在窗边等待的心情。关键帧和静帧来自p-image-2，对口型演唱用P-Video-2-Pro-Avatar，氛围空镜用P-Video-2-Pro。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=6C-K6M2TH90"><img src="https://i.ytimg.com/vi/6C-K6M2TH90/maxresdefault.jpg" alt="蒙面DJ拖出霓虹光轨的MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-6c-k6m2th90&amp;lang=zh">蒙面DJ拖出霓虹光轨的MV</a></b><br><sub>Pika · @Kelly Boesch AI Art</sub><br>几位戴面罩的DJ在唱盘后化成一道道彩色光轨。静帧用Midjourney生成，再用Pika的关键帧功能Pikaframes做动画，配Suno生成的歌曲。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ZAoaVShH7PE"><img src="https://i.ytimg.com/vi/ZAoaVShH7PE/maxresdefault.jpg" alt="《平家物语》开篇唱成重金属" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-zaoavshh7pe&amp;lang=zh">《平家物语》开篇唱成重金属</a></b><br><sub>Hedra · @AI歌絵巻</sub><br>长发主唱在蓝光舞台上高唱《平家物语》开篇，穿插鼓和吉他特写、骑马的武士、月下僧人和船上武将。作者说图片用 Midjourney 和 PicLumen，视频用 Hedra 和 Hailuo AI，歌曲用 TopMediai。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4cIkMMZjvKQ"><img src="https://i.ytimg.com/vi/4cIkMMZjvKQ/maxresdefault.jpg" alt="头盔人穿行超现实电子乐舞台" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4cikmmzjvkq&amp;lang=zh">头盔人穿行超现实电子乐舞台</a></b><br><sub>HappyOyster · @BennyJ504</sub><br>用 Happy Oyster 做的三分钟音画实验，测试它同时生成声音和画面的能力：戴镜面头盔的人穿过布满灯管的白色走廊、立着黄色方塔的红蓝房间，还有放射星芒环绕的螺旋舞台。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pu-pxj58kF4"><img src="https://i.ytimg.com/vi/pu-pxj58kF4/maxresdefault.jpg" alt="AI 驻唱歌手完整唱完一首歌" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-pu-pxj58kf4&amp;lang=zh">AI 驻唱歌手完整唱完一首歌</a></b><br><sub>LongCat-Video Avatar 1.6 · @Donny M</sub><br>戴眼镜的金发 AI 歌手在烛光酒廊里唱完一首近五分钟的歌，在钢琴旁倚唱、手持话筒坐唱、扶话筒架站唱之间切换。作者称用 Wan2GP 里的 LongCat Avatar 1.6，从五张静帧和分离出的人声生成，分段渲染后在停顿处接起来，烛光闪动是后加的。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ySVWS404J6M"><img src="https://i.ytimg.com/vi/ySVWS404J6M/maxresdefault.jpg" alt="报纸纸片拼成的男孩梦境 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-ysvws404j6m&amp;lang=zh">报纸纸片拼成的男孩梦境 MV</a></b><br><sub>HappyHorse · @BRAINBUSTER TV</sub><br>MV 短片里的男孩和整个世界都用报纸、杂志和纸板碎片做成，他飘过纸飞机和巨大钟面。作者说几乎全部画面在 TapNow 上用 Happy Horse 生成，总共约四小时，配乐用 Suno。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -27,7 +78,25 @@ MV、歌词视频、舞蹈和卡点作品。 共 29 个，按收藏数排序。
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1kVCyzWEAd/"><img src="https://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg@640w.webp" alt="同一提示词，两大模型比拼歌词动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1kvcyzwead&amp;lang=zh">同一提示词，两大模型比拼歌词动画</a></b><br><sub>Claude Opus 5.5 · @永夜温柔-音符直播 · 🔖 31.4k</sub><br>上下分屏对比：两个模型拿到一样的指令，Claude Opus 5.5 在上、GPT-6.3 Astra 在下，各自为《勾指起誓》做一版宣纸水墨风歌词动画。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV186pc65E68/"><img src="https://i0.hdslb.com/bfs/archive/61a99938cf361c2cdb17e499f236d2edb9f5a6d3.jpg@640w.webp" alt="纯代码 MV：聊天窗里的 Claude" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv186pc65e68&amp;lang=zh">纯代码 MV：聊天窗里的 Claude</a></b><br><sub>Claude Opus 5.5 · @真寻Mahiro · 🔖 60.8k</sub><br>Mili《world.execute(me);》的非官方同人 MV，想象一个只活在聊天界面里的角色。13,017 帧 4K60 画面全由 Claude Code（Opus 5.5）写代码绘制，走 Canvas 2D 与 WebGL，人物剪影用 ChatGPT 生图。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1kVCyzWEAd/"><img src="https://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg@640w.webp" alt="同一提示词，两大模型比拼歌词动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1kvcyzwead&amp;lang=zh">同一提示词，两大模型比拼歌词动画</a></b><br><sub>Claude Opus 5.5 · @永夜温柔-音符直播 · 🔖 31.4k</sub><br>上下分屏对比：两个模型拿到一样的指令，Claude Opus 5.5 在上、GPT-6.3 Astra 在下，各自为《勾指起誓》做一版宣纸水墨风歌词动画。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1SgaY64EG5/"><img src="https://i2.hdslb.com/bfs/archive/0a2b3e321c1f6535f7898b70c169203843ef6c9b.jpg@640w.webp" alt="用数理图形画出整首歌的代码 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1sgay64eg5&amp;lang=zh">用数理图形画出整首歌的代码 MV</a></b><br><sub>Claude Opus 5.5 · @穆阿蒂布 · 🔖 23.3k</sub><br>为 Mili《world.execute(me);》做的非官方 MV，歌词化成一组组真实图形：《几何原本》图版、沙粒振动花纹、长成树的 fork 炸弹。13,015 帧全部由 Claude Opus 5.5 编写的 Three.js/WebGL2 程序逐帧算出，Fable 5.1 做终版修订，没用图像或视频模型。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anabology-491441&amp;lang=zh">代码做的五分钟档案风歌词 MV</a></b><br><sub>Claude Opus 5.5 · @anabology · 🔖 13.9k</sub><br>一支五分钟 MV，歌曲出自 Suno：同一位女主角贯穿始终，上面叠着信息面板、印章标签和超大歌词字。作者给了 Opus 5.5 别人写的提示词、Midjourney 和一张情绪板，约 12 小时后拿到成片。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-729410&amp;lang=zh">像训练模型一样长出来的交响曲</a></b><br><sub>Claude Fable 5.2 · @imjustnewatai · 🔖 4.6k</sub><br>让 Fable 5.2 发明一种新曲式，它写出一首按训练过程展开的交响乐：从随机噪声起步，一轮轮找到调性、节拍、和声和旋律，画面里的 loss 曲线跟着下降，最后还奏出一段训练里没见过的曲子。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV11vsD6mEHA/"><img src="https://i1.hdslb.com/bfs/archive/dc3506f10b81895c52c0d3be27b049ed72920f28.jpg@640w.webp" alt="像素小火车边开边编出一首歌" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv11vsd6meha&amp;lang=zh">像素小火车边开边编出一首歌</a></b><br><sub>Claude Fable 5.2 · @该用个什么名字好呢 · 🔖 1.1k</sub><br>像素火车一节节加上乐器，Claude 小人一路编曲，从白天到黑夜，再迎来清晨。动画、声音和封面都是 Fable 5.2 纯代码写出来的，只有小人素材借自他人。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510411820154881/img/CWl3IsCR-6gAWQ9N?format=webp&amp;name=small" alt="仿早期贝多芬奏鸣曲，乐谱同步滚动" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-206581&amp;lang=zh">仿早期贝多芬奏鸣曲，乐谱同步滚动</a></b><br><sub>GPT 6.3 · @imjustnewatai · 🔖 928</sub><br>作者让 GPT-6.3 Astra 按早期贝多芬的风格、严格的奏鸣曲式写一首原创钢琴曲，画面里琴键跟着亮起，144 小节的乐谱同步展示。</td><td width="33%" valign="top"><a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pbs.twimg.com/amplify_video_thumb/2119919333140840449/img/1bWcC8kST3MVOg2v?format=webp&amp;name=small" alt="AI 作曲并渲染的贝多芬风奏鸣曲" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-347926&amp;lang=zh">AI 作曲并渲染的贝多芬风奏鸣曲</a></b><br><sub>Claude Fable 5.2 · @imjustnewatai · 🔖 861</sub><br>作者让 Claude Fable 5.2 写一段贝多芬风格的奏鸣曲乐章，它用 LilyPond 记谱、合成声音，再做成乐谱和琴键同步点亮的视频。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kloss_xyz-431360&amp;lang=zh">随鼓点脉动的磁流体之眼</a></b><br><sub>Claude Opus 5.5 · @kloss_xyz · 🔖 669</sub><br>Opus 5.5 拿着 Suno 和 Blender 干了约三个半小时，交出 20 秒短片：歌曲频谱刻成岩浆峡谷当地面，瞳孔随每一下底鼓放大，作者一个关键帧都没动。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-258787&amp;lang=zh">Claude 谱交响曲，光轨奔向日出</a></b><br><sub>Claude Fable 5.2 · @imjustnewatai · 🔖 473</sub><br>作者让 Claude Fable 5.2 尽全力写一首交响曲，得到约 4 分钟的成品，画面由代码绘制：彩色音符轨道涌向波形地平线，结尾迎来日出。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV16RSPzREDV/"><img src="https://i1.hdslb.com/bfs/archive/fe282bc9d9918cfdb4fe5b530ef674801cfdd02e.jpg@640w.webp" alt="邮票版画风的飞马 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv16rspzredv&amp;lang=zh">邮票版画风的飞马 MV</a></b><br><sub>Claude Opus 5.6 · @イチガンテイシン · 🔖 119</sub><br>细密版画线条画出的马在金色圆章上扬蹄，掠过星空和层层等高线，经过窗边的猫，还弹出老式电脑对话框，整体像太阳系邮政发行的邮票。上传者说全片由 Claude Opus 5.6 一次做成、用代码绘制，配乐是别人用 Suno 做的歌，马的模型为 CC BY 授权，海岸线来自公开数据。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gorden_sun-797351&amp;lang=zh">3D小球下坠卡点《山魔王的大厅》</a></b><br><sub>Claude Opus 5.5 · @Gorden_Sun · 🔖 81</sub><br>小球在 three.js 搭的暗红熔岩洞穴里一路弹跳下坠，跟着格里格《山魔王的大厅》的节拍点亮台面，还不时冒出对话气泡。Opus 5.5 按一小段中文需求写成，要求用代码做出 Blender 级效果、不同名曲换不同场景。原帖共有 4 段视频，这里只是其中一段，全程就这一个场景。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/bradmillscan/status/2104048013362839974"><img src="https://pbs.twimg.com/amplify_video_thumb/2104045410813661184/img/Z3fOlWuTUIpH1mh2?format=webp&amp;name=small" alt="用比特币区块数据做的货币史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bradmillscan-839974&amp;lang=zh">用比特币区块数据做的货币史</a></b><br><sub>Claude Opus 5.5 · @bradmillscan · 🔖 54</sub><br>一支约三分钟、讲货币史的 MV：发光的时钟、刻着 21,000,000 的蜡烛，底部是比特币区块信息。画面由 Opus 5.5 写代码绘制、不用视频生成工具，歌曲出自 ElevenLabs Music。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/oab10don/status/2105879685322457273"><img src="https://pbs.twimg.com/amplify_video_thumb/2105879628590309377/img/gPRpNvj7mJupUnVr?format=webp&amp;name=small" alt="纯脚本生成的卡点三维群舞" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oab10don-457273&amp;lang=zh">纯脚本生成的卡点三维群舞</a></b><br><sub>Claude Opus 5.5 · @oab10don · 🔖 54</sub><br>一排舞者在霓虹舞台上踩着节拍切换铬金属、黄金、全息和体素质感。只给一个角色 FBX，Claude Opus 5.5 在云端把 Blender 当 Python 模块用，用 Cycles 渲染，配乐用 NumPy 合成。</td><td width="33%" valign="top"><a href="https://x.com/IamEmily2050/status/2120605361615073681"><img src="https://pbs.twimg.com/amplify_video_thumb/2120604980159959040/img/Zijz4TsaWKwHskw5?format=webp&amp;name=small" alt="月光沙龙里的无缝循环小提琴独奏" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-073681&amp;lang=zh">月光沙龙里的无缝循环小提琴独奏</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 41</sub><br>藏蓝长裙的琴手在月光下的巴黎沙龙里独奏，镜头在全身和弓弦特写之间切换。作者给 Gemini 4 Carbon 一份很长的提示词，要求用 Blender 建模、Three.js 渲染、真实琴音采样，做出三分钟无缝循环。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hahazwei-425483&amp;lang=zh">代码写出来的拼豆小人歌曲 MV</a></b><br><sub>Claude Opus 5.5 · @hahazwei · 🔖 21</sub><br>两个拼豆小人在格子地板上跟着歌演一段小故事，带白边贴纸效果和卡拉OK字幕。歌用 Suno 做，画面由 Claude Code 里的 Opus 5.5 按一段简短要求写出。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1tzUrzqEab/"><img src="https://i0.hdslb.com/bfs/archive/e3cf40dbc32407729ddc63948efec895101db30d.jpg@640w.webp" alt="只给一首歌做出的夏日祭歌词 PV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1tzurzqeab&amp;lang=zh">只给一首歌做出的夏日祭歌词 PV</a></b><br><sub>Claude Opus 5.6 · @米玖澪 · 🔖 1</sub><br>竖排日文歌词叠在水上鸟居后的烟花、金鱼、挂满灯笼的夜市、木屐和玻璃弹珠上，穿插浮世绘式图案。作者说只给了 Claude Opus 5.6 歌曲和做 PV 的请求，除了字体和歌曲没有任何外部素材。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=k_KzWBDkSM8"><img src="https://i.ytimg.com/vi/k_KzWBDkSM8/maxresdefault.jpg" alt="AI 芯片不干正事，办起了婚礼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-k_kzwbdksm8&amp;lang=zh">AI 芯片不干正事，办起了婚礼</a></b><br><sub>Claude Opus 5.6 · @Automated Artist</sub><br>机箱内部布置成教堂，一排排披蕾丝的芯片成婚、哄宝宝、不停庆祝，测试灯一直亮红，直到有人打起开关的主意。片尾署名里点子是作者的，歌词、构思、导演和 Blender 画面归 Claude Opus 5.6，音乐来自 Suno。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Wn6ALz_XSZI"><img src="https://i.ytimg.com/vi/Wn6ALz_XSZI/maxresdefault.jpg" alt="电梯一镜到底 MV：长大后的自己" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-wn6alz_xszi&amp;lang=zh">电梯一镜到底 MV：长大后的自己</a></b><br><sub>Claude Opus 5.6 · @강츄츄</sub><br>电梯一层层上行，上班族肩上的烦恼越堆越多，他遇见披黄披风的童年自己，身边渐渐站满了人，韩英手写歌词随之浮现。发布者说把歌交给 Claude Opus 5.6，只提一句要求就得到 3 分 24 秒的一镜到底，再补一句加上歌词，AI 人声来自 Suno。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=S2xg94SWxF0"><img src="https://i.ytimg.com/vi/S2xg94SWxF0/maxresdefault.jpg" alt="雪花卡农：纯代码圣诞 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-s2xg94swxf0&amp;lang=zh">雪花卡农：纯代码圣诞 MV</a></b><br><sub>Claude Opus 5.6 · @Hao Dong Yuan</sub><br>两片不断生长的冰晶飘过彩色玻璃窗、暖黄的圣诞客厅和双塔下的雪中广场，又出现两颗玻璃水珠，最后定格在曲名。歌曲《冬日卡农》是作者原创；作者说画面由 Claude Opus 5.6（Max + Ultracode）自行设计，跑了十多个小时，没有用生图或生视频模型。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -35,13 +104,13 @@ MV、歌词视频、舞蹈和卡点作品。 共 29 个，按收藏数排序。
 
 ### Claude Pop 新版 MV
 
-<a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="https://pbs.twimg.com/amplify_video_thumb/2102799458031534086/img/GBhRZ7O3fCXn59dk.jpg" alt="Claude Pop 新版 MV" width="480"></a>
+<a href="https://x.com/donaldjewkes/status/2102801274173587569"><img src="https://pbs.twimg.com/amplify_video_thumb/2102799458031534086/img/GBhRZ7O3fCXn59dk?format=webp&amp;name=small" alt="Claude Pop 新版 MV" width="480"></a>
 
 [@donaldjewkes](https://x.com/donaldjewkes) · 2026-09-23 · **Claude Opus 5.5** · 🔖 12.1k · ▶ 4.1M · `多工具流程` · Seedance · ElevenLabs
 
 《Claude Pop》2.5 分钟新 MV：Seedance 打底，ElevenLabs 做音效，JS 画歌词动画。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥、会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会用到密钥、会访问网址。
 
 ```text
 I've included an MP4 file and an original link to a video that is called "Claude Pop." It's a pop song that is about increasing rate of progress and the experience of the singularity approaching.
@@ -155,7 +224,7 @@ https://x.com/other__reality/status/2102514581684052169?s=20
 
 </details>
 
-<sub>素材: 音乐, 参考视频 · 作者称口述提示词约 5 分钟，之后 Claude 连续干了 12 小时。</sub>
+<sub>素材: 音乐, 参考视频 · 口述提示词约 5 分钟，之后 Claude 连续干了 12 小时。</sub>
 
 [原帖 ↗](https://x.com/donaldjewkes/status/2102801274173587569) · 提示词发在[这条回复](https://x.com/donaldjewkes/status/2102801469976248500)里。
 
@@ -179,7 +248,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 </details>
 
-<sub>素材: 音乐 · 作者称写提示词约 2 分钟，Opus 随后工作了 3 小时 10 分钟，用掉不到 3% 的周额度。</sub>
+<sub>素材: 音乐 · 写提示词约 2 分钟，Opus 随后工作了 3 小时 10 分钟，用掉不到 3% 的周额度。</sub>
 
 [原帖 ↗](https://x.com/gandamu_ml/status/2102919394775220530) · 提示词发在[这条回复](https://x.com/gandamu_ml/status/2102920889767485554)里。
 
@@ -187,7 +256,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 ### 15 秒动态文字 MV
 
-<a href="https://x.com/itnavi2022/status/2103416250743574988"><img src="https://pbs.twimg.com/amplify_video_thumb/2103416203654127616/img/MIjzjhsPmfOWF_3K.jpg" alt="15 秒动态文字 MV" width="480"></a>
+<a href="https://x.com/itnavi2022/status/2103416250743574988"><img src="https://pbs.twimg.com/amplify_video_thumb/2103416203654127616/img/MIjzjhsPmfOWF_3K?format=webp&amp;name=small" alt="15 秒动态文字 MV" width="480"></a>
 
 [@itnavi2022](https://x.com/itnavi2022) · 2026-09-25 · **Claude Opus 5.5** · 🔖 229 · ▶ 16.5k · `一句话`
 
@@ -205,7 +274,7 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 </details>
 
-<sub>作者称用时约 70 分钟。</sub>
+<sub>用时约 70 分钟。</sub>
 
 [原帖 ↗](https://x.com/itnavi2022/status/2103416250743574988)
 
@@ -213,13 +282,13 @@ I would like you to create a kickass, impressive 1990s style demoscene demo usin
 
 ### 塞满 AI 梗的 MV
 
-<a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="https://pbs.twimg.com/amplify_video_thumb/2103695379518967808/img/alJRSYjzfcpeX99w.jpg" alt="塞满 AI 梗的 MV" width="480"></a>
+<a href="https://x.com/doubleunplussed/status/2103697580421181894"><img src="https://pbs.twimg.com/amplify_video_thumb/2103695379518967808/img/alJRSYjzfcpeX99w?format=webp&amp;name=small" alt="塞满 AI 梗的 MV" width="480"></a>
 
 [@doubleunplussed](https://x.com/doubleunplussed) · 2026-09-26 · **Claude Opus 5.5** · 🔖 165 · ▶ 66.4k · `短描述`
 
 4 分多钟的 MV，给一首 Suno 的 AI 主题歌配画面，塞满 AI 安全圈的梗，风格参照现成的代码动画。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 I'd like you to make a music video in a similar style to this one:
@@ -294,37 +363,15 @@ Dr. Null 的手臂在很多场景里看起来有点不自然——我想他应�
 
 </details>
 
-<sub>素材: 音乐, 参考视频 · 作者称除主提示词外还有两条追加修改意见，处理环境问题的几条提示未列出。</sub>
+<sub>素材: 音乐, 参考视频 · 除主提示词外还有两条追加修改意见，处理环境问题的几条提示未列出。</sub>
 
 [原帖 ↗](https://x.com/doubleunplussed/status/2103697580421181894) · 提示词发在[这条回复](https://x.com/doubleunplussed/status/2103697584846238026)里。
 
 ---
 
-### 笔触画的 Rick Astley
-
-[@petergostev](https://x.com/petergostev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 158 · ▶ 12k · `短描述`
-
-约 1 分钟的 HTML 动画，用流动的粗笔触重现 Rick Astley 的舞步，配乐也由代码生成。
-
-```text
-Recreate Rick Astley’s unmistakable dance as an HTML animation about one minute long, made from bold, moving brushstrokes and synced to music. His coat, microphone, and shadows should swing with exaggerated rhythm. Make it a piece of art: artistic, beautiful, polished and incredibly fun and approximately 1m long. Draw everything in code, including the music; no external media or website UI.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-把 Rick Astley 那段辨识度极高的舞蹈，重现为一段约一分钟的 HTML 动画，由大胆、流动的笔触构成，并与音乐同步。他的外套、麦克风和影子要随着夸张的节奏摆动。把它做成一件艺术品：有艺术感、优美、精致、非常有趣，时长约 1 分钟。所有东西都用代码绘制，包括音乐；不要外部媒体，也不要网站 UI。
-```
-
-</details>
-
-[原帖 ↗](https://x.com/petergostev/status/2103082371570340234)
-
----
-
 ### 诡异披萨店音乐 MV
 
-<a href="https://x.com/ParanoidAmerica/status/2103570879619686717"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570572227604480/img/hPLcycf4wajwMDEZ.jpg" alt="诡异披萨店音乐 MV" width="480"></a>
+<a href="https://x.com/ParanoidAmerica/status/2103570879619686717"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570572227604480/img/hPLcycf4wajwMDEZ?format=webp&amp;name=small" alt="诡异披萨店音乐 MV" width="480"></a>
 
 [@ParanoidAmerica](https://x.com/ParanoidAmerica) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 8.4k · `短描述`
 
@@ -342,43 +389,15 @@ create a music video for this entire song, check lyrics.txt to sync the visuals 
 
 </details>
 
-<sub>素材: 音乐, 脚本 · 作者称一次生成，总共 67 分钟，没有做后期。</sub>
+<sub>素材: 音乐, 脚本 · 一次生成，总共 67 分钟，没有做后期。</sub>
 
 [原帖 ↗](https://x.com/ParanoidAmerica/status/2103570879619686717) · 提示词发在[这条回复](https://x.com/ParanoidAmerica/status/2103574086719062207)里。
 
 ---
 
-### 角色设定图做 VTuber MV
-
-<a href="https://x.com/miyumiyuna5/status/2103817763991290170"><img src="https://pbs.twimg.com/amplify_video_thumb/2103816489241604096/img/9DwwGbQW4oyDxI2H.jpg" alt="角色设定图做 VTuber MV" width="480"></a>
-
-[@miyumiyuna5](https://x.com/miyumiyuna5) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 2.7k · `多工具流程` · Veo
-
-3 分钟 VTuber MV，基于设定图和 VRM 模型；Opus 自查资料，调 GPT、Gemini、Veo 做素材。
-
-> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥。
-
-```text
-フォルダにみゅみゅというキャラクターの設定図とVRMモデルがあります。 VTuberのみゅみゅをしらべて、かっこいいMVを作成してください 作成に画像や音楽が必要でした .api.envにGPTとgeminiのAPIキーがあるのでこれを使ってください。 現在風の文字が流れたりするかっこいい　みゅみゅの魅力が存分に出る惹きが良いMVを作成してください
-```
-
-<details><summary>中文译文</summary>
-
-```text
-文件夹里有一个叫みゅみゅ的角色的设定图和 VRM 模型。去查一下 VTuber みゅみゅ，做一支很酷的 MV。制作需要图片和音乐，.api.env 里有 GPT 和 gemini 的 API Key，请用它们。做一支有时下流行的流动文字、很酷、能充分展现みゅみゅ魅力、足够抓人的 MV
-```
-
-</details>
-
-<sub>素材: 图片 · 作者称约 2 小时；Opus 自己说大部分费用花在 Veo 上。</sub>
-
-[原帖 ↗](https://x.com/miyumiyuna5/status/2103817763991290170)
-
----
-
 ### 纸感 K-pop 风故事音乐视频
 
-<a href="https://x.com/anjmaxx/status/2103173729656459455"><img src="https://pbs.twimg.com/amplify_video_thumb/2103170637623922688/img/evTL55F1PySRV5f4.jpg" alt="纸感 K-pop 风故事音乐视频" width="480"></a>
+<a href="https://x.com/anjmaxx/status/2103173729656459455"><img src="https://pbs.twimg.com/amplify_video_thumb/2103170637623922688/img/evTL55F1PySRV5f4?format=webp&amp;name=small" alt="纸感 K-pop 风故事音乐视频" width="480"></a>
 
 [@anjmaxx](https://x.com/anjmaxx) · 2026-09-24 · **Claude Opus 5.5** · 🔖 10 · ▶ 1.5k · `多工具流程` · Seedance
 
@@ -524,7 +543,7 @@ AI 動画生成は使わず、すべてプログラムによるアニメーシ�
 
 ### 彼得·加布里埃尔风 MV
 
-<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF.jpg" alt="彼得·加布里埃尔风 MV" width="480"></a>
+<a href="https://x.com/DavidShulmanFL/status/2103336310089842921"><img src="https://pbs.twimg.com/amplify_video_thumb/2103336274031484928/img/WLYweRTsoz7b_hsF?format=webp&amp;name=small" alt="彼得·加布里埃尔风 MV" width="480"></a>
 
 [@DavidShulmanFL](https://x.com/DavidShulmanFL) · 2026-09-25 · **Claude Opus 5.5** · 🔖 4 · ▶ 962 · `一句话`
 
@@ -570,7 +589,7 @@ Build a 45-second machine that plays an original piece of music, where every not
 
 ### 英式 dubstep 音乐视频
 
-<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih.jpg" alt="英式 dubstep 音乐视频" width="480"></a>
+<a href="https://x.com/Rames_Jusso/status/2103200703598776559"><img src="https://pbs.twimg.com/amplify_video_thumb/2103199713579483136/img/J8gGDS3J9TaWmtih?format=webp&amp;name=small" alt="英式 dubstep 音乐视频" width="480"></a>
 
 [@Rames_Jusso](https://x.com/Rames_Jusso) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 1.3k · `一句话` · HyperFrames
 
@@ -594,7 +613,7 @@ Build a 45-second machine that plays an original piece of music, where every not
 
 ### 弹球模拟奏《致爱丽丝》
 
-<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6.jpg" alt="弹球模拟奏《致爱丽丝》" width="480"></a>
+<a href="https://x.com/kantamk/status/2103148907228176511"><img src="https://pbs.twimg.com/amplify_video_thumb/2103148878958632960/img/d5N2uod2Uhjcxus6?format=webp&amp;name=small" alt="弹球模拟奏《致爱丽丝》" width="480"></a>
 
 [@kantamk](https://x.com/kantamk) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 159 · `一句话`
 
@@ -613,32 +632,6 @@ make a video that could go viral.
 </details>
 
 [原帖 ↗](https://x.com/kantamk/status/2103148907228176511)
-
----
-
-### 网上找素材的高燃混剪 MV
-
-<a href="https://x.com/xlcomplete/status/2103793355759190297"><img src="https://pbs.twimg.com/amplify_video_thumb/2103790070578966528/img/uHcm9p3t38J1x_wc.jpg" alt="网上找素材的高燃混剪 MV" width="480"></a>
-
-[@xlcomplete](https://x.com/xlcomplete) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 691 · `一句话`
-
-约 3 分半的混剪 MV，Opus 自己上网找素材（含 David Bowie 片段），一次剪完。
-
-```text
-给这首歌做一个mv，从网络上去找素材，做成混剪高燃的 mv，要有 david bowie 的视频片段，其它的你自己选择。
-```
-
-<details><summary>English translation</summary>
-
-```text
-Make an MV for this song. Find footage on the web and cut it into a high-energy mashup MV. It must include video clips of David Bowie; choose everything else yourself.
-```
-
-</details>
-
-<sub>素材: 音乐 · 作者称用 Claude Pro 订阅，只花了 5 小时额度的 30%。</sub>
-
-[原帖 ↗](https://x.com/xlcomplete/status/2103793355759190297)
 
 ---
 
@@ -666,13 +659,13 @@ You're a world class motion designer. Make a 15 second motion graphics lyric vid
 
 ---
 
-### 为说唱歌曲做的竖屏动效
+### 日本大学学科的说唱宣传动效
 
-<a href="https://x.com/ito_jo/status/2104045451989454910"><img src="https://pbs.twimg.com/amplify_video_thumb/2104044969485053952/img/Et5G0ucKg4f_LUT9.jpg" alt="为说唱歌曲做的竖屏动效" width="480"></a>
+<a href="https://x.com/ito_jo/status/2104045451989454910"><img src="https://pbs.twimg.com/amplify_video_thumb/2104044969485053952/img/Et5G0ucKg4f_LUT9?format=webp&amp;name=small" alt="日本大学学科的说唱宣传动效" width="480"></a>
 
 [@ito_jo](https://x.com/ito_jo) · 2026-09-27 · **Claude Opus 5.5** · ♥ 2 · ▶ 1.4k · `一句话`
 
-只给一个 .wav 说唱歌曲，让 Opus 5.5 配上 31 秒竖屏动效，特效花样很多。
+31 秒竖屏动效宣传片，介绍跡見学園女子大学的现代文化表现学科，跟着一首说唱歌曲卡点，特效花样很多。Opus 5.5 拿到的素材只有这首歌的 .wav 文件。
 
 ```text
 この曲に合わせて、様々なエフェクトを凝らした縦長のモーショングラフィックス動画を全力で作って下さい。

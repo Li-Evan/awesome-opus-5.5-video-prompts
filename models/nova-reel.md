@@ -31,7 +31,7 @@ Nova Reel wants a caption, not a command: subject and motion, then the camera mo
 Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
 ```
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added. · [▶ Sample clip](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4)</sub>
 
 ### Camera move only, on a source image
 
@@ -51,7 +51,7 @@ Part one of a chained video: viewpoint, weather, light and a steady dolly forwar
 First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
 ```
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added. · [▶ Sample clip](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4)</sub>
 
 ### Continuation into a clearing with heavier snow
 
@@ -148,5 +148,39 @@ First-person view inside a spacecraft cockpit entering hyperspace.
 ```
 
 <sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/repeatable-patterns/02-video-replication/01_video_replication_basic.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · © Amazon.com, Inc. or its affiliates (MIT-0). Prompts copied unchanged from samples at the last commit before the folder was removed with Nova Reel's deprecation; Chinese translations added.</sub>
+
+## Community cases (4)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="Pasta City Ad for a Fictional Brand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-g87nawcszq0">Pasta City Ad for a Fictional Brand</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>A sunlit hill town built from pasta, with meatball-lined streets, gives way to a steaming cannelloni tube, a family dinner and boxes from the fictional Cafaro brand. Amazon Ads made it with Nova Reel to show how an advertiser could picture a boxed pasta product.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 📜 History and Documentary
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="One Prompt Follows a Lone Wolf" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rgfox8_5j18">One Prompt Follows a Lone Wolf</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>One wolf with a silver-tipped dark coat and amber eyes stands, drinks and rests through golden-lit forest and mountain shots for about two minutes. AWS made it in Nova Reel 1.1&#x27;s automated mode from a single prompt to show the character staying consistent across shots.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=D1RoeVp8qJQ"><img src="https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg" alt="Above Zero: Glaciers and a Lone Penguin" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-d1roevp8qjq">Above Zero: Glaciers and a Lone Penguin</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>Overcast glacier walls, deep crevasses, an ice front crashing into the sea and a lone penguin on drifting floes play out as a moody nature piece. AWS used Nova Reel 1.1&#x27;s manual mode, giving each shot its own starting image made with Nova Canvas.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ"><img src="https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg" alt="Raccoon Plays Guitar on the Seabed" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-xut7tumv7yq">Raccoon Plays Guitar on the Seabed</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>A raccoon peers into the camera underwater, a guitar turns up on the sandy floor, and the animal ends up strumming it while orange fish swim past. AWS says Nova Reel 1.1&#x27;s automated mode planned the whole multi-shot clip from one short sentence.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>Last updated 2026-12-22.</sub>

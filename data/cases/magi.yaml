@@ -1,77 +1,4 @@
 entries:
-- id: aehyok-209479
-  model: magi
-  version: '2'
-  category: story
-  mode: refs
-  access: partial
-  title: Blender greybox drives a period street scene
-  title_zh: Blender 白模预演变古装街戏
-  url: https://x.com/aehyok/status/2129053062648209479
-  author: aehyok
-  author_name: AI少年
-  platform: x
-  date: '2026-12-05'
-  description: A stacked comparison of a crude Blender blockout and the MAGI-2 and Seedance 2.5 shots made from it, showing a black-clad heroine in a night crowd. An agent broke the story into shots and built the greybox, then box colours were mapped to characters.
-  description_zh: 三联对比：上面是 MAGI-2、下面是 Seedance 2.5，中间是两者共用的 Blender 白模，画面是黑衣女主站在挂着灯笼的夜街人群里。作者让 Agent 先拆分镜、搭白模，再告诉模型每种颜色的方块代表谁。
-  craft: Lock camera, cuts and positions in a crude 3D blockout, then tell the model which box is which character and that the shapes are not body motion.
-  craft_zh: 先用粗糙白模锁定机位、切点和站位，再告诉模型每个方块是谁、方块不代表肢体动作。
-  styles:
-  - photoreal
-  - fantasy
-  techniques:
-  - camera
-  - multishot
-  - reference
-  tools:
-  - blender
-  - seedance
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2129050986446733313/img/DcWLwRR_VoE_8Tx7.jpg
-    video: https://video.twimg.com/amplify_video/2129050986446733313/vid/avc1/320x540/ZhkB0R33-V5ACllo.mp4?tag=29
-    duration: 23
-    width: 1080
-    height: 1824
-    video_hd: https://video.twimg.com/amplify_video/2129050986446733313/vid/avc1/720x1216/XtXucpQ1wtA2fiWy.mp4?tag=29
-  metrics:
-    bookmarks: 516
-    likes: 403
-    views: 44501
-- id: lb1800-449329
-  model: magi
-  version: '2'
-  category: story
-  mode: text
-  access: none
-  title: A polite Grim Reaper saves everyone on his list
-  title_zh: 绅士死神一路救下名单上的人
-  url: https://x.com/lb1800/status/2128097926417449329
-  author: lb1800
-  author_name: 吾日三省
-  platform: x
-  date: '2026-12-02'
-  description: A one-minute cartoon in which a deadpan, bespectacled reaper in a bowler hat turns up to collect the people on the day's list and keeps rescuing them instead. MAGI-2 generated both picture and sound effects.
-  description_zh: 一分钟的卡通短片：戴礼帽和眼镜、面无表情的绅士死神按当天名单去收人，结果一路把人全救了。画面和音效都由 MAGI-2 生成。
-  craft: A deadpan character whose job keeps going backwards makes an easy structure for a one-minute comedy.
-  craft_zh: 让一个面无表情的角色把本职工作越干越反，是一分钟喜剧很好用的结构。
-  styles:
-  - illustration
-  techniques:
-  - multishot
-  - soundtrack
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2128097758192320512/img/uhDMR1XzpnBOZqrj.jpg
-    video: https://video.twimg.com/amplify_video/2128097758192320512/vid/avc1/480x270/DJcgRONegWs2WaGi.mp4?tag=29
-    duration: 60
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2128097758192320512/vid/avc1/1280x720/v6iAnRoN7uI63Cmb.mp4?tag=29
-  metrics:
-    bookmarks: 93
-    likes: 179
-    views: 34839
 - id: geekcatx-538886
   model: magi
   version: '2'
@@ -103,44 +30,345 @@ entries:
     width: 1920
     height: 1080
     video_hd: https://video.twimg.com/amplify_video/2126273811813457920/vid/avc1/1280x720/yCRRFVPd8hD9_aXP.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 201
     likes: 171
     views: 40935
-- id: fengdu2077-271793
+- id: gillesguerraz-834414
+  model: magi
+  version: '2'
+  category: story
+  mode: image
+  access: post
+  title: Weary Santa breaks down in one static take
+  title_zh: 圣诞老人做心理咨询，一镜到底破防
+  url: https://x.com/gillesguerraz/status/2126620061158834414
+  author: gillesguerraz
+  author_name: Gilles Guerraz
+  platform: x
+  date: '2026-11-28'
+  description: A white-bearded Santa sits in a therapist's office and slowly comes apart while talking about presents thrown away unopened, held in a locked close-up. The creator ran the same second-by-second acting prompt through MAGI-2 and Seedance 2.5 and found MAGI-2 the stronger performer.
+  description_zh: 白胡子圣诞老人坐在心理诊室里，聊到礼物没拆就进了垃圾桶，情绪一点点垮掉，全程固定特写。作者把同一份按秒写的表演提示词分别交给 MAGI-2 和 Seedance 2.5，觉得前者演得更好。
+  craft: Script the performance beat by beat with timestamps, lines and vocal tone, and ask for restraint instead of big gestures.
+  craft_zh: 按秒拆开表演节拍，每拍写清动作、台词和语气，并要求克制、不做大动作。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - dialogue
+  - onetake
+  - compare
+  tools:
+  - seedance
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126619777787424768/img/_oh8mFBPHf4Uigug.jpg
+    video: https://video.twimg.com/amplify_video/2126619777787424768/vid/avc1/480x270/Fs9DQDm0POBy5aI8.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126619777787424768/vid/avc1/1280x720/XjvAyuJ5QM3kCk8c.mp4?tag=29
+  metrics:
+    bookmarks: 23
+    likes: 49
+    views: 2620
+  also:
+  - seedance
+- id: miramusic_ai-642185
+  model: magi
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Moody Anime Cold Open Above a Night City
+  title_zh: 夜城高处开场的电影感动画
+  url: https://x.com/MiraMusic_AI/status/2126907369246642185
+  author: MiraMusic_AI
+  author_name: MiraMusic
+  platform: x
+  date: '2026-11-29'
+  description: A two-minute anime opening moves from a high ledge over a night city to a room with a large aquarium, where the heroine talks on the phone about a courier job. Made in about three hours with Niji8 stills, MAGI-2 video, Suno music, Three.js and Blender previs and Atlas backgrounds, for about 3,000 yen.
+  description_zh: 两分多钟的动画开场：少女先站在高处俯瞰夜城，随后在有大鱼缸的房间里打电话谈一单送货委托。约三小时做完，Niji8 出图、MAGI-2 生成视频、Suno 配乐，用 Three.js 和 Blender 做预演、Atlas 稳定背景，花费约 3000 日元。
+  craft: Feed rough 3D previs as video reference while telling the model it is only a loose guide, and lock rooms with one reconstructed 3D space.
+  craft_zh: 拿粗略的 3D 预演当视频参考，同时在提示词里强调只是大致示意；房间用同一个三维空间固定，换镜头家具不走样。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - reference
+  - dialogue
+  - multishot
+  tools:
+  - midjourney
+  - suno
+  - threejs
+  - blender
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg
+    video: https://video.twimg.com/amplify_video/2126906942442676224/vid/avc1/480x270/JJKNYjcIJLCbX1UU.mp4?tag=29
+    duration: 136
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126906942442676224/vid/avc1/1280x720/0SwQfDBugmRSGDDB.mp4?tag=29
+  metrics:
+    bookmarks: 158
+    likes: 252
+    views: 21510
+- id: ico_aivideo-819435
+  model: magi
+  version: '2'
+  category: explainer
+  mode: refs
+  access: none
+  title: Animated Boy Explains How His Own Scene Was Made
+  title_zh: 动画少年自己讲解这段怎么做的
+  url: https://x.com/ICO_AIvideo/status/2129007964480819435
+  author: ICO_AIvideo
+  author_name: ICO
+  platform: x
+  date: '2026-12-05'
+  description: 'The 3D-style boy from the creator''s robot-repair-shop test walks through how it was made: reference images and lines go to MAGI-2, then voices and effects are replaced with Seed Audio 1.5. ElevenLabs is also being tested.'
+  description_zh: 让机器人修理铺测试片段里的少年出镜讲制作过程：把参考图和台词交给 MAGI-2 生成，再用 Seed Audio 1.5 重做配音和音效，这次还顺带试了 ElevenLabs。
+  craft: Let the generated character host the making-of, with on-screen labels and waveforms, so a workflow note becomes watchable.
+  craft_zh: 让生成出来的角色自己当主持讲制作过程，配上工具名和声波图，枯燥的流程也看得下去。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  - dialogue
+  tools:
+  - elevenlabs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129005075448332288/img/QrB3i8qi82_zNZ7O.jpg
+    video: https://video.twimg.com/amplify_video/2129005075448332288/vid/avc1/480x270/nH63Zy6tp4NKfw4w.mp4?tag=29
+    duration: 106
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2129005075448332288/vid/avc1/1280x720/0FzHUXw1Qtmg2Ovp.mp4?tag=29
+  metrics:
+    bookmarks: 1217
+    likes: 1402
+    views: 70533
+- id: ainamanari33743-299608
+  model: magi
+  version: '2'
+  category: story
+  mode: refs
+  access: none
+  title: Anime Girl Composited into a Blender Train at Sunset
+  title_zh: 把动画少女合成进 3D 夕阳电车
+  url: https://x.com/AiNamanari33743/status/2127776478335299608
+  author: AiNamanari33743
+  author_name: なまなり あい
+  platform: x
+  date: '2026-12-01'
+  description: A girl walks through a golden-lit commuter train, a cutaway shows the cars running along an elevated line, then she stands at the doors and looks back. The carriage was modelled with Gemini 4 Neon through Blender MCP, with MAGI-2 animation blended into it.
+  description_zh: 夕阳下，少女穿过通勤电车车厢；镜头切到车外，列车在高架线上飞驰；随后她站在车门边回头望来。车厢用 Gemini 4 Neon 通过 Blender MCP 建模，再把 MAGI-2 生成的动画融进去。
+  craft: Model one set in 3D, then composite generated character animation into it so many shots share the same space.
+  craft_zh: 场景用 3D 建一次，再把生成的角色动画合成进去，多个镜头就能共享同一个空间。
+  styles:
+  - anime
+  techniques:
+  - reference
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127775824090894337/img/euan5qD131RkBAJA.jpg
+    video: https://video.twimg.com/amplify_video/2127775824090894337/vid/avc1/480x270/0_8N-oen8JMZ-4X0.mp4?tag=29
+    duration: 17
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127775824090894337/vid/avc1/1280x720/bpe4jQthp86o8_dX.mp4?tag=29
+  metrics:
+    bookmarks: 73
+    likes: 149
+    views: 35582
+- id: tsukuyomi2021-105863
   model: magi
   version: '2'
   category: action
-  mode: refs
-  access: partial
-  title: Spear fighter hunts a giant mechanical dragon
-  title_zh: 长枪女战士猎杀机械巨龙
-  url: https://x.com/fengdu2077/status/2128364409093271793
-  author: fengdu2077
-  author_name: 风渡fengdu
+  mode: text
+  access: none
+  title: Chibi Snowboarder Shreds Alpine Slopes in One Generation
+  title_zh: Q版单板滑雪手30秒一次成片
+  url: https://x.com/tsukuyomi2021/status/2125787327113105863
+  author: tsukuyomi2021
+  author_name: 月詠〜ツクヨミ〜
   platform: x
-  date: '2026-12-03'
-  description: A ponytailed woman with a spiral spear scales red cliffs and strikes a huge robot dragon. An agent made four 2K reference cards with Nano Banana 2, then batch-called MAGI-2 with about a cut per second and whip pans to build the 30-second piece.
-  description_zh: 扎高马尾、持螺旋长枪的女战士攀上红色岩壁，直刺巨大的机械龙。Agent 先用 Nano Banana 2 出了人物、长枪、巨龙、浅溪四张 2K 设定图，再批量调用 MAGI-2，一秒一切加甩镜，拼出 30 秒成片。
-  craft: Make separate reference cards for hero, weapon, monster and location, and feed all four into every clip.
-  craft_zh: 人物、武器、怪物、场景各出一张设定图，每段生成都带上这四张。
+  date: '2026-11-26'
+  description: A chibi snowboarder goes from an extreme eye close-up to jumps and carves on sunny mountain snow. The creator generated roughly 30 seconds in a single pass from a long prompt with no storyboard, asking only for sound effects and adding Suno music later.
+  description_zh: 从大眼睛特写切到雪山上的腾空和刻滑，Q版滑雪手形象前后一致。作者没画分镜，只靠一段长提示词一次生成约30秒，提示词里只要音效，配乐后期用Suno补上。
+  craft: Specify only sound effects in the video prompt and score the music separately afterwards.
+  craft_zh: 生成时只写音效要求，音乐留到后期单独配。
+  styles:
+  - cg3d
+  - anime
+  techniques:
+  - camera
+  - vertical
+  - soundtrack
+  tools:
+  - higgsfield
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125787247442296832/img/ssnfnwJzuk_FjPcA.jpg
+    video: https://video.twimg.com/amplify_video/2125787247442296832/vid/avc1/320x568/yNELG83KXYMJ45zn.mp4?tag=29
+    duration: 29
+    width: 1440
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2125787247442296832/vid/avc1/720x1280/rbl4Betb25I1kwDs.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 125
+    views: 1674
+- id: oggii_0-437711
+  model: magi
+  version: '2'
+  category: story
+  mode: text
+  access: post
+  title: Blind Swordsman and Umbrella Girl in Gouache Folklore
+  title_zh: 雨夜和风怪谈：盲剑客与红伞少女
+  url: https://x.com/oggii_0/status/2125791629982437711
+  author: oggii_0
+  author_name: Oogie
+  platform: x
+  date: '2026-11-26'
+  description: 'A 15-second 2D tale set in a rainy Japanese village: a girl under a red umbrella, a branch-limbed shadow being and a blind swordsman''s strike. The full prompt is in the post.'
+  description_zh: 雨夜的日式村落里，撑红伞的少女、长着枯枝般肢体的黑影和盲眼剑客先后登场，15秒二维手绘动画还带反转结尾。帖子里给了完整提示词。
+  craft: A compact prompt fixes the cast, a hand-painted texture, a midnight-blue palette and a twist, then insists on character consistency.
+  craft_zh: 一段短提示词就定好角色、水粉质感、深蓝色调和结尾反转，再强调角色一致。
+  styles:
+  - illustration
+  - anime
+  - fantasy
+  techniques:
+  - camera
+  - soundtrack
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125791576421269504/img/dH8RXyOWVysRpVZx.jpg
+    video: https://video.twimg.com/amplify_video/2125791576421269504/vid/avc1/480x270/ehvcKmcuXHcHg51Y.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2125791576421269504/vid/avc1/1280x720/zcoxzmGxv9cPA64c.mp4?tag=29
+  metrics:
+    bookmarks: 40
+    likes: 300
+    views: 85759
+- id: yt-hzd6vku6dcs
+  model: magi
+  version: '2'
+  category: story
+  mode: image
+  access: none
+  title: Crash Dummy Who Only Moves When Unwatched
+  title_zh: 撞了900次的假人，没人看时才动
+  url: https://www.youtube.com/watch?v=HzD6VKU6dCs
+  author: Second Take Studio
+  handle: 2ndtakestudio
+  author_name: Second Take Studio
+  platform: youtube
+  date: '2026-11-29'
+  description: A short about a test dummy wrecked and repaired hundreds of times that stirs only when unobserved, until a replacement turns up. MAGI-2 made the video, with stills from several image models, ElevenLabs voices and effects, and a Suno song.
+  description_zh: 一个被撞毁又修好900次的碰撞测试假人，只在没人看的时候才会动，直到新假人到来。视频由MAGI-2生成，静帧来自多个图像模型，配音音效用ElevenLabs，歌曲用Suno。
+  craft: Lock the story in a storyboard animatic before generating, and do the sound mix by hand.
+  craft_zh: 先做分镜动态样片把故事定下来，声音混音自己把关。
   styles:
   - photoreal
-  - fantasy
+  - surreal
   techniques:
   - multishot
   - reference
+  - soundtrack
   tools:
+  - higgsfield
   - nano-banana
-  quality: 3
+  - seedream
+  - gpt-image
+  - elevenlabs
+  - suno
+  quality: 4
   media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2128362838624280576/img/yCvgEgDmJqkqDsbj.jpg
-    video: https://video.twimg.com/amplify_video/2128362838624280576/vid/avc1/480x270/xtsdnElxgUgn-ezD.mp4?tag=29
-    duration: 30
+    thumb: https://i.ytimg.com/vi/HzD6VKU6dCs/maxresdefault.jpg
+    duration: 332
     width: 1920
     height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2128362838624280576/vid/avc1/1280x720/tm98aICjAI73kLiV.mp4?tag=29
   metrics:
-    bookmarks: 8
-    likes: 48
-    views: 7329
+    views: 314
+- id: yt-cuh4du_isxm
+  model: magi
+  version: '2'
+  category: remix
+  mode: video
+  access: none
+  title: Rough Blender Blockout Becomes a One-Take Anime Shot
+  title_zh: Blender白模变身一镜到底动画
+  url: https://www.youtube.com/watch?v=cuH4DU_isXM
+  author: Aillusory
+  handle: Aillusory
+  author_name: Aillusory
+  platform: youtube
+  date: '2026-12-02'
+  description: A crude 3D layout of cylinders and boxes turns into a 12-second anime market scene with no cuts, using MAGI-2. The video shows the blockout and the colour-labelled character references alongside the result.
+  description_zh: 作者把几个圆柱、盒子搭出的简陋Blender白模，用MAGI-2变成一段12秒不切镜的动画集市场景，还把白模、按颜色标注的参考图和成片放在一起展示。
+  craft: Give each blockout shape its own colour and map every colour to a reference image of a character or prop.
+  craft_zh: 给白模里的几何体分配不同颜色，每种颜色对应一张角色或道具参考图。
+  styles:
+  - anime
+  techniques:
+  - reference
+  - onetake
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/cuH4DU_isXM/maxresdefault.jpg
+    duration: 60
+    width: 1920
+    height: 1080
+  metrics:
+    views: 592
+- id: yt-rvffvqmv_nc
+  model: magi
+  version: '2'
+  category: story
+  mode: image
+  access: none
+  title: Talkative Raccoon and Sulky Jaguar Trek Before Sunrise
+  title_zh: 话痨浣熊和臭脸小豹的丛林冒险
+  url: https://www.youtube.com/watch?v=RVFfVqMv_nc
+  author: MSGF FILMS
+  handle: MSGFFILMS
+  author_name: MSGF FILMS
+  platform: youtube
+  date: '2026-11-29'
+  description: A three-minute stylised 3D short pairs a talkative raccoon with a moody young jaguar who must get across the jungle before dawn. MAGI-2 made the footage, and the images, speech and score were generated on Higgsfield too.
+  description_zh: 三分钟的3D动画短片：话多的浣熊和闷闷不乐的小美洲豹要赶在天亮前穿过丛林。画面用Higgsfield上的MAGI-2生成，图片、配音和音乐也在同一平台完成。
+  craft: All assets came from Higgsfield, including stills, MAGI-2 footage, voices and score; the edit only joined clips, balanced color and sound, and added title cards.
+  craft_zh: 静图、MAGI-2 视频、配音和配乐都出自 Higgsfield，后期只是把镜头接起来、调色、混音、加上片名。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  - dialogue
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/RVFfVqMv_nc/maxresdefault.jpg
+    duration: 180
+    width: 1920
+    height: 1080
+  metrics:
+    views: 6

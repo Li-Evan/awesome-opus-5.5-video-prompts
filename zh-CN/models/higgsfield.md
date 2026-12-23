@@ -1,4 +1,4 @@
-# Higgsfield Cinema Studio（Higgsfield Cinema Studio）
+# Higgsfield Cinema Studio
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/higgsfield.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=higgsfield&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 4–30 秒（DoP 为 3 或 5 秒） |
 | **分辨率** | 480p–1080p；API 只有 480p 和 720p |
 | **声音** | 默认和画面一起生成，可关闭 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 Cinema Studio 是工具，不是模型；平台上很多模型来自别的公司。
 
@@ -42,11 +42,11 @@ Shot 1（0.0–[x] 秒）：[动作]。Shot 2（[x]–[y] 秒）：[动作]。
 
 - 别指望写个“电影感”或套个预设就能出好镜头。
 - 别相信画面里的文字和标志，发布前逐帧检查。
-- 调 API 时别用 @，参考素材要写成 <<<image_1>>> 这种格式。
+- 调 API 时别用 @，参考素材要写成 <<&lt;image_1>>> 这种格式。
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **面板里配 f/1.4 光圈、Practicals 灯光、Single shot 节奏。**
 
@@ -230,5 +230,23 @@ Landscape, neutral background, conversational tone.
 </details>
 
 <sub>[Higgsfield skills](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md) · [MIT](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE) · 版权归 Higgsfield AI（MIT）；提示词原样摘录（仅去掉引用符号），部分是发给 Higgsfield 代理的需求。另附中文翻译。</sub>
+
+## 社区案例（3）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix：一个镜头叠两种运镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499&amp;lang=zh">Higgsfield Mix：一个镜头叠两种运镜</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>节奏很快的混剪，画面上标着预设名字：从汽车爆炸、镜头碎裂，到延时加 FPV、急推加触手这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。</td><td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 发布片把新功能走一遍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414&amp;lang=zh">Cinema Studio 4 发布片把新功能走一遍</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>开场是剧组在丛林布景里拍吊桥戏，接着依次演示运镜预设、灯光布置、十六进制配色、情绪轮盘，以及把一段 30 秒长镜头往前续出前传、往后续出续集。这是 Higgsfield 官方发布 Cinema Studio 4 时的片子，片头和片尾都打着产品名。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9MlK5VTMD88"><img src="https://i.ytimg.com/vi/9MlK5VTMD88/maxresdefault.jpg" alt="疲惫的上班族开始看见红色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9mlk5vtmd88&amp;lang=zh">疲惫的上班族开始看见红色</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @EN FILM.</sub><br>疲惫的东京上班族走在灰蒙蒙的街头，在咖啡馆和一位老人聊过之后，开始留意起身边红色的东西和细小的善意。作者 Hiroki Shioya 称画面全部在 Higgsfield Cinema Studio 里生成，没用任何外部图片或参考素材，只有部分声音来自 Adobe Firefly。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

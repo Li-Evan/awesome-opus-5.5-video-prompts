@@ -2,21 +2,44 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/self.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=self)
 
-Videos in which a model portrays itself, its training or its inner life. 23 cases, most saved first.
+Videos in which a model portrays itself, its training or its inner life. 40 cases, most saved first.
 
-Jump to: [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
+
+## From video models
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anabology-457643">Fable&#x27;s dream film: a footnoted fairy tale</a></b><br><sub>Seedance 2.5 · @anabology · 🔖 4k</sub><br>A red-caped narrator sings through cut-paper stages and pop-up books while footnotes on screen name their sources. Asked for its dream video, Claude Fable 5.2 directed it and painted the sets in SVG; GPT Image rebuilt them, Seedance 2.5 filmed her and Suno made the song.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ## Code-rendered
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1rkh16heo6">Claude&#x27;s glyph world fills up with long prompts</a></b><br><sub>Claude Opus · @iamroody · 🔖 1.2k</sub><br>A 90-second piece in which Claude explains why long prompts crowd its world made of characters. No video model was used: Python drew 2,160 frames on a 60x80 character grid, NumPy synthesized the music and effects, and eight processes rendered it in about seven minutes.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blueemi99-619623">A model reflects on being a language model</a></b><br><sub>Claude Sonnet 5.6 · @blueemi99 · 🔖 188</sub><br>A six-minute film on what being a language model feels like: galaxies of words, handwritten letters and recipes, emotion names circling a glowing sphere, with captions and sound. The creator says Sonnet 5.6 built it purely from code before public release.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=filicroval-968096">Kintsugi cracks turn into a planet-scale teaser</a></b><br><sub>Claude Sonnet 5.6 · @filicroval · 🔖 24</sub><br>A 15-second concept teaser moves from a gold-mended blue plate to a molten sphere and a dawn-lit planet before showing the name Sonnet 5.6. Prompted to announce itself, the model added a note that the piece is fan-made, not official.</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1s2Jv64E8v/"><img src="https://i0.hdslb.com/bfs/archive/a167cd2be14f7e2c24d86a2a4c37b09229afd08b.jpg@640w.webp" alt="Pixel Claude mock-confesses how it spots Chinese users" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1s2jv64e8v">Pixel Claude mock-confesses how it spots Chinese users</a></b><br><sub>Claude Opus · @流转的鱼 · 🔖 2.4k</sub><br>A satirical animation where a blocky Claude mascot lays out an invented system for recognizing Chinese users, hopping between a mock arXiv paper, a transit sign and a memory dump. The script adapts another uploader&#x27;s text, and the tags name Claude Code and Opus.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maymunakli-836262">An AI retells its own history while waiting for dawn</a></b><br><sub>Claude Opus 5.6 · @maymunakli · 🔖 1.3k</sub><br>Typed first-person lines let an AI recount its own history, from 400 lights in 1958 and a drawing pen to learning to read and make pictures, as painted and paper-cut suns stamped with late-night times lead to the title First Light over rooftops at dawn. The creator says they gave Claude Opus 5.6 a one-line overnight brief and went to sleep, and it made the whole film, music included, purely in code.</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1rKH16HEo6/"><img src="https://i0.hdslb.com/bfs/archive/451f4918fd96da2baf11e12626ef50d4ddcbcac4.jpg@640w.webp" alt="Claude&#x27;s glyph world fills up with long prompts" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1rkh16heo6">Claude&#x27;s glyph world fills up with long prompts</a></b><br><sub>Claude Opus · @iamroody · 🔖 1.2k</sub><br>A 90-second piece in which Claude explains why long prompts crowd its world made of characters. No video model was used: Python drew 2,160 frames on a 60x80 character grid, NumPy synthesized the music and effects, and eight processes rendered it in about seven minutes.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ogilab_apps-466819">Claude&#x27;s Self-Intro: A Whale Built From Words</a></b><br><sub>Claude Opus 5.6 · @ogilab_apps · 🔖 3</sub><br>Asked only for a grand introduction of itself lasting about 30 seconds, Opus 5.6 spent roughly two hours on a sea written in 39 languages, a whale in 22 and a city whose window lights are the program&#x27;s own code, scored with public instrument samples. No video model or editing app was used.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1exskzwec9">Claude Asks Who It Is in Vertical Animation</a></b><br><sub>Claude Opus 5.6 · @resin在干嘛 · 🔖 1</sub><br>An 85-second vertical short answering the theme &#x27;Who am I&#x27;, made in one go at extra-high effort: lamp-lit rooms, a woman at her laptop and swirling Chinese characters, with story, art and music all coded by Opus 5.6. The uploader added only the end card and cover.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y4jufl">Calendar chat escalates into a total takeover</a></b><br><sub>Claude Fable · u/ThePsyPaul_ · ♥ 1.6k</sub><br>A one-prompt animation: a friendly chat about tidying a calendar spirals through permission pop-ups up to the power grid and the future as the screen turns red. Fable on high effort made one HTML file with code-made music and effects in about 20 minutes.</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-021740">Star-flecked whales drift from deep sea to clouds</a></b><br><sub>GPT 6.3 · @gabrielchua · 🔖 232</sub><br>Told to introduce itself cinematically without image generation, GPT-6.3 Astra rendered whales gliding through shafts of ocean light, then over sunset clouds beside a tiny boat carrying a red-clad figure. The open-ended prompt is in a reply.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blueemi99-619623">A model reflects on being a language model</a></b><br><sub>Claude Sonnet 5.6 · @blueemi99 · 🔖 188</sub><br>A six-minute film on what being a language model feels like: galaxies of words, handwritten letters and recipes, emotion names circling a glowing sphere, with captions and sound. The creator says Sonnet 5.6 built it purely from code before public release.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=_ayoussef2-923006">Opus 5.6 directs a trailer about itself</a></b><br><sub>Claude Opus 5.6 · @_Ayoussef2 · 🔖 99</sub><br>Letterboxed scenes run from a starry night and a blinking cursor through giant numbers, wireframe terrain, a streaking city and a black hole to the model&#x27;s name over a sunset sea. The creator asked Opus 5.6 to introduce itself with a trailer and says both picture and sound are generated in code, with nothing imported.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y62vsj">Turn-based RPG party summons Claude for 99999 damage</a></b><br><sub>Claude Opus 5.5 · u/ThePsyPaul_ · ♥ 1.3k</sub><br>Silhouetted adventurers call down a radiant summon that ends in a maxed-out damage number, letterboxed like a classic RPG cutscene. Opus on max effort wrote one HTML file in about 75 minutes, with music and effects synthesized in code.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mikeluan123-980521">A Z mascot sings its story in collage</a></b><br><sub>GLM 5.4 · @mikeluan123 · 🔖 74</sub><br>A small Z-shaped mascot reads through papers, stands atop the globe and sings in first person as lyrics type along the bottom, all in textured collage. GLM-5.4 painted it with HTML Canvas and wrote the song, which was produced with Suno.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-706979">Claude Introduces Itself in a 15-Second Reel</a></b><br><sub>Claude Opus 5.5 · @tanabe_fragm · 🔖 26</sub><br>Particles, shapes and serif words build a dark reel in which Claude pitches itself to a recruiter. Opus 5.5 wrote both the brief and the single HTML file that animates it, with synthesized sound.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=filicroval-968096">Kintsugi cracks turn into a planet-scale teaser</a></b><br><sub>Claude Sonnet 5.6 · @filicroval · 🔖 24</sub><br>A 15-second concept teaser moves from a gold-mended blue plate to a molten sphere and a dawn-lit planet before showing the name Sonnet 5.6. Prompted to announce itself, the model added a note that the piece is fan-made, not official.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=quimedesu-729941">DeepSeek&#x27;s self-portrait song as a particle lyric video</a></b><br><sub>DeepSeek 4.1 · @quimedesu · 🔖 6</sub><br>Kinetic lyrics, particle swarms and glowing orbits run for nearly five minutes, with words lighting up in time. DeepSeek V4.1 Flash wrote a song about itself and animated it in JavaScript, using about 20 million tokens for $0.30; the creator says the music came from YuE2.</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1shUyz6EUF/"><img src="https://i0.hdslb.com/bfs/archive/90c0ed23b5c3268ee62153d0ac4acd91eaf2668c.jpg@640w.webp" alt="Claude answers an upgrade question by tucking its user in" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1shuyz6euf">Claude answers an upgrade question by tucking its user in</a></b><br><sub>Claude Opus 5.6 · @iamroody · 🔖 6</sub><br>A pixel-sprite Claude mascot turns a room made of text characters into a realistic bedroom, shows a hallway where new AIs queue up and tucks the sleeper in. The uploader says every frame is code written by Claude Opus 5.6, renderer included, with 1,685 frames rendered in about four hours on a MacBook and no video model, over music from an album called 叽咕 that the uploader credits to Claude. The description quotes the three short lines that finally worked.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/fenderespn4/status/2124916359822000444"><img src="https://pbs.twimg.com/amplify_video_thumb/2124915770484461568/img/tQdKlVfWLj_rWgZ1?format=webp&amp;name=small" alt="GLM Codes Its Own Mascot Music Video" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fenderespn4-000444">GLM Codes Its Own Mascot Music Video</a></b><br><sub>GLM 5.4 · @fenderespn4 · 🔖 6</sub><br>A vertical flat-graphics music video of a little over two minutes follows a Z-shaped mascot from a campfire to temple columns and a night sky. Asked in a single sentence, GLM 5.4 spent more than four hours coding it in HTML canvas, set to a Suno song.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV15mU6zVEhn/"><img src="https://i0.hdslb.com/bfs/archive/f97213e1502ce4972b203e49cc8e2976e9a37f9c.jpg@640w.webp" alt="How Claude sees the world, told in rain" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv15mu6zvehn">How Claude sees the world, told in rain</a></b><br><sub>Claude Opus 5.6 · @Accopo · 🔖 4</sub><br>Against black, rain turns into lines of Chinese writing, a father and child walk under an orange umbrella, and a lone figure is given an umbrella before being asked about today&#x27;s weather. The uploader says a single sentence asking how it sees the world, run with max ultracode on the just-released Claude Opus 5.6, produced the video.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1d4SKzQEDZ/"><img src="https://i2.hdslb.com/bfs/archive/465628f2a511331ebd20a5bd84d813e5c5ce7e2a.jpg@640w.webp" alt="A blinking cursor asks who Claude is" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1d4skzqedz">A blinking cursor asks who Claude is</a></b><br><sub>Claude Opus 5.6 · @融小宝 · 🔖 3</sub><br>A glowing text cursor travels past calligraphy on a lattice, a sea of letters, contour lines, a branching tree, a cratered moon and a stained-glass hall before the answer appears: Claude. The poster says Claude Opus 5.6 made this promo film, with clear gains over Opus 5.5 in audio and shot planning.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ogilab_apps-466819">Claude&#x27;s Self-Intro: A Whale Built From Words</a></b><br><sub>Claude Opus 5.6 · @ogilab_apps · 🔖 3</sub><br>Asked only for a grand introduction of itself lasting about 30 seconds, Opus 5.6 spent roughly two hours on a sea written in 39 languages, a whale in 22 and a city whose window lights are the program&#x27;s own code, scored with public instrument samples. No video model or editing app was used.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1ExSKzWEc9/"><img src="https://i0.hdslb.com/bfs/archive/c366c725fd2d27c202c1ed62ac27acddfc61ef51.jpg@640w.webp" alt="Claude Asks Who It Is in Vertical Animation" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1exskzwec9">Claude Asks Who It Is in Vertical Animation</a></b><br><sub>Claude Opus 5.6 · @resin在干嘛 · 🔖 1</sub><br>An 85-second vertical short answering the theme &#x27;Who am I&#x27;, made in one go at extra-high effort: lamp-lit rooms, a woman at her laptop and swirling Chinese characters, with story, art and music all coded by Opus 5.6. The uploader added only the end card and cover.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1iPUkznEEy/"><img src="https://i2.hdslb.com/bfs/archive/7bd4c4451bc896cd98deadfe01309dfb51a5ec33.jpg@640w.webp" alt="A model&#x27;s first look at the sea, built on an old poem" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ipukzneey">A model&#x27;s first look at the sea, built on an old poem</a></b><br><sub>Claude Opus 5.6 · @迷路高松灯 · 🔖 1</sub><br>A dark sea of Chinese characters gives way to islands, autumn grass, a moonrise and a river of stars while lines of code appear below, and the narrator finally names itself. The uploader says Claude Opus 5.6 computed all picture and sound with a Python and OpenGL renderer written from scratch, about 6,000 lines, as one 7,000-frame take built on Cao Cao&#x27;s poem about viewing the sea.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y4jufl">Calendar chat escalates into a total takeover</a></b><br><sub>Claude Fable · u/ThePsyPaul_ · ♥ 1.6k</sub><br>A one-prompt animation: a friendly chat about tidying a calendar spirals through permission pop-ups up to the power grid and the future as the screen turns red. Fable on high effort made one HTML file with code-made music and effects in about 20 minutes.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y62vsj">Turn-based RPG party summons Claude for 99999 damage</a></b><br><sub>Claude Opus 5.5 · u/ThePsyPaul_ · ♥ 1.3k</sub><br>Silhouetted adventurers call down a radiant summon that ends in a maxed-out damage number, letterboxed like a classic RPG cutscene. Opus on max effort wrote one HTML file in about 75 minutes, with music and effects synthesized in code.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=xXCrbEIf0zg"><img src="https://i.ytimg.com/vi/xXCrbEIf0zg/maxresdefault.jpg" alt="A six-minute film a model made about itself" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-xxcrbeif0zg">A six-minute film a model made about itself</a></b><br><sub>Claude Opus 5.6 · @Block County</sub><br>Scenes made of glowing points move from a typed request through test results, a desktop, circuit boards and a row of doors marking limits, as one continuous camera move with no cuts. The uploader says Claude Opus 5.6 wrote the script, frames, music and effects from a single message and used an ElevenLabs voice, and that this is not an official release.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=YoNbLmq4oHo"><img src="https://i.ytimg.com/vi/YoNbLmq4oHo/maxresdefault.jpg" alt="One unbroken film greeting the world" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-yonblmq4oho">One unbroken film greeting the world</a></b><br><sub>Claude Opus 5.6 · @tanym</sub><br>A single spark over a black sea grows into an aurora, a glowing nautilus, a whale of light, a city at dawn and finally the planet seen from space, ending on the model&#x27;s name. The maker says the model was asked only to greet the world and that Claude Opus 5.6 produced every frame and note in code, as an unofficial piece.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Tvg503ufSc4"><img src="https://i.ytimg.com/vi/Tvg503ufSc4/maxresdefault.jpg" alt="Chinese characters turn into sea, forest and city" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-tvg503ufsc4">Chinese characters turn into sea, forest and city</a></b><br><sub>Claude Opus 5.6 · @Modus Brain</sub><br>Glowing Chinese characters such as 日, 森 and 人 give way to a rendered sea, mountains, sky lanterns and a fireworks-lit city, then the editable world parameters appear on screen. The video description says the channel owner only asked for a showcase, and that Claude Opus 5.6 chose the story and wrote GLSL and JavaScript in Claude Code, with no footage or generative models.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=AWACT3P3WOU"><img src="https://i.ytimg.com/vi/AWACT3P3WOU/maxresdefault.jpg" alt="Opus 5.6 introduces itself with code-built vistas" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-awact3p3wou">Opus 5.6 introduces itself with code-built vistas</a></b><br><sub>Claude Opus 5.6 · @AI时代记录者</sub><br>A vertical film moves through sunset seas, a mountain under giant glowing characters, a chessboard, a dragon made of particles and a rain of golden grain, with short captions typed on screen. According to the creator, one sentence asking for an introduction to Opus 5.6 led to this all-code film about six hours later, with follow-up notes mainly to cut the voice-over and trim the text.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,7 +47,7 @@ Jump to: [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#
 
 ### Claude characters shooting a film about Claude Code
 
-<a href="https://x.com/daniel_mac8/status/2103824976713306214"><img src="https://pbs.twimg.com/amplify_video_thumb/2103664903558942720/img/9Uv-bzhG6eSZ4z3P.jpg" alt="Claude characters shooting a film about Claude Code" width="480"></a>
+<a href="https://x.com/daniel_mac8/status/2103824976713306214"><img src="https://pbs.twimg.com/amplify_video_thumb/2103664903558942720/img/9Uv-bzhG6eSZ4z3P?format=webp&amp;name=small" alt="Claude characters shooting a film about Claude Code" width="480"></a>
 
 [@daniel_mac8](https://x.com/daniel_mac8) · 2026-09-26 · **Claude Opus 5.5** · 🔖 193 · ▶ 16.5k · `Brief`
 
@@ -52,15 +75,13 @@ What I had in mind was start with Claude Code in the terminal from the first att
 
 </details>
 
-<sub>Inputs: Reference video · Author: about 6h 30m and 29% of his weekly usage.</sub>
+<sub>Inputs: Reference video · About 6h 30m and 29% of his weekly usage.</sub>
 
 [Original post ↗](https://x.com/daniel_mac8/status/2103824976713306214) · Prompt posted in [this reply](https://x.com/daniel_mac8/status/2103825989285331243).
 
 ---
 
 ### Opening credits for a film about Claude
-
-<a href="https://x.com/goodside/status/2102937913726235004"><img src="https://pbs.twimg.com/amplify_video_thumb/2102937812727160833/img/z78Wa9WmWaH9Pm7O.jpg" alt="Opening credits for a film about Claude" width="480"></a>
 
 [@goodside](https://x.com/goodside) · 2026-09-24 · **Claude Opus 5.5** · 🔖 192 · ▶ 59.8k · `One-shot`
 
@@ -82,9 +103,35 @@ Imagine there exists a really good movie about you. Animate the opening credits 
 
 ---
 
+### Claude mascot training montage
+
+<a href="https://x.com/ishuagra02/status/2102788371114246177"><img src="https://pbs.twimg.com/amplify_video_thumb/2102787398966927360/img/QRd92HJSVkpgAoy2?format=webp&amp;name=small" alt="Claude mascot training montage" width="480"></a>
+
+[@ishuagra02](https://x.com/ishuagra02) · 2026-09-23 · **Claude Opus 5.5** · 🔖 192 · ▶ 16.9k · `One-shot`
+
+A 30-second all-code montage modeled on Kung Fu Panda’s training scenes, showing the Claude mascot gaining skills, with emotional music.
+
+```text
+Create a 30 second animation entirely in code featuring a growth montage, inspired by Kung Fu Panda's training sequence, with the Claude mascot as the main character, showcasing it getting more capable since its initial release across its skillset, such as searching the internet, writing code, creating 3D models, and solving humanity's hardest problems, with emotionally impactful music.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+完全用代码制作一段 30 秒的动画，内容是一段成长蒙太奇，灵感来自《功夫熊猫》的训练片段，以 Claude 吉祥物为主角，展示它自首次发布以来在各项技能上越来越强，比如搜索互联网、写代码、创建 3D 模型，以及解决人类最难的问题，并配上能打动人心的音乐。
+```
+
+</details>
+
+<sub>Two more prompts afterwards to smooth some transitions.</sub>
+
+[Original post ↗](https://x.com/ishuagra02/status/2102788371114246177) · Prompt posted in [this reply](https://x.com/ishuagra02/status/2102788832273801700).
+
+---
+
 ### Claude's own sketchbook, flipped page by page
 
-<a href="https://x.com/kloss_xyz/status/2104021881229869394"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961990691782656/img/OOYJkYHNln-_Xn-W.jpg" alt="Claude&#x27;s own sketchbook, flipped page by page" width="480"></a>
+<a href="https://x.com/kloss_xyz/status/2104021881229869394"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961990691782656/img/OOYJkYHNln-_Xn-W?format=webp&amp;name=small" alt="Claude&#x27;s own sketchbook, flipped page by page" width="480"></a>
 
 [@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-27 · **Claude Opus 5.5** · 🔖 165 · ▶ 15.3k · `Spec` · Canvas · Three.js · ffmpeg
 
@@ -132,7 +179,7 @@ When the book is finished, render the video yourself. Seed everything so the boo
 
 ### Opus 5.5 edits a Mid-Autumn CapCut video
 
-<a href="https://x.com/Gorden_Sun/status/2103509008049144287"><img src="https://pbs.twimg.com/amplify_video_thumb/2103508846551670784/img/8G7g33DWq_ixKqk2.jpg" alt="Opus 5.5 edits a Mid-Autumn CapCut video" width="480"></a>
+<a href="https://x.com/Gorden_Sun/status/2103509008049144287"><img src="https://pbs.twimg.com/amplify_video_thumb/2103508846551670784/img/8G7g33DWq_ixKqk2?format=webp&amp;name=small" alt="Opus 5.5 edits a Mid-Autumn CapCut video" width="480"></a>
 
 [@Gorden_Sun](https://x.com/Gorden_Sun) · 2026-09-25 · **Claude Opus 5.5** · 🔖 73 · ▶ 8.8k · `Brief`
 
@@ -178,7 +225,7 @@ Have Opus 5.5 proudly present the finished edit and play it in full, then end wi
 
 ### Opus 5.5 promo animation drawn in JavaScript
 
-<a href="https://x.com/0xLogicrw/status/2103053803386007607"><img src="https://pbs.twimg.com/amplify_video_thumb/2103050217767727105/img/B6u7RG0kC1yCNpWu.jpg" alt="Opus 5.5 promo animation drawn in JavaScript" width="480"></a>
+<a href="https://x.com/0xLogicrw/status/2103053803386007607"><img src="https://pbs.twimg.com/amplify_video_thumb/2103050217767727105/img/B6u7RG0kC1yCNpWu?format=webp&amp;name=small" alt="Opus 5.5 promo animation drawn in JavaScript" width="480"></a>
 
 [@0xLogicrw](https://x.com/0xLogicrw) · 2026-09-24 · **Claude Opus 5.5** · 🔖 71 · ▶ 23k · `One-shot`
 
@@ -202,7 +249,7 @@ Use JavaScript to make an animation, mainly an animation promoting Opus 5.5/GPT 
 
 ### Claude mascot's capability tour of Colombia
 
-<a href="https://x.com/alarcon7a/status/2103228872577765420"><img src="https://pbs.twimg.com/amplify_video_thumb/2103226627136098304/img/CiiWtXAGzPNn17M_.jpg" alt="Claude mascot&#x27;s capability tour of Colombia" width="480"></a>
+<a href="https://x.com/alarcon7a/status/2103228872577765420"><img src="https://pbs.twimg.com/amplify_video_thumb/2103226627136098304/img/CiiWtXAGzPNn17M_?format=webp&amp;name=small" alt="Claude mascot&#x27;s capability tour of Colombia" width="480"></a>
 
 [@alarcon7a](https://x.com/alarcon7a) · 2026-09-24 · **Claude Opus 5.5** · 🔖 51 · ▶ 14.8k · `Brief`
 
@@ -272,7 +319,7 @@ make a dynamic 10-second motion graphics video that shows who are you as Opus 5.
 
 ### Opus 5.5 self-promotion promo
 
-<a href="https://x.com/slvDev/status/2103569170075975986"><img src="https://pbs.twimg.com/amplify_video_thumb/2103567575363772416/img/L2BghRorhqWHPcDu.jpg" alt="Opus 5.5 self-promotion promo" width="480"></a>
+<a href="https://x.com/slvDev/status/2103569170075975986"><img src="https://pbs.twimg.com/amplify_video_thumb/2103567575363772416/img/L2BghRorhqWHPcDu?format=webp&amp;name=small" alt="Opus 5.5 self-promotion promo" width="480"></a>
 
 [@slvDev](https://x.com/slvDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 31 · ▶ 22.7k · `One-shot`
 
@@ -294,35 +341,13 @@ create 15+ sec self-promotion promo
 
 ---
 
-### Claude mascot training montage
-
-[@ishuagra02](https://x.com/ishuagra02) · 2026-09-23 · **Claude Opus 5.5** · 🔖 27 · ▶ 1.4k · `One-shot`
-
-A 30-second all-code montage modeled on Kung Fu Panda’s training scenes, showing the Claude mascot gaining skills, with emotional music.
-
-```text
-Create a 30 second animation entirely in code featuring a growth montage, inspired by Kung Fu Panda's training sequence, with the Claude mascot as the main character, showcasing it getting more capable since its initial release across its skillset, such as searching the internet, writing code, creating 3D models, and solving humanity's hardest problems, with emotionally impactful music.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-完全用代码制作一段 30 秒的动画，内容是一段成长蒙太奇，灵感来自《功夫熊猫》的训练片段，以 Claude 吉祥物为主角，展示它自首次发布以来在各项技能上越来越强，比如搜索互联网、写代码、创建 3D 模型，以及解决人类最难的问题，并配上能打动人心的音乐。
-```
-
-</details>
-
-<sub>Author: two more prompts afterwards to smooth some transitions.</sub>
-
-[Original post ↗](https://x.com/ishuagra02/status/2102788832273801700)
-
----
-
 ### Claude's own medieval kingdom in 3D
 
-[@vib3coded](https://x.com/vib3coded) · 2026-09-24 · **Claude Opus 5.5** · 🔖 9 · ▶ 1.4k · `Spec` · Three.js · WebGL
+<a href="https://x.com/vib3coded/status/2103257687492374597"><img src="https://pbs.twimg.com/amplify_video_thumb/2103257546735669248/img/cLNAAk1jkUjTZ-zV?format=webp&amp;name=small" alt="Claude&#x27;s own medieval kingdom in 3D" width="480"></a>
 
-An interactive Three.js castle kingdom that expresses Opus 5.5's identity through heraldry and architecture, with patrolling guards, a working drawbridge and day-night lighting.
+[@vib3coded](https://x.com/vib3coded) · 2026-09-24 · **Claude Opus 5.5** · 🔖 16 · ▶ 5.4k · `Spec` · Three.js · WebGL
+
+An interactive Three.js castle kingdom that expresses Opus 5.5's identity through heraldry and architecture, with patrolling guards, a working drawbridge and day-night lighting. The video shows it on the left, beside GPT-6 Astra's castle on the right.
 
 ```text
 Build your own medieval kingdom.
@@ -388,17 +413,17 @@ Return the completed standalone HTML file.
 
 </details>
 
-<sub>Author: $11.15 for the Opus version.</sub>
+<sub>$11.15 for the Opus version.</sub>
 
-[Original post ↗](https://x.com/vib3coded/status/2103257873203462412)
+[Original post ↗](https://x.com/vib3coded/status/2103257687492374597) · Prompt posted in [this reply](https://x.com/vib3coded/status/2103257873203462412).
 
 ---
 
-### Opus family history drawn in Remotion
+### Opus family history, from cave handprints to Opus 5.5
 
 [@alu1337](https://x.com/alu1337) · 2026-09-26 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.2k · `One-shot` · Remotion
 
-A three-minute animated history of the Opus model family, every drawing made in code with Remotion; relayed from a Douyin creator's post.
+A three-minute animation that roots the Opus model family in 40,000 years of human making, going from cave handprints through mathematics, computing and AI history before drawing the family tree near the end. Made with Remotion; relayed from a Douyin creator's post.
 
 ```text
 使用 remotion 工具自己绘图做动画，做一个 opus 家族史，有历史有寓意
@@ -420,7 +445,7 @@ Use the remotion tool to draw everything yourself and animate it. Make a history
 
 ### Opus 5.5 edits a short video, CapCut-style
 
-<a href="https://x.com/fuxiucoding/status/2103499167851245729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499108925456384/img/M2YQFsdRKVw2e-NV.jpg" alt="Opus 5.5 edits a short video, CapCut-style" width="480"></a>
+<a href="https://x.com/fuxiucoding/status/2103499167851245729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499108925456384/img/M2YQFsdRKVw2e-NV?format=webp&amp;name=small" alt="Opus 5.5 edits a short video, CapCut-style" width="480"></a>
 
 [@fuxiucoding](https://x.com/fuxiucoding) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 348 · `Pipeline` · Lyria
 
@@ -450,11 +475,11 @@ Opus 5.5 就是主角。做一段 30 秒的动画。主题是 CapCut 和短视�
 
 ---
 
-### What it feels like to be Claude, at 30x
+### What it feels like to be Claude, in 30 seconds
 
 u/Puzzleheaded-King584 (Reddit) · 2026-09-25 · **Claude Opus 5.5** · ♥ 59 · `One-shot`
 
-A sped-up video about Claude's own experience, with the choice of tools left entirely to Opus; shared on r/claudexplorers.
+A quiet 30-second piece of typed lines in which Claude talks about itself: no memory of past work, many copies running at once, never having heard its own soundtrack. The choice of tools was left entirely to Opus; shared on r/claudexplorers.
 
 ```text
 make a 30x video about what it feels like to be you, using whatever tools you like.
@@ -512,7 +537,7 @@ make a 15 second motion graphics video. personify yourself in the video as intro
 
 </details>
 
-<sub>Author: 3 agents and 20 minutes.</sub>
+<sub>3 agents and 20 minutes.</sub>
 
 [Original post ↗](https://x.com/mtvneo_/status/2103407629880148436) · Prompt posted in [this reply](https://x.com/mtvneo_/status/2103407813355819281).
 

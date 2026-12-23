@@ -1,4 +1,4 @@
-# HappyHorse（HappyHorse）
+# HappyHorse
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/happyhorse.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=happyhorse&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 3–15 秒 |
 | **分辨率** | 480p / 720p / 1080p，24 帧 |
 | **声音** | 和画面一起生成 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 改视频用的是 1.0 模型：输入 3–60 秒，输出 3–15 秒。happyhorse.com 会弹出升级提示，引导去 HappyWan。
 
@@ -48,7 +48,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **台词加引号、写清谁说，声音放在最后一句。**
 
@@ -64,16 +64,16 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 [HappyHorse ↗](https://www.happyhorse.com)
 
-## 社区案例（11）
+## 社区案例（16）
 
-### 🎬 叙事短片与电影感
+### 🎬 故事与短片
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1UUGE6vExp/"><img src="https://i0.hdslb.com/bfs/archive/ba1358eca582c9a59ed5d2f2a4d2bf6b7d66f6a6.jpg@640w.webp" alt="父子逃离诡异海面的动画剧集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1uuge6vexp&amp;lang=zh">父子逃离诡异海面的动画剧集</a></b><br><sub>HappyHorse · @枺枺布布 · 🔖 1.6k</sub><br>原创厚涂动画剧集第一集，设定在 2050 年：海风停了、仪器失灵，父亲带着儿子赶回码头接妈妈。用 HappyHorse 制作。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv12vby6cekb&amp;lang=zh">快乐小马演示七种高阶运镜</a></b><br><sub>HappyHorse 1.1 · @AIGC作业本NO1 · 🔖 649</sub><br>逐个讲太空穿越、英雄环绕、摇臂揭示、FPV 俯冲等七种运镜，展示对应提示词，以及在 HappyHorse 里上传角色参考图的做法。</td><td width="33%" valign="top"><a href="https://x.com/AIwithJessica/status/2079355561599226113"><img src="https://pbs.twimg.com/amplify_video_thumb/2079355458398396416/img/IDVISZwvZ3Ujbq9c.jpg" alt="石像苏醒抢球，踢出一场神话大战" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithjessica-226113&amp;lang=zh">石像苏醒抢球，踢出一场神话大战</a></b><br><sub>HappyHorse 1.1 · @AIwithJessica · 🔖 90</sub><br>沉睡的石像活过来抢球，球飞过山峦和海滨城市，球场比赛变成一场神话对决。静帧用 VivaReel 的图像模型生成，再用 HappyHorse 1.1 做动态，流程和提示词在评论区。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=manualdeia-189432&amp;lang=zh">90 年代日漫风少年决战机械巨兽</a></b><br><sub>HappyHorse 1.1 · @manualdeia · 🔖 1</sub><br>四段 15 秒的戏：少年提着自制长矛走过废墟海岸、淹水地铁和天台，最后冲向巨型机器。先用 GPT Image 2.6 出角色设定图和各场首帧，再交给 Happy Horse 1.1 按参考生成，配套长文讲了全过程。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1UUGE6vExp/"><img src="https://i0.hdslb.com/bfs/archive/ba1358eca582c9a59ed5d2f2a4d2bf6b7d66f6a6.jpg@640w.webp" alt="父子逃离诡异海面的动画剧集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1uuge6vexp&amp;lang=zh">父子逃离诡异海面的动画剧集</a></b><br><sub>HappyHorse · @枺枺布布 · 🔖 1.6k</sub><br>原创厚涂动画剧集第一集，设定在 2050 年：海风停了、仪器失灵，父亲带着儿子赶回码头接妈妈。用 HappyHorse 制作。</td><td width="33%" valign="top"><a href="https://x.com/GilangR90760584/status/2090475030379725022"><img src="https://pbs.twimg.com/amplify_video_thumb/2090470851879882752/img/wrFw9Kln3s0K70QX?format=webp&amp;name=small" alt="《最后一幅画》金色油画感爱情短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gilangr90760584-725022&amp;lang=zh">《最后一幅画》金色油画感爱情短片</a></b><br><sub>HappyHorse 1.1 · @GilangR90760584 · ♥ 13</sub><br>用 HappyHorse 做的两分多钟短片：一个女人够不到太阳，就把阳光下的世界画下来。全片靠暖色逆光特写、林间场景和字幕台词推进。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2049377314664816844"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2049377271753113601/pu/img/bwdx736S8lQ_zOWm.jpg" alt="蚂蚁排成爱心，答谢喂糖的小女孩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-816844&amp;lang=zh">蚂蚁排成爱心，答谢喂糖的小女孩</a></b><br><sub>HappyHorse 1.0 · @Just_sharon7 · 🔖 1</sub><br>微距小故事：蚂蚁发现糖果，叫来整队蚁群搬运；旁边的小女孩又放下一颗，蚂蚁们排成爱心道谢。用 HIX AI 上的 HappyHorse 1.0 生成，帖子里有逐镜头提示词。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/AIwithJessica/status/2079355561599226113"><img src="https://pbs.twimg.com/amplify_video_thumb/2079355458398396416/img/IDVISZwvZ3Ujbq9c?format=webp&amp;name=small" alt="石像苏醒抢球，踢出一场神话大战" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithjessica-226113&amp;lang=zh">石像苏醒抢球，踢出一场神话大战</a></b><br><sub>HappyHorse 1.1 · @AIwithJessica · 🔖 90</sub><br>沉睡的石像活过来抢球，球飞过山峦和海滨城市，球场比赛变成一场神话对决。静帧用 VivaReel 的图像模型生成，再用 HappyHorse 1.1 做动态，流程和提示词在评论区。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Bma1loFFlAE"><img src="https://i.ytimg.com/vi/Bma1loFFlAE/maxresdefault.jpg" alt="草原老牧马人与难驯野马" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-bma1lofflae&amp;lang=zh">草原老牧马人与难驯野马</a></b><br><sub>HappyHorse 1.1 · @GHOST ENGINE FILMS</sub><br>背景是十九世纪欧亚草原的一分钟历史短片，讲一位年迈牧马人和一匹驯不服的公马。用 Happy Horse 1.1 生成，作者着重呈现飘动的鬃毛、沙尘和衣料。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV12VbY6CEkb/"><img src="https://i1.hdslb.com/bfs/archive/873d0325bfe703bd85baed5d3479a772d21e5e34.jpg@640w.webp" alt="快乐小马演示七种高阶运镜" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv12vby6cekb&amp;lang=zh">快乐小马演示七种高阶运镜</a></b><br><sub>HappyHorse 1.1 · @AIGC作业本NO1 · 🔖 649</sub><br>逐个讲太空穿越、英雄环绕、摇臂揭示、FPV 俯冲等七种运镜，展示对应提示词，以及在 HappyHorse 里上传角色参考图的做法。</td>
 </tr>
 </table>
 
@@ -81,7 +81,10 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Stonic_AI/status/2071462018599862334"><img src="https://pbs.twimg.com/amplify_video_thumb/2071461251335757824/img/gvJ_dF1Va4PjE69e.jpg" alt="旋转木马脱缰而出，化身飞龙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stonic_ai-862334&amp;lang=zh">旋转木马脱缰而出，化身飞龙</a></b><br><sub>HappyHorse · @Stonic_AI · 🔖 14</sub><br>旋转木马上的木马跳下转台，在雷电里奔跑，化身飞龙和带翼神马。这是在 Pollo AI 上用 HappyHorse 做的挑战赛作品，分镜图只用来定镜头顺序，帖子里有按秒分段的提示词。</td><td width="33%" valign="top"><a href="https://x.com/liluocheng13/status/2099025919335874938"><img src="https://pbs.twimg.com/amplify_video_thumb/2099025799508860928/img/4M5fJkRBsKbZxZpY.jpg" alt="红衣女侠踏水飞掠喀斯特河谷" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liluocheng13-874938&amp;lang=zh">红衣女侠踏水飞掠喀斯特河谷</a></b><br><sub>HappyHorse 1.0 · @liluocheng13 · 🔖 9</sub><br>红白古装女侠在喀斯特群峰和瀑布之间贴着水面飞掠，花瓣飘落。作者称后来拿同一段纯文字提示词在 Seedance、可灵和万相上重跑，都不如当初 HappyHorse 1.0 这版；提示词全文在帖里。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4pKFjO1cjVY"><img src="https://i.ytimg.com/vi/4pKFjO1cjVY/maxresdefault.jpg" alt="快递员一路狂奔穿越五种电影世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4pkfjo1cjvy&amp;lang=zh">快递员一路狂奔穿越五种电影世界</a></b><br><sub>HappyHorse 1.1 · @Douglas Clemens</sub><br>15 秒追逐里，穿红色外套的快递员和发光信封始终不变，周围世界从现代街道一路切到黑色电影、西部小镇、赛博朋克和奇幻城堡。用 Happy Horse 官网的 1.1 模型生成。</td><td width="33%" valign="top"><a href="https://x.com/Stonic_AI/status/2071462018599862334"><img src="https://pbs.twimg.com/amplify_video_thumb/2071461251335757824/img/gvJ_dF1Va4PjE69e?format=webp&amp;name=small" alt="旋转木马脱缰而出，化身飞龙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stonic_ai-862334&amp;lang=zh">旋转木马脱缰而出，化身飞龙</a></b><br><sub>HappyHorse · @Stonic_AI · 🔖 14</sub><br>旋转木马上的木马跳下转台，在雷电里奔跑，化身飞龙和带翼神马。这是在 Pollo AI 上用 HappyHorse 做的挑战赛作品，分镜图只用来定镜头顺序，帖子里有按秒分段的提示词。</td><td width="33%" valign="top"><a href="https://x.com/Zidanstudio777/status/2099025919335874938"><img src="https://pbs.twimg.com/amplify_video_thumb/2099025799508860928/img/4M5fJkRBsKbZxZpY?format=webp&amp;name=small" alt="红衣女侠踏水飞掠喀斯特河谷" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liluocheng13-874938&amp;lang=zh">红衣女侠踏水飞掠喀斯特河谷</a></b><br><sub>HappyHorse 1.0 · @Zidanstudio777 · 🔖 9</sub><br>红白古装女侠在喀斯特群峰和瀑布之间贴着水面飞掠，花瓣飘落。作者称后来拿同一段纯文字提示词在 Seedance、可灵和万相上重跑，都不如当初 HappyHorse 1.0 这版；提示词全文在帖里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Diplomeme/status/2087122563667575162"><img src="https://pbs.twimg.com/amplify_video_thumb/2087121144738697216/img/gdVXJaR9gHTH3Rdx?format=webp&amp;name=small" alt="手机随拍视角：海盗强攻英军战舰" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diplomeme-575162&amp;lang=zh">手机随拍视角：海盗强攻英军战舰</a></b><br><sub>HappyHorse 1.1 · @Diplomeme · 🔖 7</sub><br>晃动的手持画面把人拽进海盗跳帮现场：炮烟弥漫、近身缠斗，军官扶着船舷望着海盗撤走。这支一分多钟的短片用 Happy Horse 1.1 生成。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -89,7 +92,15 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2085703762933436632"><img src="https://pbs.twimg.com/amplify_video_thumb/2085703289014820864/img/-bUctPJ8i6LxLi_P.jpg" alt="旧手机质感：海边车站等车自拍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-436632&amp;lang=zh">旧手机质感：海边车站等车自拍</a></b><br><sub>HappyHorse 1.1 · @Just_sharon7 · 🔖 29</sub><br>阳光下的海边公交站，年轻女子看了看时刻表，切到自拍对着镜头说韩语。HappyHorse 1.1 只拿一张参考图锁脸，帖内长提示词要求做出老款 iPhone 手持拍摄的感觉。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Just_sharon7/status/2085703762933436632"><img src="https://pbs.twimg.com/amplify_video_thumb/2085703289014820864/img/-bUctPJ8i6LxLi_P?format=webp&amp;name=small" alt="旧手机质感：海边车站等车自拍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=just_sharon7-436632&amp;lang=zh">旧手机质感：海边车站等车自拍</a></b><br><sub>HappyHorse 1.1 · @Just_sharon7 · 🔖 29</sub><br>阳光下的海边公交站，年轻女子看了看时刻表，切到自拍对着镜头说韩语。HappyHorse 1.1 只拿一张参考图锁脸，帖内长提示词要求做出老款 iPhone 手持拍摄的感觉。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 MV 与歌词动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=ySVWS404J6M"><img src="https://i.ytimg.com/vi/ySVWS404J6M/maxresdefault.jpg" alt="报纸纸片拼成的男孩梦境 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-ysvws404j6m&amp;lang=zh">报纸纸片拼成的男孩梦境 MV</a></b><br><sub>HappyHorse · @BRAINBUSTER TV</sub><br>MV 短片里的男孩和整个世界都用报纸、杂志和纸板碎片做成，他飘过纸飞机和巨大钟面。作者说几乎全部画面在 TapNow 上用 Happy Horse 生成，总共约四小时，配乐用 Suno。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -105,7 +116,7 @@ A night-market noodle stall, steam rising under a string of bare bulbs. The cook
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/umesh_ai/status/2081765644064985375"><img src="https://pbs.twimg.com/amplify_video_thumb/2081763647085559808/img/GdjwVUH0UwMlkovK.jpg" alt="情景剧换掉三个角色和整个布景" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-985375&amp;lang=zh">情景剧换掉三个角色和整个布景</a></b><br><sub>HappyHorse · @umesh_ai · 🔖 17</sub><br>视频改视频实测：一段情景剧原片，加三张角色参考图、一张场景图和一段文字。HappyHorse 换掉三个人和整个房间，目标是保留原片的动作和节奏，上下对照可看效果。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/umesh_ai/status/2081765644064985375"><img src="https://pbs.twimg.com/amplify_video_thumb/2081763647085559808/img/GdjwVUH0UwMlkovK?format=webp&amp;name=small" alt="情景剧换掉三个角色和整个布景" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-985375&amp;lang=zh">情景剧换掉三个角色和整个布景</a></b><br><sub>HappyHorse · @umesh_ai · 🔖 17</sub><br>视频改视频实测：一段情景剧原片，加三张角色参考图、一张场景图和一段文字。HappyHorse 换掉三个人和整个房间，目标是保留原片的动作和节奏，上下对照可看效果。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

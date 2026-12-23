@@ -1,4 +1,4 @@
-# PixVerse（PixVerse）
+# PixVerse
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/pixverse.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=pixverse&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 3–60 秒（60 秒为测试版） |
 | **分辨率** | 480p、720p、1080p、2K |
 | **声音** | 对白、配乐、音效，支持多种语言 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 PixVerse 另有实时世界模型 R2（2026-09-22），用提示词和 WASD 键操控。官方提示词指南写的是 V7 预览版。V7 带参考视频时，输入和输出时长都计费。
 
@@ -49,7 +49,7 @@ PixVerse 另有实时世界模型 R2（2026-09-22），用提示词和 WASD 键�
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **时间段加起来正好 12 秒，产品单独配参考图。**
 
@@ -274,13 +274,19 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 
 <sub>[PixVerse skills](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/skills/capabilities/seedance-prompt-optimize.md) · [MIT](https://github.com/PixVerseAI/skills/blob/eafb0eab6860a3da34c14788c59259897b061028/LICENSE) · 版权归 PixVerse（MIT）；提示词从命令示例和表格中原样摘录，部分写给 PixVerse 上提供的其他模型（Seedance）。另附中文翻译。</sub>
 
-## 社区案例（7）
+## 社区案例（13）
 
-### 🎬 叙事短片与电影感
+### 🎬 故事与短片
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/yangleiocx3/status/2132754511789756522"><img src="https://pbs.twimg.com/amplify_video_thumb/2132753229003796481/img/4_xJaVo9J5Mb1Oyw.jpg" alt="十二幅水墨画拍成武侠短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangleiocx3-756522&amp;lang=zh">十二幅水墨画拍成武侠短片</a></b><br><sub>PixVerse 7 · @yangleiocx3 · 🔖 12</sub><br>泼墨江湖里一老一少、一缕红绸，全片就一句两个字的话，相隔六十年各说一次。作者用十二幅水墨画作素材，靠 PixVerse V7 做出 32 秒短片，结尾人声直接用模型生成的。</td><td width="33%" valign="top"><a href="https://x.com/lb1800/status/2132666328704340224"><img src="https://pbs.twimg.com/amplify_video_thumb/2132664843509669888/img/nR3sF4h5Z4MNK_X4.jpg" alt="一个长镜头讲完母子半生" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lb1800-340224&amp;lang=zh">一个长镜头讲完母子半生</a></b><br><sub>PixVerse 7 · @lb1800 · 🔖 16</sub><br>秋日操场上，男孩在母亲身边一点点长大，最后只剩一位老人独自站着，全程没有一句台词。PixVerse V7 一次生成 60 秒一镜到底动画，约 20 分钟出片，完整提示词放在评论区。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=allaaisling-784678&amp;lang=zh">发光圆环与藏满飞行器的机库</a></b><br><sub>PixVerse 7 · @AllaAisling · 🔖 75</sub><br>一分钟科幻悬疑短片：失联80年后，她看见窗里出现一只手；发光圆环、机械爪和整墙被收藏的飞行器接连登场。用PixVerse V7制作。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=3oIooeXxnFw"><img src="https://i.ytimg.com/vi/3oIooeXxnFw/maxresdefault.jpg" alt="斗拱机关世界里的跨画风冒险" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-3oiooexxnfw&amp;lang=zh">斗拱机关世界里的跨画风冒险</a></b><br><sub>PixVerse 7 · @lucia-AIGC</sub><br>原创奇幻冒险：斗拱榫卯化作巨型机关世界，解谜追逐之间，真人、3D动画和描金二维画风来回切换。作者Lucia Lu用抢先体验版的PixVerse V7制作。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=l1NnXqz6Z1Q"><img src="https://i.ytimg.com/vi/l1NnXqz6Z1Q/maxresdefault.jpg" alt="蓝月亮：月球兄妹的星际乡愁" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-l1nnxqz6z1q&amp;lang=zh">蓝月亮：月球兄妹的星际乡愁</a></b><br><sub>PixVerse 7 · @青山飞尘</sub><br>短片借一个AI的视角，讲人类向深空迁徙中一对普通兄妹的离别与思乡：在月球出生的孩子，哪里才算家？用PixVerse V7制作。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2133691358560858497"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133691312889049088/pu/img/YGIGfqSz47NLuxoG?format=webp&amp;name=small" alt="一只瓷鸟串起七种情绪变化" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-858497&amp;lang=zh">一只瓷鸟串起七种情绪变化</a></b><br><sub>PixVerse 7 · @AmirMushich · 🔖 8</sub><br>同一位女子一分钟内经历七种情绪，场景风格跟着变，有水彩晕染、剧场座椅腾空，一只小瓷鸟始终在场。作者用PixVerse V7展示情绪变化中脸部依然一致。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=nnGY6NfQlTc"><img src="https://i.ytimg.com/vi/nnGY6NfQlTc/hqdefault.jpg" alt="立体书纸偶的无声爱情故事" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-nngy6nfqltc&amp;lang=zh">立体书纸偶的无声爱情故事</a></b><br><sub>PixVerse 7 · @Midvx77</sub><br>无对白的立体书短片，跟着一对恋人走过四季直到白头，一条绯红丝带书签串起回忆。用PixVerse V7制作，作者附了项目画布链接。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=xWk9zcWs2ss"><img src="https://i.ytimg.com/vi/xWk9zcWs2ss/maxresdefault.jpg" alt="冷色调黑色电影风金库劫案" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-xwk9zcws2ss&amp;lang=zh">冷色调黑色电影风金库劫案</a></b><br><sub>PixVerse 6 · @AI VIDEOS</sub><br>三人限时金库劫案的冷调惊悚短片，气质致敬电影《盗火线》。首帧用Nano Banana出图，PixVerse V6生成动态，旁白用ElevenLabs，Filmora剪辑。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1ALxc6GEBp/"><img src="https://i0.hdslb.com/bfs/archive/8fc114510faf6a5d908b397709c6630018918f63.jpg@640w.webp" alt="被红衣女人缠到天亮的一夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1alxc6gebp&amp;lang=zh">被红衣女人缠到天亮的一夜</a></b><br><sub>PixVerse · @TACO两面性 · 🔖 436</sub><br>约六分钟的恐怖短片，讲被红衣女人缠上的一夜，画面大多藏在暗处。用 PixVerse 制作。</td><td width="33%" valign="top"><a href="https://x.com/cfryant/status/2132875384622399779"><img src="https://pbs.twimg.com/amplify_video_thumb/2132874502098882560/img/FTj9tcGQ354W7ulj?format=webp&amp;name=small" alt="60秒一镜到底的复古对话戏" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cfryant-399779&amp;lang=zh">60秒一镜到底的复古对话戏</a></b><br><sub>PixVerse 7 · @cfryant · 🔖 5</sub><br>镜头跟着几位西装人物从人头攒动的大厅走进办公室，60秒一镜到底还带对白。作者首测PixVerse V7，在fal上跑720p花了4.26美元，并提醒台词塞太多容易念错。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -288,15 +294,7 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/byMirum/status/2133223379981258974"><img src="https://pbs.twimg.com/amplify_video_thumb/2133222213729796096/img/DUXPiLCx2Fl0hpeU.jpg" alt="小船旁海怪一个吞一个" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bymirum-258974&amp;lang=zh">小船旁海怪一个吞一个</a></b><br><sub>PixVerse 7 · @byMirum · 🔖 112</sub><br>暴风海面上，鲨鱼先被大章鱼怪抓走，章鱼怪又进了海蛇嘴里，最后巨鲸把它们一口吞下；小船始终没挪窝，雾里还有一个家伙正盯着它。作者在 PixVerse V7 提示词里按秒标出每只怪物的登场时间。</td><td width="33%" valign="top"><a href="https://x.com/ChatGptAstra/status/2132786932635627568"><img src="https://pbs.twimg.com/amplify_video_thumb/2132785008058552320/img/u01KQewx70BnaYLw.jpg" alt="雨夜小巷里雨伞对长刀的打斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chatgptastra-627568&amp;lang=zh">雨夜小巷里雨伞对长刀的打斗</a></b><br><sub>PixVerse 7 · @ChatGptAstra · 🔖 34</sub><br>潮湿的小巷里，一男一女持械过招，镜头几次换角度。作者说只用一段提示词加一张参考图，PixVerse V7 约 6 分钟就生成了这段 30 秒打戏。</td><td width="33%"></td>
-</tr>
-</table>
-
-### 🎤 口播、UGC 与 Vlog
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://x.com/Pluvio9yte/status/2132658235547251051"><img src="https://pbs.twimg.com/amplify_video_thumb/2132658205671215104/img/NK4lD8djJRqrL8Bq.jpg" alt="一张人像生成海岸旅拍短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pluvio9yte-251051&amp;lang=zh">一张人像生成海岸旅拍短片</a></b><br><sub>PixVerse 7 · @Pluvio9yte · 🔖 8</sub><br>女生从白天的海崖一路走到入夜的水边，长相和衣服基本没变。作者把 9 个分镜、台词和环境声写进一条提示词，配一张人像参考，用 PixVerse V7 出了 20 秒 1080p 成片，约 5 分钟、320 积分。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/ChatGptAstra/status/2132786932635627568"><img src="https://pbs.twimg.com/amplify_video_thumb/2132785008058552320/img/u01KQewx70BnaYLw?format=webp&amp;name=small" alt="雨夜小巷里雨伞对长刀的打斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chatgptastra-627568&amp;lang=zh">雨夜小巷里雨伞对长刀的打斗</a></b><br><sub>PixVerse 7 · @ChatGptAstra · 🔖 34</sub><br>潮湿的小巷里，一男一女持械过招，镜头几次换角度。作者说只用一段提示词加一张参考图，PixVerse V7 约 6 分钟就生成了这段 30 秒打戏。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/1971230761173828065"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1971230737773805568/pu/img/olicNY9HCjE-UHiJ?format=webp&amp;name=small" alt="八个视频模型比拼山路飙车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-828065&amp;lang=zh">八个视频模型比拼山路飙车</a></b><br><sub>Wan 2.5 · @HBCoop_ · 🔖 466</sub><br>九宫格里是同一句第一视角飙车提示词跑出的摩托画面（Seedance 那格变成了跟拍视角），分别来自 Wan 2.5、可灵 2.5、Luma Ray3、Veo 3、Seedance Pro、Hailuo 02、Runway Gen-4 和 PixVerse 5，每个最多跑 4 次。提示词就印在画面正中。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -304,7 +302,7 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg" alt="一个滑板少年连换九种画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226&amp;lang=zh">一个滑板少年连换九种画风</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3?format=webp&amp;name=small" alt="一个滑板少年连换九种画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226&amp;lang=zh">一个滑板少年连换九种画风</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -312,7 +310,7 @@ In @video1, add [element] at [requested place/time]; preserve [unchanged content
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/checheluna3/status/2132741409426010358"><img src="https://pbs.twimg.com/amplify_video_thumb/2132741353373368320/img/mH2s7X0CGoS33MLx.jpg" alt="僵尸发型师做出完美发型" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=checheluna3-010358&amp;lang=zh">僵尸发型师做出完美发型</a></b><br><sub>PixVerse 7 · @checheluna3 · 🔖 295</sub><br>顾客让一位僵尸发型师洗头做造型，手艺意外地好，最后两人来了张圣诞自拍。竖屏视频用 PixVerse V7 生成，提示词思路受另一位创作者启发。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/checheluna3/status/2132741409426010358"><img src="https://pbs.twimg.com/amplify_video_thumb/2132741353373368320/img/mH2s7X0CGoS33MLx?format=webp&amp;name=small" alt="僵尸发型师做出完美发型" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=checheluna3-010358&amp;lang=zh">僵尸发型师做出完美发型</a></b><br><sub>PixVerse 7 · @checheluna3 · 🔖 295</sub><br>顾客让一位僵尸发型师洗头做造型，手艺意外地好，最后两人来了张圣诞自拍。竖屏视频用 PixVerse V7 生成，提示词思路受另一位创作者启发。</td><td width="33%" valign="top"><a href="https://x.com/aziz4ai/status/1962750851623116913"><img src="https://pbs.twimg.com/amplify_video_thumb/1962750687948713984/img/t1721uvCQziJTWkd?format=webp&amp;name=small" alt="一只黑盘一镜换遍各色美食" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aziz4ai-116913&amp;lang=zh">一只黑盘一镜换遍各色美食</a></b><br><sub>PixVerse 5 · @aziz4ai · 🔖 270</sub><br>先让 Nano Banana 固定同一只黑盘、只换菜品，再用 PixVerse V5 的转场把静图连成一个俯拍长镜，步骤和提示词写在串推里。</td><td width="33%"></td>
 </tr>
 </table>
 

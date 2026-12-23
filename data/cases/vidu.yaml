@@ -1,36 +1,4 @@
 entries:
-- id: framer_x-565503
-  model: vidu
-  version: Q3
-  category: action
-  mode: image
-  access: none
-  title: Red-Caped Fighter Under a Crimson Sky
-  title_zh: 血色天空下的红披风战士
-  url: https://x.com/Framer_X/status/2030279570759565503
-  author: Framer_X
-  author_name: Framer 🇱🇹
-  platform: x
-  date: '2026-03-07'
-  description: Dark anime shots of a fierce fighter, forked lightning and a red wasteland, made from one input image and prompt by Vidu Q3 on top and Sora 2 below.
-  description_zh: 暗黑动画风的镜头：怒目战士、分叉闪电和赤红荒原。同一张输入图和同一条提示词，上半屏是 Vidu Q3，下半屏是 Sora 2。
-  styles:
-  - anime
-  - fantasy
-  techniques:
-  - reference
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2030264181828816896/img/Uj-VP9t7riACik5J.jpg
-    video: https://video.twimg.com/amplify_video/2030264181828816896/vid/avc1/320x322/mXkdcReJzLz1HLHc.mp4?tag=21
-    duration: 10
-    width: 2100
-    height: 2122
-    video_hd: https://video.twimg.com/amplify_video/2030264181828816896/vid/avc1/720x726/XwhU2Ljh1uGq2jWM.mp4?tag=21
-  metrics:
-    bookmarks: 84
-    likes: 148
-    views: 12746
 - id: korgamiai-411729
   model: vidu
   version: Q4
@@ -44,8 +12,10 @@ entries:
   author_name: Korgami AI
   platform: x
   date: '2026-12-08'
-  description: A tight shot of a silver-haired character with a skull mask levelling a pistol, used to compare Vidu Q4 Preview at 2K and 720p. The prompt is in a pinned comment, and the creator admits the gun never fired.
-  description_zh: 头戴骷髅面具的银发角色举枪对准镜头，用来对比 Vidu Q4 Preview 的 2K 与 720p。提示词在置顶评论里，作者也坦言那一枪没打出来。
+  description: A tight shot of a silver-haired character with a skull mask levelling a pistol and firing at the end, used to compare Vidu Q4 Preview at 2K and 720p. The prompt is in a pinned comment; the creator's complaint that the gun failed to fire applies to the post's other take.
+  description_zh: 头戴骷髅面具的银发角色举枪对准镜头、结尾开了枪，用来对比 Vidu Q4 Preview 的 2K 与 720p。提示词在置顶评论里；作者抱怨枪没打响，说的是帖子里另一条成片。
+  craft: Animate one still with a slow circling push toward the gun, add breathing and drifting cloth, and finish on a muzzle flash that cuts to black.
+  craft_zh: 用一张静图起步，镜头绕着慢慢推向枪口，配上呼吸和披风飘动的小动作，结尾开火一闪、画面变黑。
   styles:
   - anime
   quality: 3
@@ -256,3 +226,563 @@ entries:
     bookmarks: 972
     likes: 284
     views: 9141
+- id: bili-bv1ygcwbiead
+  model: vidu
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Monochrome goddess myth as darkness swallows a universe
+  title_zh: 黑白神话：黑暗缠住星河的终战
+  url: https://www.bilibili.com/video/BV1YgCwBiEad/
+  author: 柔树特效
+  author_name: 柔树特效
+  platform: bilibili
+  date: '2025-11-10'
+  description: 'Episode ten of the creator''s twelve-gods saga, in glowing black and white: a devouring spirit smothers a universe and a fallen deity offers its remains to summon a creator. Storyboarded in Midjourney, animated in Vidu and finished in After Effects.'
+  description_zh: 《十二神载》第十集，全程黑白辉光线条：噬灵把一片宇宙拖进黑暗，陨落的神明用自己的残躯设祭，召唤创世神降临。Midjourney 出分镜，PS 与 AE 修图，Vidu 生成，最后逐帧再修。
+  craft: Retouch storyboard stills by hand before animating them, then repair broken details in After Effects afterwards.
+  craft_zh: 分镜图先手工修好再喂给视频模型，生成后在 AE 里把穿帮补掉。
+  styles:
+  - anime
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - midjourney
+  - after-effects
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1YgCwBiEad/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/68e04f2ffb3b5a0f937c6222b8d357603958ee05.jpg@640w.webp
+    duration: 40
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 24014
+    likes: 68107
+    views: 247346
+- id: bili-bv13pbfzceix
+  model: vidu
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Monochrome god war ends in eternal night
+  title_zh: 黑白神战：暗神得胜永夜降临
+  url: https://www.bilibili.com/video/BV13pbfzCEix/
+  author: 柔树特效
+  author_name: 柔树特效
+  platform: bilibili
+  date: '2025-07-23'
+  description: 'Episode three of the twelve-gods saga: the endless war between a good and a dark god ends with darkness winning and a universe renamed Eternal Night. Midjourney storyboards, retouched in Photoshop and After Effects, then animated in Vidu.'
+  description_zh: 《十二神载》第三集 MV：善神与暗神的漫长争斗以暗神胜出收场，这方宇宙从此改叫永夜。分镜用 Midjourney 画，经 PS、AE 修整后交给 Vidu。
+  craft: Committing to pure black, white and glow lets extremely busy shots cut together as one world.
+  craft_zh: 全片只用黑白加辉光，再繁复的画面剪在一起也像同一个世界。
+  styles:
+  - anime
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - midjourney
+  - after-effects
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV13pbfzCEix/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/bae0c672daba749f6831b35de6cf4d7bd9546b43.jpg@640w.webp
+    duration: 41
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 13367
+    likes: 34801
+    views: 143108
+- id: bili-bv1syjtzreqb
+  model: vidu
+  version: ''
+  category: story
+  mode: refs
+  access: none
+  title: Anime episode ponders observers and endless pi
+  title_zh: 动画第一话：观察者与圆周率
+  url: https://www.bilibili.com/video/BV1syJtzREQb/
+  author: 柔树特效
+  author_name: 柔树特效
+  platform: bilibili
+  date: '2025-05-20'
+  description: The first episode, about six and a half minutes, of an original series on an observer paradox. Characters were built as turnaround sheets, fed to Vidu as subjects, cleaned up in After Effects and scored with Suno and DeepSeek.
+  description_zh: 原创剧集《观察者悖论》开篇，约六分半。先做人物三视图，导入 Vidu 当主体参考逐镜生成，再用 AE 修补，音乐借助 DeepSeek 和 Suno。
+  craft: Lock every character with a turnaround sheet before generating shots, so a long episode stays consistent.
+  craft_zh: 开拍前先做好人物三视图当参考，几分钟的长片角色才不走样。
+  styles:
+  - anime
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - after-effects
+  - suno
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1syJtzREQb/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/2d47207e32ef7fe0111aa2d8736fca6734229bd8.jpg@640w.webp
+    duration: 392
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 7058
+    likes: 20383
+    views: 199351
+- id: bili-bv1o3vnz4evd
+  model: vidu
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Original anime mystery opens on an observer paradox
+  title_zh: 原创悬疑动画《观察者悖论》首集
+  url: https://www.bilibili.com/video/BV1o3VNz4EVd/
+  author: 柔树特效
+  author_name: 柔树特效
+  platform: bilibili
+  date: '2025-05-04'
+  description: The first episode of an original anime mystery, moving from questions in a stark white space to a police inquiry, with Chinese and Japanese subtitles. Generated with Vidu.
+  description_zh: 原创动画系列的第一话，从纯白空间里的发问转到警察上门问话，配中日双语字幕，画面用 Vidu 生成。
+  craft: Large white negative space and on-screen timestamps keep a brainy plot easy to follow.
+  craft_zh: 大面积留白加时间戳画面，让烧脑剧情看得清楚。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - dialogue
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1o3VNz4EVd/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/8473565c68ca50d70cb20a6a63e3e99caa065a9a.jpg@640w.webp
+    duration: 253
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 17454
+    likes: 12804
+    views: 201797
+- id: bili-bv1ifsr6me7i
+  model: vidu
+  version: Q4
+  category: explainer
+  mode: image
+  access: none
+  title: A woolly sheep explains the seven deadly sins
+  title_zh: 小绵羊带你认识七宗罪
+  url: https://www.bilibili.com/video/BV1ifsR6mE7i/
+  author: 叫我聪明羊羊
+  author_name: 叫我聪明羊羊
+  platform: bilibili
+  date: '2026-10-29'
+  description: A woolly sheep mascot unpacks the seven deadly sins through infographic cards, cosy room skits and big fantasy title reveals. Made with Vidu Q4.
+  description_zh: 一只毛茸茸的小羊用信息卡片、房间小剧场和奇幻大字标题讲解七宗罪，用 Vidu Q4 制作。
+  craft: One recurring mascot moving between flat infographics and painted fantasy scenes keeps an abstract list easy to follow.
+  craft_zh: 同一个吉祥物穿梭在扁平图表和奇幻场景之间，让抽象清单好懂好记。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - dialogue
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1ifsR6mE7i/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/13b600dc6cb4dd1593ee976e27a54e1c0df346d3.jpg@640w.webp
+    duration: 121
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 1537
+    likes: 3174
+    views: 81388
+- id: bili-bv1phpx6eey6
+  model: vidu
+  version: Q4
+  category: story
+  mode: refs
+  access: none
+  title: Cartoon pig and sheep build a borrowed-money empire
+  title_zh: 猪羊借钱炒地、一夜暴富又成空
+  url: https://www.bilibili.com/video/BV1PHpX6EEy6/
+  author: 叫我聪明羊羊
+  author_name: 叫我聪明羊羊
+  platform: bilibili
+  date: '2026-10-12'
+  description: A comic allegory where a sheep and a pig turn a single gold coin into a city of property bought on debt, until the boom empties out. The three-minute cartoon was made with Vidu Q4 Preview.
+  description_zh: 荒诞喜剧寓言：羊和猪靠一枚金币起家，借债买地盖出一座城，最后繁华散尽只剩空楼。约三分钟的动画用 Vidu Q4 Preview 制作。
+  craft: Cute mascots on a clear rise-and-collapse arc make an abstract debt bubble easy to follow.
+  craft_zh: 用可爱角色走一条「暴富到崩盘」的直线，抽象的债务泡沫一看就懂。
+  styles:
+  - illustration
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1PHpX6EEy6/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/eb647779447fd9fb349da507c9342b997a19549d.jpg@640w.webp
+    duration: 187
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 300
+    likes: 393
+    views: 92396
+- id: nbykos-770440
+  model: vidu
+  version: ''
+  category: game
+  mode: refs
+  access: none
+  title: Twin-tailed anime girl in a 2.5D night office
+  title_zh: 白发双马尾少女的 2.5D 动画试片
+  url: https://x.com/nbykos/status/2015904328234770440
+  author: nbykos
+  author_name: NOBU
+  platform: x
+  date: '2026-01-26'
+  description: A white-haired, twin-tailed anime girl lounges, sits and types in a dim office full of old computers, a flat-drawn character against a deeper room. The creator designed her with niji 7 and Nano Banana Pro, made the shots with Vidu's reference generation and took the music from Suno.
+  description_zh: 白发双马尾少女在摆满老式电脑的昏暗办公室里趴着、坐着、敲键盘，平涂角色配上偏立体的房间。角色用 niji 7 和 Nano Banana Pro 设计，镜头用 Vidu 的参考生视频功能做，音乐来自 Suno。
+  craft: Find a look with Midjourney style references, turn it into a Nano Banana Pro character sheet, then feed that to Vidu's reference generation.
+  craft_zh: 先用 Midjourney 的风格参考定下画风，再用 Nano Banana Pro 做成角色设定图，交给 Vidu 按参考生成。
+  styles:
+  - anime
+  - cg3d
+  techniques:
+  - reference
+  - soundtrack
+  tools:
+  - midjourney
+  - nano-banana
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/G_mZ7saaoAAJv9E.jpg
+    video: https://video.twimg.com/amplify_video/2015810558000500736/vid/avc1/480x270/ePN-uTzW7wjiE3l2.mp4?tag=21
+    duration: 59
+    width: 640
+    height: 360
+    video_hd: https://video.twimg.com/amplify_video/2015810558000500736/vid/avc1/1280x720/epLHxChsd1-sGHgB.mp4?tag=21
+  metrics:
+    bookmarks: 8400
+    likes: 24746
+    views: 705328
+- id: aiehon_aya-613117
+  model: vidu
+  version: Q3
+  category: social
+  mode: text
+  access: none
+  title: Schoolgirls duel with chopsticks over one drumstick
+  title_zh: 两个女生为一只鸡腿筷子大战
+  url: https://x.com/aiehon_aya/status/2018208718467613117
+  author: aiehon_aya
+  author_name: 妖精アーヤ
+  platform: x
+  date: '2026-02-02'
+  description: Two anime schoolgirls cross chopsticks in a shower of sparks, then stare down the single drumstick left on the plate. The creator made the 16-second multi-cut gag with Vidu Q3, sound effects included, for about 289 yen in under five minutes.
+  description_zh: 两个动漫女生筷子交锋、火花四溅，最后盯着盘里仅剩的一只鸡腿。作者用 Vidu Q3 生成这条 16 秒多镜头小短剧，自带音效，花了约 289 日元，不到五分钟。
+  craft: Build the gag around one tiny prize so every cut escalates the same fight.
+  craft_zh: 整段只抢一只鸡腿，每次切镜都在升级同一场冲突。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2018207031115792384/img/fmqN6TztBlZ5c_V1.jpg
+    video: https://video.twimg.com/amplify_video/2018207031115792384/vid/avc1/480x270/gVDqBqBBl-tbG6CK.mp4?tag=21
+    duration: 16
+    width: 1924
+    height: 1078
+    video_hd: https://video.twimg.com/amplify_video/2018207031115792384/vid/avc1/1284x720/xzTB4xEWTkmW2QX1.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 1213
+    likes: 3349
+    views: 399096
+- id: genel_ai-852281
+  model: vidu
+  version: Q2
+  category: story
+  mode: image
+  access: none
+  title: Painterly girl kneads dough and admires a croissant
+  title_zh: 油画笔触少女揉面做面包
+  url: https://x.com/genel_ai/status/1972619362738852281
+  author: genel_ai
+  author_name: GENEL | リアルなAI動画制作
+  platform: x
+  date: '2025-09-29'
+  description: A soft, brush-textured girl kneads bread and lifts a croissant in Vidu Q2's Cinematic mode. The creator says it kept the texture and natural movement that they could not get from Wan 2.5, Hailuo or PixVerse.
+  description_zh: 柔和笔触的少女揉面、捧起可颂，用 Vidu Q2 的 Cinematic 模式生成。作者说它保住了画面质感、动作也自然，试过 Wan 2.5、Hailuo 和 PixVerse 都做不到。
+  craft: When animating painterly art, judge models on whether brush texture survives motion instead of turning smooth and slippery.
+  craft_zh: 让厚涂插画动起来时，重点看笔触质感能不能保住，别变得滑溜溜的。
+  styles:
+  - illustration
+  - anime
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1972614091660578816/img/STAIw8AjzYiSgx3n.jpg
+    video: https://video.twimg.com/amplify_video/1972614091660578816/vid/avc1/480x270/voFUIOaxmy-7Jp7y.mp4?tag=21
+    duration: 11
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1972614091660578816/vid/avc1/1280x720/4Gdfnbwco5iDTWt4.mp4?tag=21
+  metrics:
+    bookmarks: 566
+    likes: 981
+    views: 58828
+- id: ryo05m-849188
+  model: vidu
+  version: Q3
+  category: action
+  mode: image
+  access: none
+  title: White-haired girl free-runs across a pastel clock city
+  title_zh: 白发少女在粉彩钟楼城跑酷
+  url: https://x.com/ryo05m/status/2018293345072849188
+  author: ryo05m
+  author_name: Ryo@AI動画×AIツール紹介
+  platform: x
+  date: '2026-02-02'
+  description: A hoodie-wearing anime girl sprints over rooftops, sails along a rainbow past a clock tower and darts down a patchwork alley. The creator's Vidu Q3 parkour test kept the art style intact, with dialogue and sound effects.
+  description_zh: 穿卫衣的动漫少女飞奔过屋顶，沿彩虹掠过钟楼，又钻进拼花小巷。作者用 Vidu Q3 测试激烈跑酷，画风几乎没崩，台词和音效也一并生成。
+  craft: 'Stress-test a model with parkour: big, fast motion quickly exposes any drift in character design.'
+  craft_zh: 拿跑酷做压力测试，大幅快速动作最容易暴露角色画风走样。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - camera
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2018293275103580161/img/dt3MrnPMDb1dObwQ.jpg
+    video: https://video.twimg.com/amplify_video/2018293275103580161/vid/avc1/480x270/vJxK9FA2yvRaziao.mp4?tag=21
+    duration: 16
+    width: 2568
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2018293275103580161/vid/avc1/1284x720/FrDpEdGckbxcKBWf.mp4?tag=21
+  metrics:
+    bookmarks: 496
+    likes: 1099
+    views: 112579
+- id: genel_ai-128985
+  model: vidu
+  version: Q2
+  category: story
+  mode: image
+  access: none
+  title: Sketch-style office worker's day comes to life
+  title_zh: 速写风上班族女子的一天
+  url: https://x.com/genel_ai/status/1971532122059128985
+  author: genel_ai
+  author_name: GENEL | リアルなAI動画制作
+  platform: x
+  date: '2025-09-26'
+  description: A loose line-art woman sips coffee at her desk, walks by and unwinds in a bath, animated with Vidu Q2's Cinematic mode, which the creator says puts keeping the drawing style first.
+  description_zh: 速写线稿风的女子伏案喝咖啡、起身走动、泡澡放松，用 Vidu Q2 的 Cinematic 模式动起来。作者认为这个模式最优先保住画风一致。
+  craft: Keep a choppy, hand-drawn frame rhythm so animated sketches don't drift into a CG look.
+  craft_zh: 保留一格一格的手绘节奏，线稿动起来才不会冒出 CG 味。
+  styles:
+  - illustration
+  - anime
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1971531685901873152/img/8v2YLTyHzoOTr6AZ.jpg
+    video: https://video.twimg.com/amplify_video/1971531685901873152/vid/avc1/480x270/VJx6Wzz5Nodwwf2m.mp4?tag=21
+    duration: 13
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1971531685901873152/vid/avc1/1280x720/lNyarqVvnK6GNOR8.mp4?tag=21
+  metrics:
+    bookmarks: 440
+    likes: 658
+    views: 40247
+- id: seiiiiiiiiiiru-435954
+  model: vidu
+  version: Q3
+  category: story
+  mode: image
+  access: none
+  title: Woodblock-style calligrapher seen from shifting angles
+  title_zh: 浮世绘风书法家的多角度运镜
+  url: https://x.com/seiiiiiiiiiiru/status/2017025846205435954
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2026-01-30'
+  description: An illustrated calligrapher in a kimono is framed from a brush close-up to a high view of the whole scroll. The creator shows that Vidu Q3 can steer camera angles, not only cuts.
+  description_zh: 穿和服的书法家俯身挥毫，画面从笔尖特写转到俯视全身和长卷。作者想说明 Vidu Q3 除了切镜头，还能靠换角度控制运镜。
+  craft: String viewing angles together in order within the prompt to turn a still illustration into a camera path.
+  craft_zh: 提示词里按顺序把一个个视角串起来，静态插画就有了连贯运镜。
+  styles:
+  - illustration
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2017020726549811200/img/3ZQynfmbSdbZIdMW.jpg
+    video: https://video.twimg.com/amplify_video/2017020726549811200/vid/avc1/320x480/PIFvYO5QVDuACSzW.mp4?tag=21
+    duration: 16
+    width: 1176
+    height: 1764
+    video_hd: https://video.twimg.com/amplify_video/2017020726549811200/vid/avc1/720x1080/AMj7-JmBm-QBD80k.mp4?tag=21
+  metrics:
+    bookmarks: 163
+    likes: 351
+    views: 44299
+- id: moriguvi08-027213
+  model: vidu
+  version: Q3
+  category: action
+  mode: image
+  access: none
+  title: Anime swordswoman cuts loose in a monster cavern
+  title_zh: 异兽洞窟里挥刀爆发的少女
+  url: https://x.com/moriguvi08/status/2056125097141027213
+  author: moriguvi08
+  author_name: mogu×mogu
+  platform: x
+  date: '2026-05-17'
+  description: A pale-haired girl with a katana crouches among many-eyed creatures in a blue crystal cave before unleashing her attack. An original-song visual made with Vidu Q3.
+  description_zh: 浅色长发的少女扛着刀蹲在满是眼睛的怪物堆里，随后出手横扫。蓝色水晶洞窟配原创歌曲，用 Vidu Q3 制作。
+  craft: Set a pale, motionless character against dense dark creatures and cold blue light, then break into motion.
+  craft_zh: 先让浅色、静止的人物压住一堆暗色怪物和冷蓝光，再突然动起来。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2056125004820238336/img/0hP97qJTkbkqCz1K.jpg
+    video: https://video.twimg.com/amplify_video/2056125004820238336/vid/avc1/480x270/KAmZGekar09DNsnP.mp4?tag=27
+    duration: 37
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2056125004820238336/vid/avc1/1280x720/nPZAEkG7m2uVLDVJ.mp4?tag=27
+  metrics:
+    bookmarks: 111
+    likes: 496
+    views: 18584
+- id: musictube135-635351
+  model: vidu
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: White-and-Crimson Anime MV of Eyes and Shards
+  title_zh: 黑白红动漫 MV：花、眼与碎片
+  url: https://x.com/musicTube135/status/2061100349155635351
+  author: musicTube135
+  author_name: Yuki
+  platform: x
+  date: '2026-05-31'
+  description: A 50-second music video in white, black and red, jumping between a white bloom with a crimson core, a slit-pupil eye and a girl scattering into shards. The creator made it using only Vidu's storyboard grid.
+  description_zh: 一支 50 秒左右的黑白红 MV，在红心白花、竖瞳红眼和碎片中旋转的少女之间来回切换。作者只用了 Vidu 的分镜网格功能。
+  craft: Stick to three colors and cut between flower, eye and figure so separate grid panels still feel like one world.
+  craft_zh: 全片只用白、黑、红三色，在花、眼睛、人物之间跳切，分格拼出来也像同一个世界。
+  styles:
+  - anime
+  - surreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061079893010702336/img/ZkQFuol0E1ul2yBL.jpg
+    video: https://video.twimg.com/amplify_video/2061079893010702336/vid/avc1/480x270/NyouUzzTMtrfsIAu.mp4?tag=27
+    duration: 52
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2061079893010702336/vid/avc1/1280x720/mmzjYnU7fBY5hVv7.mp4?tag=27
+  metrics:
+    bookmarks: 96
+    likes: 276
+    views: 17156
+- id: madpencil_-652395
+  model: vidu
+  version: Q3
+  category: action
+  mode: image
+  access: none
+  title: Painterly Elf Battles Through Fire Rings and Pink Sky
+  title_zh: 厚涂精灵少女在火环与粉色天空下激战
+  url: https://x.com/madpencil_/status/2017673375586652395
+  author: madpencil_
+  author_name: madpencil_
+  platform: x
+  date: '2026-01-31'
+  description: 'A painterly anime action reel: an elf girl wreathed in rings of fire, then blade clashes against a pink sky. Made image-to-video with Vidu Q3; the creator credits image-editing models for keeping characters consistent.'
+  description_zh: 厚涂质感的动漫打戏：火环缠身的精灵少女，接着是粉色天幕下的刀剑交锋。用 Vidu Q3 图生视频，作者认为角色一致性可以交给图像编辑模型。
+  craft: Feed a still into image-to-video with a prompt spelling out action, mood, camera angle and lens, drafted roughly and then polished by an LLM.
+  craft_zh: 先有静帧，再把动作、情绪、机位和焦段逐项写进图生视频提示词，草稿随手打，交给大模型润色。
+  styles:
+  - anime
+  - illustration
+  - fantasy
+  techniques:
+  - reference
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2017673317856251904/pu/img/GRg4fvvcTVpW1bTn.jpg
+    video: https://video.twimg.com/ext_tw_video/2017673317856251904/pu/vid/avc1/472x270/8ofD5Nq37CYozNNW.mp4?tag=19
+    duration: 16
+    width: 1890
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2017673317856251904/pu/vid/avc1/1260x720/B2qdyVSiHJMvfc2Z.mp4?tag=19
+  metrics:
+    bookmarks: 94
+    likes: 196
+    views: 10546
+- id: seiiiiiiiiiiru-233174
+  model: vidu
+  version: Q3
+  category: worlds
+  mode: image
+  access: none
+  title: Psychedelic Illustrations Morphing in an Endless Loop
+  title_zh: 首尾帧串起的迷幻插画循环
+  url: https://x.com/seiiiiiiiiiiru/status/2018796066490233174
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2026-02-03'
+  description: Dense illustrated dreamscapes, from a checkered tunnel to a white serpent-like dragon roaring in a swirling sky, melt into one another and loop back around. The creator chained Vidu Q3 clips by choosing each end frame.
+  description_zh: 从棋盘格长廊到旋涡天空里张口咆哮的白色巨龙，密密麻麻的插画梦境一幕接一幕融化变形、首尾相接。作者用 Vidu Q3 指定尾帧，把片段串成循环。
+  craft: Pick the end image of every clip and close the chain on the first picture to get a seamless morphing loop.
+  craft_zh: 每段都指定好尾帧图接着往下串，最后接回第一张，就能做出无缝的变形循环。
+  styles:
+  - surreal
+  - illustration
+  techniques:
+  - keyframes
+  - transition
+  - loop
+  tools:
+  - nano-banana
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2018794633523073024/img/LPD2uPiBa5S1XoOM.jpg
+    video: https://video.twimg.com/amplify_video/2018794633523073024/vid/avc1/320x480/wW12THJxg-Pkj9PD.mp4?tag=21
+    duration: 65
+    width: 1176
+    height: 1764
+    video_hd: https://video.twimg.com/amplify_video/2018794633523073024/vid/avc1/720x1080/gtklYSi67a0QWNTZ.mp4?tag=21
+  metrics:
+    bookmarks: 34
+    likes: 200
+    views: 21370

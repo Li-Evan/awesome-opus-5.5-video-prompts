@@ -1,4 +1,4 @@
-# HeyGen（HeyGen）
+# HeyGen
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/heygen.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=heygen&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 数字人随音频长度；Video 1 为 5-30 秒 |
 | **分辨率** | Avatar 6 为 1080p 或 2K；Video 1 为 480p 到 2K |
 | **声音** | 人声、对白、音效、环境声 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 克隆真人需要本人同意；用真人视频做参考仅限企业版。
 
@@ -52,7 +52,7 @@ HeyGen Video：
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **Video Agent：时长、横竖屏、语气、画面风格，再贴原台词。**
 
@@ -244,5 +244,26 @@ Smile warmly and use small, open-handed gestures.
 </details>
 
 <sub>[HeyGen skills](https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/heygen-avatar/references/heygen-models.md) · [MIT](https://github.com/heygen-com/skills/blob/cbb4f89c91d2adb054706d7a0702557ba864a0f5/LICENSE) · 版权归 HeyGen（MIT）；提示词原样摘录（仅去掉外层引号和代码框），另附中文翻译。</sub>
+
+## 社区案例（5）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/LudovicCreator/status/2127477867978137913"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2127477840488566784/pu/img/c1qf_qf2uIANtp_P?format=webp&amp;name=small" alt="深夜办公室里的裁员对峙" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ludoviccreator-137913&amp;lang=zh">深夜办公室里的裁员对峙</a></b><br><sub>HeyGen 1.0 · @LudovicCreator · 🔖 3</sub><br>30 秒手持质感的对手戏：深夜办公室里，女人质问那个把她要被裁的事瞒了两周的同事，男人边收拾东西边回避。用 HeyGen Video 1.0 生成，按秒写好的完整脚本放在首条回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alfariesh-214148&amp;lang=zh">只剩一年可活的妈妈录下365段视频</a></b><br><sub>HeyGen 1.0 · @alfariesh · 🔖 1</sub><br>动画短片：只剩一年可活的妈妈每天给儿子录一段话，AI 把最后一段锁住，直到儿子不再追问。画面用 Claude Code 调 HeyGen Video 1.0 生成，摄像界面、录像列表和调色用 HyperFrames 写代码叠加。</td><td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2128018914932339162"><img src="https://pbs.twimg.com/amplify_video_thumb/2128017692481523712/img/XOAYMdguZFCEWNQK?format=webp&amp;name=small" alt="小绒球一口吃掉森林之光" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-339162&amp;lang=zh">小绒球一口吃掉森林之光</a></b><br><sub>HeyGen 1.0 · @umesh_ai · 🔖 6</sub><br>明亮的 3D 动画小故事：白色小毛球把发光的果子当零食，结果森林的灯出了问题，只好靠一群动物伙伴救场。用 Codex 通过 MCP 调 HeyGen Video 1.0 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cinemadrien-380826&amp;lang=zh">1829年法国森林里的火把起义</a></b><br><sub>HeyGen 1.0 · @Cinemadrien · 🔖 1</sub><br>雾气弥漫的历史短片：一名女子加入起义，要夺回乡民的森林，有火把队列、浓雾和字幕台词。灵感来自法国的少女战争事件，通过 MCP 用 HeyGen Video 1.0 生成。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 MV 与歌词动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jodessiah-573851&amp;lang=zh">霓虹城里的蒙面猫咪歌舞片</a></b><br><sub>HeyGen 1.0 · @jodessiah · ♥ 8</sub><br>原创动画歌舞片预告：反派的说唱、高处铁笼里的抒情曲，还有在屋顶守望的蒙面小白猫。画面全部来自 HeyGen Video 1.0，用 Claude Code 通过 MCP 调用并配合 ElevenLabs，歌曲是作者自己写的。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

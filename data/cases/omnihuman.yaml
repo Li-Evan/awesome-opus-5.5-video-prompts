@@ -1,0 +1,70 @@
+entries:
+- id: hq4ai-329684
+  model: omnihuman
+  version: '1'
+  category: music
+  mode: image
+  access: none
+  title: Singing avatars at piano and guitar, lip-synced in profile
+  title_zh: 数字人弹唱MV，侧脸也能对口型
+  url: https://x.com/hq4ai/status/1893121455535329684
+  author: hq4ai
+  author_name: 汗青 HQ
+  platform: x
+  date: '2025-02-22'
+  description: A sample music video from an invite-only OmniHuman-1 beta, with several different young women singing at a piano, side-on, over guitars and as a duet. The creator says about half of pure side-view stills were not recognised, but those that passed lip-synced well and arms moved with the instruments.
+  description_zh: 作者受邀内测 OmniHuman-1 时剪的样片：几位不同的年轻女子弹钢琴开唱、纯侧脸特写、抱吉他弹唱，还有双人合唱。作者称 90 度侧脸的图约有一半识别不了，能识别的口型很清晰，手臂也能和乐器自然互动。
+  craft: Cut strict side profiles and instrument-playing shots into a lip-sync music video so it never feels like a talking head.
+  craft_zh: 对口型 MV 里穿插纯侧脸和弹乐器的镜头，就不会像一直对着镜头念稿。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1893121116476166144/pu/img/im7YWq3E3ZKF3MlP.jpg
+    video: https://video.twimg.com/ext_tw_video/1893121116476166144/pu/vid/avc1/490x270/-ovi3chdzozzlH2p.mp4?tag=14
+    duration: 66
+    width: 1964
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1893121116476166144/pu/vid/avc1/1308x720/Sm6Kn9G6bgY4wq28.mp4?tag=14
+  note: The creator was invited to ByteDance's closed test of OmniHuman-1.
+  note_zh: 作者受邀参加了字节 OmniHuman-1 内测。
+  metrics:
+    bookmarks: 1089
+    likes: 1462
+    views: 536334
+- id: yt-wiptpv3jk8s
+  model: omnihuman
+  version: '2.0'
+  category: ugc
+  mode: image
+  access: none
+  title: Cartoon avatar auditions for five parts in 38 seconds
+  title_zh: 卡通分身38秒试镜五个角色
+  url: https://www.youtube.com/watch?v=wiPtPv3jK8s
+  author: aim-to-pace.ai(EN)
+  handle: aimtopace-en
+  author_name: aim-to-pace.ai(EN)
+  platform: youtube
+  date: '2026-11-11'
+  description: A comic self-avatar tries out as news anchor, nature narrator, trailer voice, tragic actor and opera singer while someone off-screen keeps calling the next one. OmniHuman 2.0 drove it from one still and a cloned-voice track, with no keyframes or motion capture.
+  description_zh: 作者的漫画分身接连试镜新闻主播、纪录片解说、预告片旁白、悲情演员和歌剧歌手，画外不停喊“下一个”。只用一张静态图加作者的克隆声音，由 OmniHuman 2.0 生成表情、手势和口型。
+  craft: Mute any off-screen voice in the audio you feed the model, so your avatar never mouths someone else's line.
+  craft_zh: 喂给模型的音轨里先把画外音静掉，分身就不会跟着张嘴念别人的台词。
+  styles:
+  - illustration
+  techniques:
+  - dialogue
+  - reference
+  tools:
+  - elevenlabs
+  quality: 2
+  media:
+    thumb: https://i.ytimg.com/vi/wiPtPv3jK8s/maxresdefault.jpg
+    duration: 38
+    width: 1920
+    height: 1080
+  metrics:
+    views: 30

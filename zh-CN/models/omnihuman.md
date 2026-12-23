@@ -1,4 +1,4 @@
-# OmniHuman（OmniHuman）
+# OmniHuman
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/omnihuman.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=omnihuman&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 4-300 秒（跟音频一样长） |
 | **分辨率** | 720p |
 | **声音** | 用你提供的音频驱动 |
-| **输入方式** | 图生视频, 多参考素材 |
+| **输入方式** | 图生视频、多参考素材 |
 
 默认带水印；提示词支持中、英、日、韩、墨西哥西语和印尼语。
 
@@ -44,7 +44,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **运镜、情绪、说话状态、按顺序的动作、最后的画面。**
 
@@ -59,5 +59,23 @@ Slow push-in. The baker looks proud and is talking to the camera. First she hold
 ```
 
 [官方提示指南 ↗](https://bytedance.larkoffice.com/docx/FdZldIXpdo3a3bxLdYicneYWnOg) · [OmniHuman ↗](https://www.byteplus.com/en/product/omnihuman)
+
+## 社区案例（2）
+
+### 🎤 口播、UGC 与 Vlog
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=wiPtPv3jK8s"><img src="https://i.ytimg.com/vi/wiPtPv3jK8s/maxresdefault.jpg" alt="卡通分身38秒试镜五个角色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-wiptpv3jk8s&amp;lang=zh">卡通分身38秒试镜五个角色</a></b><br><sub>OmniHuman 2.0 · @aim-to-pace.ai(EN)</sub><br>作者的漫画分身接连试镜新闻主播、纪录片解说、预告片旁白、悲情演员和歌剧歌手，画外不停喊“下一个”。只用一张静态图加作者的克隆声音，由 OmniHuman 2.0 生成表情、手势和口型。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 MV 与歌词动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/hq4ai/status/1893121455535329684"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1893121116476166144/pu/img/im7YWq3E3ZKF3MlP?format=webp&amp;name=small" alt="数字人弹唱MV，侧脸也能对口型" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hq4ai-329684&amp;lang=zh">数字人弹唱MV，侧脸也能对口型</a></b><br><sub>OmniHuman 1 · @hq4ai · 🔖 1.1k</sub><br>作者受邀内测 OmniHuman-1 时剪的样片：几位不同的年轻女子弹钢琴开唱、纯侧脸特写、抱吉他弹唱，还有双人合唱。作者称 90 度侧脸的图约有一半识别不了，能识别的口型很清晰，手臂也能和乐器自然互动。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

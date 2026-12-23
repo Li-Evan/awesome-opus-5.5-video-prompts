@@ -47,4 +47,17 @@ non_diegetic_music: [music].
 
 [Official guide ↗](https://huggingface.co/Viggle/Viggle-Remake/blob/main/PROMPTING.md) · [Viggle Remake ↗](https://huggingface.co/Viggle/Viggle-Remake)
 
+## Community cases (4)
+
+### 🔁 Editing and Transformation
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xirissy-517343">Ramen stall standoff recast with animals</a></b><br><sub>Viggle Remake · @xIrissy · 🔖 59</sub><br>A rainy night standoff at a ramen stall wipes between the original and a remake where a white owl cooks, a red panda courier waits and a grizzly in a flat cap comes for the briefcase. The creator says Viggle Remake took the 30-second, five-shot clip, three character sheets and one prompt, keeping the rain, cuts and voices.</td><td width="33%" valign="top"><a href="https://x.com/ViggleAI/status/2118813812082032951"><img src="https://pbs.twimg.com/amplify_video_thumb/2118813349169238016/img/rwNFf16BScZDpNtX?format=webp&amp;name=small" alt="Board rides restyled mid-motion" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=viggleai-032951">Board rides restyled mid-motion</a></b><br><sub>Viggle Remake · @ViggleAI · 🔖 18</sub><br>Skateboard, surf and snowboard shots wipe into comic-book art, knitted plush, an astronaut riding a board across the moon, pixel art, low-poly and a snowman rider. Viggle&#x27;s reel carries a Viggle Remake watermark and ends on a card about restyling anything with it.</td><td width="33%" valign="top"><a href="https://x.com/GesoraMeshack/status/2118768862611313073"><img src="https://pbs.twimg.com/amplify_video_thumb/2118768833272164352/img/47hVbNFyjkhAFmFw?format=webp&amp;name=small" alt="One desk shot, three new evenings" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gesorameshack-313073">One desk shot, three new evenings</a></b><br><sub>Viggle Remake · @GesoraMeshack · 🔖 12</sub><br>A man writing at a desk by a night window turns into an astronaut, then gets an ocean full of fish outside, then becomes a soft handmade miniature. All three start from the same AI-generated clip, each edited in Viggle Remake with a reference image and a prompt saying what to keep.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/hasamaru_studio/status/2120107893462827435"><img src="https://pbs.twimg.com/amplify_video_thumb/2120107862424989696/img/D0VwUUHsc0ZuNVA5?format=webp&amp;name=small" alt="Wanted poster chase recast as animals" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hasamaru_studio-827435">Wanted poster chase recast as animals</a></b><br><sub>Viggle Remake · @hasamaru_studio · ♥ 14</sub><br>In a misty old town, a German shepherd constable holds a wanted poster up to a tabby cat, then gives chase past fox and badger townsfolk, though some distant bystanders stay human. The creator says this is their own earlier short, all human originally, recast with Viggle&#x27;s Remake agent, with the poster portrait redrawn as a cat too.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

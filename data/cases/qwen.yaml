@@ -1,0 +1,249 @@
+entries:
+- id: kylehessling1-946111
+  model: qwen
+  version: '4'
+  category: story
+  mode: code
+  access: none
+  title: Rhyming winter tale of a child and a GPU
+  title_zh: 小孩抱着显卡赶路的押韵童话
+  url: https://x.com/KyleHessling1/status/2130796339151946111
+  author: KyleHessling1
+  author_name: Kyle Hessling
+  platform: x
+  date: '2026-12-09'
+  description: A narrated animation of nearly three minutes follows a child hauling a graphics card through the snow. A local Qwen 4 35B-A3B model coded the scenes and sound effects and wrote the rhymes, Qwen3-TTS read them, and Opus 5.5 only relayed the creator's notes across five revisions.
+  description_zh: 近三分钟的旁白动画，讲一个孩子带着显卡在雪地里赶路。画面和音效由本地运行的 Qwen 4 35B-A3B 写代码生成，押韵旁白也是它写的，再用 Qwen3-TTS 念出来；Opus 5.5 只负责转达修改意见，前后改了五轮。
+  craft: Let a stronger model only relay feedback and tell it up front not to edit anything, so the local model's output stays its own.
+  craft_zh: 让更强的模型只负责传话，开头就说清不许它动手改，本地模型的真实水平才看得出来。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  - dialogue
+  tools:
+  - claude-code
+  - tts
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130445997692362752/img/eJWoACMWrqzWSL0s.jpg
+    video: https://video.twimg.com/amplify_video/2130445997692362752/vid/avc1/480x270/_2FwyrPXICmxLiRU.mp4?tag=29
+    duration: 170
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2130445997692362752/vid/avc1/1280x720/PkeKj_rqoTc3tK3Y.mp4?tag=29
+  metrics:
+    bookmarks: 35
+    likes: 118
+    views: 4347
+- id: nft_chen-893756
+  model: qwen
+  version: 4 Max
+  category: worlds
+  mode: code
+  access: none
+  title: Oil-Painted Autumn Walk with a Kite in Three.js
+  title_zh: 油画笔触的3D秋景风筝漫游
+  url: https://x.com/NFT_Chen/status/2122810717539893756
+  author: NFT_Chen
+  author_name: SuSu_酥酥👅
+  platform: x
+  date: '2026-11-17'
+  description: A first-person stroll flying a swallow kite through maple woods up to a ridge, rendered like oil painting, with a key press that swaps the sky for a galaxy. Qwen 4 Max built it purely in Three.js over two days of repeated self-revision.
+  description_zh: 第一人称放着燕子风筝走过红枫树林，爬上山坡远眺，还能一键换成星空。Qwen 4 Max只用Three.js代码、不靠任何素材文件，反复打磨两天做出这幅油画质感的场景。
+  craft: Build sky, leaves and ground from masses of brush-stroke patches rather than smooth textures to get a painted look.
+  craft_zh: 天空、树叶、地面都用大量笔触色块堆叠，而不是光滑贴图，油画感就出来了。
+  styles:
+  - illustration
+  - cg3d
+  tools:
+  - threejs
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122810024934473728/img/KqJRwyx_8NfVRsqN.jpg
+    video: https://video.twimg.com/amplify_video/2122810024934473728/vid/avc1/474x270/PgLW7hhyzgK4WA8W.mp4?tag=29
+    duration: 76
+    width: 1268
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2122810024934473728/vid/avc1/1268x720/cMZbMzVRPWkWET5L.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 48
+    views: 32570
+- id: jensenloke-701761
+  model: qwen
+  version: 4 Max
+  category: explainer
+  mode: code
+  access: none
+  title: Traveling Salesman Tour of Singapore's MRT Stations
+  title_zh: 新加坡地铁站上的旅行商问题演示
+  url: https://x.com/jensenloke/status/2125982905847701761
+  author: jensenloke
+  author_name: JΞNSΞN
+  platform: x
+  date: '2026-11-26'
+  description: An offline web page animates route search on real Singapore MRT coordinates, from brute-force counting through greedy, 2-opt, annealing and exact dynamic programming, to a BFS, Dijkstra and A* race. Qwen 4 Max wrote it in Claude Code.
+  description_zh: 一个离线网页用新加坡地铁站的真实坐标，依次演示穷举带来的组合爆炸、贪心、2-opt、模拟退火和精确动态规划，最后让BFS、Dijkstra和A*赛跑。由Claude Code里的Qwen 4 Max写成。
+  craft: Grade each heuristic against the exact optimum so viewers can see how close every method gets.
+  craft_zh: 把每种启发式算法和精确最优解对比打分，差距一眼可见。
+  styles:
+  - motion
+  tools:
+  - claude-code
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2125979675910610944/img/2eBOTI74n2u6GfCn.jpg
+    video: https://video.twimg.com/amplify_video/2125979675910610944/vid/avc1/480x270/EhOTR6CMOA5MEFhg.mp4?tag=29
+    duration: 116
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2125979675910610944/vid/avc1/1280x720/4CTKqpPfnBLKbqWz.mp4?tag=29
+  note: The creator's profile says they are a Qwen ambassador.
+  note_zh: 作者主页写明是 Qwen 大使。
+  metrics:
+    bookmarks: 1
+    likes: 7
+    views: 358
+- id: aijoey-778722
+  model: qwen
+  version: 4 Max
+  category: explainer
+  mode: code
+  access: none
+  title: Slime Mold Solves a 3D Maze by Scent
+  title_zh: 黏菌靠气味走出3D迷宫
+  url: https://x.com/aijoey/status/2128601137607778722
+  author: aijoey
+  author_name: Joey
+  platform: x
+  date: '2026-12-03'
+  description: Two million simulated Physarum agents spread across a maze, link the two food sources and rewire when the food moves. Qwen 4 Max wrote it with no pathfinding, just agents following chemical trails, and overlays a BFS route for comparison.
+  description_zh: 两百万个模拟黏菌个体在迷宫里扩散，在两处食物间长出通道，食物一挪网络就改道。代码里没有寻路算法，只靠追随化学气味，另叠加BFS最短路做对照。由Qwen 4 Max编写。
+  craft: Overlay a ground-truth shortest path on an emergent simulation so its quality is obvious at a glance.
+  craft_zh: 在涌现式模拟上叠一条标准最短路，好不好一眼就能看出来。
+  styles:
+  - cg3d
+  - motion
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128599957309464576/img/bA1Ci45sirVGkSaP.jpg
+    video: https://video.twimg.com/amplify_video/2128599957309464576/vid/avc1/480x270/aU8URHR_vGXNw_JG.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128599957309464576/vid/avc1/1280x720/btHJTjceMu-9YviW.mp4?tag=29
+  note: The creator's profile says they are a Qwen ambassador.
+  note_zh: 作者主页写明是 Qwen 大使。
+  metrics:
+    bookmarks: 1
+    likes: 7
+    views: 512
+- id: itsmeajaykv-818728
+  model: qwen
+  version: 4 Max
+  category: explainer
+  mode: code
+  access: none
+  title: One-Shot V8 Engine Cutaway with Code-Made Sound
+  title_zh: 一次生成的V8发动机剖面模拟
+  url: https://x.com/ItsmeAjayKV/status/2120598391738818728
+  author: ItsmeAjayKV
+  author_name: AJ
+  platform: x
+  date: '2026-11-11'
+  description: A rotatable V8 cutaway with control panel, firing order and engine noise synthesised in code. The Qwen 4 Max preview produced it in one pass without tools or imported assets, using about 85k tokens.
+  description_zh: 可旋转查看的V8发动机剖面模拟，带控制面板和点火顺序，引擎声也是代码合成的。Qwen 4 Max预览版一次生成，不用工具和外部素材，总共约8.5万token。
+  craft: Ask the model to synthesise audio in code as well; an audible engine makes a mechanical sim far more convincing.
+  craft_zh: 让模型连声音一起用代码合成，听得见的引擎让机械模拟更可信。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120597469755301888/img/QWiY7EYDI6KiH1An.jpg
+    video: https://video.twimg.com/amplify_video/2120597469755301888/vid/avc1/480x270/oIN3rcFsc6qJJMtD.mp4?tag=29
+    duration: 118
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2120597469755301888/vid/avc1/1280x720/gRJ8bY3gwZdpeBcI.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 102
+    views: 10015
+- id: tanglele0318-563391
+  model: qwen
+  version: 4 Max
+  category: worlds
+  mode: code
+  access: none
+  title: Misty Rainforest Moss Garden with a Floating Stone
+  title_zh: 雾雨森林里的苔藓浮石微景观
+  url: https://x.com/tanglele0318/status/2122264972889563391
+  author: tanglele0318
+  author_name: 木渡川
+  platform: x
+  date: '2026-11-16'
+  description: An interactive 3D moss terrarium with a hovering stone, fog, rain, light shafts and fireflies, plus sliders for the weather. A landscape designer made it with Qwen4-Max in Qoder, calling Blender over about four rounds.
+  description_zh: 可交互的3D苔藓盆景：悬浮石盘、薄雾细雨、光束和萤火虫，还能用滑块调天气。作者是景观设计师，在Qoder里让Qwen4-Max调用Blender，大约四轮调成。
+  craft: Get the atmosphere and its sliders working first, then refine set details round by round with reference images.
+  craft_zh: 先把雾雨光等氛围参数做成滑块，再拿参考图一轮轮打磨造景细节。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122264036305666048/img/cDZ_qmvX1DL1UGUz.jpg
+    video: https://video.twimg.com/amplify_video/2122264036305666048/vid/avc1/534x270/uI9c0GwXAopO-CuA.mp4?tag=29
+    duration: 37
+    width: 2854
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2122264036305666048/vid/avc1/1426x720/YzWFuwaKO0cEvqSR.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 31
+    views: 1262
+- id: superalesha-559213
+  model: qwen
+  version: 4 Max
+  category: worlds
+  mode: code
+  access: post
+  title: Rainy Tokyo Ramen Stall Modeled via Blender MCP
+  title_zh: 代码搭出的雨夜东京拉面摊
+  url: https://x.com/superalesha/status/2120666965060559213
+  author: superalesha
+  author_name: Alexey Fateev
+  platform: x
+  date: '2026-11-11'
+  description: A miniature night-time ramen stall with lanterns, a vending machine, glossy wet street and rain, modelled procedurally through Blender MCP by Qwen4-Max. One prompt was run in two coding harnesses and shown side by side.
+  description_zh: 迷你雨夜拉面摊：灯笼、自动贩卖机、积水反光和落雨，全由Qwen4-Max通过Blender MCP用代码建模。同一条提示词在两个编程工具里各跑一次，左右对比，帖子附提示词。
+  craft: Name every prop, ban imported assets and fix the renderer and deliverables in the prompt up front.
+  craft_zh: 提示词里把道具一一列清、禁用外部素材，并提前定好渲染器和交付文件。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  - python
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120666445545635840/img/hvhkEMYO3pEwvId_.jpg
+    video: https://video.twimg.com/amplify_video/2120666445545635840/vid/avc1/480x270/uXSdtcMdaDuxEnle.mp4?tag=29
+    duration: 37
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120666445545635840/vid/avc1/1280x720/lERShaTHvnIeDcnl.mp4?tag=29
+  metrics:
+    bookmarks: 32
+    likes: 105
+    views: 12598

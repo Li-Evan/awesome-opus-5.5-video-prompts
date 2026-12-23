@@ -69,6 +69,8 @@ entries:
     height: 2160
     dark: true
     video_hd: https://video.twimg.com/amplify_video/2046590370667270144/vid/avc1/960x720/9b11nkPgsiskt3PS.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 1075
     likes: 988
@@ -171,3 +173,330 @@ entries:
     bookmarks: 227
     likes: 206
     views: 23876
+- id: som_samantray-1ybi0lt
+  model: gemini
+  version: Neon
+  category: game
+  mode: code
+  access: none
+  title: Rain-slick neon alley with bodycam HUD in JavaScript
+  title_zh: 纯网页代码做出雨夜霓虹小巷
+  url: https://www.reddit.com/r/GeminiAI/comments/1ybi0lt/gemini_neon_is_a_beast/
+  author: som_samantray
+  author_name: som_samantray
+  platform: reddit
+  date: '2026-12-03'
+  description: A first-person walk down a wet neon alley under a recording-style overlay, animated entirely in code. Gemini Neon agents studied Nano Banana concept images and rebuilt the scene in HTML and JavaScript at 60 FPS, reaching this stage in about an hour and a half.
+  description_zh: 第一人称走过湿漉漉的霓虹小巷，叠着执法记录仪风格的界面，整段动画全靠代码做出。一群 Gemini Neon 智能体照着 Nano Banana 生成的概念图，用 HTML 和 JavaScript 复刻场景，大约一个半小时做到这个程度，帧率 60。
+  craft: Generate concept images first, have the agents study them and plan before writing code, then refine bit by bit.
+  craft_zh: 先用图像模型出概念图，让智能体细看拆解、定好方案再写代码，然后一点点改。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - camera
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  watch_url: https://www.reddit.com/r/GeminiAI/comments/1ybi0lt/gemini_neon_is_a_beast/
+  media:
+    thumb: https://external-preview.redd.it/bGE3Y25uZjQ4OTVpMXAYjSLnrC_6SCFtGXOTpjDBnomsWyYR6Av1FKqMnQnj.jpeg?format=pjpg&auto=webp&s=dc173b977fcf2d02bb04fa28e82bb8abecf058d1
+    video: https://v.redd.it/ozjlh8l4895i1/CMAF_360.mp4
+    duration: 20
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://v.redd.it/ozjlh8l4895i1/CMAF_720.mp4
+  metrics:
+    likes: 751
+- id: adidotdev-175300
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: A bleached coral reef reawakens in color
+  title_zh: 白化珊瑚礁重新绽放色彩
+  url: https://x.com/Adidotdev/status/2120208990089175300
+  author: Adidotdev
+  author_name: Adit_Yah ☄️
+  platform: x
+  date: '2026-11-10'
+  description: A pale, lifeless reef floods with color around a glowing pearl, fish pour in and the camera rises out of the sea. Gemini 4 Carbon wrote the 32-second short in Three.js and GLSL and synthesized its orchestral score in code.
+  description_zh: 发白的礁石围着贝壳里的发光珍珠一点点染上颜色，鱼群涌入，最后镜头升出海面。Gemini 4 Carbon 用 Three.js 和 GLSL 写出这部 32 秒短片，连管弦配乐也是代码合成的。
+  craft: Start nearly monochrome and let one glowing object release the color, giving a short clip a clear arc.
+  craft_zh: 开场几乎单色，再让一个发光物件带出色彩，短片马上有了起承转合。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120208900280782848/img/9FgucXXlRSSaAdAF.jpg
+    video: https://video.twimg.com/amplify_video/2120208900280782848/vid/avc1/480x270/qmI6TXpo2eOPtMFc.mp4?tag=29
+    duration: 32
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120208900280782848/vid/avc1/1280x720/RIGrGy0zlOpYOjyb.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 28
+    views: 1144
+- id: thtbee_-464549
+  model: gemini
+  version: '4'
+  category: story
+  mode: code
+  access: none
+  title: An ink cat chases a butterfly into night
+  title_zh: 水墨黑猫追着蝴蝶走进星夜
+  url: https://x.com/thtbee_/status/2113662031379464549
+  author: thtbee_
+  author_name: Bee
+  platform: x
+  date: '2026-10-23'
+  description: A fluffy ink cat trails a tiny butterfly across white paper until blue washes turn the frame into a ringed night sky. Gemini 4 Carbon spent 57 minutes building it with Three.js, though the creator found the audio noisy.
+  description_zh: 毛茸茸的水墨黑猫追着小蝴蝶走过白纸，蓝墨一晕，画面翻成带光环的夜空。Gemini 4 Carbon 用 Three.js 花 57 分钟做完，作者觉得声音偏嘈杂。
+  craft: Use spreading ink as the transition, flipping day into night without a cut.
+  craft_zh: 拿墨迹晕开当转场，不切镜头就从白天换到黑夜。
+  styles:
+  - illustration
+  - surreal
+  techniques:
+  - transition
+  tools:
+  - threejs
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2113657347436576768/img/fMU6BCa9U2Dy315-.jpg
+    video: https://video.twimg.com/amplify_video/2113657347436576768/vid/avc1/480x270/CDzzlU5FHMwVODbS.mp4?tag=29
+    duration: 40
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2113657347436576768/vid/avc1/1280x720/05DYZQPeknKmSzvr.mp4?tag=29
+  metrics:
+    bookmarks: 402
+    likes: 1062
+    views: 43950
+- id: leslienooteboom-563872
+  model: gemini
+  version: '4'
+  category: history
+  mode: code
+  access: none
+  title: Lost Coventry Cathedral rebuilt as a 3D walkthrough
+  title_zh: 复原被炸毁的考文垂大教堂
+  url: https://x.com/LeslieNooteboom/status/2120204269173563872
+  author: LeslieNooteboom
+  author_name: Leslie Nooteboom
+  platform: x
+  date: '2026-11-10'
+  description: Rooftop views, an archive photo and a floor plan lead into a rebuilt nave with tall windows, pews and chandeliers. Gemini 4 Carbon reconstructed the destroyed cathedral after studying historic plans and photographs.
+  description_zh: 从城市屋顶俯瞰，叠出老照片和平面图，再走进复原后的中殿：高窗、长椅和吊灯。Gemini 4 Carbon 研究历史图纸和照片后，把这座被毁的大教堂重新建了出来。
+  craft: Show the source floor plan and period photos inside the film so viewers see what the rebuild rests on.
+  craft_zh: 把平面图和老照片直接放进片子，复原依据一目了然。
+  styles:
+  - cg3d
+  - documentary
+  techniques:
+  - reference
+  - camera
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120201896275169280/img/ZqrDbv-2InAutmJx.jpg
+    video: https://video.twimg.com/amplify_video/2120201896275169280/vid/avc1/480x270/cjZu57GAMeg1sAlr.mp4?tag=29
+    duration: 100
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120201896275169280/vid/avc1/1280x720/fYQBh-mYRc0jvfPz.mp4?tag=29
+  metrics:
+    bookmarks: 17
+    likes: 53
+    views: 8216
+- id: iamemily2050-073681
+  model: gemini
+  version: '4'
+  category: music
+  mode: code
+  access: post
+  title: A moonlit solo violin recital on seamless loop
+  title_zh: 月光沙龙里的无缝循环小提琴独奏
+  url: https://x.com/IamEmily2050/status/2120605361615073681
+  author: IamEmily2050
+  author_name: Emily
+  platform: x
+  date: '2026-11-11'
+  description: A violinist in a navy gown plays in a moonlit Paris salon, cutting between full shots and close-ups of bow and strings. The long prompt asks Gemini 4 Carbon for Blender assets, Three.js rendering, sampled violin audio and a three-minute seamless loop.
+  description_zh: 藏蓝长裙的琴手在月光下的巴黎沙龙里独奏，镜头在全身和弓弦特写之间切换。作者给 Gemini 4 Carbon 一份很长的提示词，要求用 Blender 建模、Three.js 渲染、真实琴音采样，做出三分钟无缝循环。
+  craft: Write acceptance checks into the prompt, such as loop-seam continuity and frame-exact seeking, so the agent can test its own work.
+  craft_zh: 把验收项写进提示词，比如循环接缝连续、任意帧可复现，让智能体自己能查。
+  styles:
+  - cg3d
+  techniques:
+  - loop
+  - structured
+  - camera
+  - soundtrack
+  tools:
+  - blender
+  - threejs
+  - playwright
+  - ffmpeg
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120604980159959040/img/Zijz4TsaWKwHskw5.jpg
+    video: https://video.twimg.com/amplify_video/2120604980159959040/vid/avc1/480x270/oZEqbTX69ocQbOtX.mp4?tag=29
+    duration: 180
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120604980159959040/vid/avc1/1280x720/AwgXJWefiI-qhaJT.mp4?tag=29
+  metrics:
+    bookmarks: 41
+    likes: 118
+    views: 10904
+- id: fofrai-222407
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Fish schools and a manta beneath sunlit waves
+  title_zh: 透光海面下的鱼群与蝠鲼
+  url: https://x.com/fofrAI/status/2120188535152222407
+  author: fofrAI
+  author_name: fofr
+  platform: x
+  date: '2026-11-10'
+  description: Seen from below, sunbeams ripple through the surface as dense fish schools gather and split and a manta ray drifts in. Gemini 4 Carbon rendered it with a CUDA C++ effects engine of its own making.
+  description_zh: 从水下仰望，阳光穿过起伏的水面，鱼群聚拢又散开，一只蝠鲼缓缓游来。画面由 Gemini 4 Carbon 自己写的 CUDA C++ 特效引擎渲染。
+  craft: Shoot upward toward a bright surface and let light shafts and silhouettes create the depth.
+  craft_zh: 朝着亮处仰拍水面，用光束和剪影撑出纵深。
+  styles:
+  - photoreal
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120186628467511296/img/S2-y1UYhSaQ1b3ap.jpg
+    video: https://video.twimg.com/amplify_video/2120186628467511296/vid/avc1/480x270/6ZBrkEJ5mOZMRcIB.mp4?tag=29
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120186628467511296/vid/avc1/1280x720/ffqmWphz8Uis9Vpw.mp4?tag=29
+  metrics:
+    bookmarks: 180
+    likes: 774
+    views: 136300
+- id: thebuggeddev-055185
+  model: gemini
+  version: '4'
+  category: game
+  mode: code
+  access: none
+  title: A mossy stone giant rigged for combat
+  title_zh: 给苔藓石巨人绑骨练招
+  url: https://x.com/thebuggeddev/status/2121637379090055185
+  author: thebuggeddev
+  author_name: The Bugged Dev
+  platform: x
+  date: '2026-11-14'
+  description: A moss-covered golem idles, strikes and slams the ground in a custom viewer ringed by standing stones. Gemini 4 Carbon rigged a Tripo model with 66 bones in headless Blender, wrote IK and cloth solvers and baked eight animation clips, devising the combat moves itself.
+  description_zh: 苔藓石巨人在立石环绕的查看器里待机、出拳、砸地。作者只给了一个 Tripo 模型，Gemini 4 Carbon 在无界面 Blender 里绑了 66 根骨骼，自己写 IK 和布料解算，做出 8 段动画，战斗招式全是它自己想的。
+  craft: Require an automated mesh-overlap check on every baked clip so limbs never pass through the body.
+  craft_zh: 给每段动画加上网格穿插检测，肢体就不会穿进身体。
+  styles:
+  - cg3d
+  - fantasy
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121635142943080448/img/cQ2vvWNxALYuQT1y.jpg
+    video: https://video.twimg.com/amplify_video/2121635142943080448/vid/avc1/414x270/f4DgrMYGZmemVIqZ.mp4?tag=29
+    duration: 55
+    width: 2826
+    height: 1840
+    video_hd: https://video.twimg.com/amplify_video/2121635142943080448/vid/avc1/1104x720/YnLnykOCbrpztQBW.mp4?tag=29
+  metrics:
+    bookmarks: 22
+    likes: 45
+    views: 4473
+- id: sunset_evm-812198
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: none
+  title: Neon marble run that plays its own notes
+  title_zh: 边滚边奏乐的霓虹弹珠塔
+  url: https://x.com/sunset_evm/status/2120280429680812198
+  author: sunset_evm
+  author_name: artem
+  platform: x
+  date: '2026-11-10'
+  description: Steel balls spiral down colored tubes, spin a small paddle wheel and hop down chiming xylophone plates until an elevator returns them to the top. Gemini 4 Carbon, in swarm mode, built it as a single Three.js file.
+  description_zh: 钢珠沿彩色管道盘旋而下，拨动小叶轮，再沿会发声的木琴台阶一路弹跳，最后坐升降机回到塔顶。Gemini 4 Carbon 在 swarm 模式下用单个 Three.js 文件做成。
+  craft: Map every bounce to a note and add a lift, so the machine loops forever with its own music.
+  craft_zh: 每次弹跳对应一个音符，再加升降机回收，装置就能带着自己的音乐一直循环。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - loop
+  - soundtrack
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120280347925438464/img/aVHeIcFDT2_ueayh.jpg
+    video: https://video.twimg.com/amplify_video/2120280347925438464/vid/avc1/432x270/3ZzUi-3a8L1s5Obp.mp4?tag=29
+    duration: 15
+    width: 1440
+    height: 900
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120280347925438464/vid/avc1/1152x720/YnjkqOYo3YRKgN0_.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 9
+    views: 1391
+- id: pokebenchtv-472042
+  model: gemini
+  version: '4'
+  category: worlds
+  mode: code
+  access: partial
+  title: A flight through golden rings toward a black hole
+  title_zh: 穿过层层金环飞向黑洞
+  url: https://x.com/PokeBenchTV/status/2123666452863472042
+  author: PokeBenchTV
+  author_name: PokeBench
+  platform: x
+  date: '2026-11-20'
+  description: The view passes dark pillars and turning gold rings, then drifts close to a warped accretion disk. Asked to impress without media generators, Gemini 4 Neon built its own engine, modeled the black hole with general relativity and generated the sound mathematically, all in 24 minutes.
+  description_zh: 镜头掠过黑色石柱和旋转的金环，慢慢逼近被引力扭弯的吸积盘。作者只要求别用任何生成器、做点惊艳的东西，Gemini 4 Neon 花 24 分钟自写渲染引擎，按广义相对论模拟黑洞并合成配乐。
+  craft: Frame the subject with foreground architecture first, then clear it away for a slow close approach.
+  craft_zh: 先用前景建筑框住黑洞，再撤掉框架慢慢推近。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - camera
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123664331745185792/img/j6d5c1E6BkH43hQA.jpg
+    video: https://video.twimg.com/amplify_video/2123664331745185792/vid/avc1/480x270/lUkxyhriQLjNzan_.mp4?tag=29
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2123664331745185792/vid/avc1/1280x720/lBIZkME3v-fdt5Tw.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 17
+    views: 746

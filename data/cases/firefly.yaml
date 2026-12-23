@@ -1,0 +1,136 @@
+entries:
+- id: icreatelife-530847
+  model: firefly
+  version: Video Model
+  category: worlds
+  mode: image
+  access: none
+  title: Conceptual Self-Portraits Drift Into Motion
+  title_zh: 观念自拍照动起来了
+  url: https://x.com/icreatelife/status/1833862239100530847
+  author: icreatelife
+  author_name: Kris Kashtanova
+  platform: x
+  date: '2024-09-11'
+  description: 'Dreamlike scenes follow one another: a woman before a hazy sandstone building, clouds pouring from a sculpted head, a metal balloon between towers, a dragon, a blue hand among yellow leaves and a red-dressed figure on a ridge. Photographer Kris Kashtanova used the Firefly Video Model to set their own conceptual self-portraits in motion, and the reel closes on the model''s name.'
+  description_zh: 梦境画面一个接一个：黄沙建筑前的女子、雕塑头颅里涌出的云、楼间的金属气球、巨龙、黄叶丛中的蓝色手，还有山脊上的红裙身影。摄影师 Kris Kashtanova 用 Firefly Video Model 让自己多年拍的观念自拍照动了起来，片尾也打出了模型名。
+  craft: Animate finished stills with gentle motion, such as drifting clouds, swaying fabric or a slow push-in, so the original composition survives.
+  craft_zh: 让成品静帧动起来时只加轻微运动（云飘、衣摆、缓慢推近），原构图才立得住。
+  styles:
+  - surreal
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1833862003636506624/pu/img/gZNVDdFHAIHfRU32.jpg
+    video: https://video.twimg.com/ext_tw_video/1833862003636506624/pu/vid/avc1/490x270/VJU4hwwP8RbLU9jv.mp4?tag=12
+    duration: 52
+    width: 640
+    height: 352
+    video_hd: https://video.twimg.com/ext_tw_video/1833862003636506624/pu/vid/avc1/640x352/ZGwWmyyFY5kJiIQj.mp4?tag=12
+  metrics:
+    bookmarks: 244
+    likes: 1035
+    views: 205033
+- id: adobevideo-468006
+  model: firefly
+  version: Video Model
+  category: launch
+  access: none
+  title: Meet the Firefly Video Model
+  title_zh: Firefly 视频模型预告片
+  url: https://x.com/AdobeVideo/status/1834623180272468006
+  author: AdobeVideo
+  author_name: Adobe Video
+  platform: x
+  date: '2024-09-13'
+  description: Adobe's preview film cuts between an editing suite, the Generate Video screen with camera-motion presets, and clips such as a woman putting on glasses in the rain, a dog among wildflowers, a reindeer and water freezing into a word. Several clips are captioned as real Firefly Video Model output made in under two minutes, and the film also shows Generative Extend in Premiere Pro.
+  description_zh: Adobe 的预告片穿插剪辑室画面、带运镜预设的 Generate Video 界面和多段成片：雨中戴眼镜的女子、野花丛里的狗、驯鹿、水花冻成文字。多段画面标注是 Firefly Video Model 两分钟内生成的真实输出，片中还演示了 Premiere Pro 的生成式扩展。
+  craft: Put the camera move and lens feel into the prompt, or pick a motion preset, rather than describing only the subject.
+  craft_zh: 除了写主体，把运镜和镜头质感写进提示词，或直接选运动预设。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/GXXkDjzWwAEIlnq.jpg
+    video: https://video.twimg.com/amplify_video/1834623098118619136/vid/avc1/320x568/4qegDp4s7Uz9gx-u.mp4?tag=16
+    duration: 60
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1834623098118619136/vid/avc1/720x1280/ZwzRP64XLiuTEtIf.mp4?tag=16
+  metrics:
+    bookmarks: 21
+    likes: 62
+    views: 13874
+- id: adobevideo-847412
+  model: firefly
+  version: Video Model
+  category: showreel
+  mode: text
+  access: none
+  title: Words Made of Sand, Neon and Ice
+  title_zh: 沙滩、霓虹和冰晶拼成的字
+  url: https://x.com/AdobeVideo/status/1838956684837847412
+  author: AdobeVideo
+  author_name: Adobe Video
+  platform: x
+  date: '2024-09-25'
+  description: 'Three text effects play above their typed prompts: LOVE drawn in wet sand until a wave washes it away, a NEON sign the camera backs away from to reveal a cyberpunk alley, and frost crystals growing into the word ICE. Adobe posted it as a Firefly Video Model showcase, with no image uploaded for any of the three.'
+  description_zh: 三段文字特效配着逐字打出的提示词播放：湿沙滩上的 LOVE 被海浪抹掉，镜头从 NEON 霓虹招牌拉远露出赛博朋克小巷，冰晶生长拼出 ICE。这是 Adobe 发布的 Firefly Video Model 展示片，三段都没有上传图片，只靠文字生成。
+  craft: Say what the letters are made of and what happens to them, and a title card turns into a small event.
+  craft_zh: 写清字由什么做成、接下来发生什么，一个标题就变成一段小情节。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/GYVJWzpXsAAeT9e.jpg
+    video: https://video.twimg.com/amplify_video/1838956647047208960/vid/avc1/320x400/B5_IPDJSAmXnYRZy.mp4?tag=16
+    duration: 20
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/1838956647047208960/vid/avc1/720x900/v15VCZiw91qN-J7R.mp4?tag=16
+  metrics:
+    bookmarks: 5
+    likes: 15
+    views: 3609
+- id: adobevideo-086890
+  model: firefly
+  version: Video Model
+  category: social
+  access: none
+  title: A Cat, a Betta and a Turtle
+  title_zh: 猫、斗鱼和夜路上的乌龟
+  url: https://x.com/AdobeVideo/status/1836933328731086890
+  author: AdobeVideo
+  author_name: Adobe Video
+  platform: x
+  date: '2024-09-20'
+  description: A photo of a tabby is uploaded and the animated cat looks back before walking off. Then the view pulls back from a red betta fish to reveal a coral reef, and a tortoise crosses a night street under police lights. Adobe presents all three as Firefly Video Model output, with the typed prompt shown under each clip.
+  description_zh: 上传一张虎斑猫照片后，画面里的猫回头看一眼再走开；接着红色斗鱼的特写拉远露出珊瑚礁，乌龟在闪着警灯的夜路上爬行。Adobe 称这三段都是 Firefly Video Model 生成的，每段下方显示所用提示词。
+  craft: With a reference photo, prompt only the motion you want; the image already fixes the look.
+  craft_zh: 有参考图时只写想要的动作，长相和画质交给照片。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/GX4ZH9xWwAA1Lf2.jpg
+    video: https://video.twimg.com/amplify_video/1836933296556511232/vid/avc1/320x400/OHk811816QYQp1vB.mp4?tag=16
+    duration: 23
+    width: 864
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1836933296556511232/vid/avc1/720x900/Pd7pP7u4jT8J8FkV.mp4?tag=16
+  metrics:
+    bookmarks: 4
+    likes: 14
+    views: 5906

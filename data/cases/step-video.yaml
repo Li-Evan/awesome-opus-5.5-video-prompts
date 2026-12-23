@@ -1,0 +1,68 @@
+entries:
+- id: stepfun_ai-304740
+  model: step-video
+  version: T2V
+  category: showreel
+  access: none
+  title: Global creators' 24-hour Step-Video relay film
+  title_zh: 全球创作者用 Step-Video 接力 24 小时的短片
+  url: https://x.com/StepFun_ai/status/1893663428222304740
+  author: StepFun_ai
+  author_name: StepFun
+  platform: x
+  date: '2025-02-23'
+  description: 'A montage of creator clips under captions that start with ''Imagine'': a polar bear strumming a guitar, an astronaut playing with a red ball on the moon, a family dinner, a robed elder before terracotta warriors and dolphins leaping over a city. The end card says global creators made it with Step-Video in a 24-hour relay.'
+  description_zh: 一支创作者作品混剪，字幕多以“Imagine”开头：北极熊弹吉他、宇航员在月球上玩红球、一家人围桌吃饭、兵马俑前的古装长者、在城市上空跃起的海豚。片尾写明这是全球创作者用 Step-Video 经 24 小时接力做成的。
+  craft: Have many people make short clips on loose themes, then tie them together with one repeated caption line and a shared closing image.
+  craft_zh: 让很多人按宽松的主题各做一小段，再用同一种字幕句式和同一个收尾意象串成一支片子。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1893660837115539456/pu/img/8MpQD1wASho-dAFn.jpg
+    video: https://video.twimg.com/ext_tw_video/1893660837115539456/pu/vid/avc1/632x270/bMIs5SpgYxHUX8aX.mp4?tag=12
+    duration: 86
+    width: 2534
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/1893660837115539456/pu/vid/avc1/1688x720/8MzqlcUXA-WZlaaN.mp4?tag=12
+  metrics:
+    bookmarks: 6
+    likes: 19
+    views: 2867
+- id: stepfun_ai-920741
+  model: step-video
+  version: T2V
+  category: music
+  mode: text
+  access: none
+  title: Blue-lit corps de ballet in one take
+  title_zh: 蓝色舞台芭蕾群舞长镜头
+  url: https://x.com/StepFun_ai/status/1891524789442920741
+  author: StepFun_ai
+  author_name: StepFun
+  platform: x
+  date: '2025-02-17'
+  description: A lead ballerina in a white tutu dances on a blue-lit stage while two symmetrical rows of dancers move their arms in unison behind her. StepFun posted this silent 8-second clip to introduce Step-Video-T2V.
+  description_zh: 蓝色灯光的舞台上，穿白色舞裙的领舞在中间起舞，身后左右两排舞者整齐摆臂。这是阶跃星辰发布 Step-Video-T2V 时放出的 8 秒无声短片。
+  craft: A static, symmetrical wide shot is a simple test of whether many figures keep moving in sync.
+  craft_zh: 固定机位的对称大全景，最容易看出一群人的动作能不能一直整齐。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z.jpg
+    video: https://video.twimg.com/ext_tw_video/1891524253469794304/pu/vid/avc1/480x270/DSuBtdOdRWdNIOdd.mp4?tag=12
+    duration: 8
+    width: 960
+    height: 540
+    video_hd: https://video.twimg.com/ext_tw_video/1891524253469794304/pu/vid/avc1/960x540/Fd9RXtd1HaKO1wMe.mp4?tag=12
+  metrics:
+    bookmarks: 38
+    likes: 132
+    views: 19289

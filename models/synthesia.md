@@ -70,4 +70,22 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 
 [Official guide ↗](https://docs.synthesia.io/docs/script) · [Synthesia ↗](https://www.synthesia.io)
 
+## Community cases (3)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2098023689669300281"><img src="https://pbs.twimg.com/amplify_video_thumb/2098023430863925255/img/o-93taZOfCw-VUAj?format=webp&amp;name=small" alt="Express-3 Launch: Presenter Turns Into Cartoon Scientist" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-300281">Express-3 Launch: Presenter Turns Into Cartoon Scientist</a></b><br><sub>Synthesia Express-3 · @synthesiaIO · 🔖 63</sub><br>A presenter in a wood-panelled office turns into a 3D-animated scientist in a lab, a second presenter changes outfits, and a teal furry mascot is then generated from a typed description in Avatar Builder. Synthesia released it as the introduction of Express-3, which it says also creates stylized characters from a prompt or preset.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ✨ Motion Design and Showreels
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="One Syren Reel, From Teleshopping to Pixel Art" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746">One Syren Reel, From Teleshopping to Pixel Art</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>The montage jumps from a pastel teleshopping host and a 1940s black-and-white radio announcer to kinetic type, a rainy neon street, a podcast panel and a pixel-art fighter select screen. Synthesia says every part came from Syren, its prompt-driven video creation tool.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="One Lighthouse, Ten Animation Styles in Syren" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044">One Lighthouse, Ten Animation Styles in Syren</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>A vertical card keeps the same lighthouse, sailboat and setting sun while cycling through claymation, blueprint, synthwave, paper cutout, thermal, ASCII, risograph, cel anime, liquid chrome and shadow puppet looks. According to Synthesia, the versions differ only in how the look was described.</td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

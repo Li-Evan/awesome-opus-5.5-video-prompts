@@ -14,6 +14,8 @@ entries:
   date: '2026-08-14'
   description: A close performance shot of a woman in a red turtleneck singing into a stage mic, with the song from MiniMax Music 3 and the footage from LTX 2.5. Both were run locally for free on an RTX 3060.
   description_zh: 穿红色高领衫的女歌手对着麦克风演唱的近景，歌由 MiniMax Music 3 生成，画面由 LTX 2.5 生成。两样都在一张 RTX 3060 上本地免费跑完。
+  craft: 'Audio first: the generated song plus a still image drive LTX''s lip sync, and three separately generated 12-second clips are edited together.'
+  craft_zh: 先用 MiniMax Music 3 做好歌，再拿图片加音频让 LTX 对口型，分三次各生成 12 秒，最后剪到一起。
   styles:
   - photoreal
   techniques:
@@ -73,15 +75,15 @@ entries:
   category: story
   mode: text
   access: none
-  title: Giant woman lounging in a pastel miniature town
-  title_zh: 微缩小镇里的巨人女生
+  title: LTX 2.5 feature promo with a giant woman in a toy town
+  title_zh: 微缩小镇里的巨人女生：LTX 2.5 功能宣传
   url: https://x.com/D_studioproject/status/2117646123569684644
   author: D_studioproject
   author_name: DStudioproject
   platform: x
   date: '2026-11-03'
-  description: A giant woman handles a panel on a rooftop and sprawls by a pool among pastel houses and toy-sized people. The creator used LTX 2.5, noting that one prompt can carry a whole scene with cuts, speech and sound.
-  description_zh: 巨人女生在屋顶上摆弄一块面板，又躺到泳池边，身旁是粉彩小房子和忙碌的小人。作者用 LTX 2.5 制作，并说一条提示词就能写出带切镜、对白和声音的整段戏。
+  description: 'An LTX 2.5 feature promo: a woman in a cap opens a newspaper in a studio, towers over a pastel toy town and lies in a pool roped by tiny people while big captions pitch multishot, HDR and 8K. The creator made it with LTX 2.5, noting that one prompt can carry a whole scene with cuts, speech and sound.'
+  description_zh: LTX 2.5 的功能宣传片：戴帽子的女生先在棚里翻报纸，再变成巨人站在粉彩小镇里、躺在泳池中被小人拉绳捆住，大字标题介绍多镜头、HDR 和 8K。作者用 LTX 2.5 制作，并说一条提示词就能写出带切镜、对白和声音的整段戏。
   craft: Write cuts, lines and camera moves into one prompt like a shot list instead of generating each shot alone.
   craft_zh: 把切镜、台词和运镜像分镜表一样写进一条提示词，不用一镜一镜分开生成。
   styles:
@@ -99,6 +101,8 @@ entries:
     height: 2160
     dark: true
     video_hd: https://video.twimg.com/amplify_video/2117645658513645568/vid/avc1/960x720/40b0CGAf5CB3VxiE.mp4?tag=29
+  note: The creator's profile says they are an LTX ambassador.
+  note_zh: 作者主页写明是 LTX 大使。
   metrics:
     bookmarks: 160
     likes: 148
@@ -134,6 +138,8 @@ entries:
     width: 1920
     height: 1080
     video_hd: https://video.twimg.com/ext_tw_video/2131449162738589696/pu/vid/avc1/1280x720/zvNjLo8YGwdgUP_Z.mp4?tag=12
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 89
     likes: 86
@@ -384,3 +390,38 @@ entries:
     video_hd: https://v.redd.it/h4ugm53kiydg1/CMAF_1080.mp4
   metrics:
     likes: 357
+- id: alexfredo87-894104
+  model: ltx
+  version: '2'
+  category: game
+  mode: image
+  access: none
+  title: Depth Maps From AI Video Animate a Game Face
+  title_zh: 用 AI 视频深度图驱动游戏面部
+  url: https://x.com/alexfredo87/status/2031558590754894104
+  author: alexfredo87
+  author_name: Alex
+  platform: x
+  date: '2026-03-11'
+  description: A game developer generates a talking-face clip with an AI video model such as LTX 2, turns it into a depth map and uses that to displace a face mask, so expressions move in 3D; they report it holds up well on standalone headsets.
+  description_zh: 开发者用 LTX 2 这类 AI 生成说话的表情视频，再提取深度图去推动面具顶点，让游戏角色的脸随台词动起来；作者称在一体机 VR 里效果不错。
+  craft: Turn generated face footage into depth and drive vertex displacement for cheap, expressive in-game facial animation.
+  craft_zh: 把生成的表情视频做成深度图驱动顶点位移，低成本做出有表情的游戏脸。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - dialogue
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2031558259522293760/img/nUEvcf41h4jjl-4x.jpg
+    video: https://video.twimg.com/amplify_video/2031558259522293760/vid/avc1/480x270/ZYj2eLvHGycVojb4.mp4?tag=21
+    duration: 9
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2031558259522293760/vid/avc1/1280x720/RyQeiw5rC-8N_scg.mp4?tag=21
+  metrics:
+    bookmarks: 706
+    likes: 1198
+    views: 49320

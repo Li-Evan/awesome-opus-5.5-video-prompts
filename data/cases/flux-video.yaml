@@ -72,7 +72,7 @@ entries:
   version: '3'
   category: story
   mode: text
-  access: none
+  access: partial
   title: Poodle, pizza dough and night-street film moments
   title_zh: 卷毛狗、抛面团、夜街老车的电影感片段
   url: https://x.com/venturetwins/status/2080318877154852912
@@ -183,7 +183,7 @@ entries:
   platform: x
   date: '2026-07-28'
   description: A dusk split screen pairs an old fisherman straining on a rope with an underwater view of the weed-wrapped bicycle he is slowly lifting. FLUX 3 made it from a prompt timed in segments, and Topaz upscaled it.
-  description_zh: 黄昏分屏里，一边是老渔夫吃力地拉绳，另一边是水下缠着发光水草的自行车被一点点拽起。用 FLUX 3 按分段计时的提示词生成，再用 Topaz 放大。
+  description_zh: 黄昏分屏里，一边是老渔夫吃力地拉绳，另一边是水下缠着水草的自行车被一点点拽起。用 FLUX 3 按分段计时的提示词生成，再用 Topaz 放大。
   craft: Pair each timed action with its effect in the other view and require the object to cross the waterline on the same frame in both.
   craft_zh: 按时间段给两边动作一一配对，并要求物体出水那一刻在两个视角里同帧发生。
   styles:
@@ -343,6 +343,8 @@ entries:
     bookmarks: 30
     likes: 49
     views: 7659
+  also:
+  - seedance
 - id: elegant_cow454-1xgcofh
   model: flux-video
   version: ''
@@ -374,3 +376,106 @@ entries:
     video_hd: https://v.redd.it/x64bf9anbwxh1/CMAF_480.mp4
   metrics:
     likes: 205
+- id: umesh_ai-414442
+  model: flux-video
+  version: '3'
+  category: social
+  mode: text
+  access: post
+  title: Four-camera CCTV split of one shop purchase
+  title_zh: 便利店四分屏监控拍下一次购物
+  url: https://x.com/umesh_ai/status/2080976216262414442
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-07-25'
+  description: A 15-second FLUX 3 clip splits into four security-camera angles around one shelf-to-checkout purchase. The posted prompt demands that all views match; in practice timestamps drift and the wide camera misses the shoppers.
+  description_zh: 15 秒的 FLUX 3 视频分成四个监控机位，拍一位顾客从货架到收银台的过程。提示词要求四个画面完全同步，实际时间戳对不齐，广角机位里也看不到顾客。
+  craft: Give each quadrant its own camera position and CCTV lens traits; the layout holds better than cross-view timing.
+  craft_zh: 给每个分屏单独写机位和监控镜头特征：分屏布局很稳，跨机位的时间同步还靠不住。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080976013262254080/img/Ja5-AMiZPXxXrBQP.jpg
+    video: https://video.twimg.com/amplify_video/2080976013262254080/vid/avc1/490x270/O5VahB2m0SwO8s3W.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2080976013262254080/vid/avc1/1280x704/md0pDiCC0TmR_xwn.mp4?tag=29
+  metrics:
+    bookmarks: 627
+    likes: 847
+    views: 116602
+- id: genel_ai-733012
+  model: flux-video
+  version: '3'
+  category: launch
+  mode: text
+  access: none
+  title: Showa-Style Japanese TV Commercial for Barley Tea
+  title_zh: 昭和味十足的日本麦茶广告
+  url: https://x.com/genel_ai/status/2083477122895733012
+  author: genel_ai
+  author_name: GENEL | リアルなAI動画制作
+  platform: x
+  date: '2026-08-01'
+  description: 'A faded 4:3 spot dressed up as a Showa-era Japanese commercial: two women chat on a wooden veranda with an electric fan and morning glories, then barley tea is poured over ice, the family drinks it outside and a package shot closes it. Made with FLUX 3 Video.'
+  description_zh: 仿昭和年代的 4:3 电视广告：两位女子坐在摆着电扇、爬着牵牛花的木廊下聊天，随后麦茶倒进加冰的杯子，一家人在廊下喝起来，最后定格在产品包装上。用 FLUX 3 Video 制作。
+  craft: Period props, washed-out color and a 4:3 frame do most of the work of dating the footage.
+  craft_zh: 年代感主要靠对路的道具、褪色的色调和 4:3 画幅撑起来。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083476528659365888/img/yAB9OhxUoCPTIKcZ.jpg
+    video: https://video.twimg.com/amplify_video/2083476528659365888/vid/avc1/360x270/klzXPe7zQf6kDKS2.mp4?tag=29
+    duration: 20
+    width: 1440
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2083476528659365888/vid/avc1/960x720/E5DYDLOXwRbJb4ol.mp4?tag=29
+  metrics:
+    bookmarks: 72
+    likes: 138
+    views: 22652
+- id: karolinegeorges-199747
+  model: flux-video
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Winged Creatures Rebuilt From Lush Embroidery Textures
+  title_zh: 刺绣花布质感的珍禽异兽
+  url: https://x.com/KarolineGeorges/status/2102474373819199747
+  author: KarolineGeorges
+  author_name: Karoline Georges
+  platform: x
+  date: '2026-09-22'
+  description: An owl, other ornate birds and a winged fawn-like head appear against black, their skin and plumage looking stitched from flowers, felt and beads. Earlier clips got these new surfaces through FLUX Video Edit on Runway.
+  description_zh: 黑底上出现猫头鹰、几只华丽的鸟，还有一个长着翅膀的小鹿脑袋，通体像用绣花、毛毡和珠片一层层缝出来的。作者在 Runway 里用 FLUX Video Edit 给旧作换上了新材质。
+  craft: Run an older clip through video editing with a material swap to get a fresh series without reanimating.
+  craft_zh: 拿旧视频做材质替换，不用重做动画就能得到一组新作品。
+  styles:
+  - surreal
+  - photoreal
+  tools:
+  - runway
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102474008084054016/img/iVVdpozslTliTxnD.jpg
+    video: https://video.twimg.com/amplify_video/2102474008084054016/vid/avc1/320x568/m_nVZMMmZpG0kCB-.mp4?tag=29
+    duration: 7
+    width: 2160
+    height: 3840
+    video_hd: https://video.twimg.com/amplify_video/2102474008084054016/vid/avc1/720x1280/1hJ2L0gcWZklcEl0.mp4?tag=29
+  metrics:
+    bookmarks: 30
+    likes: 177
+    views: 3845

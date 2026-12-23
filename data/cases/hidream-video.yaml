@@ -1,0 +1,75 @@
+entries:
+- id: artificialanlys-305914
+  model: hidream-video
+  also:
+  - kling
+  - seedance
+  version: '1.1'
+  category: social
+  mode: image
+  access: post
+  title: 'Three-model test: crumple and flatten a care card'
+  title_zh: 手把盆栽养护卡揉成团再摊平（三模型对比）
+  url: https://x.com/ArtificialAnlys/status/2130195027494305914
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-12-08'
+  description: Starting from a kitchen still, a hand takes a card from a potted peace lily, balls it up and opens it out on the counter as the camera tilts down. In HiDream's clip, which plays first, both printed lines are readable again. Kling 4.0 and Dreamina Seedance 2.5 follow. Artificial Analysis ran and posted the test.
+  description_zh: 从一张厨房照片开始，一只手把卡片从白掌盆栽里拿出来、揉成团，再放到台面上摊开，镜头跟着往下移。最先放的是 HiDream 的结果，摊开后两行英文还看得清；后面是 Kling 4.0 和 Dreamina Seedance 2.5。这个对比是 Artificial Analysis 自己跑、自己发的。
+  craft: To check whether a model keeps on-screen text, have it crumple a printed card and open it again, then read the words.
+  craft_zh: 想看模型能不能保住画面里的字，就让它把带字的卡片揉皱再展开，然后读一读字还对不对。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - reference
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130188563698622464/img/20IwNyDayLz8FZPQ.jpg
+    video: https://video.twimg.com/amplify_video/2130188563698622464/vid/avc1/480x270/D2t4aBM_71DCAAt-.mp4?tag=29
+    duration: 50
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130188563698622464/vid/avc1/1280x720/GDBm6sD-b6AoDJNF.mp4?tag=29
+  metrics:
+    likes: 2
+    views: 4567
+- id: artificialanlys-281035
+  model: hidream-video
+  also:
+  - wan
+  - hailuo
+  - seedance
+  version: '1.0'
+  category: social
+  mode: image
+  access: post
+  title: 'Four-model test: strawberry ice cream melting'
+  title_zh: 玻璃碗里的草莓冰淇淋融化（四模型对比）
+  url: https://x.com/ArtificialAnlys/status/2108689815399281035
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-10-09'
+  description: From a still of strawberry ice cream topped with mint, the scoops slump in time-lapse into a glossy pink pool with fruit pieces showing. HiDream's clip plays first, followed by Wan 3.0, MiniMax H3 Max and Dreamina Seedance 2.0. Artificial Analysis posted it as a sample from its video arena.
+  description_zh: 从一张带薄荷叶的草莓冰淇淋照片开始，冰淇淋球像延时拍摄一样化开，变成一碗发亮的粉色液体，草莓碎块露在里面。先放 HiDream 的结果，后面是 Wan 3.0、MiniMax H3 Max 和 Dreamina Seedance 2.0。由 Artificial Analysis 发布。
+  craft: Keep the camera still and change just one thing, such as ice cream melting, so the model has a clear start and end to move between.
+  craft_zh: 机位固定、只让一样东西发生变化（比如冰淇淋融化），模型就有清楚的起点和终点。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108689245472964608/img/ZWbzEVcPE8c7yNCq.jpg
+    video: https://video.twimg.com/amplify_video/2108689245472964608/vid/avc1/480x270/Fr21FRpquL-QgRmV.mp4?tag=29
+    duration: 62
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2108689245472964608/vid/avc1/1280x720/1XrnV_LPkocu3wbj.mp4?tag=29
+  metrics:
+    likes: 6
+    views: 5262

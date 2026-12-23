@@ -1,0 +1,135 @@
+entries:
+- id: nvidiaai-120837
+  model: cosmos
+  version: '3'
+  category: action
+  mode: image
+  access: post
+  title: F1 cockpit chase with sound from one image
+  title_zh: 一张图生成带声音的 F1 座舱追逐
+  url: https://x.com/NVIDIAAI/status/2061309855563120837
+  author: NVIDIAAI
+  author_name: NVIDIA AI
+  platform: x
+  date: '2026-06-01'
+  description: From behind the cockpit halo, an open-wheel race car chases rivals past grandstands and through a run of tree-lined bends. NVIDIA says Cosmos 3 generated the clip and its sound from one input image and a short motion prompt.
+  description_zh: 镜头从座舱 Halo 护环后方看出去，追着前车掠过看台，穿过一串林间弯道。英伟达称画面和声音由 Cosmos 3 根据一张输入图和一句简短的运动描述生成。
+  craft: Let the first frame fix the car, track and viewpoint, and keep the prompt to the motion you want.
+  craft_zh: 车、赛道和视角交给首帧来定，提示词只写想要的运动。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV.jpg
+    video: https://video.twimg.com/amplify_video/2061309775070236672/vid/avc1/480x270/ydEChcood6Bm16xh.mp4?tag=27
+    duration: 13
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2061309775070236672/vid/avc1/1280x720/YbgyIs9dK6xpIl3T.mp4?tag=27
+  metrics:
+    bookmarks: 78
+    likes: 208
+    views: 49509
+- id: nvidiaai-161354
+  model: cosmos
+  version: '3'
+  category: worlds
+  access: none
+  title: Rockfall blocks a coastal road, dashcam view
+  title_zh: 行车记录仪视角：海岸公路突发落石
+  url: https://x.com/NVIDIAAI/status/2061871999237161354
+  author: NVIDIAAI
+  author_name: NVIDIA AI
+  platform: x
+  date: '2026-06-02'
+  description: A dashcam drive follows a cliffside coastal road, passes a falling-rocks sign, and then boulders and dust spill across the lane ahead. NVIDIA posted it as a Cosmos 3 example of generating picture and sound together.
+  description_zh: 行车记录仪画面沿海边悬崖公路前进，经过落石警示牌后，前方石块和尘土倾泻到车道上。英伟达把它作为 Cosmos 3 音画同步生成的示例发布。
+  craft: Open on a calm drive and let the hazard arrive late, so the change is easy to read and useful as a test case.
+  craft_zh: 先让车平稳开一段，再让险情出现，变化一眼看得清，也适合当测试场景。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6.jpg
+    video: https://video.twimg.com/amplify_video/2061871925773914112/vid/avc1/480x270/tB30oSsDPZYZvKmd.mp4?tag=27
+    duration: 13
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2061871925773914112/vid/avc1/1280x720/9dSdpGuG7wX7S6ek.mp4?tag=27
+  metrics:
+    likes: 8
+    views: 509
+- id: artificialanlys-115402
+  model: cosmos
+  version: '3'
+  category: worlds
+  mode: image
+  access: post
+  title: 'Pot boils over: four image-to-video models'
+  title_zh: 沸水溢锅：四个图生视频模型同场对比
+  url: https://x.com/ArtificialAnlys/status/2061494730417115402
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-06-01'
+  description: 'A four-up grid animates one kitchen still: in the Cosmos panel the pot foams over onto the lit burner, while LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 handle it differently. Artificial Analysis made it from a shared start image and a one-line instruction for its image-to-video arena results.'
+  description_zh: 四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。
+  craft: Ask for one clear physical action on a shared still to compare quickly how models handle liquid and flame.
+  craft_zh: 同一张首帧只要求一个明确的物理动作，最容易比出各模型对液体和火焰的处理。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5.jpg
+    video: https://video.twimg.com/amplify_video/2061494075141091328/vid/avc1/480x270/P4w6AfhwcVKVSrea.mp4?tag=27
+    duration: 6
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2061494075141091328/vid/avc1/1280x720/C4OuVezQFYmE4WV6.mp4?tag=27
+  metrics:
+    bookmarks: 1
+    likes: 12
+    views: 1149
+  also:
+  - ltx
+  - wan
+  - hunyuan
+- id: nvidiaai-702458
+  model: cosmos
+  version: '3'
+  category: remix
+  mode: video
+  access: none
+  title: Depth video becomes detailed robot-hand footage
+  title_zh: 深度视频变成写实机械手画面
+  url: https://x.com/NVIDIAAI/status/2117332458450702458
+  author: NVIDIAAI
+  author_name: NVIDIA AI
+  platform: x
+  date: '2026-11-02'
+  description: 'Grayscale depth views of a robot arm and hand sit beside the colour video generated from them: two toy-handling runs, each with its own kitchen-style room, materials and toy. NVIDIA posted it to show that Cosmos can restyle a simulated scene while the movement still follows the depth input.'
+  description_zh: 机械臂和手的灰度深度画面与据此生成的彩色视频并排播放，是两段抓放玩具的动作，厨房风格、材质和玩具各不相同。NVIDIA 用它展示 Cosmos 给仿真画面换外观时，动作仍然跟着深度输入走。
+  craft: Feed in a simulator's depth video to fix the motion, then describe the room, materials and props you want in text.
+  craft_zh: 用仿真器渲出的深度视频锁住动作，再用文字指定房间、材质和道具。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i.jpg
+    video: https://video.twimg.com/amplify_video/2117325843404120064/vid/avc1/320x320/8UL-PXHJaOkZcElz.mp4?tag=29
+    duration: 20
+    width: 1280
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2117325843404120064/vid/avc1/720x720/56sTv7u17Qt3bATW.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 13
+    views: 2978

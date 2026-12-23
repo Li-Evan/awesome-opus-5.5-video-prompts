@@ -60,4 +60,22 @@ Slow push-in. The baker looks proud and is talking to the camera. First she hold
 
 [Official guide ↗](https://bytedance.larkoffice.com/docx/FdZldIXpdo3a3bxLdYicneYWnOg) · [OmniHuman ↗](https://www.byteplus.com/en/product/omnihuman)
 
+## Community cases (2)
+
+### 🎤 Talking, UGC and Vlogs
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=wiPtPv3jK8s"><img src="https://i.ytimg.com/vi/wiPtPv3jK8s/maxresdefault.jpg" alt="Cartoon avatar auditions for five parts in 38 seconds" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-wiptpv3jk8s">Cartoon avatar auditions for five parts in 38 seconds</a></b><br><sub>OmniHuman 2.0 · @aim-to-pace.ai(EN)</sub><br>A comic self-avatar tries out as news anchor, nature narrator, trailer voice, tragic actor and opera singer while someone off-screen keeps calling the next one. OmniHuman 2.0 drove it from one still and a cloned-voice track, with no keyframes or motion capture.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 Music Videos and Lyrics
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/hq4ai/status/1893121455535329684"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1893121116476166144/pu/img/im7YWq3E3ZKF3MlP?format=webp&amp;name=small" alt="Singing avatars at piano and guitar, lip-synced in profile" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hq4ai-329684">Singing avatars at piano and guitar, lip-synced in profile</a></b><br><sub>OmniHuman 1 · @hq4ai · 🔖 1.1k</sub><br>A sample music video from an invite-only OmniHuman-1 beta, with several different young women singing at a piano, side-on, over guitars and as a duet. The creator says about half of pure side-view stills were not recognised, but those that passed lip-synced well and arms moved with the instruments.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

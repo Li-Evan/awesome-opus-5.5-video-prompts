@@ -23,6 +23,7 @@ prompts:
     title: "Red dragon wakes on a pile of gold"
     title_zh: "金币堆上醒来的红龙"
     category: story
+    mode: image
     styles: [fantasy, photoreal]
     techniques: [reference, camera, soundtrack]
     note: "Image-to-video prompt that says what happens next in the picture, with a slow push-in and matching sounds."

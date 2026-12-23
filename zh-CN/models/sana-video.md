@@ -1,4 +1,4 @@
-# SANA-Video（SANA-Video）
+# SANA-Video
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/sana-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=sana-video&lang=zh)
 
@@ -35,7 +35,7 @@ non_diegetic_music: [配乐；没有就写 N/A]
 
 - 按顺序写三段带标签的内容，段与段之间空一行。
 - 后面的镜头用时间开头，比如“At 00:05.000, the camera cuts to”。
-- 每个说话人写明声线和编号（S1、S2），台词放进 <d>[Chinese] …</d> 或 <d>[English] …</d>。
+- 每个说话人写明声线和编号（S1、S2），台词放进 &lt;d>[Chinese] …&lt;/d> 或 &lt;d>[English] …&lt;/d>。
 - 台词是中文时，画面描述也用英文写。
 - 只有一句想法时，交给自带的大模型改写器扩写。
 
@@ -46,7 +46,7 @@ non_diegetic_music: [配乐；没有就写 N/A]
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **两个 5 秒镜头、两个说话人，最后是环境声和配乐。**
 
@@ -64,7 +64,7 @@ non_diegetic_music: N/A
 
 ### 后厨里主厨和副厨一问一答
 
-两个镜头、切换带时间点；台词放进 <d> 标签，并绑定说话人和嗓音。
+两个镜头、切换带时间点；台词放进 &lt;d> 标签，并绑定说话人和嗓音。
 
 ```text
 integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a medium shot frames a busy restaurant kitchen with steel counters and copper pans, where a head chef in his fifties with a white chef's jacket and a neat grey beard tastes a sauce from a wooden spoon, and the head chef with a deep, gravelly voice (S1) says: <d>[English] Almost there. It needs a pinch more salt.</d> The camera holds a static shot. [Shot 2] At 00:05.000, the camera cuts to a medium close-up of a young sous chef in her twenties with a black bandana, who stirs the pan and nods, and the young woman with a quick, confident voice (S2) says: <d>[English] Got it, chef. Plating it now.</d> Flames flicker on the stove behind her. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
@@ -86,7 +86,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T05_g20052.mp4)</sub>
 
 ### 雾中水乡乘船过桥
 
@@ -112,7 +112,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_Z04_g21042.mp4)</sub>
 
 ### 小龙宝宝第一次起飞
 
@@ -138,7 +138,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T28_s7028.mp4)</sub>
 
 ### 黄昏天台上的约定（动画）
 
@@ -164,7 +164,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T14_g20144.mp4)</sub>
 
 ### 夕阳下喷火的霸王龙
 
@@ -182,7 +182,7 @@ integrated_multimodal_description: [Shot 1] 电影感，真人实拍，特写：
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0195_ours.mp4)</sub>
 
 ### 小行星带里的飞船缠斗
 
@@ -200,7 +200,7 @@ integrated_multimodal_description: [Shot 1] 3D CG，电影感，中全景拍摄�
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0172_ours.mp4)</sub>
 
 ### 火圈中旋转的舞者慢动作
 
@@ -218,7 +218,7 @@ integrated_multimodal_description: [Shot 1] 真人实拍，电影感，中全景
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0004_ours.mp4)</sub>
 
 ### 小机器人问什么是花
 
@@ -236,7 +236,7 @@ integrated_multimodal_description: [Shot 1] 3D 动画，皮克斯风格，中景
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T03_g20032.mp4)</sub>
 
 ### 风暴来临时点亮灯塔的守塔人
 
@@ -254,6 +254,16 @@ integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T22_s6022.mp4)</sub>
+
+## 社区案例（2）
+
+### ✨ 动效设计与作品集
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-364373&amp;lang=zh">SANA-Video 2.5 发布样片：对白、分镜、音效</a></b><br><sub>SANA-Video 2.5 · @xieenze_jr · 🔖 282</sub><br>74 秒样片依次展示实拍感、动漫和 3D 画风下的对白，一只小飞龙的三镜头故事，恐龙、太空战、爆炸等带音效的片段，最后给出速度数据。这条样片随版本发布一起放出，项目页写明各片段及声音均由 SANA-Video 2.5 生成。</td><td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/2080515566964760764"><img src="https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H?format=webp&amp;name=small" alt="SANA-Video 2.0 混剪：从瓶中村庄到爆米花" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-760764&amp;lang=zh">SANA-Video 2.0 混剪：从瓶中村庄到爆米花</a></b><br><sub>SANA-Video 2.0 · @xieenze_jr · 🔖 219</sub><br>24 秒混剪从风浪中封着小村庄的玻璃瓶，切到雪屋上空的烟花、骑自行车的鱼、翱翔的鹰和炸开的爆米花，最后拼成多宫格。Enze Xie 用它发布采用混合注意力设计的 SANA-Video 2.0。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

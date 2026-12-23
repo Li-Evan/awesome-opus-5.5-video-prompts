@@ -1,0 +1,39 @@
+name: Add your prompt / 作者补提示词
+description: You made one of the videos here and want to share its prompt. 你是某条视频的作者，愿意补上提示词。
+title: 'Prompt: '
+labels:
+  - author-prompt
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Your prompt is shown with your video and credited to you. To confirm it is yours, open this from the same account, or post from your account with a link to this issue.
+
+        感谢分享。提示词会和你的视频放在一起并署你的名字。为确认身份，请用同一账号提交，或在你的账号上发帖附上本 issue 链接。
+  - type: input
+    id: case
+    attributes:
+      label: Your post / 你的原帖链接
+      placeholder: https://x.com/user/status/123
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt / 提示词
+      description: Paste it exactly as you used it. 原样粘贴你实际用的提示词。
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and settings / 模型和设置
+      description: For example Seedance 2.5, 10 s, 16:9, image-to-video. 例如 Seedance 2.5，10 秒，16:9，图生视频。
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission / 授权
+      options:
+        - label: I made this video and allow this list to show the prompt with credit to me. 这条视频是我做的，同意本列表署名展示这条提示词。
+          required: true

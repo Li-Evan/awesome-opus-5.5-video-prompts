@@ -35,4 +35,22 @@ The older Boreal model runs up to 60 s at 720p for about 1 cent a second. On the
 
 [Official guide ↗](https://docs.creatify.ai/api-documentation/boreal/model-boreal-h3) · [Boreal ↗](https://labs.creatify.ai/models/boreal-h3)
 
+## Community cases (2)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345755590644058"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="Boreal-H3 launch film made with Creatify&#x27;s ad agent" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-644058">Boreal-H3 launch film made with Creatify&#x27;s ad agent</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 180</sub><br>A 46-second launch film with title cards: a wingsuit dive, a splashing perfume bottle, a drifting red sports car, leggings ads built from flat product photos, a camera lens pulled apart, one young man across kitchen shots and a building going from day to night. Near the end it shows the agent chat that produced it, then a &quot;Your turn&quot; card.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ⚡ Action and VFX
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345835211030741"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v?format=webp&amp;name=small" alt="Wingsuit jump that ends with a hot dog" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-030741">Wingsuit jump that ends with a hot dog</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 5</sub><br>In one 14-second take, a man jumps off a cliff in a wingsuit, flies low between sailboats and yachts, lands on a busy beach, walks to a food cart and bites into a hot dog.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

@@ -22,6 +22,7 @@ entries:
   - camera
   - soundtrack
   - structured
+  - compare
   tools:
   - kling
   - seedance
@@ -38,6 +39,14 @@ entries:
     bookmarks: 322
     likes: 388
     views: 24339
+  also:
+  - kling
+  - seedance
+  - sora
+  - ltx
+  - wan
+  - luma-ray
+  - hailuo
 - id: venturetwins-968071
   model: veo
   version: '3.1'
@@ -236,6 +245,8 @@ entries:
   date: '2025-10-27'
   description: A reel of Veo 3.1 tests, moving from a swimmer in a starry painted sea and a leopard in a blue jungle to a Chinese street interview. Eight examples come with prompts in the thread.
   description_zh: 一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。
+  craft: The creator says each of eight tests needed just a one-sentence prompt, with themes from painters' styles to a selfie vlog and a street interview.
+  craft_zh: 作者称八个例子每个都只写了一句话的提示词，题材从几位画家的画风到自拍视角和街头采访。
   styles:
   - illustration
   - photoreal
@@ -250,6 +261,8 @@ entries:
     width: 1920
     height: 1080
     video_hd: https://video.twimg.com/amplify_video/1982726234158084096/vid/avc1/1280x720/cTekgZMojxbPEgXt.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 171
     likes: 175
@@ -303,8 +316,8 @@ entries:
   author_name: huangserva
   platform: x
   date: '2025-12-14'
-  description: A captioned journey runs from terraced waterfall gardens through India to Chang'an under the stars. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.
-  description_zh: 带字幕的远行短片：从层层瀑布花园出发，经过印度，最后在星空下抵达长安。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。
+  description: A captioned Silk Road journey runs from Egypt's pyramids past Babylon's Hanging Gardens and India's bazaars to the lantern-hung gates of Chang'an. Nano Banana stills were animated with Veo 3 and joined; the image prompt is shared.
+  description_zh: 带英文字幕的丝路短片：从金字塔下的驼队出发，经过巴比伦空中花园和印度集市，最后抵达挂着灯笼的长安城门。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。
   craft: Make the key stills first, animate each one separately and bind them with captions into one trip.
   craft_zh: 先出关键画面，逐张做成片段，再用字幕串成一段旅程。
   styles:
@@ -404,15 +417,17 @@ entries:
   category: story
   mode: text
   access: none
-  title: A comic rocker storms a wrestling-ring arena
-  title_zh: 漫画风摇滚手在擂台上狂弹吉他
+  title: A rocker turns boxer to take on a bank-robbing brute
+  title_zh: 摇滚手上拳台，单挑劫金库的壮汉
   url: https://www.reddit.com/r/VEO3/comments/1q9w0vh/my_first_cartoon_made_in_veo3/
   author: johnnysbacklinks
   author_name: johnnysbacklinks
   platform: reddit
   date: '2026-01-11'
-  description: A bandana-wearing rocker, a packed arena and guitar heroics in the ring fill this two-and-a-half-minute comic-style short, the creator's debut cartoon in Veo 3.
-  description_zh: 扎头巾的摇滚手、坐满人的场馆、擂台上的吉他炫技，约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。
+  description: After TV news shows a bald bruiser hauling off a bank vault, a cartoon Eddie Van Halen trains, boxes him in a packed arena and wins with his guitar. The two-and-a-half-minute comic-style short is the creator's debut cartoon in Veo 3.
+  description_zh: 电视新闻里光头壮汉开皮卡拉走银行金库，漫画版 Eddie Van Halen 练拳上台迎战，最后靠弹吉他放倒对手、成了英雄。约两分半的漫画风短片，是作者用 Veo 3 做的第一部卡通。
+  craft: News bulletins set up the trouble and report the win, and ringside commentators call the fight, so many short shots read as one story.
+  craft_zh: 用电视新闻交代起因和胜利结局，擂台边的解说员带着看打斗，一堆短镜头就串成了一个完整故事。
   styles:
   - illustration
   techniques:
@@ -496,3 +511,732 @@ entries:
     video_hd: https://v.redd.it/f9tfkrpvp3zg1/CMAF_720.mp4
   metrics:
     likes: 42
+- id: bili-bv14zhbzdeba
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: none
+  title: Black Room sci-fi short questions whether reality exists
+  title_zh: 《黑屋》科幻短片追问现实真假
+  url: https://www.bilibili.com/video/BV14zHBzdEBA/
+  author: DiDi_OK
+  author_name: DiDi_OK
+  platform: bilibili
+  date: '2025-09-12'
+  description: A sci-fi short cutting between a card marked Blackroom, a studio interview and a figure in a protective suit beside lava. Adapted from a work by Chen Qiufan and made with Veo 3 for an AI film contest.
+  description_zh: 画面在写着 BLACKROOM 的卡片、演播室对谈和熔岩旁的防护服身影间切换，追问现实到底存不存在。改编自陈楸帆作品，用 Veo 3 为 AI 影像大赛制作。
+  craft: Intercut plain TV-interview realism with apocalyptic images to ground an abstract premise.
+  craft_zh: 把平实的访谈画面和末日景象交叉剪，让抽象设定有落脚点。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - dialogue
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV14zHBzdEBA/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/2f508be74e08b69926317930f04c2948c8249f61.jpg@640w.webp
+    duration: 171
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 2755
+    likes: 8817
+    views: 183019
+- id: bili-bv1qdjkz8esc
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: none
+  title: Lava, Mars and battlefield heroes try again
+  title_zh: 熔岩、火星、战场上再来一次
+  url: https://www.bilibili.com/video/BV1QDjKz8Esc/
+  author: DiDi_OK
+  author_name: DiDi_OK
+  platform: bilibili
+  date: '2025-05-25'
+  description: A short that jumps between a lava field, a Mars landing and a battlefield, with each protagonist deciding to have another go. The creator made it with Veo 3 as a try at telling stories their own way.
+  description_zh: 画面在熔岩荒原、火星和战场之间跳转，每个主角都决定从头再来。作者用 Veo 3 做的一次叙事尝试。
+  craft: Repeating one spoken line across unrelated worlds ties very different shots into a single story.
+  craft_zh: 让同一句台词在不相干的世界里反复出现，把差异很大的镜头串成一个故事。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1QDjKz8Esc/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/f258091e9afa0db0f2fdce322e20dec26ee0d616.jpg@640w.webp
+    duration: 76
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 501
+    likes: 3544
+    views: 48841
+- id: bili-bv1brbpzaeer
+  model: veo
+  version: '3'
+  category: story
+  mode: image
+  access: none
+  title: Farewell My Concubine on a ruined battlefield
+  title_zh: 垓下残阵里的霸王别姬
+  url: https://www.bilibili.com/video/BV1BRbPzAEER/
+  author: CyberWavee
+  author_name: CyberWavee
+  platform: bilibili
+  date: '2025-08-10'
+  description: A retelling of Xiang Yu and Consort Yu's last night, moving from a battlefield strewn with the fallen to a firelit tent. One person made it in three days with Veo 3, Midjourney and Minimax audio.
+  description_zh: 重现项羽和虞姬的最后一夜，从垓下残局切到火光里的军帐。一个人用 Veo 3、Midjourney 和 Minimax 音频花三天做完。
+  craft: Drained, cold battlefield footage against a firelit tent separates the war from the private farewell.
+  craft_zh: 战场用冷灰调，军帐用暖火光，把大战和私人诀别分得很清楚。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1BRbPzAEER/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/67bebe85cfbebcecbb0f88bd8f690693f31fec08.jpg@640w.webp
+    duration: 278
+    width: 3812
+    height: 2160
+  metrics:
+    bookmarks: 707
+    likes: 3504
+    views: 31053
+- id: bili-bv1zrjdzserr
+  model: veo
+  version: '3'
+  category: launch
+  mode: text
+  access: none
+  title: A perfume ad told through one couple's lifetime
+  title_zh: 一支香水广告里的半生回忆
+  url: https://www.bilibili.com/video/BV1zrjdzSERR/
+  author: AI小玩家Tom
+  author_name: AI小玩家Tom
+  platform: bilibili
+  date: '2025-05-27'
+  description: A perfume commercial told through one couple, cutting between their school days and old age among autumn leaves. The creator says it took a day and cost US$125 on Veo 3.
+  description_zh: 用一对恋人的回忆拍香水广告，在落叶里穿梭于学生时代和白头之年。作者说做了一天，Veo 3 花掉 125 美元。
+  craft: Framing the product as a lifelong memory, in the same autumn light at both ages, gives a quick ad real feeling.
+  craft_zh: 把产品放进半生回忆，年轻和年老用同一种秋日暖光，一天赶出来的广告也有情绪。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1zrjdzSERR/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/c2462525b82c0e088bc14c5d346bd0a7d974c472.jpg@640w.webp
+    duration: 74
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 885
+    likes: 1502
+    views: 55009
+- id: bili-bv1bhe8zje81
+  model: veo
+  version: '3'
+  category: worlds
+  mode: text
+  access: none
+  title: Fantasy feasts from old tavern to tribal camp
+  title_zh: 从老酒楼到原始部落的幻想饭局
+  url: https://www.bilibili.com/video/BV1BHe8zJE81/
+  author: Delevin2002的创意工坊
+  author_name: Delevin2002的创意工坊
+  platform: bilibili
+  date: '2025-08-22'
+  description: 'Each scene lays a meal in a different world: an old Chinese restaurant, a fiery robot workshop and a tribal campsite feast. Made with Veo 3.'
+  description_zh: 一幕换一个世界开饭：中式老酒楼、冒火的机器人工坊、部落营地的烤肉。用 Veo 3 制作。
+  craft: Keep one theme, mealtime, and rebuild the whole set for each scene to get an easy series.
+  craft_zh: 主题锁定开饭，每一幕整套换场景，很容易做成系列。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1BHe8zJE81/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/4998dc6e8472d561c2e6130e894b9eeeea493ff4.jpg@640w.webp
+    duration: 69
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 1619
+    likes: 1422
+    views: 42567
+- id: bili-bv1ybj6zwe5j
+  model: veo
+  version: '3'
+  category: story
+  mode: text
+  access: none
+  title: Sci-fi western gunman on a desert train
+  title_zh: 沙漠列车上的西部科幻枪手
+  url: https://www.bilibili.com/video/BV1ybJ6zWE5J/
+  author: AI-Talk
+  author_name: AI-Talk
+  platform: bilibili
+  date: '2025-05-21'
+  description: A compact western with a sci-fi twist aboard a train crossing red desert. Picture, sound, voices and lip sync all came from Veo 3 in Flow, in about two hours.
+  description_zh: 红色荒漠列车上的一段西部科幻小故事。画面、声音和口型全由 Flow 里的 Veo 3 生成，大约花了两小时。
+  craft: Generating picture, voices and lip sync in one pass removes most post-production for a quick short.
+  craft_zh: 画面、配音、口型一次出齐，赶制短片能省掉大部分后期。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  tools:
+  - flow
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1ybJ6zWE5J/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/49cfca3f8af86d04f0be3c4a1ecd6398e03a0737.jpg@640w.webp
+    duration: 86
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 701
+    likes: 1165
+    views: 53079
+- id: bili-bv1qferz6egc
+  model: veo
+  version: '3'
+  category: social
+  mode: text
+  access: none
+  title: Drinks poured from vessels made of their ingredients
+  title_zh: 用食材做成的瓶子和杯子倒饮料
+  url: https://www.bilibili.com/video/BV1QFeRz6EGC/
+  author: Delevin2002的创意工坊
+  author_name: Delevin2002的创意工坊
+  platform: bilibili
+  date: '2025-08-25'
+  description: Satisfying pours where the bottle and cup are both shaped from the drink's own ingredient, such as bitter melon, sandwich cookies and cactus. Made with Veo 3.
+  description_zh: 解压倒饮料：瓶子和杯子都用饮料原料捏成，苦瓜、夹心饼干、仙人掌轮番登场。用 Veo 3 制作。
+  craft: Sculpt the bottle and cup from the drink's own ingredient, then hold a macro on the pour.
+  craft_zh: 瓶子和杯子都用原料做造型，倒饮料那一下再给大特写，特别抓眼。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - slowmo
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1QFeRz6EGC/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/537942b5ed28d795d4c153fe8666b35618251d22.jpg@640w.webp
+    duration: 69
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 319
+    likes: 955
+    views: 30841
+- id: bili-bv1xajhzze4k
+  model: veo
+  version: '3'
+  category: action
+  mode: text
+  access: none
+  title: Black lightning disaster engulfs a city
+  title_zh: 黑色闪电席卷城市的灾难片
+  url: https://www.bilibili.com/video/BV1xaJHzzE4K/
+  author: 黑色闪电-第七区
+  author_name: 黑色闪电-第七区
+  platform: bilibili
+  date: '2025-05-22'
+  description: A disaster short where a black, crackling force floods a city as a family watches the news. Everything from picture to lip sync came from Veo 3 in Flow over about four hours.
+  description_zh: 灾难短片：带电的黑色异物漫过城市，一家人守着电视看新闻。从画面到口型都由 Flow 里的 Veo 3 完成，约花四小时。
+  craft: Cutting from the catastrophe to a family watching it on TV gives the disaster a human scale.
+  craft_zh: 灾难大场面和一家人守着电视交替剪，观众一下就有了代入感。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - dialogue
+  tools:
+  - flow
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1xaJHzzE4K/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/54dbdbacda3e0bd2dbdc9289967f9ddab2190f9c.jpg@640w.webp
+    duration: 74
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 388
+    likes: 682
+    views: 95651
+- id: ranaviv-1qxteq0
+  model: veo
+  version: '3.1'
+  category: music
+  mode: image
+  access: none
+  title: Masked City Dwellers Dance Their Way into the Jungle
+  title_zh: 戴面具的都市人一路舞进雨林
+  url: https://www.reddit.com/r/VEO3/comments/1qxteq0/kore/
+  author: RanAviv
+  author_name: RanAviv
+  platform: reddit
+  date: '2026-02-06'
+  description: Masked, feathered city characters dance from a mid-century living room into a night jungle with speaker stacks and a campfire. Stills were built and revised with Nano Banana Pro in a self-made AI Studio tool, animated with Veo 3.1 and cut in Premiere.
+  description_zh: 一群戴面具、插羽毛的都市角色，从复古客厅一路跳进堆着音箱、生着篝火的夜间雨林。作者先用自建的 AI Studio 工具加 Nano Banana Pro 逐帧做图改图，定稿后交给 Veo 3.1 生成动态，最后在 Premiere 剪辑。
+  craft: Approve every start frame in an image model before animating, which locks style and characters across a long video.
+  craft_zh: 每个镜头先用生图模型把首帧定稿，再生成动态，视频再长，风格和角色也不容易跑偏。
+  styles:
+  - surreal
+  - retro
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - nano-banana
+  quality: 4
+  pick: true
+  watch_url: https://www.reddit.com/r/VEO3/comments/1qxteq0/kore/
+  media:
+    thumb: https://external-preview.redd.it/bmoxa2dvOTVzeGhnMTpw-_PZi0s4P9hKLn7NokDht5nPScoDaID0GKVLZO-L.png?format=pjpg&auto=webp&s=2318608219ac404c0a7bfd390d249563b1b900b8
+    video: https://v.redd.it/cvw5awg5sxhg1/CMAF_360.mp4
+    duration: 304
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/cvw5awg5sxhg1/CMAF_1080.mp4
+  metrics:
+    likes: 28
+- id: rkascope-1puvewj
+  model: veo
+  version: '3.1'
+  category: story
+  mode: text
+  access: none
+  title: Lone Astronaut in a Retro Cockpit over Stormy Seas
+  title_zh: 复古驾驶舱里的宇航员与风暴海面
+  url: https://www.reddit.com/r/VEO3/comments/1puvewj/the_planet_that_doesnt_let_go_veo_31/
+  author: RKAScope
+  author_name: RKAScope
+  platform: reddit
+  date: '2025-12-24'
+  description: A nearly four-minute sci-fi short in which an astronaut works a weathered, instrument-packed cockpit and a grey sea churns beneath rocky mountains. Made with Veo 3.1; the creator feels the imagery succeeded more than the storytelling.
+  description_zh: 近四分钟的科幻短片：宇航员在布满仪表、磨损斑驳的驾驶舱里操作，外面是群山下灰浪翻滚的海面。用 Veo 3.1 生成，作者坦言画面不错，但故事没讲清楚。
+  craft: Returning to one densely detailed, worn cockpit gives a long piece a stable visual anchor.
+  craft_zh: 让一间细节丰富、有使用痕迹的驾驶舱反复出现，给几分钟的片子一个稳定的视觉锚点。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.reddit.com/r/VEO3/comments/1puvewj/the_planet_that_doesnt_let_go_veo_31/
+  media:
+    thumb: https://external-preview.redd.it/aWYxbnkwejFmNzlnMdPZFYEPKWGAlnt2PMwcFkv25pz2zMcTGfMeasdaBjKV.png?format=pjpg&auto=webp&s=78d0d770110a197d065f436eb6de637617666e82
+    video: https://v.redd.it/rqiyingyd79g1/CMAF_360.mp4
+    duration: 231
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/rqiyingyd79g1/CMAF_1080.mp4
+  metrics:
+    likes: 28
+- id: vegetablesky5543-1r4pf9w
+  model: veo
+  version: ''
+  category: music
+  mode: text
+  access: partial
+  title: Aloof 1960s Dance with a Never-Spilling Drink Tray
+  title_zh: 六十年代餐厅里端着酒盘的高冷舞
+  url: https://www.reddit.com/r/VEO3/comments/1r4pf9w/testing_google_veos_consistency_1960s_fossestyle/
+  author: Vegetable-Sky5543
+  author_name: Vegetable-Sky5543
+  platform: reddit
+  date: '2026-02-14'
+  description: In a vintage Manhattan restaurant, a suited smoker and a waitress in a mustard mini dress strike stiff, angular dance poses while her loaded tray stays level. The creator used Veo to check how well characters and props hold up.
+  description_zh: 复古的曼哈顿餐厅里，抽烟的西装男和穿芥末黄短裙的女服务生摆出僵硬又有棱角的舞姿，她手里那盘酒始终端得稳稳的。作者用 Veo 测试角色和道具能不能保持一致。
+  craft: Test consistency by putting fiddly props, a loaded tray and a cigarette, inside choreography where any glitch shows.
+  craft_zh: 把容易穿帮的道具（满盘酒杯、香烟）放进舞蹈动作里，一致性好不好一眼就看出来。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/VEO3/comments/1r4pf9w/testing_google_veos_consistency_1960s_fossestyle/
+  media:
+    thumb: https://external-preview.redd.it/eGVvenBmeG1uaGpnMYx5L7rzV2Xr8fQlLduVSx5Ir3hOibRMbJdMJC7ku9k5.png?format=pjpg&auto=webp&s=950f1f3cf4d199fe6e335291f9d98753f0781abd
+    video: https://v.redd.it/h08tb6s4nhjg1/CMAF_360.mp4
+    duration: 97
+    width: 1280
+    height: 720
+    video_hd: https://v.redd.it/h08tb6s4nhjg1/CMAF_720.mp4
+  metrics:
+    likes: 27
+- id: venturetwins-144641
+  model: veo
+  version: '3'
+  category: remix
+  mode: image
+  access: partial
+  title: Panther and cat act out notes on frame one
+  title_zh: 首帧写好指令，黑豹和小黑猫照着演
+  url: https://x.com/venturetwins/status/1948771505783144641
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2025-07-25'
+  description: On a doorbell-style night porch, a small black cat turns up, hops onto a black panther and the two leave, following steps written on the first frame. The text prompt only told Veo 3 to wipe those notes and carry them out in order.
+  description_zh: 门铃摄像头视角的夜间门廊上，一只小黑猫跑来跳到黑豹背上，两只一起离开，全照着写在首帧上的步骤走。文字提示词只让 Veo 3 马上擦掉那些字，再按顺序执行。
+  craft: Write the action sequence straight onto the first frame and keep the text prompt to a single order to erase it and follow along.
+  craft_zh: 把动作顺序直接写在首帧图上，文字提示词只管让模型擦掉字并依次执行。
+  styles:
+  - documentary
+  techniques:
+  - keyframes
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1948770476287041536/img/oWGQXBa20mIFIJp4.jpg
+    video: https://video.twimg.com/amplify_video/1948770476287041536/vid/avc1/404x270/pV82PcEu6Dd6gaTt.mp4?tag=21
+    duration: 9
+    width: 1344
+    height: 896
+    video_hd: https://video.twimg.com/amplify_video/1948770476287041536/vid/avc1/1080x720/MtB-1F0GNBlUqE6e.mp4?tag=21
+  metrics:
+    bookmarks: 2058
+    likes: 3411
+    views: 290688
+- id: martinnebelong-197784
+  model: veo
+  version: '3'
+  category: remix
+  mode: image
+  access: partial
+  title: One rough sketch jumps into many new worlds
+  title_zh: 一张速写跳进各种新场景
+  url: https://x.com/MartinNebelong/status/1945128949438197784
+  author: MartinNebelong
+  author_name: Martin Nebelong
+  platform: x
+  date: '2025-07-15'
+  description: A hand drawing of three characters turns into live actors, a Times Square billboard and other settings. The creator used Veo 3 image-to-video with a short template that cuts to a new context on the very first frame while keeping the sketch as subject.
+  description_zh: 三个人物的随手速写，一会儿变成舞台灯光下的真人，一会儿上了时代广场大屏。作者用 Veo 3 图生视频，套一个简短模板让画面第一帧就切到新场景，速写人物仍是主角。
+  craft: Open the prompt by ordering an instant cut on frame one, then describe the new setting, and the uploaded drawing carries over as the subject.
+  craft_zh: 提示词开头要求第一帧立刻跳切，再描述新场景，上传的手绘就会作为主角带过去。
+  styles:
+  - illustration
+  - photoreal
+  techniques:
+  - reference
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1945128597372432384/pu/img/b8oBAiuvTzgTXO6T.jpg
+    video: https://video.twimg.com/ext_tw_video/1945128597372432384/pu/vid/avc1/480x270/xQSdquJsf0zs-hOo.mp4?tag=12
+    duration: 181
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1945128597372432384/pu/vid/avc1/1280x720/rpCXoQv5uBpb5H68.mp4?tag=12
+  metrics:
+    bookmarks: 1505
+    likes: 1305
+    views: 126599
+- id: mayorkingai-940344
+  model: veo
+  version: '3'
+  category: worlds
+  mode: text
+  access: partial
+  title: One Take From Food Stalls Into a Packed Arcade
+  title_zh: 一镜从小吃摊穿进热闹街机厅
+  url: https://x.com/MayorKingAI/status/1940545714393940344
+  author: MayorKingAI
+  author_name: MayorkingAI
+  platform: x
+  date: '2025-07-02'
+  description: An eight-second continuous shot pushes through a steamy night-time food alley into arcades lined with machines, passing a girl singing. Made with Veo 3 Fast; the prompt is in the replies.
+  description_zh: 8 秒一镜到底，镜头从热气腾腾的夜市小摊一路冲进街机厅，途中经过一个唱歌的女孩。用 Veo 3 Fast 生成，提示词在回复里。
+  craft: Request a single unbroken take and let new locations arrive along the camera path instead of cutting between them.
+  craft_zh: 要求连续一镜，让新场景沿着运镜路线依次出现，而不是靠切换。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1940545661172371456/img/if5_qOh7ZtKPBP6c.jpg
+    video: https://video.twimg.com/amplify_video/1940545661172371456/vid/avc1/480x270/TMfOwTP8a_YFRYgh.mp4?tag=14
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1940545661172371456/vid/avc1/1280x720/FD_G2OenGutZ-fgD.mp4?tag=14
+  metrics:
+    bookmarks: 929
+    likes: 742
+    views: 247940
+- id: coffeevectors-187884
+  model: veo
+  version: '3'
+  category: story
+  mode: image
+  access: partial
+  title: Talking Frog Gives a Walk-and-Talk Spaceship Tour
+  title_zh: 青蛙船员边走边聊带你逛飞船
+  url: https://x.com/CoffeeVectors/status/1945508252659187884
+  author: CoffeeVectors
+  author_name: CoffeeVectors
+  platform: x
+  date: '2025-07-16'
+  description: A frog crew member in rumpled gear strolls a glowing spaceship while chatting to camera. Three clips, from Midjourney images animated in Veo 3, were joined in Premiere Pro into one continuous walk.
+  description_zh: 一只青蛙船员在灯光闪亮的飞船里边走边对镜头聊天。作者用 Midjourney 出图、Veo 3 生成三段视频，再在 Premiere Pro 里接成一段连续走位。
+  craft: Write Veo prompts as JSON to keep them organized, switching to plain prose when a detail keeps failing.
+  craft_zh: 用 JSON 写 Veo 提示词更有条理，个别细节老出错时再换回自然语言。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - structured
+  - dialogue
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1945508160883539968/img/sPs0_sLVseOIodgA.jpg
+    video: https://video.twimg.com/amplify_video/1945508160883539968/vid/avc1/480x270/b8dDCkO2IRTxyAyp.mp4?tag=14
+    duration: 22
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1945508160883539968/vid/avc1/1280x720/F5bx_YhAghmncS6p.mp4?tag=14
+  metrics:
+    bookmarks: 804
+    likes: 909
+    views: 89332
+- id: coffeevectors-936509
+  model: veo
+  version: '3'
+  category: action
+  mode: image
+  access: partial
+  title: Iron mask layers peel open to reveal faces
+  title_zh: 机械面甲层层打开露出人脸
+  url: https://x.com/CoffeeVectors/status/1948082017070936509
+  author: CoffeeVectors
+  author_name: CoffeeVectors
+  platform: x
+  date: '2025-07-23'
+  description: 'Midjourney images animated in Veo 3: intricate metal masks split into sliding layers, retract to uncover a face and turn into ornate neckpieces. The core video prompt and negative prompt are shared.'
+  description_zh: 用 Midjourney 出图，再让 Veo 3 动起来：精密金属面具分层滑开，露出底下的脸，最后化作华丽项饰。作者分享了主提示词和反向提示词。
+  craft: Exclude floating pieces in the negative prompt so opening machinery stays physically attached.
+  craft_zh: 在反向提示词里排除悬浮零件，机械结构打开时才不会散架。
+  styles:
+  - cyber
+  - surreal
+  techniques:
+  - transition
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1948081892420358144/img/PxmYb14A8ehQIgi4.jpg
+    video: https://video.twimg.com/amplify_video/1948081892420358144/vid/avc1/480x270/ORwKZbXIPFlOT4Ib.mp4?tag=21
+    duration: 36
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1948081892420358144/vid/avc1/1280x720/n4R3umTMishmnZbG.mp4?tag=21
+  metrics:
+    bookmarks: 515
+    likes: 821
+    views: 48138
+- id: fujimoto_hina-802907
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: text
+  access: post
+  title: Dragon Fruit Churned Into Sorbet in Macro
+  title_zh: 红心火龙果变雪葩的微距广告
+  url: https://x.com/Fujimoto_hina/status/2104102096882802907
+  author: Fujimoto_hina
+  author_name: Aegon
+  platform: x
+  date: '2026-09-27'
+  description: A ten-second food spot follows a magenta pitaya from the first cut, through a frosty churning drum, to a ridged scoop on a dark backdrop. The whole JSON prompt is posted.
+  description_zh: 十秒美食广告：红心火龙果切开、汁水飞溅，在冒着冷气的搅拌桶里凝成雪葩，最后挖起一球。原帖给出了完整的 JSON 提示词。
+  craft: Write the ad as four beats (cut, swirl, churn, scoop) and give camera, lighting and negatives their own fields.
+  craft_zh: 把广告拆成切开、飞旋、搅拌、挖球四拍，运镜、灯光和负面词分字段来写。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - slowmo
+  - transition
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104102062703476736/img/5g4PeZF8g0hUfUfX.jpg
+    video: https://video.twimg.com/amplify_video/2104102062703476736/vid/avc1/480x270/suyRBORLMa7eXrYn.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2104102062703476736/vid/avc1/1280x720/pnYt3yUWHRA1RaaX.mp4?tag=29
+  metrics:
+    bookmarks: 72
+    likes: 119
+    views: 16946
+- id: strength04_x-235749
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: text
+  access: post
+  title: Seed grows into apple tree, then juice carton
+  title_zh: 种子长成苹果树再变果汁盒
+  url: https://x.com/Strength04_X/status/2008521548555235749
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-01-06'
+  description: A time-lapse ad concept where a seed takes root, becomes a fruit-laden apple tree and ends as a juice carton among fallen apples. The post gives the full JSON prompt and pairs this Veo 3.1 take with a Sora 2 Pro run of it.
+  description_zh: 延时摄影式的广告创意：一粒种子生根，长成挂满果子的苹果树，最后定格为落果中间的一盒果汁。原帖给了完整 JSON 提示词，并把同一提示词的 Veo 3.1 和 Sora 2 Pro 结果放在一起。
+  craft: Split style, camera, lens, lighting and ending into separate JSON fields to hold a long transformation together.
+  craft_zh: 把风格、运镜、焦段、光线和结尾拆成 JSON 字段来写，长链条的变化更不容易跑偏。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - transition
+  - slowmo
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2008521230706704384/pu/img/HG5m7h_bW0L0IwW_.jpg
+    video: https://video.twimg.com/ext_tw_video/2008521230706704384/pu/vid/avc1/476x270/ycRlcVYL8DhG4mjf.mp4?tag=19
+    duration: 8
+    width: 1906
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2008521230706704384/pu/vid/avc1/1270x720/2ls9yQqHSV8HYiF2.mp4?tag=19
+  metrics:
+    bookmarks: 16
+    likes: 144
+    views: 4261
+- id: ai_for_success-664695
+  model: veo
+  version: '3'
+  category: story
+  mode: image
+  access: post
+  title: Supercar Entry Cut Into Four Shots via JSON
+  title_zh: 用 JSON 分镜拍超跑开门点火
+  url: https://x.com/ai_for_success/status/1966017715803664695
+  author: ai_for_success
+  author_name: AshutoshShrivastava
+  platform: x
+  date: '2025-09-11'
+  description: A man walks to a white supercar, the door swings upward, he climbs in and starts the engine across four camera angles. Made with Veo 3 image-to-video from a structured prompt shared in full.
+  description_zh: 男子走向白色超跑，车门向上掀起，他坐进去按下启动键，四个机位依次切换。用 Veo 3 图生视频完成，完整的结构化提示词就在帖子里。
+  craft: List each angle with its action as a JSON sequence so one generation cuts like an edited scene.
+  craft_zh: 用 JSON 按顺序写清每个机位和动作，一次生成就像剪过的多镜头片段。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - multishot
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1966017682337370112/pu/img/52s5clrgZB_mQ8QW.jpg
+    video: https://video.twimg.com/ext_tw_video/1966017682337370112/pu/vid/avc1/480x270/UXuI-tmlYCOb5DDY.mp4?tag=12
+    duration: 8
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1966017682337370112/pu/vid/avc1/1280x720/OpQH-o73lSXKmwWf.mp4?tag=12
+  metrics:
+    bookmarks: 336
+    likes: 300
+    views: 31797
+- id: chillaikalan__-824452
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: image
+  access: post
+  title: Pink salt scrub jar assembles piece by piece
+  title_zh: 粉色磨砂盐罐和浆果逐件拼装成型
+  url: https://x.com/ChillaiKalan__/status/2029019321364824452
+  author: ChillaiKalan__
+  author_name: K
+  platform: x
+  date: '2026-03-04'
+  description: With the camera locked on an empty red set, a glass jar of pink salt scrub, its lid, berries, white blossoms and leaves arrive one by one until the pack shot is complete. Made with Nano Banana Pro and Veo 3.1; the step-by-step prompt is in the post.
+  description_zh: 机位固定不动，装粉色磨砂盐的玻璃罐、盖子、浆果、白花和绿叶依次进到红色背景的反光台面上，最后拼成完整的产品图。用 Nano Banana Pro 加 Veo 3.1 制作，原帖附分步提示词。
+  craft: Start from an empty set, number each element's entrance with the camera locked, and end exactly on the reference still.
+  craft_zh: 从空台开始，锁死机位，给每个元素按顺序写清怎么进场，最后停在与参考图一致的画面上。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - slowmo
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2029019219317477376/pu/img/9rre3yjUyFYqpy3n.jpg
+    video: https://video.twimg.com/ext_tw_video/2029019219317477376/pu/vid/avc1/480x270/gFyrc_1J_lzcP2B4.mp4?tag=19
+    duration: 8
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/2029019219317477376/pu/vid/avc1/1280x720/S2pmGvRQddkzrlvj.mp4?tag=19
+    dark: true
+  metrics:
+    bookmarks: 550
+    likes: 577
+    views: 31191
+- id: fujimoto_hina-328800
+  model: veo
+  version: '3.1'
+  category: launch
+  mode: text
+  access: partial
+  title: Tiny artisans peel a giant banana for gelato
+  title_zh: 微缩工匠围着巨型香蕉做冰淇淋
+  url: https://x.com/Fujimoto_hina/status/2107732918932328800
+  author: Fujimoto_hina
+  author_name: Aegon
+  platform: x
+  date: '2026-10-07'
+  description: A macro food-commercial diorama in which centimetre-tall workers with ladders, ropes and tools process an enormous banana on dark rock. Veo 3.1 generated the ten seconds from a JSON prompt.
+  description_zh: 微缩景观风的美食广告：几厘米高的小工匠架梯子、拉绳索，在黑色岩石上处理一根巨型香蕉。一份 JSON 提示词让 Veo 3.1 生成这 10 秒。
+  craft: Ask for a physically photographed miniature set and spell out pores, freckles and condensation on the fruit so the scale reads as real.
+  craft_zh: 写明要实拍质感的微缩模型，再把果皮毛孔、斑点、水珠这些细节写出来，大小对比才可信。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107732874346778624/img/pr_vawTPmc1DqeoX.jpg
+    video: https://video.twimg.com/amplify_video/2107732874346778624/vid/avc1/480x270/pgPbzjPP5HSEceXv.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2107732874346778624/vid/avc1/1280x720/BCgZAHIHXGM5a6Na.mp4?tag=29
+  metrics:
+    bookmarks: 42
+    likes: 77
+    views: 3798

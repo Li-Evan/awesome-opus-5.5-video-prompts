@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../guide/open-prompts.md) · **简体中文**
 
-模型厂商以开放协议发布的示例提示词，按模型分组，逐条注明来源和协议。
+模型厂商以开放协议发布的示例提示词，按模型分组，逐条注明来源和协议。[各来源的协议原文](../../licenses/README.md)。
 
 ## Muse Video
 
@@ -56,7 +56,7 @@ Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=0,22)</sub>
 
 ### 只重做结尾：续接生成
 
@@ -90,7 +90,7 @@ Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=22)</sub>
 
 ### 摩卡壶与虹吸壶分屏科普
 
@@ -128,7 +128,7 @@ References: @Image1 is stage 1 and the first frame; @Image2 is stage 2, at about
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=0,15)</sub>
 
 ### 科普片续接并落在最终图上
 
@@ -166,7 +166,7 @@ References: @Image1 is the final stage drawing and the last frame.
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=15)</sub>
 
 ### 一镜到底气泡水广告：果园到泳池
 
@@ -196,7 +196,7 @@ BRIGHTWATER 气泡水的 20 秒广告，一个快速运动的连续镜头，不�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3)</sub>
 
 ### 雪天茶铺无缝循环首屏视频
 
@@ -214,7 +214,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c)</sub>
 
 ## Gemini Omni
 
@@ -235,7 +235,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_claymation_protein.mp4)</sub>
 
 ### 用 26 件奇特物品演示字母表
 
@@ -258,7 +258,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_alphabet_stop_motion.mp4)</sub>
 
 ### 雪中女子撑开黄色雨伞
 
@@ -276,7 +276,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_woman_walking_timing.mp4)</sub>
 
 ### 赛博朋克街角的竖屏霓虹雨
 
@@ -295,7 +295,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_cyberpunk_street_portrait.mp4)</sub>
 
 ### 营火旁的巫师帽小狗与护目镜猫头鹰
 
@@ -408,7 +408,7 @@ The style of the video changes every time the person touches the mirror
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_mirror_reflection_turn2.mp4)</sub>
 
 ### 像素机器人举起灯笼
 
@@ -426,7 +426,7 @@ Animate the robot raising its lantern high as shimmering crystal dust swirls gen
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_robot_raising_lantern.mp4)</sub>
 
 ### 无人声无字幕的静谧营火
 
@@ -444,7 +444,7 @@ A peaceful campfire glowing softly in a misty forest at dusk. No dialogue or voi
 
 </details>
 
-<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。</sub>
+<sub>[Gemini Cookbook Omni quickstart](https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb) · [Apache-2.0](https://github.com/google-gemini/cookbook/blob/main/LICENSE) · 版权归 2026 Google LLC；提示词从笔记本代码单元中原样摘录（保留代码缩进，仅去掉首尾空行；代码里分行写的字符串已拼接），另附中文翻译。 · [▶ 官方样片](https://storage.googleapis.com/generativeai-downloads/videos/omni_campfire_misty_forest.mp4)</sub>
 
 ## Veo
 
@@ -910,6 +910,144 @@ reveal the entire landscape in epic proportions"
 
 ## 万相
 
+### 怒海里挣扎的小帆船
+
+先立一个主体，再堆风暴细节，最后指定推镜头和近景收尾。
+
+```text
+狂风巨浪的大海，镜头缓缓推进，一艘渺小的帆船在汹涌的波涛中挣扎漂荡。海面上白沫翻滚，帆船时隐时现，仿佛随时可能被巨浪吞噬。天空乌云密布，雷声轰鸣，海鸥在空中盘旋尖叫。帆船上的人们紧紧抓住缆绳，努力保持平衡。画面风格写实，充满紧张和动感。近景特写，强调风浪的冲击力和帆船的摇晃
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L6) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/txt2vid/out_video.mp4)</sub>
+
+### 从首帧续拍：越野车上的电台通联
+
+先描述首帧里已有的人和蒙尘的车，再让镜头推到面部特写。
+
+```text
+纪实摄影风格，前景是一位中国越野爱好者坐在越野车上，手持车载电台正在进行通联。他五官清晰，表情专注，眼神坚定地望向前方。越野车停在户外，车身略显脏污，显示出经历过的艰难路况。镜头从车外缓缓拉近，最后定格在人物的面部特写上，展现出他的坚定与热情。中景到近景，动态镜头运镜。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_pipeline.sh#L3) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/firstframe/out_video.mp4)</sub>
+
+### 金凤凰掠过霓虹城市
+
+局部重绘：先把新加的凤凰写细，再写下面城市和人群的反应。
+
+```text
+一只巨大的金色凤凰从繁华的城市上空展翅飞过，羽毛如火焰般璀璨，闪烁着温暖的光辉，翅膀雄伟地展开。凤凰高昂着头，目光炯炯，轻轻扇动翅膀，散发出淡淡的光芒。下方是熙熙攘攘的市中心，人群惊叹，车水马龙，红蓝两色的霓虹灯在夜空下闪烁。镜头俯视城市街道，捕捉这一壮丽的景象，营造出既神秘又辉煌的氛围。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L12) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/inpainting/out_video.mp4)</sub>
+
+### 西安城墙化作数据流重组长安城
+
+画面外扩里串起变化：定风格、无人机俯瞰、穿门触发，再从大远景推到特写。
+
+```text
+赛博朋克风格，无人机俯瞰视角下的现代西安城墙，镜头穿过永宁门时泛起金色涟漪，城墙砖块化作数据流重组为唐代长安城。周围的街道上流动的人群和飞驰的机械交通工具交织在一起，现代与古代的交融，城墙上的灯光闪烁，形成时空隧道的效果。全息投影技术展现历史变迁，粒子重组特效细腻逼真。大远景逐渐过渡到特写，聚焦于城门特效。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L15) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/outpainting/out_video.mp4)</sub>
+
+### 小番茄落进牛奶的慢镜头
+
+用慢镜头、红白反差、干净背景和垂直俯拍锁住一个瞬间。
+
+```text
+纪实摄影风格，一颗鲜红的小番茄缓缓落入盛着牛奶的玻璃杯中，溅起晶莹的水花。画面以慢镜头捕捉这一瞬间，水花在空中绽放，形成美丽的弧线。玻璃杯中的牛奶纯白，番茄的鲜红与之形成鲜明对比。背景简洁，突出主体。近景特写，垂直俯视视角，展现细节之美。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L21) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/flow/out_video.mp4)</sub>
+
+### 给灰度视频上色：秋叶前的长发女孩
+
+给灰度视频上色时，把每样东西的颜色都写出来，从黄裙子到红叶。
+
+```text
+镜头缓缓向右平移，身穿淡黄色坎肩长裙的长发女孩面对镜头露出灿烂的漏齿微笑。她的长发随风轻扬，眼神明亮而充满活力。背景是秋天红色和黄色的树叶，阳光透过树叶的缝隙洒下斑驳光影，营造出温馨自然的氛围。画面风格清新自然，仿佛夏日午后的一抹清凉。中景人像，强调自然光效和细腻的皮肤质感。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L24) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/gray/out_video.mp4)</sub>
+
+### 椰树下的家庭庆祝派对
+
+动作由姿态视频控制，文字只写有哪些人、各年龄段在干什么和光线。
+
+```text
+在一个热带的庆祝派对上，一家人围坐在椰子树下的长桌旁。桌上摆满了异国风味的美食。长辈们愉悦地交谈，年轻人兴奋地举杯碰撞，孩子们在沙滩上欢乐奔跑。背景中是湛蓝的海洋和明亮的阳光，营造出轻松的气氛。镜头以动态中景捕捉每个开心的瞬间，温暖的阳光映照着他们幸福的面庞。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L27) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/pose/out_video.mp4)</sub>
+
+### 成鸟回巢喂雏鸟
+
+按先后顺序讲动作、机位固定，适合用方框轨迹控制的场景。
+
+```text
+视频展示了一只成鸟在树枝上的巢中喂养它的幼鸟。成鸟在喂食的过程中，幼鸟张开嘴巴等待食物。随后，成鸟飞走，幼鸟继续等待。成鸟再次飞回，带回食物喂养幼鸟。整个视频的拍摄角度固定，聚焦于巢穴和鸟类的互动，背景是模糊的绿色植被，强调了鸟类的自然行为和生态环境。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L33) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/layout/out_video.mp4)</sub>
+
+### 宫殿里挥手的银发精灵老人
+
+有人脸参考图时，文字重申关键外貌，再补场景和环绕运镜。
+
+```text
+视频展示了一位长着尖耳朵的老人，他有一头银白色的长发和小胡子，穿着一件色彩斑斓的长袍，内搭金色衬衫，散发出神秘与智慧的气息。背景为一个华丽宫殿的内部，金碧辉煌。灯光明亮，照亮他脸上的神采奕奕。摄像机旋转动态拍摄，捕捉老人轻松挥手的动作。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L36) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/face/out_video.mp4)</sub>
+
+### 换上草原骑马的淡紫长发骑手
+
+写明服装、建模画风和固定机位，让换进来的角色融进原画面。
+
+```text
+视频展示了一个人在宽阔的草原上骑马。他有淡紫色长发，穿着传统服饰白上衣黑裤子，动画建模画风，看起来像是在进行某种户外活动或者是在进行某种表演。背景是壮观的山脉云的天空，给人一种宁静而广阔的感觉。整个视频的拍摄角度是固定的，重点展示了骑手和他的马。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L45) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。</sub>
+
+### 油画女士戴上红心墨镜
+
+一个清楚的小动作加一件新道具，保持古典油画风和固定机位。
+
+```text
+古典油画风格，背景是一条河边，画面中央一位成熟优雅的女人，穿着长裙坐在椅子上。她双手从怀里取出打开的红色心形墨镜戴上。固定机位。
+```
+
+<sub>[VACE repository (all-in-one video editing for Wan)](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/run_vace_wan.sh#L48) · [Apache-2.0](https://github.com/ali-vilab/VACE/blob/48eb44f1c4be87cc65a98bff985a26976841e9f3/LICENSE.txt) · 提示词原样取自示例命令；用到版权角色的两条没收录。© VACE 作者（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/ali-vilab/VACE-Benchmark/resolve/c70300e817d21c9fdb6bccddecadf8d57e02a0f3/assets/examples/expand_anything/out_video.mp4)</sub>
+
+### 小蓝鸟起飞（首尾帧）
+
+首尾两帧已经给定，文字只写中间怎么飞和仰拍机位。
+
+```text
+CG animation style, a small blue bird takes off from the ground, flapping its wings. The bird’s feathers are delicate, with a unique pattern on its chest. The background shows a blue sky with white clouds under bright sunshine. The camera follows the bird upward, capturing its flight and the vastness of the sky from a close-up, low-angle perspective.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+CG 动画风格，一只蓝色小鸟从地面起飞，扇动翅膀。小鸟羽毛细腻，胸前有独特花纹。背景是蓝天白云，阳光明媚。镜头跟着小鸟向上移动，用近景仰视角拍下它的飞翔和天空的辽阔。
+```
+
+</details>
+
+<sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L433) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · 提示词原样取自 README 里的命令；和 Wan 2.2 重复的示例不再收录。© Wan 团队（阿里巴巴），Apache-2.0。 · [▶ 官方样片](https://github.com/user-attachments/assets/d37c589f-4b0f-4aef-bbf8-be854bee78b2)</sub>
+
+### 穿红春服的女孩和卡通蛇过年
+
+多张参考图时，把两个主体串进同一个动作，再加节日布置和光线。
+
+```text
+在一个欢乐而充满节日气氛的场景中，穿着鲜艳红色春服的小女孩正与她的可爱卡通蛇嬉戏。她的春服上绣着金色吉祥图案，散发着喜庆的气息，脸上洋溢着灿烂的笑容。蛇身呈现出亮眼的绿色，形状圆润，宽大的眼睛让它显得既友善又幽默。小女孩欢快地用手轻轻抚摸着蛇的头部，共同享受着这温馨的时刻。周围五彩斑斓的灯笼和彩带装饰着环境，阳光透过洒在她们身上，营造出一个充满友爱与幸福的新年氛围。
+```
+
+<sub>[Wan 2.1 repository](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L518) · [Apache-2.0](https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt) · 提示词原样取自 README 里的命令；和 Wan 2.2 重复的示例不再收录。© Wan 团队（阿里巴巴），Apache-2.0。</sub>
+
 ### 聚光灯下的拳击猫
 
 一句话交代主体、穿着、动作和灯光，就够跑一次文生视频。
@@ -926,7 +1064,7 @@ Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely 
 
 </details>
 
-<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。</sub>
+<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。 · [▶ 官方样片](https://github.com/user-attachments/assets/3fe3b273-2702-4297-855d-c040aebbc385)</sub>
 
 ### 冲浪板上戴墨镜的猫
 
@@ -944,7 +1082,7 @@ Summer beach vacation style, a white cat wearing sunglasses sits on a surfboard.
 
 </details>
 
-<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。</sub>
+<sub>[Wan 2.2 repository](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198) · [Apache-2.0](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt) · 提示词原样复制。001-003 来自 README；004-012 是 wan/utils/system_prompt.py 里给出的示例输出（去掉了列表序号）。 · [▶ 官方样片](https://github.com/user-attachments/assets/0c9b1e36-6f3a-440b-8cb6-092a810c3136)</sub>
 
 ### 姿态视频和音频驱动的唱歌
 
@@ -1770,6 +1908,314 @@ Landscape, neutral background, conversational tone.
 </details>
 
 <sub>[Higgsfield skills](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/COOKBOOK.md) · [MIT](https://github.com/higgsfield-ai/skills/blob/27000402070db19d958789d05b3b52b6f4718d7c/LICENSE) · 版权归 Higgsfield AI（MIT）；提示词原样摘录（仅去掉引用符号），部分是发给 Higgsfield 代理的需求。另附中文翻译。</sub>
+
+## P-Video
+
+### 霓虹夜城里的跑车漂移
+
+一句话把主体、机位、路面细节和声音都交代了。
+
+```text
+A sports car drifting through a neon-lit city at night, cinematic aerial shot, wet asphalt reflections, engine roar and tire screech.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一辆跑车在霓虹闪烁的夜晚城市里漂移，电影感航拍，湿沥青路面的倒影，引擎轰鸣和轮胎尖叫。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L28) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 对着镜头说一句台词
+
+台词放进引号，前后留停顿，口型更自然。
+
+```text
+A woman faces the camera and says "I'll be there in five." She pauses, delivers the line, then rests. Natural mouth motion, soft window light, camera holds steady.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位女子面对镜头说 "I'll be there in five." 她先停一下，说出这句台词，然后停住。口型自然，柔和的窗光，镜头稳住不动。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L40) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 70 年代罗马小馆里的低语
+
+定稿版写法：年代、灯光、胶片颗粒、走位、一句台词、运镜和声音全写上。
+
+```text
+A narrative film scene, 1970s Roman trattoria at night, warm tungsten, cigarette haze, Super-8 grain. A man and a woman in period clothes sit at a small table with wine. She leans in and quietly says, "Then we leave before sunrise." The camera slowly dollies around the table. Audio: Italian radio pop from a small speaker, plates, low room tone, her line clear and close.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段剧情片场景：1970 年代罗马的小馆子，夜晚，暖黄钨丝灯，烟雾缭绕，超 8 胶片颗粒。穿着那个年代衣服的一男一女坐在一张小桌旁喝酒。她身子前倾，轻声说："Then we leave before sunrise." 镜头绕着桌子缓缓移动。声音：小音箱里的意大利流行电台、盘子碰撞、低低的环境声，她的台词清晰贴耳。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L62) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 大西洋风暴里的守塔人
+
+按顺序写节拍（贴近守塔人、巨浪拍来、拉远），再要求水体物理和尺度。
+
+```text
+A dramatic cinematic shot of an isolated lighthouse standing on a rocky cliff during an enormous Atlantic storm at dusk. The camera begins close to the lighthouse keeper standing outside near the railing as violent wind pulls at his coat. He turns toward the ocean just as a massive wave crashes against the cliff and sends water high above the lighthouse. The camera rapidly pulls back to reveal the scale of the storm. Photorealistic water physics, heavy rain, turbulent clouds, realistic human movement, and epic scale.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+戏剧感电影镜头：黄昏时分大西洋超级风暴中，一座孤零零的灯塔立在礁岩悬崖上。镜头一开始贴近站在栏杆旁的守塔人，狂风撕扯着他的外套。他转身望向大海，正好一道巨浪拍上悬崖，水花高过灯塔。镜头迅速拉远，露出风暴的巨大规模。真实的水体物理、暴雨、翻滚的乌云、逼真的人物动作和史诗般的尺度。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L70) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 摄影棚里冒热气的手冲壶
+
+打草稿版：主体、场景加一个小动作就够。
+
+```text
+A matte stainless pour-over kettle sits on a seamless light-gray studio sweep. Thin steam rises from the spout.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一把哑光不锈钢手冲壶放在浅灰色无缝摄影背景上，壶嘴升起细细的热气。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L56) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 意式咖啡机三段式空镜
+
+开场、中段、收尾各写清什么不变、什么在动，最后落回产品角度。
+
+```text
+OPEN: hold on matte-black espresso machine on white marble bar, soft window daylight, steam wisps from portafilter, shallow depth of field, product hero framing.
+MID: same machine, slow dolly push-in along the bar; steam curls upward; chrome portafilter catches a soft highlight; marble grain readable.
+CLOSE: settle on same machine centered in frame, steam still rising, bokeh cafe window behind — match end product angle.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+开场：定格在白色大理石吧台上的哑光黑意式咖啡机，柔和的窗外日光，手柄处飘出丝丝蒸汽，浅景深，产品主视觉构图。
+中段：同一台机器，镜头沿吧台缓缓推近；蒸汽打着卷上升；镀铬手柄映出柔和高光；大理石纹理看得清。
+收尾：同一台机器停在画面正中，蒸汽仍在升起，背后是虚化的咖啡馆窗户，停在结束时的产品角度。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L62) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 门童走出电梯来到露台
+
+每一段都点名同一个人，结尾定格姿势。
+
+```text
+OPEN: hold on bellhop in elevator, eye-level, brass reflections, jaw set.
+MID: brass doors open; same bellhop walks forward in one shoulder-height track onto the terrace; coat catches wind; neon signs flicker once.
+CLOSE: he stops facing camera, city lights soft behind him — match end pose.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+开场：定住电梯里的门童，平视，黄铜反光，下巴绷紧。
+中段：黄铜门打开；同一位门童在一个肩高跟拍镜头里走上露台；外套被风掀起；霓虹招牌闪一下。
+收尾：他停下面对镜头，身后城市灯光柔和，停在结束姿势上。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L52) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 视频换装：T 恤换成白衬衫
+
+点名换哪件、列出保留项，最后强调其他都不动。
+
+```text
+Replace the olive-green t-shirt the woman is wearing with the white oxford button-down from the reference.
+Preserve her face, hair, the earbuds case in her right hand, gestures, speech, studio, lighting, camera, and audio.
+Only the top she is wearing should change; everything else stays as the source.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把这位女士身上的橄榄绿 T 恤换成参考图里的白色牛津纺衬衫。
+保留她的脸、头发、右手里的耳机盒、手势、说话、影棚、灯光、机位和声音。
+只换她穿的上衣，其他一切照原视频。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L48) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 把手里的耳机盒换成多肉
+
+手持物替换，用同样的“保留清单”写法。
+
+```text
+Replace the matte-black earbuds case in the woman's right hand with the terracotta succulent from the reference.
+Preserve her face, hair, olive t-shirt, gestures, speech, studio, lighting, camera, and audio.
+Only the object in her hand should change; everything else stays as the source.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把女士右手里的哑光黑耳机盒换成参考图里的陶土盆多肉。
+保留她的脸、头发、橄榄绿 T 恤、手势、说话、影棚、灯光、机位和声音。
+只换她手里的东西，其他一切照原视频。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L56) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+### 只改 SUV 的车漆
+
+“只改 X，其余保留”能守住玻璃、反光和运镜。
+
+```text
+Change only the SUV body paint to deep metallic red. Preserve the vehicle geometry, glass, trim, headlights, tires, reflections and shadows. Keep the environment, lighting and camera movement unchanged.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+只把 SUV 的车漆改成深金属红。保留车身形状、玻璃、饰条、大灯、轮胎、反光和阴影。环境、光线和运镜都不变。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L47) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。 · [▶ 官方样片](https://huggingface.co/datasets/pruna-test/documentation-media/resolve/e44745686f3074edb2d05093df969af5b848047f/prompt_guide/p-video-edit/automotive/auto_colorway/output_compressed.mp4)</sub>
+
+### 按参考图给车顶加行李箱
+
+要求新加的部件在运镜中始终固定对齐。
+
+```text
+Add the roof cargo box shown in the first reference to the SUV. Match its shape, matte-black material and proportions. Keep it rigidly attached and correctly aligned to the vehicle roof throughout the camera movement. Preserve the vehicle body, windows, trim, wheels, environment and lighting.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给 SUV 装上第一张参考图里的车顶行李箱。形状、哑光黑材质和比例都要一致。在整段运镜中牢牢固定在车顶、位置对齐。车身、车窗、饰条、车轮、环境和光线保持不变。
+```
+
+</details>
+
+<sub>[Pruna video prompting guides](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L59) · [Apache-2.0](https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE) · 提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。</sub>
+
+## LTX
+
+### 对镜头夸“最好用的工具”
+
+先描述画面，再按顺序写声音和台词，连两句话之间的吸鼻声都写上。
+
+```text
+A medium close-up shot features a Caucasian man with a beard, wearing a green and white baseball cap without any letters on the front, and a light blue shirt over a white t-shirt. He is positioned in the center of the frame, looking intently directly at the camera, his eyes focused on camera. His facial expression is one of deep concentration, with his brow slightly raised. As he looks straight at the camera, a quick sniff sound is heard, and then he speaks with a deep male voice and a satisfied tone, saying, 'I think it's so good.' The camera remains static throughout, maintaining a shallow depth of field, which keeps the man in sharp focus while the background is softly blurred, showing a beige wall behind him. After a brief pause, another short, audible sniff is heard. The man then continues to speak, his voice maintaining the same quality, as he states, 'So good. So good.' He elaborates further, emphasizing his point with a final statement, 'This got to be, it's got to be the best tool I've ever seen.'
+```
+
+<details><summary>中文译文</summary>
+
+```text
+中近景：一个留胡子的白人男子，戴一顶正面没有任何字样的绿白相间棒球帽，白 T 恤外面套一件浅蓝衬衫。他位于画面中央，专注地直视镜头，眼睛盯着镜头。神情非常专注，眉毛微微挑起。他直视镜头时，传来一声很快的吸鼻声，然后他用低沉的男声、满意的语气说：'I think it's so good.' 全程镜头固定，浅景深，人物清晰、背景柔和虚化，身后能看到一面米色墙。停顿片刻后又传来一声短促清楚的吸鼻声。接着他用同样的声音继续说：'So good. So good.' 他进一步强调，最后说：'This got to be, it's got to be the best tool I've ever seen.'
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md?plain=1#L59) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 在家办公的书桌一角
+
+先写动作，再写光线，最后单独一句把所有声音列出来。
+
+```text
+A woman with long brown hair sits at a wooden desk in a cozy home office, typing on a laptop while occasionally glancing at notes beside her. Soft natural light streams through a large window, casting warm shadows across the room. She pauses to take a sip from a ceramic mug, then continues working with focused concentration. The audio captures the gentle clicking of keyboard keys, the soft rustle of papers, and ambient room tone with occasional distant bird chirps from outside.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位棕色长发的女子坐在温馨家庭办公室的木书桌前，敲着笔记本电脑，偶尔瞄一眼旁边的笔记。柔和的自然光从大窗户照进来，在房间里投下暖色的影子。她停下来端起陶瓷马克杯喝了一口，然后继续专心工作。声音里有轻轻的键盘敲击声、纸张的沙沙声、房间的环境底噪，偶尔传来窗外远处的鸟鸣。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L201) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 厨师用镊子摆盘
+
+精细的手部动作，配上对得上的后厨声音。
+
+```text
+A chef in a white uniform stands in a professional kitchen, carefully plating a gourmet dish with precise movements. Steam rises from freshly cooked vegetables as he arranges them with tweezers. The stainless steel surfaces gleam under bright overhead lights, and various pots simmer on the stove behind him. The audio features the sizzling of pans, the clinking of utensils against plates, and the ambient hum of kitchen ventilation.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一位穿白色厨师服的厨师站在专业厨房里，动作精准地给一道精致菜肴摆盘。他用镊子摆放刚出锅的蔬菜，热气升腾。不锈钢台面在明亮的顶灯下发亮，身后灶台上几口锅正小火炖着。声音里有煎锅的滋滋声、餐具碰盘子的叮当声和厨房排风扇的嗡嗡声。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L208) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 晴天公园里的小路漫步
+
+舒缓连续的动作，加上一层层户外声音；仓库里用来验证视频到视频训练。
+
+```text
+A man in a casual blue jacket walks along a winding path through a lush green park on a bright sunny afternoon. Tall oak trees line the pathway, their leaves rustling gently in the breeze. Dappled sunlight creates shifting patterns on the ground as he strolls at a relaxed pace, occasionally looking up at the scenery around him. The audio captures footsteps on gravel, birds singing in the trees, distant children playing, and the soft whisper of wind through the foliage.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个穿蓝色休闲夹克的男人，在晴朗的午后沿着郁郁葱葱的公园里一条蜿蜒小路走着。高大的橡树立在路两旁，树叶在微风里轻轻作响。阳光透过树叶在地上投下晃动的光斑，他悠闲地走着，偶尔抬头看看周围的风景。声音里有踩在碎石路上的脚步声、树上的鸟叫、远处孩子的嬉闹和风吹树叶的沙沙声。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L221) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
+
+### 窗台上盯着小鸟的橘猫
+
+耳朵抖动这类小动作让静坐的猫活起来，声音保持轻柔。
+
+```text
+A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green eyes intently tracking small birds hopping on a branch just outside the glass. The cat's ears twitch and rotate, following every movement. Warm afternoon light illuminates its fur, creating a soft golden glow. Behind the cat, a cozy living room with a bookshelf and houseplants is visible. The audio features gentle purring, occasional soft meows, muffled bird chirps through the window, and quiet ambient room sounds.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只毛茸茸的橘色虎斑猫一动不动地坐在木窗台上，绿眼睛紧盯着玻璃外树枝上蹦跳的小鸟。猫耳朵不时抖动、转向，跟着小鸟的每一个动作。午后暖光照在它的毛上，泛出柔和的金色。猫身后是一间有书架和绿植的温馨客厅。声音里有轻轻的呼噜声、偶尔的小声喵叫、隔着窗户闷闷的鸟鸣和安静的室内环境声。
+```
+
+</details>
+
+<sub>[LTX-2 repository](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L232) · [Apache-2.0](https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE) · 提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。</sub>
 
 ## MAGI
 
@@ -2923,7 +3369,7 @@ A garden comes to life as a kaleidoscope of butterflies flutters amidst the blos
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L5) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/cf5953ea-96d3-48fd-9907-c4708752c714)</sub>
 
 ### 宇航员在火星上与外星人握手
 
@@ -2941,7 +3387,7 @@ A suited astronaut, with the red dust of Mars clinging to their boots, reaches o
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L9) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/c182f606-8f8c-421d-b414-8487070fcfcb)</sub>
 
 ### 夕阳海边作画的老人
 
@@ -2959,7 +3405,7 @@ An elderly gentleman, with a serene expression, sits at the water's edge, a stea
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L11) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/7db2bbce-194d-434d-a605-350254b6c298)</sub>
 
 ### 酒吧紫光里的沉思特写
 
@@ -2977,7 +3423,7 @@ In a dimly lit bar, purplish light bathes the face of a mature man, his eyes bli
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L13) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/62b01046-8cab-44cc-bd45-4d965bb615ec)</sub>
 
 ### 戴墨镜的金毛冲向镜头
 
@@ -2995,7 +3441,7 @@ A golden retriever, sporting sleek black sunglasses, with its lengthy fur flowin
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L15) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/d78e552a-4b3f-4b81-ac3f-3898079554f6)</sub>
 
 ### 柳岸湖面上的天鹅
 
@@ -3013,7 +3459,7 @@ On a brilliant sunny day, the lakeshore is lined with an array of willow trees, 
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L17) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/30894f12-c741-44a2-9e6e-ddcacc231e5b)</sub>
 
 ### 昏暗婴儿房里哄睡的母亲
 
@@ -3031,7 +3477,7 @@ A Chinese mother, draped in a soft, pastel-colored robe, gently rocks back and f
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L19) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/926575ca-7150-435b-a0ff-4900a963297b)</sub>
 
 ### 蓝地毯上航行的玩具船
 
@@ -3049,7 +3495,7 @@ A detailed wooden toy ship with intricately carved masts and sails is seen glidi
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L25) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/ea3af39a-3160-4999-90ec-2f7863c5b0e9)</sub>
 
 ### 喷画小鸟的街头艺术家
 
@@ -3067,7 +3513,61 @@ A street artist, clad in a worn-out denim jacket and a colorful bandana, stands 
 
 </details>
 
-<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。</sub>
+<sub>[CogVideo gallery prompts](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/resources/galary_prompt.md?plain=1#L29) · [Apache-2.0](https://github.com/zai-org/CogVideo/blob/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2/LICENSE) · 提示词原样复制，只去掉了列表序号。 · [▶ 官方样片](https://github.com/user-attachments/assets/941d6661-6a8d-4a1b-b912-59606f0b2841)</sub>
+
+### 复古白色 SUV 扬尘爬山路
+
+先把机位固定在车后，再围着这个视角写土路、树和天空。
+
+```text
+The camera follows behind a white vintage SUV with a black roof rack as it speeds up a steep dirt road surrounded by pine trees on a steep mountain slope, dust kicks up from it’s tires, the sunlight shines on the SUV as it speeds along the dirt road, casting a warm glow over the scene. The dirt road curves gently into the distance, with no other cars or vehicles in sight. The trees on either side of the road are redwoods, with patches of greenery scattered throughout. The car is seen from the rear following the curve with ease, making it seem as if it is on a rugged drive through the rugged terrain. The dirt road itself is surrounded by steep hills and mountains, with a clear blue sky above with wispy clouds.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+镜头跟在一辆带黑色车顶行李架的白色复古 SUV 后面，它沿着陡峭山坡上松树环绕的土路飞快爬升，车轮扬起尘土，阳光照在飞驰的 SUV 上，给整个画面镀上暖光。土路缓缓弯向远方，看不到其他车辆。路两旁是红杉，夹杂着一片片绿植。从车后方看去，车子轻松过弯，像是在崎岖地形上越野。土路周围是陡峭的丘陵和群山，上方是飘着薄云的清澈蓝天。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L70) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。 · [▶ 官方样片](https://github.com/user-attachments/assets/9de41efd-d4d1-4095-aeda-246dd834e91d)</sub>
+
+### 废墟城市里小女孩的特写
+
+一句交代废墟，剩下全写脸和眼神，特写的情绪就出来了。
+
+```text
+In the haunting backdrop of a war-torn city, where ruins and crumbled walls tell a story of devastation, a poignant close-up frames a young girl. Her face is smudged with ash, a silent testament to the chaos around her. Her eyes glistening with a mix of sorrow and resilience, capturing the raw emotion of a world that has lost its innocence to the ravages of conflict.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+在一座饱受战火的城市里，废墟和残垣讲述着毁灭的故事，一个动人的特写对准了一个小女孩。她脸上沾着灰烬，无声地见证着周围的混乱。她的眼里闪着悲伤与坚韧，定格下一个在战争中失去纯真的世界最真实的情绪。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L82) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。 · [▶ 官方样片](https://github.com/user-attachments/assets/938529c4-91ae-4f60-b96b-3c3947fa63cb)</sub>
+
+### 竹林里弹吉他的熊猫
+
+主角、小观众、光线、背景，各用一句话交代清楚。
+
+```text
+A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool in a serene bamboo forest. The panda's fluffy paws strum a miniature acoustic guitar, producing soft, melodic tunes. Nearby, a few other pandas gather, watching curiously and some clapping in rhythm. Sunlight filters through the tall bamboo, casting a gentle glow on the scene. The panda's face is expressive, showing concentration and joy as it plays. The background includes a small, flowing stream and vibrant green foliage, enhancing the peaceful and magical atmosphere of this unique musical performance.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只穿着红色小外套、戴着小帽子的熊猫坐在宁静竹林里的木凳上。它毛茸茸的爪子拨弄一把迷你木吉他，弹出轻柔悦耳的旋律。旁边几只熊猫围过来好奇地看，有的还跟着节奏拍手。阳光从高高的竹子间洒下，给画面蒙上柔和的光。熊猫表情生动，弹奏时显得专注又开心。背景里有一条小溪和鲜绿的枝叶，让这场独特的演奏更显宁静又梦幻。
+```
+
+</details>
+
+<sub>[CogVideoX-2b model card](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/README.md?code=true#L222) · [Apache-2.0](https://huggingface.co/zai-org/CogVideoX-2b/blob/1137dacfc2c9c012bed6a0793f4ecf2ca8e7ba01/LICENSE) · 提示词原样取自 CogVideoX-2b 模型卡（只去掉一条开头的空格）；GitHub 画廊里已收录的不再重复。© 智谱 AI，Apache-2.0。</sub>
 
 ## Open-Sora
 
@@ -3243,7 +3743,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 篮球运动员运球过人，跳起投篮，篮球飞入篮筐，运动员庆祝进球。画面只专注于这一个投篮动作。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L2) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L2) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000001.mp4)</sub>
 
 ### 大火翻炒到装盘
 
@@ -3253,7 +3753,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 展示厨师用大火炒菜的场景，食材有青菜、红椒、肉片等。特写炒勺翻炒时食材的色泽与油光，锅边飘出热气。慢镜头展示淋酱油或调味料的瞬间，最后定格在一道色香味俱全的成品热炒盘。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L13) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L13) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000012.mp4)</sub>
 
 ### 金门大桥推近、穿桥、拉远
 
@@ -3263,7 +3763,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 从远处缓慢推近，金门大桥红色的雄伟桥身在晨雾或夕阳下格外显眼。桥下的海水缓缓流动，偶尔有帆船经过，镜头平稳地从桥底滑过，展现其宏伟的结构，直至镜头缓慢拉远，将桥梁与海湾景观尽收眼底。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L30) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L30) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000029.mp4)</sub>
 
 ### 雄狮潜行后扑击
 
@@ -3273,7 +3773,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 一只狮子在广袤的草原上缓慢前行，阳光洒在它的鬃毛上。它停下脚步，盯着前方的猎物，随后突然跃起，飞奔向猎物。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L36) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L36) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000035.mp4)</sub>
 
 ### 踩在倒映星空的沙漠上
 
@@ -3283,7 +3783,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 无尽的沙漠中，地面像镜子一样清晰地倒映着星空，仿佛天地逆转。每当主角走过时，脚下的星星会如水纹般散开，营造出一种梦幻的效果。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L72) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L72) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000071.mp4)</sub>
 
 ### 一镜到底的清晨街道
 
@@ -3293,7 +3793,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 一个平静的早晨，镜头从街道的一端缓慢地移动，捕捉行人、车辆的自然运动。行人穿过街道，咖啡店外有人交谈，所有细节都在同一个连续镜头中，毫无剪辑痕迹，观众仿佛亲历其中。（场景：城市街道）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L106) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L106) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000105.mp4)</sub>
 
 ### 快切健身房蒙太奇
 
@@ -3303,7 +3803,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 镜头在每个锻炼动作间快速切换。举重、跑步机上的汗水飞溅、快速的俯卧撑，交替出现的短促镜头让观众感受到强烈的节奏和能量。画面在锻炼器材、运动鞋特写和人物表情之间不断切换，强化了紧张感。（场景：健身房锻炼）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L108) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L108) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000107.mp4)</sub>
 
 ### 跳水水花瞬间定格
 
@@ -3313,7 +3813,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 人物跳入泳池的瞬间，水花四溅，突然定格在空中。观众可以仔细欣赏每滴水珠和人物的姿势，定格画面让这一刻永恒。（场景：人物跳入水中的瞬间）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L112) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L112) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000111.mp4)</sub>
 
 ### 城市广场从白天到黑夜的延时
 
@@ -3323,7 +3823,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 广场上的人群和交通快速流动，日落时天空的色彩从明亮到橙红再到深蓝。时间流逝，城市从白天进入夜晚，城市的灯光点亮，整个过程无缝连接，呈现出城市的活力。（场景：繁忙的城市广场）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L113) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L113) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000112.mp4)</sub>
 
 ### 第一人称穿行林间小路
 
@@ -3333,7 +3833,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 观众以第一人称视角走在森林的小径上，树枝从身边擦过，地上的落叶发出沙沙的声音。视角自然摇晃，仿佛观众自己正在行走，带来沉浸式的体验。（场景：穿越森林的小路）
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L114) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L114) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000113.mp4)</sub>
 
 ### 霓虹老街上的 50 年代轿车
 
@@ -3343,7 +3843,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 一辆经典的50年代轿车行驶在老式小镇街道上，夕阳照耀，橘黄色的光洒在复古的霓虹灯招牌和砖瓦建筑上，街边行人穿着复古服饰，背景有微微闪烁的霓虹灯。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L117) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L117) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000116.mp4)</sub>
 
 ### 墙上涂鸦在行人身后活过来
 
@@ -3353,7 +3853,7 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 街道两旁的墙上布满了涂鸦和壁画，行人走过时，涂鸦中的图案仿佛在他们背后活了过来。镜头跟随他们的步伐，墙上的艺术作品不断变化，呈现出一种街头与艺术交融的动态画面。
 ```
 
-<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L125) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。</sub>
+<sub>[Step-Video-T2V-Eval benchmark](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/benchmark/Step-Video-T2V-Eval?plain=1#L125) · [MIT](https://github.com/stepfun-ai/Step-Video-T2V/blob/675e08c0dd08aaf60b4da1a2ce57e9bd0d8af31c/LICENSE) · 中文提示词原样复制，每条对应评测文件的一行。 · [▶ 官方样片](https://huggingface.co/datasets/stepfun-ai/Step-Video-T2V-Eval/resolve/cc13d0f2674d0f2b08dd1d7a3896675c4d77c5bc/00000124.mp4)</sub>
 
 ## Kandinsky Video
 
@@ -3413,7 +3913,7 @@ Two scarlet macaws with brilliant red, yellow and blue feathers perch on a mossy
 
 ### 女子说一句话后转头看窗外
 
-台词放进 <S>…<E>；另配声音描述：清晰自然的女声、安静的室内环境音、不要音乐。
+台词放进 &lt;S>…&lt;E>；另配声音描述：清晰自然的女声、安静的室内环境音、不要音乐。
 
 ```text
 A cinematic close-up of a young adult woman in soft daylight. She looks into the camera and clearly says <S>Look there!<E>, her lips moving naturally with the words. After finishing the line, she smoothly turns her head to look toward the window beside her. Her hair moves naturally with the turn. She finishes with a warm smile, looking out of the window. Clearly visible, relaxed movement. Static camera, continuous shot.
@@ -3431,7 +3931,7 @@ A cinematic close-up of a young adult woman in soft daylight. She looks into the
 
 ### 猫转头对镜头打招呼
 
-最小的开口说话模板：先写动作链，再把台词包进 <S>…<E>。
+最小的开口说话模板：先写动作链，再把台词包进 &lt;S>…&lt;E>。
 
 ```text
 A cat is lying on a mat, turns toward the camera, opens its mouth and says <S>Hello<E>
@@ -3469,7 +3969,7 @@ The person walks toward the doorway.
 
 ### 后厨里主厨和副厨一问一答
 
-两个镜头、切换带时间点；台词放进 <d> 标签，并绑定说话人和嗓音。
+两个镜头、切换带时间点；台词放进 &lt;d> 标签，并绑定说话人和嗓音。
 
 ```text
 integrated_multimodal_description: [Shot 1] Live-action, photorealistic, a medium shot frames a busy restaurant kitchen with steel counters and copper pans, where a head chef in his fifties with a white chef's jacket and a neat grey beard tastes a sauce from a wooden spoon, and the head chef with a deep, gravelly voice (S1) says: <d>[English] Almost there. It needs a pinch more salt.</d> The camera holds a static shot. [Shot 2] At 00:05.000, the camera cuts to a medium close-up of a young sous chef in her twenties with a black bandana, who stirs the pan and nods, and the young woman with a quick, confident voice (S2) says: <d>[English] Got it, chef. Plating it now.</d> Flames flicker on the stove behind her. Do not display spoken dialogue as subtitles or captions anywhere in the video. Text naturally present within the scene is allowed.
@@ -3491,7 +3991,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L102) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T05_g20052.mp4)</sub>
 
 ### 雾中水乡乘船过桥
 
@@ -3517,7 +4017,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L114) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_Z04_g21042.mp4)</sub>
 
 ### 小龙宝宝第一次起飞
 
@@ -3543,7 +4043,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L126) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T28_s7028.mp4)</sub>
 
 ### 黄昏天台上的约定（动画）
 
@@ -3569,7 +4069,7 @@ non_diegetic_music: N/A
 
 </details>
 
-<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。</sub>
+<sub>[SANA-Video 2.5 model card gallery](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md?code=true#L138) · [Apache-2.0](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/dc66470bd7ae70efe0ff527452375bc077ffb278/README.md) · 提示词原样取自模型卡画廊里的代码块。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T14_g20144.mp4)</sub>
 
 ### 夕阳下喷火的霸王龙
 
@@ -3587,7 +4087,7 @@ integrated_multimodal_description: [Shot 1] 电影感，真人实拍，特写：
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0195_ours.mp4)</sub>
 
 ### 小行星带里的飞船缠斗
 
@@ -3605,7 +4105,7 @@ integrated_multimodal_description: [Shot 1] 3D CG，电影感，中全景拍摄�
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L2) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0172_ours.mp4)</sub>
 
 ### 火圈中旋转的舞者慢动作
 
@@ -3623,7 +4123,7 @@ integrated_multimodal_description: [Shot 1] 真人实拍，电影感，中全景
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/t2av/case_0004_ours.mp4)</sub>
 
 ### 小机器人问什么是花
 
@@ -3641,7 +4141,7 @@ integrated_multimodal_description: [Shot 1] 3D 动画，皮克斯风格，中景
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_10s.txt?plain=1#L3) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T03_g20032.mp4)</sub>
 
 ### 风暴来临时点亮灯塔的守塔人
 
@@ -3659,7 +4159,7 @@ integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全
 
 </details>
 
-<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。</sub>
+<sub>[SANA-Video 2.5 sample prompt files](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/asset/samples/sana_video25_demo_15s.txt?plain=1#L1) · [Apache-2.0](https://github.com/NVlabs/Sana/blob/edd85c306b0ed33615e83069bc57dfa016b801da/LICENSE) · 提示词原样复制，每条对应示例文件里的一行。 · [▶ 官方样片](https://huggingface.co/datasets/Efficient-Large-Model/Sana-assets/resolve/21abbb0d08f0ad3544da00f06b1aff8e2ef6be29/Video25/media/src/talk/case_T22_s6022.mp4)</sub>
 
 ## PAN
 
@@ -3734,6 +4234,116 @@ A continuous 20-second first-person walking tour of the warm house in the starti
 </details>
 
 <sub>[PAN 2 example prompts](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/inference/prompts/examples.json#L13) · [Apache-2.0](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/LICENSE) · 提示词原样取自 examples.json：大白话原句和它们的结构化改写版。</sub>
+
+## Mochi
+
+### 木碗上方抛接柠檬
+
+先写一个小手势，再把道具、背景色和光线逐一交代，像拍静物广告。
+
+```text
+A hand with delicate fingers picks up a bright yellow lemon from a wooden bowl filled with lemons and sprigs of mint against a peach-colored background. The hand gently tosses the lemon up and catches it, showcasing its smooth texture. A beige string bag sits beside the bowl, adding a rustic touch to the scene. Additional lemons, one halved, are scattered around the base of the bowl. The even lighting enhances the vibrant colors and creates a fresh, inviting atmosphere.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只手指纤细的手从装满柠檬和薄荷枝的木碗里拿起一颗亮黄色柠檬，背景是桃色。手轻轻把柠檬抛起又接住，展现它光滑的表皮。碗旁放着一个米色网兜，添了几分乡村味。碗底周围散落着几颗柠檬，其中一颗切成两半。均匀的光线让颜色更鲜亮，营造清新诱人的氛围。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/gradio_ui.py#L17) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。 · [▶ 官方样片](https://cdn-uploads.huggingface.co/production/uploads/647d3f9683cdb93baf76f963/83xA9RMgF4Rx3M1P-deav.mp4)</sub>
+
+### 大理石台面上的瓷杯炸裂
+
+先静后动，一个突然的动词引爆；出自仓库里训练特效 LoRA 的示例配置。
+
+```text
+A delicate porcelain teacup sits on a marble countertop. The teacup suddenly shatters into hundreds of white ceramic shards that scatter through the air. The scene is bright and crisp with dramatic lighting.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只精致的瓷茶杯放在大理石台面上。茶杯突然炸裂成几百片白瓷碎片，在空中四散。画面明亮清晰，光线富有戏剧感。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L50) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。</sub>
+
+### 瓷杯一点点碎成粉末
+
+和炸裂版是同一只杯子，换成“开始碎裂”，爆开就变成了缓慢消散。
+
+```text
+A delicate porcelain teacup sits on a marble countertop. The ceramic structure begins to crumble into a fine, chalk-like powder, breaking down into countless microscopic white particles that drift upward in graceful patterns. The scene is bright and crisp with dramatic lighting illuminating the cloud of porcelain dust.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只精致的瓷茶杯放在大理石台面上。陶瓷结构开始碎成细腻的、粉笔灰一样的粉末，化作无数微小的白色颗粒，以优雅的轨迹向上飘散。画面明亮清晰，戏剧性的光线照亮这团瓷粉。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L50) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。</sub>
+
+### 雪景水晶球爆开
+
+点名飞出来的东西（玻璃、水、假雪），再要求高速摄影质感。
+
+```text
+A pristine snowglobe featuring a winter scene sits peacefully. The globe violently explodes, sending glass, water, and glittering fake snow in all directions. The scene is captured with high-speed photography.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一个装着冬日雪景的精致水晶雪球静静摆着。球体猛烈爆炸，玻璃、水和闪亮的假雪向四面八方飞溅。画面用高速摄影拍下。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L46) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。 · [▶ 官方样片](https://replicate.delivery/xezq/CfKnavergFottkJmh9Qzizc82XSjm3e081aoeETAyMEsSGcPB/output.mp4)</sub>
+
+### 怀表炸成齿轮和弹簧
+
+写清炸开的零件，再定下暖黄铜色调。
+
+```text
+A vintage pocket watch ticks quietly on an antique desk. Suddenly, it explodes into gears, springs and metal fragments that scatter through the air. The scene is richly detailed with warm, brass tones.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一块老式怀表在古董书桌上轻轻滴答。突然它炸开，齿轮、弹簧和金属碎片在空中四散。场景细节丰富，带暖黄铜色调。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L47) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。</sub>
+
+### 大提琴化成木屑
+
+分阶段写瓦解过程：木面、琴身、琴弦，全程一束聚光灯。
+
+```text
+A cello is propped up against a wall, a single spotlight illuminating it. The wooden surface begins to decay into fine sawdust, the instrument gradually breaking apart as its form disintegrates into a cloud of earthen particles. The strings unravel into delicate fibers that float amidst the swirling wooden dust. The scene is vibrant and colorful.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一把大提琴靠墙立着，被一束聚光灯照亮。木头表面开始化成细木屑，琴身一点点裂开，散成一团泥土色的颗粒云。琴弦松开成细丝，在旋转的木屑中飘浮。画面色彩鲜明。
+```
+
+</details>
+
+<sub>[Mochi 1 repository](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L48) · [Apache-2.0](https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE) · 提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。</sub>
 
 ## HeyGen
 
@@ -3985,6 +4595,224 @@ A wooden shop door opens ahead and a merchant waves, saying "Come in out of the 
 
 <sub>[Gemini Skills Genie 4 guide](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#3-mid-session-input-steering--dialogue) · [Apache-2.0](https://github.com/google-gemini/gemini-skills/blob/main/LICENSE) · 提示词取自该 Skill 的 Python 和 JSON 示例（按字符串解码后的值原样摘录），另附中文翻译。</sub>
 
+## Lucy
+
+### 换上白色缎面婚纱
+
+在“换衣服”后面列清面料、版型、袖子、裙摆和光线，比一句“换件衣服”清楚得多。
+
+```text
+Change the outfit to a white wedding dress with flowing satin fabric, fitted bodice, lace sleeves, soft pleats, delicate embroidery along the neckline, subtle pearl sheen, floor-length hem, natural studio lighting, and centered composition.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把衣服换成白色婚纱：飘逸的缎面、合身的上身、蕾丝袖、柔和的褶子、领口精致刺绣、淡淡的珍珠光泽、拖地长裙摆，自然棚拍光，主体居中构图。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/examples/basic-lucy-edit-dev.json) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 衬衫换成花纹和服
+
+用 Change 开头改衣服，再补新衣服的版型和面料。
+
+```text
+Change the shirt to a kimono with wide sleeves and patterned fabric.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把衬衫换成宽袖、花纹布料的和服。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L187) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 把人换成一只条纹老虎
+
+用 Replace 换掉整个主体，再描述毛色、体格和眼睛。
+
+```text
+Replace the person with a tiger, striped orange fur, muscular build, and glowing green eyes.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把人换成一只老虎：橙色带条纹的皮毛、健壮的体格、发亮的绿眼睛。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L192) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 把人换成二维动漫角色
+
+风格词加几个看得见的特征，新角色沿用原来的动作。
+
+```text
+Replace the person with an 2D anime character, big eyes, blue gown and battle scars.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把人换成一个二维动漫角色：大眼睛、蓝色长袍、带战斗伤疤。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L193) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 苹果变成发光水晶球
+
+换一个大小差不多的东西，官方说这种替换最稳。
+
+```text
+Replace the apple with a glowing crystal ball emitting blue light.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把苹果换成一颗发蓝光的水晶球。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L198) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 夹克改成亮面深红皮
+
+改颜色时带上材质和光泽，让这类不太稳的编辑更准。
+
+```text
+Change the jacket color to deep red leather with a glossy finish.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把夹克改成表面光亮的深红色皮质。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L203) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 加一顶镶宝石的金王冠
+
+用 Add 加能戴在身上的道具，写清材质和装饰。
+
+```text
+Add a golden crown on the person’s head, decorated with ornate jewels.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给人头上加一顶镶满华丽宝石的金色王冠。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L208) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 阳光海滩变雪原
+
+用 Transform 改整个场景；官方提醒人物长相也可能跟着变。
+
+```text
+Transform the sunny beach into a snowy tundra with falling snowflakes.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把阳光海滩变成飘着雪花的雪原冻土。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L213) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。</sub>
+
+### 换成穿同款夹克的外星人
+
+句子里保留“同一件皮夹克”，换了人但衣服不变。
+
+```text
+Replace the man with an alien wearing the same leather jacket.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把这个男人换成穿着同一件皮夹克的外星人。
+```
+
+</details>
+
+<sub>[Lucy Edit ComfyUI nodes](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L103) · [MIT](https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE) · 提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。 · [▶ 官方样片](https://github.com/user-attachments/assets/0ac94178-ce03-4e9d-9326-676fe6146bc6)</sub>
+
+### 试穿蓝色牛仔夹克
+
+官方的 Substitute 写法：先说换哪件，再说颜色、材质和版型。
+
+```text
+Substitute the current top with a classic blue denim jacket with a relaxed fit
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把现在的上衣换成一件宽松版经典蓝色牛仔夹克
+```
+
+</details>
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L92) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · 提示词原样取自 README；配合一张服装图，驱动 Lucy 的实时试衣模型。© 2026 Decart AI，MIT。</sub>
+
+### 试穿红格子法兰绒衬衫
+
+写出花纹和面料；不知道对方穿什么，就说 the current top。
+
+```text
+Substitute the current top with a red plaid flannel shirt with a relaxed fit
+```
+
+<details><summary>中文译文</summary>
+
+```text
+把现在的上衣换成一件宽松版红格子法兰绒衬衫
+```
+
+</details>
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L120) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · 提示词原样取自 README；配合一张服装图，驱动 Lucy 的实时试衣模型。© 2026 Decart AI，MIT。</sub>
+
+### 戴上一顶宽檐草帽
+
+身上还没有的东西用 Add，补一个明确的形状特征。
+
+```text
+Add a wide-brimmed straw hat to the person's head
+```
+
+<details><summary>中文译文</summary>
+
+```text
+给人头上加一顶宽檐草帽
+```
+
+</details>
+
+<sub>[Decart virtual try-on examples](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L121) · [MIT](https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE) · 提示词原样取自 README；配合一张服装图，驱动 Lucy 的实时试衣模型。© 2026 Decart AI，MIT。</sub>
+
 ## Atlas
 
 ### 走进照片里的房间并绕桌一圈
@@ -4058,6 +4886,606 @@ From evals/files/bookshop.jpg, make a 4-second push toward the display table wit
 </details>
 
 <sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+## Cosmos
+
+### 铸造车间浇注铁水（结构化 JSON）
+
+每个元素单独成条，声音也写进去，固定机位拍出带声音的工业画面。
+
+```text
+{
+  "subjects": [
+    {
+      "description": "A large industrial crucible (ladle) made of heavy steel, blackened and scorched from repeated use, with a wide rim tilted to pour. Its interior glows incandescent orange-yellow from the molten metal it contains.",
+      "appearance_details": "Riveted metal body, reinforcement bands, heat-scarred exterior with rust and slag crust, bright emissive opening at the pouring lip",
+      "relationship": "Primary source of the molten metal stream flowing into the mold below",
+      "location": "Top-left of frame",
+      "relative_size": "Large within frame",
+      "orientation": "Tilted forward and downward, spout angled toward the mold",
+      "pose": "Suspended and tipped for pouring",
+      "action": "Pouring molten metal in a continuous stream",
+      "state_changes": "No significant change; steady pour maintained throughout.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "A long vertical stream of molten metal flowing from the crucible to the mold, glowing with fierce orange, yellow, and near-white hues, throwing off a constant shower of sparks.",
+      "appearance_details": "Liquid, ribbon-like stream with shimmering luminous surface, pulsing brightness, sparks arcing outward and falling in bright trails",
+      "relationship": "Connects crucible to mold; central visual element of the scene",
+      "location": "Center of frame, extending vertically",
+      "relative_size": "Large within frame",
+      "orientation": "Flowing downward",
+      "pose": "Elongated vertical column of liquid metal",
+      "action": "Cascading steadily into the mold with sparks scattering outward",
+      "state_changes": "No significant change; continuous flow and sparking.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "A heavy industrial mold receiving the molten metal, its rim glowing from the intense heat as the liquid fills it.",
+      "appearance_details": "Thick steel sides, scorched surfaces, incandescent pool forming at the top, splashes and sparks erupting on impact",
+      "relationship": "Receiver of the molten stream from the crucible above",
+      "location": "Lower center of frame",
+      "relative_size": "Medium within frame",
+      "orientation": "Facing upward to receive pour",
+      "pose": "Stationary, fixed in place",
+      "action": "Being filled with molten metal; emitting sparks at the impact point",
+      "state_changes": "No significant change; fill level rises imperceptibly.",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    }
+  ],
+  "background_setting": "The interior of a heavy steel mill or foundry, filled with industrial machinery: support girders, catwalks, overhead gantries, conveyor belts, pipes, and control equipment. The space is cavernous and dim, with silhouetted structures receding into the darkness, all bathed in the warm orange glow cast by the molten metal. Residual smoke and heat haze drift through the air.",
+  "lighting": {
+    "conditions": "Low ambient industrial lighting dominated by the intense incandescent glow of the molten metal",
+    "direction": "Primary light source emanates from the pouring stream at center-left, radiating outward",
+    "shadows": "Deep, long shadows cast behind machinery; harsh contrast between glowing foreground and dark background",
+    "illumination_effect": "Dramatic chiaroscuro bathing the entire scene in warm orange and amber tones, with flickering highlights from sparks"
+  },
+  "aesthetics": {
+    "composition": "Diagonal flow from upper-left crucible down to lower-center mold, with the glowing stream as the visual spine of the frame; dark industrial structures frame the scene",
+    "color_scheme": "Dominant fiery oranges, yellows, and whites at the molten stream; deep blacks, charcoals, and rust browns in the surroundings",
+    "mood_atmosphere": "Intense, powerful, industrial, dangerous, hypnotic",
+    "patterns": ""
+  },
+  "cinematography": {
+    "camera_motion": "Static",
+    "framing": "Wide shot",
+    "camera_angle": "Eye-level",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus on the molten stream and pouring point",
+    "lens_focal_length": "Standard wide-angle, approximately 28-35mm equivalent"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic industrial documentary cinematography",
+  "context": "Documentation of a steel mill casting operation where molten metal is poured from a ladle into a mold",
+  "actions": [
+    {
+      "time": "0:00-0:05",
+      "description": "The crucible steadily pours a glowing stream of molten metal into the mold below, with sparks continuously scattering outward from the impact point."
+    }
+  ],
+  "text_and_signage_elements": [],
+  "segments": [
+    {
+      "segment_index": 0,
+      "time_range": "0:00-0:05",
+      "description": "A wide static view of a foundry interior as a tilted crucible pours a continuous stream of incandescent molten metal into a waiting mold. Sparks fly in bright arcs around the pouring point, and the surrounding machinery is silhouetted and lit by the fiery glow.",
+      "key_changes": "No significant changes; the pour and sparks continue uniformly throughout.",
+      "camera": "Static locked-off shot with no movement"
+    }
+  ],
+  "transitions": [],
+  "temporal_caption": "From 0:00 to 0:05, the scene remains a continuous, steady industrial pour: molten metal flows from the tilted crucible at the upper left in a glowing vertical stream down into the mold at the lower center. Sparks burst outward constantly from the point where the metal strikes the mold, radiating in bright arcs. The surrounding machinery, conveyor belt system, and structural supports remain bathed in warm orange light throughout, with no change in camera position or in the progress of the pour.",
+  "audio_description": "A low, constant roar of flowing molten metal dominates the soundscape, layered with crackling and hissing from sparks, the deep hum of industrial machinery, distant clanking of metal, and the faint whoosh of heat and air currents within the mill.",
+  "resolution": {
+    "W": 1280,
+    "H": 720
+  },
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24
+}
+```
+
+<details><summary>中文译文</summary>
+
+```text
+{
+  "subjects": [
+    {
+      "description": "一个大型工业坩埚（钢水包），厚钢制成，反复使用后被熏黑烤焦，宽大的口沿倾斜着准备浇注。里面的熔融金属让内壁发出炽热的橙黄色光。",
+      "appearance_details": "铆接金属外壳、加固箍带，外表受热损伤、结着锈和炉渣壳，浇注口处开口发出明亮的光",
+      "relationship": "向下方模具浇注的熔融金属流的主要来源",
+      "location": "画面左上",
+      "relative_size": "在画面中占比大",
+      "orientation": "向前下方倾斜，浇口对着模具",
+      "pose": "悬吊着、倾斜成浇注姿态",
+      "action": "以连续不断的一股浇出熔融金属",
+      "state_changes": "无明显变化，全程稳定浇注。",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "一道长长的竖直金属熔流从坩埚流向模具，发出炽烈的橙、黄和近乎白色的光，不断溅出火花。",
+      "appearance_details": "液态缎带状的金属流，表面闪烁发亮，亮度脉动，火花呈弧线向外飞、拖着亮尾落下",
+      "relationship": "连接坩埚和模具，是场景的视觉中心",
+      "location": "画面中央，竖直延伸",
+      "relative_size": "在画面中占比大",
+      "orientation": "向下流动",
+      "pose": "拉长的竖直液态金属柱",
+      "action": "稳定地倾泻进模具，火花向四周散开",
+      "state_changes": "无明显变化，持续流淌、冒火花。",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "接住熔融金属的重型工业模具，液体注入时边缘被高温烧得发红",
+      "appearance_details": "厚实的钢壁、焦黑的表面，顶部积起炽热的金属池，冲击处溅起液滴和火花",
+      "relationship": "接住上方坩埚流下的熔融金属",
+      "location": "画面中下部",
+      "relative_size": "在画面中大小适中",
+      "orientation": "开口朝上接料",
+      "pose": "固定不动",
+      "action": "正在被注入熔融金属，冲击点迸出火花",
+      "state_changes": "无明显变化，液面几乎察觉不到地上升。",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    }
+  ],
+  "background_setting": "重型钢铁厂或铸造车间内部，摆满工业设备：支撑钢梁、高架走道、头顶龙门架、传送带、管道和控制设备。空间高大昏暗，剪影般的结构向黑暗中延伸，全都笼罩在熔融金属投出的暖橙色光里。残余的烟和热浪在空气中飘动。",
+  "lighting": {
+    "conditions": "昏暗的工业环境光，主要靠熔融金属的炽热光芒照亮",
+    "direction": "主光源是画面中左的浇注流，向外辐射",
+    "shadows": "设备后方是又深又长的影子；发亮的前景和黑暗背景形成强烈反差",
+    "illumination_effect": "强烈的明暗对照，整个场景浸在暖橙和琥珀色调里，火花带来闪烁高光"
+  },
+  "aesthetics": {
+    "composition": "从左上的坩埚到中下方模具的对角线走势，发光的金属流是画面的视觉主干；黑暗的工业结构框住场景",
+    "color_scheme": "金属流处是炽烈的橙、黄、白；周围是浓黑、炭灰和铁锈棕",
+    "mood_atmosphere": "强烈、有力量、工业感、危险、让人看入迷",
+    "patterns": ""
+  },
+  "cinematography": {
+    "camera_motion": "固定机位",
+    "framing": "远景广角",
+    "camera_angle": "平视",
+    "depth_of_field": "大景深",
+    "focus": "焦点锐利地落在金属流和浇注点上",
+    "lens_focal_length": "标准广角，约等效 28-35mm"
+  },
+  "style_medium": "实拍视频",
+  "artistic_style": "写实的工业纪录片摄影风格",
+  "context": "记录钢铁厂的一次铸造作业：把熔融金属从钢水包浇进模具",
+  "actions": [
+    {
+      "time": "0:00-0:05",
+      "description": "坩埚稳定地把一股发光的熔融金属浇进下方模具，冲击点不断向外迸出火花。"
+    }
+  ],
+  "text_and_signage_elements": [],
+  "segments": [
+    {
+      "segment_index": 0,
+      "time_range": "0:00-0:05",
+      "description": "车间内部的固定广角画面：倾斜的坩埚把一股连续的炽热金属浇进等待的模具。浇注点周围火花呈明亮弧线飞溅，周围的设备在火光中呈剪影。",
+      "key_changes": "无明显变化，浇注和火花全程持续。",
+      "camera": "锁定机位，完全不动"
+    }
+  ],
+  "transitions": [],
+  "temporal_caption": "0:00 到 0:05，画面一直是连续平稳的工业浇注：熔融金属从左上方倾斜的坩埚以一道发光的竖直流，落进中下方的模具。金属撞击模具处不断迸出火花，呈明亮弧线散开。周围的设备、传送带和支撑结构全程笼罩在暖橙色光里，机位和浇注进度都没有变化。",
+  "audio_description": "熔融金属流动的低沉持续轰鸣是主要声音，夹杂火花的噼啪嘶嘶声、工业机械的低频嗡鸣、远处金属碰撞声，以及车间里热浪和气流的轻微呼呼声。",
+  "resolution": {
+    "W": 1280,
+    "H": 720
+  },
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24
+}
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/t2v.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · 提示词取自示例输入；JSON 输入文件只保留 prompt 字段的内容（已还原转义）。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
+
+### 机械臂往玻璃杯倒液体
+
+像写画面说明的视频改视频提示词：什么在动、什么不动、最后停在哪。
+
+```text
+A robotic arm, primarily white with black joints and cables, is shown in a clean, modern indoor setting with a white tabletop. The arm, equipped with a gripper holding a small, light green pitcher, is positioned above a clear glass containing a reddish-brown liquid and a spoon. The robotic arm is in the process of pouring a transparent liquid into the glass. To the left of the pitcher, there is an opened jar with a similar reddish-brown substance visible through its transparent body. In the background, a vase with white flowers and a brown couch are partially visible, adding to the contemporary ambiance. The lighting is bright, casting soft shadows on the table. The robotic arm's movements are smooth and controlled, demonstrating precision in its task. As the video progresses, the robotic arm completes the pour, leaving the glass half-filled with the reddish-brown liquid. The jar remains untouched throughout the sequence, and the spoon inside the glass remains stationary. The other robotic arm on the right side also stays stationary throughout the video. The final frame captures the robotic arm with the pitcher finishing the pour, with the glass now filled to a higher level, while the pitcher is slightly tilted but still held securely by the gripper.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一只以白色为主、带黑色关节和线缆的机械臂，出现在干净现代的室内，桌面是白色的。机械臂的夹爪握着一个浅绿色小壶，停在一只盛着红棕色液体、插着勺子的透明玻璃杯上方，正在把透明液体倒进杯里。小壶左侧有一个打开的罐子，透过罐身能看到类似的红棕色物质。背景里能看到一个插着白花的花瓶和一张棕色沙发的一部分，增添了现代氛围。光线明亮，在桌上投下柔和的影子。机械臂动作平稳可控，展现出操作的精准。随着视频推进，机械臂倒完，杯里留下半杯红棕色液体。罐子全程没被动过，杯里的勺子保持不动。右侧的另一只机械臂也全程静止。最后一帧是拿着小壶的机械臂刚倒完，杯里液面更高了，小壶略微倾斜，仍被夹爪稳稳握着。
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/v2v.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · 提示词取自示例输入；JSON 输入文件只保留 prompt 字段的内容（已还原转义）。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
+
+### 落石急刹（一句话输入版）
+
+Cosmos 的提示词扩写器会把这种大白话扩成结构化 JSON，就像行车记录仪落石那条。
+
+```text
+A car is driving fast. Rocks start falling from the mountains. The car makes a sudden stop.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一辆车开得很快。山上开始掉石头。车猛地刹停。
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos Framework example inputs](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/prompt_upsampler/prompts_i2v.txt#L1) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/LICENSE) · 提示词取自示例输入；JSON 输入文件只保留 prompt 字段的内容（已还原转义）。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
+
+### 行车记录仪拍到落石急刹（结构化 JSON）
+
+把首帧场景拆成主体、光线、镜头和分段动作，连声音都按秒写。
+
+```text
+{
+    "subjects": [
+      {
+        "description": "A car (viewed from the driver's perspective/dashcam) traveling along a coastal mountain road. The vehicle's grey dashboard and windshield frame are visible at the bottom of the frame.",
+        "appearance_details": "Grey/dark interior dashboard, windshield wipers visible, clean windshield providing clear view of the road ahead",
+        "relationship": "Primary subject and point-of-view vehicle navigating the mountain road",
+        "location": "Bottom foreground, providing the POV perspective",
+        "relative_size": "Large within frame (dashboard occupies bottom portion)",
+        "orientation": "Facing forward along the road direction",
+        "pose": "",
+        "action": "Driving fast along the curved coastal road, then making a sudden emergency stop",
+        "state_changes": "Transitions from fast forward motion to abrupt deceleration and complete stop",
+        "clothing": "",
+        "expression": "",
+        "gender": "",
+        "age": "",
+        "skin_tone_and_texture": "",
+        "facial_features": "",
+        "number_of_subjects": 1,
+        "number_of_arms": 0,
+        "number_of_legs": 0
+      },
+      {
+        "description": "Falling rocks and debris from the steep rocky mountain cliff face, creating a landslide that tumbles down toward the road surface",
+        "appearance_details": "Grey and brown angular rocks of various sizes, accompanied by dust and smaller debris, mixed with displaced green vegetation",
+        "relationship": "Obstacle that forces the car to make an emergency stop",
+        "location": "Center and center-right of frame, falling from the mountain cliff face toward the road",
+        "relative_size": "Medium within frame, growing larger as rocks approach the road",
+        "orientation": "Falling downward from the cliff face",
+        "pose": "",
+        "action": "Tumbling and cascading down the steep rocky mountainside toward the road",
+        "state_changes": "Begins as small movement on the cliff face, escalates into a significant rockfall with dust cloud",
+        "clothing": "",
+        "expression": "",
+        "gender": "",
+        "age": "",
+        "skin_tone_and_texture": "",
+        "facial_features": "",
+        "number_of_subjects": 0,
+        "number_of_arms": 0,
+        "number_of_legs": 0
+      }
+    ],
+    "background_setting": "A dramatic coastal mountain highway carved along steep rocky cliffs. The road is a well-maintained two-lane highway with white dashed center lines, solid white edge lines, and raised reflective road markers. A metal guardrail runs along the right side protecting from a drop toward the ocean. The mountain rises steeply on the left with exposed grey and brown rock faces partially covered with lush green native vegetation including ferns and shrubs. The ocean is visible in the distance to the right under a partly cloudy blue sky. The road curves sharply to the left around the mountain headland.",
+    "lighting": {
+      "conditions": "Bright natural daylight with partly cloudy skies, strong ambient illumination",
+      "direction": "Top-lit and slightly front-lit from the sun positioned high in the sky",
+      "shadows": "Moderate shadows cast by the mountain cliff creating areas of shade on the road and vegetation, soft shadows from clouds",
+      "illumination_effect": "Bright, clear visibility with good contrast between the sunlit road surface and shaded mountain areas, natural coastal light"
+    },
+    "aesthetics": {
+      "composition": "Driver's POV/dashcam perspective with the road curving ahead as the central leading line, mountain dominating the upper-left portion, ocean visible to the right, dashboard framing the bottom",
+      "color_scheme": "Dominant greens from vegetation, grey-brown rocky cliff faces, dark grey asphalt road with white markings, blue sky and ocean, yellow warning sign providing accent color",
+      "mood_atmosphere": "Initially scenic and adventurous, transitioning to tense and dangerous as the landslide occurs",
+      "patterns": "Repeating metal guardrail posts along the right side, dashed center line markings, layered rock strata on the cliff face"
+    },
+    "cinematography": {
+      "camera_motion": "Forward-moving dashcam perspective with slight vibration from vehicle speed, sudden forward lurch during emergency braking",
+      "framing": "Wide shot from driver's POV through windshield",
+      "camera_angle": "Eye-level from driver's seated position",
+      "depth_of_field": "Deep",
+      "focus": "Road ahead and mountain cliff face in sharp focus",
+      "lens_focal_length": "Wide-angle (approximately 28-35mm equivalent)"
+    },
+    "style_medium": "Live-action video",
+    "artistic_style": "Realistic dashcam footage, dramatic documentary style",
+    "context": "Dashcam footage capturing a dangerous landslide event on a coastal mountain highway, requiring emergency driving maneuver",
+    "actions": [
+      {
+        "time": "0:00-0:03",
+        "description": "The car drives fast along the winding coastal mountain road, approaching the left curve with the road rushing beneath"
+      },
+      {
+        "time": "0:03-0:05",
+        "description": "Rocks begin to dislodge from the steep cliff face ahead, tumbling down with increasing intensity as a landslide develops, dust rising from impacts"
+      },
+      {
+        "time": "0:05-0:07",
+        "description": "The car makes a sudden emergency stop, the camera lurching forward from the deceleration as rocks and debris continue falling onto the road ahead"
+      }
+    ],
+    "text_and_signage_elements": [
+      {
+        "text": "Left curve arrow",
+        "category": "scene_sign",
+        "appearance": "Black arrow on yellow diamond-shaped warning sign, mounted on a metal pole",
+        "spatial_temporal": "Left side of road, visible from 0:00 and passing by as car moves forward",
+        "context": "Road warning sign indicating a sharp left curve ahead, standard highway signage"
+      }
+    ],
+    "segments": [
+      {
+        "segment_index": 0,
+        "time_range": "0:00-0:03",
+        "description": "The car speeds along the scenic coastal mountain highway, navigating the curve. The road surface rushes beneath, white lines blur slightly from speed, and the mountain looms ahead.",
+        "key_changes": "Road perspective shifts as car navigates the curve, passing the warning sign, guardrail moves in peripheral view",
+        "camera": "Forward-moving dashcam with slight road vibration, steady forward momentum"
+      },
+      {
+        "segment_index": 1,
+        "time_range": "0:03-0:05",
+        "description": "Rocks begin breaking loose from the cliff face ahead. Small stones first, then larger boulders cascade down the mountainside creating a growing dust cloud and debris field on and near the road.",
+        "key_changes": "Mountain transitions from static backdrop to active hazard, dust cloud forms, debris appears on road surface ahead",
+        "camera": "Still moving forward but beginning to slow, slight camera shake increases"
+      },
+      {
+        "segment_index": 2,
+        "time_range": "0:05-0:07",
+        "description": "The car performs an emergency stop. The camera pitches forward from sudden braking force. The vehicle comes to a complete halt with the landslide debris visible on the road ahead, dust still settling.",
+        "key_changes": "Rapid deceleration, camera lurches forward then settles, motion stops completely, dust and small rocks still visible falling",
+        "camera": "Abrupt forward pitch from braking, then stabilizes to static as vehicle stops"
+      }
+    ],
+    "transitions": [],
+    "temporal_caption": "The video begins with a dashcam view of a car driving fast along a scenic coastal mountain road, the asphalt rushing beneath and a sharp left curve sign visible on the left. The car navigates the curve at speed with the steep rocky cliff towering above and the ocean visible to the right. Around the 3-second mark, small rocks begin to dislodge from the cliff face ahead, quickly escalating into a significant rockfall with larger boulders tumbling down the mountainside and a dust cloud forming. By second 5, the driver reacts with emergency braking - the camera lurches forward dramatically from the sudden deceleration. The car comes to a complete stop by second 6-7, with the road ahead partially blocked by fallen rocks and debris, dust still settling in the air around the landslide zone.",
+    "audio_description": "Initially the sound of a car engine at moderate-high RPM and tire noise on asphalt with wind passing over the vehicle. Around second 3, the rumbling and cracking sounds of rocks breaking loose begin, growing louder with impacts of stones hitting the road surface and each other. Loud thuds and crashes as larger rocks land. At second 5, the sharp screech of tires braking hard on asphalt, followed by the settling sounds of smaller pebbles and dust, with distant rumbling of the remaining rockfall subsiding.",
+    "resolution": {
+      "W": 1280,
+      "H": 720
+    },
+    "aspect_ratio": "16,9",
+    "duration": "7s",
+    "fps": 24
+  }
+```
+
+<details><summary>中文译文</summary>
+
+```text
+{
+  "subjects": [
+    {
+      "description": "一辆汽车（从司机视角/行车记录仪看）行驶在沿海山路上。画面底部能看到车内灰色仪表台和挡风玻璃边框。",
+      "appearance_details": "灰色/深色内饰仪表台，能看到雨刮器，挡风玻璃干净，前方道路看得很清楚",
+      "relationship": "主要主体，也是视角所在的车，正沿山路行驶",
+      "location": "画面底部前景，提供第一人称视角",
+      "relative_size": "在画面中占比大（仪表台占了下方一部分）",
+      "orientation": "朝前，顺着道路方向",
+      "pose": "",
+      "action": "沿弯曲的海岸公路快速行驶，然后突然紧急刹车",
+      "state_changes": "从快速前进变成急减速，直到完全停下",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 1,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    },
+    {
+      "description": "陡峭岩石山崖上掉落的石块和碎屑，形成滑坡，朝路面滚下来",
+      "appearance_details": "大小不一的灰色和棕色棱角石块，夹着尘土和小碎石，还混着被带下来的绿色植物",
+      "relationship": "迫使汽车紧急刹车的障碍物",
+      "location": "画面中部和中右侧，从山崖面朝道路掉落",
+      "relative_size": "在画面中大小适中，石块越靠近路面显得越大",
+      "orientation": "从崖面向下坠落",
+      "pose": "",
+      "action": "沿陡峭的岩石山坡翻滚、倾泻到路上",
+      "state_changes": "开始只是崖面上的小动静，逐渐演变成扬起尘云的大落石",
+      "clothing": "",
+      "expression": "",
+      "gender": "",
+      "age": "",
+      "skin_tone_and_texture": "",
+      "facial_features": "",
+      "number_of_subjects": 0,
+      "number_of_arms": 0,
+      "number_of_legs": 0
+    }
+  ],
+  "background_setting": "一条沿陡峭岩壁开凿出来的壮观沿海山路。路是维护良好的双车道公路，有白色虚线中线、白色实线边线和凸起的反光道钉。右侧有金属护栏，挡住通向大海的陡坡。左边山体陡峭，露出的灰色和棕色岩面上部分覆盖着茂盛的本地绿植，包括蕨类和灌木。右边远处能看到大海，天空蓝色、多云。道路在山岬处向左急转。",
+  "lighting": {
+    "conditions": "明亮的自然日光，天空多云间晴，环境光充足",
+    "direction": "太阳高挂，光从顶部打下，略带正面光",
+    "shadows": "山崖投下中等强度的阴影，路面和植被有一部分在阴处，云层带来柔和阴影",
+    "illumination_effect": "能见度高、通透，阳光照亮的路面和背阴的山体对比清楚，自然的海岸光线"
+  },
+  "aesthetics": {
+    "composition": "司机视角/行车记录仪构图，弯向前方的道路是主引导线，山体占左上部分，右侧能看到大海，仪表台框住画面底部",
+    "color_scheme": "以植被的绿色、灰棕色岩壁、带白线的深灰沥青路、蓝天大海为主，黄色警示牌作点缀色",
+    "mood_atmosphere": "一开始风景好、有冒险感，落石发生后变得紧张危险",
+    "patterns": "右侧重复出现的金属护栏立柱、虚线中线标记、崖面上层叠的岩层"
+  },
+  "cinematography": {
+    "camera_motion": "向前行驶的行车记录仪视角，随车速轻微抖动，急刹时画面猛地前冲",
+    "framing": "透过挡风玻璃的司机视角广角镜头",
+    "camera_angle": "司机坐姿的平视高度",
+    "depth_of_field": "大景深",
+    "focus": "前方道路和山崖面清晰对焦",
+    "lens_focal_length": "广角（约等效 28-35mm）"
+  },
+  "style_medium": "实拍视频",
+  "artistic_style": "写实的行车记录仪画面，带戏剧感的纪实风格",
+  "context": "行车记录仪拍下沿海山路上一次危险的滑坡，需要紧急避险驾驶",
+  "actions": [
+    {
+      "time": "0:00-0:03",
+      "description": "汽车沿蜿蜒的沿海山路快速行驶，驶向左弯道，路面从车下飞快掠过"
+    },
+    {
+      "time": "0:03-0:05",
+      "description": "前方陡崖开始掉石头，随着滑坡发展越滚越猛，落地处扬起尘土"
+    },
+    {
+      "time": "0:05-0:07",
+      "description": "汽车突然紧急刹车，急减速让镜头往前一冲，石块和碎屑还在继续落到前方路面上"
+    }
+  ],
+  "text_and_signage_elements": [
+    {
+      "text": "左转弯箭头",
+      "category": "scene_sign",
+      "appearance": "黄色菱形警示牌上的黑色箭头，装在金属杆上",
+      "spatial_temporal": "路左侧，从 0:00 起可见，随汽车前进从旁掠过",
+      "context": "提示前方左急弯的道路警示牌，标准公路标志"
+    }
+  ],
+  "segments": [
+    {
+      "segment_index": 0,
+      "time_range": "0:00-0:03",
+      "description": "汽车沿风景如画的沿海山路疾驰过弯。路面在车下飞掠，白线因车速略微模糊，山体在前方逼近。",
+      "key_changes": "随汽车过弯，道路透视不断变化，掠过警示牌，护栏在视野边缘移动",
+      "camera": "向前行驶的行车记录仪，路面带来轻微抖动，前进势头平稳"
+    },
+    {
+      "segment_index": 1,
+      "time_range": "0:03-0:05",
+      "description": "前方崖面开始松动掉石。先是小石子，接着更大的石块顺着山坡滚落，在路上和路边形成越来越大的尘云和碎石带。",
+      "key_changes": "山体从静止的背景变成眼前的危险，尘云升起，前方路面出现碎石",
+      "camera": "车仍在前进但开始减速，画面抖动略微加强"
+    },
+    {
+      "segment_index": 2,
+      "time_range": "0:05-0:07",
+      "description": "汽车紧急刹停。急刹的力让镜头向前一栽。车完全停下，前方路上能看到滑坡碎石，尘土还没落定。",
+      "key_changes": "急剧减速，镜头猛地前冲后回稳，运动完全停止，尘土和小石子还在往下掉",
+      "camera": "刹车时镜头猛地前倾，车停稳后画面静止"
+    }
+  ],
+  "transitions": [],
+  "temporal_caption": "视频开头是行车记录仪画面：一辆车沿风景优美的沿海山路快速行驶，沥青路面在车下掠过，左侧能看到急左弯警示牌。汽车高速过弯，陡峭的岩壁耸立在上方，右边能看到大海。大约第 3 秒，前方崖面开始掉下小石子，很快演变成大规模落石，更大的石块顺山坡滚下，尘云升起。第 5 秒司机紧急刹车，急减速让镜头猛地向前一冲。第 6-7 秒车完全停下，前方道路被落石和碎屑部分堵住，滑坡区域的尘土还在空中飘。",
+  "audio_description": "一开始是发动机中高转速声、轮胎碾过沥青声和车顶掠过的风声。大约第 3 秒，石头松动的轰隆声和开裂声响起，石块砸到路面和互相撞击的声音越来越响。大石头落地发出沉闷的重响和撞击声。第 5 秒，轮胎急刹摩擦沥青发出尖锐啸叫，随后是小石子和尘土落定的声音，远处剩余落石的轰隆声逐渐平息。",
+  "resolution": {
+    "W": 1280,
+    "H": 720
+  },
+  "aspect_ratio": "16,9",
+  "duration": "7s",
+  "fps": 24
+}
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-generate-media/assets/prompts/image2video/car_driving.json) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · 提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。 · [▶ 官方样片](https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2vs_output.mp4)</sub>
+
+### 缓缓推向悬崖灯塔
+
+只交代机位、阴天的海面和一个慢推目标，简单好控。
+
+```text
+Cinematic high-angle shot of a coastal lighthouse on a rugged cliff. The ocean ripples and shines under overcast light as the camera slowly zooms in on the red-roofed structure.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+电影感的高角度镜头：崎岖悬崖上的一座海岸灯塔。阴天的光线下海面波光粼粼，镜头慢慢推向那座红顶建筑。
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/lighthouse.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · 提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
+
+### 静水尽头的雾中山峰
+
+按前景水面、丘陵、山峰的顺序写，层次一下就出来。
+
+```text
+A serene landscape video of a calm body of water in the foreground, leading up to rolling green pastoral hills and a prominent mountain peak partially shrouded in low-hanging fog under a moody, overcast gray sky.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段宁静的风景视频：前景是平静的水面，往远处是起伏的绿色牧场丘陵和一座被低雾半遮的高耸山峰，天空阴沉灰暗、很有情绪。
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/mountain.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · 提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
+
+### 黄昏露台与太阳能顶棚
+
+把建筑部件一个个点名写清，结构更稳。
+
+```text
+An architectural video of a modern elevated terrace at twilight, characterized by a large, intricate white geometric canopy supporting integrated solar panels, slatted wooden benches, and a unique cylindrical wooden seating pod, overlooking a distant campus.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+一段建筑视频：黄昏时分的现代高架露台，特点是一座撑着一体化太阳能板的大型白色几何顶棚、木条长椅和一个独特的圆筒形木质休息舱，远处可以俯瞰一片园区。
+```
+
+</details>
+
+<sub>[NVIDIA Cosmos repository (Cosmos 3 skills)](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt) · [OpenMDW-1.1](https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE) · 提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。</sub>
 
 ## Claude Opus
 
@@ -4315,7 +5743,7 @@ No audio.
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/recreate-globe-oneshot.mp4)</sub>
 
 ### 首尾呼应的无声三帧分镜
 
@@ -4349,7 +5777,7 @@ Frame 3 — Landing (10.0–15.0s), type: cta, persuasion: callback + distillati
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/storyboard-mini.mp4)</sub>
 
 ### 终端打字、碎裂、接动态大字
 
@@ -4367,7 +5795,7 @@ Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx 
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/validate-anatomy-terminal.mp4)</sub>
 
 ### 按规格书写法做的夜山片头
 
@@ -4385,7 +5813,7 @@ Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx 
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/spec-showreel.mp4)</sub>
 
 ### 把现有画面做成老式 CRT 电视质感
 
@@ -4403,7 +5831,7 @@ Make this look like it is being displayed on an old CRT television, not like it 
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-crt-broadcast-b64dc1a8.mp4)</sub>
 
 ### 只给背景调色，口播人物保持自然
 
@@ -4421,7 +5849,7 @@ Take the talking-head clip and separate the subject from the room. Leave the per
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-matte-separation-b0ef8e73.mp4)</sub>
 
 ### 踩点切换的生成混凝土图集
 
@@ -4465,7 +5893,7 @@ Python 41, TypeScript 33, Rust 19, Go 14, Java 9
 
 </details>
 
-<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。</sub>
+<sub>[HyperFrames prompting docs](https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26) · [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/main/LICENSE) · 提示词原样复制（只去掉了 Markdown 引用符号），适用于任何编程 Agent。示例页的提示词当时还配了一段动效前置说明，原页面只描述了内容，没有给出全文。 · [▶ 官方样片](https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4)</sub>
 
 ### 把一段文字做成竖屏讲解视频
 
@@ -4923,7 +6351,7 @@ Closeup of a large seashell in the sand, gentle waves flow around the shell. Cam
 
 </details>
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。 · [▶ 官方样片](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4)</sub>
 
 ### 只写运镜的图生视频
 
@@ -4959,7 +6387,7 @@ First person view walking through light snowfall in a forest, sunlight through t
 
 </details>
 
-<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。</sub>
+<sub>[AWS Nova Reel samples](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb) · [MIT-0](https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/LICENSE) · 版权归 Amazon.com, Inc. 或其关联公司（MIT-0）；因 Nova Reel 弃用该目录已删除，提示词从删除前最后一个提交的示例中原样摘录，另附中文翻译。 · [▶ 官方样片](https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4)</sub>
 
 ### 续接：进入大雪纷飞的空地
 

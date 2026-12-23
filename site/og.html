@@ -60,7 +60,7 @@ h1 em{font-style:italic;color:var(--tally)}
 <div class="copy">
   <div class="eyebrow"><span class="rec"><i></i>REC</span><span>Awesome · <b>AI Video Prompts</b></span></div>
   <h1>Every model. <span class="br"></span><em>Every frame.</em></h1>
-  <div class="sub"><span class="en">See how it was actually prompted.</span><span class="zh">每个模型，每一帧：看看别人到底是怎么写的。</span></div>
+  <div class="sub"><span class="en">See how they were really made.</span><span class="zh">每个模型，每一帧：看看别人到底是怎么做出来的。</span></div>
 </div>
 <div class="stats"><b id="n"></b>real cases<div class="n2"><b id="m"></b>models · EN / 中文</div></div>
 <div class="cast" id="cast"></div>
@@ -79,7 +79,9 @@ fetch("data.json").then(r => r.json()).then(d => {
   const name = e => (models[e.model].short || models[e.model].name) + (e.version ? " " + e.version : "");
   const count = {};
   d.entries.forEach(e => count[e.model] = (count[e.model] || 0) + 1);
-  document.getElementById("n").textContent = d.entries.length;
+  // rounded down, so the picture stays true while cases are added
+  const total = d.entries.length;
+  document.getElementById("n").textContent = total >= 200 ? `${Math.floor(total / 100) * 100}+` : total;
   document.getElementById("m").textContent = d.stats.all;
   const shown = 11, ranked = Object.keys(count).sort((a, b) => count[b] - count[a]);
   document.getElementById("cast").innerHTML = ranked.slice(0, shown)

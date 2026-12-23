@@ -11,19 +11,21 @@
 1. **是作者本人的帖子**（X、Reddit、B 站、YouTube、小红书、LINUX DO 或自己的页面），视频能在那里播放。
 2. **写明了用的模型**：在帖子、帖子串或作者自己的回复里。只凭画面猜的不算。
 3. **值得学**：画面出色、手法清楚，或者流程有用。
-4. **不是广告、求评论换提示词的引流帖或刷屏。** 不收真人换脸、模仿版权角色和不适宜内容。
+4. **不是广告、引流帖或刷屏。** 正文本身是付费合作或赞助、卖会员或转售站、主打价格或折扣码、挂注册或返佣链接、要评论或私信才给提示词的帖子，不收。作品是真的、只是作者在回复里附了推广或返佣链接，或者按模型厂商的创作者计划发的（带 `#KlingAICPP` 这类标签），可以收，卡片上会注明。模型厂商公司账号或员工发的演示可以收，卡片标「厂商演示」。不收真人换脸、模仿版权角色和不适宜内容。
 
 不收：别人整理的列表、画廊和提示词目录（请直接给作者原帖链接，构建脚本会拦截已知的聚合站），以及任何泄露 API Key 或隐私的内容。
 
 ## 提示词
 
 - **你自己的作品**：可以逐字附上完整提示词（`access: full`）。
-- **开放协议的官方提示词**（模型厂商文档，CC BY、MIT、Apache 等）：放进 `data/open/`，写明来源和协议。
+- **开放协议的官方提示词**（模型厂商文档，CC BY、MIT、Apache 等）：放进 `data/open/`，写明来源和协议，再跑一次 `uv run scripts/sync_licenses.py`，把协议原文存进 `licenses/`。
 - **别人的帖子**：不要把他的提示词抄进来。填 `access: post`（提示词在原帖里）或 `access: none`，做法用自己的话写进 `craft`。
+- **作者本人**可以用[作者表单](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=add-prompt.yml)补上自己的提示词。
+- **仿写**：`data/remix.yaml` 存的是本站看画面写的提示词，按案例 id 对应。展示时永远标明是本站写的、没跑过，绝不当成作者的。里面不写真人、品牌和影视游戏角色。
 
 ## 如何添加
 
-`README*.md`、`models/`、`prompts/`、`guide/`、`zh-CN/`、`index.html`、`llms.txt`、`sitemap.xml`、`site/data.json` 和 `site/prompts.json` 都是自动生成的，不要手改。
+`README*.md`、`models/`、`prompts/`、`guide/`、`zh-CN/`、`m/`、`index.html`、`llms.txt`、`sitemap.xml`、`feed.xml`、`site/data.json` 和 `site/prompts.json` 都是自动生成的，不要手改。
 
 1. 在 `data/cases/<模型>.yaml` 里加一条（模型代号见 [`data/models.yaml`](data/models.yaml)，分类、画风、手法和输入方式见 [`data/taxonomy.yaml`](data/taxonomy.yaml)）。
 
@@ -73,6 +75,12 @@
 ## 新增或更新模型
 
 模型信息在 [`data/models.yaml`](data/models.yaml)：版本、规格、哪里能用，以及一份简短的提示词指南。每个数字都要对照厂商官方页面，并附官方指南链接。下线的模型标 `status: retired`，不要删。
+
+一个视频里同一条提示词跑了多个模型的，把其余模型写进 `also`，比如 `also: [kling, veo]`，按任意一个筛都能找到。
+
+“按需求挑模型”读 [`data/specs.yaml`](data/specs.yaml)：改档案时一起改，厂商没写明的参数就别填。
+
+运镜、景别和机位在 [`data/moves.yaml`](data/moves.yaml)，每个 `id` 在 `site/template.html` 里有一段小动画。它的 `q` 写一个词，或 [`data/taxonomy.yaml`](data/taxonomy.yaml) 里的同义词组，网站按它统计真实案例。
 
 ## 同一条提示词，不同的视频
 

@@ -61,4 +61,38 @@ Written for this list to show the syntax; results will vary.
 
 [Official guide ↗](https://cloud.baidu.com/doc/qianfan-docs/s/hmes3gwe3) · [MuseSteamer ↗](https://cloud.baidu.com/doc/qianfan-docs/s/rmejr4y27)
 
+## Community cases (4)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1941151611755393210"><img src="https://pbs.twimg.com/amplify_video_thumb/1941050497521078272/img/nhXyWpjGbyZI2h-z?format=webp&amp;name=small" alt="A Rainy-Night Romance Launches MuseSteamer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-393210">A Rainy-Night Romance Launches MuseSteamer</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 222</sub><br>On wet neon streets a young man waits while a woman sips coffee by a rain-streaked window and later walks away under a clear umbrella, told with Chinese subtitles and closing on a title card. Baidu used the half-minute film to announce MuseSteamer, which it says turns one image into video with Chinese dialogue and sound effects.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4LmP3N3aCWw"><img src="https://i.ytimg.com/vi/4LmP3N3aCWw/maxresdefault.jpg" alt="A Driver Outruns Dinosaurs to Get Home" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4lmp3n3acww">A Driver Outruns Dinosaurs to Get Home</a></b><br><sub>MuseSteamer 2.0 · @Chris Yao</sub><br>In this two-minute sci-fi short, a driver escapes storms and tyrannosaurs, then faces a giant spider at a control station until his hack breaks the monsters apart and he gets home to his family. Director Yao Qi&#x27;s end credits name Baidu MuseSteamer as the video model; at Baidu&#x27;s 2.0 launch he said the 40-plus shots came from more than 120 generated clips.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ⚡ Action and VFX
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=uhRHUBN546w"><img src="https://i.ytimg.com/vi/uhRHUBN546w/maxresdefault.jpg" alt="Straw-Hatted Warrior Faces a Horned Beast" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-uhrhubn546w">Straw-Hatted Warrior Faces a Horned Beast</a></b><br><sub>MuseSteamer 2.0 · @Baidu Inc.</sub><br>A warrior in a conical bamboo hat overlooks a vast arena, crouches among terracotta soldiers, then leaps at a giant blue horned beast with red eyes amid cracked, glowing ground. Baidu&#x27;s channel published it as a MuseSteamer 2.0 image-to-video showcase, and the model&#x27;s watermark stays on screen.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1978505872805658960"><img src="https://pbs.twimg.com/amplify_video_thumb/1978501491293093890/img/SWUcc3o-CRe-UppZ?format=webp&amp;name=small" alt="Puppy Witches Ride Brooms Through Old Streets" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-658960">Puppy Witches Ride Brooms Through Old Streets</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 209</sub><br>A fluffy white puppy in a witch hat and cape rides a broom down a hazy old street, climbs into the sky, is joined by a second flying puppy and swoops past pedestrians. Baidu posted it to show that MuseSteamer can now keep extending video past its earlier 10-second limit, and the footage carries the model&#x27;s watermark.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

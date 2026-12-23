@@ -1,0 +1,134 @@
+entries:
+- id: decartai-913075
+  model: lucy
+  version: '2.6'
+  category: launch
+  mode: video
+  access: none
+  title: Lucy 2.6 Launch Film
+  title_zh: Lucy 2.6 发布片
+  url: https://x.com/DecartAI/status/2118397449978913075
+  author: DecartAI
+  author_name: Decart
+  platform: x
+  date: '2026-11-05'
+  description: Live webcam footage gains a chrome face mask, a coral feather jacket, a white wolf in a flower-trimmed coat and added props such as a chandelier, with side-by-side comparisons against Lucy 2.5. Decart posted it to introduce Lucy 2.6, its real-time video editing model.
+  description_zh: 摄像头画面实时变出镜面金属脸、珊瑚色羽毛外套、穿缀花大衣的白狼，还能凭空添上吊灯等道具，并和 Lucy 2.5 左右对比。Decart 用它发布实时视频编辑模型 Lucy 2.6。
+  craft: Keep the raw camera feed in a small inset beside the edit, so viewers see at once what changed and what stayed.
+  craft_zh: 把原始摄像头画面放进角落小窗，观众一眼就能看出改了什么、什么没变。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - reference
+  - compare
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118397362095755264/img/aJn8mKAaZ4FkWHhp.jpg
+    video: https://video.twimg.com/amplify_video/2118397362095755264/vid/avc1/480x270/XZK_2cebCyqqrpdJ.mp4?tag=29
+    duration: 55
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2118397362095755264/vid/avc1/1280x720/yMuQtdrNIMPg47Jy.mp4?tag=29
+  metrics:
+    bookmarks: 389
+    likes: 582
+    views: 42896
+- id: thesibilev-425285
+  model: lucy
+  version: '2.5'
+  category: remix
+  mode: video
+  access: post
+  title: Lucy Renders a Cinema 4D Viewport Live
+  title_zh: Lucy 给 Cinema 4D 视口实时出渲染
+  url: https://x.com/thesibilev/status/2081845871973425285
+  author: thesibilev
+  author_name: Denis Sibilev
+  platform: x
+  date: '2026-07-27'
+  description: Beside plain viewport models, a render window shows a car splashing in green slime, an armoured knight with a flaming helmet and a glass flower that follow the scene as it moves. Denis Sibilev built the LucyLive plugin, which feeds the viewport to Lucy 2.5 through fal with prompts and reference images.
+  description_zh: 左边是 Cinema 4D 里的素模，右边实时渲出绿色黏液里的汽车、头盔冒火的盔甲骑士和玻璃花，跟着场景一起动。作者 Denis Sibilev 写了 LucyLive 插件，经 fal 把视口画面连同提示词和参考图送给 Lucy 2.5。
+  craft: Block motion and composition with simple untextured geometry and let the live model paint materials and lighting from a prompt, adding a reference image when needed.
+  craft_zh: 运动和构图用素模摆好，材质和光影交给实时模型按提示词去画，需要时再加参考图。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2081845035356635137/img/aMRW_OyG3lP-bYjY.jpg
+    video: https://video.twimg.com/amplify_video/2081845035356635137/vid/avc1/494x270/lpC-IFAMFz0KF2vh.mp4?tag=14
+    duration: 21
+    width: 1904
+    height: 1040
+    video_hd: https://video.twimg.com/amplify_video/2081845035356635137/vid/avc1/1318x720/dxZCZuF20WUkuiay.mp4?tag=14
+  metrics:
+    bookmarks: 234
+    likes: 321
+    views: 15930
+- id: semihdev-374609
+  model: lucy
+  version: '2.5'
+  category: social
+  mode: video
+  access: none
+  title: Finger Frame Turns a Face Into a 3D Cartoon
+  title_zh: 手指框出一张 3D 动画脸
+  url: https://x.com/semihdev/status/2085696841782374609
+  author: semihdev
+  author_name: Semih Kışlar
+  platform: x
+  date: '2026-08-07'
+  description: Fingers on a webcam form a frame around a face, and only the area inside it becomes a 3D animated-film character that follows the expressions live. Semih Kışlar made it by trying fal's Lucy 2.5 in an open-source finger-frame app.
+  description_zh: 对着摄像头用手指比出取景框，只有框里的部分变成 3D 动画电影角色，表情实时跟着走。作者 Semih Kışlar 用一个开源的手指取景框应用试玩了 fal 上的 Lucy 2.5。
+  craft: Restyle the whole frame but reveal it only inside a hand-tracked mask; real face and cartoon face in one shot sell the effect.
+  craft_zh: 整帧重绘，只在手势框里露出来，真人脸和动画脸同框对照，效果一眼就懂。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085696441842823169/img/yBtVyFR3T8qzQ_K6.jpg
+    video: https://video.twimg.com/amplify_video/2085696441842823169/vid/avc1/480x270/GeBis3NVwcYkJ4sD.mp4?tag=29
+    duration: 23
+    width: 1440
+    height: 810
+    video_hd: https://video.twimg.com/amplify_video/2085696441842823169/vid/avc1/1280x720/CfjiwgGamxKyTMe-.mp4?tag=29
+  metrics:
+    bookmarks: 117
+    likes: 146
+    views: 29367
+- id: decartai-370924
+  model: lucy
+  version: '2.0'
+  category: launch
+  mode: video
+  access: none
+  title: Drag a Product Photo, Try It On Live
+  title_zh: 拖一张商品图，马上实时试穿
+  url: https://x.com/DecartAI/status/2019907959342370924
+  author: DecartAI
+  author_name: Decart
+  platform: x
+  date: '2026-02-06'
+  description: Next to online store pages, people on webcam appear wearing the dragged-in sweaters, suits, dresses and jackets, and an office sofa turns into the white one from a listing. Decart posted it as a Lucy 2.0 real-time virtual try-on demo.
+  description_zh: 左边是网店商品页，右边摄像头里的人换上拖进来的毛衣、西装、连衣裙和外套，办公室的沙发也能换成商品页上的白沙发。这是 Decart 发布的 Lucy 2.0 实时试穿演示。
+  craft: Use the product photo as the reference image and have the person move; fit and drape read far better in motion than in a still.
+  craft_zh: 把商品图当参考图传进去，让人多动一动，版型和垂感比静态合成看得清楚得多。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2019905651447611392/img/cCGd3_aRKunp2KWV.jpg
+    video: https://video.twimg.com/amplify_video/2019905651447611392/vid/avc1/600x270/o1w9E14_mpsyO3p9.mp4?tag=21
+    duration: 40
+    width: 2400
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2019905651447611392/vid/avc1/1600x720/89DjPrS7Eiyf6zIk.mp4?tag=21
+  metrics:
+    bookmarks: 2118
+    likes: 2159
+    views: 313203

@@ -1,0 +1,140 @@
+entries:
+- id: kandinskylab_ai-055345
+  model: kandinsky
+  version: '6.0'
+  category: launch
+  access: none
+  title: Kandinsky 6.0 launch reel with synced sound
+  title_zh: Kandinsky 6.0 带声音的发布混剪
+  url: https://x.com/kandinskylab_ai/status/2107374635218055345
+  author: kandinskylab_ai
+  author_name: KandinskyLab.AI
+  platform: x
+  date: '2026-10-06'
+  description: A vertical montage runs through a news reporter with a UFO and dinosaurs behind, a hedgehog getting a haircut, a mouse dancing before cats, a pug drummer with a poodle singer, a toy-brick builder and a desert selfie run, ending on a Kandinsky 6.0 Video title. Kandinsky Lab posted it to announce the open-source 3B Lite and 29B Pro models, which generate video with synchronized audio.
+  description_zh: 竖屏混剪：背后有飞碟和恐龙的新闻记者、理发的刺猬、在猫群前跳舞的老鼠、打鼓的巴哥和唱歌的贵宾犬、盖房子的积木小人、沙漠里的奔跑自拍，结尾打出 Kandinsky 6.0 Video 标题。Kandinsky Lab 发这条片子宣布开源 3B 的 Lite 和 29B 的 Pro 两个模型，称能生成带同步声音的视频。
+  craft: Open with a news-desk bit that shows off speech and lip-sync, then keep each gag short and instantly readable.
+  craft_zh: 开场用播报桥段亮出台词和口型，后面的小段子都要做短，让人一眼看懂。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - multishot
+  - dialogue
+  - soundtrack
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107371393541091329/img/iOkxuP-TXjQGzD-_.jpg
+    video: https://video.twimg.com/amplify_video/2107371393541091329/vid/avc1/320x548/lSboHew5tFCG3MqW.mp4?tag=14
+    duration: 36
+    width: 1120
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2107371393541091329/vid/avc1/720x1234/tFVd54NwhbqeyFTn.mp4?tag=14
+  metrics:
+    bookmarks: 34
+    likes: 62
+    views: 19012
+- id: yt-9yixoyvucga
+  model: kandinsky
+  version: 6.0 Pro
+  category: story
+  mode: image
+  access: none
+  title: 'Anime rain walk: Kandinsky 6.0 Pro comparison'
+  title_zh: 雨中动画小故事：Kandinsky 等三模型对比
+  url: https://www.youtube.com/watch?v=9YiXoYVuCGA
+  author: momus
+  handle: momus369
+  author_name: momus
+  platform: youtube
+  date: '2026-11-09'
+  description: 'Three models animate the same opening frames: a girl in a yellow raincoat climbing rainy stone steps, looking up into the rain and setting a potted seedling on a windowsill. Wan 2.2, Kandinsky 6.0 Pro and MiniMax H3 play in turn and then side by side, each labeled on screen. Creator momus says similar prompts were used for all three.'
+  description_zh: 三个模型从同样的起始画面生成同一组动画镜头：穿黄雨衣的女孩在雨中走上石阶、仰头淋雨、把一盆小苗放上窗台。Wan 2.2、Kandinsky 6.0 Pro 和 MiniMax H3 先依次播放，最后并排对比，画面上标着模型名。作者 momus 说三者用的是相近的提示词。
+  craft: Start every model from the same first frame with similar prompts, so differences in motion and expression stand out.
+  craft_zh: 让每个模型从同一张首帧图出发、配相近的提示词，动作和表情的差别一眼就能比出来。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - multishot
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/9YiXoYVuCGA/maxresdefault.jpg
+    duration: 60
+    width: 1920
+    height: 1080
+  metrics:
+    views: 8278
+  also:
+  - wan
+  - hailuo
+- id: yt-zsho2oy_s1w
+  model: kandinsky
+  version: 6.0 Lite
+  category: story
+  access: none
+  title: Moon rover story across four open models
+  title_zh: 月球车故事：四个开源模型同题对比
+  url: https://www.youtube.com/watch?v=zshO2oy_s1w
+  author: Applied AI Notes
+  handle: AppliedAINotes
+  author_name: Applied AI Notes
+  platform: youtube
+  date: '2026-10-25'
+  description: A 2x2 split shows an astronaut driving a glowing rover across the moon, stopping beside a rocket and climbing out, with Kandinsky 6.0 Lite in the bottom-right panel. Applied AI Notes says each model continued the next scene from its own last frame, with all clips matched at 720p and no audio.
+  description_zh: 四宫格画面里，宇航员驾着发光月球车驶过月面，在火箭旁停车下来，右下角一格是 Kandinsky 6.0 Lite。作者 Applied AI Notes 说，各模型都从自己上一场的尾帧接着生成下一场，统一为 720p、无声。
+  craft: To test continuity, let each model start the next scene from its own last frame and watch what drifts.
+  craft_zh: 想测连续性，就让每个模型用自己的尾帧接下一场，看车和人哪里走样。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - compare
+  - multishot
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/zshO2oy_s1w/maxresdefault.jpg
+    duration: 20
+    width: 1920
+    height: 1080
+  metrics:
+    views: 494
+  also:
+  - wan
+  - ltx
+  - hunyuan
+- id: kandinskylab_ai-184940
+  model: kandinsky
+  version: 5.0 Lite
+  category: launch
+  mode: image
+  access: none
+  title: Crystal horse figurine turns on a white stand
+  title_zh: 水晶马摆件缓缓转身
+  url: https://x.com/kandinskylab_ai/status/1990186903921184940
+  author: kandinskylab_ai
+  author_name: KandinskyLab.AI
+  platform: x
+  date: '2025-11-16'
+  description: A faceted crystal horse figurine turns on a white stand in the clip shown here. Kandinsky Lab posted it with a second, lava-fountain clip as two 5-second demos of its Kandinsky 5.0 Video Lite image-to-video model.
+  description_zh: 这里播放的是白色底座上的水晶马摆件缓缓转身。Kandinsky Lab 把它和另一段熔岩喷涌的片段一起发出，作为 Kandinsky 5.0 Video Lite 图生视频模型的两条 5 秒演示。
+  craft: Give image-to-video one clear motion, such as a turntable spin or a single eruption, and keep the rest of the frame steady.
+  craft_zh: 图生视频只给一个清楚的动作，比如转台旋转或一次喷发，其余画面保持稳定。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_.jpg
+    video: https://video.twimg.com/amplify_video/1990186571635544064/vid/avc1/320x320/0OpYQlVhCB2ndIMZ.mp4?tag=14
+    duration: 5
+    width: 624
+    height: 624
+    video_hd: https://video.twimg.com/amplify_video/1990186571635544064/vid/avc1/624x624/cKCsiHaItEqS3vzd.mp4?tag=14
+  metrics:
+    bookmarks: 1
+    likes: 8
+    views: 232

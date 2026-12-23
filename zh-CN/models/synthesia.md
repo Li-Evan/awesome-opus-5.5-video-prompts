@@ -1,4 +1,4 @@
-# Synthesia（Synthesia）
+# Synthesia
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/synthesia.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=synthesia&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 单场景最长 5 分钟，整片最长 4 小时 |
 | **分辨率** | 1080p |
 | **声音** | AI 配音、背景音乐 |
-| **输入方式** | 纯文字, 多参考素材 |
+| **输入方式** | 纯文字、多参考素材 |
 
 ## Synthesia 提示词怎么写
 
@@ -50,7 +50,7 @@ Syren 提示词：
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **导入脚本：两处空行把它分成三个场景。**
 
@@ -69,5 +69,23 @@ A 60-second square (1:1) video for café staff about allergen labels. Explain th
 ```
 
 [官方提示指南 ↗](https://docs.synthesia.io/docs/script) · [Synthesia ↗](https://www.synthesia.io)
+
+## 社区案例（3）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2098023689669300281"><img src="https://pbs.twimg.com/amplify_video_thumb/2098023430863925255/img/o-93taZOfCw-VUAj?format=webp&amp;name=small" alt="Express-3 发布片：讲解员当场变卡通科学家" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-300281&amp;lang=zh">Express-3 发布片：讲解员当场变卡通科学家</a></b><br><sub>Synthesia Express-3 · @synthesiaIO · 🔖 63</sub><br>木墙办公室里的讲解员变成实验室里的 3D 卡通科学家，另一位讲解员换了几身衣服，最后在 Avatar Builder 里按一句描述生成青蓝色毛怪吉祥物。Synthesia 用它发布 Express-3，并称它也能按提示词或预设做风格化角色。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### ✨ 动效设计与作品集
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="Syren 混剪：从电视购物到像素格斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746&amp;lang=zh">Syren 混剪：从电视购物到像素格斗</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>混剪从马卡龙色的电视购物主持人、1940 年代黑白电台播音员，一路切到动态大字、雨夜霓虹街、播客对谈和像素风选角界面。Synthesia 称整条视频都由按提示词做视频的工具 Syren 生成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="同一座灯塔，Syren 的十种动画风格" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044&amp;lang=zh">同一座灯塔，Syren 的十种动画风格</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>竖屏卡片里灯塔、帆船和落日不变，依次换成黏土、蓝图、合成波霓虹、剪纸、热成像、字符画、孔版印刷、赛璐璐动画、液态铬和皮影风。Synthesia 称各版本之间只改了对画风的描述。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0a09'/><circle cx='32' cy='32' r='11' fill='%23ff5b35'/></svg>">
+<title>MAGI video prompts, examples and specs · Awesome AI Video Prompts</title>
+<meta name="description" content="Sand.ai&#x27;s model makes up to 30 s of video with sound from text, images, video and audio references. The earlier Preview weights are open; MAGI-2 itself is hosted only for now.">
+<link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/magi.html">
+<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/magi.html">
+<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/magi.html">
+<meta property="og:title" content="MAGI video prompts, examples and specs">
+<meta property="og:description" content="Sand.ai&#x27;s model makes up to 30 s of video with sound from text, images, video and audio references. The earlier Preview weights are open; MAGI-2 itself is hosted only for now.">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}a{color:inherit}header{border-bottom:1px solid var(--line);padding:14px 0;font-size:13px;color:var(--muted)}
+header a{text-decoration:none}header b{color:var(--tally)}h1{font:700 clamp(34px,6vw,58px)/1.1 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:44px 0 6px}
+h2{font:600 26px/1.25 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:46px 0 14px}.sum{max-width:720px;color:#c9c1b4}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.cta a{border:1px solid var(--line);border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;font-size:14px}
+.cta a.p{background:var(--tally);border-color:var(--tally);color:#170904}table{border-collapse:collapse;width:100%;max-width:760px}
+td{border-top:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}td:first-child{color:var(--muted);width:130px}
+.pre{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:44px 16px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 "JetBrains Mono",Menlo,monospace}
+.pre button{position:absolute;right:8px;top:8px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:8px;font:600 12px sans-serif;padding:4px 10px;cursor:pointer}
+ul{padding-left:18px;max-width:760px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 18px}.g a{text-decoration:none;min-width:0}
+.g img,.g video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--panel);display:block}.g .ph{width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--panel);display:grid;place-items:center;color:var(--muted);font-size:13px}
+.g b{display:block;margin-top:8px;font-size:14px;line-height:1.4}.g small{color:var(--muted);font:12px "JetBrains Mono",monospace}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:700}details details{border:0;padding:0 0 4px}details details summary{font-weight:400;font-size:13.5px;color:var(--muted)}footer{margin:60px 0 40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}</style>
+</head>
+<body>
+<header><div class="w"><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/magi.html">中文</a></div></header>
+<main class="w">
+<h1>MAGI</h1>
+<p class="sum">Sand.ai&#x27;s model makes up to 30 s of video with sound from text, images, video and audio references. The earlier Preview weights are open; MAGI-2 itself is hosted only for now.</p>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=magi">See all in the gallery: 11 cases + 3 official samples</a><a href="https://sand.ai/resource/magi-2-prompt-guide/" target="_blank" rel="noopener">Official guide ↗</a><a href="https://sand.ai/blog/magi-2/" target="_blank" rel="noopener">MAGI ↗</a></div>
+<table><tr><td>Latest</td><td>MAGI-2</td></tr><tr><td>Released</td><td>2026-11-24</td></tr><tr><td>Where to use</td><td>Sand.ai API and playground; open Preview weights need 8 Hopper GPUs</td></tr><tr><td>Pricing</td><td>US$0.08 per second; Preview weights free</td></tr><tr><td>Clip length</td><td>4-30 s (open Preview: 10 s)</td></tr><tr><td>Resolution</td><td>1080p, 25 fps</td></tr><tr><td>Sound</td><td>Dialogue, music, SFX</td></tr><tr><td>Inputs</td><td>Text only, Image to video, Multiple references, Video editing</td></tr></table>
+<p class="sum">Sand.ai says MAGI-2 weights will be released, without a date.</p>
+<h2>How to prompt MAGI</h2>
+<div class="pre"><button type="button">Copy</button><span>References: @Image1 = [what it is].
+Overview: [1-2 sentences: subjects, setting, what happens, style, length, aspect ratio].
+Shot 1 | 0–[a] seconds | [title]: [action already under way, camera].
+Shot 2 | [a]–[b] seconds | [title]: At [a] seconds, hard cut to [new view and action].
+Global: [what stays the same; sound and music].</span></div>
+<h3>Do</h3><ul><li>Name references in upload order (@Image1, @Video1) and say what each is for.</li><li>For longer clips, give each shot a time range that adds up to the full length.</li><li>Put on-screen text in quotes; name the speaker and quote each line.</li><li>Say how it is filmed: handheld, locked-off, drone.</li><li>End with rules for the whole clip: same outfit, same place, same sound bed.</li></ul>
+<h3>Avoid</h3><ul><li>Don&#x27;t give conflicting directions, such as a static camera that also orbits.</li><li>Don&#x27;t let shot time ranges overlap or leave gaps.</li></ul>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Anime girl breaks out of the forest to the sea</summary><div class="pre"><button type="button">Copy</button><span># global_caption
+
+core_caption:A 10-second continuous animated sequence following a young girl from a dark, mist-filled forest to a sudden, bright clearing overlooking a vast ocean, shifting the emotional tone from mysterious tension to liberated relief.
+format_and_structure:10-second Japanese anime-style narrative short. Features a linear chronological progression with a smooth environmental transition and one deliberate camera cut near the climax to emphasize emotional release.
+narrative_and_emotional_design:The emotional arc is entirely visual and atmospheric, progressing from solitary, quiet movement in a confined, oppressive space to overwhelming awe, ending in peaceful relief in an expansive, bright environment.
+visual_design:2D Japanese anime film aesthetic (8K high-definition finish). Begins with deep, desaturated greens, low-key lighting, wet textures, and volumetric mist. Progresses smoothly to bright, high-contrast cyan, brilliant sunlight, and a soft, hazy atmospheric perspective.
+audio_design:Completely ambient and naturalistic. Driven by diegetic sounds: crunching footsteps on wet stones, rustling leaves, transitioning to swelling ocean waves, strong sea wind, and a subtle human breath. No dialogue or background music.
+
+continuity_requirements:Strictly maintain the 2D Japanese anime aesthetic; do not shift to 3D CGI or photorealistic live-action styles. | Lock the character&#x27;s identity and outfit: dark hair, light-colored coat, dark skirt, brown boots, and simple canvas backpack. | Ensure precise volume retention and anatomical consistency of the character&#x27;s limbs during walking motions; prevent structural morphing. | Maintain spatial continuity of the background; do not let trees or ocean waves pop or warp into existence.
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_girl
+reference_type:character
+label:Young Japanese Girl
+role:Primary protagonist traversing the environment
+description:A young female character in a 2D anime style, seen initially from behind, carrying a backpack.
+appearance_or_design:Shoulder-length dark brown/black hair, wearing a loose light-colored coat, a dark mid-length skirt, brown boots, and a simple light-colored canvas backpack.
+
+## reference_bank2
+
+reference_identifier:ref_forest
+reference_type:setting
+label:Deep Forest Path
+role:Starting environment providing a confined, mysterious atmosphere
+description:A dense, dark woodland with a rocky, uneven path.
+appearance_or_design:Towering pine and cedar trees, deep green hues, moss-covered rocks, wet stones reflecting faint light, scattered fallen leaves, and volumetric ground mist.
+
+## reference_bank3
+
+reference_identifier:ref_ocean
+reference_type:setting
+label:Vast Ocean
+role:Climactic environment providing visual and emotional release
+description:An expansive, bright coastal view suddenly revealed at the edge of the forest.
+appearance_or_design:Bright blue water stretching to a distant horizon, sparkling surface reflections from intense sunlight, white crashing waves, and a clear blue sky.
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_forest_to_ocean_reveal
+
+time_range_seconds:0.0 | 8.0
+scene_reference_identifier:ref_forest
+shot_caption:Starting from the exact framing of the input image, the camera steadily follows the girl from behind as she walks down the damp, rocky path. As she progresses, the canopy thins and the dark green environment gradually brightens, revealing patches of blue sky. The wind picks up, blowing her hair and coat backwards. She slows her pace and raises her arm to push aside a dense layer of foreground branches. As the foliage parts, the camera pushes smoothly past her shoulder to reveal a vast, sparkling blue ocean. The sudden influx of intense sunlight heavily backlights her silhouette, and her body language freezes in awe.
+camera_lighting_and_composition:Smooth, stabilized follow-camera from a mid-level behind the subject, seamlessly pushing forward. Lighting begins as low-key volumetric lighting (dark greens, cyan shadows) and dynamically transitions into high-key, blooming sunlight from the front-center as the ocean is revealed, creating strong spatial depth.
+motion_and_physical_logic:Articulated bipedal walking gait with realistic weight transfer on the wet, uneven stones; her coat and skirt hem sway naturally with her momentum. From 3.0s, frontal wind introduces secondary motion to her hair and clothing. At 5.0s, strict arm kinematics are used to push aside rigid foreground foliage, preventing hand distortion. The ocean surface exhibits high-fidelity fluid dynamics with rolling waves.
+
+reference_identifiers:ref_girl | ref_forest | ref_ocean
+
+audio_event_identifiers:audio_footsteps | audio_wind_buildup | audio_branch_sweep | audio_ocean_waves
+
+## shot_timeline2
+
+shot_identifier:shot_02_profile_relief
+
+time_range_seconds:8.0 | 10.0
+scene_reference_identifier:ref_ocean
+shot_caption:Cut to a 2/3 front-profile medium close-up of the girl. Bright sunlight illuminates her face. She closes her eyes, takes a deep breath, and her shoulders visibly drop as a subtle, soft smile forms on her lips. Her hair and collar flutter wildly yet beautifully in the strong sea breeze. The camera slowly pans sideways to the expansive ocean, leaving her face and filling the frame with the bright sky and gentle waves.
+camera_lighting_and_composition:Medium close-up shifting to a slow lateral pan. Soft, diffused sunlight wraps around the subject&#x27;s face, casting natural anime-style cel shading on her neck. High contrast between the foreground subject and the bright, airy ocean background.
+motion_and_physical_logic:Facial micro-kinematics: eyelids closing smoothly, chest expanding steadily with an inhale, and shoulders dropping under gravity to signify relaxation. High-frequency fluid dynamics applied to hair strands and fabric reacting continuously to a sustained directional wind.
+
+reference_identifiers:ref_girl | ref_ocean
+
+audio_event_identifiers:audio_ocean_waves | audio_deep_breath | audio_seagulls
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_footsteps
+event_type:foley
+
+time_range_seconds:0.0 | 5.0
+source_reference_identifier:ref_girl
+audio_caption:Rhythmic, slightly hurried crunching footsteps on wet stones and damp leaves, accompanied by subtle fabric rustling.
+synchronization_note:Sync perfectly with the girl&#x27;s walking cadence; fade out as her pace slows.
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_wind_buildup
+event_type:ambient
+
+time_range_seconds:3.0 | 8.0
+source_reference_identifier:ref_forest
+audio_caption:A rising, whistling wind rustling through dense pine needles, growing progressively louder.
+synchronization_note:Volume increases linearly alongside the visual brightening of the scene.
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_branch_sweep
+event_type:foley
+
+time_range_seconds:5.0 | 6.5
+source_reference_identifier:ref_girl
+audio_caption:The distinct, sharp brushing and snapping sound of stiff leaves and branches being pushed aside.
+synchronization_note:Sync precisely with the girl&#x27;s hand contacting and moving the foreground foliage.
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_ocean_waves
+event_type:ambient
+
+time_range_seconds:4.0 | 10.0
+source_reference_identifier:ref_ocean
+audio_caption:Distant muffled waves that suddenly swell into a loud, expansive, and rhythmic crashing of sea surf.
+synchronization_note:Low-pass filter off and dramatic volume spike exactly at 6.0s when the ocean visually dominates the frame.
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_deep_breath
+event_type:foley
+
+time_range_seconds:8.0 | 9.5
+source_reference_identifier:ref_girl
+audio_caption:A soft, deliberate human inhale and quiet, relieved exhale.
+synchronization_note:Sync with the expansion of the character&#x27;s chest and dropping shoulders in the close-up.
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_seagulls
+event_type:ambient
+
+time_range_seconds:8.5 | 10.0
+source_reference_identifier:ref_ocean
+audio_caption:The faint, echoing cries of seagulls soaring over the water.
+synchronization_note:Introduce seamlessly during the camera pan away from the girl.
+
+generation_requirements:Lock the starting frame perfectly to the provided input image, preserving the exact lighting, framing, and character posture. | Do not use cheap transitions such as flash-to-white, sudden crossfades, or teleportation; the transition from forest to ocean must be achieved spatially through character movement and camera push-in. | Ensure zero generation of modern elements: no cars, buildings, smartphones, or text. | Strictly enforce 2D anime physics; avoid realistic fleshy textures or 3D video game rendering styles. | Maintain strict structural rigidity of the character&#x27;s face and limbs during the cut at 8.0s; do not allow facial features to warp or slide.</span></div><p><small>MAGI-2 preview sample prompts · Apache-2.0 · <a href="https://github.com/SandAI-org/MAGI-2-preview/blob/f68a0f9bbccbea56e0177a9bd912abc3b18ffe61/assets/sample_000.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Clay figure hunts for a lost red ball</summary><div class="pre"><button type="button">Copy</button><span># global_caption
+
+core_caption:A 10-second stop-motion style 3D clay animation where a small clay figure searches a cozy room for a lost red ball, eventually finding it at his feet, beginning with a close-up of an empty clay plate.
+format_and_structure:A continuous narrative short film with dynamic camera tracking and precise framing adjustments, mimicking the tactile, staccato motion of handmade stop-motion animation.
+narrative_and_emotional_design:Warm, innocent, and lighthearted. The emotional arc progresses from sudden surprise, to clumsy searching, mild disappointment, and finally joyful relief.
+visual_design:The starting state establishes a tactile 3D claymation aesthetic featuring a white-rimmed clay plate on a terracotta surface, illuminated by a warm yellow lamp. The environment features pastel blue walls, a wooden floor, and soft volumetric lighting. The materials display handmade imperfections, such as subtle thumbprints, minor dents, and uneven edges.
+audio_design:Cheerful, warm ukulele and xylophone background music, layered with animated Foley including clay footsteps, soft thuds of interacting objects, a rolling ball, and a short, expressive character gasp. No dialogue.
+
+continuity_requirements:Strictly maintain the lighting, color, and texture of the starting plate and terracotta surface throughout the initial camera movement. | The clay figure must maintain consistent proportions: a large round head, small body, black dot eyes, yellow knit vest, blue shorts, and red shoes. | Character movements must exhibit rigid, stiff-jointed articulation typical of stop-motion, completely avoiding fluid CGI morphing or limb stretching. | The physical volume of the red ball and blue button must remain constant when handled.
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:empty_plate_and_surface
+reference_type:object
+label:Starting Empty Plate
+role:The visual anchor and starting point of the scene.
+description:A shallow, white/light-blue tinted clay plate resting on a larger terracotta-colored clay base.
+appearance_or_design:Features heavy tactile clay textures, subtle indentations, slightly uneven edges, illuminated by a warm yellow light source from the upper left.
+
+## reference_bank2
+
+reference_identifier:clay_figure
+reference_type:character
+label:Clay Figure
+role:The main protagonist searching for the ball.
+description:A clumsy but cute anthropomorphic clay character with exaggerated proportions.
+appearance_or_design:Round head, small body, short limbs, black dot eyes, small nose, simple mouth. Wears a textured yellow knit-style clay vest, blue shorts, and red shoes. Surface has visible fingerprint textures.
+
+## reference_bank3
+
+reference_identifier:red_ball
+reference_type:object
+label:Red Ball
+role:The lost object being searched for.
+description:A small, perfectly spherical clay ball.
+appearance_or_design:Bright red clay material with subtle matte finish and slight surface imperfections.
+
+## reference_bank4
+
+reference_identifier:blue_button
+reference_type:object
+label:Blue Button
+role:A misleading object found during the search.
+description:A flat, round object resembling a clothing button.
+appearance_or_design:Pastel blue clay sculpted to look like a button with thread holes in the center.
+
+## reference_bank5
+
+reference_identifier:room_environment
+reference_type:setting
+label:Cozy Clay Room
+role:The physical space where the action occurs.
+description:A warm, miniature-style room constructed of clay.
+appearance_or_design:Features textured wooden floorboards, pastel blue walls, a small bookshelf filled with colorful clay books, and a warm yellow desk lamp casting soft shadows.
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_discovery
+
+time_range_seconds:0.0 | 2.0
+scene_reference_identifier:room_environment
+shot_caption:The camera tilts up from the empty plate to reveal the clay figure reacting with surprise.
+camera_lighting_and_composition:Starts perfectly locked on the input image&#x27;s composition of the plate and warm light. The camera smoothly tilts up and slightly pulls back to reveal the figure standing by the table. Volumetric warm light remains consistent.
+motion_and_physical_logic:The figure looks down at the plate. His black dot eyes widen, his clay mouth shifts into a small &#x27;O&#x27; shape, and he rapidly brings his stubby hands to his cheeks. His upper body leans backward in a rigid, startle response, shifting his center of gravity without deforming his legs.
+
+reference_identifiers:empty_plate_and_surface | clay_figure | room_environment
+
+audio_event_identifiers:bgm_track | sfx_gasp
+
+## shot_timeline2
+
+shot_identifier:shot_02_search
+
+time_range_seconds:2.0 | 5.0
+scene_reference_identifier:room_environment
+shot_caption:The camera follows the figure as he searches the room and clumsily interacts with a book.
+camera_lighting_and_composition:The camera tracks backward and pans laterally, maintaining a medium shot as it follows the figure&#x27;s trajectory toward the bookshelf.
+motion_and_physical_logic:The figure waddles with a clumsy, side-to-side weight transfer. He crouches near the bookshelf, his joints articulating stiffly. His hand accidentally collides with a clay book, causing it to tip outward. He rapidly darts his hands forward to push the book upright, demonstrating tactile weight-bearing physics.
+
+reference_identifiers:clay_figure | room_environment
+
+audio_event_identifiers:bgm_track | sfx_footsteps | sfx_book_thud
+
+## shot_timeline3
+
+shot_identifier:shot_03_false_hope
+
+time_range_seconds:5.0 | 7.0
+scene_reference_identifier:room_environment
+shot_caption:A close-up of the figure&#x27;s face as he finds the blue button and looks disappointed.
+camera_lighting_and_composition:The camera swiftly pushes in for a close-up on the figure&#x27;s face and upper torso, focusing on his facial features and the object in his hands.
+motion_and_physical_logic:Holding the blue button, his wide sculpted smile smoothly transitions downward into a frown. His clay eyelids perform a single blink, and he executes a rigid shrug by lifting his shoulders straight up and down. He places the button back down out of frame.
+
+reference_identifiers:clay_figure | blue_button | room_environment
+
+audio_event_identifiers:bgm_track
+
+## shot_timeline4
+
+shot_identifier:shot_04_found_it
+
+time_range_seconds:7.0 | 9.0
+scene_reference_identifier:room_environment
+shot_caption:The camera pulls back as the figure turns, spots the rolling red ball, and excitedly picks it up.
+camera_lighting_and_composition:The camera pulls back to a medium-wide shot to capture the floor space. The warm desk lamp creates long, soft shadows across the wooden texture.
+motion_and_physical_logic:The figure pivots on his heel. The red ball rolls smoothly across the floorboards, obeying friction, and bumps gently against his red shoe. He raises both arms, performs a stiff-legged hop that briefly suspends him in the air, and bends rapidly at the waist to scoop up the ball.
+
+reference_identifiers:clay_figure | red_ball | room_environment
+
+audio_event_identifiers:bgm_track | sfx_ball_roll | sfx_hop_thud
+
+## shot_timeline5
+
+shot_identifier:shot_05_happy_ending
+
+time_range_seconds:9.0 | 10.0
+scene_reference_identifier:room_environment
+shot_caption:The figure sits on the floor hugging the ball, smiling warmly as the camera pushes in.
+camera_lighting_and_composition:A slow, stabilizing push-in toward the seated figure. The warm yellow lamp light wraps around his face, highlighting the fingerprint textures.
+motion_and_physical_logic:The figure drops into a seated position on the floor, crossing his short legs. He hugs the red ball tightly to his chest. His mouth forms a wide, contented smile, and his body settles into a static, happy pose with subtle simulated breathing.
+
+reference_identifiers:clay_figure | red_ball | room_environment
+
+audio_event_identifiers:bgm_track
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:bgm_track
+event_type:music
+
+time_range_seconds:0.0 | 10.0
+source_reference_identifier:room_environment
+audio_caption:A cheerful, warm, and relaxing instrumental track featuring a ukulele and xylophone playing an upbeat, childish melody.
+synchronization_note:Plays consistently throughout the video to establish a lighthearted tone.
+
+## audio_event_timeline2
+
+audio_event_identifier:sfx_gasp
+event_type:sound effect
+
+time_range_seconds:1.0 | 1.5
+source_reference_identifier:clay_figure
+audio_caption:A short, cute, and sharp intake of breath indicating surprise.
+synchronization_note:Sync exactly with the figure&#x27;s eyes widening and leaning back from the plate.
+
+## audio_event_timeline3
+
+audio_event_identifier:sfx_footsteps
+event_type:sound effect
+
+time_range_seconds:2.0 | 4.0
+source_reference_identifier:clay_figure
+audio_caption:Light, rhythmic pitter-patter of solid clay feet walking on hollow wooden floorboards.
+synchronization_note:Sync with the figure&#x27;s waddling steps as he moves from the table to the bookshelf.
+
+## audio_event_timeline4
+
+audio_event_identifier:sfx_book_thud
+event_type:sound effect
+
+time_range_seconds:4.2 | 4.8
+source_reference_identifier:room_environment
+audio_caption:A soft, muffled thud of a heavy clay object hitting another clay surface, followed by a sliding friction sound.
+synchronization_note:Sync with the book tipping over and the figure&#x27;s hands catching and pushing it back.
+
+## audio_event_timeline5
+
+audio_event_identifier:sfx_ball_roll
+event_type:sound effect
+
+time_range_seconds:7.0 | 7.5
+source_reference_identifier:red_ball
+audio_caption:A continuous, slightly uneven rolling sound of a heavy clay sphere moving across wood, ending with a gentle tap.
+synchronization_note:Sync with the red ball entering the frame and hitting the figure&#x27;s shoe.
+
+## audio_event_timeline6
+
+audio_event_identifier:sfx_hop_thud
+event_type:sound effect
+
+time_range_seconds:8.0 | 8.5
+source_reference_identifier:clay_figure
+audio_caption:A double tap of clay landing on wood, followed by a slight rustling sound.
+synchronization_note:Sync with the figure&#x27;s stiff-legged hop and landing.
+
+generation_requirements:The initial frame&#x27;s composition, including the empty plate and warm yellow lighting, is the absolute baseline and must not be altered; camera movement must logically originate from this exact viewpoint. | Enforce a strict 3D claymation aesthetic; surfaces must feature distinct handmade textures like thumbprints, press marks, and slight irregularities. | Motion must simulate physical stop-motion animation, incorporating precise joint articulation, cause-and-effect weight distribution, and a subtle step-by-step staccato rhythm rather than perfectly smooth CGI fluidity. | Under no circumstances should the character&#x27;s limbs stretch, morph, or exhibit organic flesh-like distortion during movement. | Do not introduce photorealistic textures, sleek plastic surfaces, glowing particle effects, or any modern electronic devices into the environment.</span></div><p><small>MAGI-2 preview sample prompts · Apache-2.0 · <a href="https://github.com/SandAI-org/MAGI-2-preview/blob/f68a0f9bbccbea56e0177a9bd912abc3b18ffe61/assets/sample_001.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Barista sets down a cup and says one line</summary><div class="pre"><button type="button">Copy</button><span>{
+  &quot;global_layer&quot;: {
+    &quot;context&quot;: &quot;A single continuous take inside a small corner cafe on a rainy afternoon.&quot;,
+    &quot;description&quot;: &quot;A barista lowers a cup onto a saucer and speaks one line to the customer while the camera pushes in.&quot;,
+    &quot;aesthetics&quot;: {
+      &quot;style&quot;: &quot;naturalistic documentary cinematography&quot;,
+      &quot;contrast&quot;: &quot;low to moderate with open shadow detail&quot;,
+      &quot;saturation&quot;: &quot;restrained true-to-life saturation&quot;,
+      &quot;color_scheme&quot;: &quot;warm amber interior against cool grey window light&quot;,
+      &quot;mood_atmosphere&quot;: &quot;calm and unhurried&quot;
+    },
+    &quot;audio_baseline&quot;: {
+      &quot;ambience&quot;: &quot;steady rain against glass, low espresso machine hum, occasional cup clatter&quot;,
+      &quot;dialogue&quot;: {
+        &quot;language&quot;: &quot;English&quot;,
+        &quot;speaker_tags&quot;: [&quot;&lt;subject 1&gt;&quot;]
+      }
+    },
+    &quot;objects_static&quot;: [
+      {
+        &quot;object_id&quot;: &quot;&lt;object 1&gt;&quot;,
+        &quot;description&quot;: &quot;a white ceramic cup resting on a matching saucer&quot;,
+        &quot;shape_and_color&quot;: &quot;rounded white cup holding a pale crema surface&quot;,
+        &quot;texture&quot;: &quot;smooth glazed ceramic&quot;,
+        &quot;relative_size&quot;: &quot;small, about one third the width of the barista&#x27;s hand&quot;,
+        &quot;position&quot;: &quot;on the wooden counter in the lower right third of frame&quot;,
+        &quot;orientation&quot;: &quot;handle turned toward the customer&quot;
+      }
+    ],
+    &quot;video_metadata&quot;: {
+      &quot;duration&quot;: 10.0,
+      &quot;aspect_ratio&quot;: &quot;16:9&quot;
+    },
+    &quot;lighting_baseline&quot;: {
+      &quot;conditions&quot;: &quot;soft overcast daylight through a large window with warm pendant fill&quot;,
+      &quot;direction&quot;: &quot;key from the window at camera left, warm fill from overhead pendants&quot;,
+      &quot;shadows&quot;: &quot;soft edged with retained detail&quot;,
+      &quot;source_consistency&quot;: &quot;window and pendant sources hold the same intensity and color for the full clip&quot;
+    },
+    &quot;environment_baseline&quot;: {
+      &quot;background_setting&quot;: &quot;a small cafe interior with a wooden counter, shelves of stacked cups, and a rain streaked window behind&quot;
+    },
+    &quot;alive_subjects_static&quot;: [
+      {
+        &quot;subject_id&quot;: &quot;&lt;subject 1&gt;&quot;,
+        &quot;description&quot;: &quot;a barista working behind the counter&quot;,
+        &quot;position&quot;: &quot;behind the counter at frame center&quot;,
+        &quot;orientation&quot;: &quot;facing camera, angled slightly to frame right&quot;,
+        &quot;visual_attributes&quot;: {
+          &quot;gender&quot;: &quot;female&quot;,
+          &quot;ethnicity&quot;: &quot;East Asian&quot;,
+          &quot;age_group&quot;: &quot;late twenties&quot;,
+          &quot;facial_features&quot;: &quot;round face, dark eyes, hair tied back in a low bun&quot;,
+          &quot;clothing&quot;: &quot;dark green apron over a white shirt with rolled sleeves&quot;,
+          &quot;appearance_details&quot;: &quot;a thin silver ring on the right hand&quot;
+        }
+      }
+    ],
+    &quot;camera_cinematography&quot;: {
+      &quot;overall_camera_style&quot;: &quot;single continuous slow push-in on a stabilized head&quot;,
+      &quot;default_depth_of_field&quot;: &quot;shallow, the barista sharp and the shelves softly separated&quot;,
+      &quot;lens_focal_length&quot;: &quot;50mm&quot;
+    }
+  },
+  &quot;dynamic_layer&quot;: {
+    &quot;timeline_segments&quot;: [
+      {
+        &quot;segment_basic_info&quot;: {
+          &quot;timestamp_range&quot;: &quot;00:00.0-00:05.0&quot;,
+          &quot;segment_description&quot;: &quot;The barista lowers the cup onto the saucer with both hands and releases it, and the camera begins a slow push-in.&quot;,
+          &quot;active_background&quot;: &quot;rain runs down the window behind her in continuous vertical streaks&quot;,
+          &quot;camera_delta&quot;: {
+            &quot;focus&quot;: &quot;held on the barista&#x27;s hands and face&quot;,
+            &quot;camera_position&quot;: &quot;chest height, one meter back from the counter edge&quot;,
+            &quot;composition&quot;: &quot;medium shot, barista at center, cup in the lower right third&quot;,
+            &quot;camera_movement&quot;: {
+              &quot;type&quot;: &quot;push-in&quot;,
+              &quot;direction&quot;: &quot;forward along the lens axis&quot;,
+              &quot;intensity&quot;: &quot;slow and even&quot;
+            }
+          }
+        },
+        &quot;objects&quot;: [
+          {
+            &quot;object_id&quot;: &quot;&lt;object 1&gt;&quot;,
+            &quot;timestamp&quot;: &quot;00:00.0-00:05.0&quot;,
+            &quot;number_of_objects&quot;: 1,
+            &quot;dynamic_state&quot;: {
+              &quot;state_change&quot;: &quot;the cup travels from her hands down onto the saucer and comes to rest level and full&quot;,
+              &quot;motion_detail&quot;: &quot;a short controlled descent that settles without a wobble, the crema surface swaying once and flattening&quot;
+            },
+            &quot;spatial_position&quot;: {
+              &quot;location&quot;: &quot;on the counter in the lower right third&quot;,
+              &quot;relative_size&quot;: &quot;small&quot;,
+              &quot;orientation&quot;: &quot;handle turned toward the customer&quot;
+            }
+          }
+        ],
+        &quot;alive_subjects&quot;: [
+          {
+            &quot;subject_id&quot;: &quot;&lt;subject 1&gt;&quot;,
+            &quot;timestamp&quot;: &quot;00:00.0-00:05.0&quot;,
+            &quot;number_of_subjects&quot;: 1,
+            &quot;spatial_position&quot;: {
+              &quot;location&quot;: &quot;behind the counter at frame center&quot;,
+              &quot;relative_size&quot;: &quot;upper body fills the central third&quot;,
+              &quot;orientation&quot;: &quot;facing camera, shoulders square to the counter&quot;
+            },
+            &quot;action&quot;: {
+              &quot;primary_action&quot;: &quot;setting the cup down and releasing it&quot;,
+              &quot;body_configuration&quot;: &quot;both elbows tucked close, forearms lowering together, spine upright&quot;,
+              &quot;motion_detail&quot;: &quot;fingers open away from the cup one at a time, hands withdraw to the counter edge and rest there&quot;,
+              &quot;interaction&quot;: &quot;both hands hold the saucer rim, then leave it fully supported on the counter&quot;,
+              &quot;facial_expression&quot;: &quot;eyes down on the cup, mouth relaxed&quot;
+            }
+          }
+        ],
+        &quot;text_render&quot;: [],
+        &quot;causal_events&quot;: [
+          {
+            &quot;event_id&quot;: &quot;event 1&quot;,
+            &quot;timestamp_range&quot;: &quot;00:02.4-00:04.0&quot;,
+            &quot;trigger&quot;: &quot;the barista releases the saucer&quot;,
+            &quot;effect_outcome&quot;: &quot;the cup stays level on the counter and a thin ribbon of steam rises straight from the surface&quot;,
+            &quot;physics&quot;: &quot;the saucer takes the full weight of the cup and the liquid surface returns to level&quot;
+          }
+        ],
+        &quot;audio&quot;: {
+          &quot;dialogue_lines&quot;: [],
+          &quot;ambience_deltas&quot;: [
+            {
+              &quot;timestamp_range&quot;: &quot;00:00.0-00:05.0&quot;,
+              &quot;ambience&quot;: &quot;rain and machine hum hold steady under a soft ceramic contact at the moment of placement&quot;
+            }
+          ],
+          &quot;special_audio_events&quot;: [
+            {
+              &quot;timestamp&quot;: &quot;00:02.4&quot;,
+              &quot;sound_description&quot;: &quot;a short soft ceramic tap as the cup meets the saucer&quot;,
+              &quot;visual_sync&quot;: &quot;matches the frame where the cup base settles&quot;
+            }
+          ]
+        }
+      },
+      {
+        &quot;segment_basic_info&quot;: {
+          &quot;timestamp_range&quot;: &quot;00:05.0-00:10.0&quot;,
+          &quot;segment_description&quot;: &quot;The barista lifts her gaze to the customer, speaks one line, and holds a small closing smile as the push-in settles.&quot;,
+          &quot;active_background&quot;: &quot;rain continues down the window at the same rate&quot;,
+          &quot;camera_delta&quot;: {
+            &quot;focus&quot;: &quot;shifts from the cup to the barista&#x27;s eyes and holds&quot;,
+            &quot;camera_position&quot;: &quot;chest height, now half a meter from the counter edge&quot;,
+            &quot;composition&quot;: &quot;medium close-up, barista at center, cup still visible in the lower right corner&quot;,
+            &quot;camera_movement&quot;: {
+              &quot;type&quot;: &quot;push-in&quot;,
+              &quot;direction&quot;: &quot;forward along the lens axis, decelerating to a stop&quot;,
+              &quot;intensity&quot;: &quot;slowing to rest by the final second&quot;
+            }
+          }
+        },
+        &quot;objects&quot;: [
+          {
+            &quot;object_id&quot;: &quot;&lt;object 1&gt;&quot;,
+            &quot;timestamp&quot;: &quot;00:05.0-00:10.0&quot;,
+            &quot;number_of_objects&quot;: 1,
+            &quot;dynamic_state&quot;: {
+              &quot;state_change&quot;: &quot;the cup remains at rest on the saucer, still full&quot;,
+              &quot;motion_detail&quot;: &quot;only the steam moves, drifting upward and thinning&quot;
+            },
+            &quot;spatial_position&quot;: {
+              &quot;location&quot;: &quot;on the counter in the lower right corner&quot;,
+              &quot;relative_size&quot;: &quot;small&quot;,
+              &quot;orientation&quot;: &quot;handle turned toward the customer&quot;
+            }
+          }
+        ],
+        &quot;alive_subjects&quot;: [
+          {
+            &quot;subject_id&quot;: &quot;&lt;subject 1&gt;&quot;,
+            &quot;timestamp&quot;: &quot;00:05.0-00:10.0&quot;,
+            &quot;number_of_subjects&quot;: 1,
+            &quot;spatial_position&quot;: {
+              &quot;location&quot;: &quot;behind the counter at frame center&quot;,
+              &quot;relative_size&quot;: &quot;head and shoulders fill the central half&quot;,
+              &quot;orientation&quot;: &quot;facing camera directly&quot;
+            },
+            &quot;action&quot;: {
+              &quot;primary_action&quot;: &quot;looking up and speaking one line, then holding still&quot;,
+              &quot;body_configuration&quot;: &quot;chin lifts, shoulders stay level, hands rest on the counter edge&quot;,
+              &quot;motion_detail&quot;: &quot;gaze rises to camera, lips articulate the line, then the mouth closes into a small smile that holds&quot;,
+              &quot;interaction&quot;: &quot;addresses the customer standing at the counter off camera&quot;,
+              &quot;facial_expression&quot;: &quot;attentive, warming into a brief smile&quot;
+            }
+          }
+        ],
+        &quot;text_render&quot;: [],
+        &quot;causal_events&quot;: [],
+        &quot;audio&quot;: {
+          &quot;dialogue_lines&quot;: [
+            {
+              &quot;timestamp&quot;: &quot;00:05.6-00:07.4&quot;,
+              &quot;speaker&quot;: &quot;&lt;subject 1&gt;&quot;,
+              &quot;text&quot;: &quot;Careful, it&#x27;s still very hot.&quot;,
+              &quot;delivery&quot;: &quot;warm and low, unhurried, close to the microphone&quot;
+            }
+          ],
+          &quot;ambience_deltas&quot;: [
+            {
+              &quot;timestamp_range&quot;: &quot;00:07.4-00:10.0&quot;,
+              &quot;ambience&quot;: &quot;the machine hum drops away and the rain remains alone under the final hold&quot;
+            }
+          ],
+          &quot;special_audio_events&quot;: []
+        }
+      }
+    ]
+  }
+}</span></div><p><small>MAGI-2 preview sample prompts · Apache-2.0 · <a href="https://github.com/SandAI-org/MAGI-2-preview/blob/f68a0f9bbccbea56e0177a9bd912abc3b18ffe61/assets/sample_enhanced_t2v.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>Community cases (11)</h2>
+<div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=miramusic_ai-642185"><img src="https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX?format=webp&amp;name=small" alt="" loading="lazy"><b>Moody Anime Cold Open Above a Night City</b><small>@MiraMusic_AI · <span style="white-space:nowrap">2026-11-29</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ico_aivideo-819435"><img src="https://pbs.twimg.com/amplify_video_thumb/2129005075448332288/img/QrB3i8qi82_zNZ7O?format=webp&amp;name=small" alt="" loading="lazy"><b>Animated Boy Explains How His Own Scene Was Made</b><small>@ICO_AIvideo · <span style="white-space:nowrap">2026-12-05</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-cuh4du_isxm"><img src="https://i.ytimg.com/vi/cuH4DU_isXM/maxresdefault.jpg" alt="" loading="lazy"><b>Rough Blender Blockout Becomes a One-Take Anime Shot</b><small>@Aillusory · <span style="white-space:nowrap">2026-12-02</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-hzd6vku6dcs"><img src="https://i.ytimg.com/vi/HzD6VKU6dCs/maxresdefault.jpg" alt="" loading="lazy"><b>Crash Dummy Who Only Moves When Unwatched</b><small>@2ndtakestudio · <span style="white-space:nowrap">2026-11-29</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ainamanari33743-299608"><img src="https://pbs.twimg.com/amplify_video_thumb/2127775824090894337/img/euan5qD131RkBAJA?format=webp&amp;name=small" alt="" loading="lazy"><b>Anime Girl Composited into a Blender Train at Sunset</b><small>@AiNamanari33743 · <span style="white-space:nowrap">2026-12-01</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-437711"><img src="https://pbs.twimg.com/amplify_video_thumb/2125791576421269504/img/dH8RXyOWVysRpVZx?format=webp&amp;name=small" alt="" loading="lazy"><b>Blind Swordsman and Umbrella Girl in Gouache Folklore</b><small>@oggii_0 · <span style="white-space:nowrap">2026-11-26</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gillesguerraz-834414"><img src="https://pbs.twimg.com/amplify_video_thumb/2126619777787424768/img/_oh8mFBPHf4Uigug?format=webp&amp;name=small" alt="" loading="lazy"><b>Weary Santa breaks down in one static take</b><small>@gillesguerraz · <span style="white-space:nowrap">2026-11-28</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tsukuyomi2021-105863"><img src="https://pbs.twimg.com/amplify_video_thumb/2125787247442296832/img/ssnfnwJzuk_FjPcA?format=webp&amp;name=small" alt="" loading="lazy"><b>Chibi Snowboarder Shreds Alpine Slopes in One Generation</b><small>@tsukuyomi2021 · <span style="white-space:nowrap">2026-11-26</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=geekcatx-538886"><img src="https://pbs.twimg.com/amplify_video_thumb/2126273811813457920/img/Jv-pIg3upIn-FtKp?format=webp&amp;name=small" alt="" loading="lazy"><b>White stand-in performance becomes a photoreal young woman</b><small>@GeekCatX · <span style="white-space:nowrap">2026-11-27</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rvffvqmv_nc"><img src="https://i.ytimg.com/vi/RVFfVqMv_nc/maxresdefault.jpg" alt="" loading="lazy"><b>Talkative Raccoon and Sulky Jaguar Trek Before Sunrise</b><small>@MSGFFILMS · <span style="white-space:nowrap">2026-11-29</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caravfxaigc-134469"><img src="https://pbs.twimg.com/amplify_video_thumb/2125869767735279616/img/mOjaG4qP8otu6lpD?format=webp&amp;name=small" alt="" loading="lazy"><b>One cinematic script tested on four video models</b><small>@caravfxaigc · <span style="white-space:nowrap">2026-11-26</span></small></a>
+</div>
+<footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>
+</main>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.pre button');if(!b)return;navigator.clipboard.writeText(b.nextElementSibling.textContent).then(()=>{const t=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=t,1200)})})</script>
+</body>
+</html>

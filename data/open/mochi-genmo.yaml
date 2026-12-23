@@ -1,0 +1,88 @@
+model: mochi
+source_name: "Mochi 1 repository"
+source_url: https://github.com/tovacinni/models/tree/15c9bad662df1fa3e7b53136423695b286484c08
+license: Apache-2.0
+license_url: https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/LICENSE
+change_note: "Prompts copied unchanged from the demo script and the LoRA example configs. Genmo's own repository (genmoai/mochi) is no longer public, so the links point to the same commit kept in its fork network. © 2024 Genmo, Apache-2.0."
+change_note_zh: "提示词原样取自演示脚本和 LoRA 示例配置。Genmo 官方仓库（genmoai/mochi）已下架，链接指向 fork 网络里保存的同一个提交。© 2024 Genmo，Apache-2.0。"
+prompts:
+  - id: mochi-genmo-001
+    title: "Hand tossing a lemon over a wooden bowl"
+    title_zh: "木碗上方抛接柠檬"
+    category: launch
+    styles: [photoreal]
+    techniques: []
+    note: "One small hand action, then every prop, the backdrop colour and the light, like a product still life."
+    note_zh: "先写一个小手势，再把道具、背景色和光线逐一交代，像拍静物广告。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/gradio_ui.py#L17"
+    clip: {"video": "https://cdn-uploads.huggingface.co/production/uploads/647d3f9683cdb93baf76f963/83xA9RMgF4Rx3M1P-deav.mp4", "from": "https://huggingface.co/HanLiii/mochi-1-preview-diffusers", "license": "not stated"}
+    prompt: |-
+      A hand with delicate fingers picks up a bright yellow lemon from a wooden bowl filled with lemons and sprigs of mint against a peach-colored background. The hand gently tosses the lemon up and catches it, showcasing its smooth texture. A beige string bag sits beside the bowl, adding a rustic touch to the scene. Additional lemons, one halved, are scattered around the base of the bowl. The even lighting enhances the vibrant colors and creates a fresh, inviting atmosphere.
+    prompt_zh: |-
+      一只手指纤细的手从装满柠檬和薄荷枝的木碗里拿起一颗亮黄色柠檬，背景是桃色。手轻轻把柠檬抛起又接住，展现它光滑的表皮。碗旁放着一个米色网兜，添了几分乡村味。碗底周围散落着几颗柠檬，其中一颗切成两半。均匀的光线让颜色更鲜亮，营造清新诱人的氛围。
+  - id: mochi-genmo-002
+    title: "Porcelain teacup shattering on marble"
+    title_zh: "大理石台面上的瓷杯炸裂"
+    category: action
+    styles: [photoreal]
+    techniques: []
+    note: "Calm setup, then one sudden verb; a sample prompt from the repository's effect-LoRA config."
+    note_zh: "先静后动，一个突然的动词引爆；出自仓库里训练特效 LoRA 的示例配置。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L50"
+    prompt: |-
+      A delicate porcelain teacup sits on a marble countertop. The teacup suddenly shatters into hundreds of white ceramic shards that scatter through the air. The scene is bright and crisp with dramatic lighting.
+    prompt_zh: |-
+      一只精致的瓷茶杯放在大理石台面上。茶杯突然炸裂成几百片白瓷碎片，在空中四散。画面明亮清晰，光线富有戏剧感。
+  - id: mochi-genmo-003
+    title: "Porcelain teacup crumbling into powder"
+    title_zh: "瓷杯一点点碎成粉末"
+    category: action
+    styles: [photoreal]
+    techniques: []
+    note: "Same cup as the shatter prompt, but 'begins to crumble' turns a burst into a slow dissolve."
+    note_zh: "和炸裂版是同一只杯子，换成“开始碎裂”，爆开就变成了缓慢消散。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L50"
+    prompt: |-
+      A delicate porcelain teacup sits on a marble countertop. The ceramic structure begins to crumble into a fine, chalk-like powder, breaking down into countless microscopic white particles that drift upward in graceful patterns. The scene is bright and crisp with dramatic lighting illuminating the cloud of porcelain dust.
+    prompt_zh: |-
+      一只精致的瓷茶杯放在大理石台面上。陶瓷结构开始碎成细腻的、粉笔灰一样的粉末，化作无数微小的白色颗粒，以优雅的轨迹向上飘散。画面明亮清晰，戏剧性的光线照亮这团瓷粉。
+  - id: mochi-genmo-004
+    title: "Snow globe exploding"
+    title_zh: "雪景水晶球爆开"
+    category: action
+    styles: [photoreal]
+    techniques: []
+    note: "Lists what flies out (glass, water, fake snow) and asks for high-speed photography."
+    note_zh: "点名飞出来的东西（玻璃、水、假雪），再要求高速摄影质感。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L46"
+    clip: {"video": "https://replicate.delivery/xezq/CfKnavergFottkJmh9Qzizc82XSjm3e081aoeETAyMEsSGcPB/output.mp4", "from": "https://replicate.com/genmoai/mochi-1/examples", "license": "not stated"}
+    prompt: |-
+      A pristine snowglobe featuring a winter scene sits peacefully. The globe violently explodes, sending glass, water, and glittering fake snow in all directions. The scene is captured with high-speed photography.
+    prompt_zh: |-
+      一个装着冬日雪景的精致水晶雪球静静摆着。球体猛烈爆炸，玻璃、水和闪亮的假雪向四面八方飞溅。画面用高速摄影拍下。
+  - id: mochi-genmo-005
+    title: "Pocket watch bursting into gears"
+    title_zh: "怀表炸成齿轮和弹簧"
+    category: action
+    styles: [photoreal]
+    techniques: []
+    note: "Names the parts that fly apart and fixes a warm brass colour palette."
+    note_zh: "写清炸开的零件，再定下暖黄铜色调。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/demos/fine_tuner/configs/lora.yaml#L47"
+    prompt: |-
+      A vintage pocket watch ticks quietly on an antique desk. Suddenly, it explodes into gears, springs and metal fragments that scatter through the air. The scene is richly detailed with warm, brass tones.
+    prompt_zh: |-
+      一块老式怀表在古董书桌上轻轻滴答。突然它炸开，齿轮、弹簧和金属碎片在空中四散。场景细节丰富，带暖黄铜色调。
+  - id: mochi-genmo-006
+    title: "Cello decaying into sawdust"
+    title_zh: "大提琴化成木屑"
+    category: action
+    styles: [photoreal, surreal]
+    techniques: []
+    note: "Describes the breakdown in stages: wood, then body, then strings, under a single spotlight."
+    note_zh: "分阶段写瓦解过程：木面、琴身、琴弦，全程一束聚光灯。"
+    url: "https://github.com/tovacinni/models/blob/15c9bad662df1fa3e7b53136423695b286484c08/contrib/modal/lora.yaml#L48"
+    prompt: |-
+      A cello is propped up against a wall, a single spotlight illuminating it. The wooden surface begins to decay into fine sawdust, the instrument gradually breaking apart as its form disintegrates into a cloud of earthen particles. The strings unravel into delicate fibers that float amidst the swirling wooden dust. The scene is vibrant and colorful.
+    prompt_zh: |-
+      一把大提琴靠墙立着，被一束聚光灯照亮。木头表面开始化成细木屑，琴身一点点裂开，散成一团泥土色的颗粒云。琴弦松开成细丝，在旋转的木屑中飘浮。画面色彩鲜明。

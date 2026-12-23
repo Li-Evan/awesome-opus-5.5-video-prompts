@@ -15,6 +15,7 @@ prompts:
     note: Subject, material, a constraint (no hands) and an accuracy demand in two lines; the notebook pairs it with high thinking.
     note_zh: 两行写清主题、材质、限制（不出现手）和准确性要求；笔记本里配了高思考级别。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_claymation_protein.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |2-
           claymation explainer of protein folding, everything is made out of clay,
           no hands, stop motion, accurate
@@ -29,6 +30,7 @@ prompts:
     note: 'A structured brief: one item per letter, matching lower thirds, frame-level pacing and a music direction.'
     note_zh: 结构化需求：每个字母一件物品、配下三分之一字幕条、按帧控制节奏，并指定配乐。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_alphabet_stop_motion.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |2-
           The video shows items of the alphabet. An unusual item starting with each
           letter is shown sitting on a table (like a Capybara for C, disco globe for D
@@ -47,6 +49,7 @@ prompts:
     note: Bracketed timecodes split one continuous handheld shot into two beats.
     note_zh: 用方括号时间码把一个手持长镜头分成两个节拍。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_woman_walking_timing.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |-
       [0-3s] A continuous handheld shot of a woman in a red coat standing still on a snowy city sidewalk looking forward. [3-6s] She slowly opens a bright yellow umbrella as soft snowflakes fall around her.
     prompt_zh: |-
@@ -60,6 +63,7 @@ prompts:
     note: Place, light, reflections and traffic, then the shot type; the 9:16 aspect ratio is also set in the API call.
     note_zh: 先写地点、光、倒影和飞行器，最后点明镜头类型；9:16 画幅同时在 API 调用里设置。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_cyberpunk_street_portrait.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |2-
           A futuristic cyberpunk street corner at night with glowing neon rain, reflections on
           wet pavement, and flying vehicles passing overhead. Cinematic vertical establishing shot.
@@ -69,6 +73,7 @@ prompts:
     title: Puppy wizard and goggled owl by a campfire
     title_zh: 营火旁的巫师帽小狗与护目镜猫头鹰
     category: story
+    mode: refs
     styles: [illustration, fantasy]
     techniques: [reference, onetake]
     note: Assigns four reference images by order (two characters, two accessories) in plain language, with no special tags.
@@ -87,6 +92,7 @@ prompts:
     title: Reference art framed as a painting in a study
     title_zh: 把参考图变成书房墙上的画
     category: remix
+    mode: refs
     styles: []
     techniques: [reference, camera, onetake]
     note: 'Reference-to-video: reuse an image as a painting inside a new room and say it is not the first frame.'
@@ -100,6 +106,7 @@ prompts:
     title: Looping light transition inside a cavern
     title_zh: 洞穴内的循环光影过渡
     category: worlds
+    mode: image
     styles: [pixel]
     techniques: [keyframes, loop, transition]
     note: Passes the same image as both first and last frame so the light change can loop.
@@ -113,6 +120,7 @@ prompts:
     title: Sports car slows for a waving traveler
     title_zh: 跑车减速，旅人在路边挥手
     category: remix
+    mode: video
     styles: []
     techniques: [reference, timeline, onetake, camera]
     note: Extends an earlier clip and brings in a new character from a reference image while restating the same camera position.
@@ -144,6 +152,7 @@ prompts:
     note: Second-turn edit keyed to an on-screen action, not timecodes; the first clip has her touching a mirror at 0:05, 0:07, 0:08 and 0:09.
     note_zh: 第二轮编辑按画面里的动作触发，而不是按时间码；第一段视频让她在 0:05、0:07、0:08、0:09 触碰镜子。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_mirror_reflection_turn2.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |-
       The style of the video changes every time the person touches the mirror
     prompt_zh: |-
@@ -152,11 +161,13 @@ prompts:
     title: Pixel robot raises its lantern
     title_zh: 像素机器人举起灯笼
     category: game
+    mode: image
     styles: [pixel]
     techniques: [reference]
     note: 'Image-to-video on a generated pixel-art still: ask only for the gesture and the drifting particles.'
     note_zh: 对生成的像素风静帧做图生视频：只要求动作和飘动的晶尘。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_robot_raising_lantern.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |-
       Animate the robot raising its lantern high as shimmering crystal dust swirls gently around the cavern.
     prompt_zh: |-
@@ -170,6 +181,7 @@ prompts:
     note: States unwanted speech and on-screen text as plain 'No ...' sentences inside the prompt.
     note_zh: 把不要的人声和画面文字直接写成 No 开头的否定句放进提示词。
     url: https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb
+    clip: {"video": "https://storage.googleapis.com/generativeai-downloads/videos/omni_campfire_misty_forest.mp4", "from": "https://github.com/google-gemini/cookbook/blob/4236ed1d47fba0f47971193eeaf76c24cf31543e/quickstarts/Get_started_Omni.ipynb", "license": "not stated"}
     prompt: |-
       A peaceful campfire glowing softly in a misty forest at dusk. No dialogue or voiceover. No text overlay on screen.
     prompt_zh: |-

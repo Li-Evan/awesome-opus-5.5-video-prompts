@@ -1,0 +1,68 @@
+entries:
+- id: creatify_labs-030741
+  model: boreal
+  version: H3
+  category: action
+  access: none
+  title: Wingsuit jump that ends with a hot dog
+  title_zh: 穿翼装跳崖，落地吃热狗
+  url: https://x.com/Creatify_Labs/status/2105345835211030741
+  author: Creatify_Labs
+  author_name: Creatify Labs
+  platform: x
+  date: '2026-09-30'
+  description: In one 14-second take, a man jumps off a cliff in a wingsuit, flies low between sailboats and yachts, lands on a busy beach, walks to a food cart and bites into a hot dog.
+  description_zh: 14 秒一镜到底：男子穿翼装跳下悬崖，贴着海面从帆船和游艇中间飞过，落在热闹的沙滩上，走到小推车旁拿起热狗就咬。
+  craft: Chain the actions in order and end on a small, concrete payoff. The bite shows the model reached the last step.
+  craft_zh: 把动作按先后顺序串起来，结尾安排一个很具体的小动作。最后真咬到了热狗，就说明每一步都做完了。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  quality: 5
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v.jpg
+    video: https://video.twimg.com/amplify_video/2105345792877948928/vid/avc1/476x270/93I2zk3Fqk3csPmA.mp4?tag=16
+    duration: 14
+    width: 1920
+    height: 1088
+    video_hd: https://video.twimg.com/amplify_video/2105345792877948928/vid/avc1/1270x720/8fQ3KcQ0LfbrlPJc.mp4?tag=16
+  metrics:
+    bookmarks: 5
+    likes: 16
+    views: 1114
+- id: creatify_labs-644058
+  model: boreal
+  version: H3
+  category: launch
+  access: none
+  title: Boreal-H3 launch film made with Creatify's ad agent
+  title_zh: Creatify 用广告助手做的 Boreal-H3 发布片
+  url: https://x.com/Creatify_Labs/status/2105345755590644058
+  author: Creatify_Labs
+  author_name: Creatify Labs
+  platform: x
+  date: '2026-09-30'
+  description: 'A 46-second launch film with title cards: a wingsuit dive, a splashing perfume bottle, a drifting red sports car, leggings ads built from flat product photos, a camera lens pulled apart, one young man across kitchen shots and a building going from day to night. Near the end it shows the agent chat that produced it, then a "Your turn" card.'
+  description_zh: 46 秒发布片，穿插文字说明：翼装俯冲、水花里的香水瓶、漂移的红色跑车、用平铺产品图做出的运动紧身裤广告、拆成一层层零件的相机镜头、厨房里同一个年轻人的几个镜头、一栋楼从白天到夜晚。快结束时放出和广告助手的对话界面，说整片是它做的，最后一张字卡请观众自己来试。
+  craft: Open on the strongest action shot, give each ability its own short demo with a title card, then close on how the film was made.
+  craft_zh: 开头放最抓眼的动作镜头，中间每项本事单独演示一小段、配一句说明，结尾交代片子是怎么做出来的。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa.jpg
+    video: https://video.twimg.com/amplify_video/2105345684694331392/vid/avc1/480x270/9jLWwCa8Wrr8FYgk.mp4?tag=16
+    duration: 46
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2105345684694331392/vid/avc1/1280x720/8FaGKsQ6wZPmE_L1.mp4?tag=16
+  metrics:
+    bookmarks: 180
+    likes: 213
+    views: 777473

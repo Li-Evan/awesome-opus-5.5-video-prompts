@@ -1,0 +1,168 @@
+entries:
+- id: cherry_mx_reds-668865
+  model: grok
+  version: '4.7'
+  category: worlds
+  mode: code
+  access: partial
+  title: Brass Orrery Modeled and Lit in Blender
+  title_zh: Blender里的黄铜太阳系仪
+  url: https://x.com/cherry_mx_reds/status/2102098340699668865
+  author: cherry_mx_reds
+  author_name: Tak 🦞
+  platform: x
+  date: '2026-09-21'
+  description: A polished brass orrery with a glowing center and small orbiting spheres turns on a dark stage. Grok 4.7 chose the subject itself and built it in Blender, told only to pick a job that would take around ten minutes.
+  description_zh: 一台黄铜太阳系仪在深色台面上转动，发光的中心周围绕着几颗小球。题材由 Grok 4.7 自己决定，作者只要求做个十分钟左右能完成的东西，然后让它在 Blender 里实现。
+  craft: Hand the model a time budget rather than a subject and let it choose a compact object it can model and light cleanly.
+  craft_zh: 不指定题材、只给时间预算，让模型自己挑一个能建好模、打好光的小物件。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102098154581561344/img/-z8RT2hxh93nFTKl.jpg
+    video: https://video.twimg.com/amplify_video/2102098154581561344/vid/avc1/320x400/gKzZz8gu289VOhA3.mp4?tag=29
+    duration: 4
+    width: 960
+    height: 1200
+    video_hd: https://video.twimg.com/amplify_video/2102098154581561344/vid/avc1/720x900/oDiEq3w-ZkNKexI3.mp4?tag=29
+  metrics:
+    bookmarks: 114
+    likes: 1632
+    views: 446466
+- id: diegocabezas01-899965
+  model: grok
+  version: '4.7'
+  category: showreel
+  mode: code
+  access: post
+  title: Looping Robot Arm Restacks Colored Blocks on a Shelf
+  title_zh: 循环动画里的小机械臂码方块
+  url: https://x.com/diegocabezas01/status/2102170004795899965
+  author: diegocabezas01
+  author_name: Diego | AI 🚀 - e/acc
+  platform: x
+  date: '2026-09-21'
+  description: A rail-mounted robot arm picks up and restacks colored cubes on a wooden shelf in a soft flat illustration style. Grok 4.7 at xhigh wrote it from a one-line prompt, starting in an empty folder through the Grok Build CLI.
+  description_zh: 挂在导轨上的机械臂在木架上抓起彩色方块重新码放，画面是柔和的扁平插画风。Grok 4.7（xhigh 档）通过 Grok Build 命令行，在空文件夹里按一行提示词写出来。
+  craft: Keep a one-line brief with one mechanism and one repeating action, and rerun it on new models to judge their motion and layout.
+  craft_zh: 用一句话说清一个装置和一个重复动作，同一句话还能反复拿来测新模型的运动和排版能力。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - loop
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102079613786632192/img/KsN_D3jOhFVTSdnO.jpg
+    video: https://video.twimg.com/amplify_video/2102079613786632192/vid/avc1/422x270/gf6SiFI6M7g-nlGT.mp4?tag=29
+    duration: 14
+    width: 2048
+    height: 1308
+    video_hd: https://video.twimg.com/amplify_video/2102079613786632192/vid/avc1/1126x720/8_C79vG4yc2CEtwG.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 48
+    views: 7149
+- id: daniel_farinax-026888
+  model: grok
+  version: '4.6'
+  category: explainer
+  mode: code
+  access: none
+  title: Exploded turbofan engine ignites with roar and heat
+  title_zh: 涡扇发动机爆炸图点火运转
+  url: https://x.com/Daniel_Farinax/status/2087897669067026888
+  author: Daniel_Farinax
+  author_name: Dan
+  platform: x
+  date: '2026-08-13'
+  description: A turbofan pulls apart into fan, compressor and turbine stages, then lights up with glowing heat, spinning spools and engine noise. Grok 4.6 modeled everything procedurally in Three.js.
+  description_zh: 涡扇发动机一级级拆开，风扇、压气机、涡轮依次分离，点火后泛起热光、转速上升、轰鸣作响。全部由 Grok 4.6 用 Three.js 程序化建模，没下载任何模型。
+  craft: Pair an exploded view with an ignition toggle so one model explains both structure and operation.
+  craft_zh: 爆炸图配上点火开关，同一个模型既讲结构又讲运转。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087896259831164928/img/yZ7VzdruNY4qUpql.jpg
+    video: https://video.twimg.com/amplify_video/2087896259831164928/vid/avc1/480x270/3iaGaPqy5mkTFg07.mp4?tag=29
+    duration: 74
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2087896259831164928/vid/avc1/1280x720/e6rsYgrRKQqnqRvs.mp4?tag=29
+  metrics:
+    bookmarks: 337
+    likes: 1767
+    views: 733618
+- id: daniel_farinax-796066
+  model: grok
+  version: '4.7'
+  category: explainer
+  mode: code
+  access: none
+  title: A gold watch comes apart while still ticking
+  title_zh: 运转中的金表层层拆开
+  url: https://x.com/Daniel_Farinax/status/2102108210928796066
+  author: Daniel_Farinax
+  author_name: Dan
+  platform: x
+  date: '2026-09-21'
+  description: A green-dial gold watch separates into bezel, date ring and gear plates, then closes up again while its movement keeps running. Grok 4.7 generated it from scratch using Grok Build.
+  description_zh: 绿盘金表拆成表圈、日历环和一层层机板，再重新合拢，机芯全程照常走动。Grok 4.7 在 Grok Build 里从零生成。
+  craft: Keep the mechanism running while it is taken apart so each part's role stays visible.
+  craft_zh: 拆开时机芯照走，每个零件起什么作用看得见。
+  styles:
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102106820223418369/img/znOQ6ulD1XtY5-tv.jpg
+    video: https://video.twimg.com/amplify_video/2102106820223418369/vid/avc1/480x270/V0ymJrUlhI8XIS4i.mp4?tag=29
+    duration: 126
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2102106820223418369/vid/avc1/1280x720/Jwto21cFMefOPzQI.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 101
+    views: 16113
+- id: dannylimanseta-609084
+  model: grok
+  version: '4.6'
+  category: game
+  mode: code
+  access: none
+  title: Horde shooter torches thousands with a flamethrower
+  title_zh: 喷火器横扫敌海的射击游戏原型
+  url: https://x.com/DannyLimanseta/status/2089023171672609084
+  author: DannyLimanseta
+  author_name: Danny Limanseta
+  platform: x
+  date: '2026-08-16'
+  description: A lone fighter blasts waves of enemies with guns and a flamethrower while a giant brute looms before a castle. Grok 4.6 coded the Three.js game, interface, effects and sounds; character models came from Meshy.
+  description_zh: 主角一人端枪喷火，顶住潮水般的敌群，远处巨怪和城堡压阵。游戏、界面、特效和音效由 Grok 4.6 用 Three.js 写成，角色模型则用 Meshy 生成。
+  craft: Let a 3D generator supply rigged characters and give the code model everything else.
+  craft_zh: 角色建模绑骨交给 3D 生成工具，其余全让代码模型写。
+  styles:
+  - cg3d
+  - fantasy
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2089020813244813312/img/t66s5TpjihaN8sg-.jpg
+    video: https://video.twimg.com/amplify_video/2089020813244813312/vid/avc1/480x270/cCrbOkAv7_5r_8Sa.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2089020813244813312/vid/avc1/1280x720/195xXz1L88caWs1x.mp4?tag=29
+  metrics:
+    bookmarks: 171
+    likes: 493
+    views: 66133

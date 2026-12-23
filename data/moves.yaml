@@ -1,0 +1,345 @@
+# Camera moves, shot sizes and angles, each drawn live on the site. `id` picks the animation in site/template.html.
+# `say` is a phrase to drop into a prompt; `q` is the gallery search for real examples.
+families:
+  dolly: {en: Dolly and truck, zh: 推拉移}
+  rotate: {en: Pan and tilt, zh: 摇}
+  around: {en: Around the subject, zh: 环绕}
+  air: {en: Crane and aerial, zh: 升降与航拍}
+  follow: {en: Following, zh: 跟拍}
+  lens: {en: Lens, zh: 镜头}
+  signature: {en: Signature shots, zh: 招牌镜头}
+  shots: {en: Shot sizes, zh: 景别}
+  angles: {en: Camera angles, zh: 机位}
+moves:
+  - id: push-in
+    family: dolly
+    name: Push in
+    name_zh: 推镜头
+    what: The camera travels toward the subject and attention tightens.
+    what_zh: 摄影机朝主体移过去，注意力越收越紧。
+    say: slow dolly push-in toward [subject], ending on a close-up
+    say_zh: 镜头缓缓向[主体]推进，最后停在特写
+    q: 推镜头
+    match: ["push in", "push-in", "pushes in", "pushing in", "dolly in", "dolly-in", "dollies in", "dolly forward", "push toward", "推镜", "推近", "缓推", "镜头推进"]
+  - id: pull-out
+    family: dolly
+    name: Pull back
+    name_zh: 拉镜头
+    what: The camera travels back and reveals where we are.
+    what_zh: 摄影机往后退，一点点交代出身在何处。
+    say: start tight on [detail], then dolly back to reveal [the whole scene]
+    say_zh: 从[细节]特写开始，镜头后拉，露出[全景]
+    q: 拉镜头
+    match: ["pull back", "pulls back", "pull-back", "pull out", "pulls out", "pull-out", "dolly out", "dolly back", "拉远", "拉镜", "后拉", "镜头后退"]
+  - id: truck
+    family: dolly
+    name: Truck left or right
+    name_zh: 横移
+    what: The camera slides sideways, so near things pass faster than far ones.
+    what_zh: 摄影机整体平移，近处掠得快、远处走得慢，立体感一下就出来了。
+    say: camera trucks left past [foreground objects], keeping [subject] in frame
+    say_zh: 镜头向左平移，掠过[前景]，[主体]始终在画面里
+    q: 横移
+    match: ["truck left", "truck right", "trucks left", "trucks right", "trucking", "camera slides", "lateral tracking", "lateral move", "横移"]
+  - id: pedestal
+    family: dolly
+    name: Pedestal up
+    name_zh: 垂直升降
+    what: The camera rises straight up without tilting.
+    what_zh: 摄影机垂直往上走，角度保持水平。
+    say: camera rises straight up from [ground level] to [eye level], staying level
+    say_zh: 镜头从[地面]垂直升到[高度]，角度保持水平
+    q: rises
+    match: ["pedestal", "camera rises", "camera rising", "camera lifts", "rises straight up", "垂直升", "镜头上升", "镜头升起", "升高镜头"]
+  - id: pan
+    family: rotate
+    name: Pan
+    name_zh: 水平摇
+    what: The camera turns left or right from a fixed spot.
+    what_zh: 机位不动，镜头左右转过去。
+    say: locked position, slow pan from [A] to [B]
+    say_zh: 固定机位，从[A]缓慢摇到[B]
+    q: 水平摇
+    match: ["camera pans", "pans left", "pans right", "pans across", "pans to", "pans from", "pan left", "pan right", "pan across", "slow pan", "panning", "水平摇", "横摇", "摇镜", "镜头摇"]
+  - id: tilt
+    family: rotate
+    name: Tilt up
+    name_zh: 俯仰摇
+    what: The camera tips upward from a fixed spot, often to reveal height.
+    what_zh: 机位不动，镜头往上抬，常用来揭示高度。
+    say: tilt up from [the base] to reveal [the top]
+    say_zh: 镜头从[底部]向上摇，露出[全貌]
+    q: tilt
+    match: ["tilt up", "tilts up", "tilting up", "tilt-up", "上摇", "镜头上抬"]
+  - id: orbit
+    family: around
+    name: Orbit
+    name_zh: 环绕
+    what: The camera circles the subject while keeping it centred.
+    what_zh: 摄影机绕着主体转，主体一直在画面中央。
+    say: smooth half orbit around [subject] at eye level
+    say_zh: 镜头在视平高度绕[主体]平稳转半圈
+    q: orbit
+    match: ["orbits around", "orbit around", "camera orbits", "orbiting camera", "orbit shot", "half orbit", "360 orbit", "arc shot", "camera circles", "circles around", "环绕", "环拍"]
+  - id: bullet-time
+    family: around
+    name: Bullet time
+    name_zh: 子弹时间
+    what: Time freezes while the camera swings around the moment.
+    what_zh: 时间定格，镜头绕着这一瞬间转。
+    say: time freezes mid-[action]; the camera sweeps around the frozen moment
+    say_zh: "[动作]进行到一半时间定格，镜头绕着凝固的瞬间扫过去"
+    q: 子弹时间
+    match: ["bullet time", "bullet-time", "frozen moment", "time freezes", "子弹时间", "时间定格", "时间凝固"]
+  - id: crane
+    family: air
+    name: Crane up
+    name_zh: 摇臂升起
+    what: The camera rises and tips down, ending on a wide view.
+    what_zh: 镜头一边升高一边下压，最后落在大全景上。
+    say: crane shot rising from [subject] to a high wide view of [place]
+    say_zh: 摇臂从[主体]升起，俯看整个[场景]
+    q: crane
+    match: ["crane shot", "crane up", "crane down", "camera cranes", "jib shot", "boom up", "摇臂", "升降镜头"]
+  - id: flyover
+    family: air
+    name: Drone flyover
+    name_zh: 航拍飞越
+    what: A high forward flight across the landscape.
+    what_zh: 从高处一路向前飞过整片地貌。
+    say: drone shot flying forward over [landscape], starting low and climbing
+    say_zh: 无人机贴着[地貌]向前飞，再逐渐拉高
+    q: drone
+    match: ["flyover", "fly over", "flies over", "drone shot", "drone footage", "aerial shot", "aerial view", "aerial footage", "航拍", "无人机"]
+  - id: top-down
+    family: air
+    name: Top-down
+    name_zh: 顶视俯拍
+    what: Looking straight down turns a scene into a map or a pattern.
+    what_zh: 垂直向下看，场景变成地图和图案。
+    say: top-down overhead shot of [scene], the camera slowly rotating
+    say_zh: 从正上方垂直俯拍[场景]，镜头缓慢旋转
+    q: 俯视
+    match: ["top-down", "top down", "topdown", "overhead shot", "overhead view", "bird's-eye", "bird's eye", "birds-eye", "顶视", "垂直俯拍", "鸟瞰", "正上方"]
+  - id: follow
+    family: follow
+    name: Follow from behind
+    name_zh: 背后跟拍
+    what: The camera trails a moving subject, so we travel with them.
+    what_zh: 跟在运动主体身后，观众像一起在走。
+    say: camera follows [subject] from behind as they move through [place]
+    say_zh: 镜头在背后跟着[主体]穿过[场景]
+    q: 跟拍
+    match: ["follow shot", "following shot", "camera follows", "follows behind", "follows from behind", "tracking behind", "跟拍", "背后跟", "跟随镜头", "尾随"]
+  - id: leading
+    family: follow
+    name: Leading shot
+    name_zh: 倒退跟拍
+    what: The camera backs away while the subject walks toward us.
+    what_zh: 主体迎面走来，镜头保持距离往后退。
+    say: camera moves backward in front of [subject] walking toward us
+    say_zh: "[主体]迎面走来，镜头保持距离往后退"
+    q: 倒退跟拍
+    match: ["leading shot", "walking toward the camera", "walks toward the camera", "walking towards the camera", "walks towards the camera", "camera retreats", "倒退跟拍", "后退跟拍"]
+  - id: side-track
+    family: follow
+    name: Side tracking
+    name_zh: 侧面跟拍
+    what: The camera runs alongside, matching the subject's speed.
+    what_zh: 与主体并排同速移动，背景飞快后退。
+    say: side tracking shot running alongside [subject], background streaking past
+    say_zh: 从侧面与[主体]并排跟拍，背景飞快后退
+    q: 侧跟
+    match: ["side tracking", "side-tracking", "tracks alongside", "tracking alongside", "running alongside", "侧跟", "侧面跟", "平行跟拍"]
+  - id: handheld
+    family: follow
+    name: Handheld
+    name_zh: 手持
+    what: A slight, uneven shake that feels like someone is really there.
+    what_zh: 轻微不规则晃动，像有人真的在现场拍。
+    say: handheld camera with natural shake, documentary feel
+    say_zh: 手持拍摄，轻微晃动，纪录片质感
+    q: handheld
+    match: ["handheld", "hand-held", "shaky cam", "shaky camera", "手持"]
+    skip: ["handhelds", "handheld console", "handheld game"]
+  - id: zoom
+    family: lens
+    name: Zoom in
+    name_zh: 变焦推进
+    what: The lens magnifies while the camera stays put, so perspective stays flat.
+    what_zh: 摄影机不动，只是镜头放大，透视关系不变。
+    say: locked camera, slow zoom in on [subject]
+    say_zh: 机位固定，镜头缓慢变焦推向[主体]
+    q: zoom
+    match: ["zoom in", "zooms in", "zoom-in", "slow zoom", "zoom into", "zooms into", "变焦推", "缓慢变焦"]
+  - id: dolly-zoom
+    family: lens
+    name: Dolly zoom
+    name_zh: 希区柯克变焦
+    what: Moving back while zooming in keeps the subject still as the world stretches.
+    what_zh: 一边后退一边变焦，主体大小不变，背景被拉扯变形。
+    say: dolly zoom on [face]; the background stretches while the subject holds the same size
+    say_zh: 对[人物]做希区柯克变焦，主体大小不变、背景被拉扯
+    q: 希区柯克
+    match: ["dolly zoom", "dolly-zoom", "vertigo effect", "zolly", "希区柯克"]
+  - id: rack-focus
+    family: lens
+    name: Rack focus
+    name_zh: 焦点转移
+    what: Focus shifts from near to far, moving attention without moving the camera.
+    what_zh: 焦点从近处移到远处，不动机位就能转移注意力。
+    say: rack focus from [foreground object] to [background subject]
+    say_zh: 焦点从前景的[A]转到远处的[B]
+    q: 焦点转移
+    match: ["rack focus", "rack-focus", "focus pull", "pull focus", "focus shifts", "焦点转移", "移焦"]
+  - id: whip-pan
+    family: signature
+    name: Whip pan
+    name_zh: 甩镜
+    what: A very fast pan with motion blur, often used as a transition.
+    what_zh: 镜头猛甩过去带出运动模糊，常当转场用。
+    say: whip pan from [A] to [B] with motion blur, used as the cut
+    say_zh: 从[A]快速甩向[B]，带运动模糊，当转场用
+    q: 甩镜
+    match: ["whip pan", "whip-pan", "whip pans", "swish pan", "甩镜", "甩切"]
+  - id: crash-zoom
+    family: signature
+    name: Crash zoom
+    name_zh: 急速变焦
+    what: A sudden snap zoom that lands like a punchline.
+    what_zh: 突然猛推上去，像一记重音。
+    say: sudden crash zoom into [detail] right on the beat
+    say_zh: 卡着节奏突然急推到[细节]
+    q: 急推
+    match: ["crash zoom", "crash-zoom", "snap zoom", "急推", "急速变焦", "猛推"]
+  - id: fpv
+    family: signature
+    name: FPV dive
+    name_zh: FPV 穿越
+    what: A fast, banking first-person flight through tight gaps.
+    what_zh: 第一视角高速俯冲、侧倾着钻过缝隙。
+    say: FPV drone dive through [gap], banking hard, one continuous take
+    say_zh: FPV 穿越机俯冲穿过[缝隙]，大幅侧倾，一镜到底
+    q: fpv
+    match: ["fpv", "穿越机"]
+  - id: pov
+    family: signature
+    name: First-person POV
+    name_zh: 第一人称
+    what: We see through a character's eyes, with a small bob at each step.
+    what_zh: 观众直接借角色的眼睛看，走路有起伏。
+    say: first-person POV from [character]'s eyes, head bobbing with each step
+    say_zh: 以[角色]的第一人称视角，随步伐轻微起伏
+    q: 第一人称
+    match: ["pov", "point of view", "point-of-view", "first-person", "first person", "第一人称", "主观镜头"]
+  - id: dutch
+    family: signature
+    name: Dutch angle
+    name_zh: 荷兰角
+    what: A tilted horizon that makes the frame feel uneasy.
+    what_zh: 画面歪着拍，地平线倾斜，让人不安。
+    say: tilted Dutch angle with the horizon off by 20 degrees, uneasy mood
+    say_zh: 倾斜构图，地平线歪 20 度，营造不安
+    q: 荷兰角
+    match: ["dutch angle", "dutch tilt", "canted angle", "荷兰角", "倾斜构图"]
+  - id: locked
+    family: signature
+    name: Locked-off
+    name_zh: 固定机位
+    what: No camera motion at all, so only the world moves.
+    what_zh: 镜头纹丝不动，只让画面里的东西动。
+    say: locked-off camera, no movement; only [subject] moves
+    say_zh: 固定机位，画面不动，只有[主体]在动
+    q: 固定机位
+    match: ["locked-off", "locked off", "static camera", "static shot", "locked camera", "fixed camera", "固定机位", "固定镜头", "镜头固定"]
+  - id: one-take
+    family: signature
+    name: One take
+    name_zh: 一镜到底
+    what: One unbroken path through the scene, with no cuts.
+    what_zh: 一条不间断的路线走完全场，中间不切。
+    say: one continuous take that starts on [A], passes through [B] and ends on [C], no cuts
+    say_zh: 一镜到底：从[A]起，穿过[B]，落在[C]，全程不切
+    q: 一镜到底
+    match: ["one take", "one-take", "single take", "continuous take", "continuous shot", "single continuous", "no cuts", "一镜到底", "长镜头"]
+  # shot sizes and angles: still frames drawn by the same renderer
+  - id: extreme-wide
+    family: shots
+    name: Extreme wide shot
+    name_zh: 大远景
+    what: The subject is tiny; the place is the point.
+    what_zh: 人很小，场景才是主角。
+    say: extreme wide shot, [subject] a tiny figure in [the landscape]
+    say_zh: 大远景，[主体]在[环境]里只是一个小点
+    q: 远景
+    match: ["extreme wide", "extreme long shot", "大远景", "极远景"]
+  - id: full-shot
+    family: shots
+    name: Full shot
+    name_zh: 全景
+    what: Head to toe, so posture and movement read.
+    what_zh: 从头到脚都在画面里，姿态和动作看得清。
+    say: full shot of [subject], head to toe, room to move
+    say_zh: 全景，[主体]从头到脚，四周留出动作空间
+    q: 全景
+    match: ["full shot", "full-body", "full body shot", "head to toe", "全身镜头", "全景镜头"]
+  - id: medium-shot
+    family: shots
+    name: Medium shot
+    name_zh: 中景
+    what: Waist up; gestures and faces share the frame.
+    what_zh: 腰部以上，手势和表情都能看到。
+    say: medium shot, waist up, [subject] [doing something with their hands]
+    say_zh: 中景，腰部以上，[主体]正在[手上的动作]
+    q: 中景
+    match: ["medium shot", "mid shot", "mid-shot", "waist up", "waist-up", "中景", "半身"]
+  - id: close-up
+    family: shots
+    name: Close-up
+    name_zh: 特写
+    what: The face fills the frame and emotion carries the shot.
+    what_zh: 脸占满画面，情绪撑起整个镜头。
+    say: close-up on [subject]'s face, shallow depth of field
+    say_zh: "[主体]面部特写，浅景深"
+    q: close-up
+    match: ["close-up", "close up", "closeup", "特写"]
+  - id: extreme-close-up
+    family: shots
+    name: Extreme close-up
+    name_zh: 大特写
+    what: One detail, such as the eyes, becomes the whole world.
+    what_zh: 眼睛这样的一个细节，就是整个画面。
+    say: extreme close-up of [the eyes / a detail], fine texture visible
+    say_zh: "[眼睛或某个细节]大特写，纹理清晰可见"
+    q: 大特写
+    match: ["extreme close-up", "extreme close up", "extreme closeup", "大特写", "超特写"]
+  - id: over-the-shoulder
+    family: angles
+    name: Over the shoulder
+    name_zh: 过肩镜头
+    what: A shoulder in the foreground puts us inside the conversation.
+    what_zh: 前景一个肩膀，让观众站进对话里。
+    say: over-the-shoulder shot from behind [A], focused on [B]
+    say_zh: 从[甲]背后过肩拍，焦点在[乙]
+    q: 过肩
+    match: ["over-the-shoulder", "over the shoulder", "过肩"]
+  - id: low-angle
+    family: angles
+    name: Low angle
+    name_zh: 仰拍
+    what: Looking up makes the subject tower.
+    what_zh: 从低处往上看，主体显得高大有压迫感。
+    say: low-angle shot looking up at [subject], [sky] behind
+    say_zh: 低机位仰拍[主体]，背后是[天空]
+    q: 仰拍
+    match: ["low angle", "low-angle", "仰拍", "低机位", "仰视"]
+  - id: high-angle
+    family: angles
+    name: High angle
+    name_zh: 俯拍
+    what: Looking down makes the subject small and exposed.
+    what_zh: 从高处往下看，主体显得渺小、无处可躲。
+    say: high-angle shot looking down on [subject]
+    say_zh: 高机位俯拍[主体]
+    q: 俯拍
+    match: ["high angle", "high-angle", "looking down on", "高机位", "俯视角", "俯拍"]

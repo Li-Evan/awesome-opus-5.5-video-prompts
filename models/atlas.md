@@ -96,4 +96,14 @@ From evals/files/bookshop.jpg, make a 4-second push toward the display table wit
 
 <sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · © 2026 World Labs Technologies, Inc. (Apache-2.0). Requests copied unchanged from the README and the atlas-flythrough evals; Chinese translations added.</sub>
 
+## Community cases (2)
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/smallfly/status/2114837539542483433"><img src="https://pbs.twimg.com/amplify_video_thumb/2114837143868555264/img/OS6Az8F4Li4O2whg?format=webp&amp;name=small" alt="Desk Monitor Becomes a Portal to Another Hallway" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-483433">Desk Monitor Becomes a Portal to Another Hallway</a></b><br><sub>Atlas · @smallfly · 🔖 241</sub><br>A moving camera watches an office monitor that seems to open, through a glowing blue edge, onto a reimagined version of the corridor behind it. World Labs Atlas and Marble 2 restyled the creator&#x27;s own 3D capture, which renders live as Gaussian splats.</td><td width="33%" valign="top"><a href="https://x.com/smallfly/status/2117805436246032583"><img src="https://pbs.twimg.com/amplify_video_thumb/2117804885789782017/img/Pj5ccn0-p_388NZO?format=webp&amp;name=small" alt="Office Hallway Recast as a Decaying Biotech Lab" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-032583">Office Hallway Recast as a Decaying Biotech Lab</a></b><br><sub>Atlas · @smallfly · 🔖 52</sub><br>Through the same monitor-as-window setup, an office corridor turns into a worn-out biotech research site that still lines up with the real walls. The creator generated it from an existing splat scan with Ailleurs, a self-built tool on top of World Labs&#x27; Atlas and Marble 2.</td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

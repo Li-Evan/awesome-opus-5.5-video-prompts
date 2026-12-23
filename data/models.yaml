@@ -107,10 +107,10 @@ models:
   summary_zh: 字节跳动的视频模型，在即梦、豆包、Dreamina 里用。2.6 一次最多能参考 50 个图片、视频和音频素材，生成 4–30 秒有声视频，最高 4K。
   access: Jimeng, Doubao, Dreamina; Volcano Ark and BytePlus APIs
   access_zh: 即梦、豆包、Dreamina；火山方舟和 BytePlus API
-  pricing: API about $0.25/s at 720p, $0.62 at 1080p, $1.01 at 4K
-  pricing_zh: 火山方舟 API 约 ¥1.5/秒（720p）、¥3.7（1080p）、¥6（4K）
-  notes: The official prompt guide is for the 2.5 series (linked); 2.6 has no separate guide yet. 2.5 and 2.5 Flash are still sold, and Artificial Analysis still ranks them, not 2.6. 2.6 Flash is still listed as coming soon.
-  notes_zh: 官方提示词指南针对 2.5 系列（见链接），2.6 还没有单独指南。2.5 和 2.5 Flash 仍在售，Artificial Analysis 榜单上列的也还是它们，没有 2.6。2.6 Flash 仍标为即将开放。
+  pricing: API about $0.25/s at 720p, $0.62 at 1080p, $1.01 at 4K; 2.6 Flash $0.102 at 720p
+  pricing_zh: 火山方舟 API 约 ¥1.5/秒（720p）、¥3.7（1080p）、¥6（4K）；2.6 Flash 在 BytePlus 为 720p $0.102/秒
+  notes: The official prompt guide is for the 2.5 series (linked); 2.6 has no separate guide yet. 2.5 and 2.5 Flash are still sold, and Artificial Analysis still ranks them, not 2.6. 2.6 Flash is on the API at a list price of $0.050/s (480p), $0.102 (720p) and $0.204 (1080p), with a launch discount until Jan 31, 2027.
+  notes_zh: 官方提示词指南针对 2.5 系列（见链接），2.6 还没有单独指南。2.5 和 2.5 Flash 仍在售，Artificial Analysis 榜单上列的也还是它们，没有 2.6。2.6 Flash 已开放 API，原价每秒 $0.050（480p）、$0.102（720p）、$0.204（1080p），2027-01-31 前另有上线折扣。
   color: '#5fd0ff'
   specs:
     duration: 4-30 s
@@ -281,6 +281,7 @@ models:
   name: Gemini Omni
   name_zh: Gemini Omni
   vendor: Google
+  maker_accounts: ["FlowbyGoogle", "alexanderchen"]
   vendor_zh: 谷歌
   group: flagship
   version: 1.2 Flash
@@ -373,6 +374,7 @@ models:
   name: Veo
   name_zh: Veo
   vendor: Google
+  maker_accounts: ["GeminiApp"]
   vendor_zh: 谷歌
   group: flagship
   version: '3.1'
@@ -561,7 +563,10 @@ models:
 - slug: hailuo
   name: Hailuo (MiniMax H3)
   name_zh: 海螺（MiniMax H3）
+  short: Hailuo
+  short_zh: 海螺
   vendor: MiniMax
+  maker_accounts: ["MiniMaxDesign"]
   vendor_zh: MiniMax
   group: flagship
   version: H3
@@ -748,6 +753,7 @@ models:
   name: Vidu
   name_zh: Vidu
   vendor: Shengshu Technology
+  maker_accounts: ["Vidu-AI"]
   vendor_zh: 生数科技
   group: flagship
   version: Q4 Preview
@@ -915,6 +921,7 @@ models:
   name_zh: Runway
   vendor: Runway
   vendor_zh: Runway
+  maker_accounts: ["JoelKwartler"]
   group: flagship
   version: Gen-4.5, Aleph 2.0
   released: '2026-05-21'
@@ -1078,6 +1085,7 @@ models:
   name_zh: FLUX Video
   vendor: Black Forest Labs
   vendor_zh: Black Forest Labs
+  maker_accounts: ["axsauer", "cyrildiagne"]
   group: flagship
   version: '3.1'
   released: '2026-12-09'
@@ -1320,6 +1328,8 @@ models:
 - slug: midjourney-video
   name: Midjourney Video
   name_zh: Midjourney 视频
+  short: Midjourney
+  short_zh: Midjourney
   vendor: Midjourney
   vendor_zh: Midjourney
   group: flagship
@@ -1386,6 +1396,7 @@ models:
   name: Higgsfield Cinema Studio
   name_zh: Higgsfield Cinema Studio
   vendor: Higgsfield
+  maker_accounts: ["higgsfield_ai"]
   vendor_zh: Higgsfield
   group: flagship
   version: '4.0'
@@ -1463,6 +1474,7 @@ models:
   name: Adobe Firefly Video
   name_zh: Adobe Firefly 视频
   vendor: Adobe
+  maker_accounts: ["AdobeVideo", "icreatelife"]
   vendor_zh: Adobe
   group: flagship
   version: Video Model
@@ -1587,6 +1599,7 @@ models:
 - slug: utopai
   name: Utopai X
   vendor: Utopai Studios
+  maker_accounts: ["UtopaiStudios"]
   group: flagship
   version: X
   released: '2026-09-30'
@@ -1638,6 +1651,7 @@ models:
 - slug: agnes
   name: Agnes Video
   vendor: Agnes AI
+  maker_accounts: ["agnesai_sapiens"]
   group: flagship
   version: 3.0 Preview
   released: 2026-12
@@ -1781,6 +1795,7 @@ models:
 - slug: boreal
   name: Boreal
   vendor: Creatify
+  maker_accounts: ["Creatify_Labs"]
   group: flagship
   version: H3
   released: '2026-09-28'
@@ -1962,6 +1977,7 @@ models:
   name: MuseSteamer
   name_zh: 百度蒸汽机
   vendor: Baidu
+  maker_accounts: ["Baidu_Inc", "Baidu Inc."]
   vendor_zh: 百度
   group: flagship
   version: '2.1'
@@ -2345,6 +2361,7 @@ models:
   name: Open-Sora
   name_zh: Open-Sora
   vendor: HPC-AI Tech
+  maker_accounts: ["HPCAITech", "YangYou1991"]
   vendor_zh: 潞晨科技
   group: open
   version: '2.0'
@@ -2413,6 +2430,7 @@ models:
   name: Step-Video
   name_zh: Step-Video
   vendor: StepFun
+  maker_accounts: ["StepFun_ai"]
   vendor_zh: 阶跃星辰
   group: open
   version: T2V / TI2V
@@ -2478,6 +2496,7 @@ models:
   name: Kandinsky Video
   name_zh: Kandinsky Video
   vendor: Kandinsky Lab
+  maker_accounts: ["kandinskylab_ai"]
   vendor_zh: Kandinsky Lab
   group: open
   version: '6.0'
@@ -2559,6 +2578,7 @@ models:
   name: SANA-Video
   name_zh: SANA-Video
   vendor: NVIDIA
+  maker_accounts: ["xieenze_jr", "NVIDIAAI"]
   vendor_zh: 英伟达
   group: open
   version: '2.5'
@@ -2635,6 +2655,7 @@ models:
   name: PAN
   name_zh: PAN
   vendor: MBZUAI IFM
+  maker_accounts: ["IFM_AI"]
   vendor_zh: MBZUAI 基础模型研究院
   group: open
   version: '2'
@@ -2708,6 +2729,7 @@ models:
 - slug: movieroll
   name: MovieRoll
   vendor: Tencent Hunyuan
+  maker_accounts: ["LinBin46984"]
   vendor_zh: 腾讯混元
   group: open
   version: Base / Distilled
@@ -2814,6 +2836,7 @@ models:
   name: Mochi
   name_zh: Mochi
   vendor: Genmo
+  maker_accounts: ["genmoai"]
   vendor_zh: Genmo
   group: open
   version: 1 preview
@@ -3018,6 +3041,7 @@ models:
   name: Synthesia
   name_zh: Synthesia
   vendor: Synthesia
+  maker_accounts: ["synthesiaIO"]
   vendor_zh: Synthesia
   group: avatar
   version: Express-3
@@ -3180,6 +3204,7 @@ models:
   name: Tavus
   name_zh: Tavus
   vendor: Tavus
+  maker_accounts: ["tavus"]
   vendor_zh: Tavus
   group: avatar
   version: Phoenix-4.5
@@ -3260,6 +3285,7 @@ models:
 - slug: viggle
   name: Viggle Remake
   vendor: Viggle
+  maker_accounts: ["ViggleAI"]
   group: avatar
   version: Remake
   released: 2026-10
@@ -3326,6 +3352,7 @@ models:
 - slug: sensenova-realita
   name: SenseNova-Realita
   vendor: SenseTime
+  maker_accounts: ["SenseTime_AI"]
   vendor_zh: 商汤
   group: avatar
   version: '1.0'
@@ -3469,6 +3496,7 @@ models:
   name: Runway GWM Worlds
   name_zh: Runway GWM Worlds
   vendor: Runway
+  maker_accounts: ["runwayml", "c_valenzuelab"]
   vendor_zh: Runway
   group: world
   version: Worlds 2
@@ -3652,6 +3680,7 @@ models:
 - slug: lucy
   name: Lucy
   vendor: Decart
+  maker_accounts: ["DecartAI"]
   group: world
   version: '2.6'
   released: '2026-11-05'
@@ -3782,6 +3811,7 @@ models:
   name: Cosmos
   name_zh: Cosmos
   vendor: NVIDIA
+  maker_accounts: ["NVIDIAAI", "NVIDIAAIDev", "NVIDIARobotics"]
   vendor_zh: 英伟达
   group: world
   version: '3'
@@ -3856,6 +3886,7 @@ models:
   name: Claude Opus
   name_zh: Claude Opus
   vendor: Anthropic
+  maker_accounts: ["claudeai", "AnthropicAI", "ClaudeDevs", "Anthropic", "adocomplete", "alexalbert__", "DaLucasGonzalez", "derekmeegan", "dfeinition", "edwinarbus", "felixrieseberg", "nateparrott", "anmoltukrel", "ehsanik", "maxleiter"]
   vendor_zh: Anthropic
   group: code
   version: '5.6'
@@ -3869,16 +3900,16 @@ models:
   access_zh: claude.ai 付费套餐、Claude Code、API claude-opus-5-6、AWS、Google Cloud、Microsoft Foundry
   pricing: API $4 in / $20 out per 1M tokens
   pricing_zh: API 每百万 token：输入 $4，输出 $20
-  notes: Cases on this list made before Dec 21, 2026 used Opus 5.5. Claude Motion leaves its voiceover out of exports in the EU and EEA.
-  notes_zh: 本列表中 2026 年 12 月 21 日之前的案例用的是 Opus 5.5。在欧盟和欧洲经济区，Claude Motion 导出的视频不带配音。
+  notes: Cases on this list made before Dec 21, 2026 mostly used Opus 5.5; a few name another version in their post. Claude Motion leaves its voiceover out of exports in the EU and EEA.
+  notes_zh: 本列表中 2026 年 12 月 21 日之前的案例大多用 Opus 5.5，个别按原帖写的版本标注。在欧盟和欧洲经济区，Claude Motion 导出的视频不带配音。
   color: '#ff6a42'
   specs:
-    duration: Set by your code; Claude Motion up to 5 min
-    duration_zh: 由代码决定；Claude Motion 最长 5 分钟
+    duration: Set by your code; Claude Motion (Team and Enterprise plans) up to 5 min
+    duration_zh: 由代码决定；Claude Motion（仅 Team、Enterprise 套餐）最长 5 分钟
     resolution: Set by your render code
     resolution_zh: 由渲染代码决定
-    audio: Add in code; Claude Motion makes voiceover, music and SFX
-    audio_zh: 靠代码添加；Claude Motion 能生成配音、配乐和音效
+    audio: Add in code; Claude Motion (Team and Enterprise) makes voiceover, music and SFX
+    audio_zh: 靠代码添加；Claude Motion（仅 Team、Enterprise）能生成配音、配乐和音效
     modes:
     - code
   links:
@@ -3959,6 +3990,7 @@ models:
   name: Claude Sonnet
   name_zh: Claude Sonnet
   vendor: Anthropic
+  maker_accounts: ["claudeai"]
   vendor_zh: Anthropic
   group: code
   version: '5.6'
@@ -3974,12 +4006,12 @@ models:
   pricing_zh: API 每百万 token：输入 $2，输出 $10
   color: '#f4a875'
   specs:
-    duration: Set by your code; Claude Motion up to 5 min
-    duration_zh: 由代码决定；Claude Motion 最长 5 分钟
+    duration: Set by your code; Claude Motion (Team and Enterprise plans) up to 5 min
+    duration_zh: 由代码决定；Claude Motion（仅 Team、Enterprise 套餐）最长 5 分钟
     resolution: Set by your render code
     resolution_zh: 由渲染代码决定
-    audio: Add in code; Claude Motion makes voiceover, music and SFX
-    audio_zh: 靠代码添加；Claude Motion 能生成配音、配乐和音效
+    audio: Add in code; Claude Motion (Team and Enterprise) makes voiceover, music and SFX
+    audio_zh: 靠代码添加；Claude Motion（仅 Team、Enterprise）能生成配音、配乐和音效
     modes:
     - code
   links:
@@ -4117,7 +4149,7 @@ models:
     - text: Low or medium effort on a long build with no instruction to finish; it may stop early.
       text_zh: 长任务用 low 或 medium，又没要求做完，它可能中途停下。
     - text: xhigh or max with no budget in mind; it may start subagents to review its own work.
-      text_zh: 不算成本就开 xhigh 或 max；它可能再叫子代理复查自己的成果。
+      text_zh: 不算成本就开 xhigh 或 max；它可能再叫子 Agent 复查自己的成果。
     - text: Copying effort settings over from Fable 5.1 or Opus 5.5.
       text_zh: 直接沿用 Fable 5.1 或 Opus 5.5 的思考强度设置。
     examples:
@@ -4146,6 +4178,7 @@ models:
   name_zh: GPT
   vendor: OpenAI
   vendor_zh: OpenAI
+  maker_accounts: ["gabrielchua", "Dimillian"]
   group: code
   version: 6.3 Astra
   released: '2026-12-11'
@@ -4241,6 +4274,7 @@ models:
   name_zh: Gemini
   vendor: Google
   vendor_zh: 谷歌
+  maker_accounts: ["LeslieNooteboom", "fofrAI"]
   group: code
   version: 4 Carbon
   released: '2026-11-10'
@@ -4249,8 +4283,8 @@ models:
   best_zh: 3D、创意编程和动效设计
   summary: Google's flagship for big jobs, with stronger 3D, creative coding and motion design, according to Google. Gemini Helium (Dec 18) is cheaper, is the default for the Gemini agent and has a free API tier.
   summary_zh: Google 处理大任务的旗舰，官方称 3D、创意编程和动效设计更强。12 月 18 日发布的 Gemini Helium 更便宜，是 Gemini 智能体的默认模型，API 有免费层。
-  access: Gemini app, AI Mode and Antigravity (Google AI Ultra); API and AI Studio (paid tier)
-  access_zh: Gemini 应用、搜索 AI 模式和 Antigravity（需 Google AI Ultra）；API 和 AI Studio（付费层）
+  access: Gemini app (Google AI Ultra); AI Mode and Antigravity (AI Pro and Ultra); API and AI Studio (paid tier)
+  access_zh: Gemini 应用（需 Google AI Ultra）；搜索 AI 模式和 Antigravity（AI Pro 与 Ultra）；API 和 AI Studio（付费层）
   pricing: Carbon $4 in / $20 out per 1M; Helium $1.50 / $7.50
   pricing_zh: 每百万 token：Carbon 输入 $4、输出 $20；Helium $1.50 / $7.50
   color: '#8ab4f8'
@@ -4434,7 +4468,7 @@ models:
   vendor_zh: 深度求索
   group: code
   version: V4.1 Flash
-  released: '2026-12-14'
+  released: '2026-09-10'
   status: available
   best: Cheap 3D scenes rebuilt from references
   best_zh: 低成本照着参考复刻 3D 场景
@@ -4857,6 +4891,7 @@ models:
   name: Amazon Nova Reel
   name_zh: Amazon Nova Reel
   vendor: Amazon
+  maker_accounts: ["Amazon Web Services", "Amazon News"]
   vendor_zh: 亚马逊
   group: retired
   version: '1.1'
@@ -4883,3 +4918,310 @@ models:
   - https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-reel.html
   - https://docs.aws.amazon.com/nova/latest/userguide/prompting-video-generation.html
   - https://aws.amazon.com/blogs/aws/amazon-nova-reel-1-1-featuring-up-to-2-minutes-multi-shot-videos/
+- slug: hedra
+  name: Hedra
+  vendor: Hedra
+  group: avatar
+  version: Avatar
+  released: '2026-02-13'
+  status: available
+  best: One photo plus your audio, talking or singing, up to 10 minutes
+  best_zh: 一张图配自己的音频，说话或唱歌，最长 10 分钟
+  summary: 'Hedra''s current avatar model: give it a start image, an audio track and a short prompt, and the person in the picture talks or sings to that audio. It also handles several speakers, with one audio file each.'
+  summary_zh: Hedra 现在的数字人模型：给一张起始图、一段音频和一小段提示词，图里的人就跟着音频说话或唱歌；画面里有好几个人时，可以一人一段音频。
+  access: Hedra developer API (model ID hedra-avatar)
+  access_zh: Hedra 开发者 API（模型 ID：hedra-avatar）
+  pricing: 'Per second: $0.025 at 540p, $0.05 at 720p, $0.0625 at 1080p'
+  pricing_zh: 按秒收费：540p 0.025 美元，720p 0.05 美元，1080p 0.0625 美元
+  notes: 'Hedra announced the Avatar API on 13 February 2026, with a 5-minute limit that is now 10. Character-3 (March 2025) is marked deprecated in favour of Avatar. The company now sells inference and post-training: its avatar docs were removed in December 2026 and the model pages are retired, though the API catalog still lists Avatar.'
+  notes_zh: Hedra 在 2026 年 2 月 13 日宣布开放 Avatar API，当时最长 5 分钟，现在是 10 分钟。Character-3（2025 年 3 月发布）被官方标为弃用，新接入的请改用 Avatar。Hedra 现在主要做帮别人调校和运行模型的生意：2026 年 12 月删掉了数字人的使用文档，模型介绍页也下线了，不过 API 的模型清单里还有 Avatar。
+  specs:
+    duration: Follows the audio, up to 10 minutes
+    duration_zh: 跟音频一样长，最长 10 分钟
+    resolution: 540p, 720p or 1080p; 1:1, 4:3, 3:4, 16:9, 9:16, 9:21 or 21:9
+    resolution_zh: 540p、720p 或 1080p；画幅可选 1:1、4:3、3:4、16:9、9:16、9:21、21:9
+    audio: You supply it (required); up to 4 files, one per speaker
+    audio_zh: 音频必须自己给；最多 4 段，一个说话人一段
+    modes:
+    - image
+    - refs
+  links:
+    official: https://www.hedra.com
+    guide: https://github.com/hedra-labs/docs/blob/5c87e65f5ea58aca2ad70231ef0598d96a71736f/pages/app/content-creation/create-avatar-video.mdx
+  prompt_guide:
+    short: The audio carries the words; use the prompt for who speaks, the mood, the gestures and the framing.
+    short_zh: 台词交给音频，提示词只写谁在说、什么情绪、做什么动作、什么景别。
+    formula: |-
+      [Who in the picture] is [talking / singing] to [the camera or another person], looking [mood].
+      [Expression and small gestures, or what should stay still].
+      [Framing]; background as in the photo.
+    formula_zh: |-
+      [图里的谁]正在对[镜头 / 另一个人][说话 / 唱歌]，神情[什么情绪]。
+      [表情和小动作，或哪里保持不动]。
+      [景别]；背景照原图。
+    tips:
+    - text: Start from a sharp, evenly lit, front-facing picture with the mouth and eyes uncovered.
+      text_zh: 起始图用清晰、光线均匀的正脸，嘴和眼睛别被挡住。
+    - text: Record clean, evenly paced speech or singing; noise and clipping hurt the lip-sync.
+      text_zh: 音频要干净、语速平稳；有杂音或爆音，口型就对不准。
+    - text: The audio sets the length. Set duration_ms only if you want it trimmed or padded with silence.
+      text_zh: 视频长度跟着音频走；只有想裁短或用静音补长时才填 duration_ms。
+    - text: 'Spend the prompt on performance: who speaks, tone, gestures, and anything that must not move.'
+      text_zh: 提示词用来管表演：谁在说、什么语气、什么手势、哪些东西不许动。
+    - text: With several people in frame, mark the speaker with bounding_box_target; for a dialogue send one audio and one point per person, in matching order.
+      text_zh: 画面里有几个人时，用 bounding_box_target 点出谁在说；对话就每人一段音频、一个坐标点，顺序对上。
+    - text: Test a short piece of the audio before rendering a long take.
+      text_zh: 长视频开跑前，先拿一小段音频试效果。
+    avoid:
+    - text: Cuts or scene changes within one clip; it is one continuous shot from your picture.
+      text_zh: 一条视频里切镜头、换场景；它是从你那张图开始的一个连续镜头。
+    - text: Faces at extreme angles, heavy shadows or strong filters in the start image.
+      text_zh: 起始图用大侧脸、重阴影或重滤镜。
+    - text: Complex cinematic scenes; it is built for people talking or singing on camera.
+      text_zh: 拿它拍复杂的电影场面；它适合对着镜头说话、唱歌。
+  sources:
+  - https://api.hedra.com/v3/models
+  - https://github.com/hedra-labs/docs/blob/32fdb89e757b5de9ac7e3ef23ff05192b42dd3c2/pages/app/content-creation/create-avatar-video.mdx
+  - https://github.com/hedra-labs/docs/blob/5c87e65f5ea58aca2ad70231ef0598d96a71736f/pages/app/content-creation/create-avatar-video.mdx
+  - https://github.com/hedra-labs/docs/blob/d055581813ea0c849915ba3e3161882dee33b985/pages/app/getting-started/video-models.mdx
+  - https://github.com/hedra-labs/docs/blob/d055581813ea0c849915ba3e3161882dee33b985/pages/app/troubleshooting/faq.mdx
+  - https://github.com/hedra-labs/docs/commit/148b58a4355674dd3fc22774ae50e95e40b2d0a2
+  - https://github.com/hedra-labs/docs/commit/e83fe13cfe05144473e1a3f5829770256bdc0438
+  - https://web.archive.org/web/20260213194311/https://twitter.com/hedra_labs/status/2022396150956069051
+  - https://web.archive.org/web/20261015000933/https://www.hedra.com/models/video/hedra/avatar
+  - https://web.archive.org/web/20261117190623/https://www.hedra.com/models/video/hedra/character-3
+  - https://www.hedra.com/llms.txt
+  - https://www.hedra.com/openapi.json
+- slug: krea-realtime
+  name: Krea Realtime
+  vendor: Krea
+  maker_accounts: ["krea_ai", "ErwannMillon"]
+  group: world
+  version: 14B
+  released: '2025-10-20'
+  status: available
+  best: Open-weight real-time video you can steer while it plays
+  best_zh: 权重公开、边播边改的实时视频模型
+  summary: A 14B open-weight model based on Wan 2.1 that streams video as it makes it (Krea reports 11 fps on one NVIDIA B200 and first frames in about a second). You can change the prompt mid-run or restyle a video or webcam feed.
+  summary_zh: Krea 公开权重的 14B 实时视频模型，在 Wan 2.1 基础上改成，边生成边播放（官方称单张 B200 每秒 11 帧，约 1 秒看到第一帧）。生成途中能改提示词，也能给视频或摄像头画面换风格。
+  access: Open weights on Hugging Face; run them with Krea's server code or diffusers
+  access_zh: 权重在 Hugging Face 公开下载；用 Krea 的服务端代码或 diffusers 自己跑
+  pricing: Free weights; you need your own GPU (40 GB+ VRAM recommended)
+  pricing_zh: 权重免费；显卡自备（建议 40GB 以上显存）
+  notes: Hugging Face labels the weights Apache-2.0, but Krea's GitHub inference code is CC BY-NC-SA 4.0 (non-commercial), so check before commercial use. Krea says complex camera moves are weak and results are less varied. The start-image option is in the demo server code, not on the model card.
+  notes_zh: Hugging Face 上权重标的是 Apache-2.0，但 GitHub 里的推理代码是 CC BY-NC-SA 4.0（不许商用），商用前要看清楚。Krea 自己说复杂运镜做不好，出来的结果变化也偏少。拿一张图当开头的功能只在演示服务代码里有，模型页面没提。
+  specs:
+    duration: No stated limit; streams block by block for long clips
+    duration_zh: 官方没写时长上限；一段接一段连续生成长视频
+    resolution: 832×480 in Krea's code
+    resolution_zh: 832×480（Krea 代码里用的尺寸）
+    modes:
+    - text
+    - image
+    - video
+  links:
+    official: https://huggingface.co/krea/krea-realtime-video
+    guide: https://www.krea.ai/blog/krea-realtime-14b
+  prompt_guide:
+    short: Write long captions that spell out the motion, then keep adjusting the prompt while it runs.
+    short_zh: 提示词写长、动作写清楚，生成途中再一点点改着引导。
+    formula: |-
+      [Subject and look] [action, with how it moves step by step] in [place, plus anything else that moves].
+      [Light, colour, style]. [Shot size], simple camera.
+      Mid-run: [the same caption with one thing changed].
+    formula_zh: |-
+      [主体和长相]在[地点][做什么，动作怎么一步步发生]，[场景里还有什么在动]。
+      [光线、色调、风格]。[景别]，镜头别太复杂。
+      生成途中再发：[同一段描述，只改一处]。
+    tips:
+    - text: Write detailed captions that say exactly how things move; short, plain ones tend to come out nearly still.
+      text_zh: 提示词写细，尤其写清楚东西怎么动；写得太简单，画面容易几乎不动。
+    - text: On long runs, keep sending fresh variations of the prompt so the motion does not start repeating.
+      text_zh: 长时间生成时，中途换着说法发新提示词，免得动作来回重复。
+    - text: Steer in small steps and raise Blend Steps in the demo for a gentler switch; a jump to a very different subject is often ignored.
+      text_zh: 一次改一点，想过渡顺就把演示页面的 Blend Steps 调大；一下换成完全不同的主体，模型常常不理。
+    - text: It only looks back about 12 frames, so keep everything that must stay the same in each new prompt.
+      text_zh: 它只往回看大约 12 帧，要保持不变的东西，每条新提示词里都得写上。
+    - text: For video-to-video, feed a clip, webcam or simple canvas shapes; a lower denoising strength stays closer to the input.
+      text_zh: 视频改视频可以喂片段、摄像头或画布上的简单图形；Denoising Strength 调得越低，越像原画面。
+    - text: The model card shows loading a Wan LoRA through diffusers for a fixed style; put its trigger word in the prompt.
+      text_zh: 模型页面示范了用 diffusers 挂 Wan 的 LoRA 来固定画风，提示词里要带上它的触发词。
+    avoid:
+    - text: Complex camera moves; Krea says the model struggles with them.
+      text_zh: 复杂运镜，Krea 自己说这个模型做不好。
+    - text: Leaving one short line as the only prompt for a long run.
+      text_zh: 长时间生成只给一句很短的提示词。
+  sources:
+  - https://github.com/krea-ai/realtime-video
+  - https://github.com/krea-ai/realtime-video/blob/main/LICENSE.md
+  - https://github.com/krea-ai/realtime-video/blob/main/release_server.py
+  - https://github.com/krea-ai/realtime-video/blob/main/templates/release_demo.html
+  - https://huggingface.co/krea/krea-realtime-video
+  - https://huggingface.co/krea/krea-realtime-video/blob/main/before_denoise.py
+  - https://huggingface.co/krea/krea-realtime-video/commits/main
+  - https://www.krea.ai/blog/krea-realtime-14b
+- slug: longcat-video
+  name: LongCat-Video
+  name_zh: LongCat-Video
+  vendor: Meituan
+  maker_accounts: ["Meituan_LongCat"]
+  vendor_zh: 美团
+  group: open
+  version: Base + Avatar 1.6
+  released: '2026-11-15'
+  status: available
+  best: Minutes-long open video, plus talking avatars
+  best_zh: 开源做几分钟长视频，也能做说话数字人
+  summary: Meituan's open 13.6B video model turns text or an image into video and keeps extending clips for minutes. Its Avatar checkpoints make a character talk or sing to audio you supply.
+  summary_zh: 美团开源的 136 亿参数视频模型：用文字或图片生成视频，还能一段段往下接，接到几分钟。另有 Avatar 版，给一段声音就能让人物说话或唱歌。
+  access: Open weights on Hugging Face and ModelScope; run the GitHub code yourself
+  access_zh: 权重在 Hugging Face 和 ModelScope 公开下载，用 GitHub 代码自己部署
+  pricing: Free (MIT license)
+  pricing_zh: 免费（MIT 许可）
+  notes: The base model (2025-10-25) makes picture only; talking or singing needs the separate Avatar checkpoints and your own audio. 1.6 is the avatar release (2026-11-15). The MIT license grants no rights to Meituan trademarks or patents.
+  notes_zh: 基础模型（2025-10-25 发布）只出画面、没有声音；要人物说话唱歌，得另下 Avatar 版并自己提供音频。1.6 指的是数字人版本（2026-11-15 发布）。MIT 许可不包含美团的商标和专利授权。
+  specs:
+    duration: About 6 s per segment, chained up to about 5 min; Meituan says Avatar 1.6 passes 10 min
+    duration_zh: 每段约 6 秒，可连着接到约 5 分钟；美团称 Avatar 1.6 能超过 10 分钟
+    resolution: 480p at 15 fps, refined to 720p at 30 fps; Avatar 480p or 720p
+    resolution_zh: 先出 480p、15 帧，再精修到 720p、30 帧；Avatar 版为 480p 或 720p
+    audio: Base model silent; Avatar uses the speech or singing you supply
+    audio_zh: 基础模型无声；Avatar 版用你给的说话或唱歌音频
+    modes:
+    - text
+    - image
+    - video
+  links:
+    official: https://meituan-longcat.github.io/LongCat-Video/
+    guide: https://github.com/meituan-longcat/LongCat-Video
+  prompt_guide:
+    short: Describe the scene in detail, in Chinese or English; in long videos give each segment its next action.
+    short_zh: 用中文或英文把场景写细；做长视频时，每一段再写下一个动作。
+    formula: |-
+      [Visual style, e.g. realistic footage]. [Subject: looks and clothes] [first action], then [next action].
+      [Background, weather, light]. [Shot size]; the camera [follows / pans / stays still].
+
+      Long video, one prompt per segment:
+      1: the full scene and the first action.
+      2 onward: [the same person] [the next action].
+
+      Avatar, with your audio:
+      [Person: hair, clothes] is speaking, [expression and gestures], in [place].
+    formula_zh: |-
+      [画风，如实拍写实]。[主体：长相和穿着]先[第一个动作]，再[下一个动作]。
+      [背景、天气、光线]。[景别]，镜头[跟拍 / 横摇 / 固定]。
+
+      长视频，一段一条提示词：
+      第 1 条：完整场景和第一个动作。
+      第 2 条起：[同一个人][下一个动作]。
+
+      数字人（另配音频）：
+      [人物：发型、穿着]在[地点]说话，[表情和手势]。
+    tips:
+    - text: 'Write one detailed paragraph, in English or Chinese: visual style, the subject''s looks, actions in order, background and light.'
+      text_zh: 用中文或英文写一整段细描述：画风、人物长相穿着、按顺序的动作、背景和光线。
+    - text: Name the camera move and shot size (pan, tilt, zoom, close-up); the training captions included them.
+      text_zh: 运镜和景别直接点名（横摇、俯仰、变焦、特写），模型训练用的文字说明里就带这些。
+    - text: 'To move a long video on, give one prompt per segment: the first sets the scene, later ones only the next action.'
+      text_zh: 想让长视频往下演，就一段给一条提示词：第一条把场景写全，后面只写下一个动作。
+    - text: With a start image, a detailed prompt, a short one or even none will run.
+      text_zh: 图生视频写详细、写一句话，甚至不写提示词都能跑。
+    - text: 'Avatar: say the person is talking, and describe looks, actions and setting; longer prompts hold up better.'
+      text_zh: 做数字人时写明人物在说话，再写长相、动作和场景；写长一点更稳。
+    - text: If an avatar keeps repeating a gesture, set --ref_img_index to 30.
+      text_zh: 数字人老重复同一个动作时，把 --ref_img_index 设成 30。
+    avoid:
+    - text: Expecting sound from the base model.
+      text_zh: 别指望基础模型出声音。
+    - text: Tuning negative prompts for the 16-step fast mode; it ignores them.
+      text_zh: 用 16 步快速模式时别费劲改反向提示词，这个模式不读它。
+    - text: Packing many actions into one segment; each lasts only about 6 seconds.
+      text_zh: 别在一段里塞很多动作，一段只有 6 秒左右。
+  sources:
+  - https://arxiv.org/abs/2510.22200
+  - https://github.com/meituan-longcat/LongCat-Video
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/LICENSE
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/longcat_video/pipeline_longcat_video.py
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/run_demo_avatar_single_audio_to_video.py
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/run_demo_interactive_video.py
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/run_demo_long_video.py
+  - https://github.com/meituan-longcat/LongCat-Video/blob/main/run_demo_text_to_video.py
+  - https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6
+  - https://meituan-longcat.github.io/LongCat-Video/
+  - https://tech.meituan.com/2025/10/27/LongCat-Video.html
+- slug: ovi
+  name: Ovi
+  name_zh: Ovi
+  vendor: Character.AI
+  vendor_zh: Character.AI
+  group: open
+  version: '1.1'
+  released: '2025-11-10'
+  status: available
+  best: Open model that makes talk and picture together
+  best_zh: 开源模型，画面和对白一起生成
+  summary: 'Character.AI''s open model that generates video and sound in one go from text or a first frame: lip-synced dialogue, sound effects and music, up to 10 seconds.'
+  summary_zh: Character.AI 开源的音视频模型：给一段文字或一张首帧图，画面和声音一起生成，有对口型的台词、音效和配乐，最长 10 秒。
+  access: GitHub code and Hugging Face weights; ComfyUI via WanVideoWrapper; the team also links runs on WaveSpeed and a Hugging Face Space
+  access_zh: 代码在 GitHub、权重在 Hugging Face；ComfyUI 通过 WanVideoWrapper 使用；官方还给了 WaveSpeed 和 Hugging Face Space 的在线试用链接
+  pricing: Free weights (Apache 2.0)
+  pricing_zh: 权重免费（Apache 2.0）
+  notes: 'Not released yet: copying a voice from a sample, a faster distilled model and training scripts. Needs at least 32 GB of GPU memory with CPU offload on (about 80 GB without), or 24 GB with 8-bit weights at slightly lower quality. The model card lists English only. The download script also takes two audio decoder files from MMAudio''s Hugging Face repo, labelled CC BY-NC 4.0 (non-commercial), so check before commercial use.'
+  notes_zh: 还没放出：照参考音频模仿音色、加速版模型、训练脚本。打开 CPU offload（部分模型先放在内存里）时显存最少 32GB，不开要约 80GB；用 8 位精度的权重可降到 24GB，画质略差一点。模型卡只标了英文。下载脚本还会从 MMAudio 的 Hugging Face 仓库拿两个出声音用的文件，那个仓库标的是 CC BY-NC 4.0（不许商用），商用前要看清楚。
+  specs:
+    duration: 10 s; 5 s models also available
+    duration_zh: 10 秒；另有 5 秒的模型
+    resolution: 960×960-level, 24 fps; 9:16, 16:9, 1:1 and more
+    resolution_zh: 约 960×960 的像素量，24 帧；支持 9:16、16:9、1:1 等画幅
+    audio: Lip-synced speech, sound effects, music
+    audio_zh: 对口型的说话声、音效、音乐
+    modes:
+    - text
+    - image
+  links:
+    official: https://aaxwaz.github.io/Ovi/
+    guide: https://github.com/character-ai/Ovi
+  prompt_guide:
+    short: One detailed paragraph, spoken lines inside <S> <E>, and the sound described after 'Audio:' at the end.
+    short_zh: '写一整段细描述，台词放进 <S> <E>，最后用 Audio: 写声音。'
+    formula: |-
+      [Who we see: looks, clothes, place, light, framing]. [What happens, in order].
+      The [person] says, <S>[line]<E>. [Reaction or next action], then says <S>[next line]<E>.
+      Audio: [voice: gender, age, accent, pitch, emotion, pace]; [effects, ambience, music].
+    formula_zh: |-
+      [画面里是谁：长相、衣着、地点、光线、景别]。[按时间顺序写发生了什么]。
+      The [人物] says, <S>[台词]<E>. [反应或下一个动作], then says <S>[下一句台词]<E>.
+      Audio: [嗓音：性别、年龄、口音、音高、情绪、语速]；[音效、环境声、音乐]。
+      （实际写时描述部分用英文）
+    tips:
+    - text: Put only the words to be spoken between <S> and <E>, at the point in the action where they are said.
+      text_zh: <S> 和 <E> 里只放要说出口的话，位置就放在动作里开口的那一刻。
+    - text: End with 'Audio:' and describe the voice (gender, age, accent, pitch, emotion, speed), or the effects and music if nobody speaks.
+      text_zh: 最后写 Audio:。有人说话就写清性别、年龄、口音、音高、情绪和语速；没人说话就写音效和音乐。
+    - text: Write one paragraph in time order; the official 10-second examples run about 100–180 words.
+      text_zh: 按时间顺序写成一段；官方的 10 秒示例大约 100–180 个英文词。
+    - text: Write the description in English. The model card lists only English, though the maker's demos also include some Spanish, German and Korean lines, so test other languages before relying on them.
+      text_zh: 描述部分用英文写。模型卡只标了英文，但官方示例里也有西班牙语、德语、韩语的台词；想让人物说别的语言，先试过再用。
+    - text: For a conversation, tell people apart by their looks and say who speaks each line.
+      text_zh: 多人对话时靠外貌区分人物，每句台词写清是谁说的。
+    - text: It does best with people; try a few seeds, since results vary.
+      text_zh: 最拿手的是以人为主的画面；结果起伏较大，多换几个随机种子试试。
+    avoid:
+    - text: Relying on tiny objects or intricate textures.
+      text_zh: 别指望很小的东西和细密纹理能画好。
+    - text: Asking for cuts or a story across several scenes.
+      text_zh: 别要求切镜头，或者跨好几个场景讲故事。
+    - text: Crowding the clip with talk; official 10-second examples use about 50 spoken words at most.
+      text_zh: 台词别太多：官方 10 秒示例里，台词最多也就 50 个英文词左右。
+    - text: Counting on hi-fi music; the audio is 16 kHz.
+      text_zh: 别指望高保真的音乐，声音只有 16 kHz。
+  sources:
+  - https://aaxwaz.github.io/Ovi/
+  - https://arxiv.org/abs/2510.01284
+  - https://github.com/character-ai/Ovi
+  - https://github.com/character-ai/Ovi/blob/main/LICENSE
+  - https://github.com/character-ai/Ovi/blob/main/download_weights.py
+  - https://github.com/character-ai/Ovi/blob/main/ovi/ovi_fusion_engine.py
+  - https://github.com/character-ai/Ovi/tree/main/example_prompts
+  - https://huggingface.co/chetwinlow1/Ovi
+  - https://huggingface.co/hkchengrex/MMAudio

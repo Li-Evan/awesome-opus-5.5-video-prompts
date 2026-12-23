@@ -1,0 +1,145 @@
+entries:
+- id: tavus-546784
+  model: tavus
+  version: Phoenix-4.5
+  category: launch
+  mode: image
+  access: none
+  title: Charlie, a Cartoon PAL From One Image
+  title_zh: 一张图做出的卡通数字人 Charlie
+  url: https://x.com/tavus/status/2098478822425546784
+  author: tavus
+  author_name: Tavus
+  platform: x
+  date: '2026-09-11'
+  description: Inside a retro desktop window, a 3D cartoon boy named Charlie talks to camera, flips into anime and clay looks, and brings in cartoon, anime and animal characters. According to Tavus, Phoenix-4.5 needs only one picture to make a character that can hold a live conversation.
+  description_zh: 复古桌面窗口里，3D 卡通男孩 Charlie 对着镜头说话，切成日漫、黏土等画风，再带出一批卡通、动漫和动物角色。Tavus 称 Phoenix-4.5 只要一张图就能做出可以实时对话的角色。
+  craft: Have the character introduce itself in first person while its art style changes, so it stays recognisable across looks.
+  craft_zh: 让角色用第一人称自我介绍，画风一边换，观众照样认得是同一个人。
+  styles:
+  - cg3d
+  - anime
+  - illustration
+  - stopmotion
+  techniques:
+  - dialogue
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2098474881407234048/img/fZj_hv6m03Y_1NvA.jpg
+    video: https://video.twimg.com/amplify_video/2098474881407234048/vid/avc1/480x270/v5BIqlcVJLw-XMlh.mp4?tag=29
+    duration: 36
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2098474881407234048/vid/avc1/1280x720/mlnRAgpJB5XZTirP.mp4?tag=29
+  metrics:
+    bookmarks: 59
+    likes: 107
+    views: 19155
+- id: tavus-226680
+  model: tavus
+  version: ''
+  category: ugc
+  mode: text
+  access: none
+  title: Characters Born From a Sentence Introduce Themselves
+  title_zh: 一句话生成的角色挨个自我介绍
+  url: https://x.com/tavus/status/2115896850117226680
+  author: tavus
+  author_name: Tavus
+  platform: x
+  date: '2026-10-29'
+  description: A cartoon host welcomes four new characters (a language tutor, an anime-style mock-interview coach, a hotel front-desk clerk and an onboarding guide), and each explains their job in a different art style. Tavus says they were all created in Face Studio from text alone, without filming anyone, and can talk in real time.
+  description_zh: 卡通主持人欢迎四位新角色：语言老师、日漫风面试教练、酒店前台和入职向导，画风各不相同，挨个介绍自己的工作。Tavus 称这些角色在 Face Studio 里只靠文字描述生成，没有拍任何人，还能实时对话。
+  craft: Give every character a job and a matching art style, then let each pitch itself in a couple of short lines.
+  craft_zh: 给每个角色配一份工作和对应画风，再让它用一两句短话自己推销自己。
+  styles:
+  - cg3d
+  - anime
+  - illustration
+  - stopmotion
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115893348070457344/img/6gHS16LnbloumyMl.jpg
+    video: https://video.twimg.com/amplify_video/2115893348070457344/vid/avc1/480x270/qRvzCgrT2yn1AXJp.mp4?tag=29
+    duration: 53
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115893348070457344/vid/avc1/1280x720/E1IjQikaXlJ1D5gv.mp4?tag=29
+  metrics:
+    bookmarks: 14
+    likes: 47
+    views: 3346
+- id: tavus-375402
+  model: tavus
+  version: Griffin
+  category: ugc
+  access: none
+  title: Griffin Coaches a Rubik's Cube Live
+  title_zh: Griffin 看着手里的魔方实时指导
+  url: https://x.com/tavus/status/2105704783185375402
+  author: tavus
+  author_name: Tavus
+  platform: x
+  date: '2026-10-01'
+  description: A man works through a Rubik's cube beside a laptop while an AI coach in a video window watches the cube and talks him through the turns, with some stretches played at double speed. Tavus presents the coach as its Griffin model, which keeps watching while it talks and stays quiet when he pauses to think.
+  description_zh: 男人对着笔记本拧魔方，视频窗口里的 AI 教练盯着他手上的魔方一步步口头指挥，部分片段两倍速播放。Tavus 称这位教练是 Griffin 模型，能边说边看，他停下来思考时就安静等着。
+  craft: Show an avatar's vision through a hands-on task, where viewers can check its instructions against what the hands do.
+  craft_zh: 用动手任务展示数字人看得见：它说得对不对，看手上动作就能核对。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105704554277011456/img/Dc16oatgzqaFk1A4.jpg
+    video: https://video.twimg.com/amplify_video/2105704554277011456/vid/avc1/480x270/_wmj9F81F1eoR3U2.mp4?tag=16
+    duration: 102
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2105704554277011456/vid/avc1/1280x720/EJxmXeoZj1Zj_PzK.mp4?tag=16
+  metrics:
+    bookmarks: 524
+    likes: 1269
+    views: 1050703
+- id: tavus-152627
+  model: tavus
+  version: Phoenix-4
+  category: launch
+  mode: image
+  access: none
+  title: Image-to-Replica Turns One Picture Into a Speaker
+  title_zh: Image-to-Replica：一张图变成能聊天的人
+  url: https://x.com/tavus/status/2054990954118152627
+  author: tavus
+  author_name: Tavus
+  platform: x
+  date: '2026-05-14'
+  description: A motion-graphics launch film walks through uploading a headshot and picking a voice, then fans out video-call windows with cartoon, illustrated and realistic characters. Tavus says a single picture, such as a mascot or an AI-designed face, is enough to make a conversational avatar on the same Phoenix-4 pipeline as its other ones.
+  description_zh: 动效发布片先演示上传头像、挑声音，再铺开一批视频通话窗口，里面有卡通、插画和写实角色。Tavus 称吉祥物或 AI 设计的脸，只要一张图就能做成能对话的数字人，走的是同一套 Phoenix-4 流程。
+  craft: Show the single input step first, then fan out many finished characters to make the one-image claim concrete.
+  craft_zh: 先让人看到只传一张图这一步，再铺开一堆成品，单图生成这句话就落到实处了。
+  styles:
+  - motion
+  - cg3d
+  - photoreal
+  techniques:
+  - reference
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2054990895561457664/img/SEHpQysumMOXGE_1.jpg
+    video: https://video.twimg.com/amplify_video/2054990895561457664/vid/avc1/480x270/9zBGV7CsSd58UCER.mp4?tag=14
+    duration: 55
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2054990895561457664/vid/avc1/1280x720/fyt44FW3EkVW2781.mp4?tag=14
+  metrics:
+    bookmarks: 833
+    likes: 860
+    views: 173307

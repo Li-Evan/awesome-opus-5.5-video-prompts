@@ -1,0 +1,243 @@
+entries:
+- id: fenderespn4-000444
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: partial
+  title: GLM Codes Its Own Mascot Music Video
+  title_zh: GLM给自己做的吉祥物MV
+  url: https://x.com/fenderespn4/status/2124916359822000444
+  author: fenderespn4
+  author_name: huhuzu
+  platform: x
+  date: '2026-11-23'
+  description: A vertical flat-graphics music video of a little over two minutes follows a Z-shaped mascot from a campfire to temple columns and a night sky. Asked in a single sentence, GLM 5.4 spent more than four hours coding it in HTML canvas, set to a Suno song.
+  description_zh: 一支两分多钟的竖屏扁平动效 MV，Z 字形吉祥物从篝火旁一路走到神殿和夜空。作者只提了一句话，GLM 5.4 用 HTML 画布写了四个多小时代码做出来，歌曲用 Suno 生成。
+  craft: One open request for a self-promo video, plus a long agent run, can yield a mascot that stays consistent across many scenes.
+  craft_zh: 一句开放式需求加上足够长的运行时间，模型就能让同一个吉祥物贯穿整支 MV 的各个场景。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - vertical
+  tools:
+  - canvas
+  - suno
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124915770484461568/img/tQdKlVfWLj_rWgZ1.jpg
+    video: https://video.twimg.com/amplify_video/2124915770484461568/vid/avc1/320x568/hVT3GzJwrQy9mt0t.mp4?tag=29
+    duration: 138
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2124915770484461568/vid/avc1/720x1280/5AdlfMYN6QhAZyTE.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 21
+    views: 8238
+- id: superalesha-156027
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: none
+  title: Crystal caustics and a mirror-decoded candlelit drawing
+  title_zh: 晶体焦散与烛光下的镜面变形画
+  url: https://x.com/superalesha/status/2124930242972156027
+  author: superalesha
+  author_name: Alexey Fateev
+  platform: x
+  date: '2026-11-23'
+  description: One scene splits lamplight through a calcite crystal beside cracked ice; in the other, a mirrored cylinder turns a smeared candlelit drawing into a clear picture. GLM-5.4 wrote both as library-free WebGL2 pages in OpenCode.
+  description_zh: 一个场景是方解石晶体把光一分为二，旁边立着裂纹冰块；另一个是烛光下的扭曲画作，在镜面圆柱里还原成清晰图案。GLM-5.4 在 OpenCode 里写成两个零依赖的 WebGL2 网页。
+  craft: Pick effects such as birefringence and anamorphosis that only real light tracing can deliver, so shortcuts show.
+  craft_zh: 挑双折射、变形画这类必须真追踪光线才做得出的效果，偷懒立刻露馅。
+  styles:
+  - cg3d
+  tools:
+  - webgl
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2124930130640318464/pu/img/tGfZLOCkmcBQ9uRd.jpg
+    video: https://video.twimg.com/ext_tw_video/2124930130640318464/pu/vid/avc1/480x270/yEFbaMb9sqzIr1IT.mp4?tag=12
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2124930130640318464/pu/vid/avc1/1280x720/W70iJsGW6ktrtAm9.mp4?tag=12
+  metrics:
+    bookmarks: 35
+    likes: 160
+    views: 9170
+- id: mikeluan123-980521
+  model: glm
+  version: '5.4'
+  category: self
+  mode: code
+  access: none
+  title: A Z mascot sings its story in collage
+  title_zh: Z 字吉祥物唱出身世的拼贴风 MV
+  url: https://x.com/mikeluan123/status/2124727805409980521
+  author: mikeluan123
+  author_name: nooooob
+  platform: x
+  date: '2026-11-23'
+  description: A small Z-shaped mascot reads through papers, stands atop the globe and sings in first person as lyrics type along the bottom, all in textured collage. GLM-5.4 painted it with HTML Canvas and wrote the song, which was produced with Suno.
+  description_zh: Z 字形小吉祥物翻看资料、站上地球，用第一人称唱自己的故事，歌词一句句打在画面下方，整片是带纸纹的拼贴画风。画面由 GLM-5.4 用 HTML Canvas 画成，歌也是它构思的，再交给 Suno 生成。
+  craft: Let a fleet of subagents produce a full first cut in one pass, then polish it in a few targeted rounds.
+  craft_zh: 先让一批子代理一次跑出完整初版，再做几轮针对性精修。
+  styles:
+  - illustration
+  - motion
+  tools:
+  - canvas
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124727507488579584/img/CFlxnWS3n7M3KZxF.jpg
+    video: https://video.twimg.com/amplify_video/2124727507488579584/vid/avc1/480x270/vVmFyVuH8le26KPr.mp4?tag=29
+    duration: 95
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2124727507488579584/vid/avc1/1280x720/0Piozs0JtfDMr1Rb.mp4?tag=29
+    dark: true
+  metrics:
+    bookmarks: 74
+    likes: 338
+    views: 38083
+- id: ivanfioravanti-916153
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: none
+  title: A 3D pop-up book tours Japan
+  title_zh: 立体翻页书里的日本之旅
+  url: https://x.com/ivanfioravanti/status/2124884426072916153
+  author: ivanfioravanti
+  author_name: Ivan Fioravanti
+  platform: x
+  date: '2026-11-23'
+  description: Each spread of an interactive book on a wooden table unfolds a new paper landmark, from a Tokyo skyline to Mount Fuji and snowy hills, with fact cards along the way. GLM 5.4 built it at max reasoning effort.
+  description_zh: 木桌上的立体书每翻一页就弹起一处纸雕景观，有东京天际线、富士山和雪山，还能点开小知识卡。GLM 5.4 开到最高推理强度做出来。
+  craft: Make page turns the scene transitions, with each fold revealing the next stop of the trip.
+  craft_zh: 用翻页当转场，每翻一页折出旅途的下一站。
+  styles:
+  - illustration
+  - cg3d
+  techniques:
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124875788969193472/img/wFO5WaJeyBi1Er7j.jpg
+    video: https://video.twimg.com/amplify_video/2124875788969193472/vid/avc1/516x270/0jbJfO1d5Bhztyc-.mp4?tag=29
+    duration: 129
+    width: 3834
+    height: 2004
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2124875788969193472/vid/avc1/1376x720/HsJw_UBXyOYDyzYJ.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 53
+    views: 3710
+- id: atomtanstudio-327960
+  model: glm
+  version: '5.4'
+  category: game
+  mode: code
+  access: none
+  title: A top-hatted T-Rex pedals a penny-farthing through London
+  title_zh: 戴礼帽的霸王龙骑高轮车逛伦敦
+  url: https://x.com/atomtanstudio/status/2124846366862327960
+  author: atomtanstudio
+  author_name: Rich · Atom Tan Studio
+  platform: x
+  date: '2026-11-23'
+  description: A green dinosaur in a top hat pedals past lamplit shopfronts under a full moon. GLM-5.4 wrote the SVG animation and fixed its misplaced handlebars after studying a video of the creator's earlier output frame by frame.
+  description_zh: 戴礼帽的绿色霸王龙在满月下蹬车穿过亮灯的街铺。这是 GLM-5.4 写的 SVG 动画；车把起初装错了地方，看过作者以前的一段成片后，它逐帧比对改了过来。
+  craft: Show the model a video with the correct placement and have it compare frame by frame to fix the parts.
+  craft_zh: 给模型看一段位置正确的旧视频，让它逐帧对照修正部件摆放。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - reference
+  tools:
+  - svg
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124845921376800768/img/vrHbLy6zecSytLIv.jpg
+    video: https://video.twimg.com/amplify_video/2124845921376800768/vid/avc1/598x270/hNiehw0ykLRzvi7i.mp4?tag=29
+    duration: 16
+    width: 2392
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2124845921376800768/vid/avc1/1594x720/d0Z23zM01kasvMmD.mp4?tag=29
+  metrics:
+    likes: 4
+    views: 539
+    bookmarks: 0
+- id: niklaslenz_ai-071003
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: none
+  title: Neon cyberpunk harbor built from digits and ASCII
+  title_zh: 数字和字符拼出的赛博港口
+  url: https://x.com/niklaslenz_ai/status/2126708948791071003
+  author: niklaslenz_ai
+  author_name: Niklas
+  platform: x
+  date: '2026-11-28'
+  description: A digit-built moon hangs over neon cranes and a sweeping lighthouse, all mirrored in dark water. GLM-5.4 made it from one prompt in 2 hours 40 minutes with no manual fixes.
+  description_zh: 数字拼成的月亮挂在霓虹吊臂上空，灯塔光束来回扫动，水面映出整座港口。GLM-5.4 只凭一条提示词跑了 2 小时 40 分钟做成，没有手动修改。
+  craft: Restrict the picture to digits and ASCII so glow, reflections and depth must all be solved with glyphs.
+  craft_zh: 限定只用数字和字符，发光、倒影和层次都得靠字形解决。
+  styles:
+  - cyber
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126661017874677760/img/JzAfSGKJlIlFjfDn.jpg
+    video: https://video.twimg.com/amplify_video/2126661017874677760/vid/avc1/480x270/CoNg_KjgGcG0BAOc.mp4?tag=29
+    duration: 8
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2126661017874677760/vid/avc1/1280x720/SQsvJnTI7HXzl6g3.mp4?tag=29
+  metrics:
+    likes: 18
+    views: 1035
+    bookmarks: 0
+- id: smartpigai-011562
+  model: glm
+  version: '5.4'
+  category: worlds
+  mode: code
+  access: partial
+  title: A steam train circles a papercraft valley
+  title_zh: 纸艺山谷里绕圈的复古小火车
+  url: https://x.com/Smartpigai/status/2127050182949011562
+  author: Smartpigai
+  author_name: Smartpig
+  platform: x
+  date: '2026-11-29'
+  description: A red steam train loops a layered cardboard valley of pines, river and village, filmed like a tilt-shift miniature. GLM-5.4 made it with the open-source Papercraft skill, which is linked in the replies.
+  description_zh: 红色蒸汽小火车绕着层叠卡纸做的山谷跑，经过松林、河流和村庄，像移轴拍的微缩模型。用 GLM-5.4 搭配开源的 Papercraft Skill 做成，仓库链接在评论区。
+  craft: Layered cut-paper terrain plus a shallow tilt-shift focus makes simple shapes read as a handmade miniature.
+  craft_zh: 层叠纸片地形配移轴浅景深，简单几何体也像手工微缩模型。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127049813757952000/img/y-VdS2IhiFr-t5oV.jpg
+    video: https://video.twimg.com/amplify_video/2127049813757952000/vid/avc1/480x270/ke0gLnv8-poWi_MP.mp4?tag=29
+    duration: 39
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127049813757952000/vid/avc1/1280x720/-RPN6XzFlAagVo5T.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 3
+    views: 1412

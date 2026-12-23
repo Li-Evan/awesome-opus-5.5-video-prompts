@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/launch.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=launch&lang=zh)
 
-发布短片、App 与 SaaS 推广、品牌片和广告。 共 148 个，按收藏数排序。
+发布短片、App 与 SaaS 推广、品牌片和广告。共 224 个，按收藏数排序。
 
 跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
 
@@ -10,13 +10,76 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13ecyzae6a&amp;lang=zh">16 宫格分镜图直接生成广告片</a></b><br><sub>Seedance 2.0 · @料到Ai · 🔖 6.1k</sub><br>五个广告案例，比如聚餐、街头时装走秀和指甲油，每个都同屏展示 16 宫格分镜图和给 Seedance 2.0 的提示词。</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2087426195583607042"><img src="https://pbs.twimg.com/amplify_video_thumb/2087425574579118080/img/c6yeTgui_RrnvRQP.jpg" alt="Claude Code 写提示词的夏日饮料广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-607042&amp;lang=zh">Claude Code 写提示词的夏日饮料广告</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 1.4k</sub><br>虚构饮料 AOI WATER 的广告：一位虚构的年轻女演员在海边白色堤岸上奔跑、畅饮。提示词由 Claude Code 按官方指南做成的 Skill 撰写（回复里公开），再用 Seedance 2.5 文生视频。</td><td width="33%" valign="top"><a href="https://x.com/Hss1128_/status/2083509466725802172"><img src="https://pbs.twimg.com/amplify_video_thumb/2083509099078246400/img/epOoxMYWXuH6tV8U.jpg" alt="机械键盘爆炸拆解广告一次直出" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hss1128_-802172&amp;lang=zh">机械键盘爆炸拆解广告一次直出</a></b><br><sub>Seedance 2.5 · @Hss1128_ · 🔖 1k</sub><br>一支机械键盘广告：轴体和内部结构层层拆开悬浮展示，配日文说明。作者称由 Seedance 2.5 直接生成，提示词长得夸张。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV13ecYzAE6a/"><img src="https://i2.hdslb.com/bfs/archive/ed51ec8210f50417fa92a1ac2c712662aac1f6cc.jpg@640w.webp" alt="16 宫格分镜图直接生成广告片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13ecyzae6a&amp;lang=zh">16 宫格分镜图直接生成广告片</a></b><br><sub>Seedance 2.0 · @料到Ai · 🔖 6.1k</sub><br>五个广告案例，比如聚餐、街头时装走秀和指甲油，每个都同屏展示 16 宫格分镜图和给 Seedance 2.0 的提示词。</td><td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2019907959342370924"><img src="https://pbs.twimg.com/amplify_video_thumb/2019905651447611392/img/cCGd3_aRKunp2KWV?format=webp&amp;name=small" alt="拖一张商品图，马上实时试穿" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-370924&amp;lang=zh">拖一张商品图，马上实时试穿</a></b><br><sub>Lucy 2.0 · @DecartAI · 🔖 2.1k</sub><br>左边是网店商品页，右边摄像头里的人换上拖进来的毛衣、西装、连衣裙和外套，办公室的沙发也能换成商品页上的白沙发。这是 Decart 发布的 Lucy 2.0 实时试穿演示。</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1848762405779574990"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1848745801926795264/pu/img/ONMVPClUBWNoHmDu?format=webp&amp;name=small" alt="Mochi 1 预览版发布合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-574990&amp;lang=zh">Mochi 1 预览版发布合集</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1.6k</sub><br>一连串写实短镜头：冰原上穿兽皮的旅人、红灯笼中的红裙女子、和鲨鱼一起游泳的人、火山口、沙丘、各种动物和一堆篝火。这是 Genmo 发布开源模型 Mochi 1 预览版时放出的合集。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/buraktuyan/status/2092008235075084363"><img src="https://pbs.twimg.com/amplify_video_thumb/2092006069383950336/img/2xfU9Xwto45-XKik.jpg" alt="把 WinRAR 试用期拍成家庭温情剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buraktuyan-084363&amp;lang=zh">把 WinRAR 试用期拍成家庭温情剧</a></b><br><sub>Seedance 2.5 · @buraktuyan · 🔖 526</sub><br>30 秒自制概念广告，把 WinRAR 永远用不完的试用期拍成跨越几十年的家庭故事。作者自己写剧本，用 ChatGPT 扩成约 1.4 万字符的提示词并配图片、配音参考，480p 试了 20 多次后用 Seedance 2.5 出 720p 版本，剪辑后放大到 1080p。</td><td width="33%" valign="top"><a href="https://x.com/aimikoda/status/2094279178602283013"><img src="https://pbs.twimg.com/amplify_video_thumb/2094278802457124864/img/mZNzZnzYJhMtslYf.jpg" alt="汉堡分层悬浮、大字穿插的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-283013&amp;lang=zh">汉堡分层悬浮、大字穿插的广告</a></b><br><sub>Hailuo (MiniMax H3) H3 · @aimikoda · 🔖 478</sub><br>汉堡在木桌上方分层悬浮，白色大字绕着肉饼、芝士和洋葱圈穿行。MiniMax H3 文生视频，完整提示词公开，作者称换成别的食物也好用。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-927427&amp;lang=zh">玻璃质感面板拼出应用宣传片</a></b><br><sub>Seedance 2.0 · @op7418 · 🔖 365</sub><br>应用窗口和玻璃质感的功能卡片翻转、悬浮、展开，最后亮出 CodePilot 的 Logo。作者用 Seedance 2.0 制作，还把方法做成了 Skill：先问产品信息、要截图，再写提示词。</td>
+<td width="33%" valign="top"><a href="https://x.com/iamneubert/status/2099199895039336459"><img src="https://pbs.twimg.com/amplify_video_thumb/2099199797060349952/img/p3ey28gkcFgpPlty?format=webp&amp;name=small" alt="度假收到老板消息，镜头拉出峡谷" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamneubert-336459&amp;lang=zh">度假收到老板消息，镜头拉出峡谷</a></b><br><sub>Seedance 2.5 · @iamneubert · 🔖 1.6k</sub><br>度假的姑娘瞄到工作消息，镜头随即从黄色越野车一路拉远，露出整片红岩峡谷，最后打上字幕卡。作者让 Runway 上的 Agent 写 Seedance 2.5 提示词，完整提示词放在回复串里，做法也逐步讲了。</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2087426195583607042"><img src="https://pbs.twimg.com/amplify_video_thumb/2087425574579118080/img/c6yeTgui_RrnvRQP?format=webp&amp;name=small" alt="Claude Code 写提示词的夏日饮料广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-607042&amp;lang=zh">Claude Code 写提示词的夏日饮料广告</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 1.4k</sub><br>虚构饮料 AOI WATER 的广告：一位虚构的年轻女演员在海边白色堤岸上奔跑、畅饮。提示词由 Claude Code 按官方指南做成的 Skill 撰写（回复里公开），再用 Seedance 2.5 文生视频。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai__tsubaki-287648&amp;lang=zh">会动的穿搭看板：模特转身单品自转</a></b><br><sub>Seedance 2.5 · @AI__TSUBAKI · 🔖 1.2k</sub><br>韩系穿搭版式动了起来：模特原地转一圈换个姿势，左侧每件单品各自旋转，版面纹丝不动。用 GPT Image 2.5 和 Seedance 2.5 制作，原帖附提示词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2101930638022410525"><img src="https://pbs.twimg.com/amplify_video_thumb/2101930263722795009/img/2uKVaBLcYKHITR-W.jpg" alt="汽修店宣传短片：从刹车到展台" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-410525&amp;lang=zh">汽修店宣传短片：从刹车到展台</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 265</sub><br>戴手套的手装刹车盘、打理白车车头，最后红色轿跑在展台上亮相，是给汽修店用的短视频模板。做法是把分镜图传进 Gemini Omni，再配上帖子串里的提示词。</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY.jpg" alt="土豆一路变成薯片的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334&amp;lang=zh">土豆一路变成薯片的广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-640919&amp;lang=zh">黑手套凌空调出一杯咖啡</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 135</sub><br>纯黑背景里，戴黑手套的双手把飞溅的咖啡、牛奶和一团奶泡收进杯中，适合放在咖啡店官网。做法是把分镜图传进 Gemini Omni，提示词在帖子串里。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qsc5zxEyn/"><img src="https://i1.hdslb.com/bfs/archive/1b4596f950dcc3dcf6471f6d83ebade8fc5f6456.jpg@640w.webp" alt="暗场合唱团与群舞的实验广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qsc5zxeyn&amp;lang=zh">暗场合唱团与群舞的实验广告</a></b><br><sub>Seedance 2.0 · @作曲奥校-陈文戈 · 🔖 1.1k</sub><br>一位青年作曲家给 Seedance 2.0 拍的广告式试验片，画面也用它生成：先是昏暗中的西装合唱团，接着是蓝光空台上的现代舞群，最后以模型名称收尾。</td><td width="33%" valign="top"><a href="https://x.com/Hss1128_/status/2083509466725802172"><img src="https://pbs.twimg.com/amplify_video_thumb/2083509099078246400/img/epOoxMYWXuH6tV8U?format=webp&amp;name=small" alt="机械键盘爆炸拆解广告一次直出" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hss1128_-802172&amp;lang=zh">机械键盘爆炸拆解广告一次直出</a></b><br><sub>Seedance 2.5 · @Hss1128_ · 🔖 1k</sub><br>一支机械键盘广告：轴体和内部结构层层拆开悬浮展示，配日文说明。作者称由 Seedance 2.5 直接生成，提示词长得夸张。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1zrjdzSERR/"><img src="https://i1.hdslb.com/bfs/archive/c2462525b82c0e088bc14c5d346bd0a7d974c472.jpg@640w.webp" alt="一支香水广告里的半生回忆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1zrjdzserr&amp;lang=zh">一支香水广告里的半生回忆</a></b><br><sub>Veo 3 · @AI小玩家Tom · 🔖 885</sub><br>用一对恋人的回忆拍香水广告，在落叶里穿梭于学生时代和白头之年。作者说做了一天，Veo 3 花掉 125 美元。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tavus-152627&amp;lang=zh">Image-to-Replica：一张图变成能聊天的人</a></b><br><sub>Tavus Phoenix-4 · @tavus · 🔖 833</sub><br>动效发布片先演示上传头像、挑声音，再铺开一批视频通话窗口，里面有卡通、插画和写实角色。Tavus 称吉祥物或 AI 设计的脸，只要一张图就能做成能对话的数字人，走的是同一套 Phoenix-4 流程。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1puFfzHE7M/"><img src="https://i0.hdslb.com/bfs/archive/84c2d023d8be19275dfe7450d65072a6225c9126.jpg@640w.webp" alt="跑车风扇橙汁广告附完整提示词" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1puffzhe7m&amp;lang=zh">跑车风扇橙汁广告附完整提示词</a></b><br><sub>Seedance 2.0 · @my3d · 🔖 794</sub><br>三支迷你广告：红色跑车、手持小风扇和橙汁，帖子里写出了每支的生图提示词和视频提示词。用 Seedance 2.0 生成。</td><td width="33%" valign="top"><a href="https://x.com/krea_ai/status/1980358158376988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="Krea Realtime 开源发布短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krea_ai-988747&amp;lang=zh">Krea Realtime 开源发布短片</a></b><br><sub>Krea Realtime 14B · @krea_ai · 🔖 716</sub><br>Krea 的发布短片在红花旁的蜂鸟、紫色花朵特写、林间漂移的红色跑车和黄昏中策马奔驰的披甲骑手之间切换，用字幕卡亮出开放权重、11 帧/秒和 140 亿参数，再切到六宫格画面，最后以 Krea 标志收尾。官方称这是一个由 Wan 2.1 文生视频模型蒸馏的 14B 自回归模型，单张 B200 可达 11 fps。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix：一个镜头叠两种运镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499&amp;lang=zh">Higgsfield Mix：一个镜头叠两种运镜</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>节奏很快的混剪，画面上标着预设名字：从汽车爆炸、镜头碎裂，到延时加 FPV、急推加触手这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chillaikalan__-824452&amp;lang=zh">粉色磨砂盐罐和浆果逐件拼装成型</a></b><br><sub>Veo 3.1 · @ChillaiKalan__ · 🔖 550</sub><br>机位固定不动，装粉色磨砂盐的玻璃罐、盖子、浆果、白花和绿叶依次进到红色背景的反光台面上，最后拼成完整的产品图。用 Nano Banana Pro 加 Veo 3.1 制作，原帖附分步提示词。</td><td width="33%" valign="top"><a href="https://x.com/buraktuyan/status/2092008235075084363"><img src="https://pbs.twimg.com/amplify_video_thumb/2092006069383950336/img/2xfU9Xwto45-XKik?format=webp&amp;name=small" alt="把 WinRAR 试用期拍成家庭温情剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buraktuyan-084363&amp;lang=zh">把 WinRAR 试用期拍成家庭温情剧</a></b><br><sub>Seedance 2.5 · @buraktuyan · 🔖 526</sub><br>30 秒自制概念广告，把 WinRAR 永远用不完的试用期拍成跨越几十年的家庭故事。作者自己写剧本，用 ChatGPT 扩成约 1.4 万字符的提示词并配图片、配音参考，480p 试了 20 多次后用 Seedance 2.5 出 720p 版本，剪辑后放大到 1080p。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/aimikoda/status/2094279178602283013"><img src="https://pbs.twimg.com/amplify_video_thumb/2094278802457124864/img/mZNzZnzYJhMtslYf?format=webp&amp;name=small" alt="汉堡分层悬浮、大字穿插的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-283013&amp;lang=zh">汉堡分层悬浮、大字穿插的广告</a></b><br><sub>海螺 H3 · @aimikoda · 🔖 478</sub><br>汉堡在木桌上方分层悬浮，白色大字绕着肉饼、芝士和洋葱圈穿行。MiniMax H3 文生视频，完整提示词公开，作者称换成别的食物也好用。</td><td width="33%" valign="top"><a href="https://x.com/AiwithLariab/status/2078686427219697781"><img src="https://pbs.twimg.com/amplify_video_thumb/2078686261049741312/img/Or2_7ADVrP4PpJbM?format=webp&amp;name=small" alt="十格分镜图生成的洗发水广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithlariab-697781&amp;lang=zh">十格分镜图生成的洗发水广告</a></b><br><sub>Seedance 2.0 · @AiwithLariab · 🔖 418</sub><br>虚构的去屑洗发水在薄荷叶、黄瓜片和旋转水流中亮相，是标准的美妆大片质感。先让 GPT Image 2 画一张十格分镜图，再用 Seedance 2.0 动起来。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-920040&amp;lang=zh">GWM Worlds 2 发布片：边生成边玩</a></b><br><sub>Runway GWM Worlds 2 · @runwayml · 🔖 402</sub><br>画面在一个个标着“由 GWM Worlds 2 生成”的可玩场景之间切换：骑恐龙、雪地摩托、沙漠剑客、废墟里的士兵、玩具赛车。屏幕上叠着方向键、动作时间轴和世界设定文字，展示怎么边生成边操控。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2118397449978913075"><img src="https://pbs.twimg.com/amplify_video_thumb/2118397362095755264/img/aJn8mKAaZ4FkWHhp?format=webp&amp;name=small" alt="Lucy 2.6 发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-913075&amp;lang=zh">Lucy 2.6 发布片</a></b><br><sub>Lucy 2.6 · @DecartAI · 🔖 389</sub><br>摄像头画面实时变出镜面金属脸、珊瑚色羽毛外套、穿缀花大衣的白狼，还能凭空添上吊灯等道具，并和 Lucy 2.5 左右对比。Decart 用它发布实时视频编辑模型 Lucy 2.6。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-927427&amp;lang=zh">玻璃质感面板拼出应用宣传片</a></b><br><sub>Seedance 2.0 · @op7418 · 🔖 365</sub><br>应用窗口和玻璃质感的功能卡片翻转、悬浮、展开，最后亮出 CodePilot 的 Logo。作者用 Seedance 2.0 制作，还把方法做成了 Skill：先问产品信息、要截图，再写提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-822040&amp;lang=zh">黑手套一挥，沙发一款款换场</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 345</sub><br>上传分镜图，用 Gemini Omni 生成第一人称家具广告：黑手套在暗色影棚里一挥换一款沙发，最后选中的那款落进布置好的客厅；提示词在回复里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 发布片把新功能走一遍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414&amp;lang=zh">Cinema Studio 4 发布片把新功能走一遍</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>开场是剧组在丛林布景里拍吊桥戏，接着依次演示运镜预设、灯光布置、十六进制配色、情绪轮盘，以及把一段 30 秒长镜头往前续出前传、往后续出续集。这是 Higgsfield 官方发布 Cinema Studio 4 时的片子，片头和片尾都打着产品名。</td><td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2101930638022410525"><img src="https://pbs.twimg.com/amplify_video_thumb/2101930263722795009/img/2uKVaBLcYKHITR-W?format=webp&amp;name=small" alt="车模组装喷红，最后像真车亮相" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-410525&amp;lang=zh">车模组装喷红，最后像真车亮相</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 265</sub><br>戴手套的手拼装一台车模，装发动机、刹车盘和大灯，把白车身喷成红色，最后在展台上像真车一样亮相，是给汽修店用的短视频模板。做法是把分镜图传进 Gemini Omni，再配上帖子串里的提示词。</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY?format=webp&amp;name=small" alt="土豆一路变成薯片的广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334&amp;lang=zh">土豆一路变成薯片的广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>土豆从朝阳下的泥土里蹦出来，半空中自己切片，最后变成一碗金黄薯片。这是 Veo 3.1 做的 10 秒广告片，帖子里附了按时间码写的 JSON 提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1941151611755393210"><img src="https://pbs.twimg.com/amplify_video_thumb/1941050497521078272/img/nhXyWpjGbyZI2h-z?format=webp&amp;name=small" alt="雨夜爱情短片发布蒸汽机" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-393210&amp;lang=zh">雨夜爱情短片发布蒸汽机</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 222</sub><br>霓虹雨夜的街头，年轻男子在张望，女子在挂满雨珠的窗边喝咖啡，后来撑着透明伞走远，剧情配中文字幕，以片名卡收尾。百度用这支约半分钟的短片发布蒸汽机，称它能从一张图生成带中文对白和音效的视频。</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2097891416798282216"><img src="https://pbs.twimg.com/amplify_video_thumb/2097890534102892544/img/L5_pL6--75xQYDtc?format=webp&amp;name=small" alt="三只小猪改编成盖房公司广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-282216&amp;lang=zh">三只小猪改编成盖房公司广告</a></b><br><sub>海螺 H3 · @ponzponz15 · 🔖 215</sub><br>大灰狼吹垮了稻草房和砖房，第三只小猪却在屋里气定神闲，结尾揭晓房子是一家虚构住宅公司盖的。作者用 MiniMax H3 Max 做出这支扁平插画广告，逐镜头提示词放在回复里。</td><td width="33%" valign="top"><a href="https://x.com/totaku_original/status/2057416683728564323"><img src="https://pbs.twimg.com/media/HI1ouvFaoAAwE57?format=webp&amp;name=small" alt="虚构游戏鼠标的黑白质感广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=totaku_original-564323&amp;lang=zh">虚构游戏鼠标的黑白质感广告</a></b><br><sub>Kling 2.0 · @totaku_original · 🔖 200</sub><br>高反差黑白微距拍滚轮和机身，最后落在干净的品牌页上。这是一支虚构产品的宣传片，用到可灵 2.0、Hailuo、Nano Banana 和 Midjourney。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video 发布：分钟级连续长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-763838&amp;lang=zh">LongCat-Video 发布：分钟级连续长镜头</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>美团开源时放出两段超过四分钟的长镜头（城市夜间车流中的行车视角、金色剧院里独舞的芭蕾舞者），外加机械手在书桌上操作、黄衣女孩以三种画风飞过海滩的短片段。帖子介绍这是一个支持文生视频、图生视频和视频续写的 13.6B 基础模型。</td><td width="33%" valign="top"><a href="https://x.com/lepadphone/status/2084637679254376793"><img src="https://pbs.twimg.com/amplify_video_thumb/2084634255381147648/img/oUZLnMebYbX-BFPn?format=webp&amp;name=small" alt="银色巨物与红色激光构成的时装广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lepadphone-376793&amp;lang=zh">银色巨物与红色激光构成的时装广告</a></b><br><sub>海螺 H3 · @lepadphone · 🔖 186</sub><br>深色衣着的模特穿行在巨大的银色造型间，撞碎白色背景，在城市高空的平台上奔跑，结尾回到黑底上的一排排玻璃框，打出 OUTSIDE 字样。用 MiniMax H3 凭一条提示词生成，提示词放在回复里。</td><td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345755590644058"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="Creatify 用广告助手做的 Boreal-H3 发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-644058&amp;lang=zh">Creatify 用广告助手做的 Boreal-H3 发布片</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 180</sub><br>46 秒发布片，穿插文字说明：翼装俯冲、水花里的香水瓶、漂移的红色跑车、用平铺产品图做出的运动紧身裤广告、拆成一层层零件的相机镜头、厨房里同一个年轻人的几个镜头、一栋楼从白天到夜晚。快结束时放出和广告助手的对话界面，说整片是它做的，最后一张字卡请观众自己来试。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-640919&amp;lang=zh">黑手套凌空调出一杯咖啡</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 135</sub><br>纯黑背景里，戴黑手套的双手把飞溅的咖啡、牛奶和一团奶泡收进杯中，适合放在咖啡店官网。做法是把分镜图传进 Gemini Omni，提示词在帖子串里。</td><td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2097749964361232675"><img src="https://pbs.twimg.com/amplify_video_thumb/2097749718441033728/img/YZWhEBFmPqwCpKs3?format=webp&amp;name=small" alt="黑手套搭微缩模型，变成真实公寓楼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-232675&amp;lang=zh">黑手套搭微缩模型，变成真实公寓楼</a></b><br><sub>Seedance 2.0 · @KrevixAi · 🔖 116</sub><br>10 秒地产广告：黑手套双手拼起混凝土框架，把建成的楼像模型一样捧起，镜头最后落到亮着灯的公寓。Seedance 2.0 照 12 格分镜生成，提示词在回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sensetime_ai-065633&amp;lang=zh">深夜陪聊的 AI 主播给他过生日</a></b><br><sub>SenseNova-Realita 1.0 · @SenseTime_AI · 🔖 88</sub><br>回到家的男人窝在沙发上看手机，和 AI 主播从直播间聊到语音连线，说出今天是自己生日，对方端出点着蜡烛的蛋糕祝他生日快乐。这是商汤开源 SenseNova-Realita 时发的故事短片，官方称这个实时音视频模型可以边生成边指挥。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=codewithhajra-674842&amp;lang=zh">顶层公寓五套造型的无缝循环时装片</a></b><br><sub>Seedance 2.5 · @codewithhajra · 🔖 72</sub><br>一位女性在顶层公寓里展示五套造型，镜头升起、翻滚，最后钻回开头那个遮挡物后面，15 秒首尾相接。用 Seedance 2.5 在 ImagineArt 上生成，分场景提示词随帖公开。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/tokyo_Valentine/status/1975305063900881386"><img src="https://pbs.twimg.com/amplify_video_thumb/1975271445803769857/img/szOndD7cKwu2hRd9?format=webp&amp;name=small" alt="一张插画生成快剪时装秀" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tokyo_valentine-881386&amp;lang=zh">一张插画生成快剪时装秀</a></b><br><sub>Sora 2 · @tokyo_Valentine · 🔖 72</sub><br>只给一张插画，Sora 2 就推演出一整场风格相近、配色换新的时装秀，走秀、特写和全景来回快切。作者公开了提示词，可以直接套用。</td><td width="33%" valign="top"><a href="https://x.com/genel_ai/status/2083477122895733012"><img src="https://pbs.twimg.com/amplify_video_thumb/2083476528659365888/img/yAB9OhxUoCPTIKcZ?format=webp&amp;name=small" alt="昭和味十足的日本麦茶广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-733012&amp;lang=zh">昭和味十足的日本麦茶广告</a></b><br><sub>FLUX Video 3 · @genel_ai · 🔖 72</sub><br>仿昭和年代的 4:3 电视广告：两位女子坐在摆着电扇、爬着牵牛花的木廊下聊天，随后麦茶倒进加冰的杯子，一家人在廊下喝起来，最后定格在产品包装上。用 FLUX 3 Video 制作。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2104102096882802907"><img src="https://pbs.twimg.com/amplify_video_thumb/2104102062703476736/img/5g4PeZF8g0hUfUfX?format=webp&amp;name=small" alt="红心火龙果变雪葩的微距广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-802907&amp;lang=zh">红心火龙果变雪葩的微距广告</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 72</sub><br>十秒美食广告：红心火龙果切开、汁水飞溅，在冒着冷气的搅拌桶里凝成雪葩，最后挖起一球。原帖给出了完整的 JSON 提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=utopaistudios-793639&amp;lang=zh">Utopai X 发布短片：一串快切的电影感镜头</a></b><br><sub>Utopai X · @UtopaiStudios · 🔖 66</sub><br>15 秒快切：夜里办公楼走廊里的背影、宇航员的手套、练拳的拳击手和坐在旁边的教练、老式战机飞行员、小船上抱着小提琴的 3D 动画女孩、门童、雨夜街头的黑色老肌肉车。开头和结尾都是走廊那一镜，画面上一直叠着 UTOPAI X 字样。</td><td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2098023689669300281"><img src="https://pbs.twimg.com/amplify_video_thumb/2098023430863925255/img/o-93taZOfCw-VUAj?format=webp&amp;name=small" alt="Express-3 发布片：讲解员当场变卡通科学家" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-300281&amp;lang=zh">Express-3 发布片：讲解员当场变卡通科学家</a></b><br><sub>Synthesia Express-3 · @synthesiaIO · 🔖 63</sub><br>木墙办公室里的讲解员变成实验室里的 3D 卡通科学家，另一位讲解员换了几身衣服，最后在 Avatar Builder 里按一句描述生成青蓝色毛怪吉祥物。Synthesia 用它发布 Express-3，并称它也能按提示词或预设做风格化角色。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/noorlewisx/status/2096826123330138410"><img src="https://pbs.twimg.com/amplify_video_thumb/2096826069827649536/img/JBC6h2kwPjyrB7bX?format=webp&amp;name=small" alt="雪山时装片：用滑雪板框住脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorlewisx-138410&amp;lang=zh">雪山时装片：用滑雪板框住脸</a></b><br><sub>Seedance 2.5 · @noorlewisx · 🔖 59</sub><br>穿奶油色仿皮草的女生扛着滑雪板走在夕阳下的雪坡上，特写里她从板身后露出眼睛，又从两个板头之间看向镜头。Seedance 2.5 用一段简短的时尚大片提示词生成。</td><td width="33%" valign="top"><a href="https://x.com/tavus/status/2098478822425546784"><img src="https://pbs.twimg.com/amplify_video_thumb/2098474881407234048/img/fZj_hv6m03Y_1NvA?format=webp&amp;name=small" alt="一张图做出的卡通数字人 Charlie" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tavus-546784&amp;lang=zh">一张图做出的卡通数字人 Charlie</a></b><br><sub>Tavus Phoenix-4.5 · @tavus · 🔖 59</sub><br>复古桌面窗口里，3D 卡通男孩 Charlie 对着镜头说话，切成日漫、黏土等画风，再带出一批卡通、动漫和动物角色。Tavus 称 Phoenix-4.5 只要一张图就能做出可以实时对话的角色。</td><td width="33%" valign="top"><a href="https://x.com/BFAVicky/status/2020267913316561195"><img src="https://pbs.twimg.com/amplify_video_thumb/2020267730302046208/img/8Q03U6m-aCFWteIh?format=webp&amp;name=small" alt="鲸尾银盖香水从深蓝水波中浮现" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bfavicky-561195&amp;lang=zh">鲸尾银盖香水从深蓝水波中浮现</a></b><br><sub>Seedance 2.0 · @BFAVicky · 🔖 49</sub><br>一支香水广告：装着星系的圆球、镜面鲸尾瓶盖和翻涌的深蓝水面。作者给 Seedance 2.0 一张脚本图和一张产品图，要求用自然女声念英文旁白，产品别像贴上去的。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2107732918932328800"><img src="https://pbs.twimg.com/amplify_video_thumb/2107732874346778624/img/pr_vawTPmc1DqeoX?format=webp&amp;name=small" alt="微缩工匠围着巨型香蕉做冰淇淋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-328800&amp;lang=zh">微缩工匠围着巨型香蕉做冰淇淋</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 42</sub><br>微缩景观风的美食广告：几厘米高的小工匠架梯子、拉绳索，在黑色岩石上处理一根巨型香蕉。一份 JSON 提示词让 Veo 3.1 生成这 10 秒。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345&amp;lang=zh">Kandinsky 6.0 带声音的发布混剪</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>竖屏混剪：背后有飞碟和恐龙的新闻记者、理发的刺猬、在猫群前跳舞的老鼠、打鼓的巴哥和唱歌的贵宾犬、盖房子的积木小人、沙漠里的奔跑自拍，结尾打出 Kandinsky 6.0 Video 标题。Kandinsky Lab 发这条片子宣布开源 3B 的 Lite 和 29B 的 Pro 两个模型，称能生成带同步声音的视频。</td><td width="33%" valign="top"><a href="https://x.com/AIwithNatalia/status/2103481825096278257"><img src="https://pbs.twimg.com/amplify_video_thumb/2103480327113195520/img/gEb20DvRguKTn_fQ?format=webp&amp;name=small" alt="报纸堆里的快切时尚美妆大片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithnatalia-278257&amp;lang=zh">报纸堆里的快切时尚美妆大片</a></b><br><sub>Seedance 2.5 · @AIwithNatalia · 🔖 33</sub><br>女子躺在报纸堆里保持同一个姿势，15 秒里耳环、红指甲、口红、白框墨镜的微距特写飞快切换。在 FishCreative 上用 Seedance 2.5 按参考图生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2096091586002399331"><img src="https://pbs.twimg.com/amplify_video_thumb/2096089697873498112/img/ombU4XyBCbLsIhtd?format=webp&amp;name=small" alt="从户型图做出的日式平房导览片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-399331&amp;lang=zh">从户型图做出的日式平房导览片</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 27</sub><br>同一位讲解员带看一套虚构平房，日语解说配字幕。户型图和各处参考图都是用 Codex 里的 GPT Images 2.0 画的，再挑七张给 Seedance 2.5；作者建议字幕别交给视频模型做。</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2088446104287477944"><img src="https://pbs.twimg.com/amplify_video_thumb/2088445396960108547/img/JafUb3j_3PTFJGER?format=webp&amp;name=small" alt="浮世绘长卷活过来的东京宣传片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-477944&amp;lang=zh">浮世绘长卷活过来的东京宣传片</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 25</sub><br>一卷画轴向左展开，版画里的城市动了起来，镜头一路漂到富士山。作者用 Seedance 2.5 纯文字生成这支面向游客的东京宣传片，并拿 MiniMax H3 跑了同一套内容做对比。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/AdobeVideo/status/1834623180272468006"><img src="https://pbs.twimg.com/media/GXXkDjzWwAEIlnq?format=webp&amp;name=small" alt="Firefly 视频模型预告片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adobevideo-468006&amp;lang=zh">Firefly 视频模型预告片</a></b><br><sub>Adobe Firefly Video Model · @AdobeVideo · 🔖 21</sub><br>Adobe 的预告片穿插剪辑室画面、带运镜预设的 Generate Video 界面和多段成片：雨中戴眼镜的女子、野花丛里的狗、驯鹿、水花冻成文字。多段画面标注是 Firefly Video Model 两分钟内生成的真实输出，片中还演示了 Premiere Pro 的生成式扩展。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Artedeingenio/status/2097262898368114973"><img src="https://pbs.twimg.com/amplify_video_thumb/2097262452895350784/img/Vr1azgnTMJzEc6jO?format=webp&amp;name=small" alt="耳机广告：零件爆炸拆解加声波" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-114973&amp;lang=zh">耳机广告：零件爆炸拆解加声波</a></b><br><sub>海螺 H3 · @Artedeingenio · 🔖 20</sub><br>一支无线耳机广告：先拍金属拉丝特写，再把内部零件爆炸拆开，最后单只耳机向外荡出声波圈。用 MiniMax Design H3 制作，提示词贴在下面的回复里。</td><td width="33%" valign="top"><a href="https://x.com/Caden_Flux/status/2103788406392213575"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788369948114946/img/PulQLOw_w6W9Q6sS?format=webp&amp;name=small" alt="身高墙前的时装嫌犯照快剪" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caden_flux-213575&amp;lang=zh">身高墙前的时装嫌犯照快剪</a></b><br><sub>Seedance 2.0 · @Caden_Flux · 🔖 18</sub><br>穿皮草外套的模特站在身高刻度墙前眨眼、举起玩笑式通缉牌，中间穿插妆容特写。Seedance 2.0 按角色设定图和分段脚本生成。</td><td width="33%" valign="top"><a href="https://x.com/Strength04_X/status/2008521548555235749"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2008521230706704384/pu/img/HG5m7h_bW0L0IwW_?format=webp&amp;name=small" alt="种子长成苹果树再变果汁盒" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=strength04_x-235749&amp;lang=zh">种子长成苹果树再变果汁盒</a></b><br><sub>Veo 3.1 · @Strength04_X · 🔖 16</sub><br>延时摄影式的广告创意：一粒种子生根，长成挂满果子的苹果树，最后定格为落果中间的一盒果汁。原帖给了完整 JSON 提示词，并把同一提示词的 Veo 3.1 和 Sora 2 Pro 结果放在一起。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Maercihh/status/2083407991114805571"><img src="https://pbs.twimg.com/amplify_video_thumb/2083407918704316416/img/SZQ8c68DLAovAq25?format=webp&amp;name=small" alt="匹配剪辑串起的精华液广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maercihh-805571&amp;lang=zh">匹配剪辑串起的精华液广告</a></b><br><sub>海螺 H3 · @Maercihh · 🔖 16</sub><br>女子照镜子发现皮肤暗沉，用上精华后举着瓶子微笑。MiniMax H3 按上传的八格分镜生成，每个镜头怎么接下一个都写进了提示词。</td><td width="33%" valign="top"><a href="https://x.com/itxsarmadd/status/2099447346061087216"><img src="https://pbs.twimg.com/amplify_video_thumb/2099447273969356800/img/zq-f6DxCG5CKaggb?format=webp&amp;name=small" alt="海盐焦糖甜甜圈广告与淋酱微距" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itxsarmadd-087216&amp;lang=zh">海盐焦糖甜甜圈广告与淋酱微距</a></b><br><sub>海螺 H3 · @itxsarmadd · 🔖 15</sub><br>15 秒甜品广告：打开一盒甜甜圈，焦糖浇下的大特写，掰开拉出焦糖丝，最后是焦糖飞溅里的包装盒。用 Nano Banana 2 配 Hailuo AI 上的 MiniMax H3，帖子只给了八格分镜图的提示词，没有单独的视频提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195&amp;lang=zh">Open-Sora 1.2 混剪：野生动物、人像、霓虹城市</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>带水印的演示混剪：日落湖面、赤色海崖、老虎和小狗等动物、古装人像、3D 风的卷发女孩、霓虹城市、废墟高楼和林中的装甲人影。字卡依次点出任意画幅、720p、人像稳定等卖点，结尾给出 GitHub 地址。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=linbin46984-589142&amp;lang=zh">MovieRoll 一分钟长视频演示</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>摄影棚里的女子在一分钟连续画面里依次完成六个动作，最后举起写着 MovieRoll 的牌子；随后是原理图、Base 与 Distilled 两版的片段拼图，以及和其他长视频方法的同题对比。论文合著者 Bin Lin 随北京大学与腾讯混元的开源发布贴出这段视频，多数画面按 2.5 到 4 倍速播放。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/mi7_crypto/status/2083042578883383681"><img src="https://pbs.twimg.com/amplify_video_thumb/2083027608263102464/img/Uf_r7K2AuTU-GQ3y?format=webp&amp;name=small" alt="虚构汽水广告：先画分镜板再生成" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mi7_crypto-383681&amp;lang=zh">虚构汽水广告：先画分镜板再生成</a></b><br><sub>海螺 H3 · @mi7_crypto · 🔖 11</sub><br>一支虚构气泡饮料的海滩广告，画面下半部分同时摆着生成时参考的分镜板。作者先用 GPT Image 2 做出分镜板，再把它当参考图交给 MiniMax H3，提示词贴在回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amcontroo-637965&amp;lang=zh">镜片分解展示的镜头广告</a></b><br><sub>海螺 H3 · @AmControo · 🔖 11</sub><br>镜头筒身、悬浮分解的镜片组和成品依次亮相，配上简短的广告语。作者说整支广告只用一张参考图在 MiniMax H3 里生成，提示词在评论里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ShamiWeb3/status/2096388928416919829"><img src="https://pbs.twimg.com/amplify_video_thumb/2096388454389301248/img/eBogQXr3mE7NJVtR?format=webp&amp;name=small" alt="喝一口饮料，飘进梦幻天空" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shamiweb3-919829&amp;lang=zh">喝一口饮料，飘进梦幻天空</a></b><br><sub>Seedance 2.5 · @ShamiWeb3 · 🔖 10</sub><br>罐装饮料 Aqua Lagoon 的 60 秒广告：女子喝一口就从厨房飘进失重的碧蓝梦境，再靠匹配剪辑回到现实。超长提示词逐镜写明运镜和声音设计。</td><td width="33%" valign="top"><a href="https://x.com/noorwithwifi/status/2082897758084907132"><img src="https://pbs.twimg.com/amplify_video_thumb/2082897532448116736/img/qzCoyRxBb_3-ROlb?format=webp&amp;name=small" alt="沙丘上流光溢彩的金属连体裤与披风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorwithwifi-907132&amp;lang=zh">沙丘上流光溢彩的金属连体裤与披风</a></b><br><sub>海螺 H3 · @noorwithwifi · 🔖 10</sub><br>低斜的阳光下，模特走在沙漠里，特写和全景交替呈现连体裤与飘动披风上流动的金属光泽。一小段 MiniMax H3 提示词做出的 12 秒时装广告。</td><td width="33%" valign="top"><a href="https://x.com/SadiaMalik182/status/2082776032042783085"><img src="https://pbs.twimg.com/amplify_video_thumb/2082775806666002432/img/fdFy_tI03kIixAwt?format=webp&amp;name=small" alt="金色长廊里的黑裙香水广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sadiamalik182-783085&amp;lang=zh">金色长廊里的黑裙香水广告</a></b><br><sub>海螺 H3 · @SadiaMalik182 · 🔖 9</sub><br>15 秒概念香水广告：先拍黑色大理石上的水晶香水瓶，再到黑裙模特穿过金色长廊、把瓶子举到脸旁。分镜和声音都写在一段 MiniMax H3 提示词里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xavier_mitjana/status/2082549709240160587"><img src="https://pbs.twimg.com/amplify_video_thumb/2082549359028076544/img/PMQJROMBjKOmhc0B?format=webp&amp;name=small" alt="霓虹汉堡店里的诡异笑脸广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xavier_mitjana-160587&amp;lang=zh">霓虹汉堡店里的诡异笑脸广告</a></b><br><sub>海螺 H3 · @xavier_mitjana · 🔖 9</sub><br>黑色幽默风的汉堡广告：红绿霓虹餐厅里，培根在火上滋滋作响，服务员笑得瘆人，客人瞪圆眼睛啃大汉堡，快切剪辑。用 Hailuo H3 生成，原帖附提示词。</td><td width="33%" valign="top"><a href="https://x.com/Dheepanratnam/status/2084201268977844521"><img src="https://pbs.twimg.com/amplify_video_thumb/2084199237286301696/img/exr3ykg7KaJrc3-H?format=webp&amp;name=small" alt="静谧越野车广告：荒原与雄鹿" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dheepanratnam-844521&amp;lang=zh">静谧越野车广告：荒原与雄鹿</a></b><br><sub>海螺 H3 · @Dheepanratnam · 🔖 9</sub><br>奔腾的瀑布、标着涉水深度的车轮特写、站在车旁的雄鹿，组成 Cairn Munro 概念车广告。造型和文字排版用 ChatGPT 生图完成，再交给 MiniMax H3 动起来。</td><td width="33%" valign="top"><a href="https://x.com/AmControo/status/2083552263449035223"><img src="https://pbs.twimg.com/amplify_video_thumb/2083552214413463552/img/7cntwN5-u09Tpk2U?format=webp&amp;name=small" alt="用咖啡豆和热气拼出单词的咖啡广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amcontroo-035223&amp;lang=zh">用咖啡豆和热气拼出单词的咖啡广告</a></b><br><sub>海螺 H3 · @AmControo · 🔖 7</sub><br>虚构咖啡品牌 Aurelia 的厨房广告：单词从热气、咖啡豆和倒下的咖啡里冒出来，中间穿插女子端杯闻香。用 MiniMax H3 配多张参考图生成，分场景提示词发在评论区。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/sipteaandcoffee/status/2090780603872624826"><img src="https://pbs.twimg.com/amplify_video_thumb/2090777348551647233/img/5T_QU3mPYaUmHy3L?format=webp&amp;name=small" alt="粉衣糕点师的烘焙质感广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sipteaandcoffee-624826&amp;lang=zh">粉衣糕点师的烘焙质感广告</a></b><br><sub>Seedance 2.5 · @sipteaandcoffee · 🔖 7</sub><br>微距镜头跟着糕点师，从鸡蛋打进面粉，到揉面、甜甜圈、树莓淋面，一路做到装盒。作者用分镜板加按秒提示词，在 Renoise 上用 Seedance 2.5 做了这支概念广告。</td><td width="33%" valign="top"><a href="https://x.com/mi7_crypto/status/2083042584755376250"><img src="https://pbs.twimg.com/amplify_video_thumb/2083029420999380992/img/Ehtvb77pRDqO6oZX?format=webp&amp;name=small" alt="八个镜头的夏日气泡饮料广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mi7_crypto-376250&amp;lang=zh">八个镜头的夏日气泡饮料广告</a></b><br><sub>海螺 H3 · @mi7_crypto · 🔖 5</sub><br>两个朋友在海滩上戏水、打球、喝一款虚构的气泡饮料，快结尾时海豚在瓶子后面跃出水面。MiniMax H3 依据一张只作参考的灵感板和分镜时间表生成。</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="提示词字卡配 Open-Sora 1.0 风景短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788&amp;lang=zh">提示词字卡配 Open-Sora 1.0 风景短片</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>片子先用字卡打出提示词，再放生成结果：俯拍的礁石海岸、瀑布、雪谷上空的热气球、向日葵田、星空下的湖和夜晚车流。潞晨科技把它作为 Open-Sora 的生成效果发布，模型权重放在 GitHub 上。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/AIwithJessica/status/2093127123687108856"><img src="https://pbs.twimg.com/amplify_video_thumb/2093126623721902080/img/WFd-tke1DIx3eeLY?format=webp&amp;name=small" alt="霓虹复古发廊的彩虹染发" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithjessica-108856&amp;lang=zh">霓虹复古发廊的彩虹染发</a></b><br><sub>Seedance 2.5 · @AIwithJessica · 🔖 1</sub><br>忐忑的女孩请银发造型师染了一头马卡龙彩虹色，照镜子时笑开了花。这支 30 秒的发廊广告用 FishCreative 上的 Seedance 2.5 制作，分时间段写，还带简短对白。</td><td width="33%" valign="top"><a href="https://x.com/not_fukuda/status/2079229027529941299"><img src="https://pbs.twimg.com/amplify_video_thumb/2079228991870009344/img/ktso-yOnjFtoQLxW?format=webp&amp;name=small" alt="彩色西装女团与银色滚轮包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=not_fukuda-941299&amp;lang=zh">彩色西装女团与银色滚轮包</a></b><br><sub>BACH 1.0 · @not_fukuda · 🔖 1</sub><br>纯色穿搭的模特们在白色霓虹棚里围着一只银色滚轮包走位摆拍。这条 45 秒视频由 BACH 1.0 一次生成，参考素材里放了十色时尚战队的角色设定图，作者直接发出原始结果。</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="水晶马摆件缓缓转身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940&amp;lang=zh">水晶马摆件缓缓转身</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>这里播放的是白色底座上的水晶马摆件缓缓转身。Kandinsky Lab 把它和另一段熔岩喷涌的片段一起发出，作为 Kandinsky 5.0 Video Lite 图生视频模型的两条 5 秒演示。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="虚构意面品牌广告《意面之城》" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-g87nawcszq0&amp;lang=zh">虚构意面品牌广告《意面之城》</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>阳光下一座用意面搭起来的山城，街上摆满肉丸，随后切到冒热气的大通心粉卷、一家人吃晚饭和虚构品牌 Cafaro 的包装盒。Amazon Ads 用 Nova Reel 做的广告示范。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=fcHphMPnUyk"><img src="https://i.ytimg.com/vi/fcHphMPnUyk/hqdefault.jpg" alt="易拉罐收藏 App 的 3D 卡通广告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-fchphmpnuyk&amp;lang=zh">易拉罐收藏 App 的 3D 卡通广告</a></b><br><sub>Hedra Character-3 · @TADApix Ai Studio</sub><br>坐在易拉罐上的探险家老爷爷在澳洲内陆推销虚构的收藏 App CanGuru，穿插手机界面、换罐摊位和嘉年华帐篷。作者说角色和背景用 ChatGPT 4o 画，Hedra AI Studio 做动画，少数插入镜头用 Kling；AI 生成加剪辑约三个半小时，App 界面动效另由动效师制作。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,10 +87,25 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gauravsbuilding-711402&amp;lang=zh">屏幕长廊与赛道循环的发布动效片</a></b><br><sub>Claude Opus 5.5 · @gauravsbuilding · 🔖 1.2k</sub><br>15 秒发布片：镜头穿过屏幕长廊，冲进手机，再沿着标有内容步骤的赛道绕圈。作者让 Opus 5.5 开着 Ultracode 模式干了 12 小时才做出来。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=onmoonagency-474158&amp;lang=zh">支付产品的清新风动效宣传片</a></b><br><sub>Claude Opus 5.6 · @OnmoonAgency · 🔖 981</sub><br>75 秒支付产品 Resub 宣传片：弹跳的标志和图标，配上打款进度、支付令牌保管库等界面动画。发帖机构称这是 Opus 5.6 的动效作品。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liu8in-776664&amp;lang=zh">K3 复刻的黑底极简发布动效</a></b><br><sub>Kimi 3 · @liu8in · 🔖 877</sub><br>黑底上的白字、方格和线条波形依次亮出长上下文、多模态和“K3 现已开放”。作者让 Kimi K3 用 HyperFrames 复刻设计师 leomeethewoo 的动效，几乎没怎么提示，也没有再手动调整。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=everestchris6-399895&amp;lang=zh">纯代码折叠屏发布片，附通用提示词</a></b><br><sub>Claude Opus 5.5 · @everestchris6 · 🔖 2.8k</sub><br>铰链特写、大号参数文字和电池内部画面，拼成一支发布会风格的折叠屏短片，由 Opus 5.5 写代码完成。原帖给出一份可直接填空的需求模板，指定用 GSAP 和 Three.js 实现。</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2106526359589675085"><img src="https://pbs.twimg.com/amplify_video_thumb/2106523995885486080/img/o1mc-hsnHei0A3XE?format=webp&amp;name=small" alt="字幕逐词跟读的液态玻璃发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-675085&amp;lang=zh">字幕逐词跟读的液态玻璃发布片</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 1.4k</sub><br>一支 22 秒方形发布片：旁白念到哪个词，字幕就打出哪个词，配着图片拼贴和毛玻璃面板。作者公开了给 Claude Opus 5.5 的长提示词，里面用 ElevenLabs 配音、用 Whisper 给每个词对时间。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gauravsbuilding-711402&amp;lang=zh">屏幕长廊与赛道循环的发布动效片</a></b><br><sub>Claude Opus 5.5 · @gauravsbuilding · 🔖 1.2k</sub><br>15 秒发布片：镜头穿过屏幕长廊，冲进手机，再沿着标有内容步骤的赛道绕圈。作者让 Opus 5.5 开着 Ultracode 模式干了 12 小时才做出来。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/rayjbjang/status/2065044487655641380"><img src="https://pbs.twimg.com/amplify_video_thumb/2065043957646508032/img/CbIyll6KBeoa6nFf.jpg" alt="简洁文字动效的产品发布短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rayjbjang-641380&amp;lang=zh">简洁文字动效的产品发布短片</a></b><br><sub>Claude Fable 5 · @rayjbjang · 🔖 581</sub><br>米白底的短片先亮出产品名 Brand World，再用光标改海报标题，最后铺开一整墙广告素材。作者称全片由 Claude Fable 5 一次做成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/chetaslua/status/2135152253741011212"><img src="https://pbs.twimg.com/media/HaGVjRMb0AA6FV4.jpg" alt="纯代码织出一只球鞋的广告对决" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-011212&amp;lang=zh">纯代码织出一只球鞋的广告对决</a></b><br><sub>Claude Opus 5.6 · @chetaslua · 🔖 441</sub><br>同一段需求，GPT Ada（上，取自 Higgsfield arena）和 Claude Opus 5.6（下）各用纯代码做 36 秒球鞋广告：毛线织成鞋面、鞋楦抽出，最后有人穿上踩实。发帖人更喜欢 Ada 的审美。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=onmoonagency-474158&amp;lang=zh">支付产品的清新风动效宣传片</a></b><br><sub>Claude Opus 5.6 · @OnmoonAgency · 🔖 981</sub><br>75 秒支付产品 Resub 宣传片：弹跳的标志和图标，配上打款进度、支付令牌保管库等界面动画。发帖机构称这是 Opus 5.6 的动效作品。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liu8in-776664&amp;lang=zh">K3 复刻的黑底极简发布动效</a></b><br><sub>Kimi 3 · @liu8in · 🔖 877</sub><br>黑底上的白字、方格和线条波形依次亮出长上下文、多模态和“K3 现已开放”。作者让 Kimi K3 用 HyperFrames 复刻设计师 leomeethewoo 的动效，几乎没怎么提示，也没有再手动调整。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yarhmm-341449&amp;lang=zh">阿拉伯语文字动效的学习平台宣传片</a></b><br><sub>Claude Opus 5.5 · @YarHmm · 🔖 586</sub><br>一支约 55 秒的竖屏阿拉伯语宣传片，依次展示技术方向标签、测验和学员积分榜。作者用 Opus 5.5 制作，称只花掉约四分之一的五小时用量额度。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/rayjbjang/status/2065044487655641380"><img src="https://pbs.twimg.com/amplify_video_thumb/2065043957646508032/img/CbIyll6KBeoa6nFf?format=webp&amp;name=small" alt="简洁文字动效的产品发布短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rayjbjang-641380&amp;lang=zh">简洁文字动效的产品发布短片</a></b><br><sub>Claude Fable 5 · @rayjbjang · 🔖 581</sub><br>米白底的短片先亮出产品名 Brand World，再用光标改海报标题，最后铺开一整墙广告素材。作者称全片由 Claude Fable 5 一次做成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/chetaslua/status/2135152253741011212"><img src="https://pbs.twimg.com/media/HaGVjRMb0AA6FV4?format=webp&amp;name=small" alt="纯代码织出一只球鞋的广告对决" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-011212&amp;lang=zh">纯代码织出一只球鞋的广告对决</a></b><br><sub>Claude Opus 5.6 · @chetaslua · 🔖 441</sub><br>同一段需求，GPT Ada（上，取自 Higgsfield arena）和 Claude Opus 5.6（下）各用纯代码做 36 秒球鞋广告：毛线织成鞋面、鞋楦抽出，最后有人穿上踩实。发帖人更喜欢 Ada 的审美。</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2105927781678747965"><img src="https://pbs.twimg.com/amplify_video_thumb/2105927334729502720/img/yZZvvWv1sOfR0LdS?format=webp&amp;name=small" alt="整支发布片藏在品牌名的句号里" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-747965&amp;lang=zh">整支发布片藏在品牌名的句号里</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 380</sub><br>Opus 5.5 用一块画布写出 24 秒方形发布片：场景在品牌名末尾的句点里不停变形衔接，尾帧接回首帧、无缝循环，整套模板提示词直接贴在帖里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=majin_appsheet-693327&amp;lang=zh">纯代码逐帧画的日文动态文字宣传片</a></b><br><sub>Claude Opus 5.5 · @Majin_AppSheet · 🔖 338</sub><br>日文大字、红色放射背景和盖章式横幅，拼出一支「シン・まじん式」提示词方法的宣传片。Claude Opus 5.5 在 Claude Code 里用 HyperFrames 逐帧绘制，配乐来自 Lyria，全程没用视频生成模型。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vectorcrossprod-436573&amp;lang=zh">PCB 外壳的三维标注宣传片</a></b><br><sub>Claude Opus 5.5 · @VectorCrossProd · 🔖 269</sub><br>短片围着一个三件式外壳转动展示，逐一标出电池接口、热熔螺母和导轨卡扣。作者称 Claude Opus 5.5 先给现成电路板设计了可打印外壳，又做出这段动画，全程在 Claude Code 里靠对话完成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=notdwd-536984&amp;lang=zh">代码复刻：博物馆藏品化身星球地平线</a></b><br><sub>Claude Opus 5.5 · @notdwd · 🔖 217</sub><br>左边是 Claude 官方原片，右边是 Opus 5.5 写代码做的复刻：剪辑点和节奏照搬，文字换成占位词，画面换成博物馆开放授权的藏品照片。作者说花了半小时左右，帖里贴了逐帧写清的完整提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/saltyAom/status/2104677989728620933"><img src="https://pbs.twimg.com/amplify_video_thumb/2104672201622618113/img/Ipi5MeM0ate_IIXy?format=webp&amp;name=small" alt="纯代码画出的Elysia框架宣传片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=saltyaom-620933&amp;lang=zh">纯代码画出的Elysia框架宣传片</a></b><br><sub>Claude Opus 5.5 · @saltyAom · 🔖 119</sub><br>这支动效片用3D方块地形和大字排版介绍 Elysia 网页框架。作者给出分镜和参考，让 Claude Opus 5.5 编写 WebGL 画面与算法配乐，改了13版后逐帧导出成片。</td><td width="33%" valign="top"><a href="https://x.com/ArchiveExplorer/status/2106732275685560622"><img src="https://pbs.twimg.com/amplify_video_thumb/2106732080574988288/img/zj1dn0NV6NVI1GE9?format=webp&amp;name=small" alt="广告成片和线框稿左右同步对照" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=archiveexplorer-560622&amp;lang=zh">广告成片和线框稿左右同步对照</a></b><br><sub>Claude Opus 5.5 · @ArchiveExplorer · 🔖 80</sub><br>左边播一支习惯打卡应用的广告成片，右边同步播它的线框版。作者用 Opus 5.5 加 jev 做成，还给出九段脚本和先画线框的做法。</td><td width="33%" valign="top"><a href="https://x.com/wustep/status/2104610435571884086"><img src="https://pbs.twimg.com/media/HTUUF2EXYAEiRs5?format=webp&amp;name=small" alt="用代码做的 Notion 列权限宣传片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wustep-884086&amp;lang=zh">用代码做的 Notion 列权限宣传片</a></b><br><sub>Claude Opus 5.5 · @wustep · 🔖 79</sub><br>白底极简的功能宣传片，演示怎样给薪资、法务备注这类敏感列上锁。作者在 Notion 上班但不属于视频组，周末用 Remotion 加 Claude Opus 5.5 做出来，前后生成 33 版，花了约 400 美元额度。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thinkingtraces-041809&amp;lang=zh">像小短剧一样的语音助手演示</a></b><br><sub>Claude Opus 5.5 · @thinkingtraces · 🔖 77</sub><br>手机样机里的光球随声音脉动，旁边逐句弹出字幕和语气标签，讲的是拿到一份伦敦工作后的几句对话。视频由 Opus 5.5 制作，用来展示作者自己做的按住说话语音助手。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=0xnicc0-516612&amp;lang=zh">一个图形连续变形串起整支发布片</a></b><br><sub>Claude Opus 5.5 · @0xnicc0 · 🔖 67</sub><br>输入框依次变成按钮、进度环、预览窗口和提示条，再变回输入框，全程不切镜。帖子称由 Claude Opus 5.5 用代码渲染，并附了可复用的提示词。</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="https://pbs.twimg.com/amplify_video_thumb/2106100402835869696/img/LXDT_GPsLqMfR17L?format=webp&amp;name=small" alt="真人素材拼出的海报风发布预告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-551116&amp;lang=zh">真人素材拼出的海报风发布预告</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 40</sub><br>给一款用 AI 挑创作者拍广告的产品做的 25 秒方形预告：大字排版、欧普风放射纹和模切贴纸，框住免费图库里的人像和口播片段。素材由 Opus 5.5 自己找来，卡着音乐高潮点剪辑，动效全用代码做。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ryan_morr-666741&amp;lang=zh">合上电脑，智能体在云端接着干</a></b><br><sub>Claude Opus 5.5 · @ryan_morr · 🔖 13</sub><br>给 Hoplite 的 Mac 应用做的功能发布片：合上盖子，任务卡片转到云端继续跑，睡一觉就全部打勾，大标题里用红色斜体点重点。Opus 5.5 只凭一句话需求做成。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/vibecoding/comments/1yqzeqo/wow_opus_56_is_great_at_apppromo_videos_for_your/"><img src="https://external-preview.redd.it/wow-opus-5-6-is-great-at-app-promo-videos-for-your-projects-v0-MHhuamNpcHZ2MzlpMW-_91JkLlCvt0Hr0CXtK-O6oIN9Tu5prAIdDm6Z2ffU.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=a9f8aff07fcf339a8e77a2f0e56519a9dbe7d32d" alt="折叠屏上远程控制 Mac 的应用宣传片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=irrationalslumber-1yqzeqo&amp;lang=zh">折叠屏上远程控制 Mac 的应用宣传片</a></b><br><sub>Claude Opus 5.6 · u/irrational-slumber</sub><br>黄、蓝两色背景上，3D 折叠手机和笔记本转动亮相，大标题依次介绍键盘、已打开的应用、语音输入和移动网络，最后落在应用图标上。发帖人说这是 Opus 5.6 用代码为自己的应用做的：设备模型从零搭，屏幕里的示例图用 Blender 渲染，音乐用 Python 合成并卡上画面。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=web-anthropic-syrup&amp;lang=zh">糖浆淋上松饼塔</a></b><br><sub>Claude Opus 5.6 · @Anthropic</sub><br>20 秒美食短片：一滴琥珀色糖浆落下，化成细流淋在黄油和蓝莓旁，顺着冒热气的松饼往下淌，背景是暖色光斑。Anthropic 说液体模拟和光线渲染两套程序都由 Opus 5.6 从零写出，没引用任何外部素材。</td>
 </tr>
 </table>
 
@@ -51,7 +129,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 
 </details>
 
-<sub>作者称约 1 分钟，API 原价约 2 美元。</sub>
+<sub>约 1 分钟，API 原价约 2 美元。</sub>
 
 [原帖 ↗](https://x.com/deedydas/status/2102787937482252537)
 
@@ -59,7 +137,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 
 ### 苹果发布会风格的发布短片模板
 
-<a href="https://x.com/twoclipping/status/2103835273813496100"><img src="https://pbs.twimg.com/amplify_video_thumb/2103830256347910144/img/YsUzKmE5XqGD9NZR.jpg" alt="苹果发布会风格的发布短片模板" width="480"></a>
+<a href="https://x.com/twoclipping/status/2103835273813496100"><img src="https://pbs.twimg.com/amplify_video_thumb/2103830256347910144/img/YsUzKmE5XqGD9NZR?format=webp&amp;name=small" alt="苹果发布会风格的发布短片模板" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3.8k · ▶ 149.7k · `模板` · SVG · Canvas · Playwright · ffmpeg
 
@@ -149,7 +227,7 @@ Ask me for the inputs, then show me the beat map and 4 stills (open, glass, stag
 
 </details>
 
-<sub>素材: 品牌素材, 图片, 音乐, 视频素材 · 作者称花费 0 美元，没用外部工具。</sub>
+<sub>素材: 品牌素材, 图片, 音乐, 视频素材 · 花费 0 美元，没用外部工具。作者在回复里附了推广或返佣链接。</sub>
 
 [原帖 ↗](https://x.com/twoclipping/status/2103835273813496100)
 
@@ -157,13 +235,11 @@ Ask me for the inputs, then show me the beat map and 4 stills (open, glass, stag
 
 ### Cosmos 发布视频
 
-<a href="https://x.com/kaolti/status/2103481296018092204"><img src="https://pbs.twimg.com/amplify_video_thumb/2103480314626539520/img/RtNxx6qWwdAK5CL4.jpg" alt="Cosmos 发布视频" width="480"></a>
-
 [@kaolti](https://x.com/kaolti) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.8k · ▶ 82.5k · `多工具流程` · HyperFrames
 
 用 HyperFrames 做的 40 秒 Cosmos 发布视频：一条提示词调研并做出来，一条让它自查、刺激 5 倍。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Create a launch video for http://Cosmos.so using HyperFrames. Research http://Cosmos.so yourself and identify its unique value proposition, then communicate that proposition accurately. Make the video exciting, engaging, modern, and worthy of a contemporary product launch. Its UI, colors, typography, branding, design language, and motion language should feel unmistakably Cosmos. Choose the concept, story, copy, pacing, imagery, and animation yourself. Build a complete, playable HyperFrames Studio project in this folder, review it at normal speed, and give me the Studio link.
@@ -189,7 +265,7 @@ As I'm looking at it, in some places it feels a bit slow. In some places it feel
 
 </details>
 
-<sub>作者称只用了 2 条提示词，没给任何参考。</sub>
+<sub>只用了 2 条提示词，没给任何参考。</sub>
 
 [原帖 ↗](https://x.com/kaolti/status/2103481296018092204) · 提示词发在[这条回复](https://x.com/kaolti/status/2103481493532148036)里。
 
@@ -197,13 +273,13 @@ As I'm looking at it, in some places it feels a bit slow. In some places it feel
 
 ### 极简风产品发布视频模板
 
-<a href="https://x.com/twoclipping/status/2102554209166000267"><img src="https://pbs.twimg.com/amplify_video_thumb/2102553635750125568/img/FhzzVrDbiRbpVBMN.jpg" alt="极简风产品发布视频模板" width="480"></a>
+<a href="https://x.com/twoclipping/status/2102554209166000267"><img src="https://pbs.twimg.com/amplify_video_thumb/2102553635750125568/img/FhzzVrDbiRbpVBMN?format=webp&amp;name=small" alt="极简风产品发布视频模板" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-23 · **Claude Opus 5.5** · 🔖 1.4k · ▶ 55.4k · `模板` · Playwright · ffmpeg · Python
 
 20 秒产品发布视频模板，卡 120 BPM 节拍，用你自己的竖屏素材，配遮罩文字和 3D 视频轮播。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 <inputs>
@@ -281,9 +357,35 @@ drop：一个圆从按钮里展开，进入一个深色场景。
 
 </details>
 
-<sub>素材: 品牌素材, 视频素材, 音乐 · 作者称花费为 0。</sub>
+<sub>素材: 品牌素材, 视频素材, 音乐 · 花费为 0。</sub>
 
 [原帖 ↗](https://x.com/twoclipping/status/2102554209166000267)
+
+---
+
+### 按脚本生成 JS 卡通广告
+
+<a href="https://x.com/Lucas_IA_/status/2103152093733253544"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103152070308065280/pu/img/jdyBjBieDWwyXMTR?format=webp&amp;name=small" alt="按脚本生成 JS 卡通广告" width="480"></a>
+
+[@Lucas_IA_](https://x.com/Lucas_IA_) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 67k · `模板` · HyperFrames · ElevenLabs · Whisper · Suno
+
+按脚本出 JS 卡通广告，依赖作者自建的 skill：ElevenLabs 配音，HyperFrames 渲染。
+
+```text
+Fais-moi une ad au format cartoon JS pour [marque]. Voici le script : [colle ton script]
+```
+
+<details><summary>中文译文</summary>
+
+```text
+帮我给 [品牌] 做一支 cartoon JS 格式的广告。脚本如下：[粘贴你的脚本]
+```
+
+</details>
+
+<sub>素材: 脚本, 品牌素材</sub>
+
+[原帖 ↗](https://x.com/Lucas_IA_/status/2103152093733253544) · 提示词发在[这条回复](https://x.com/Lucas_IA_/status/2103152108224573507)里。
 
 ---
 
@@ -305,7 +407,7 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一条提示词，跑了将近一小时。</sub>
+<sub>素材: 品牌素材 · 一条提示词，跑了将近一小时。</sub>
 
 [原帖 ↗](https://x.com/ann_nnng/status/2103723183899852885) · 提示词发在[这条回复](https://x.com/ann_nnng/status/2103759390386057227)里。
 
@@ -337,7 +439,7 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 ### Distilbook 产品视频
 
-<a href="https://x.com/ajith_io/status/2103469807375208546"><img src="https://pbs.twimg.com/amplify_video_thumb/2103468768802615296/img/-D4Bgp8BO_e9WSyf.jpg" alt="Distilbook 产品视频" width="480"></a>
+<a href="https://x.com/ajith_io/status/2103469807375208546"><img src="https://pbs.twimg.com/amplify_video_thumb/2103468768802615296/img/-D4Bgp8BO_e9WSyf?format=webp&amp;name=small" alt="Distilbook 产品视频" width="480"></a>
 
 [@ajith_io](https://x.com/ajith_io) · 2026-09-25 · **Claude Opus 5.5** · 🔖 839 · ▶ 112k · `一句话`
 
@@ -355,7 +457,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 </details>
 
-<sub>作者称约 1 小时，约占 200 美元套餐周额度的 1%。</sub>
+<sub>约 1 小时，约占 200 美元套餐周额度的 1%。</sub>
 
 <sub>用同一条提示词做过的还有: [@itisRazak](https://x.com/itisRazak/status/2103517930424332386)</sub>
 
@@ -365,7 +467,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 ### 30 秒业务讲解动画模板
 
-<a href="https://x.com/alex_prompter/status/2103499977632997524"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499934280585216/img/Q9KDv9vq9R-KuDaY.jpg" alt="30 秒业务讲解动画模板" width="480"></a>
+<a href="https://x.com/alex_prompter/status/2103499977632997524"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499934280585216/img/Q9KDv9vq9R-KuDaY?format=webp&amp;name=small" alt="30 秒业务讲解动画模板" width="480"></a>
 
 [@alex_prompter](https://x.com/alex_prompter) · 2026-09-25 · **Claude Opus 5.5** · 🔖 673 · ▶ 43.1k · `模板`
 
@@ -383,7 +485,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 </details>
 
-<sub>素材: 品牌素材</sub>
+<sub>素材: 品牌素材 · 作者在回复里附了推广或返佣链接。</sub>
 
 [原帖 ↗](https://x.com/alex_prompter/status/2103499977632997524)
 
@@ -391,9 +493,9 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 ### 点餐应用一镜到底发布片
 
-<a href="https://x.com/twoclipping/status/2104022075782332440"><img src="https://pbs.twimg.com/amplify_video_thumb/2104021819627864064/img/zycZnL-F14ILzXtl.jpg" alt="点餐应用一镜到底发布片" width="480"></a>
+<a href="https://x.com/twoclipping/status/2104022075782332440"><img src="https://pbs.twimg.com/amplify_video_thumb/2104021819627864064/img/zycZnL-F14ILzXtl?format=webp&amp;name=small" alt="点餐应用一镜到底发布片" width="480"></a>
 
-[@twoclipping](https://x.com/twoclipping) · 2026-09-27 · **Claude Opus 5.5** · 🔖 481 · ▶ 31.9k · `模板` · Playwright · ffmpeg
+[@twoclipping](https://x.com/twoclipping) · 2026-09-27 · **Claude Opus** · 🔖 481 · ▶ 31.9k · `模板` · Playwright · ffmpeg
 
 15 秒一镜到底的发布片，每个场景由上一个变形而来，卡 130 BPM，Playwright 加 ffmpeg 出片。
 
@@ -515,7 +617,7 @@ Create an impressive motion design video of a slow-reveal transition that assemb
 
 作品集提示词加官网、App Store 链接和几张截图，做出 27 秒应用发布视频，音频也是 Opus 加的。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a dynamic 15-30 second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
@@ -565,7 +667,7 @@ Make a modern slick and punchy video for wrapscribe, check the wholebase to lear
 
 ### 一个形状变形讲完产品
 
-<a href="https://x.com/verbove/status/2103483957266268381"><img src="https://pbs.twimg.com/amplify_video_thumb/2103483857836134400/img/ymXwmW0WgvP80pxi.jpg" alt="一个形状变形讲完产品" width="480"></a>
+<a href="https://x.com/verbove/status/2103483957266268381"><img src="https://pbs.twimg.com/amplify_video_thumb/2103483857836134400/img/ymXwmW0WgvP80pxi?format=webp&amp;name=small" alt="一个形状变形讲完产品" width="480"></a>
 
 [@verbove](https://x.com/verbove) · 2026-09-25 · **Claude Opus 5.5** · 🔖 387 · ▶ 19.1k · `模板` · Canvas · ffmpeg
 
@@ -719,7 +821,7 @@ H.264 + yuv420p
 
 ### Kody 的 30 秒动效宣传片
 
-<a href="https://x.com/kentcdodds/status/2103638102333858193"><img src="https://pbs.twimg.com/media/HTGewiSbkAAYD0o.jpg" alt="Kody 的 30 秒动效宣传片" width="480"></a>
+<a href="https://x.com/kentcdodds/status/2103638102333858193"><img src="https://pbs.twimg.com/media/HTGewiSbkAAYD0o?format=webp&amp;name=small" alt="Kody 的 30 秒动效宣传片" width="480"></a>
 
 [@kentcdodds](https://x.com/kentcdodds) · 2026-09-26 · **Claude Opus 5.5** · 🔖 335 · ▶ 35.2k · `短描述` · Remotion
 
@@ -741,7 +843,7 @@ Start with research. You make all decisions. Feel free to make multiple videos. 
 
 </details>
 
-<sub>作者称约一个半小时。</sub>
+<sub>约一个半小时。</sub>
 
 [原帖 ↗](https://x.com/kentcdodds/status/2103638102333858193) · 提示词发在[这条回复](https://x.com/kentcdodds/status/2103638494388076905)里。
 
@@ -749,13 +851,11 @@ Start with research. You make all decisions. Feel free to make multiple videos. 
 
 ### mdfor.dev 动效宣传片
 
-<a href="https://x.com/HO_BA/status/2103845264649761062"><img src="https://pbs.twimg.com/amplify_video_thumb/2103844160612564992/img/AgKjqlrBOXqriKD0.jpg" alt="mdfor.dev 动效宣传片" width="480"></a>
-
 [@HO_BA](https://x.com/HO_BA) · 2026-09-26 · **Claude Opus 5.5** · 🔖 324 · ▶ 49.1k · `短描述` · Remotion
 
 在「动效作品集」提示词上改出的 30 秒 mdfor.dev 宣传片，产品截图拆成组件逐个做动画，动作卡着音乐走。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.  Make it a video to introduce https://mdfor.dev Use actual product screenshot/logo/assets Must have music and motion must match the music  Do it like a real professional production video, not like a demo or prototype. Add more animation and motion design; avoid using screenshots as raw; instead, break them down into components/icons so we can animate those too. Make the motions more juicy. Use the best motion design techniques you can.
@@ -769,7 +869,7 @@ Make a dynamic 30-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>素材: 截图, Logo · Effort: high</sub>
+<sub>素材: 截图, Logo · 推理强度: high</sub>
 
 [原帖 ↗](https://x.com/HO_BA/status/2103845264649761062)
 
@@ -793,7 +893,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 
 </details>
 
-<sub>作者称约 5 分钟，一次生成。</sub>
+<sub>约 5 分钟，一次生成。</sub>
 
 [原帖 ↗](https://x.com/davidmarcus/status/2103275618045686217)
 
@@ -801,7 +901,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 
 ### 小猪送情书的应用预告短片
 
-<a href="https://x.com/jackfriks/status/2103132260589338762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103131986701230082/img/9PcFlH2KPZDZVz_U.jpg" alt="小猪送情书的应用预告短片" width="480"></a>
+<a href="https://x.com/jackfriks/status/2103132260589338762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103131986701230082/img/9PcFlH2KPZDZVz_U?format=webp&amp;name=small" alt="小猪送情书的应用预告短片" width="480"></a>
 
 [@jackfriks](https://x.com/jackfriks) · 2026-09-24 · **Claude Opus 5.5** · 🔖 194 · ▶ 53.5k · `一句话`
 
@@ -819,7 +919,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 
 </details>
 
-<sub>素材: 图片 · 作者称一次生成，没有修改。</sub>
+<sub>素材: 图片 · 一次生成，没有修改。</sub>
 
 <sub>用同一条提示词做过的还有: [@jackfriks](https://x.com/jackfriks/status/2103134485910892602)</sub>
 
@@ -829,7 +929,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 
 ### 给任意网站做动效宣传片
 
-<a href="https://x.com/melvynx/status/2103714680577638493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103714633022660608/img/4FEeSzXVDGyk7aqL.jpg" alt="给任意网站做动效宣传片" width="480"></a>
+<a href="https://x.com/melvynx/status/2103714680577638493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103714633022660608/img/4FEeSzXVDGyk7aqL?format=webp&amp;name=small" alt="给任意网站做动效宣传片" width="480"></a>
 
 [@melvynx](https://x.com/melvynx) · 2026-09-26 · **Claude Opus 5.5** · 🔖 166 · ▶ 30k · `模板`
 
@@ -847,7 +947,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称不到 10 分钟。</sub>
+<sub>素材: 品牌素材 · 不到 10 分钟。</sub>
 
 [原帖 ↗](https://x.com/melvynx/status/2103714680577638493)
 
@@ -871,7 +971,7 @@ make a 15-second promo video for Stuff
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称第一次尝试就得到这个结果。</sub>
+<sub>素材: 品牌素材 · 第一次尝试就得到这个结果。</sub>
 
 [原帖 ↗](https://x.com/austnstuff/status/2104020914413441103)
 
@@ -879,13 +979,13 @@ make a 15-second promo video for Stuff
 
 ### Otto Ideate 发布视频
 
-<a href="https://x.com/condzxyz/status/2102863918033178789"><img src="https://pbs.twimg.com/amplify_video_thumb/2102863656069255168/img/dQ_UHgzfUhJp8JS9.jpg" alt="Otto Ideate 发布视频" width="480"></a>
+<a href="https://x.com/condzxyz/status/2102863918033178789"><img src="https://pbs.twimg.com/amplify_video_thumb/2102863656069255168/img/dQ_UHgzfUhJp8JS9?format=webp&amp;name=small" alt="Otto Ideate 发布视频" width="480"></a>
 
 [@condzxyz](https://x.com/condzxyz) · 2026-09-23 · **Claude Opus 5.5** · 🔖 129 · ▶ 15.8k · `一句话`
 
 37 秒的产品发布视频，葡语提示词只有一句：给出网址，要求极致质量、别出错。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Faça um video para o https://otto.doti.gg/ideate de EXTREMA qualidade não cometa erros. obg claudinho!
@@ -899,7 +999,7 @@ Faça um video para o https://otto.doti.gg/ideate de EXTREMA qualidade não come
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称只用了一个提示词。</sub>
+<sub>素材: 品牌素材 · 只用了一个提示词。</sub>
 
 [原帖 ↗](https://x.com/condzxyz/status/2102863918033178789) · 提示词发在[这条回复](https://x.com/condzxyz/status/2102875096092491998)里。
 
@@ -907,13 +1007,13 @@ Faça um video para o https://otto.doti.gg/ideate de EXTREMA qualidade não come
 
 ### 限定三件工具的产品宣传片
 
-<a href="https://x.com/thallisribeiro/status/2103107359727829318"><img src="https://pbs.twimg.com/amplify_video_thumb/2103106937088786432/img/35N6v4ZNr7iOs3GO.jpg" alt="限定三件工具的产品宣传片" width="480"></a>
+<a href="https://x.com/thallisribeiro/status/2103107359727829318"><img src="https://pbs.twimg.com/amplify_video_thumb/2103106937088786432/img/35N6v4ZNr7iOs3GO?format=webp&amp;name=small" alt="限定三件工具的产品宣传片" width="480"></a>
 
 [@thallisribeiro](https://x.com/thallisribeiro) · 2026-09-24 · **Claude Opus 5.5** · 🔖 114 · ▶ 7.8k · `一句话` · Playwright · ffmpeg
 
 20 秒的产品宣传视频，葡语提示词只有两句，限定只用 JavaScript、Playwright 和 FFmpeg。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e impactante para meu produto (https://licitacerta.com.br)
@@ -927,7 +1027,7 @@ Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一个提示词完成。</sub>
+<sub>素材: 品牌素材 · 一个提示词完成。</sub>
 
 [原帖 ↗](https://x.com/thallisribeiro/status/2103107359727829318) · 提示词发在[这条回复](https://x.com/thallisribeiro/status/2103134082267750805)里。
 
@@ -935,7 +1035,7 @@ Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e
 
 ### 月访问破百万的发布视频
 
-<a href="https://x.com/viktoroddy/status/2103802280617402509"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800410326945792/img/vjPCCzyDFZ6EfMOG.jpg" alt="月访问破百万的发布视频" width="480"></a>
+<a href="https://x.com/viktoroddy/status/2103802280617402509"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800410326945792/img/vjPCCzyDFZ6EfMOG?format=webp&amp;name=small" alt="月访问破百万的发布视频" width="480"></a>
 
 [@viktoroddy](https://x.com/viktoroddy) · 2026-09-26 · **Claude Opus 5.5** · 🔖 114 · ▶ 11.7k · `一句话`
 
@@ -953,7 +1053,7 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 
 </details>
 
-<sub>作者称 4 分钟生成，只改了一次。</sub>
+<sub>4 分钟生成，只改了一次。</sub>
 
 [原帖 ↗](https://x.com/viktoroddy/status/2103802280617402509)
 
@@ -965,7 +1065,7 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 
 FirstSales 的 15 秒发布片，用真实 SVG logo、品牌色、字体和界面，Remotion 渲染。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a 15-second launch video for http://firstsales.io, an AI SDR (sales rep) for cold email. Make it showreel-grade: dynamic, kinetic motion graphics. Go all out.
@@ -991,7 +1091,7 @@ Rules: all demo data is fake (made-up people and companies, no real leads). Show
 
 </details>
 
-<sub>素材: 品牌素材, Logo · 作者称用时约 40 分钟，花费 20.62 美元。</sub>
+<sub>素材: 品牌素材, Logo · 用时约 40 分钟，花费 20.62 美元。</sub>
 
 [原帖 ↗](https://x.com/iuditg/status/2103920117025554453) · 提示词发在[这条回复](https://x.com/iuditg/status/2103920119487586307)里。
 
@@ -999,13 +1099,13 @@ Rules: all demo data is fake (made-up people and companies, no real leads). Show
 
 ### 只给网址生成的品牌短片
 
-<a href="https://x.com/justinmfarrugia/status/2103822390870569266"><img src="https://pbs.twimg.com/amplify_video_thumb/2103820504968675328/img/clYCvV8zIjupLTCQ.jpg" alt="只给网址生成的品牌短片" width="480"></a>
+<a href="https://x.com/justinmfarrugia/status/2103822390870569266"><img src="https://pbs.twimg.com/amplify_video_thumb/2103820504968675328/img/clYCvV8zIjupLTCQ?format=webp&amp;name=small" alt="只给网址生成的品牌短片" width="480"></a>
 
 [@justinmfarrugia](https://x.com/justinmfarrugia) · 2026-09-26 · **Claude Opus 5.5** · 🔖 87 · ▶ 8.2k · `一句话`
 
 只给 curated.supply 网址生成的 15 秒品牌短片，没有微调，也没有第二轮修改。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 make a reel for https://curated.supply
@@ -1019,7 +1119,7 @@ make a reel for https://curated.supply
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称只跑了一轮，没有微调。</sub>
+<sub>素材: 品牌素材 · 只跑了一轮，没有微调。</sub>
 
 [原帖 ↗](https://x.com/justinmfarrugia/status/2103822390870569266)
 
@@ -1027,7 +1127,7 @@ make a reel for https://curated.supply
 
 ### 按官网生成 SaaS 发布视频
 
-<a href="https://x.com/gouthamjay8/status/2103816261339910269"><img src="https://pbs.twimg.com/amplify_video_thumb/2103815750389768192/img/PsaYtA-4ptaOkHOs.jpg" alt="按官网生成 SaaS 发布视频" width="480"></a>
+<a href="https://x.com/gouthamjay8/status/2103816261339910269"><img src="https://pbs.twimg.com/amplify_video_thumb/2103815750389768192/img/PsaYtA-4ptaOkHOs?format=webp&amp;name=small" alt="按官网生成 SaaS 发布视频" width="480"></a>
 
 [@gouthamjay8](https://x.com/gouthamjay8) · 2026-09-26 · **Claude Opus 5.5** · 🔖 75 · ▶ 7.1k · `模板`
 
@@ -1045,7 +1145,7 @@ I want you to create a highly professional SaaS product launch video. Go and loo
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次生成。</sub>
+<sub>素材: 品牌素材 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/gouthamjay8/status/2103816261339910269) · 提示词发在[这条回复](https://x.com/gouthamjay8/status/2103816558523159008)里。
 
@@ -1073,7 +1173,7 @@ One thing to keep in mind: it should be cool as fck.
 
 </details>
 
-<sub>素材: 参考视频, 品牌素材 · 作者称这是最终版，没有手动修改。</sub>
+<sub>素材: 参考视频, 品牌素材 · 这是最终版，没有手动修改。</sub>
 
 [原帖 ↗](https://x.com/ajith_io/status/2103541149709615243)
 
@@ -1081,7 +1181,7 @@ One thing to keep in mind: it should be cool as fck.
 
 ### 奥本海默风配乐的产品宣传片
 
-<a href="https://x.com/ajith_io/status/2103800569584562538"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800326029787136/img/YWu2Y3Nq01psafxf.jpg" alt="奥本海默风配乐的产品宣传片" width="480"></a>
+<a href="https://x.com/ajith_io/status/2103800569584562538"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800326029787136/img/YWu2Y3Nq01psafxf?format=webp&amp;name=small" alt="奥本海默风配乐的产品宣传片" width="480"></a>
 
 [@ajith_io](https://x.com/ajith_io) · 2026-09-26 · **Claude Opus 5.5** · 🔖 62 · ▶ 5.2k · `一句话`
 
@@ -1123,7 +1223,7 @@ Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kan
 
 </details>
 
-<sub>素材: Logo, 图片 · 作者称一个提示词，没有做任何修改。</sub>
+<sub>素材: Logo, 图片 · 一个提示词，没有做任何修改。</sub>
 
 [原帖 ↗](https://x.com/fire_ozgur/status/2103459971174130104)
 
@@ -1135,7 +1235,7 @@ Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kan
 
 在经典作品集提示词后加一句，变成 Mounis 应用的 15 秒发布视频，一次生成。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
@@ -1153,7 +1253,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次生成。</sub>
+<sub>素材: 品牌素材 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/MustaphaFenzar/status/2103708363074973906) · 提示词发在[这条回复](https://x.com/MustaphaFenzar/status/2103708532747174223)里。
 
@@ -1185,13 +1285,13 @@ make me an animation to explain why celld earns its place.
 
 ### 带档案影像的 55 秒品牌片模板
 
-<a href="https://x.com/notdwd/status/2103995183255998633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103993352626774016/img/D3j7CunT4umR54dy.jpg" alt="带档案影像的 55 秒品牌片模板" width="480"></a>
+<a href="https://x.com/notdwd/status/2103995183255998633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103993352626774016/img/D3j7CunT4umR54dy?format=webp&amp;name=small" alt="带档案影像的 55 秒品牌片模板" width="480"></a>
 
 [@notdwd](https://x.com/notdwd) · 2026-09-26 · **Claude Opus 5.5** · 🔖 48 · ▶ 4.1k · `模板` · Three.js · Playwright · ffmpeg · Python
 
 55 秒品牌片模板：CRT 档案影像、压印 logo 的 3D 按钮、ElevenLabs 旁白，逐帧渲染加胶片颗粒。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 <inputs>
@@ -1279,7 +1379,7 @@ np.roll 会让像素回绕，在画面边缘画出彩色线条，所以要用钳
 
 ### founder.page 发布片
 
-<a href="https://x.com/RatheeJaisal/status/2103774864742154698"><img src="https://pbs.twimg.com/amplify_video_thumb/2103774351396880384/img/_aGzxq9BE8dXq8jf.jpg" alt="founder.page 发布片" width="480"></a>
+<a href="https://x.com/RatheeJaisal/status/2103774864742154698"><img src="https://pbs.twimg.com/amplify_video_thumb/2103774351396880384/img/_aGzxq9BE8dXq8jf?format=webp&amp;name=small" alt="founder.page 发布片" width="480"></a>
 
 [@RatheeJaisal](https://x.com/RatheeJaisal) · 2026-09-26 · **Claude Opus 5.5** · 🔖 43 · ▶ 3.3k · `一句话`
 
@@ -1297,7 +1397,7 @@ build me a beautiful launch video 20 seconds or under that shows all our key fea
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次生成。</sub>
+<sub>素材: 品牌素材 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/RatheeJaisal/status/2103774864742154698)
 
@@ -1349,7 +1449,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Spotify 风格音乐产品片
 
-<a href="https://x.com/brainextends/status/2103801834930606193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103801393534652417/img/duzCcucyFHeAlkgx.jpg" alt="Spotify 风格音乐产品片" width="480"></a>
+<a href="https://x.com/brainextends/status/2103801834930606193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103801393534652417/img/duzCcucyFHeAlkgx?format=webp&amp;name=small" alt="Spotify 风格音乐产品片" width="480"></a>
 
 [@brainextends](https://x.com/brainextends) · 2026-09-26 · **Claude Opus 5.5** · 🔖 40 · ▶ 4.5k · `详细规格`
 
@@ -1687,7 +1787,7 @@ Spotify 图标必须从封面汇聚的同一中心位置出现
 
 </details>
 
-<sub>作者称一次生成。</sub>
+<sub>一次生成。</sub>
 
 [原帖 ↗](https://x.com/brainextends/status/2103801834930606193)
 
@@ -1695,7 +1795,7 @@ Spotify 图标必须从封面汇聚的同一中心位置出现
 
 ### 15 秒品牌宣传片模板
 
-<a href="https://x.com/Oriebir_br/status/2103603449971757395"><img src="https://pbs.twimg.com/amplify_video_thumb/2103588638768439297/img/O7tA1fCFZRv2yzUT.jpg" alt="15 秒品牌宣传片模板" width="480"></a>
+<a href="https://x.com/Oriebir_br/status/2103603449971757395"><img src="https://pbs.twimg.com/amplify_video_thumb/2103588638768439297/img/O7tA1fCFZRv2yzUT?format=webp&amp;name=small" alt="15 秒品牌宣传片模板" width="480"></a>
 
 [@Oriebir_br](https://x.com/Oriebir_br) · 2026-09-25 · **Claude Opus 5.5** · 🔖 36 · ▶ 4.3k · `模板`
 
@@ -1713,7 +1813,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>素材: 品牌素材, 图片 · Effort: max · 作者称写提示词只花了不到 2 分钟。</sub>
+<sub>素材: 品牌素材, 图片 · 推理强度: max · 写提示词只花了不到 2 分钟。</sub>
 
 [原帖 ↗](https://x.com/Oriebir_br/status/2103603449971757395) · 提示词发在[这条回复](https://x.com/Oriebir_br/status/2103987265961869547)里。
 
@@ -1721,7 +1821,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### 刘海浏览器的 Mac 桌面预告片
 
-<a href="https://x.com/jake11moran/status/2103237884564414633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103237577138692096/img/H2c936Vj7VIhyhHx.jpg" alt="刘海浏览器的 Mac 桌面预告片" width="480"></a>
+<a href="https://x.com/jake11moran/status/2103237884564414633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103237577138692096/img/H2c936Vj7VIhyhHx?format=webp&amp;name=small" alt="刘海浏览器的 Mac 桌面预告片" width="480"></a>
 
 [@jake11moran](https://x.com/jake11moran) · 2026-09-24 · **Claude Opus 5.5** · 🔖 30 · ▶ 7.5k · `短描述` · HyperFrames
 
@@ -1759,7 +1859,7 @@ Motion should feel slow and polished - one continuous camera over one Mac deskto
 
 </details>
 
-<sub>素材: 参考视频 · 作者称只用了一条语音口述的提示词。</sub>
+<sub>素材: 参考视频 · 只用了一条语音口述的提示词。</sub>
 
 <sub>用同一条提示词做过的还有: [@jake11moran](https://x.com/jake11moran/status/2103239225902874874)</sub>
 
@@ -1785,7 +1885,7 @@ Design an animation that introduces this project’s features, like a profession
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称约 30 分钟，消耗 5 小时额度的 15% 左右。</sub>
+<sub>素材: 品牌素材 · 约 30 分钟，消耗 5 小时额度的 15% 左右。</sub>
 
 [原帖 ↗](https://x.com/ezshine/status/2103501705698750731)
 
@@ -1809,7 +1909,7 @@ Make this PayBox logo into a reel. Pretend you are a world-class motion designer
 
 </details>
 
-<sub>素材: Logo, 参考视频 · 作者称一次出片。</sub>
+<sub>素材: Logo, 参考视频 · 一次出片。</sub>
 
 [原帖 ↗](https://x.com/0xValure/status/2103603025579331584) · 提示词发在[这条回复](https://x.com/0xValure/status/2103603029224354245)里。
 
@@ -1883,47 +1983,19 @@ use javascript for it. be detailed and accurate. it should be visually stunning
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次生成。</sub>
+<sub>素材: 品牌素材 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/dale_vaz/status/2103290592679879074)
 
 ---
 
-### HyperFrames 发布模板
+### 高尔夫俱乐部 Fox Chase 邀请赛宣传片
 
-<a href="https://x.com/noahxops/status/2103538922194366945"><img src="https://pbs.twimg.com/amplify_video_thumb/2103534383777116161/img/Yw9HZgAHWYz_pF8P.jpg" alt="HyperFrames 发布模板" width="480"></a>
-
-[@noahxops](https://x.com/noahxops) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 1.2k · `模板` · HyperFrames
-
-填品牌名即用的发布视频模板：Opus 自己研究官网、搭 HyperFrames 项目，再回看节奏改成社媒快剪。
-
-```text
-Create a launch video for (ur brand) using HyperFrames. Research (ur website) yourself and identify its unique value proposition, then communicate that proposition accurately. Make the video exciting, engaging, modern, and worthy of a contemporary product launch. Its UI, colors, typography, branding, design language, and motion language should feel unmistakably Cosmos. Choose the concept, story, copy, pacing, imagery, and animation yourself. Build a complete, playable HyperFrames Studio project in this folder, review it at normal speed, and give me the Studio link.
-want you to examine your result visually. I want you to examine the rhythm of it, the speed of it, everything, and look for ways to improve it. Remember that the goal is to make it exciting, more energetic, and more fit for social media, meaning probably quicker cuts and just more subtle detail and more subtle polish across the board.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-用 HyperFrames 为（你的品牌）制作一支发布视频。自己去研究（你的网站），找出它独特的价值主张，然后准确地传达出来。让视频令人兴奋、抓人、现代，配得上一场当代的产品发布。它的 UI、配色、字体、品牌、设计语言和动效语言都要一眼就是 Cosmos 的感觉。概念、故事、文案、节奏、画面和动画都由你自己决定。在这个文件夹里搭建一个完整、可播放的 HyperFrames Studio 项目，以正常速度回看一遍，然后把 Studio 链接给我。
-我想让你从视觉上检查你的成果。检查它的节奏、速度，所有方面，找找可以改进的地方。记住，目标是让它更令人兴奋、更有活力、更适合社交媒体，也就是说大概需要更快的剪辑，以及整体上更多细腻的细节和更细致的打磨。
-```
-
-</details>
-
-<sub>素材: 品牌素材</sub>
-
-[原帖 ↗](https://x.com/noahxops/status/2103538922194366945)
-
----
-
-### 俱乐部猎狐活动宣传片
-
-<a href="https://x.com/DaveRogenmoser/status/2103249424075899271"><img src="https://pbs.twimg.com/amplify_video_thumb/2103247261199147008/img/W6I07-so6PGcLJMx.jpg" alt="俱乐部猎狐活动宣传片" width="480"></a>
+<a href="https://x.com/DaveRogenmoser/status/2103249424075899271"><img src="https://pbs.twimg.com/amplify_video_thumb/2103247261199147008/img/W6I07-so6PGcLJMx?format=webp&amp;name=small" alt="高尔夫俱乐部 Fox Chase 邀请赛宣传片" width="480"></a>
 
 [@DaveRogenmoser](https://x.com/DaveRogenmoser) · 2026-09-24 · **Claude Opus 5.5** · 🔖 17 · ▶ 3.2k · `短描述` · Remotion
 
-为俱乐部猎狐活动做的 26 秒纯代码宣传片，配乐；用什么工具（比如 Remotion）交给 Opus 决定。
+为 The Mackenzie Club 的高尔夫赛事 Fox Chase Invitational 做的 26 秒纯代码宣传片，配乐：高尔夫球追着一串爪印奔向旗洞。用什么工具（比如 Remotion）交给 Opus 决定。
 
 ```text
 Make a dope polished 30 second video for our Mackenzie Club fox chase event using whatever tools you think are best. tessaract, etc. it should be all code (that's what people on X are saying). Cool music. Hype video. Use Tessaract or Remotion or whatever you think is best. Make it amazing and interesting.
@@ -1937,7 +2009,7 @@ Make a dope polished 30 second video for our Mackenzie Club fox chase event usin
 
 </details>
 
-<sub>作者称 1 条提示词加 2 次小调整；自己花了约 9 分钟，模型跑了约 3 小时。</sub>
+<sub>1 条提示词加 2 次小调整；自己花了约 9 分钟，模型跑了约 3 小时。</sub>
 
 [原帖 ↗](https://x.com/DaveRogenmoser/status/2103249424075899271)
 
@@ -1961,7 +2033,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 
 </details>
 
-<sub>素材: 品牌素材 · 作者在回复中称约 5 分钟。</sub>
+<sub>素材: 品牌素材 · 约 5 分钟（回复里说的）。</sub>
 
 [原帖 ↗](https://x.com/hqmank/status/2103831140033241156)
 
@@ -1969,7 +2041,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 
 ### Supademo 卡点发布视频
 
-<a href="https://x.com/jhylee95/status/2103604431627452427"><img src="https://pbs.twimg.com/amplify_video_thumb/2103604391110463488/img/osxkfCSj7y1XnXjU.jpg" alt="Supademo 卡点发布视频" width="480"></a>
+<a href="https://x.com/jhylee95/status/2103604431627452427"><img src="https://pbs.twimg.com/amplify_video_thumb/2103604391110463488/img/osxkfCSj7y1XnXjU?format=webp&amp;name=small" alt="Supademo 卡点发布视频" width="480"></a>
 
 [@jhylee95](https://x.com/jhylee95) · 2026-09-25 · **Claude Opus 5.5** · 🔖 13 · ▶ 892 · `短描述`
 
@@ -1995,13 +2067,13 @@ You're a world-class motion designer building a Supademo launch video. Research 
 
 ### Sprites 广告平台宣传片
 
-<a href="https://x.com/AnnaCher___/status/2103571096549433425"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570995806375936/img/sleoZ_IcPyEwLMh-.jpg" alt="Sprites 广告平台宣传片" width="480"></a>
+<a href="https://x.com/AnnaCher___/status/2103571096549433425"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570995806375936/img/sleoZ_IcPyEwLMh-?format=webp&amp;name=small" alt="Sprites 广告平台宣传片" width="480"></a>
 
 [@AnnaCher___](https://x.com/AnnaCher___) · 2026-09-25 · **Claude Opus 5.5** · 🔖 13 · ▶ 1.8k · `详细规格` · Playwright · ffmpeg · Python
 
 循环产品宣传片：一个 UI 元素按 120 BPM 节拍走完 Sprites 投放流程，UI 音效用 numpy 合成。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Analyze http://sprites.ai and build a product promo from our own UI, not generic components.
@@ -2115,7 +2187,7 @@ Create a professional product launch video with motion graphics. You have access
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称这一版用了两条提示词，第二条要求换免版税歌曲、放慢节奏、更专业；第三次加上“Use GSAP”效果更好。</sub>
+<sub>素材: 品牌素材 · 这一版用了两条提示词，第二条要求换免版税歌曲、放慢节奏、更专业；第三次加上“Use GSAP”效果更好。</sub>
 
 [原帖 ↗](https://x.com/sachaarbonel/status/2103614797501673648)
 
@@ -2123,7 +2195,7 @@ Create a professional product launch video with motion graphics. You have access
 
 ### 用自己素材剪的网站宣传片
 
-<a href="https://x.com/andginja/status/2103492000733618685"><img src="https://pbs.twimg.com/amplify_video_thumb/2103491185536806912/img/KgKs1S58QtAznGGw.jpg" alt="用自己素材剪的网站宣传片" width="480"></a>
+<a href="https://x.com/andginja/status/2103492000733618685"><img src="https://pbs.twimg.com/amplify_video_thumb/2103491185536806912/img/KgKs1S58QtAznGGw?format=webp&amp;name=small" alt="用自己素材剪的网站宣传片" width="480"></a>
 
 [@andginja](https://x.com/andginja) · 2026-09-25 · **Claude Opus 5.5** · 🔖 11 · ▶ 967 · `一句话`
 
@@ -2242,7 +2314,7 @@ unreadable frames before delivering it. The goal is a memorable showreel, not a 
 
 ### 可替换项目名的作品集提示词
 
-<a href="https://x.com/en______ra/status/2104035188061986980"><img src="https://pbs.twimg.com/amplify_video_thumb/2104034731428134912/img/EZIS3LohWGDN972X.jpg" alt="可替换项目名的作品集提示词" width="480"></a>
+<a href="https://x.com/en______ra/status/2104035188061986980"><img src="https://pbs.twimg.com/amplify_video_thumb/2104034731428134912/img/EZIS3LohWGDN972X?format=webp&amp;name=small" alt="可替换项目名的作品集提示词" width="480"></a>
 
 [@en______ra](https://x.com/en______ra) · 2026-09-27 · **Claude Opus 5.5** · 🔖 10 · ▶ 694 · `模板`
 
@@ -2270,7 +2342,7 @@ make a dynamic 15-second motion graphics video for RedSeed AI (Replace with your
 
 经期 App 宣传片，只用 JavaScript、Playwright 和 FFmpeg，参考现有视频和截图。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Dentro da pasta do flora tem uma outra pasta chamada "ads" com videos e prints do Flora(Caso queira usar como referencia).
@@ -2304,7 +2376,7 @@ https://apps.apple.com/pt/app/flora-calend%C3%A1rio-menstrual/id6789702093
 
 Bold Video 的 SaaS 发布片，套用作品集提示词，附 10 张品牌海报和 Claude Design 画板。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a dynamic 20-second motion graphics video that shows what an incredible
@@ -2361,7 +2433,7 @@ make a 20-second motion graphics manifesto for DreamFort: "superintelligence sho
 
 ### Alan AI 品牌动效短片
 
-<a href="https://x.com/prasad_pilla/status/2103728953785496049"><img src="https://pbs.twimg.com/amplify_video_thumb/2103727928219664384/img/i8FNJz3YQ_06sEEo.jpg" alt="Alan AI 品牌动效短片" width="480"></a>
+<a href="https://x.com/prasad_pilla/status/2103728953785496049"><img src="https://pbs.twimg.com/amplify_video_thumb/2103727928219664384/img/i8FNJz3YQ_06sEEo?format=webp&amp;name=small" alt="Alan AI 品牌动效短片" width="480"></a>
 
 [@prasad_pilla](https://x.com/prasad_pilla) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 3.4k · `一句话`
 
@@ -2387,7 +2459,7 @@ make a dynamic 15 second motion graphics video that shows what an incredible mot
 
 ### /brag skill 产品演示
 
-<a href="https://x.com/VisheshBaghell/status/2103772327146119508"><img src="https://pbs.twimg.com/amplify_video_thumb/2103772214030159872/img/rlcTb1Zmnk9oc24H.jpg" alt="/brag skill 产品演示" width="480"></a>
+<a href="https://x.com/VisheshBaghell/status/2103772327146119508"><img src="https://pbs.twimg.com/amplify_video_thumb/2103772214030159872/img/rlcTb1Zmnk9oc24H?format=webp&amp;name=small" alt="/brag skill 产品演示" width="480"></a>
 
 [@VisheshBaghell](https://x.com/VisheshBaghell) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 2.2k · `一句话`
 
@@ -2405,7 +2477,7 @@ build me a product demo for my site using /brag skill. make sure to emphasize on
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一小时内做完。</sub>
+<sub>素材: 品牌素材 · 一小时内做完。</sub>
 
 [原帖 ↗](https://x.com/VisheshBaghell/status/2103772327146119508)
 
@@ -2469,7 +2541,7 @@ The video must be super smooth, render at 60fps. Use motion blur on text between
 
 </details>
 
-<sub>素材: 截图, Logo · Effort: max</sub>
+<sub>素材: 截图, Logo · 推理强度: max</sub>
 
 [原帖 ↗](https://x.com/KingOKings/status/2103874453687992769) · 提示词发在[这条回复](https://x.com/KingOKings/status/2103874455973835071)里。
 
@@ -2477,13 +2549,13 @@ The video must be super smooth, render at 60fps. Use motion blur on text between
 
 ### Bento.surf 产品视频
 
-<a href="https://x.com/bizibeast/status/2103696876130505124"><img src="https://pbs.twimg.com/amplify_video_thumb/2103696725949206529/img/M9lTbC9byRlZdu0D.jpg" alt="Bento.surf 产品视频" width="480"></a>
+<a href="https://x.com/bizibeast/status/2103696876130505124"><img src="https://pbs.twimg.com/amplify_video_thumb/2103696725949206529/img/M9lTbC9byRlZdu0D?format=webp&amp;name=small" alt="Bento.surf 产品视频" width="480"></a>
 
 [@bizibeast](https://x.com/bizibeast) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 770 · `一句话`
 
 40 秒产品视频：Opus 先调研网站，再围绕它做一支动效展示片。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Research http://Bento.surf. Make a dynamic 40-second motion graphics video on http://Bento.surf that shows what an incredible motion designer you are. like it's your showreel - Go all out.
@@ -2503,7 +2575,7 @@ Research http://Bento.surf. Make a dynamic 40-second motion graphics video on ht
 
 ### LINUX DO 社区宣传片
 
-<a href="https://linux.do/t/topic/2953805"><img src="https://i0.hdslb.com/bfs/archive/06cb0833a832cd2ece7fcd0fcc8639caa27e42cc.jpg" alt="LINUX DO 社区宣传片" width="480"></a>
+<a href="https://linux.do/t/topic/2953805"><img src="https://i0.hdslb.com/bfs/archive/06cb0833a832cd2ece7fcd0fcc8639caa27e42cc.jpg@672w.webp" alt="LINUX DO 社区宣传片" width="480"></a>
 
 @czm (LINUX DO) · 2026-09-26 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.5k · `一句话`
 
@@ -2521,33 +2593,69 @@ Make me a promo film for Linuxdo, including sound effects and music. You can use
 
 </details>
 
-<sub>作者称约 800 万 token（含缓存命中），耗时一个小时左右。</sub>
+<sub>约 800 万 token（含缓存命中），耗时一个小时左右。</sub>
 
 [原帖 ↗](https://linux.do/t/topic/2953805) · [观看视频 ↗](https://www.bilibili.com/video/BV1AQhX6TEjZ)
 
 ---
 
-### GravityDEX 联动五条悟
+### HyperFrames 预告模板
 
-[@MicheleHarmonic](https://x.com/MicheleHarmonic) · 2026-09-24 · **Claude Opus 5.5** · 🔖 5 · ▶ 2.1k · `一句话`
+[@Bob_zaimu](https://x.com/Bob_zaimu) · 2026-09-27 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.9k · `模板` · HyperFrames
 
-38 秒燃向剪辑，把 GravityDEX 品牌和动漫角色五条悟放在一起，一句话提示词生成。
+可复用的 HyperFrames 活动预告模板，30 秒 1920×1080：先提问，再出分镜和配乐待确认，最后渲染。
+
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会安装依赖、会访问网址。
 
 ```text
-Make a GravityDEX x Gojo Satoru edit that goes hard
+あなたは告知動画のディレクターです。HyperFrames（npx hyperframes）で、30秒・1920×1080・ナレーションなしの告知動画を、私と会話しながら作ってください。
+
+■進め方
+1. まず私に1つずつ質問して内容を集める（何の告知か／伝えたい一言／タイトル／日時（年も）／参加方法と申込み先／登壇者／特典／ロゴ（透過PNG推奨）／伏せたいこと）。分からないことは作らずに聞く。
+2. そろったら10場面前後の絵コンテ（storyboard.html）を作ってファイルリンクで見せ、OpenTracks（http://opentracks.com）から「かっこいい・盛り上がる」BGM候補を3曲、試聴リンク付きで出す。私がOKするまで制作しない。
+3. OK後に制作。BGMの一番盛り上がる頭を「問い」の場面に合わせ、切り替えを拍にそろえる。BGMは背景でうっすら。lint・checkを通し、コマ一覧を自分の目で確かめてから書き出す。
+4. 完成MP4と、完成画面入りの絵コンテをリンクで渡す。BGMの山が合っているか、耳での確認を私に頼む。
+
+■デザイン（毎回これで）
+・濃紺 #0B1024 の背景に、紙色 #F2EFE8 の場面を2つ挟む
+・ゴールド #FFC940＝望ましい側・日付／マゼンタ #E0367F＝否定／シアン #5CE1E6＝全編を通る1本の線（仕切り→下線→打ち消し線→最後の枠）
+・見出し Noto Sans JP 900（使う文字だけ埋め込む）、数字 Archivo Black、ラベル JetBrains Mono、英字の差し色 Instrument Serif Italic
+・四隅にトンボ・場面番号・タイムコード・日時、下端に進行バー
+・演出：1語ずつ組み上げて大きくドン／左右の対比とvs／デザインツール風の選択枠／集中線で問い／打ち消し線／数字のカウント（中身は「？」で伏せる）／マーカー線／タイトルは長めに静止／斜めの帯と紙吹雪／最後に日付ドン
+・流れ：断言→対立→問い→通説の否定→答えの予告（伏せる）→タイトル→登壇者と参加方法→特典→日付
+
+■約束
+答えは言いすぎず、当日への期待で終える。写真・ロゴは私が渡したものだけ使う。BGM・効果音のダウンロードは私が選んでから。投稿は私がする。
 ```
 
 <details><summary>中文译文</summary>
 
 ```text
-做一个够带劲的 GravityDEX x 五条悟剪辑
+你是一支活动预告视频的导演。请用 HyperFrames（npx hyperframes），一边和我对话，一边做一支 30 秒、1920×1080、没有旁白的预告视频。
+
+■流程
+1. 先一次问我一个问题，收集内容（预告什么／最想传达的一句话／标题／日期时间（含年份）／参加方式和报名入口／演讲嘉宾／福利／logo（建议透明 PNG）／想保密的内容）。不知道的就问，不要自己编。
+2. 信息齐了以后，做一份 10 个场景左右的分镜（storyboard.html），用文件链接给我看，并从 OpenTracks（http://opentracks.com）挑 3 首「帅气、带劲」的 BGM 候选，附试听链接。我说 OK 之前不要开始制作。
+3. OK 后开始制作。把 BGM 最高潮的开头对齐到「提问」那一场，切换卡在节拍上。BGM 在背景里淡淡地放。通过 lint 和 check，亲眼检查一遍帧列表之后再导出。
+4. 用链接交付成品 MP4 和放入成品画面的分镜。请我用耳朵确认 BGM 的高潮有没有对上。
+
+■设计（每次都用这套）
+・深藏青 #0B1024 背景，中间穿插 2 个纸色 #F2EFE8 的场景
+・金色 #FFC940＝理想的一方・日期／洋红 #E0367F＝否定／青色 #5CE1E6＝贯穿全片的一条线（分隔线→下划线→删除线→最后的边框）
+・标题用 Noto Sans JP 900（只嵌入用到的字），数字用 Archivo Black，标签用 JetBrains Mono，英文点缀用 Instrument Serif Italic
+・四角放裁切标记、场景编号、时间码、日期时间，底边放进度条
+・演出：逐词拼出再大字砸出／左右对比和 vs／设计工具风格的选框／用集中线打出提问／删除线／数字滚动计数（内容用「？」遮住）／马克笔划线／标题停留久一点／斜向色带和彩纸／最后日期砸出
+・节奏：断言→对立→提问→否定常识→预告答案（保密）→标题→嘉宾和参加方式→福利→日期
+
+■约定
+答案不要说太多，以对活动当天的期待收尾。照片和 logo 只用我给的。BGM 和音效等我选好再下载。发布由我来做。
 ```
 
 </details>
 
-<sub>素材: 品牌素材</sub>
+<sub>素材: Logo, 图片</sub>
 
-[原帖 ↗](https://x.com/MicheleHarmonic/status/2103111448352244175)
+[原帖 ↗](https://x.com/Bob_zaimu/status/2104078753085395184) · 提示词发在[这条回复](https://x.com/Bob_zaimu/status/2104081236881006606)里。
 
 ---
 
@@ -2557,7 +2665,7 @@ Make a GravityDEX x Gojo Satoru edit that goes hard
 
 作品集提示词的公司版：给基础设施公司 Alchemy 做的 15 秒动效，在空目录的 Claude Code 里跑。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for the infra company https://alchemy.com, go all out!
@@ -2601,13 +2709,13 @@ Create a high energy launch video, showing live stats from the website, show tha
 
 ---
 
-### 作品集网站片头，配乐自带
+### 阅读服务 Folio 片头，配乐自带
 
 [@BogdanDragomir](https://x.com/BogdanDragomir) · 2026-09-27 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.8k · `一句话`
 
-作品集建站工具的 15 秒片头，配乐也由 Opus 自己写，画面和音乐同步，没用其他工具。
+阅读服务 Folio（myfolio.so）的 15 秒片头：把转发的邮件订阅和收藏的文章汇成一期小刊，送到电子阅读器上。配乐也由 Opus 自己写，画面和音乐同步，没用其他工具。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Create an intro for https://myfolio.so highlighting what it does.
@@ -2651,7 +2759,7 @@ Make me an Ad for Quick Elements. Go ALL OUT. design me something will blow the 
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称跑了 1.5 小时。</sub>
+<sub>素材: 品牌素材 · 跑了 1.5 小时。</sub>
 
 [原帖 ↗](https://x.com/deweytn/status/2102787822855893072)
 
@@ -2675,7 +2783,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible wor
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称只用了 11 分钟。</sub>
+<sub>素材: 品牌素材 · 只用了 11 分钟。</sub>
 
 [原帖 ↗](https://x.com/Astrodevil_/status/2103600734017392708)
 
@@ -2683,7 +2791,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible wor
 
 ### 自我审查的作品集动效片
 
-<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835493410693120/img/lA17ZvStdM8s6Za8.jpg" alt="自我审查的作品集动效片" width="480"></a>
+<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835493410693120/img/lA17ZvStdM8s6Za8?format=webp&amp;name=small" alt="自我审查的作品集动效片" width="480"></a>
 
 [@heyiammallik](https://x.com/heyiammallik) · 2026-09-26 · **Claude Opus 5.5** · 🔖 4 · ▶ 409 · `短描述`
 
@@ -2747,7 +2855,7 @@ make a modern slick and punchy video for sherwood protocol. feel free to take br
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次生成。</sub>
+<sub>素材: 品牌素材 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/imthatcarlos/status/2102849219388133592)
 
@@ -2755,7 +2863,7 @@ make a modern slick and punchy video for sherwood protocol. feel free to take br
 
 ### Perceptron 发布预热片
 
-<a href="https://x.com/Subraiz24/status/2104089865537331298"><img src="https://pbs.twimg.com/amplify_video_thumb/2104089823510437888/img/kfbYSWI-LJhjPVuq.jpg" alt="Perceptron 发布预热片" width="480"></a>
+<a href="https://x.com/Subraiz24/status/2104089865537331298"><img src="https://pbs.twimg.com/amplify_video_thumb/2104089823510437888/img/kfbYSWI-LJhjPVuq?format=webp&amp;name=small" alt="Perceptron 发布预热片" width="480"></a>
 
 [@Subraiz24](https://x.com/Subraiz24) · 2026-09-27 · **Claude Opus 5.5** · 🔖 3 · ▶ 575 · `短描述`
 
@@ -2773,7 +2881,7 @@ You are a world class motion designer and you need to make a 15 second release/h
 
 </details>
 
-<sub>作者称用时 10 分钟。</sub>
+<sub>用时 10 分钟。</sub>
 
 [原帖 ↗](https://x.com/Subraiz24/status/2104089865537331298) · 提示词发在[这条回复](https://x.com/Subraiz24/status/2104089866996994209)里。
 
@@ -2805,7 +2913,7 @@ make a dynamic 15-second motion graphics video for AIsa. Go all out.
 
 ### Ren 应用发布动效片
 
-<a href="https://x.com/macrohou/status/2103545787875733862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103545006157889536/img/jwj0xW-2HarPPUqw.jpg" alt="Ren 应用发布动效片" width="480"></a>
+<a href="https://x.com/macrohou/status/2103545787875733862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103545006157889536/img/jwj0xW-2HarPPUqw?format=webp&amp;name=small" alt="Ren 应用发布动效片" width="480"></a>
 
 [@macrohou](https://x.com/macrohou) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 629 · `一句话`
 
@@ -2823,7 +2931,7 @@ make a dynamic 15-second motion graphics video for AIsa. Go all out.
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称每出一版都让它超越上一版（“Show me your full capabilities”“Make it the best one yet”）。</sub>
+<sub>素材: 品牌素材 · 每出一版都让它超越上一版（“Show me your full capabilities”“Make it the best one yet”）。</sub>
 
 [原帖 ↗](https://x.com/macrohou/status/2103545787875733862)
 
@@ -2855,9 +2963,9 @@ make the most impressive demo video for (company name)
 
 ### Reflex 品牌短片
 
-<a href="https://x.com/reflex_cloud/status/2103552840027304046"><img src="https://pbs.twimg.com/amplify_video_thumb/2103552536779141120/img/GxhY3z6FxpK20ymG.jpg" alt="Reflex 品牌短片" width="480"></a>
+<a href="https://x.com/abstract_pbc/status/2103552840027304046"><img src="https://pbs.twimg.com/amplify_video_thumb/2103552536779141120/img/GxhY3z6FxpK20ymG?format=webp&amp;name=small" alt="Reflex 品牌短片" width="480"></a>
 
-[@reflex_cloud](https://x.com/reflex_cloud) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 407 · `短描述`
+[@abstract_pbc](https://x.com/abstract_pbc) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 407 · `短描述`
 
 为 Reflex 做的 15 秒品牌短片：第一秒抓人，文字、图形、运镜轮番上，还要求 Opus 从零挑选工具。
 
@@ -2879,7 +2987,7 @@ Make it promote our brand, reflex. inc. Proceed as if you were starting with zer
 
 <sub>素材: 品牌素材</sub>
 
-[原帖 ↗](https://x.com/reflex_cloud/status/2103552840027304046)
+[原帖 ↗](https://x.com/abstract_pbc/status/2103552840027304046)
 
 ---
 
@@ -2889,7 +2997,7 @@ Make it promote our brand, reflex. inc. Proceed as if you were starting with zer
 
 用 Remotion 做的 90–100 秒个人网站短片，真实页面截图放进浏览器和手机框，按 120 BPM 卡点。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a showreel-style motion graphics video for my portfolio website, http://sholajegede.com, using Remotion. It should show what I do as a developer relations engineer, like a showreel for my résumé.
@@ -2923,13 +3031,13 @@ Make a showreel-style motion graphics video for my portfolio website, http://sho
 
 ### 语言学习 App 讲解视频
 
-<a href="https://x.com/1stnoel_/status/2103247530259603851"><img src="https://pbs.twimg.com/amplify_video_thumb/2103246862220140546/img/zmtKlwtnHyEMr5AY.jpg" alt="语言学习 App 讲解视频" width="480"></a>
+<a href="https://x.com/1stnoel_/status/2103247530259603851"><img src="https://pbs.twimg.com/amplify_video_thumb/2103246862220140546/img/zmtKlwtnHyEMr5AY?format=webp&amp;name=small" alt="语言学习 App 讲解视频" width="480"></a>
 
 [@1stnoel_](https://x.com/1stnoel_) · 2026-09-24 · **Claude Opus 5.5** · 🔖 3 · ▶ 459 · `一句话` · TTS
 
 一分钟讲解视频，介绍作者做的阅读式语言学习 App，配合成语音旁白。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a 1-minute educational video about https://readsotto.app/ with synthesized voice narration.
@@ -2975,7 +3083,7 @@ Prompt 2: "now apply it"
 
 ### Distilbook 产品讲解
 
-<a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="https://pbs.twimg.com/amplify_video_thumb/2103486232395444224/img/rB2EKRCXBv4Lwg2m.jpg" alt="Distilbook 产品讲解" width="480"></a>
+<a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="https://pbs.twimg.com/amplify_video_thumb/2103486232395444224/img/rB2EKRCXBv4Lwg2m?format=webp&amp;name=small" alt="Distilbook 产品讲解" width="480"></a>
 
 [@sudo_kiran](https://x.com/sudo_kiran) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 673 · `一句话`
 
@@ -3025,7 +3133,7 @@ make  1 dynamic 15-second motion graphics video that shows what an incredible mo
 
 ### org2html 动效宣传片
 
-[@kyonax_on_tech](https://x.com/kyonax_on_tech) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 263 · `短描述`
+[@kyonax](https://x.com/kyonax) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 263 · `短描述`
 
 15 秒动效宣传片，介绍作者的 org2html 项目，在简历作品集提示词后补了用例、流程、ASCII logo。
 
@@ -3045,9 +3153,9 @@ Make sure to showcase properly the usecases, the flow, properly show everything 
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称一次成型、没有迭代，用量不到 200 美元订阅额度的 1%。</sub>
+<sub>素材: 品牌素材 · 一次成型、没有迭代，用量不到 200 美元订阅额度的 1%。</sub>
 
-[原帖 ↗](https://x.com/kyonax_on_tech/status/2103482598144049316)
+[原帖 ↗](https://x.com/kyonax/status/2103482598144049316)
 
 ---
 
@@ -3085,13 +3193,11 @@ steps are:
 
 ### Rynok Online 宣传片
 
-<a href="https://x.com/Mortid_X/status/2104001655587181052"><img src="https://pbs.twimg.com/amplify_video_thumb/2104000947181527040/img/wDWKTp9GTtiM88aH.jpg" alt="Rynok Online 宣传片" width="480"></a>
-
 [@Mortid_X](https://x.com/Mortid_X) · 2026-09-27 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.7k · `短描述`
 
 参考两段样片和应用截图，套用走红的作品集提示词，为 Rynok Online 做的 17 秒宣传片。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 References:
@@ -3129,7 +3235,7 @@ http://x.com/motion_conquest/status/2103510103622308152?s=20
 
 </details>
 
-<sub>素材: 参考视频, 截图 · 作者称写提示词用了 1 分钟，生成视频用了 60 分钟。</sub>
+<sub>素材: 参考视频, 截图 · 写提示词用了 1 分钟，生成视频用了 60 分钟。</sub>
 
 [原帖 ↗](https://x.com/Mortid_X/status/2104001655587181052) · 提示词发在[这条回复](https://x.com/Mortid_X/status/2104001659055596004)里。
 
@@ -3137,13 +3243,13 @@ http://x.com/motion_conquest/status/2103510103622308152?s=20
 
 ### Octostudio 宣传片
 
-<a href="https://x.com/DesignByFusun/status/2103672001206559069"><img src="https://pbs.twimg.com/amplify_video_thumb/2103671886827712512/img/-A9Jsbj95Y2S0oCM.jpg" alt="Octostudio 宣传片" width="480"></a>
+<a href="https://x.com/DesignByFusun/status/2103672001206559069"><img src="https://pbs.twimg.com/amplify_video_thumb/2103671886827712512/img/-A9Jsbj95Y2S0oCM?format=webp&amp;name=small" alt="Octostudio 宣传片" width="480"></a>
 
 [@DesignByFusun](https://x.com/DesignByFusun) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 407 · `一句话`
 
 把作品集提示词指向一个网址，得到 octostudio.co 的 15 秒动效短片，作者没做插画和剪辑。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a dynamic 15-second motion graphics video about https://octostudio.co that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
@@ -3219,7 +3325,7 @@ Make a dynamic 15-second motion graphics video that shows why [your product] is 
 
 给一个网址，让 Opus 5.5 使出全部本事，做出 15 秒网站宣传动效。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL OUT and make the most badass video you possibly can use everything you've got.
@@ -3241,13 +3347,13 @@ Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL
 
 ### 模拟日常消费的竖屏产品片
 
-<a href="https://x.com/felipemoller/status/2103846311149936736"><img src="https://pbs.twimg.com/amplify_video_thumb/2103846156685979648/img/a4gC5AH5tIZe1EWy.jpg" alt="模拟日常消费的竖屏产品片" width="480"></a>
+<a href="https://x.com/felipemoller/status/2103846311149936736"><img src="https://pbs.twimg.com/amplify_video_thumb/2103846156685979648/img/a4gC5AH5tIZe1EWy?format=webp&amp;name=small" alt="模拟日常消费的竖屏产品片" width="480"></a>
 
 [@felipemoller](https://x.com/felipemoller) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 296 · `短描述` · Playwright · ffmpeg
 
 9:16 竖版 30 秒产品片，模拟超市、加油站、餐厅消费，只用 JS、Playwright、FFmpeg。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e impactante para meu produto (https://lp.meuorbe.com.br). Quero que simule os gastos em estabelecimentos do dia a dia, como mercado, posto de gasolina e restaurante. 
@@ -3265,7 +3371,7 @@ Faça no formato 9:16.
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称不止用了一个提示词，这里是基础版。</sub>
+<sub>素材: 品牌素材 · 不止用了一个提示词，这里是基础版。</sub>
 
 [原帖 ↗](https://x.com/felipemoller/status/2103846311149936736) · 提示词发在[这条回复](https://x.com/felipemoller/status/2103847070419546556)里。
 
@@ -3273,13 +3379,13 @@ Faça no formato 9:16.
 
 ### 先读网站再做的产品展示片
 
-<a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="https://pbs.twimg.com/amplify_video_thumb/2103733769098481664/img/lE4_GCWf-9o8cqV5.jpg" alt="先读网站再做的产品展示片" width="480"></a>
+<a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="https://pbs.twimg.com/amplify_video_thumb/2103733769098481664/img/lE4_GCWf-9o8cqV5?format=webp&amp;name=small" alt="先读网站再做的产品展示片" width="480"></a>
 
 [@lester_tyy](https://x.com/lester_tyy) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 185 · `一句话` · Remotion
 
 Opus 5.5 先研究网站怎么用，再用 Remotion 做出 76 秒的产品展示视频。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Study how this https://experiments.cloudjoi.com works and use Remotion to make a product showcase video.
@@ -3325,7 +3431,7 @@ Make a ODATANO edit that goes hard
 
 ### Tron 游戏自制预告片
 
-<a href="https://x.com/0xRathi/status/2102986585004511319"><img src="https://pbs.twimg.com/amplify_video_thumb/2102986032291729408/img/D7p1sJ5gkBD803tp.jpg" alt="Tron 游戏自制预告片" width="480"></a>
+<a href="https://x.com/0xRathi/status/2102986585004511319"><img src="https://pbs.twimg.com/amplify_video_thumb/2102986032291729408/img/D7p1sJ5gkBD803tp?format=webp&amp;name=small" alt="Tron 游戏自制预告片" width="480"></a>
 
 [@0xRathi](https://x.com/0xRathi) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 536 · `一句话`
 
@@ -3353,7 +3459,7 @@ make a Tron game.
 
 60 秒 SaaS 产品发布视频，推特上常见的动态图形风格，产品信息和素材由 Opus 自己从官网抓取。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 I want you to create a highly professional SaaS product launch video for Slideforge. You can find its details in https://slideforge.io. Pick that, and then make sure to get actual assets and images and all of that stuff from the internet. Turn it into these typical, very professionally edited, motion-graphics-styled product launch videos that you see people making on Twitter when they launch new SaaS products (which are showing off the features, the benefits, and all of these things).
@@ -3375,7 +3481,7 @@ I want you to create a highly professional SaaS product launch video for Slidefo
 
 ### 30 秒项目路演视频
 
-<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="https://pbs.twimg.com/amplify_video_thumb/2103856910231388160/img/EWTi3mrYLllRDN5H.jpg" alt="30 秒项目路演视频" width="480"></a>
+<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="https://pbs.twimg.com/amplify_video_thumb/2103856910231388160/img/EWTi3mrYLllRDN5H?format=webp&amp;name=small" alt="30 秒项目路演视频" width="480"></a>
 
 [@SPEARwtf](https://x.com/SPEARwtf) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 323 · `一句话`
 
@@ -3399,11 +3505,11 @@ Create a 30sec pitch video for @chaindotwtf
 
 ---
 
-### 推理创业公司的宣传片
+### 房产经纪客户跟进工具 LeadWing 的宣传片
 
 [@lepadev](https://x.com/lepadev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 24.8k · `一句话`
 
-30 秒的推理创业公司宣传片，节奏利落，不用视频生成模型，也不装额外的库。
+30 秒宣传片，节奏利落，推广面向独立房产经纪的客户跟进工具 LeadWing：先看客户一个个没了音讯，再看用对方语言写好的跟进消息。不用视频生成模型，也不装额外的库。
 
 ```text
 make a modern slick and punchy video for a modern startup that works on inference
@@ -3421,79 +3527,21 @@ no video gen model, no additional libraries.
 
 </details>
 
+<sub>视频宣传的是 LeadWing，作者公开的提示词里并没有提到它。</sub>
+
 [原帖 ↗](https://x.com/lepadev/status/2103101681806475414) · 提示词发在[这条回复](https://x.com/lepadev/status/2103105157265592471)里。
-
----
-
-### HyperFrames 预告模板
-
-[@Bob_zaimu](https://x.com/Bob_zaimu) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 449 · `模板` · HyperFrames
-
-可复用的 HyperFrames 活动预告模板，30 秒 1920×1080：先提问，再出分镜和配乐待确认，最后渲染。
-
-> ⚠ 交给代理之前先看一眼：这条提示词会安装依赖、会访问网址。
-
-```text
-あなたは告知動画のディレクターです。HyperFrames（npx hyperframes）で、30秒・1920×1080・ナレーションなしの告知動画を、私と会話しながら作ってください。
-
-■進め方
-1. まず私に1つずつ質問して内容を集める（何の告知か／伝えたい一言／タイトル／日時（年も）／参加方法と申込み先／登壇者／特典／ロゴ（透過PNG推奨）／伏せたいこと）。分からないことは作らずに聞く。
-2. そろったら10場面前後の絵コンテ（storyboard.html）を作ってファイルリンクで見せ、OpenTracks（http://opentracks.com）から「かっこいい・盛り上がる」BGM候補を3曲、試聴リンク付きで出す。私がOKするまで制作しない。
-3. OK後に制作。BGMの一番盛り上がる頭を「問い」の場面に合わせ、切り替えを拍にそろえる。BGMは背景でうっすら。lint・checkを通し、コマ一覧を自分の目で確かめてから書き出す。
-4. 完成MP4と、完成画面入りの絵コンテをリンクで渡す。BGMの山が合っているか、耳での確認を私に頼む。
-
-■デザイン（毎回これで）
-・濃紺 #0B1024 の背景に、紙色 #F2EFE8 の場面を2つ挟む
-・ゴールド #FFC940＝望ましい側・日付／マゼンタ #E0367F＝否定／シアン #5CE1E6＝全編を通る1本の線（仕切り→下線→打ち消し線→最後の枠）
-・見出し Noto Sans JP 900（使う文字だけ埋め込む）、数字 Archivo Black、ラベル JetBrains Mono、英字の差し色 Instrument Serif Italic
-・四隅にトンボ・場面番号・タイムコード・日時、下端に進行バー
-・演出：1語ずつ組み上げて大きくドン／左右の対比とvs／デザインツール風の選択枠／集中線で問い／打ち消し線／数字のカウント（中身は「？」で伏せる）／マーカー線／タイトルは長めに静止／斜めの帯と紙吹雪／最後に日付ドン
-・流れ：断言→対立→問い→通説の否定→答えの予告（伏せる）→タイトル→登壇者と参加方法→特典→日付
-
-■約束
-答えは言いすぎず、当日への期待で終える。写真・ロゴは私が渡したものだけ使う。BGM・効果音のダウンロードは私が選んでから。投稿は私がする。
-```
-
-<details><summary>中文译文</summary>
-
-```text
-你是一支活动预告视频的导演。请用 HyperFrames（npx hyperframes），一边和我对话，一边做一支 30 秒、1920×1080、没有旁白的预告视频。
-
-■流程
-1. 先一次问我一个问题，收集内容（预告什么／最想传达的一句话／标题／日期时间（含年份）／参加方式和报名入口／演讲嘉宾／福利／logo（建议透明 PNG）／想保密的内容）。不知道的就问，不要自己编。
-2. 信息齐了以后，做一份 10 个场景左右的分镜（storyboard.html），用文件链接给我看，并从 OpenTracks（http://opentracks.com）挑 3 首「帅气、带劲」的 BGM 候选，附试听链接。我说 OK 之前不要开始制作。
-3. OK 后开始制作。把 BGM 最高潮的开头对齐到「提问」那一场，切换卡在节拍上。BGM 在背景里淡淡地放。通过 lint 和 check，亲眼检查一遍帧列表之后再导出。
-4. 用链接交付成品 MP4 和放入成品画面的分镜。请我用耳朵确认 BGM 的高潮有没有对上。
-
-■设计（每次都用这套）
-・深藏青 #0B1024 背景，中间穿插 2 个纸色 #F2EFE8 的场景
-・金色 #FFC940＝理想的一方・日期／洋红 #E0367F＝否定／青色 #5CE1E6＝贯穿全片的一条线（分隔线→下划线→删除线→最后的边框）
-・标题用 Noto Sans JP 900（只嵌入用到的字），数字用 Archivo Black，标签用 JetBrains Mono，英文点缀用 Instrument Serif Italic
-・四角放裁切标记、场景编号、时间码、日期时间，底边放进度条
-・演出：逐词拼出再大字砸出／左右对比和 vs／设计工具风格的选框／用集中线打出提问／删除线／数字滚动计数（内容用「？」遮住）／马克笔划线／标题停留久一点／斜向色带和彩纸／最后日期砸出
-・节奏：断言→对立→提问→否定常识→预告答案（保密）→标题→嘉宾和参加方式→福利→日期
-
-■约定
-答案不要说太多，以对活动当天的期待收尾。照片和 logo 只用我给的。BGM 和音效等我选好再下载。发布由我来做。
-```
-
-</details>
-
-<sub>素材: Logo, 图片</sub>
-
-[原帖 ↗](https://x.com/Bob_zaimu/status/2104081236881006606)
 
 ---
 
 ### 指向产品网站的作品集提示词
 
-<a href="https://x.com/0xScoffie/status/2103779700954779830"><img src="https://pbs.twimg.com/amplify_video_thumb/2103779072488755200/img/q1aAPYfIDJYktaZW.jpg" alt="指向产品网站的作品集提示词" width="480"></a>
+<a href="https://x.com/0xScoffie/status/2103779700954779830"><img src="https://pbs.twimg.com/amplify_video_thumb/2103779072488755200/img/q1aAPYfIDJYktaZW?format=webp&amp;name=small" alt="指向产品网站的作品集提示词" width="480"></a>
 
 [@0xScoffie](https://x.com/0xScoffie) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 401 · `一句话`
 
 在简历作品集提示词末尾加上 aluta.ke 网址，生成 15 秒网站宣传动效。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. it should be about https://aluta.ke/
@@ -3519,7 +3567,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 Orglet 应用的 30 秒宣传片。Claude Code 先安装并试用应用，再把理解到的功能做成动效片。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Open the Orglet app on this computer (install it from http://orglet.codepawl.com if it isn't there) and use it for a while until you understand what it does, then make a dynamic 30 second motion graphics video about it that shows what an incredible motion designer you are, like it's your showreel, go all out.
@@ -3565,7 +3613,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### 投资平台宣传片
 
-<a href="https://x.com/rammanq/status/2103788796022034553"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788749343617024/img/7ApS2rfAZSFxWtuP.jpg" alt="投资平台宣传片" width="480"></a>
+<a href="https://x.com/rammanq/status/2103788796022034553"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788749343617024/img/7ApS2rfAZSFxWtuP?format=webp&amp;name=small" alt="投资平台宣传片" width="480"></a>
 
 [@rammanq](https://x.com/rammanq) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 250 · `一句话`
 
@@ -3607,7 +3655,7 @@ make a dynamic 20-second motion graphics video for my newsletter that shows what
 
 </details>
 
-<sub>Effort: medium</sub>
+<sub>推理强度: medium</sub>
 
 [原帖 ↗](https://x.com/KangarooHere/status/2103617278671818789)
 
@@ -3615,7 +3663,7 @@ make a dynamic 20-second motion graphics video for my newsletter that shows what
 
 ### 开源 PPTX 工具宣传片
 
-<a href="https://x.com/feiflow/status/2104039666093572362"><img src="https://pbs.twimg.com/amplify_video_thumb/2104039167982219264/img/eH_xgqdD7sYz1gin.jpg" alt="开源 PPTX 工具宣传片" width="480"></a>
+<a href="https://x.com/feiflow/status/2104039666093572362"><img src="https://pbs.twimg.com/amplify_video_thumb/2104039167982219264/img/eH_xgqdD7sYz1gin?format=webp&amp;name=small" alt="开源 PPTX 工具宣传片" width="480"></a>
 
 [@feiflow](https://x.com/feiflow) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 248 · `一句话`
 
@@ -3641,7 +3689,7 @@ I need to promote deckuse, help me make an animated video with sound effects and
 
 ### 邮箱验证工具 SaaS 宣传片
 
-<a href="https://x.com/KmAsiff/status/2103810247131549880"><img src="https://pbs.twimg.com/amplify_video_thumb/2103810053266710528/img/AOKxdAhs2r6_lmUo.jpg" alt="邮箱验证工具 SaaS 宣传片" width="480"></a>
+<a href="https://x.com/KmAsiff/status/2103810247131549880"><img src="https://pbs.twimg.com/amplify_video_thumb/2103810053266710528/img/AOKxdAhs2r6_lmUo?format=webp&amp;name=small" alt="邮箱验证工具 SaaS 宣传片" width="480"></a>
 
 [@KmAsiff](https://x.com/KmAsiff) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 205 · `短描述`
 
@@ -3673,7 +3721,7 @@ i want you to make it really modern and saas style. inspiration is yc videos and
 
 瑞克和莫蒂画风的 30–60 秒产品宣传片：一集劫案或冒险试播，取材产品文档，TTS 配音，限花 37 美元。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥、会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会用到密钥、会访问网址。
 
 ```text
 Create a pure javascript animation.
@@ -3723,7 +3771,7 @@ One more thing: max @MonidHQ  spend is 37 dollars
 
 ### 孔版印刷风工作室介绍
 
-<a href="https://x.com/rneayan/status/2103401006281441493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103400837309743104/img/aWk04-Af8Hgk0iAk.jpg" alt="孔版印刷风工作室介绍" width="480"></a>
+<a href="https://x.com/rneayan/status/2103401006281441493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103400837309743104/img/aWk04-Af8Hgk0iAk?format=webp&amp;name=small" alt="孔版印刷风工作室介绍" width="480"></a>
 
 [@rneayan](https://x.com/rneayan) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 336 · `一句话`
 
@@ -3749,7 +3797,7 @@ make about my studio with Risograph style
 
 ### 摩托车导航应用竖版宣传片
 
-<a href="https://x.com/Bilimfili1/status/2103743617848459762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103743327665373184/img/I7yPxCE-z--YfkqT.jpg" alt="摩托车导航应用竖版宣传片" width="480"></a>
+<a href="https://x.com/Bilimfili1/status/2103743617848459762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103743327665373184/img/I7yPxCE-z--YfkqT?format=webp&amp;name=small" alt="摩托车导航应用竖版宣传片" width="480"></a>
 
 [@Bilimfili1](https://x.com/Bilimfili1) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 2.6k · `短描述` · ElevenLabs
 
@@ -3817,7 +3865,7 @@ use this image only as a style/vibe refference image and create a Opus 5.5 launc
 
 ### 苹果发布会风一镜到底宣传片
 
-<a href="https://x.com/thejohnnyhuy/status/2104149058562506887"><img src="https://pbs.twimg.com/amplify_video_thumb/2104106386166812672/img/1tUQULvPIUI0K3WW.jpg" alt="苹果发布会风一镜到底宣传片" width="480"></a>
+<a href="https://x.com/thejohnnyhuy/status/2104149058562506887"><img src="https://pbs.twimg.com/amplify_video_thumb/2104106386166812672/img/1tUQULvPIUI0K3WW?format=webp&amp;name=small" alt="苹果发布会风一镜到底宣传片" width="480"></a>
 
 [@thejohnnyhuy](https://x.com/thejohnnyhuy) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 478 · `详细规格` · Playwright · ffmpeg · SVG · Canvas
 
@@ -3919,7 +3967,7 @@ Ask me for the inputs, then show me the beat map and 4 stills (open, glass, stag
 
 ### 软性植入 App 的故事动画
 
-<a href="https://x.com/Anilraok/status/2103087766662009118"><img src="https://pbs.twimg.com/amplify_video_thumb/2103086574787493888/img/woD58rR9joVjoX3I.jpg" alt="软性植入 App 的故事动画" width="480"></a>
+<a href="https://x.com/Anilraok/status/2103087766662009118"><img src="https://pbs.twimg.com/amplify_video_thumb/2103086574787493888/img/woD58rR9joVjoX3I?format=webp&amp;name=small" alt="软性植入 App 的故事动画" width="480"></a>
 
 [@Anilraok](https://x.com/Anilraok) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 175 · `一句话` · Three.js
 
@@ -3993,7 +4041,7 @@ Make Motiongraphic about my studio with Oscilloscope style
 
 ### 用真实截图做的创业公司宣传片
 
-<a href="https://x.com/zigapoto/status/2103746671591256286"><img src="https://pbs.twimg.com/amplify_video_thumb/2103746447338344448/img/9dTqELaECltAeA7f.jpg" alt="用真实截图做的创业公司宣传片" width="480"></a>
+<a href="https://x.com/zigapoto/status/2103746671591256286"><img src="https://pbs.twimg.com/amplify_video_thumb/2103746447338344448/img/9dTqELaECltAeA7f?format=webp&amp;name=small" alt="用真实截图做的创业公司宣传片" width="480"></a>
 
 [@zigapoto](https://x.com/zigapoto) · 2026-09-26 · **Claude Opus 5.5** · ♥ 6 · ▶ 237 · `短描述` · Playwright · ffmpeg
 
@@ -4011,7 +4059,7 @@ make a modern slick and punchy video for a startup that works on agentic analyti
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称没有手动修改，之后只追加了一次修改意见。</sub>
+<sub>素材: 品牌素材 · 没有手动修改，之后只追加了一次修改意见。</sub>
 
 [原帖 ↗](https://x.com/zigapoto/status/2103746671591256286) · 提示词发在[这条回复](https://x.com/zigapoto/status/2103746698660942208)里。
 
@@ -4059,7 +4107,7 @@ Make an animated clip about Tented's image gen capabilities where users ask for 
 
 </details>
 
-<sub>素材: 截图 · 作者称一次生成。</sub>
+<sub>素材: 截图 · 一次生成。</sub>
 
 [原帖 ↗](https://x.com/justincooperman/status/2103201167367188876)
 
@@ -4107,7 +4155,7 @@ make a dynamic motion graphics video about this project and its unique features 
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称并非一次成片，之后又通过多轮提示词做了调整。</sub>
+<sub>素材: 品牌素材 · 并非一次成片，之后又通过多轮提示词做了调整。</sub>
 
 [原帖 ↗](https://x.com/paukraft/status/2103766223133585863) · 提示词发在[这条回复](https://x.com/paukraft/status/2103766225775915138)里。
 
@@ -4139,13 +4187,13 @@ Create a motion design video of a slow-reveal transition. Draw the logo as a wir
 
 ### 土耳其语提示词做的应用宣传片
 
-<a href="https://x.com/cansincengiz_me/status/2103532681774424245"><img src="https://pbs.twimg.com/amplify_video_thumb/2103531878984675328/img/YjdaDNWipO2oGLJZ.jpg" alt="土耳其语提示词做的应用宣传片" width="480"></a>
+<a href="https://x.com/cansincengiz_me/status/2103532681774424245"><img src="https://pbs.twimg.com/amplify_video_thumb/2103531878984675328/img/YjdaDNWipO2oGLJZ?format=webp&amp;name=small" alt="土耳其语提示词做的应用宣传片" width="480"></a>
 
 [@cansincengiz_me](https://x.com/cansincengiz_me) · 2026-09-25 · **Claude Opus 5.5** · ♥ 2 · ▶ 139 · `一句话`
 
 用 Claude Code（xhigh）在项目目录跑土耳其语提示词，做出 lidlezz.app 的 15 秒宣传片。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 merak ediyorum ne kadar iyi bir hareketli grafik tasarımcısısın. Bunu bana kanıtlamak için 15 saniye sürecek bir hareketli grafik videosu istiyorum senden. Bu video http://lidlezz.app 'i tanıtacak ve x üzerinde 10.000 kişinin karşısına çıkacak. Elinden geleni yap
@@ -4159,7 +4207,7 @@ merak ediyorum ne kadar iyi bir hareketli grafik tasarımcısısın. Bunu bana k
 
 </details>
 
-<sub>素材: 品牌素材 · Effort: xhigh</sub>
+<sub>素材: 品牌素材 · 推理强度: xhigh</sub>
 
 [原帖 ↗](https://x.com/cansincengiz_me/status/2103532681774424245)
 
@@ -4186,30 +4234,6 @@ make a dynamic 15-second motion graphics video promo about gene spectra, use ass
 <sub>素材: 品牌素材</sub>
 
 [原帖 ↗](https://x.com/madebyjmayala/status/2103578285892649220)
-
----
-
-### 按脚本生成 JS 卡通广告
-
-[@Lucas_IA_](https://x.com/Lucas_IA_) · 2026-09-24 · **Claude Opus 5.5** · ♥ 1 · ▶ 1.1k · `模板` · HyperFrames · ElevenLabs · Whisper · Suno
-
-按脚本出 JS 卡通广告，依赖作者自建的 skill：ElevenLabs 配音，HyperFrames 渲染。
-
-```text
-Fais-moi une ad au format cartoon JS pour [marque]. Voici le script : [colle ton script]
-```
-
-<details><summary>中文译文</summary>
-
-```text
-帮我给 [品牌] 做一支 cartoon JS 格式的广告。脚本如下：[粘贴你的脚本]
-```
-
-</details>
-
-<sub>素材: 脚本, 品牌素材</sub>
-
-[原帖 ↗](https://x.com/Lucas_IA_/status/2103152108224573507)
 
 ---
 
@@ -4243,7 +4267,7 @@ Create a product launch video for ocrX Android app.
 
 DataGran 的 57 秒产品演示视频，跟着一个用户从投 ChatGPT 广告、看归因、接语音智能体走到数据分析。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 I Want you to make a modern slick and punchy video for http://datagran.io with an example of a user creating a chatgpt ads campaign, then connecting their metrics, understanding attribution, then connecting a voice agent to it, the agent responding, then doing follow up, adding humans in the loop and then providing analytics.
@@ -4265,7 +4289,7 @@ I Want you to make a modern slick and punchy video for http://datagran.io with a
 
 ### 手绘拼贴风「关于我们」动画
 
-<a href="https://x.com/TomAndrieu96707/status/2103411144899875264"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410538109657088/img/7BIvM6cMaWdjVLUr.jpg" alt="手绘拼贴风「关于我们」动画" width="480"></a>
+<a href="https://x.com/TomAndrieu96707/status/2103411144899875264"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410538109657088/img/7BIvM6cMaWdjVLUr?format=webp&amp;name=small" alt="手绘拼贴风「关于我们」动画" width="480"></a>
 
 [@TomAndrieu96707](https://x.com/TomAndrieu96707) · 2026-09-25 · **Claude Opus 5.5** · ♥ 1 · ▶ 198 · `一句话`
 
@@ -4283,7 +4307,7 @@ Create a pure javascript animation. 30s-60s whimsical hand drawn collage style w
 
 </details>
 
-<sub>素材: 品牌素材 · Effort: medium</sub>
+<sub>素材: 品牌素材 · 推理强度: medium</sub>
 
 [原帖 ↗](https://x.com/TomAndrieu96707/status/2103411144899875264) · 提示词发在[这条回复](https://x.com/TomAndrieu96707/status/2103411148842283295)里。
 
@@ -4291,7 +4315,7 @@ Create a pure javascript animation. 30s-60s whimsical hand drawn collage style w
 
 ### 一张图做 10 秒广告短片
 
-<a href="https://x.com/GonzaloMacagno/status/2102897651008344202"><img src="https://pbs.twimg.com/amplify_video_thumb/2102897211436683264/img/T2XJWDCcYrr_Zb2k.jpg" alt="一张图做 10 秒广告短片" width="480"></a>
+<a href="https://x.com/GonzaloMacagno/status/2102897651008344202"><img src="https://pbs.twimg.com/amplify_video_thumb/2102897211436683264/img/T2XJWDCcYrr_Zb2k?format=webp&amp;name=small" alt="一张图做 10 秒广告短片" width="480"></a>
 
 [@GonzaloMacagno](https://x.com/GonzaloMacagno) · 2026-09-23 · **Claude Opus 5.5** · ♥ 1 · ▶ 166 · `一句话`
 
@@ -4309,7 +4333,7 @@ Necesito que armes un reel con esta info en 10 segundos, bien publicitario
 
 </details>
 
-<sub>素材: 图片 · 作者称不到 1 分钟。</sub>
+<sub>素材: 图片 · 不到 1 分钟。</sub>
 
 [原帖 ↗](https://x.com/GonzaloMacagno/status/2102897651008344202)
 
@@ -4317,7 +4341,7 @@ Necesito que armes un reel con esta info en 10 segundos, bien publicitario
 
 ### bklink 30 秒宣传片
 
-<a href="https://x.com/PalashBagchi11/status/2102924409124389221"><img src="https://pbs.twimg.com/amplify_video_thumb/2102924270045401088/img/3S2WW6qdpC6jBoha.jpg" alt="bklink 30 秒宣传片" width="480"></a>
+<a href="https://x.com/PalashBagchi11/status/2102924409124389221"><img src="https://pbs.twimg.com/amplify_video_thumb/2102924270045401088/img/3S2WW6qdpC6jBoha?format=webp&amp;name=small" alt="bklink 30 秒宣传片" width="480"></a>
 
 [@PalashBagchi11](https://x.com/PalashBagchi11) · 2026-09-24 · **Claude Opus 5.5** · ♥ 1 · ▶ 158 · `一句话`
 
@@ -4341,13 +4365,13 @@ make a 30 sec modern slick and punchy video for bklink
 
 ### 展示近期更新的 App 宣传片
 
-<a href="https://x.com/ammar8jasim/status/2103925219412865457"><img src="https://pbs.twimg.com/amplify_video_thumb/2103925187313827840/img/7ErpgqLcrBUzC-Ow.jpg" alt="展示近期更新的 App 宣传片" width="480"></a>
+<a href="https://x.com/ammar8jasim/status/2103925219412865457"><img src="https://pbs.twimg.com/amplify_video_thumb/2103925187313827840/img/7ErpgqLcrBUzC-Ow?format=webp&amp;name=small" alt="展示近期更新的 App 宣传片" width="480"></a>
 
 [@ammar8jasim](https://x.com/ammar8jasim) · 2026-09-26 · **Claude Opus 5.5** · ♥ 1 · ▶ 55 · `一句话`
 
 改编自简历作品集提示词的 15 秒 App 宣传动效，重点展示最近几次更新。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are. Highlight the recent changes we made with the last few updates. To my app https://www.studypolar.com
@@ -4393,8 +4417,6 @@ build me good logo animation with GLEA, use cool motion, shapes, morphing, and e
 
 ### 亚马逊批发公司的招商短片
 
-<a href="https://x.com/ceowinkz/status/2103647124126683602"><img src="https://pbs.twimg.com/amplify_video_thumb/2103646927636037632/img/gPvO5dVjos1EeW0_.jpg" alt="亚马逊批发公司的招商短片" width="480"></a>
-
 [@ceowinkz](https://x.com/ceowinkz) · 2026-09-26 · **Claude Opus 5.5** · ▶ 278 · `一句话`
 
 15 秒动态图形招商片，向品牌方说明为什么该让这家亚马逊批发公司卖他们的货。
@@ -4419,13 +4441,13 @@ make a dynamic 15 second motion graphics video pitching my Amazon wholesale comp
 
 ### 只给网址的网站宣传片
 
-<a href="https://x.com/anas0ra/status/2103490331815952637"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489980324589568/img/hiYHaMPjrUuuai01.jpg" alt="只给网址的网站宣传片" width="480"></a>
+<a href="https://x.com/anas0ra/status/2103490331815952637"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489980324589568/img/hiYHaMPjrUuuai01?format=webp&amp;name=small" alt="只给网址的网站宣传片" width="480"></a>
 
 [@anas0ra](https://x.com/anas0ra) · 2026-09-25 · **Claude Opus 5.5** · ▶ 223 · `一句话`
 
 一句随口的法语指令，只给了网址，就做出 heeya.fr 的 15 秒宣传视频。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 fait moi une vidéo sympa pour https://heeya.fr
@@ -4447,7 +4469,7 @@ fait moi une vidéo sympa pour https://heeya.fr
 
 ### 带 3D 手机的 App 发布片
 
-<a href="https://x.com/SteeveDor7/status/2104027894217572848"><img src="https://pbs.twimg.com/amplify_video_thumb/2104027826298957824/img/va-kJ533lv4qxitw.jpg" alt="带 3D 手机的 App 发布片" width="480"></a>
+<a href="https://x.com/SteeveDor7/status/2104027894217572848"><img src="https://pbs.twimg.com/amplify_video_thumb/2104027826298957824/img/va-kJ533lv4qxitw?format=webp&amp;name=small" alt="带 3D 手机的 App 发布片" width="480"></a>
 
 [@SteeveDor7](https://x.com/SteeveDor7) · 2026-09-27 · **Claude Opus 5.5** · ▶ 127 · `一句话`
 
@@ -4517,7 +4539,7 @@ nice。我们需要为这次发布做一个发布视频。你能做吗？有点�
 
 </details>
 
-<sub>素材: 品牌素材 · 作者依次发了四条消息，每条用三引号隔开。</sub>
+<sub>素材: 品牌素材 · 依次发了四条消息，每条用三引号隔开。</sub>
 
 [原帖 ↗](https://x.com/iamMXFSCHR/status/2103619221296955831)
 
@@ -4549,13 +4571,13 @@ make a 1-min promo for this product from the codebase.
 
 ### 赔率网站社媒宣传片
 
-<a href="https://x.com/Victorrayy/status/2103229525236842802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103229484862476288/img/hyb2a0NUWtU9q7T0.jpg" alt="赔率网站社媒宣传片" width="480"></a>
+<a href="https://x.com/Victorrayy/status/2103229525236842802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103229484862476288/img/hyb2a0NUWtU9q7T0?format=webp&amp;name=small" alt="赔率网站社媒宣传片" width="480"></a>
 
 [@Victorrayy](https://x.com/Victorrayy) · 2026-09-24 · **Claude Opus 5.5** · ▶ 100 · `一句话`
 
 给一个找正 EV 投注的网站做的 24 秒社媒宣传片，只给了网址，没提供录屏。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 can you generate a promo video for socials for http://oddsightseer.com? ensure to highlight the look and feel of the site premiumness and how it is to find positive ev bets
@@ -4569,7 +4591,7 @@ can you generate a promo video for socials for http://oddsightseer.com? ensure t
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称只用了一条提示词。</sub>
+<sub>素材: 品牌素材 · 只用了一条提示词。</sub>
 
 [原帖 ↗](https://x.com/Victorrayy/status/2103229525236842802) · 提示词发在[这条回复](https://x.com/Victorrayy/status/2103232490291020159)里。
 
@@ -4581,7 +4603,7 @@ can you generate a promo video for socials for http://oddsightseer.com? ensure t
 
 一句话生成的 54 秒网站介绍片，面向第一次来访的用户，没有后期剪辑。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make a professional explainer video for https://anuprerna.com for a first-time visitor.
@@ -4603,7 +4625,7 @@ Make a professional explainer video for https://anuprerna.com for a first-time v
 
 ### 法语字幕的应用发布短片
 
-<a href="https://x.com/hugon001/status/2103425679618609629"><img src="https://pbs.twimg.com/amplify_video_thumb/2103425625906163712/img/WbCLzJu3HBZ5FmKl.jpg" alt="法语字幕的应用发布短片" width="480"></a>
+<a href="https://x.com/hugon001/status/2103425679618609629"><img src="https://pbs.twimg.com/amplify_video_thumb/2103425625906163712/img/WbCLzJu3HBZ5FmKl?format=webp&amp;name=small" alt="法语字幕的应用发布短片" width="480"></a>
 
 [@hugon001](https://x.com/hugon001) · 2026-09-25 · **Claude Opus 5.5** · ▶ 83 · `一句话`
 
@@ -4621,7 +4643,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible app
 
 </details>
 
-<sub>素材: 品牌素材 · Effort: high · 作者称在 Mac 版 Claude 桌面端 12 分钟完成。</sub>
+<sub>素材: 品牌素材 · 推理强度: high · 在 Mac 版 Claude 桌面端 12 分钟完成。</sub>
 
 [原帖 ↗](https://x.com/hugon001/status/2103425679618609629) · 提示词发在[这条回复](https://x.com/hugon001/status/2103425683313799263)里。
 

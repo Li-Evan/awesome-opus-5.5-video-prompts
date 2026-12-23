@@ -1,4 +1,4 @@
-# PAN（PAN）
+# PAN
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/pan.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=pan&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 最长 20 秒（默认约 10 秒） |
 | **分辨率** | 1248x704，24 帧 |
 | **声音** | 无声 |
-| **输入方式** | 纯文字, 图生视频 |
+| **输入方式** | 纯文字、图生视频 |
 
 官方没有在线体验和 API，需要自己部署（Hugging Face 上有社区做的试用页 akhaliq/PAN2）；另有少步数的 FastPAN2 版本，速度更快。
 
@@ -45,7 +45,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **给官方改写器的大白话输入。**
 
@@ -134,5 +134,23 @@ A continuous 20-second first-person walking tour of the warm house in the starti
 </details>
 
 <sub>[PAN 2 example prompts](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/inference/prompts/examples.json#L13) · [Apache-2.0](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/LICENSE) · 提示词原样取自 examples.json：大白话原句和它们的结构化改写版。</sub>
+
+## 社区案例（4）
+
+### 🧠 科普与讲解
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2123091364090982831"><img src="https://pbs.twimg.com/amplify_video_thumb/2123024462404866049/img/ZtZXv1G7J0_p18eA?format=webp&amp;name=small" alt="用一张照片推演攀岩路线" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-982831&amp;lang=zh">用一张照片推演攀岩路线</a></b><br><sub>PAN 2 · @IFM_AI · 🔖 5</sub><br>从一张室内岩壁照片出发，演示依次推演跃抓、交叉手和高抬脚，再换不同体型，还试了用户自己的爬法：先掉下来，换个方案再爬。IFM 称这是概念演示，所有攀爬画面都由 PAN 2 生成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dialmair1-282017&amp;lang=zh">PAN 2 加物理引擎：抛球搬到月球会怎样</a></b><br><sub>PAN 2 · @Dialmair1 · ♥ 1</sub><br>男子在白墙前扔球，叠加曲线标出按物理应走的轨迹，应用随后展示月球重力下的抛球和两车碰撞测试。发帖人说，Arcadia 项目先让 PAN 2 从一张图生成几个版本，再由物理引擎把球重画到计算出的抛物线上。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2120199816198459892"><img src="https://pbs.twimg.com/amplify_video_thumb/2120193725133627395/img/PuH8Gkw50hPv7CLd?format=webp&amp;name=small" alt="同一道浪，三个起身时机只有一个成功" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-459892&amp;lang=zh">同一道浪，三个起身时机只有一个成功</a></b><br><sub>PAN 2 · @IFM_AI · ♥ 25</sub><br>同一位冲浪者和同一道浪推演三次，分别在第 3、6、9 秒起身，只有第 6 秒那次顺利驾浪，第 9 秒那次被碎浪吞没。IFM 用同一张首帧让 PAN 2 生成三段，并加时间轴标出动作时刻。</td><td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2120199817469333974"><img src="https://pbs.twimg.com/amplify_video_thumb/2120193725242679298/img/LJqaZfexbT01TYpD?format=webp&amp;name=small" alt="镜头移开再回来，积木原样还在" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-333974&amp;lang=zh">镜头移开再回来，积木原样还在</a></b><br><sub>PAN 2 · @IFM_AI · 🔖 1</sub><br>小孩把红积木叠到蓝积木上，视线转向墙边的猫，再转回来时积木仍按原样叠着。IFM 用这段 PAN 2 画面说明物体移出视野后身份和顺序保持不变。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

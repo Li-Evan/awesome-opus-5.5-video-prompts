@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0a09'/><circle cx='32' cy='32' r='11' fill='%23ff5b35'/></svg>">
+<title>Cosmos video prompts, examples and specs · Awesome AI Video Prompts</title>
+<meta name="description" content="NVIDIA&#x27;s open model family generates and reasons about video, sound and robot actions, mainly for robotics and self-driving. It comes in 4B, 16B and 64B sizes.">
+<link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/cosmos.html">
+<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/cosmos.html">
+<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/cosmos.html">
+<meta property="og:title" content="Cosmos video prompts, examples and specs">
+<meta property="og:description" content="NVIDIA&#x27;s open model family generates and reasons about video, sound and robot actions, mainly for robotics and self-driving. It comes in 4B, 16B and 64B sizes.">
+<meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{--ink:#0b0a09;--panel:#171512;--line:#2b2723;--text:#efe9df;--muted:#8f877b;--tally:#ff5b35;--cream:#f4d9a8;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--text);font:15.5px/1.6 "Manrope","PingFang SC","Noto Sans SC",sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}a{color:inherit}header{border-bottom:1px solid var(--line);padding:14px 0;font-size:13px;color:var(--muted)}
+header a{text-decoration:none}header b{color:var(--tally)}h1{font:700 clamp(34px,6vw,58px)/1.1 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:44px 0 6px}
+h2{font:600 26px/1.25 "Bodoni Moda","Noto Serif SC",Georgia,serif;margin:46px 0 14px}.sum{max-width:720px;color:#c9c1b4}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.cta a{border:1px solid var(--line);border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;font-size:14px}
+.cta a.p{background:var(--tally);border-color:var(--tally);color:#170904}table{border-collapse:collapse;width:100%;max-width:760px}
+td{border-top:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:top}td:first-child{color:var(--muted);width:130px}
+.pre{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:44px 16px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 "JetBrains Mono",Menlo,monospace}
+.pre button{position:absolute;right:8px;top:8px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:8px;font:600 12px sans-serif;padding:4px 10px;cursor:pointer}
+ul{padding-left:18px;max-width:760px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 18px}.g a{text-decoration:none;min-width:0}
+.g img,.g video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--panel);display:block}.g .ph{width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--panel);display:grid;place-items:center;color:var(--muted);font-size:13px}
+.g b{display:block;margin-top:8px;font-size:14px;line-height:1.4}.g small{color:var(--muted);font:12px "JetBrains Mono",monospace}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:700}details details{border:0;padding:0 0 4px}details details summary{font-weight:400;font-size:13.5px;color:var(--muted)}footer{margin:60px 0 40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}</style>
+</head>
+<body>
+<header><div class="w"><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/cosmos.html">中文</a></div></header>
+<main class="w">
+<h1>Cosmos</h1>
+<p class="sum">NVIDIA&#x27;s open model family generates and reasons about video, sound and robot actions, mainly for robotics and self-driving. It comes in 4B, 16B and 64B sizes.</p>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=cosmos">See all in the gallery: 4 cases + 7 official samples</a><a href="https://github.com/NVIDIA/cosmos-framework/blob/main/docs/prompt_upsampling.md" target="_blank" rel="noopener">Official guide ↗</a><a href="https://research.nvidia.com/labs/cosmos-lab/cosmos3/" target="_blank" rel="noopener">Cosmos ↗</a></div>
+<table><tr><td>Latest</td><td>3</td></tr><tr><td>Released</td><td>2026-05</td></tr><tr><td>Where to use</td><td>Open weights (Hugging Face) and NIM containers; try it on build.nvidia.com</td></tr><tr><td>Pricing</td><td>Free (OpenMDW-1.1)</td></tr><tr><td>Clip length</td><td>5-400 frames (default 189, about 8 s at 24 fps)</td></tr><tr><td>Resolution</td><td>256p to 720p</td></tr><tr><td>Sound</td><td>48 kHz stereo</td></tr><tr><td>Inputs</td><td>Text only, Image to video, Video editing</td></tr></table>
+<p class="sum">Sizes: Super 64B, Nano 16B, Edge 4B (added July 2026).</p>
+<h2>How to prompt Cosmos</h2>
+<div class="pre"><button type="button">Copy</button><span>[Subject, with looks] [actions, in order] in [place].
+[Shot size], [camera angle], [camera movement].
+[Light] and [style].
+Sound: [effects, ambience, speech].
+Output: [720p], [16:9], [5s], [24 fps].</span></div>
+<h3>Do</h3><ul><li>Upsample prompts into the structured JSON for the best quality.</li><li>State resolution, aspect ratio, duration and fps literally.</li><li>In JSON, time each action (e.g. 0:00-0:05) and narrate the clip second by second.</li><li>Pass the negative prompt shipped with the model examples.</li></ul>
+<h3>Avoid</h3><ul><li>Don&#x27;t treat outputs as physically accurate simulation.</li><li>Don&#x27;t push long, high-resolution clips if motion must stay stable.</li><li>Don&#x27;t rely on objects coming back unchanged after being hidden.</li></ul>
+<h2>Copy-ready prompts from official sources</h2>
+<details><summary>Molten metal pour in a foundry (JSON)</summary><div class="pre"><button type="button">Copy</button><span>{
+  &quot;subjects&quot;: [
+    {
+      &quot;description&quot;: &quot;A large industrial crucible (ladle) made of heavy steel, blackened and scorched from repeated use, with a wide rim tilted to pour. Its interior glows incandescent orange-yellow from the molten metal it contains.&quot;,
+      &quot;appearance_details&quot;: &quot;Riveted metal body, reinforcement bands, heat-scarred exterior with rust and slag crust, bright emissive opening at the pouring lip&quot;,
+      &quot;relationship&quot;: &quot;Primary source of the molten metal stream flowing into the mold below&quot;,
+      &quot;location&quot;: &quot;Top-left of frame&quot;,
+      &quot;relative_size&quot;: &quot;Large within frame&quot;,
+      &quot;orientation&quot;: &quot;Tilted forward and downward, spout angled toward the mold&quot;,
+      &quot;pose&quot;: &quot;Suspended and tipped for pouring&quot;,
+      &quot;action&quot;: &quot;Pouring molten metal in a continuous stream&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; steady pour maintained throughout.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;A long vertical stream of molten metal flowing from the crucible to the mold, glowing with fierce orange, yellow, and near-white hues, throwing off a constant shower of sparks.&quot;,
+      &quot;appearance_details&quot;: &quot;Liquid, ribbon-like stream with shimmering luminous surface, pulsing brightness, sparks arcing outward and falling in bright trails&quot;,
+      &quot;relationship&quot;: &quot;Connects crucible to mold; central visual element of the scene&quot;,
+      &quot;location&quot;: &quot;Center of frame, extending vertically&quot;,
+      &quot;relative_size&quot;: &quot;Large within frame&quot;,
+      &quot;orientation&quot;: &quot;Flowing downward&quot;,
+      &quot;pose&quot;: &quot;Elongated vertical column of liquid metal&quot;,
+      &quot;action&quot;: &quot;Cascading steadily into the mold with sparks scattering outward&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; continuous flow and sparking.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    },
+    {
+      &quot;description&quot;: &quot;A heavy industrial mold receiving the molten metal, its rim glowing from the intense heat as the liquid fills it.&quot;,
+      &quot;appearance_details&quot;: &quot;Thick steel sides, scorched surfaces, incandescent pool forming at the top, splashes and sparks erupting on impact&quot;,
+      &quot;relationship&quot;: &quot;Receiver of the molten stream from the crucible above&quot;,
+      &quot;location&quot;: &quot;Lower center of frame&quot;,
+      &quot;relative_size&quot;: &quot;Medium within frame&quot;,
+      &quot;orientation&quot;: &quot;Facing upward to receive pour&quot;,
+      &quot;pose&quot;: &quot;Stationary, fixed in place&quot;,
+      &quot;action&quot;: &quot;Being filled with molten metal; emitting sparks at the impact point&quot;,
+      &quot;state_changes&quot;: &quot;No significant change; fill level rises imperceptibly.&quot;,
+      &quot;clothing&quot;: &quot;&quot;,
+      &quot;expression&quot;: &quot;&quot;,
+      &quot;gender&quot;: &quot;&quot;,
+      &quot;age&quot;: &quot;&quot;,
+      &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+      &quot;facial_features&quot;: &quot;&quot;,
+      &quot;number_of_subjects&quot;: 1,
+      &quot;number_of_arms&quot;: 0,
+      &quot;number_of_legs&quot;: 0
+    }
+  ],
+  &quot;background_setting&quot;: &quot;The interior of a heavy steel mill or foundry, filled with industrial machinery: support girders, catwalks, overhead gantries, conveyor belts, pipes, and control equipment. The space is cavernous and dim, with silhouetted structures receding into the darkness, all bathed in the warm orange glow cast by the molten metal. Residual smoke and heat haze drift through the air.&quot;,
+  &quot;lighting&quot;: {
+    &quot;conditions&quot;: &quot;Low ambient industrial lighting dominated by the intense incandescent glow of the molten metal&quot;,
+    &quot;direction&quot;: &quot;Primary light source emanates from the pouring stream at center-left, radiating outward&quot;,
+    &quot;shadows&quot;: &quot;Deep, long shadows cast behind machinery; harsh contrast between glowing foreground and dark background&quot;,
+    &quot;illumination_effect&quot;: &quot;Dramatic chiaroscuro bathing the entire scene in warm orange and amber tones, with flickering highlights from sparks&quot;
+  },
+  &quot;aesthetics&quot;: {
+    &quot;composition&quot;: &quot;Diagonal flow from upper-left crucible down to lower-center mold, with the glowing stream as the visual spine of the frame; dark industrial structures frame the scene&quot;,
+    &quot;color_scheme&quot;: &quot;Dominant fiery oranges, yellows, and whites at the molten stream; deep blacks, charcoals, and rust browns in the surroundings&quot;,
+    &quot;mood_atmosphere&quot;: &quot;Intense, powerful, industrial, dangerous, hypnotic&quot;,
+    &quot;patterns&quot;: &quot;&quot;
+  },
+  &quot;cinematography&quot;: {
+    &quot;camera_motion&quot;: &quot;Static&quot;,
+    &quot;framing&quot;: &quot;Wide shot&quot;,
+    &quot;camera_angle&quot;: &quot;Eye-level&quot;,
+    &quot;depth_of_field&quot;: &quot;Deep&quot;,
+    &quot;focus&quot;: &quot;Sharp focus on the molten stream and pouring point&quot;,
+    &quot;lens_focal_length&quot;: &quot;Standard wide-angle, approximately 28-35mm equivalent&quot;
+  },
+  &quot;style_medium&quot;: &quot;Live-action video&quot;,
+  &quot;artistic_style&quot;: &quot;Realistic industrial documentary cinematography&quot;,
+  &quot;context&quot;: &quot;Documentation of a steel mill casting operation where molten metal is poured from a ladle into a mold&quot;,
+  &quot;actions&quot;: [
+    {
+      &quot;time&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;The crucible steadily pours a glowing stream of molten metal into the mold below, with sparks continuously scattering outward from the impact point.&quot;
+    }
+  ],
+  &quot;text_and_signage_elements&quot;: [],
+  &quot;segments&quot;: [
+    {
+      &quot;segment_index&quot;: 0,
+      &quot;time_range&quot;: &quot;0:00-0:05&quot;,
+      &quot;description&quot;: &quot;A wide static view of a foundry interior as a tilted crucible pours a continuous stream of incandescent molten metal into a waiting mold. Sparks fly in bright arcs around the pouring point, and the surrounding machinery is silhouetted and lit by the fiery glow.&quot;,
+      &quot;key_changes&quot;: &quot;No significant changes; the pour and sparks continue uniformly throughout.&quot;,
+      &quot;camera&quot;: &quot;Static locked-off shot with no movement&quot;
+    }
+  ],
+  &quot;transitions&quot;: [],
+  &quot;temporal_caption&quot;: &quot;From 0:00 to 0:05, the scene remains a continuous, steady industrial pour: molten metal flows from the tilted crucible at the upper left in a glowing vertical stream down into the mold at the lower center. Sparks burst outward constantly from the point where the metal strikes the mold, radiating in bright arcs. The surrounding machinery, conveyor belt system, and structural supports remain bathed in warm orange light throughout, with no change in camera position or in the progress of the pour.&quot;,
+  &quot;audio_description&quot;: &quot;A low, constant roar of flowing molten metal dominates the soundscape, layered with crackling and hissing from sparks, the deep hum of industrial machinery, distant clanking of metal, and the faint whoosh of heat and air currents within the mill.&quot;,
+  &quot;resolution&quot;: {
+    &quot;W&quot;: 1280,
+    &quot;H&quot;: 720
+  },
+  &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+  &quot;duration&quot;: &quot;5s&quot;,
+  &quot;fps&quot;: 24
+}</span></div><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/t2v.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Robot arm pouring liquid into a glass</summary><div class="pre"><button type="button">Copy</button><span>A robotic arm, primarily white with black joints and cables, is shown in a clean, modern indoor setting with a white tabletop. The arm, equipped with a gripper holding a small, light green pitcher, is positioned above a clear glass containing a reddish-brown liquid and a spoon. The robotic arm is in the process of pouring a transparent liquid into the glass. To the left of the pitcher, there is an opened jar with a similar reddish-brown substance visible through its transparent body. In the background, a vase with white flowers and a brown couch are partially visible, adding to the contemporary ambiance. The lighting is bright, casting soft shadows on the table. The robotic arm&#x27;s movements are smooth and controlled, demonstrating precision in its task. As the video progresses, the robotic arm completes the pour, leaving the glass half-filled with the reddish-brown liquid. The jar remains untouched throughout the sequence, and the spoon inside the glass remains stationary. The other robotic arm on the right side also stays stationary throughout the video. The final frame captures the robotic arm with the pitcher finishing the pour, with the glass now filled to a higher level, while the pitcher is slightly tilted but still held securely by the gripper.</span></div><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/omni/v2v.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Falling rocks and a sudden stop (short input)</summary><div class="pre"><button type="button">Copy</button><span>A car is driving fast. Rocks start falling from the mountains. The car makes a sudden stop.</span></div><p><small>NVIDIA Cosmos Framework example inputs · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos-framework/blob/94656c316b493ce893f17962a53dcddf202ca49f/inputs/prompt_upsampler/prompts_i2v.txt#L1" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Dashcam rockfall and emergency stop (JSON) · with a clip</summary><video controls playsinline preload="none" poster="https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2v_input.jpg" src="https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2vs_output.mp4" style="width:100%;max-width:640px;border-radius:10px;background:#000"></video><div class="pre"><button type="button">Copy</button><span>{
+    &quot;subjects&quot;: [
+      {
+        &quot;description&quot;: &quot;A car (viewed from the driver&#x27;s perspective/dashcam) traveling along a coastal mountain road. The vehicle&#x27;s grey dashboard and windshield frame are visible at the bottom of the frame.&quot;,
+        &quot;appearance_details&quot;: &quot;Grey/dark interior dashboard, windshield wipers visible, clean windshield providing clear view of the road ahead&quot;,
+        &quot;relationship&quot;: &quot;Primary subject and point-of-view vehicle navigating the mountain road&quot;,
+        &quot;location&quot;: &quot;Bottom foreground, providing the POV perspective&quot;,
+        &quot;relative_size&quot;: &quot;Large within frame (dashboard occupies bottom portion)&quot;,
+        &quot;orientation&quot;: &quot;Facing forward along the road direction&quot;,
+        &quot;pose&quot;: &quot;&quot;,
+        &quot;action&quot;: &quot;Driving fast along the curved coastal road, then making a sudden emergency stop&quot;,
+        &quot;state_changes&quot;: &quot;Transitions from fast forward motion to abrupt deceleration and complete stop&quot;,
+        &quot;clothing&quot;: &quot;&quot;,
+        &quot;expression&quot;: &quot;&quot;,
+        &quot;gender&quot;: &quot;&quot;,
+        &quot;age&quot;: &quot;&quot;,
+        &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+        &quot;facial_features&quot;: &quot;&quot;,
+        &quot;number_of_subjects&quot;: 1,
+        &quot;number_of_arms&quot;: 0,
+        &quot;number_of_legs&quot;: 0
+      },
+      {
+        &quot;description&quot;: &quot;Falling rocks and debris from the steep rocky mountain cliff face, creating a landslide that tumbles down toward the road surface&quot;,
+        &quot;appearance_details&quot;: &quot;Grey and brown angular rocks of various sizes, accompanied by dust and smaller debris, mixed with displaced green vegetation&quot;,
+        &quot;relationship&quot;: &quot;Obstacle that forces the car to make an emergency stop&quot;,
+        &quot;location&quot;: &quot;Center and center-right of frame, falling from the mountain cliff face toward the road&quot;,
+        &quot;relative_size&quot;: &quot;Medium within frame, growing larger as rocks approach the road&quot;,
+        &quot;orientation&quot;: &quot;Falling downward from the cliff face&quot;,
+        &quot;pose&quot;: &quot;&quot;,
+        &quot;action&quot;: &quot;Tumbling and cascading down the steep rocky mountainside toward the road&quot;,
+        &quot;state_changes&quot;: &quot;Begins as small movement on the cliff face, escalates into a significant rockfall with dust cloud&quot;,
+        &quot;clothing&quot;: &quot;&quot;,
+        &quot;expression&quot;: &quot;&quot;,
+        &quot;gender&quot;: &quot;&quot;,
+        &quot;age&quot;: &quot;&quot;,
+        &quot;skin_tone_and_texture&quot;: &quot;&quot;,
+        &quot;facial_features&quot;: &quot;&quot;,
+        &quot;number_of_subjects&quot;: 0,
+        &quot;number_of_arms&quot;: 0,
+        &quot;number_of_legs&quot;: 0
+      }
+    ],
+    &quot;background_setting&quot;: &quot;A dramatic coastal mountain highway carved along steep rocky cliffs. The road is a well-maintained two-lane highway with white dashed center lines, solid white edge lines, and raised reflective road markers. A metal guardrail runs along the right side protecting from a drop toward the ocean. The mountain rises steeply on the left with exposed grey and brown rock faces partially covered with lush green native vegetation including ferns and shrubs. The ocean is visible in the distance to the right under a partly cloudy blue sky. The road curves sharply to the left around the mountain headland.&quot;,
+    &quot;lighting&quot;: {
+      &quot;conditions&quot;: &quot;Bright natural daylight with partly cloudy skies, strong ambient illumination&quot;,
+      &quot;direction&quot;: &quot;Top-lit and slightly front-lit from the sun positioned high in the sky&quot;,
+      &quot;shadows&quot;: &quot;Moderate shadows cast by the mountain cliff creating areas of shade on the road and vegetation, soft shadows from clouds&quot;,
+      &quot;illumination_effect&quot;: &quot;Bright, clear visibility with good contrast between the sunlit road surface and shaded mountain areas, natural coastal light&quot;
+    },
+    &quot;aesthetics&quot;: {
+      &quot;composition&quot;: &quot;Driver&#x27;s POV/dashcam perspective with the road curving ahead as the central leading line, mountain dominating the upper-left portion, ocean visible to the right, dashboard framing the bottom&quot;,
+      &quot;color_scheme&quot;: &quot;Dominant greens from vegetation, grey-brown rocky cliff faces, dark grey asphalt road with white markings, blue sky and ocean, yellow warning sign providing accent color&quot;,
+      &quot;mood_atmosphere&quot;: &quot;Initially scenic and adventurous, transitioning to tense and dangerous as the landslide occurs&quot;,
+      &quot;patterns&quot;: &quot;Repeating metal guardrail posts along the right side, dashed center line markings, layered rock strata on the cliff face&quot;
+    },
+    &quot;cinematography&quot;: {
+      &quot;camera_motion&quot;: &quot;Forward-moving dashcam perspective with slight vibration from vehicle speed, sudden forward lurch during emergency braking&quot;,
+      &quot;framing&quot;: &quot;Wide shot from driver&#x27;s POV through windshield&quot;,
+      &quot;camera_angle&quot;: &quot;Eye-level from driver&#x27;s seated position&quot;,
+      &quot;depth_of_field&quot;: &quot;Deep&quot;,
+      &quot;focus&quot;: &quot;Road ahead and mountain cliff face in sharp focus&quot;,
+      &quot;lens_focal_length&quot;: &quot;Wide-angle (approximately 28-35mm equivalent)&quot;
+    },
+    &quot;style_medium&quot;: &quot;Live-action video&quot;,
+    &quot;artistic_style&quot;: &quot;Realistic dashcam footage, dramatic documentary style&quot;,
+    &quot;context&quot;: &quot;Dashcam footage capturing a dangerous landslide event on a coastal mountain highway, requiring emergency driving maneuver&quot;,
+    &quot;actions&quot;: [
+      {
+        &quot;time&quot;: &quot;0:00-0:03&quot;,
+        &quot;description&quot;: &quot;The car drives fast along the winding coastal mountain road, approaching the left curve with the road rushing beneath&quot;
+      },
+      {
+        &quot;time&quot;: &quot;0:03-0:05&quot;,
+        &quot;description&quot;: &quot;Rocks begin to dislodge from the steep cliff face ahead, tumbling down with increasing intensity as a landslide develops, dust rising from impacts&quot;
+      },
+      {
+        &quot;time&quot;: &quot;0:05-0:07&quot;,
+        &quot;description&quot;: &quot;The car makes a sudden emergency stop, the camera lurching forward from the deceleration as rocks and debris continue falling onto the road ahead&quot;
+      }
+    ],
+    &quot;text_and_signage_elements&quot;: [
+      {
+        &quot;text&quot;: &quot;Left curve arrow&quot;,
+        &quot;category&quot;: &quot;scene_sign&quot;,
+        &quot;appearance&quot;: &quot;Black arrow on yellow diamond-shaped warning sign, mounted on a metal pole&quot;,
+        &quot;spatial_temporal&quot;: &quot;Left side of road, visible from 0:00 and passing by as car moves forward&quot;,
+        &quot;context&quot;: &quot;Road warning sign indicating a sharp left curve ahead, standard highway signage&quot;
+      }
+    ],
+    &quot;segments&quot;: [
+      {
+        &quot;segment_index&quot;: 0,
+        &quot;time_range&quot;: &quot;0:00-0:03&quot;,
+        &quot;description&quot;: &quot;The car speeds along the scenic coastal mountain highway, navigating the curve. The road surface rushes beneath, white lines blur slightly from speed, and the mountain looms ahead.&quot;,
+        &quot;key_changes&quot;: &quot;Road perspective shifts as car navigates the curve, passing the warning sign, guardrail moves in peripheral view&quot;,
+        &quot;camera&quot;: &quot;Forward-moving dashcam with slight road vibration, steady forward momentum&quot;
+      },
+      {
+        &quot;segment_index&quot;: 1,
+        &quot;time_range&quot;: &quot;0:03-0:05&quot;,
+        &quot;description&quot;: &quot;Rocks begin breaking loose from the cliff face ahead. Small stones first, then larger boulders cascade down the mountainside creating a growing dust cloud and debris field on and near the road.&quot;,
+        &quot;key_changes&quot;: &quot;Mountain transitions from static backdrop to active hazard, dust cloud forms, debris appears on road surface ahead&quot;,
+        &quot;camera&quot;: &quot;Still moving forward but beginning to slow, slight camera shake increases&quot;
+      },
+      {
+        &quot;segment_index&quot;: 2,
+        &quot;time_range&quot;: &quot;0:05-0:07&quot;,
+        &quot;description&quot;: &quot;The car performs an emergency stop. The camera pitches forward from sudden braking force. The vehicle comes to a complete halt with the landslide debris visible on the road ahead, dust still settling.&quot;,
+        &quot;key_changes&quot;: &quot;Rapid deceleration, camera lurches forward then settles, motion stops completely, dust and small rocks still visible falling&quot;,
+        &quot;camera&quot;: &quot;Abrupt forward pitch from braking, then stabilizes to static as vehicle stops&quot;
+      }
+    ],
+    &quot;transitions&quot;: [],
+    &quot;temporal_caption&quot;: &quot;The video begins with a dashcam view of a car driving fast along a scenic coastal mountain road, the asphalt rushing beneath and a sharp left curve sign visible on the left. The car navigates the curve at speed with the steep rocky cliff towering above and the ocean visible to the right. Around the 3-second mark, small rocks begin to dislodge from the cliff face ahead, quickly escalating into a significant rockfall with larger boulders tumbling down the mountainside and a dust cloud forming. By second 5, the driver reacts with emergency braking - the camera lurches forward dramatically from the sudden deceleration. The car comes to a complete stop by second 6-7, with the road ahead partially blocked by fallen rocks and debris, dust still settling in the air around the landslide zone.&quot;,
+    &quot;audio_description&quot;: &quot;Initially the sound of a car engine at moderate-high RPM and tire noise on asphalt with wind passing over the vehicle. Around second 3, the rumbling and cracking sounds of rocks breaking loose begin, growing louder with impacts of stones hitting the road surface and each other. Loud thuds and crashes as larger rocks land. At second 5, the sharp screech of tires braking hard on asphalt, followed by the settling sounds of smaller pebbles and dust, with distant rumbling of the remaining rockfall subsiding.&quot;,
+    &quot;resolution&quot;: {
+      &quot;W&quot;: 1280,
+      &quot;H&quot;: 720
+    },
+    &quot;aspect_ratio&quot;: &quot;16,9&quot;,
+    &quot;duration&quot;: &quot;7s&quot;,
+    &quot;fps&quot;: 24
+  }</span></div><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-generate-media/assets/prompts/image2video/car_driving.json" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Slow zoom onto a cliff lighthouse</summary><div class="pre"><button type="button">Copy</button><span>Cinematic high-angle shot of a coastal lighthouse on a rugged cliff. The ocean ripples and shines under overcast light as the camera slowly zooms in on the red-roofed structure.</span></div><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/lighthouse.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Misty peak beyond still water</summary><div class="pre"><button type="button">Copy</button><span>A serene landscape video of a calm body of water in the foreground, leading up to rolling green pastoral hills and a prominent mountain peak partially shrouded in low-hanging fog under a moody, overcast gray sky.</span></div><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/mountain.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<details><summary>Twilight terrace with a solar canopy</summary><div class="pre"><button type="button">Copy</button><span>An architectural video of a modern elevated terrace at twilight, characterized by a large, intricate white geometric canopy supporting integrated solar panels, slatted wooden benches, and a unique cylindrical wooden seating pod, overlooking a distant campus.</span></div><p><small>NVIDIA Cosmos repository (Cosmos 3 skills) · OpenMDW-1.1 · <a href="https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt" target="_blank" rel="noopener">↗</a></small></p></details>
+<h2>Community cases (4)</h2>
+<div class="g">
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-120837"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="" loading="lazy"><b>F1 cockpit chase with sound from one image</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-06-01</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="" loading="lazy"><b>Pot boils over: four image-to-video models</b><small>@ArtificialAnlys · <span style="white-space:nowrap">2026-06-01</span></small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="" loading="lazy"><b>Rockfall blocks a coastal road, dashcam view</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-06-02</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nvidiaai-702458"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="" loading="lazy"><b>Depth video becomes detailed robot-hand footage</b><small>@NVIDIAAI · <span style="white-space:nowrap">2026-11-02</span> · maker demo</small></a>
+</div>
+<footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>
+</main>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.pre button');if(!b)return;navigator.clipboard.writeText(b.nextElementSibling.textContent).then(()=>{const t=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=t,1200)})})</script>
+</body>
+</html>

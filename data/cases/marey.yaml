@@ -1,0 +1,37 @@
+entries:
+- id: paultrillo-354970
+  model: marey
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Sunny street turns snowy across three keyframes
+  title_zh: 三张关键帧让晴天街道下起雪
+  url: https://x.com/paultrillo/status/1951362870723354970
+  author: paultrillo
+  author_name: Paul Trillo
+  platform: x
+  date: '2025-08-01'
+  description: A man walking down a sunny street ends up in a snowbound winter version of it, with his performance and the camera path preserved. Keyframes edited in Flux Kontext and Photoshop steer Marey's video-to-video pass.
+  description_zh: 一段晴天街头走路的实拍慢慢变成大雪天，人物动作和镜头运动保持原样。关键帧先用 Flux Kontext 和 Photoshop 改好，再交给 Marey 做视频转视频。
+  craft: Anchor the new look at several points along the clip so the world shifts while the original performance stays put.
+  craft_zh: 在片子的几个时间点各放一张关键帧，场景跟着变，原来的表演照旧。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - flux
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1951362812581961728/img/7qufsOC02GsZ5KGY.jpg
+    video: https://video.twimg.com/amplify_video/1951362812581961728/vid/avc1/320x366/Ph9F3bTS1p0dLBZG.mp4?tag=16
+    duration: 9
+    width: 1080
+    height: 1238
+    video_hd: https://video.twimg.com/amplify_video/1951362812581961728/vid/avc1/720x824/xWaEGBod6pZMgbkS.mp4?tag=16
+  metrics:
+    bookmarks: 243
+    likes: 328
+    views: 21653

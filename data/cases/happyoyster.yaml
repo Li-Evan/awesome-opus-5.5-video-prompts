@@ -1,0 +1,98 @@
+entries:
+- id: hasamaru_studio-324377
+  model: happyoyster
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Walking through fantasy streets generated from one image
+  title_zh: 一张图生成可漫游的奇幻街区
+  url: https://x.com/hasamaru_studio/status/2094745797162324377
+  author: hasamaru_studio
+  author_name: はさまるスタジオ (Hasamaru Studio)
+  platform: x
+  date: '2026-09-01'
+  description: HappyOyster's Adventure mode turns a picture and a short description into a world steered live that expands as you move. The creator's recording visits a cathedral square, a night-market fire pit and a dim street with a horse carriage.
+  description_zh: 用 HappyOyster 的 Adventure 模式，一张图加一小段描述就能生成可实时操控的世界，往哪走场景就往哪扩展。作者的录屏里有大教堂广场、夜市火盆和停着马车的昏暗老街。
+  craft: Turn concept art into a walkable prototype to check a game world's mood before building it.
+  craft_zh: 把概念图直接变成能走进去的原型，开做游戏前先验一验世界观和气氛。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094745711338487808/img/lRQN_xW4fwNccpdq.jpg
+    video: https://video.twimg.com/amplify_video/2094745711338487808/vid/avc1/480x270/YT0nwpg0E8FmbEmd.mp4?tag=29
+    duration: 107
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2094745711338487808/vid/avc1/1280x720/1NOLXyiRODMgnY2R.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 97
+    likes: 220
+    views: 40965
+- id: yt-4cikmmzjvkq
+  model: happyoyster
+  version: ''
+  category: music
+  mode: text
+  access: none
+  title: Helmeted Figure Travels Surreal Electronic Music Sets
+  title_zh: 头盔人穿行超现实电子乐舞台
+  url: https://www.youtube.com/watch?v=4cIkMMZjvKQ
+  author: BennyJ504
+  handle: BennyJ504
+  author_name: BennyJ504
+  platform: youtube
+  date: '2026-08-30'
+  description: 'A three-minute audiovisual experiment in Happy Oyster testing sound and picture together: a mirror-helmeted figure moves through a white strip-lit corridor, a red-and-blue room of yellow towers and a spiral floor ringed by starbursts.'
+  description_zh: 用 Happy Oyster 做的三分钟音画实验，测试它同时生成声音和画面的能力：戴镜面头盔的人穿过布满灯管的白色走廊、立着黄色方塔的红蓝房间，还有放射星芒环绕的螺旋舞台。
+  craft: Tie wildly different sets together with one faceless helmeted figure and a bold graphic palette so they read as one music video.
+  craft_zh: 用同一个无脸头盔角色和强烈的图形配色，把跳跃很大的场景串成一支完整的 MV。
+  styles:
+  - surreal
+  - cyber
+  techniques:
+  - soundtrack
+  - transition
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/4cIkMMZjvKQ/maxresdefault.jpg
+    duration: 180
+    width: 1920
+    height: 1080
+  metrics:
+    views: 34
+- id: yt-eilelk-gute
+  model: happyoyster
+  version: '1.0'
+  category: action
+  mode: text
+  access: none
+  title: Spiked White Mecha Fires a Blue Energy Cannon
+  title_zh: 白色尖刺机甲举炮开火
+  url: https://www.youtube.com/watch?v=Eilelk-gUtE
+  author: NK AIMusic AIVideo Suno
+  handle: NaginokousukeForAI
+  author_name: NK AIMusic AIVideo Suno
+  platform: youtube
+  date: '2026-06-21'
+  description: A three-minute test in HappyOyster 1.0's directing mode, played through without mid-run changes and auto-titled Celestial Vanguard. A spiked white mecha goes from glowing-eyed close-ups to firing a blue energy cannon in space.
+  description_zh: 用 HappyOyster 1.0 导演模式做的三分钟测试片，中途没有改提示词，系统自动起名 Celestial Vanguard。画面里，白色尖刺机甲先给发光双眼的特写，再在太空中发射蓝色能量炮。
+  craft: Give a long-running character a loud silhouette, like shoulder spikes and blue light cores, so it stays recognisable across framings.
+  craft_zh: 想让角色在长时间生成里好认，就给它鲜明轮廓（肩刺、蓝色能量核），换景别也能一眼认出。
+  styles:
+  - cg3d
+  - cyber
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/Eilelk-gUtE/maxresdefault.jpg
+    duration: 178
+    width: 1920
+    height: 1080
+  metrics:
+    views: 36

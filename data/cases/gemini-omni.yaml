@@ -187,15 +187,15 @@ entries:
   category: launch
   mode: image
   access: post
-  title: Auto Shop Promo From Brakes to Showroom
-  title_zh: 汽修店宣传短片：从刹车到展台
+  title: Scale model build turns into a showroom car ad
+  title_zh: 车模组装喷红，最后像真车亮相
   url: https://x.com/KrevixAi/status/2101930638022410525
   author: KrevixAi
   author_name: KreviX
   platform: x
   date: '2026-09-21'
-  description: Gloved hands fit a brake disc and tend a white car's front before a red coupe appears on a studio turntable, a reel template for garages. A storyboard goes into Gemini Omni with the prompt shared in the thread.
-  description_zh: 戴手套的手装刹车盘、打理白车车头，最后红色轿跑在展台上亮相，是给汽修店用的短视频模板。做法是把分镜图传进 Gemini Omni，再配上帖子串里的提示词。
+  description: Gloved hands assemble a scale model car, fitting its engine, brakes and headlights and spraying the white body red, until it sits on a studio turntable looking full-size, a reel template for garages. A storyboard goes into Gemini Omni with the prompt shared in the thread.
+  description_zh: 戴手套的手拼装一台车模，装发动机、刹车盘和大灯，把白车身喷成红色，最后在展台上像真车一样亮相，是给汽修店用的短视频模板。做法是把分镜图传进 Gemini Omni，再配上帖子串里的提示词。
   craft: Upload a drawn storyboard so the model follows a shot-by-shot plan for the service promo.
   craft_zh: 先把分镜图传上去，让模型按镜头顺序拍服务宣传片。
   styles:
@@ -221,15 +221,17 @@ entries:
   category: story
   mode: text
   access: none
-  title: Anime Woman at Home as Snow Falls
-  title_zh: 下雪天的动画女子居家日常
+  title: Making dumplings while snow falls outside
+  title_zh: 下雪天在家包饺子
   url: https://x.com/Gorden_Sun/status/2118541880136991028
   author: Gorden_Sun
   author_name: Gorden Sun
   platform: x
   date: '2026-11-06'
-  description: Soft anime shots follow a woman at a snowy window, then her bare feet on a wooden floor, made with Gemini Omni 1.2. The creator rates it near 90% of Seedance 2.0, much faster and cheaper but strictly moderated.
-  description_zh: 柔和的动画镜头：下雪天女子站在窗边，又光脚踩上木地板。作者用 Gemini Omni 1.2 制作，认为有 Seedance 2.0 的九成水平，快很多也便宜很多，但审核很严。
+  description: Soft anime shots follow a woman making dumplings by a snowy window, from kneading and folding to boiling and plating. Made with Gemini Omni 1.2; the creator rates it near 90% of Seedance 2.0, much faster and cheaper but strictly moderated.
+  description_zh: 柔和的动画风：下雪天女子在窗边揉面、包馅、下锅、装盘，做了一顿饺子。用 Gemini Omni 1.2 做的，作者认为有 Seedance 2.0 的九成水平，快很多也便宜很多，但审核很严。
+  craft: It covers dumpling making from dough to plate in 15 seconds, mostly one hand close-up per step, with short cutaways to the cook and snowy window.
+  craft_zh: 15 秒走完从面团到上盘的包饺子全过程，大多一步一个手部特写，中间插几下人物和窗外雪景。
   styles:
   - anime
   techniques:
@@ -315,3 +317,578 @@ entries:
     bookmarks: 135
     likes: 105
     views: 5954
+- id: ozansihay-310798
+  model: gemini-omni
+  version: ''
+  category: showreel
+  mode: text
+  access: post
+  title: Turkish kinetic type, one word per color screen
+  title_zh: 一词一屏的土耳其语动态文字
+  url: https://x.com/ozansihay/status/2061015300737310798
+  author: ozansihay
+  author_name: Ozan Sihay
+  platform: x
+  date: '2026-05-31'
+  description: Each Turkish word lands on its own bold background with a different entrance and sound effect, adding up to a sentence about the model itself. The full prompt given to Gemini Omni Flash is in the post.
+  description_zh: 每个土耳其语单词单独占一屏，换底色、换入场动画、配音效，连起来是一句介绍这个模型的话。给 Gemini Omni Flash 的完整提示词就在帖里。
+  craft: List the exact words in order, one per screen with a sound on each transition; check every word on screen, as a few can still come out misspelled.
+  craft_zh: 把词按顺序列清楚，规定一词一屏、转场带音效；出片后逐个核对，个别字仍可能拼错。
+  styles:
+  - motion
+  techniques:
+  - transition
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061014996432117760/img/OxJ4X7NeTD7T7epk.jpg
+    video: https://video.twimg.com/amplify_video/2061014996432117760/vid/avc1/480x270/uetyPdMsnDpo4-w_.mp4?tag=27
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2061014996432117760/vid/avc1/1280x720/dXB4p0u7OjsC_w2G.mp4?tag=27
+    dark: true
+  metrics:
+    bookmarks: 1554
+    likes: 1243
+    views: 121028
+- id: leaf_sanren-115170
+  model: gemini-omni
+  version: ''
+  category: remix
+  mode: image
+  access: none
+  title: Repin's seaside painting set in motion cheaply
+  title_zh: 列宾名画里的浪花和人动起来了
+  url: https://x.com/leaf_sanren/status/2126317638058115170
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-11-27'
+  description: The laughing couple and surf from Repin's painting What Freedom start moving with ambient sound. An agent prepared four first frames, generated 360p Omni clips through Google Flow, joined them with FFmpeg and upscaled to 1080p on Colab, spending 32 Flow credits.
+  description_zh: 列宾名画《多自由啊》里笑着的两个人和翻涌的浪花动了起来，还带环境声。作者让 Antigravity 切出 4 张首帧，用 Google Flow 的 Omni 模型生成 360p 片段，FFmpeg 拼接后在 Colab 上超分到 1080p，只花了 32 个积分。
+  craft: Generate cheaply at 360p and upscale with Real-ESRGAN on a Colab GPU, which cut the video credits by two thirds.
+  craft_zh: 先用最省积分的 360p 出片，再到 Colab 上用 Real-ESRGAN 超分，视频积分省掉三分之二。
+  styles:
+  - illustration
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - flow
+  - ffmpeg
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126317490481606656/img/lsMUJ-6O51ZvAWU_.jpg
+    video: https://video.twimg.com/amplify_video/2126317490481606656/vid/avc1/480x270/aIJjsj71dZuWBOOd.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2126317490481606656/vid/avc1/1280x720/W1RIdt8BcHqxORi7.mp4?tag=29
+  metrics:
+    bookmarks: 1313
+    likes: 739
+    views: 87540
+- id: alexanderchen-834518
+  model: gemini-omni
+  version: ''
+  category: remix
+  mode: video
+  access: post
+  title: Finch Hops Out of a Screen Onto a Hand
+  title_zh: 屏幕里的小鸟跳到手心上
+  url: https://x.com/alexanderchen/status/2060322611586834518
+  prompt_url: https://x.com/alexanderchen/status/2060322614506107225
+  author: alexanderchen
+  author_name: Alexander Chen
+  platform: x
+  date: '2026-05-29'
+  description: The creator fed Gemini Omni a video of a hand held below a screen showing their zebra finch photo, asking for the bird to come alive and hop onto the palm. The prompt is in the thread.
+  description_zh: 作者把一段视频交给 Gemini Omni：屏幕上是作者拍过的斑胸草雀照片，下方伸着一只手。模型让小鸟活过来，跳出画面落到手心上。提示词在回复串里。
+  craft: Frame an open hand just below a screen so the animal has a clear path from flat picture into real space.
+  craft_zh: 把摊开的手放在屏幕下方，给小动物留一条从平面走进现实的路。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2060322564765835266/pu/img/k6qR2yVDOir5fUle.jpg
+    video: https://video.twimg.com/ext_tw_video/2060322564765835266/pu/vid/avc1/480x270/D9aSa3yofLBG_U0v.mp4?tag=25
+    duration: 9
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/ext_tw_video/2060322564765835266/pu/vid/avc1/1280x720/Vt-RzM219G9Obn0I.mp4?tag=25
+  metrics:
+    bookmarks: 701
+    likes: 1380
+    views: 228042
+- id: krevixai-822040
+  model: gemini-omni
+  version: ''
+  category: launch
+  mode: image
+  access: partial
+  title: Black-gloved hand swipes through designer sofas
+  title_zh: 黑手套一挥，沙发一款款换场
+  url: https://x.com/KrevixAi/status/2099935072010822040
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-09-15'
+  description: 'From an uploaded storyboard, Gemini Omni makes a first-person furniture ad: a gloved hand flicks sofa after sofa across a dark studio before the final pick lands in a styled living room. The prompt is in a reply.'
+  description_zh: 上传分镜图，用 Gemini Omni 生成第一人称家具广告：黑手套在暗色影棚里一挥换一款沙发，最后选中的那款落进布置好的客厅；提示词在回复里。
+  craft: Let a first-person hand swipe variants in and out so a whole range fits one continuous shot.
+  craft_zh: 让第一人称的手把产品拨进拨出，一个镜头就能展示整个系列。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099934923293417472/img/w042WAysO6ZPZf9x.jpg
+    video: https://video.twimg.com/amplify_video/2099934923293417472/vid/avc1/480x270/QDLVei-IRwoSO1Ji.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2099934923293417472/vid/avc1/1280x720/RrBw_7FIF4fxb_VW.mp4?tag=29
+  metrics:
+    bookmarks: 345
+    likes: 245
+    views: 12622
+- id: techiebysa-354159
+  model: gemini-omni
+  version: '1.1'
+  category: social
+  mode: text
+  access: partial
+  title: Embroidery threads stitch world landmarks onto fabric
+  title_zh: 一针一线绣出世界名胜
+  url: https://x.com/TechieBySA/status/2094066231997354159
+  author: TechieBySA
+  author_name: TechieSA
+  platform: x
+  date: '2026-08-30'
+  description: Colored thread sews famous buildings, including the Eiffel Tower and the Colosseum, into raised embroidery on fabric. The model is Gemini Omni Flash 1.1, and the prompt sits in the replies.
+  description_zh: 彩线在布面上一针针绣出埃菲尔铁塔、斗兽场等名胜，立体感很强。用 Gemini Omni Flash 1.1 生成，提示词在回复里。
+  craft: Stitch each landmark in its national flag colors so the place reads at a glance.
+  craft_zh: 每座建筑用所在国国旗的颜色来绣，一眼就认得出是哪里。
+  styles:
+  - stopmotion
+  techniques:
+  - slowmo
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HQ-eGSTXIAAEwom.jpg
+    video: https://video.twimg.com/amplify_video/2094066182642892800/vid/avc1/480x270/PZ8D4jXu7z-uR_uq.mp4?tag=29
+    duration: 12
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2094066182642892800/vid/avc1/1280x720/GzFqH35kduMDkCUl.mp4?tag=29
+  metrics:
+    bookmarks: 247
+    likes: 275
+    views: 34034
+- id: jerrod_lew-967902
+  model: gemini-omni
+  version: '1.2'
+  category: worlds
+  mode: image
+  access: partial
+  title: Skyscraper assembles floor by floor with crash zooms
+  title_zh: 高楼层层拼装，镜头猛推细节
+  url: https://x.com/jerrod_lew/status/2119026684443967902
+  author: jerrod_lew
+  author_name: Jerrod Lew
+  platform: x
+  date: '2026-11-07'
+  description: Starting from one uploaded city image, a tower builds up in layers while the camera punches in on particular parts. Made with Gemini Omni 1.2 Flash; image and prompt are in the comments.
+  description_zh: 从一张上传的城市建筑图出发，大楼像分层组装一样往上长，镜头不时猛推到局部。用 Gemini Omni 1.2 Flash 生成，图片和提示词在评论区。
+  craft: Start from a finished image, ask for assembly in layers, and crash-zoom onto the parts you want noticed.
+  craft_zh: 拿一张成品图当起点，让它一层层搭起来，想让人看的地方就让镜头猛推过去。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119026660788015104/img/uqKidWJ2pGSIEpPT.jpg
+    video: https://video.twimg.com/amplify_video/2119026660788015104/vid/avc1/320x568/rY_3FLR25420lXwY.mp4?tag=16
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2119026660788015104/vid/avc1/720x1280/c0EL4jZrwLSXbk6c.mp4?tag=16
+  metrics:
+    bookmarks: 232
+    likes: 250
+    views: 14973
+- id: alexanderchen-089166
+  model: gemini-omni
+  version: ''
+  category: remix
+  mode: video
+  access: partial
+  title: Touching a glass pitcher sets off material swaps
+  title_zh: 手一碰，玻璃壶接连换材质
+  url: https://x.com/alexanderchen/status/2057176690519089166
+  author: alexanderchen
+  author_name: Alexander Chen
+  platform: x
+  date: '2026-05-20'
+  description: As a hand takes hold of a glass pitcher, Gemini Omni changes what it is made of while its shape and movement stay put. The prompt in the thread asks for a new material each second, ending as a glitchy line-art hologram.
+  description_zh: 手一握住玻璃壶，Gemini Omni 就在形状和动作不变的情况下换掉它的材质。回复串里的提示词要求每秒换一种，最后变成带故障感的线框全息影像消失。
+  craft: Trigger the swap on a physical action in real footage and require identical 3D structure and motion.
+  craft_zh: 在实拍里拿一个动作当触发点，同时要求物体结构和运动完全不变。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2057176000459612161/img/wTZ0HcgL_8PHxwbY.jpg
+    video: https://video.twimg.com/amplify_video/2057176000459612161/vid/avc1/480x270/e569eZEp52v7jfkG.mp4?tag=27
+    duration: 9
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2057176000459612161/vid/avc1/1280x720/LRzM8IueMomPMa7J.mp4?tag=27
+  metrics:
+    bookmarks: 165
+    likes: 216
+    views: 122975
+- id: johnagi168-160940
+  model: gemini-omni
+  version: '1.1'
+  category: ugc
+  mode: image
+  access: post
+  title: Selfie Hyperlapse Across Chinese Landmarks With Changing Outfits
+  title_zh: 换装自拍延时打卡中国地标
+  url: https://x.com/johnAGI168/status/2094291245879160940
+  author: johnAGI168
+  author_name: John
+  platform: x
+  date: '2026-08-31'
+  description: The shared prompt asks an uploaded character to take a 10-second selfie hyperlapse past 20 Chinese landmarks, jump-cutting on the beat with local outfits. The creator says Gemini Omni 1.1 Flash still struggles to keep the face consistent.
+  description_zh: 提示词要求上传的人物用 10 秒自拍延时打卡 20 处中国名胜，按节拍跳切，衣服跟着当地风格换。作者直言 Gemini Omni 1.1 Flash 的人脸一致性还不够好。
+  craft: Cut hard on each beat, keep one face throughout and give every location its own outfit, so the jumps read as a whirlwind trip.
+  craft_zh: 每个节拍切一次，脸保持不变、衣服随地点换，跳切看起来就像一场闪电旅行。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094290992283140096/img/MaogORzgUA2lkwi6.jpg
+    video: https://video.twimg.com/amplify_video/2094290992283140096/vid/avc1/320x568/QnmifysmmgzLUMyt.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2094290992283140096/vid/avc1/720x1280/3hRD3-S1z3mOtgZR.mp4?tag=29
+  metrics:
+    bookmarks: 142
+    likes: 172
+    views: 15026
+- id: krevixai-960664
+  model: gemini-omni
+  version: ''
+  category: explainer
+  mode: image
+  access: partial
+  title: Macro Walkthrough of a Tooth Getting Filled
+  title_zh: 微距镜头看完整个补牙过程
+  url: https://x.com/KrevixAi/status/2098824814873960664
+  author: KrevixAi
+  author_name: KreviX
+  platform: x
+  date: '2026-09-12'
+  description: Against black, a drill clears out decay, a needle tip lays in filling material and a polisher finishes the molar. The creator feeds Gemini Omni a storyboard image and posts the timestamped prompt in a reply.
+  description_zh: 黑色背景里，牙钻清掉龋坏，针头挤入填充材料，抛光头给臼齿收尾。作者把分镜图传给 Gemini Omni 生成，按时间写的提示词放在回复里。
+  craft: Upload a storyboard so the model keeps procedural steps in the right order.
+  craft_zh: 先传一张分镜图，让模型按正确顺序走完每一步操作。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - slowmo
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2098824468546154498/img/BOMfZ_3F__BL6q7S.jpg
+    video: https://video.twimg.com/amplify_video/2098824468546154498/vid/avc1/480x270/q0kjfJYYYiFGa9dC.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2098824468546154498/vid/avc1/1280x720/t6EC2Oz6fQESqs9E.mp4?tag=29
+  metrics:
+    bookmarks: 80
+    likes: 50
+    views: 6055
+- id: stellakjbk-029518
+  model: gemini-omni
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: Slapstick cat and mouse chase across a kitchen
+  title_zh: 胖橘猫追灰鼠的厨房闹剧
+  url: https://x.com/Stellakjbk/status/2080664490132029518
+  author: Stellakjbk
+  author_name: 九尾狐-FoxFairy🦊
+  platform: x
+  date: '2026-07-24'
+  description: 'An original 3D slapstick chase: a chubby orange cat hunts a grey mouse into a flour bag, onto a robot vacuum and up to the fridge. The post includes the full Chinese prompt, which asks for one side-tracking shot where each move triggers the next.'
+  description_zh: 原创角色的 3D 追逐闹剧：胖橘猫追着灰老鼠，一头扎进面粉袋，又踩上扫地机器人，一路闹到冰箱前。原帖附完整中文提示词，要求一个镜头侧面跟拍到底，上一个动作自然带出下一个。
+  craft: Spell out anticipation, landing cushion and rebound, and start every gag from the momentum of the one before.
+  craft_zh: 把预备、落地缓冲和回弹写清楚，让每个动作都接着上一个的惯性发生。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  - camera
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080662952865054720/img/bWTBoIdTVhwqMgqH.jpg
+    video: https://video.twimg.com/amplify_video/2080662952865054720/vid/avc1/480x270/dQ_48rCUdx8WreKK.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2080662952865054720/vid/avc1/1280x720/-05U8JrEzdK2Yf3C.mp4?tag=29
+  metrics:
+    bookmarks: 31
+    likes: 57
+    views: 10929
+- id: mrdascreates-484872
+  model: gemini-omni
+  version: '1.2'
+  category: worlds
+  mode: text
+  access: partial
+  title: Mount Fuji sunrise montage with pagoda and old street
+  title_zh: 富士山日出快切旅行短片
+  url: https://x.com/MrDasCreates/status/2118899067816484872
+  author: MrDasCreates
+  author_name: Mr Das
+  platform: x
+  date: '2026-11-07'
+  description: 'Quick cuts of Mount Fuji at dawn: a red pagoda, an empty old-style street aimed at the peak and snow blowing off the summit. Made with Gemini Omni 1.2 Flash; the replies carry a detailed prompt asking for fifteen one-second shots.'
+  description_zh: 富士山清晨的快切短片：红色宝塔、直通山峰的空荡老街、山顶被风卷起的雪。用 Gemini Omni 1.2 Flash 生成，回复里贴了要求 15 个一秒镜头的详细提示词。
+  craft: Fix the mountain's shape, sun direction and color grade in the prompt so rapid cuts read as one morning.
+  craft_zh: 在提示词里锁定山形、日出方向和调色，快切再多也像同一个早晨。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/media/HWfXVn7aYAA8r3X.jpg
+    video: https://video.twimg.com/amplify_video/2118898916209160192/vid/avc1/480x270/mfV0JjCiNYVrOSRn.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118898916209160192/vid/avc1/1280x720/uVDaICPhyjRCV2On.mp4?tag=29
+  metrics:
+    bookmarks: 27
+    likes: 54
+    views: 2570
+- id: viralops_-004544
+  model: gemini-omni
+  version: '1.2'
+  category: ugc
+  mode: image
+  access: post
+  title: Casual bedroom selfie confession with natural handheld shake
+  title_zh: 卧室自拍碎碎念，手持晃动很真实
+  url: https://x.com/ViralOps_/status/2120299717041004544
+  author: ViralOps_
+  author_name: ViralOps
+  platform: x
+  date: '2026-11-10'
+  description: Gemini Omni Flash 1.2 in Google Flow turns one reference photo into a 15-second vertical selfie of a young woman admitting she types messages and then never sends them. The post carries the full prompt with timed dialogue.
+  description_zh: 在 Google Flow 里用 Gemini Omni Flash 1.2，把一张参考照片变成 15 秒竖屏自拍：女生吐槽自己消息删了又打、盯半天最后还是没发。原帖给了带时间段和台词的完整提示词。
+  craft: Ask for flaws on purpose, such as small reframing, imperfect autofocus and room tone, and set a speaking rate in words per second so the delivery sounds unscripted.
+  craft_zh: 主动把瑕疵写进去（小幅调整构图、对焦不稳、房间底噪），再规定每秒说几个词，口播就不像在念稿。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  - dialogue
+  - timeline
+  - vertical
+  tools:
+  - flow
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120163342971285504/img/jePmrVMhMY3yR4K3.jpg
+    video: https://video.twimg.com/amplify_video/2120163342971285504/vid/avc1/320x568/3E4cKPVRXJIbBBkf.mp4?tag=29
+    duration: 15
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2120163342971285504/vid/avc1/720x1280/hU_Yw7vxDv9ei8RI.mp4?tag=29
+  metrics:
+    bookmarks: 216
+    likes: 157
+    views: 9372
+- id: aiwithbloodline-609877
+  model: gemini-omni
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: Strawberry on paper turns into a smoothie bowl
+  title_zh: 纸上草莓一路变成一碗水果奶昔
+  url: https://x.com/AiwithBloodline/status/2088227986881609877
+  author: AiwithBloodline
+  author_name: Dr Bloodline | AI
+  platform: x
+  date: '2026-08-14'
+  description: Overhead shots move from a strawberry photographed on white paper to fruit and milk in a glass bowl, then a swirled pink dessert topped with mint. Gemini Omni Flash made it from a fill-in template where pencil sketches become real food.
+  description_zh: 全程俯拍：先用手机拍下白纸上的一颗草莓，再往玻璃碗里加水果和牛奶，最后变成一碗点缀薄荷叶的粉色甜品。用 Gemini Omni Flash 按一套填空式提示词生成，玩法是铅笔画出来的东西变成真食物。
+  craft: Write the prompt as a template with bracketed slots for object, ingredients, action and dish, then swap them per video.
+  craft_zh: 把提示词写成带方括号空位的模板，换掉物体、食材、动作和成品就能反复用。
+  styles:
+  - stopmotion
+  - photoreal
+  techniques:
+  - transition
+  tools:
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2088227927632883712/img/-aRf1Zh0Nm3cuuJT.jpg
+    video: https://video.twimg.com/amplify_video/2088227927632883712/vid/avc1/480x270/x76ulNrD6A1ldfj-.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2088227927632883712/vid/avc1/1280x720/Yewx0dPuEmmbXjC3.mp4?tag=29
+  metrics:
+    bookmarks: 26
+    likes: 70
+    views: 2813
+- id: fujimoto_hina-210064
+  model: gemini-omni
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: Giant hand revives a dried-up miniature waterfall
+  title_zh: 巨手用胶枪救活微缩瀑布
+  url: https://x.com/Fujimoto_hina/status/2133142785008210064
+  author: Fujimoto_hina
+  author_name: Aegon
+  platform: x
+  date: '2026-12-16'
+  description: In a tabletop mountain village, a giant hand seals the cracked cliff with glowing glue, the falls surge back to life and a golden koi leaps out as tiny villagers celebrate. Made with Google Gemini from a JSON prompt included in the post.
+  description_zh: 微缩山村里，一只巨手用发光胶补上崖壁裂缝，瀑布随即重新奔涌，金色锦鲤跃出水面，小人们欢呼。用 Google Gemini 生成，帖里附了完整的 JSON 提示词。
+  craft: Split a ten-second transformation into hook, miracle and reveal beats with timestamps inside a JSON prompt.
+  craft_zh: 把十秒的变化拆成开场抓人、奇迹发生、最后亮相三拍，带时间写进 JSON。
+  styles:
+  - stopmotion
+  - photoreal
+  techniques:
+  - structured
+  - timeline
+  - vertical
+  tools:
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133142715680645121/img/WVkHZRswk-0MX6i8.jpg
+    video: https://video.twimg.com/amplify_video/2133142715680645121/vid/avc1/320x568/GD8mMPJ13LDelRl6.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2133142715680645121/vid/avc1/720x1280/ZKFGwmu_0P4eLang.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 65
+    views: 3272
+- id: leelinai123-545947
+  model: gemini-omni
+  version: ''
+  category: explainer
+  mode: image
+  access: post
+  title: Eiffel Tower assembles itself from labeled parts
+  title_zh: 埃菲尔铁塔照图纸逐块拼装
+  url: https://x.com/LeeLinAI123/status/2082814797083545947
+  author: LeeLinAI123
+  author_name: Lee Lin | AI
+  platform: x
+  date: '2026-07-30'
+  description: Lattice legs, platforms and the summit slide into place against a vintage engineering sheet. Gemini Omni animated it from a single reference used as the opening frame, guided by a very long prompt listing each part and the order.
+  description_zh: 在一张复古工程图背景上，铁塔的格构支腿、平台和塔尖依次归位。用 Gemini Omni 以一张参考图当首帧生成，超长提示词把每个部件和装配顺序都列清楚了。
+  craft: Name every part, state which pieces move as one rigid group and ban camera moves so only the assembly happens.
+  craft_zh: 给每个部件编号命名，写明哪些要作为整体一起动，再禁掉运镜，画面里就只剩装配。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - keyframes
+  - structured
+  - timeline
+  tools:
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082813562137804801/img/h9jfOQ1-NW_lgAjU.jpg
+    video: https://video.twimg.com/amplify_video/2082813562137804801/vid/avc1/480x270/j5Gc7JOrW6zMguEj.mp4?tag=29
+    duration: 7
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2082813562137804801/vid/avc1/1280x720/rnTWGTIUIDTG4h4F.mp4?tag=29
+  metrics:
+    bookmarks: 23
+    likes: 30
+    views: 4764
+- id: strength04_x-966138
+  model: gemini-omni
+  version: ''
+  category: social
+  mode: image
+  access: partial
+  title: Miniature farmhouse and pool built brick by brick
+  title_zh: 一砖一瓦搭出带泳池的微缩农舍
+  url: https://x.com/Strength04_X/status/2085930145374966138
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-08-08'
+  description: A tabletop build lays tiny bricks and mortar, raises a tile-roofed farmhouse and ends on a filled swimming pool. It pairs Nano Banana 2 with Gemini Omni Flash, with prompts and workflow in the thread.
+  description_zh: 桌面微缩施工：抹灰砌砖、盖起红瓦农舍，最后泳池注满水。用 Nano Banana 2 搭配 Gemini Omni Flash 制作，提示词和流程在帖串里。
+  craft: Chain six 10-second generations, starting each from the previous clip's final frame and finishing one construction stage per clip.
+  craft_zh: 把六段 10 秒生成首尾相接，每段用上一段的最后一帧起步，一段只完成一个施工阶段。
+  styles:
+  - stopmotion
+  - photoreal
+  techniques:
+  - keyframes
+  - multishot
+  - slowmo
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085929356984209408/img/n0G_b8-9K6cT0mK1.jpg
+    video: https://video.twimg.com/amplify_video/2085929356984209408/vid/avc1/480x270/bQZ7DRX3PcjRzcVN.mp4?tag=29
+    duration: 59
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2085929356984209408/vid/avc1/1280x720/vdpDADJOZnSMyt4e.mp4?tag=29
+  metrics:
+    bookmarks: 1292
+    likes: 1195
+    views: 80867

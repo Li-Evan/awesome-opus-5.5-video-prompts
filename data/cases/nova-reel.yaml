@@ -1,0 +1,126 @@
+entries:
+- id: yt-g87nawcszq0
+  model: nova-reel
+  version: '1.0'
+  category: launch
+  access: none
+  title: Pasta City Ad for a Fictional Brand
+  title_zh: 虚构意面品牌广告《意面之城》
+  url: https://www.youtube.com/watch?v=g87NaWcszq0
+  author: Amazon News
+  handle: AmazonNews
+  author_name: Amazon News
+  platform: youtube
+  date: '2024-12-03'
+  description: A sunlit hill town built from pasta, with meatball-lined streets, gives way to a steaming cannelloni tube, a family dinner and boxes from the fictional Cafaro brand. Amazon Ads made it with Nova Reel to show how an advertiser could picture a boxed pasta product.
+  description_zh: 阳光下一座用意面搭起来的山城，街上摆满肉丸，随后切到冒热气的大通心粉卷、一家人吃晚饭和虚构品牌 Cafaro 的包装盒。Amazon Ads 用 Nova Reel 做的广告示范。
+  craft: Build a whole world from the product's own ingredient, then land on the real dish and the pack shot.
+  craft_zh: 用产品本身的食材搭一个世界，最后落到成品菜和包装特写上。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg
+    duration: 18
+    width: 1920
+    height: 1080
+  metrics:
+    views: 35053
+- id: yt-rgfox8_5j18
+  model: nova-reel
+  version: '1.1'
+  category: history
+  mode: text
+  access: none
+  title: One Prompt Follows a Lone Wolf
+  title_zh: 一条提示词跟拍一匹孤狼
+  url: https://www.youtube.com/watch?v=RGFOx8_5J18
+  author: Amazon Web Services
+  handle: amazonwebservices
+  author_name: Amazon Web Services
+  platform: youtube
+  date: '2025-04-07'
+  description: One wolf with a silver-tipped dark coat and amber eyes stands, drinks and rests through golden-lit forest and mountain shots for about two minutes. AWS made it in Nova Reel 1.1's automated mode from a single prompt to show the character staying consistent across shots.
+  description_zh: 同一匹毛尖泛银、琥珀色眼睛的狼，在金色光线下的森林和山坡上站立、喝水、趴着休息，全片约两分钟。AWS 用 Nova Reel 1.1 自动模式、一条提示词生成，展示角色跨镜头保持一致。
+  craft: Pin down a few distinctive body markings and ask for little movement, so the same animal survives many cuts.
+  craft_zh: 写明几个一眼认得出的外形特征，动作尽量少，换很多次镜头也还是同一只。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  - reference
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg
+    duration: 129
+    width: 1920
+    height: 1080
+  metrics:
+    views: 2565
+- id: yt-xut7tumv7yq
+  model: nova-reel
+  version: '1.1'
+  category: social
+  mode: text
+  access: post
+  title: Raccoon Plays Guitar on the Seabed
+  title_zh: 浣熊在海底弹吉他
+  url: https://www.youtube.com/watch?v=XUt7TuMv7yQ
+  author: Amazon Web Services
+  handle: amazonwebservices
+  author_name: Amazon Web Services
+  platform: youtube
+  date: '2025-04-07'
+  description: A raccoon peers into the camera underwater, a guitar turns up on the sandy floor, and the animal ends up strumming it while orange fish swim past. AWS says Nova Reel 1.1's automated mode planned the whole multi-shot clip from one short sentence.
+  description_zh: 浣熊在水下凑近镜头，沙底躺着一把吉他，最后它抱着弹起来，橙红色的鱼从身边游过。AWS 称整条多镜头短片是 Nova Reel 1.1 自动模式只凭一句话排出来的。
+  craft: For a playful idea, one plain sentence with subject, action and an unlikely setting can be enough; let automated mode plan the shots.
+  craft_zh: 好玩的点子写一句话就够：谁、在干什么、在哪个出人意料的地方，分镜交给自动模式。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg
+    duration: 57
+    width: 1920
+    height: 1080
+  metrics:
+    views: 2255
+- id: yt-d1roevp8qjq
+  model: nova-reel
+  version: '1.1'
+  category: worlds
+  mode: image
+  access: none
+  title: 'Above Zero: Glaciers and a Lone Penguin'
+  title_zh: 《Above Zero》冰川与企鹅
+  url: https://www.youtube.com/watch?v=D1RoeVp8qJQ
+  author: Amazon Web Services
+  handle: amazonwebservices
+  author_name: Amazon Web Services
+  platform: youtube
+  date: '2025-04-22'
+  description: Overcast glacier walls, deep crevasses, an ice front crashing into the sea and a lone penguin on drifting floes play out as a moody nature piece. AWS used Nova Reel 1.1's manual mode, giving each shot its own starting image made with Nova Canvas.
+  description_zh: 阴天下的冰川高墙、深裂缝、崩落入海的冰面，最后一只企鹅独自站在浮冰上，像一段自然纪录片。AWS 用 Nova Reel 1.1 手动模式，每个镜头先用 Nova Canvas 出一张起始图。
+  craft: Make one still per shot first; matching stills hold palette and mood steady across a multi-shot video.
+  craft_zh: 先给每个镜头单独出一张图，图的色调对齐了，整片的气氛就稳了。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg
+    duration: 57
+    width: 1920
+    height: 1080
+  metrics:
+    views: 2921

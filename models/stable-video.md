@@ -53,4 +53,14 @@ python scripts/sampling/simple_video_sample_4d2.py --input_path wind_up_toy.mp4 
 
 [Stable Video ↗](https://stability.ai/news/stable-video-4d-20-new-upgrades-for-high-fidelity-novel-views-and-4d-generation-from-a-single-video)
 
+## Community cases (1)
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="Glowing infection mutates mushrooms, lizards and humans" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-mfq0bhrcaci">Glowing infection mutates mushrooms, lizards and humans</a></b><br><sub>Stable Video · @World4AI</sub><br>An early AI short about a spreading virus: translucent glowing fungi, a frost-spined lizard and a pale, spore-crowned humanoid emerge from deep shadow. SDXL made the images and Stable Video Diffusion animated them.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

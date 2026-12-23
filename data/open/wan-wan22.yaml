@@ -15,6 +15,7 @@ prompts:
     note: "Subject, outfit, action and lighting in one sentence are enough for a quick text-to-video test."
     note_zh: "一句话交代主体、穿着、动作和灯光，就够跑一次文生视频。"
     url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L147"
+    clip: {"video": "https://github.com/user-attachments/assets/3fe3b273-2702-4297-855d-c040aebbc385", "from": "https://github.com/huggingface/diffusers/pull/12074", "license": "not stated"}
     prompt: |-
       Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.
     prompt_zh: |-
@@ -23,11 +24,13 @@ prompts:
     title: "Cat in sunglasses on a surfboard"
     title_zh: "冲浪板上戴墨镜的猫"
     category: social
+    mode: image
     styles: [photoreal]
     techniques: [reference]
     note: "Image-to-video prompt that opens with the style, then covers subject, background, posture and shot size in order."
     note_zh: "图生视频写法：开头先定风格，再依次写主体、背景、姿态和景别。"
     url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md?plain=1#L198"
+    clip: {"video": "https://github.com/user-attachments/assets/0c9b1e36-6f3a-440b-8cb6-092a810c3136", "from": "https://github.com/xdit-project/xDiT/pull/590", "license": "not stated"}
     prompt: |-
       Summer beach vacation style, a white cat wearing sunglasses sits on a surfboard. The fluffy-furred feline gazes directly at the camera with a relaxed expression. Blurred beach scenery forms the background featuring crystal-clear waters, distant green hills, and a blue sky dotted with white clouds. The cat assumes a naturally relaxed posture, as if savoring the sea breeze and warm sunlight. A close-up shot highlights the feline's intricate details and the refreshing atmosphere of the seaside.
     prompt_zh: |-
@@ -36,6 +39,7 @@ prompts:
     title: "Pose and audio driven singing"
     title_zh: "姿态视频和音频驱动的唱歌"
     category: music
+    mode: image
     styles: [photoreal]
     techniques: [reference, soundtrack]
     note: "With an image, a pose video and an audio track doing the driving, the speech-to-video prompt only names the action."
@@ -69,6 +73,8 @@ prompts:
     url: "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/wan/utils/system_prompt.py#L26"
     prompt: |-
       黎明，顶光，俯视角度拍摄，日光，长焦，中心构图，近景，高角度拍摄，荧光，柔光，冷色调，在昏暗的环境中，一个外国白人女子在水中仰面漂浮。俯拍近景镜头中，她有着棕色的短发，脸上有几颗雀斑。随着镜头下摇，她转过头来，面向右侧，水面上泛起一圈涟漪。虚化的背景一片漆黑，只有微弱的光线照亮了女子的脸庞和水面的一部分区域，水面呈现蓝色。女子穿着一件蓝色的吊带，肩膀裸露在外。
+    prompt_en: |-
+      Dawn, top light, shot from an overhead angle, daylight, telephoto lens, center composition, medium close-up, high-angle shot, fluorescent light, soft light, cool color tones, in a dim environment, a foreign white woman floats on her back in the water. In the overhead medium close-up, she has short brown hair and a few freckles on her face. As the camera tilts down, she turns her head to face the right, and a ring of ripples spreads across the water. The blurred background is pitch black, with only faint light illuminating the woman's face and part of the water's surface, which appears blue. The woman is wearing a blue camisole, her shoulders bare.
   - id: wan-wan22-006
     title: "Candlelit woman talking at a table"
     title_zh: "烛光桌前说话的女子"
@@ -86,6 +92,7 @@ prompts:
     title: "Two men struggle over a blue object"
     title_zh: "两个男人争抢蓝色物件"
     category: action
+    mode: image
     styles: [photoreal]
     techniques: [camera, onetake, reference]
     note: "Image-to-video choreography: each camera move is tied to a change in what the people are doing."
@@ -99,6 +106,7 @@ prompts:
     title: "Pull-back reveals two men on the stairs"
     title_zh: "后拉露出楼梯上的两个男人"
     category: story
+    mode: image
     styles: [photoreal]
     techniques: [camera, reference]
     note: "Short image-to-video pattern: one camera move, one action, and who is on which side."
@@ -112,6 +120,7 @@ prompts:
     title: "A man's changing expressions while talking"
     title_zh: "说话男子的表情变化"
     category: ugc
+    mode: image
     styles: [photoreal]
     techniques: [reference]
     note: "For talking-head image-to-video, spell out the expression changes in order instead of describing the face."
@@ -138,6 +147,7 @@ prompts:
     title: "Model car crossing a wooden board"
     title_zh: "驶过木板的模型车"
     category: worlds
+    mode: image
     styles: [photoreal]
     techniques: [reference]
     note: "Give the travel direction and the ground it crosses; the still image already supplies the look."

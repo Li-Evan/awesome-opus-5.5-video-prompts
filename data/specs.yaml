@@ -1,0 +1,68 @@
+# Numbers behind the model picker, read from data/models.yaml profiles only (never from memory).
+# A field is left out when the profile does not state it, so it never matches a filter.
+# max_seconds: longest single generation. price_per_second_usd: cheapest official API price for 720p or 1080p.
+specs:
+  kling: {max_seconds: 45, max_height: 2160, audio: true, price_per_second_usd: 0.246, video_to_video: true}
+  seedance: {max_seconds: 30, max_height: 2160, audio: true, price_per_second_usd: 0.102, max_ref_images: 50, video_to_video: true}
+  muse-video: {max_seconds: 30, max_height: 720, audio: true, price_per_second_usd: 0.08, video_to_video: true}
+  gemini-omni: {max_seconds: 15, max_height: 2160, audio: true, price_per_second_usd: 0.07, video_to_video: true}
+  veo: {max_seconds: 8, max_height: 2160, audio: true, price_per_second_usd: 0.05, video_to_video: true}
+  wan: {max_seconds: 45, max_height: 2160, audio: true, open_weights: false, price_per_second_usd: 0.1, max_ref_images: 70, video_to_video: true}
+  hailuo: {max_seconds: 15, max_height: 1440, audio: true, open_weights: true, price_per_second_usd: 0.08, video_to_video: true}
+  pixverse: {max_seconds: 60, max_height: 1440, audio: true, price_per_second_usd: 0.071, video_to_video: true}
+  vidu: {max_seconds: 16, max_height: 2160, audio: true, price_per_second_usd: 0.08, max_ref_images: 15, video_to_video: true}
+  happyhorse: {max_seconds: 15, max_height: 1080, audio: true, max_ref_images: 9, video_to_video: true}
+  runway: {max_seconds: 10, max_height: 1080, price_per_second_usd: 0.12, video_to_video: true}
+  grok-imagine: {max_seconds: 15, max_height: 1080, audio: true, max_ref_images: 14, lip_sync: true, video_to_video: true}
+  flux-video: {max_seconds: 20, max_height: 2160, audio: true, open_weights: false, price_per_second_usd: 0.1, max_ref_images: 8, video_to_video: true}
+  luma-ray: {max_seconds: 10, max_height: 1080, audio: false, video_to_video: true}
+  pika: {max_seconds: 15, max_height: 2160, audio: true, open_weights: true, max_ref_images: 9, video_to_video: true}
+  midjourney-video: {max_seconds: 5, max_height: 720, video_to_video: false}
+  higgsfield: {max_seconds: 30, max_height: 1080, audio: true, max_ref_images: 50, video_to_video: true}
+  firefly: {max_seconds: 5, max_height: 1080, video_to_video: false}
+  bach: {max_seconds: 30, max_height: 2160, audio: true, price_per_second_usd: 0.12, video_to_video: true}
+  utopai: {max_seconds: 15, max_height: 1080, audio: true, max_ref_images: 9, video_to_video: false}
+  agnes: {max_seconds: 15, max_height: 1080, audio: true, price_per_second_usd: 0.08, video_to_video: false}
+  hidream-video: {max_seconds: 16, max_height: 2160, audio: true, max_ref_images: 10, video_to_video: false}
+  p-video: {max_seconds: 20, max_height: 2160, audio: true, price_per_second_usd: 0.015, video_to_video: false}
+  boreal: {max_seconds: 15, max_height: 1440, audio: true, price_per_second_usd: 0.04, video_to_video: false}
+  vivix: {max_seconds: 15, max_height: 1440, audio: true, price_per_second_usd: 0.005, video_to_video: false}
+  skyreels: {max_seconds: 15, max_height: 1080, audio: true, open_weights: false, video_to_video: true}
+  musesteamer: {max_seconds: 10, max_height: 720, audio: true, lip_sync: true, video_to_video: false}
+  ltx: {max_seconds: 20, max_height: 2160, audio: true, open_weights: true, price_per_second_usd: 0.09, video_to_video: true}
+  hunyuan: {max_seconds: 5, max_height: 1080, audio: false, open_weights: true, video_to_video: false}
+  magi: {max_seconds: 30, max_height: 1080, audio: true, open_weights: false, price_per_second_usd: 0.08, video_to_video: true}
+  cogvideox: {max_seconds: 10, max_height: 720, audio: false, open_weights: true, video_to_video: true}
+  open-sora: {max_seconds: 5, max_height: 720, audio: false, open_weights: true, video_to_video: true}
+  step-video: {max_seconds: 8, max_height: 720, audio: false, open_weights: true, video_to_video: false}
+  kandinsky: {max_seconds: 5, max_height: 1080, audio: true, open_weights: true, lip_sync: true, video_to_video: true}
+  sana-video: {max_seconds: 15, max_height: 720, audio: true, open_weights: true, video_to_video: false}
+  pan: {max_seconds: 20, max_height: 720, audio: false, open_weights: true, video_to_video: false}
+  movieroll: {max_seconds: 60, max_height: 480, open_weights: true, video_to_video: false}
+  hyperflow: {max_seconds: 15, max_height: 720, audio: true, open_weights: true, max_ref_images: 12, video_to_video: false}
+  mochi: {max_seconds: 5.4, max_height: 480, audio: false, open_weights: true, video_to_video: false}
+  stable-video: {max_height: 480, audio: false, open_weights: true, video_to_video: true}
+  heygen: {max_height: 1440, audio: true, price_per_second_usd: 0.05, lip_sync: true, video_to_video: true}
+  synthesia: {max_seconds: 300, max_height: 1080, audio: true, lip_sync: true, video_to_video: false}
+  omnihuman: {max_seconds: 300, max_height: 720, audio: false, price_per_second_usd: 0.07, max_ref_images: 1, lip_sync: true, video_to_video: false}
+  tavus: {audio: true, lip_sync: true, video_to_video: false}
+  viggle: {max_seconds: 12, max_height: 720, audio: false, open_weights: true, video_to_video: true}
+  sensenova-realita: {max_seconds: 86400, max_height: 720, audio: true, open_weights: true, max_ref_images: 1, lip_sync: true, video_to_video: false}
+  genie: {max_seconds: 120, max_height: 720, audio: true, price_per_second_usd: 0.1, video_to_video: false}
+  runway-gwm: {max_height: 720, audio: true, video_to_video: false}
+  happyoyster: {max_seconds: 180, max_height: 720, audio: true, video_to_video: false}
+  odyssey: {max_seconds: 150, max_height: 720, video_to_video: false}
+  lucy: {max_height: 720, price_per_second_usd: 0.02, max_ref_images: 1, video_to_video: true}
+  atlas: {max_seconds: 60, max_height: 1440, audio: false, video_to_video: true}
+  cosmos: {max_seconds: 16.7, max_height: 720, audio: true, open_weights: true, video_to_video: true}
+  deepseek: {open_weights: true}
+  kimi: {open_weights: true}
+  glm: {open_weights: false}
+  qwen: {open_weights: true}
+  sora: {audio: true, lip_sync: true, video_to_video: true}
+  marey: {video_to_video: true}
+  nova-reel: {max_seconds: 120, video_to_video: false}
+  hedra: {max_seconds: 600, max_height: 1080, audio: false, price_per_second_usd: 0.05, max_ref_images: 1, lip_sync: true, video_to_video: false}
+  krea-realtime: {max_height: 480, open_weights: true, video_to_video: true}
+  longcat-video: {max_seconds: 300, max_height: 720, audio: false, open_weights: true, lip_sync: true, video_to_video: true}
+  ovi: {max_seconds: 10, max_height: 960, audio: true, open_weights: true, lip_sync: true, video_to_video: false}

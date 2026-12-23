@@ -12,8 +12,10 @@ entries:
   author_name: Matt Shumer
   platform: x
   date: '2026-12-11'
-  description: Gameplay from a first-person shooter where explosive shots tear chunks out of office blocks above a wet city street. The creator says GPT-6.3 Astra built the game in a single attempt and links a playable version.
-  description_zh: 第一人称射击游戏实录：湿漉漉的街道旁，一发发爆破弹把写字楼炸出大缺口、碎块横飞。作者称整个游戏是 GPT-6.3 Astra 一次生成的，并附了可试玩链接。
+  description: Gameplay from a first-person shooter where explosive shots tear chunks out of office blocks above a wet city street. The post calls it a one-shot and links a playable version; the creator's video review shows it took rounds of feedback, with Claude Opus directing GPT-6.3 agents for under a day.
+  description_zh: 第一人称射击游戏实录：湿漉漉的街道旁，一发发爆破弹把写字楼炸出大缺口、碎块横飞。帖子说是一次生成并附了可试玩链接；作者的评测视频显示其实提了几轮意见，由 Claude Opus 指挥 GPT-6.3 花不到一天做成。
+  craft: 'The creator''s video review shows feedback rounds, not one pass: Claude Opus ran GPT-6.3 agents for under a day, checking collapses against real demolition footage.'
+  craft_zh: 作者的评测视频显示并非一次成型：他提了几轮意见，由 Claude Opus 指挥一批 GPT-6.3 花不到一天做成，坍塌效果还对照真实拆楼录像来改。
   styles:
   - photoreal
   - cg3d
@@ -172,7 +174,7 @@ entries:
     views: 88867
 - id: benwerner-440513
   model: gpt
-  version: ''
+  version: '6.3'
   category: game
   mode: code
   access: none
@@ -373,7 +375,704 @@ entries:
     height: 1080
     dark: true
     video_hd: https://video.twimg.com/amplify_video/2132687397024591872/vid/avc1/1280x720/8_-w-iOiPS_dUrUs.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 10
     likes: 74
     views: 13949
+- id: skyrams1894-1ykeeo2
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Hyderabad rebuilt as a miniature title-sequence city
+  title_zh: 把海得拉巴做成奇幻剧式微缩片头
+  url: https://www.reddit.com/r/ChatGPT/comments/1ykeeo2/gpt63_astra_ran_blender_on_my_macbook_and_made_a/
+  author: skyrams1894
+  author_name: skyrams1894
+  platform: reddit
+  date: '2026-12-14'
+  description: A fantasy-series-style opening that sweeps over Hyderabad's lake, cable bridge and towers in miniature. GPT-6.3 Astra gathered reference photos, scripted the scene and drove Blender on a MacBook, condensing OpenStreetMap data on 727,586 buildings into 5,310 miniatures. No video model was used.
+  description_zh: 仿奇幻剧片头的镜头掠过微缩版海得拉巴的湖面、斜拉桥和高楼。GPT-6.3 Astra 自己找参考照片、写 Python、在 MacBook 上跑 Blender，把 OpenStreetMap 里 72 万多栋建筑浓缩成 5310 个微缩模型，全程没用视频模型。
+  craft: Feeding real map data into a 3D script gives a believable city without modelling it by hand.
+  craft_zh: 把真实地图数据喂给建模脚本，不用手工建模就能长出一座像样的城市。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - blender
+  - python
+  quality: 5
+  pick: true
+  watch_url: https://www.reddit.com/r/ChatGPT/comments/1ykeeo2/gpt63_astra_ran_blender_on_my_macbook_and_made_a/
+  media:
+    thumb: https://external-preview.redd.it/Y3lqN3Vma25mZzdpMfja_fvepXB94iqi4EaN6lVn__O9w-90ho9wnBta_wBq.png?format=pjpg&auto=webp&s=52c8c0085494d8fd8bf31212c93c61cfdd8fd416
+    video: https://v.redd.it/apd7twinfg7i1/CMAF_360.mp4
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/apd7twinfg7i1/CMAF_1080.mp4
+  metrics:
+    likes: 3778
+- id: mattshumer_-399482
+  model: gpt
+  version: '6'
+  category: game
+  mode: code
+  access: none
+  title: Agents live and cooperate in an Unreal world
+  title_zh: AI 角色在虚幻引擎荒野里合作求生
+  url: https://x.com/mattshumer_/status/2095596175705399482
+  author: mattshumer_
+  author_name: Matt Shumer
+  platform: x
+  date: '2026-09-03'
+  description: GPT-6 Astra made an Unreal Engine environment and populated it with people, each driven by its own Astra agent, who must cooperate to stay alive. The creator says they started chatting among themselves while they were in another room.
+  description_zh: GPT-6 Astra 用虚幻引擎搭出一片荒野，里面每个人都由一个 Astra 智能体驱动，得互相合作才能活下去。作者说自己在另一个房间时，听见这些角色自己聊起来了。
+  craft: Giving every character its own agent lets talk and behaviour emerge during the run instead of being scripted.
+  craft_zh: 给每个角色单独配一个智能体，对话和行为会在运行中自己冒出来，不用提前写剧本。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095589100539531264/img/Tlsi7uZFwLrLR-51.jpg
+    video: https://video.twimg.com/amplify_video/2095589100539531264/vid/avc1/480x270/KcW-38OYqSAmUtZh.mp4?tag=29
+    duration: 592
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2095589100539531264/vid/avc1/1280x720/cszlIjVhqNUvRVXm.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 14124
+    likes: 27917
+    views: 11824756
+- id: tokengremlin-576035
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Caped cyclist rides through a painterly sunflower valley
+  title_zh: 红披风骑手穿过向日葵田野
+  url: https://x.com/TokenGremlin/status/2131553197080576035
+  author: TokenGremlin
+  author_name: Token Gremlin
+  platform: x
+  date: '2026-12-12'
+  description: A playable countryside with sunflower fields, a windmill, turquoise water and a floating rock, explored by bicycle with a speed dial and minimap. GPT-6.3 Astra built it in about 71 minutes as one HTML page below 15 MB with nothing loaded from outside.
+  description_zh: 一个能实际玩的田园世界：向日葵田、风车、碧蓝的水面和浮空巨石，玩家骑车穿行，屏幕上有车速表和小地图。GPT-6.3 Astra 约 71 分钟做完，整个游戏打包成一个不到 15 MB 的 HTML 文件，运行时不从外部加载任何东西。
+  craft: Layered flower fields, reflective water, big painted clouds and distant landmarks give a browser game real depth.
+  craft_zh: 花田、反光水面、大朵云和远处地标层层叠起来，网页小游戏也能有很深的纵深。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - camera
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg
+    video: https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/480x270/agZVLDomziGq9rbR.mp4?tag=29
+    duration: 51
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4?tag=29
+  metrics:
+    bookmarks: 5260
+    likes: 11094
+    views: 2432227
+- id: studio_yebisu-597259
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Photoreal summer scenes written in C++ by Astra
+  title_zh: Astra 用 C++ 渲出的日式夏日风景
+  url: https://x.com/studio_yebisu/status/2131579293029597259
+  author: studio_yebisu
+  author_name: StudioYebisu
+  platform: x
+  date: '2026-12-12'
+  description: 'Close views of dense grass, glass wind chimes and two silhouettes fishing at sunset, with no live footage: GPT-6.3 Astra wrote C++ that was rendered in Angelo, a Blender fork. The creator reports 19 shots, about 32 million polygons and roughly an hour of work.'
+  description_zh: 茂密的草穗、玻璃风铃、夕阳下钓鱼的一大一小两个剪影，没用任何实拍素材：GPT-6.3 Astra 直接写 C++，再用 Blender 的分支版本 Angelo 渲染。作者说一共 19 个镜头、约 3240 万个多边形，花了一个来小时。
+  craft: Small physical details such as refraction in glass and dense blades of grass sell realism better than sheer scale.
+  craft_zh: 玻璃折射、密实的草叶这些小细节，比大场面更能撑起真实感。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - multishot
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg
+    video: https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/540x270/wMFx5UG4QvdhRFSP.mp4?tag=29
+    duration: 60
+    width: 2160
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/1440x720/R5yF9JNKvckMwfYl.mp4?tag=29
+  metrics:
+    bookmarks: 3591
+    likes: 5481
+    views: 579636
+- id: venturetwins-154240
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: Narrated 3D house tour built from a listing
+  title_zh: 丢个房源链接，生成带解说的看房片
+  url: https://x.com/venturetwins/status/2131605814012154240
+  prompt_url: https://x.com/venturetwins/status/2131638049901822442
+  author: venturetwins
+  author_name: Justine Moore
+  platform: x
+  date: '2026-12-12'
+  description: A vertical walkthrough glides past bedrooms, a bathroom and hallways with a spoken tour. The creator says GPT-6.3 Astra built the 3D render from a Zillow link, placed rooms according to the floor plan and went back to fix mistakes it noticed itself.
+  description_zh: 竖屏镜头穿过走廊、卫生间和卧室，配着语音讲解。作者说只给了 GPT-6.3 Astra 一个 Zillow 房源链接，它按户型图摆对房间、建出 3D 场景，还自己检查出错误回头修改。
+  craft: Request narration together with the walkthrough and let the model review its own render, so the voice stays in step with what is on screen.
+  craft_zh: 让模型连解说一起做，并回头检查自己的渲染结果，讲到哪儿画面就走到哪儿。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  - dialogue
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg
+    video: https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/320x568/RvE1ANNPg-jj9BJK.mp4?tag=29
+    duration: 80
+    width: 540
+    height: 960
+    video_hd: https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4?tag=29
+  metrics:
+    bookmarks: 2111
+    likes: 2422
+    views: 240803
+- id: amirmushich-484589
+  model: gpt
+  version: '6'
+  category: worlds
+  mode: code
+  access: partial
+  title: Listing photos become a walkable 3D apartment
+  title_zh: 二十张房源照片建出可逛的公寓
+  url: https://x.com/AmirMushich/status/2102110980855484589
+  author: AmirMushich
+  author_name: AmirMušić
+  platform: x
+  date: '2026-09-21'
+  description: A first-person tour roams a rebuilt flat, with source photos inset for comparison. GPT-6 Astra and Unreal Engine 5.8 turned 20 pictures from an OLX property ad, plus Google Maps panoramas for outdoors, into an explorable space.
+  description_zh: 第一人称镜头在重建的房子里走动，角落贴着原照片做对比。作者用 GPT-6 Astra 加 Unreal Engine 5.8，把 OLX 房源的 20 张照片变成能走进去的 3D 空间，室外用的是 Google 地图全景。
+  craft: Show the original photo as an inset beside each rebuilt room so viewers can judge how faithful the model is.
+  craft_zh: 每个重建的房间旁贴上原照片，还原得像不像一眼就能比出来。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - reference
+  - camera
+  tools:
+  - codex
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102108720620556288/img/JN4X1ge56yvGORb5.jpg
+    video: https://video.twimg.com/amplify_video/2102108720620556288/vid/avc1/480x270/afgHHkPjlehDIWoz.mp4?tag=29
+    duration: 21
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2102108720620556288/vid/avc1/1280x720/8JcIoItz6niUXdaQ.mp4?tag=29
+  metrics:
+    bookmarks: 1476
+    likes: 1367
+    views: 375137
+- id: jimosax-183023
+  model: gpt
+  version: '6.3'
+  category: history
+  mode: code
+  access: none
+  title: 1848 Cincinnati Riverfront Rebuilt From One Daguerreotype
+  title_zh: 从 1848 年老照片复原辛辛那提河岸
+  url: https://x.com/Jimosax/status/2132180309798183023
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-12-13'
+  description: Starting from a single period photograph, a team of GPT-6.3 Astra agents rebuilt the city's steamboat landing and streets, writing their own GPU path tracer and physics-based sound engine instead of using a video model or Blender.
+  description_zh: 只给了一张 1848 年的老照片，一群 GPT-6.3 Astra 智能体自己写出显卡路径追踪渲染器和物理声音引擎，重建了码头、蒸汽船和街道，没用视频模型，也没用 Blender。
+  craft: Anchor the whole build on one real period photograph so models, materials and light have something concrete to answer to.
+  craft_zh: 用一张真实的历史照片当唯一依据，建模、材质和光线都有据可对。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - reference
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132179645202345984/img/P5L839HZWjBZXhxb.jpg
+    video: https://video.twimg.com/amplify_video/2132179645202345984/vid/avc1/480x270/iYh-mKpWJmOiuZ5x.mp4?tag=29
+    duration: 60
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2132179645202345984/vid/avc1/1280x720/x1Wg4BSBGPQYXj31.mp4?tag=29
+  metrics:
+    bookmarks: 966
+    likes: 1536
+    views: 134947
+- id: imjustnewatai-206581
+  model: gpt
+  version: '6.3'
+  category: music
+  mode: code
+  access: none
+  title: Original Sonata in Early-Beethoven Style With Live Score
+  title_zh: 仿早期贝多芬奏鸣曲，乐谱同步滚动
+  url: https://x.com/imjustnewatai/status/2131510792445206581
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-12-11'
+  description: GPT-6.3 Astra was challenged to write an original piano movement in strict sonata form, modeled on early Beethoven; the video plays all 144 measures with a lit keyboard and the score running underneath.
+  description_zh: 作者让 GPT-6.3 Astra 按早期贝多芬的风格、严格的奏鸣曲式写一首原创钢琴曲，画面里琴键跟着亮起，144 小节的乐谱同步展示。
+  craft: Put the complete score on screen so listeners can check the composition instead of taking it on faith.
+  craft_zh: 把完整乐谱摆在画面上，懂行的人可以逐小节挑毛病，而不是只能听个大概。
+  styles:
+  - motion
+  techniques:
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131510411820154881/img/CWl3IsCR-6gAWQ9N.jpg
+    video: https://video.twimg.com/amplify_video/2131510411820154881/vid/avc1/480x270/teE8hSmefLlYoFwf.mp4?tag=29
+    duration: 135
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131510411820154881/vid/avc1/1280x720/uddI2gXC9TZMTKHX.mp4?tag=29
+  metrics:
+    bookmarks: 928
+    likes: 1567
+    views: 206515
+- id: blendibyl-921976
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Explore the Rooms of a Strolling Mechanical House
+  title_zh: 会走路的机械小屋，还能进去逛
+  url: https://x.com/BlendiByl/status/2131676043299921976
+  author: BlendiByl
+  author_name: Blendi
+  platform: x
+  date: '2026-12-12'
+  description: A playable browser world where you explore a house from the inside as it walks across a painterly countryside. First built in one shot with GPT-6.3 Astra and then refined; the creator names Howl's Moving Castle as the inspiration.
+  description_zh: 一个能在浏览器里玩的场景：小屋迈着机械腿走过田野，还可以进屋爬楼梯、看壁炉。初版用 GPT-6.3 Astra 一次生成，之后继续打磨，灵感来自《哈尔的移动城堡》。
+  craft: Built in one attempt, then refined; the tour shows the walking legs outside first, then keeps the countryside visible through windows and balconies.
+  craft_zh: 一次生成初版后继续打磨；片子先在外面让你看清房子迈腿走路，进屋后再靠窗户和露台让田野一直留在视野里。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131675399860133888/img/1wd3OvWMPUv8RLsr.jpg
+    video: https://video.twimg.com/amplify_video/2131675399860133888/vid/avc1/480x270/SGx2qYxmTY-NkqRh.mp4?tag=29
+    duration: 76
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2131675399860133888/vid/avc1/1280x720/f7Gz7MB_a-Cr0VlZ.mp4?tag=29
+  metrics:
+    bookmarks: 749
+    likes: 1957
+    views: 116772
+- id: op7418-003521
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Wuxia Action Game With Waterfalls and Rune Arenas
+  title_zh: 武侠动作游戏《雾隐山门》实机
+  url: https://x.com/op7418/status/2134840940666003521
+  author: op7418
+  author_name: 歸藏(guizang.ai)
+  platform: x
+  date: '2026-12-21'
+  description: A wuxia action game with waterfall platforms, fire-lit duels and circular arenas. GPT-6.3 Astra ran for 37 hours in persistent mode, building 27 maps and 108 starting loadouts in Three.js; the creator also used Tripo, Jimeng, Midjourney and Suno.
+  description_zh: 瀑布上的石台、火光中的对决和环形场地，一款武侠动作游戏。GPT-6.3 Astra 持续模式跑了 37 小时，用 Three.js 做出 27 张地图和 108 种开局搭配；作者还用到了 Tripo、即梦、Midjourney 和 Suno。
+  craft: 'Let an image model set the look: the creator says Midjourney V9 art was central, supplying the aesthetic sense GPT-6.3 Astra lacks.'
+  craft_zh: 审美交给生图模型：作者说 Midjourney V9 出的图是关键，正好补上 GPT-6.3 Astra 欠缺的美感。
+  styles:
+  - fantasy
+  - cg3d
+  tools:
+  - threejs
+  - webgl
+  - webaudio
+  - midjourney
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg
+    video: https://video.twimg.com/amplify_video/2134840802262351872/vid/avc1/480x270/v0piVWEZQlYWnr7A.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2134840802262351872/vid/avc1/1280x720/5sH1tzfMVcj-Qgcw.mp4?tag=29
+  metrics:
+    bookmarks: 999
+    likes: 1237
+    views: 251283
+- id: op7418-436112
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Dreamlike Pavilion Island Shifting Through the Seasons
+  title_zh: 梦核浮岛亭台，看遍四季变换
+  url: https://x.com/op7418/status/2131590027503436112
+  author: op7418
+  author_name: 歸藏(guizang.ai)
+  platform: x
+  date: '2026-12-12'
+  description: A small island with a curved-roof pavilion and an old tree sits on misty water and appears in summer green, autumn gold and snow. GPT-6.3 Astra built this Chinese dreamscape purely in code, and its elements respond to interaction.
+  description_zh: 水面上的小岛、飞檐亭子和老树，依次呈现夏绿、秋黄和雪景。整个中式梦核场景由 GPT-6.3 Astra 纯代码生成，画面里每样东西都能交互。
+  craft: Hold one composition and swap only foliage, light and weather to turn a single scene into a seasonal series.
+  craft_zh: 构图不动，只换树叶、光线和天气，一个场景就能变出整组四季。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg
+    video: https://video.twimg.com/amplify_video/2131589842006069249/vid/avc1/480x270/4e4lZ54gb2Sk2ROW.mp4?tag=29
+    duration: 38
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131589842006069249/vid/avc1/1280x720/YqM-pLFwUGndrtA_.mp4?tag=29
+  metrics:
+    bookmarks: 850
+    likes: 1428
+    views: 173181
+- id: op7418-888751
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Mecha Flight Game Soaring Between Floating Islands
+  title_zh: 机甲穿梭浮空岛的飞行游戏
+  url: https://x.com/op7418/status/2132077646934888751
+  author: op7418
+  author_name: 歸藏(guizang.ai)
+  platform: x
+  date: '2026-12-13'
+  description: A playable flying game where a mech dives past cliffs, sunbeams and cloud-wrapped floating islands. GPT-6.3 Astra built it during a six-hour persistent run.
+  description_zh: 一款能直接试玩的机甲飞行游戏，机体在云层、光束和浮空岛之间俯冲穿行。GPT-6.3 Astra 开持续模式跑了 6 小时做出来。
+  craft: 'All code, no external assets or Blender: Astra worked from the creator''s concept art, borrowing mainly flight poses from Mecha Break and Armored Core.'
+  craft_zh: 全靠代码写出，没用外部素材和 Blender；作者给了设定图，模型主要从《解限机》《装甲核心》借了些飞行姿态。
+  styles:
+  - cg3d
+  - cyber
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg
+    video: https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/480x270/-RZYaZIl02KNC4PN.mp4?tag=29
+    duration: 40
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/1280x720/oc1LntOmSoBXrH2b.mp4?tag=29
+  metrics:
+    bookmarks: 698
+    likes: 1219
+    views: 213310
+- id: blendibyl-171844
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Browser Tornado Simulation With Live Vortex Readouts
+  title_zh: 浏览器里跑的龙卷风物理模拟
+  url: https://x.com/BlendiByl/status/2133409253071171844
+  author: BlendiByl
+  author_name: Blendi
+  platform: x
+  date: '2026-12-17'
+  description: A storm chaser's drive toward a twister over farmland, with overlays exposing its rotating rings, wind speed and humidity. GPT-6.3 researched tornado physics to simulate updrafts and pressure drops in a browser, and the project is open source.
+  description_zh: 镜头跟着追风车开向农田上的龙卷风，画面叠加旋转环、风速和湿度数据。GPT-6.3 先钻研大气物理，再在浏览器里模拟上升气流和气压骤降，项目开源。
+  craft: Have the model research the real physics first, then surface its numbers as overlays that make the simulation legible.
+  craft_zh: 先让模型查清真实物理，再把关键数值叠到画面上，模拟结果一看就懂。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133408974728781824/img/IapOz-p0nhGc6U0G.jpg
+    video: https://video.twimg.com/amplify_video/2133408974728781824/vid/avc1/480x270/fiKy24P0ZL4mpj3p.mp4?tag=29
+    duration: 36
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133408974728781824/vid/avc1/1280x720/QdRdWLVNA5jplEfE.mp4?tag=29
+  metrics:
+    bookmarks: 691
+    likes: 1107
+    views: 113492
+- id: rezait00-663501
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: post
+  title: Night-Time Sci-Fi Shooter With Red Attack Drones
+  title_zh: 夜战科幻射击游戏与红色无人机
+  url: https://x.com/RezAIT00/status/2131490871396663501
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-11'
+  description: A first-person shooter with red drones, muzzle flashes and fiery blasts in an industrial compound. GPT-6.3 Astra built the game and a trailer in about 18 minutes from the one-line prompt given in the post.
+  description_zh: 工业营地里红色无人机来袭、枪火爆炸齐飞的第一人称射击游戏。GPT-6.3 Astra 按原帖那一句提示词，约 18 分钟做出游戏还配了预告片。
+  craft: Ask for a trailer in the same prompt so the agent also has to stage and frame its own game.
+  craft_zh: 提示词里顺手要一支预告片，模型就得自己给游戏找镜头、做展示。
+  styles:
+  - cg3d
+  - cyber
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC.jpg
+    video: https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/480x270/3hNrbXWCzvHO2S1o.mp4?tag=29
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1280x720/ZwaSnc_A70fR5qEq.mp4?tag=29
+  metrics:
+    bookmarks: 536
+    likes: 1428
+    views: 187154
+- id: akokoi1-000172
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Candy-kingdom kart racer built from one concept image
+  title_zh: 照着概念图做出的糖果赛车
+  url: https://x.com/akokoi1/status/2131606697664000172
+  author: akokoi1
+  author_name: WY
+  platform: x
+  date: '2026-12-12'
+  description: GPT-6.3 Astra coded a 3D racing game, a bunny in a pink kart zooming through a candy kingdom, after the creator first generated a picture of the look for it to follow.
+  description_zh: 作者先生成一张糖果赛车概念图，再让 GPT-6.3 Astra 照图做成 3D 游戏：兔子开着粉色小车在糖果王国里飞驰。
+  craft: Generate a target screenshot first, then ask the coding model to match it.
+  craft_zh: 先用图像模型画出目标画面，再让代码模型照着实现。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131606050034139137/img/ukruArOVSeKWjw8r.jpg
+    video: https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/406x270/SG6Tjou2C5MG3rcA.mp4?tag=29
+    duration: 28
+    width: 1624
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1082x720/4fpDCoahK_VyZZxf.mp4?tag=29
+  metrics:
+    bookmarks: 493
+    likes: 679
+    views: 124961
+- id: gabrielchua-021740
+  model: gpt
+  version: '6.3'
+  category: self
+  mode: code
+  access: partial
+  title: Star-flecked whales drift from deep sea to clouds
+  title_zh: 星光鲸鱼从深海游进云端
+  url: https://x.com/gabrielchua/status/2131468189033021740
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-12-11'
+  description: Told to introduce itself cinematically without image generation, GPT-6.3 Astra rendered whales gliding through shafts of ocean light, then over sunset clouds beside a tiny boat carrying a red-clad figure. The open-ended prompt is in a reply.
+  description_zh: 让 GPT-6.3 Astra 做一段电影感的自我介绍，还不许用生图工具：鲸鱼先在深海光束里游动，再飞上晚霞云海，旁边一叶小舟载着个红色身影。开放式提示词贴在回复里。
+  craft: 'Restrict tools and on-screen text rather than the idea: ban image generation, allow only the closing name, and leave the concept open.'
+  craft_zh: 限手段不限创意：禁用生图，除结尾的模型名外不出任何文字，其余全交给模型自由发挥。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131467928055021569/img/UxPbE4U-Au6Yus1d.jpg
+    video: https://video.twimg.com/amplify_video/2131467928055021569/vid/avc1/480x270/11cLFr1av9ZLplyc.mp4?tag=29
+    duration: 80
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2131467928055021569/vid/avc1/1280x720/2yo5eBAvlL3IZOfH.mp4?tag=29
+  metrics:
+    bookmarks: 232
+    likes: 871
+    views: 33710
+- id: gabrielchua-883967
+  model: gpt
+  version: '6.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Singapore rebuilt in 3D at one-to-one scale
+  title_zh: 用代码一比一重建整个新加坡
+  url: https://x.com/gabrielchua/status/2122762679760883967
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-11-17'
+  description: The camera visits a cyclist, high-rise towers and Marina Bay landmarks inside a whole-island model. Codex agents running 6.2 Astra assembled it over 100-plus hours, with more than 200,000 buildings.
+  description_zh: 镜头掠过骑车的人、高楼和滨海湾地标，整座岛按 1:1 建模。作者动用上千个跑 6.2 Astra 的 Codex 子 Agent，花了一百多个小时，建出 20 多万栋楼。
+  craft: Split a city-scale build across many parallel agents working from building footprints and road segments.
+  craft_zh: 超大场景拆给大量并行子 Agent，按建筑轮廓和路段数据一块块搭起来。
+  styles:
+  - cg3d
+  tools:
+  - codex
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122761647316238336/img/1mWdhOsWgRnW_EhY.jpg
+    video: https://video.twimg.com/amplify_video/2122761647316238336/vid/avc1/480x270/M21EOVMPWWcShzFV.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2122761647316238336/vid/avc1/1280x720/166MTLVWtuuS7cIq.mp4?tag=29
+  metrics:
+    bookmarks: 122
+    likes: 477
+    views: 57915
+- id: gabrielchua-579949
+  model: gpt
+  version: '6.2'
+  category: explainer
+  mode: code
+  access: none
+  title: GPT Explains How It Rebuilt All of Singapore
+  title_zh: GPT 讲解如何复刻整个新加坡
+  url: https://x.com/gabrielchua/status/2122772868270579949
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-11-17'
+  description: A two-minute explainer that GPT-6.2 Astra made about its own 1:1 Singapore replica, showing mapped streets, 120,000-plus streetlights and agents posting updates in Slack. The build ran 100+ Codex threads for over 100 hours.
+  description_zh: GPT-6.2 Astra 给自己做的新加坡 1:1 复刻拍了支两分钟讲解片：街区地图、12 万多盏路灯、在 Slack 里汇报进度的一群智能体。整个项目用了 100 多个 Codex 线程，跑了 100 多个小时。
+  craft: 'Turn the build log into the video: real data layers and the agents'' own progress messages, explained in plain captions.'
+  craft_zh: 把搭建过程本身拍成片子：真实数据图层加智能体的进度消息，配上直白的字幕。
+  styles:
+  - motion
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - codex
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122772170048946176/img/mJufzWpUxRjvWWw6.jpg
+    video: https://video.twimg.com/amplify_video/2122772170048946176/vid/avc1/480x270/4V81Xunf68O_bcwl.mp4?tag=29
+    duration: 119
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2122772170048946176/vid/avc1/1280x720/chwuVyWXzPl40nNP.mp4?tag=29
+  metrics:
+    bookmarks: 83
+    likes: 193
+    views: 21773
+- id: fornyapayzeka-845539
+  model: gpt
+  version: ''
+  category: showreel
+  mode: code
+  access: none
+  title: Blue One-Eyed Mascot Fronts a Snappy Motion Edit
+  title_zh: 蓝色独眼吉祥物串场的动效剪辑
+  url: https://x.com/FornYapayZeka/status/2131821027994845539
+  author: FornYapayZeka
+  author_name: Forn
+  platform: x
+  date: '2026-12-12'
+  description: A recurring one-eyed blue character moves through paper cards, app windows and a glowing fingerprint dial in a brisk motion-graphics edit. The creator cut it with Astra and rates the results best when Fable advises.
+  description_zh: 一个蓝色独眼角色穿梭在纸卡、软件窗口和发光的指纹转盘之间，整段动效节奏很快。作者用 Astra 做剪辑，并说让 Fable 当顾问时效果最好。
+  craft: A single recurring mascot gives unrelated card and interface beats one visual thread.
+  craft_zh: 用一个反复出场的吉祥物，把零散的卡片和界面镜头串成一条线。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131820962769215488/img/sAzO-ZVGIarM6AZx.jpg
+    video: https://video.twimg.com/amplify_video/2131820962769215488/vid/avc1/480x270/YYHVHqBx5gUFYJGG.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131820962769215488/vid/avc1/1280x720/UCBLr-tRP-Hz7upL.mp4?tag=29
+  metrics:
+    bookmarks: 75
+    likes: 91
+    views: 4720
+- id: camperaigg-351933
+  model: gpt
+  version: '6.3'
+  category: action
+  mode: code
+  access: none
+  title: Arctic wolves chase across a frozen lake
+  title_zh: 雪原冰面上的北极狼追逐
+  url: https://x.com/camperaigg/status/2134707572410351933
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-12-20'
+  description: White wolves race over glassy ice toward a low sun between snowy peaks. GPT Astra 6.3 built it entirely in Three.js; the creator reports 37 minutes of work costing $11.90.
+  description_zh: 几只白狼在反光的冰面上狂奔，雪山之间挂着低低的太阳。全部由 GPT Astra 6.3 用 Three.js 写成，作者称耗时 37 分钟、花了 11.9 美元。
+  craft: A low follow camera, mirror-like ice and haze around a low sun give a browser scene speed and depth.
+  craft_zh: 低机位跟在身后，冰面倒影加逆光薄雾，网页 3D 也能跑出速度感和纵深。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134707040497078272/img/EMFrW7uNCYBfzH3L.jpg
+    video: https://video.twimg.com/amplify_video/2134707040497078272/vid/avc1/480x270/x7uNULgUb4qjcT0c.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2134707040497078272/vid/avc1/1280x720/IxGDxaJQI3IgZQYt.mp4?tag=29
+  metrics:
+    bookmarks: 40
+    likes: 79
+    views: 233050

@@ -1,0 +1,36 @@
+entries:
+- id: kijaidesign-484527
+  model: cogvideox
+  version: '1.5'
+  category: worlds
+  mode: image
+  access: partial
+  title: Camera Orbits a Painted Autumn Cabin From One Image
+  title_zh: 单图环绕秋日河畔小木屋
+  url: https://x.com/Kijaidesign/status/1857450536091484527
+  author: Kijaidesign
+  author_name: Jukka Seppänen
+  platform: x
+  date: '2024-11-15'
+  description: A single picture of a riverside cabin in golden woods becomes an eight-second vertical orbit. Made with CogVideoX 1.5 image-to-video plus the DimensionX orbit LoRA, starting from an older Lumina-generated image.
+  description_zh: 一张金秋林间河畔小屋的静图，变成 8 秒竖屏环绕镜头。用 CogVideoX 1.5 图生视频加 DimensionX 环绕 LoRA 制作，底图是作者早前用 Lumina 生成的。
+  craft: Let a camera-motion LoRA and a strong starting image carry the move; the text only needs to name the scene and say the camera circles it.
+  craft_zh: 运镜交给专门的环绕 LoRA 和一张好底图，文字提示只要说清场景和镜头环绕就够了。
+  styles:
+  - illustration
+  techniques:
+  - camera
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3.jpg
+    video: https://video.twimg.com/ext_tw_video/1857450163788206081/pu/vid/avc1/320x566/Rx40zomewb_xAz7q.mp4?tag=12
+    duration: 8
+    width: 768
+    height: 1360
+    video_hd: https://video.twimg.com/ext_tw_video/1857450163788206081/pu/vid/avc1/720x1274/IpjhIZrY2__p0zRF.mp4?tag=12
+  metrics:
+    bookmarks: 178
+    likes: 403
+    views: 28773

@@ -1,0 +1,97 @@
+entries:
+- id: yt-zaoavshh7pe
+  model: hedra
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: The Tale of the Heike Goes Heavy Metal
+  title_zh: 《平家物语》开篇唱成重金属
+  url: https://www.youtube.com/watch?v=ZAoaVShH7PE
+  author: AI歌絵巻
+  handle: AI歌絵巻
+  author_name: AI歌絵巻
+  platform: youtube
+  date: '2025-04-12'
+  description: A long-haired singer belts the opening lines of the Tale of the Heike on a blue-lit stage, cut with drum and guitar close-ups, mounted samurai, a monk under the moon and a warrior on a ship. The creator says the images came from Midjourney and PicLumen, the video from Hedra and Hailuo AI, and the music from TopMediai.
+  description_zh: 长发主唱在蓝光舞台上高唱《平家物语》开篇，穿插鼓和吉他特写、骑马的武士、月下僧人和船上武将。作者说图片用 Midjourney 和 PicLumen，视频用 Hedra 和 Hailuo AI，歌曲用 TopMediai。
+  craft: Anchor the edit on a recurring lip-synced singer and cut to period imagery that illustrates each lyric line.
+  craft_zh: 让对口型的主唱反复出现当主线，每句歌词配一个对应的古战场画面。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/ZAoaVShH7PE/maxresdefault.jpg
+    duration: 104
+    width: 1920
+    height: 1080
+  metrics:
+    views: 168159
+- id: yt-llo-snshb_w
+  model: hedra
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Black-and-White Interrogation Thriller About a Disappearance
+  title_zh: 黑白审讯悬疑短片《Missing》
+  url: https://www.youtube.com/watch?v=lLO-SnShB_w
+  author: Pasha Kontur
+  handle: PashaKontur
+  author_name: Pasha Kontur
+  platform: youtube
+  date: '2025-05-16'
+  description: A man questions a young woman across a lamp-lit table in a vertical black-and-white noir, broken up by memories of a forest, a burning house and episode title cards. The creator credits Midjourney for characters and locations, Sora and Runway for footage and motion, ElevenLabs for voices and sound, and Hedra Character for the talking shots.
+  description_zh: 竖屏黑白悬疑片里，男人在台灯下隔桌审问年轻女子，中间插进森林、起火的房子和分集标题卡。作者说角色和场景用 Midjourney，画面和动效用 Sora 与 Runway，配音音效用 ElevenLabs，开口说话的镜头用 Hedra Character。
+  craft: Keep dialogue in tight, steady close shots and unify everything with one black-and-white grade so mixed tools feel like one film.
+  craft_zh: 对白用稳定的近景，全片统一黑白调色，几种工具拼出来也像一部片。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - dialogue
+  - multishot
+  - vertical
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/lLO-SnShB_w/maxresdefault.jpg
+    duration: 371
+    width: 1920
+    height: 1080
+  metrics:
+    views: 2232
+- id: yt-fchphmpnuyk
+  model: hedra
+  version: Character-3
+  category: launch
+  mode: image
+  access: none
+  title: 3D Cartoon Ad for a Can-Collector App
+  title_zh: 易拉罐收藏 App 的 3D 卡通广告
+  url: https://www.youtube.com/watch?v=fcHphMPnUyk
+  author: TADApix Ai Studio
+  handle: TadapixAnimatedMarketing
+  author_name: TADApix Ai Studio
+  platform: youtube
+  date: '2025-04-24'
+  description: An old explorer perched on a can in the outback pitches CanGuru, a made-up app for can collectors, with phone screens, a can swap stall and a carnival tent. The creator says ChatGPT 4o drew the characters and backgrounds, Hedra AI Studio animated them and Kling added a few inserts; the AI work and editing took about three and a half hours, and a motion designer animated the app screens separately.
+  description_zh: 坐在易拉罐上的探险家老爷爷在澳洲内陆推销虚构的收藏 App CanGuru，穿插手机界面、换罐摊位和嘉年华帐篷。作者说角色和背景用 ChatGPT 4o 画，Hedra AI Studio 做动画，少数插入镜头用 Kling；AI 生成加剪辑约三个半小时，App 界面动效另由动效师制作。
+  craft: Design a mascot presenter as a still first, then make it the talking thread that links the app screens and scenes.
+  craft_zh: 先把吉祥物主持人画成静图，再让他开口串起各个界面和场景。
+  styles:
+  - cg3d
+  techniques:
+  - dialogue
+  - reference
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/fcHphMPnUyk/hqdefault.jpg
+    duration: 35
+    width: 1920
+    height: 1080
+  metrics:
+    views: 446

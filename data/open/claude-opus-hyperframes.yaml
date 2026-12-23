@@ -134,6 +134,7 @@ prompts:
     note: To recreate a look, spell out colors, sizes, timings and the camera path as numbers distilled from earlier iterations.
     note_zh: 想复刻一个画面，就把颜色、尺寸、时间点和镜头路径写成具体数值，这些数值来自前几轮反复修改。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L99"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/recreate-globe-oneshot.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/recreating-references.mdx?plain=1#L51-L109", "license": "not stated"}
     prompt: |-
       1.8-second 1920x1080 video, Three.js via the adapter (seek-driven, no rAF). One continuous shot. Every element is still moving on the final frame.
 
@@ -243,6 +244,7 @@ prompts:
     note: State message, arc, audience and mood once, give each frame one job, and plant a motif that returns at the end.
     note_zh: 核心信息、结构、受众、情绪只说一次，每帧只干一件事，开头埋的小元素在结尾回收。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L413"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/storyboard-mini.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/design-systems.mdx?plain=1#L405-L421", "license": "not stated"}
     prompt: |-
       Storyboard a 3-frame, ~15-second, 1920x1080 piece. Silent — no narration, no VO track. Message: "Fernwell gives you back the hours other tools take." Arc: Hook → Substance → Landing. Audience: small-team operators evaluating a new tool. Mood: tense synth pulse resolving to warm.
 
@@ -272,6 +274,7 @@ prompts:
     note: "The basic skeleton: length and size, timestamped beats, quoted on-screen text, named effects, and what to leave out."
     note_zh: 一条提示词的基本骨架：时长和尺寸、带时间的节拍、加引号的屏幕文字、点名特效、说清不要什么。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/validate-anatomy-terminal.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/overview.mdx?plain=1#L86-L94", "license": "not stated"}
     prompt: |-
       Make an 8-second 1920x1080 video. Beat 1 (0-4s): dark macOS terminal types "npx skills add heygen-com/hyperframes" character by character, then hold on the blinking cursor. Beat 2 (4-5s): the terminal shatters into fragments. Beat 3 (5-8s): bold white kinetic text on black slams in word by word, snappy: "YOU JUST MADE THIS / WITH HYPERFRAMES." Adapt the `code-typing` and `vfx-shatter` registry blocks; hand-author the kinetic text. No narration, no image or media files.
     prompt_zh: |-
@@ -285,6 +288,7 @@ prompts:
     note: "Turn a vague mood into a spec: every layer from back to front, with color, size, position and timing."
     note_zh: 把模糊的氛围描述改成规格书：从后到前逐层写清颜色、大小、位置和出现时间。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/spec-showreel.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L225-L232", "license": "not stated"}
     prompt: |-
       8-second 1920x1080 title card. Scene, back to front: #0a0e2a night sky with faint grain; an orange radial glow (#ff6a2b core ~150px, falling off to transparent by ~430px) igniting at the mountain peak's right shoulder from 2s, positioned so its upper falloff reaches the wordmark's baseline; over it a huge concentric ring system (5 rings, 1px strokes at 8% white opacity, innermost ring glowing #4a5fd9) centered 40% from the top; a low-poly mountain (6-8 dark navy facets, #141a3d–#1e2650) filling the lower third with its apex left of center, a white road S-curving up its face with a soft glow; thin horizontal cloud streaks (white, 6% opacity) drifting right at two heights; a man's silhouette, pure black, ~90px tall, bottom-right, fading in at 2.5s. At 3.5s "SHOWREEL" — thin geometric sans, ~140px, 0.35em tracking, white at 90% — fades in per letter across the ring center, the glow bleeding up through the letterforms above the peak. Slow 4% push-in across the full 8s. No audio.
     prompt_zh: |-
@@ -298,6 +302,7 @@ prompts:
     note: "A look is several settings: say which go near maximum, which stay modest, and pick footage that lets the effect show."
     note_zh: 一种画风由好几个参数组成：哪些拉高、哪些收着要写清，素材也要能让效果看得出来。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-crt-broadcast-b64dc1a8.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L176-L185", "license": "not stated"}
     prompt: |-
       Make this look like it is being displayed on an old CRT television, not like it came off a worn tape. Bow the geometry with barrel curvature so the straight lines curve and the corners pull inward, lay scanlines across it at a fairly fine pitch, add phosphor bleed and enough chromatic aberration to give visible RGB fringing at the edges. Bleed and scanlines want to sit near the top of their range — bleed is subtle even at 0.9. Curvature and chromatic aberration are the exceptions: both read strongly, so hold curvature around half and keep the aberration modest, or the tube turns into a fisheye novelty. Grade the tone as well as the geometry: crush the shadows and blacks, lift the highlights and whites, nudge saturation up, and add a restrained bloom — a CRT has no true black and lets its top end halate. Add grain and a vignette. Use a test card or something with dead-straight lines: curvature is invisible on organic subject matter.
     prompt_zh: |-
@@ -311,6 +316,7 @@ prompts:
     note: "Direct two layers differently: a light touch on the person, animated halftone and bloom on the background only."
     note_zh: 人和背景分两层指挥：人物只做轻微修饰，网点和辉光只加在背景上，并从零渐入。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/grade-matte-separation-b0ef8e73.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/color-grading.mdx?plain=1#L51-L60", "license": "not stated"}
     prompt: |-
       Take the talking-head clip and separate the subject from the room. Leave the person photographic — a gentle skin-softening pass and about a third of a stop of extra exposure, nothing that reads as an effect on skin. Grade the room behind them instead: across the four seconds bring up a halftone screen so the space resolves into small colored dots, and let a restrained bloom build alongside it so the windows lift. Both start at zero so the shot opens ungraded.
     prompt_zh: |-
@@ -337,6 +343,7 @@ prompts:
     note: Paste small datasets straight into the prompt and name the chart block instead of only saying 'animate this'.
     note_zh: 小数据直接贴进提示词，并点名用哪个图表组件，别只说一句「做成动画」。
     url: "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L26"
+    clip: {"video": "https://static.heygen.ai/hyperframes-oss/docs/images/prompting/chart-languages.mp4", "from": "https://github.com/heygen-com/hyperframes/blob/a6371ce1cd6a8a92c25c718cb6a0abc70f770ad4/docs/prompting/data-and-maps.mdx?plain=1#L22-L34", "license": "not stated"}
     prompt: |-
       12-second 1920x1080 video. Title "Most-used languages" with the subtitle "share of respondents, 2026 survey". Turn this into an animated bar chart with a staggered reveal and value labels counting up on each bar, each label suffixed `%`:
       ```

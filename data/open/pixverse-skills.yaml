@@ -75,6 +75,7 @@ prompts:
     title: "Relight footage into a sunset"
     title_zh: "把午后光线改成日落"
     category: remix
+    mode: video
     styles: []
     techniques: []
     note: "Video edit: state the single change as one imperative sentence."
@@ -88,6 +89,7 @@ prompts:
     title: "Pull back to reveal a poster"
     title_zh: "镜头拉远揭示整张海报"
     category: showreel
+    mode: image
     styles: [illustration]
     techniques: [camera, reference]
     note: "Image-to-video for a designed poster: describe only the reveal motion."

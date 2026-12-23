@@ -53,6 +53,7 @@ prompts:
     title: "Closed bud to full bloom between two keyframes"
     title_zh: "首尾帧之间的花苞绽放"
     category: history
+    mode: image
     styles: [photoreal]
     techniques: [keyframes, camera]
     note: "With first and last frames supplied, describe only the motion between them and what must stay put."

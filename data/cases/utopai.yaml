@@ -1,0 +1,116 @@
+entries:
+- id: utopaistudios-793639
+  model: utopai
+  version: X
+  category: launch
+  access: none
+  title: Utopai X launch reel of film-style quick cuts
+  title_zh: Utopai X 发布短片：一串快切的电影感镜头
+  url: https://x.com/UtopaiStudios/status/2105352264294793639
+  author: UtopaiStudios
+  author_name: Utopai Studios
+  platform: x
+  date: '2026-09-30'
+  description: 'Fifteen seconds of quick cuts: a figure walking a dim office corridor, an astronaut''s glove, a boxer training beside his seated coach, a vintage-plane pilot, a 3D-animated girl with a violin in a boat, a bellboy, a black muscle car on wet night streets. The corridor shot opens and closes the reel, with "UTOPAI X" on screen throughout.'
+  description_zh: 15 秒快切：夜里办公楼走廊里的背影、宇航员的手套、练拳的拳击手和坐在旁边的教练、老式战机飞行员、小船上抱着小提琴的 3D 动画女孩、门童、雨夜街头的黑色老肌肉车。开头和结尾都是走廊那一镜，画面上一直叠着 UTOPAI X 字样。
+  craft: Open and close on the same shot so a run of unrelated scenes feels like one film.
+  craft_zh: 开头和结尾用同一个镜头收住，一串不相干的场景也像一支完整的片子。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105352029132763136/img/EI-SlFtmy_HAiuUH.jpg
+    video: https://video.twimg.com/amplify_video/2105352029132763136/vid/avc1/480x270/tV63HJUGNyKdisiw.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105352029132763136/vid/avc1/1280x720/UvYuWNvjMOqEdmex.mp4?tag=29
+  metrics:
+    bookmarks: 66
+    likes: 156
+    views: 726932
+- id: artificialanlys-705196
+  model: utopai
+  also:
+  - seedance
+  - hailuo
+  - flux-video
+  version: X
+  category: social
+  mode: image
+  access: none
+  title: 'Four-model lip-sync test: a talking brass bird'
+  title_zh: 四个模型同题对比：会说话的黄铜鸟
+  url: https://x.com/ArtificialAnlys/status/2115990513052705196
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-10-30'
+  description: Artificial Analysis gives four models the same start image and prompt for a dialogue and lip-sync task, in which a woman, a man and a butting-in brass bird banter in a hotel lobby. Utopai X goes first, followed by Seedance 2.5, MiniMax H3 and FLUX 3. This video covers only that one task.
+  description_zh: 评测机构 Artificial Analysis 让四个模型用同一张首帧和同一段提示词做一道对白口型题：酒店大堂里一男一女和一只爱插嘴的黄铜机械鸟聊天。先放 Utopai X 的版本，接着是 Seedance 2.5、MiniMax H3 和 FLUX 3。这段视频只有这一道题。
+  craft: For a talking scene, give each beat a time window and say who cuts in on whom and whose mouth stays still.
+  craft_zh: 对白戏按秒分段写，说清谁打断谁、这时谁的嘴不动。
+  styles:
+  - photoreal
+  techniques:
+  - compare
+  - reference
+  - dialogue
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115990230390259712/img/0NjCoiLZTLxonYR3.jpg
+    video: https://video.twimg.com/amplify_video/2115990230390259712/vid/avc1/480x270/HcmZnyVZKnyUzEqf.mp4?tag=29
+    duration: 62
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2115990230390259712/vid/avc1/1280x720/Wdv7y-IWbeQl9-4U.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 14
+    views: 5149
+- id: artificialanlys-884194
+  model: utopai
+  also:
+  - seedance
+  - hailuo
+  - flux-video
+  version: X
+  category: showreel
+  mode: image
+  access: none
+  title: 'Four-model test: a baby turtle heads to the sea'
+  title_zh: 四个模型同题对比：小海龟下海
+  url: https://x.com/ArtificialAnlys/status/2115990516055884194
+  author: ArtificialAnlys
+  author_name: Artificial Analysis
+  platform: x
+  date: '2026-10-30'
+  description: 'Artificial Analysis gives four models the same start image and prompt: in Utopai X''s take a hatchling turtle leaves tracks in the sand, gets tumbled by surf and paddles off underwater, then Dreamina Seedance 2.5, MiniMax H3 (768p) and FLUX 3 follow. The post''s phone-spin and trapeze tests are separate videos that are not shown here.'
+  description_zh: 评测机构 Artificial Analysis 让四个模型用同一张首帧和同一段提示词出题：Utopai X 版里小海龟在沙滩上爬出一串印子，被浪一卷，接着在水下游走，后面依次是 Dreamina Seedance 2.5、MiniMax H3（768p）和 FLUX 3。原帖里手机打转和空中飞人两题是另外的视频，这条里看不到。
+  craft: To animate a web banner, split the brief into style, action, what must hold and what to avoid.
+  craft_zh: 让网页横幅动起来时，把要求分成画风、动作、必须保持的、要避免的四块来写。
+  styles:
+  - photoreal
+  - documentary
+  - motion
+  techniques:
+  - compare
+  - reference
+  - structured
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115990407234637824/img/I876wspj27fbE4Fo.jpg
+    video: https://video.twimg.com/amplify_video/2115990407234637824/vid/avc1/480x270/W5d4vpAFJVu5fmtf.mp4?tag=29
+    duration: 62
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2115990407234637824/vid/avc1/1280x720/5Hrq0OG5T3HQFnAI.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 4
+    views: 6026

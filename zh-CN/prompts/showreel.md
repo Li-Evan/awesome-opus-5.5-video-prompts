@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/showreel.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=showreel&lang=zh)
 
-动态图形、界面动效、动态文字、片头和设计师作品集。 共 71 个，按收藏数排序。
+动态图形、界面动效、动态文字、片头和设计师作品集。共 124 个，按收藏数排序。
 
 跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
 
@@ -10,13 +10,46 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy.jpg" alt="滚动网页看臊子面一步步做好" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945&amp;lang=zh">滚动网页看臊子面一步步做好</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>页面往下滚，面团甩成宽面，最后变成一碗山西油泼臊子面，思路借自一个走红的可颂网站。先让 Nano Banana 3 在同一机位画好 6 张图，Gemini Omni 1.2 Flash 接出 5 段变形视频，再拆帧绑到画布上随滚轮播放。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0.jpg" alt="用 AI 视频做转场的汽车选配网页" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090&amp;lang=zh">用 AI 视频做转场的汽车选配网页</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>汽车展示网页里，换车漆、开前盖、剥开看底盘电池都是顺滑的视频过渡。作者让编程助手接入 LTX API 生成转场，车色和轮毂用 GPT Images 2.5 做，全程没建 3D 模型，并附上代码仓库和建站提示词。</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl.jpg" alt="人事劳务事务所扁平动效片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849&amp;lang=zh">人事劳务事务所扁平动效片</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ponzponz15 · 🔖 176</sub><br>大号日文标题配矢量办公场景，讲雇人之后要守的规矩越来越多，角上挂着事务所标识。这段 15 秒视频由 MiniMax H3 在 Runway 无限套餐里生成，提示词在帖串里。</td>
+<td width="33%" valign="top"><a href="https://x.com/egeberkina/status/1953479810098852050"><img src="https://pbs.twimg.com/amplify_video_thumb/1953478093638692865/img/9qXlY0OBMYXE_UZ4?format=webp&amp;name=small" alt="青绿色太空玩具循环变形动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=egeberkina-852050&amp;lang=zh">青绿色太空玩具循环变形动画</a></b><br><sub>Midjourney · @egeberkina · 🔖 1.9k</sub><br>纯白背景上，同一套青绿配色的望远镜卫星、月球车和小宇航员依次变形过渡，首尾相接。作者用 Midjourney 的高清视频模式做循环动画，画面风格来自 GPT-4o 的 JSON 提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-310798&amp;lang=zh">一词一屏的土耳其语动态文字</a></b><br><sub>Gemini Omni · @ozansihay · 🔖 1.6k</sub><br>每个土耳其语单词单独占一屏，换底色、换入场动画、配音效，连起来是一句介绍这个模型的话。给 Gemini Omni Flash 的完整提示词就在帖里。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/2087539373420228818"><img src="https://pbs.twimg.com/amplify_video_thumb/2087539352259932160/img/1_rlhAv44gFwSAj_?format=webp&amp;name=small" alt="翡翠和石刻拼出的玛雅剧集片头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-228818&amp;lang=zh">翡翠和石刻拼出的玛雅剧集片头</a></b><br><sub>海螺 H3 · @HBCoop_ · 🔖 920</sub><br>翡翠小块围住一行演员署名，黑曜石镜映出戴羽冠的人影和主创名字，最后石雕片名里嵌着一颗绿色圆珠。这部虚构玛雅剧集的片头由 MiniMax H3 纯文字生成，提示词放在回复里。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg" alt="油画世界和街头采访样片集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394&amp;lang=zh">油画世界和街头采访样片集</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502&amp;lang=zh">分格漫画风黑色电影片头</a></b><br><sub>Hailuo (MiniMax H3) H3 · @Stellakjbk · 🔖 166</sub><br>剪影、地铁、手表和大桥在分割画格中切换，配大号字体和虚构的演员名。用 MiniMax H3 生成；作者认为它光影和运镜出色，但提示词写得太细反而容易跑偏。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487&amp;lang=zh">镜头、虹膜与光的连续片头</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>ORIGIN、MATTER、LIGHT 等字样居中出现，背后的圆形从相机镜头过渡到虹膜，再化成一束光。这条 30 秒片头由 Runway 上的 Seedance 2.5 生成，提示词在帖串里。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-919515&amp;lang=zh">女舞者在巨型日文动态字之间飞奔</a></b><br><sub>海螺 H3 · @tanabe_fragm · 🔖 787</sub><br>作者只给了几条要求，让 Claude Code 出三个广告方案，再把选中的那个写成 MiniMax H3 提示词。成片 15 秒，街舞女生和超大汉字、硬边色块来回快切，画面以橙、黑、米白为主色。</td><td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy?format=webp&amp;name=small" alt="滚动网页看臊子面一步步做好" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945&amp;lang=zh">滚动网页看臊子面一步步做好</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>页面往下滚，面团甩成宽面，最后变成一碗山西油泼臊子面，思路借自一个走红的可颂网站。先让 Nano Banana 3 在同一机位画好 6 张图，Gemini Omni 1.2 Flash 接出 5 段变形视频，再拆帧绑到画布上随滚轮播放。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0?format=webp&amp;name=small" alt="用 AI 视频做转场的汽车选配网页" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090&amp;lang=zh">用 AI 视频做转场的汽车选配网页</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>汽车展示网页里，换车漆、开前盖、剥开看底盘电池都是顺滑的视频过渡。作者让编程助手接入 LTX API 生成转场，车色和轮毂用 GPT Images 2.5 做，全程没建 3D 模型，并附上代码仓库和建站提示词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg" alt="一个滑板少年连换九种画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226&amp;lang=zh">一个滑板少年连换九种画风</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/taya_mama_AI/status/2096612096003965254"><img src="https://pbs.twimg.com/amplify_video_thumb/2096611422797283328/img/C8LAesMcDr9ILny6?format=webp&amp;name=small" alt="人物穿行在变成实物的海报文字里" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taya_mama_ai-965254&amp;lang=zh">人物穿行在变成实物的海报文字里</a></b><br><sub>海螺 H3 · @taya_mama_AI · 🔖 484</sub><br>黑衣人物横向走过一张洋红色海报，对身边的大字又点又躲又钻，仿佛它们是实体。以海报图为参考，用 fal 上的 MiniMax H3 Max Turbo 生成。</td><td width="33%" valign="top"><a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo?format=webp&amp;name=small" alt="水彩风少女和黑猫结队前行" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=keshiaiart-529057&amp;lang=zh">水彩风少女和黑猫结队前行</a></b><br><sub>Kling 4.5 · @keshiAIart · 🔖 387</sub><br>45 秒短片里，一群水彩风少女、一位白发老先生和跃起的黑猫在留白纸面上结队而过，用 Kling 4.5 预览版制作。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-644291&amp;lang=zh">一句格言层层变形的文字动画</a></b><br><sub>海螺 H3 · @umesh_ai · 🔖 296</sub><br>MiniMax H3 纯文字生成 15 秒动态排版：一句励志格言分段浮现，画面从黑暗里的一点暖光一路变到醒目的大字版式，带时间轴的提示词全在帖里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-364373&amp;lang=zh">SANA-Video 2.5 发布样片：对白、分镜、音效</a></b><br><sub>SANA-Video 2.5 · @xieenze_jr · 🔖 282</sub><br>74 秒样片依次展示实拍感、动漫和 3D 画风下的对白，一只小飞龙的三镜头故事，恐龙、太空战、爆炸等带音效的片段，最后给出速度数据。这条样片随版本发布一起放出，项目页写明各片段及声音均由 SANA-Video 2.5 生成。</td><td width="33%" valign="top"><a href="https://x.com/doctorwasif/status/2085599659326935100"><img src="https://pbs.twimg.com/amplify_video_thumb/2085599599801077760/img/koDdEvAQb0L9RUpH?format=webp&amp;name=small" alt="踩点硬切的意式西部风动漫片头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=doctorwasif-935100&amp;lang=zh">踩点硬切的意式西部风动漫片头</a></b><br><sub>海螺 H3 · @doctorwasif · 🔖 260</sub><br>女枪手化作纯黑剪影，穿行在焦橙色的复古海报画面里，提示词要求硬切和定格都踩在节拍上。作者在 OpenArt 上把角色图和音轨一起交给 MiniMax H3 生成，画面里的标题字是乱码。</td><td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/2080515566964760764"><img src="https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H?format=webp&amp;name=small" alt="SANA-Video 2.0 混剪：从瓶中村庄到爆米花" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-760764&amp;lang=zh">SANA-Video 2.0 混剪：从瓶中村庄到爆米花</a></b><br><sub>SANA-Video 2.0 · @xieenze_jr · 🔖 219</sub><br>24 秒混剪从风浪中封着小村庄的玻璃瓶，切到雪屋上空的烟花、骑自行车的鱼、翱翔的鹰和炸开的爆米花，最后拼成多宫格。Enze Xie 用它发布采用混合注意力设计的 SANA-Video 2.0。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/AIWarper/status/2083045838377652641"><img src="https://pbs.twimg.com/amplify_video_thumb/2083045791871221761/img/Cncr1Eg5UOn82RkR?format=webp&amp;name=small" alt="撞色剪影复古动画片头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwarper-652641&amp;lang=zh">撞色剪影复古动画片头</a></b><br><sub>海螺 H3 · @AIWarper · 🔖 210</sub><br>戴圆框眼镜和耳机的长发剪影在蓝、红、黄色块间摆造型、奔跑，像 90 年代爵士风动画的片头。用一张参考图、一段 Suno 音乐加提示词交给 MiniMax H3 生成。</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl?format=webp&amp;name=small" alt="人事劳务事务所扁平动效片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849&amp;lang=zh">人事劳务事务所扁平动效片</a></b><br><sub>海螺 H3 · @ponzponz15 · 🔖 176</sub><br>大号日文标题配矢量办公场景，讲雇人之后要守的规矩越来越多，角上挂着事务所标识。这段 15 秒视频由 MiniMax H3 在 Runway 无限套餐里生成，提示词在帖串里。</td><td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq?format=webp&amp;name=small" alt="油画世界和街头采访样片集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394&amp;lang=zh">油画世界和街头采访样片集</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>一组 Veo 3.1 实测样片：星光油画海面里游泳的人、蓝色丛林里的豹子、中国街头采访。帖子串里附了 8 个例子的提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502&amp;lang=zh">分格漫画风黑色电影片头</a></b><br><sub>海螺 H3 · @Stellakjbk · 🔖 166</sub><br>剪影、地铁、手表和大桥在分割画格中切换，配大号字体和虚构的演员名。用 MiniMax H3 生成；作者认为它光影和运镜出色，但提示词写得太细反而容易跑偏。</td><td width="33%" valign="top"><a href="https://x.com/aziz4ai/status/2088748628571558159"><img src="https://pbs.twimg.com/amplify_video_thumb/2088748570186764289/img/SfPFIEqUlE9d0SqT?format=webp&amp;name=small" alt="单词变形成太阳和金属质感大字" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aziz4ai-558159&amp;lang=zh">单词变形成太阳和金属质感大字</a></b><br><sub>海螺 H3 · @aziz4ai · 🔖 149</sub><br>画面从单词 imagine 过渡到蓝白轨道尽头的橙色太阳，再变回带颗粒纹理的银色大字。MiniMax H3 做的动态设计，两段提示词在回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charaspowerai-354988&amp;lang=zh">空间裂缝合拢成金属大字 RIFT</a></b><br><sub>海螺 H3 · @CharaspowerAI · 🔖 142</sub><br>黑暗里一道白线撕成旋涡裂口，猛地合拢成四个黑色金属大字，缝隙里还透着光。MiniMax H3 做的片头，附完整提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iqrasaifiai-159256&amp;lang=zh">巨型立体字砸场的动画开场</a></b><br><sub>海螺 H3 · @IqrasaifiAI · 🔖 141</sub><br>红黑长发的持刀少女在纯色背景和巨型立体字之间冲刺、跃起。用 MiniMax H3 做的角色开场，换成自己的角色图就能套用，提示词在回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=papadupapadu-562929&amp;lang=zh">红黄撞色拼贴风实验短片</a></b><br><sub>海螺 H3 · @papadupapadu · 🔖 137</sub><br>一支两分钟的实验短片：红、粉、黄的硬边色块，一轮橙色大月亮，还有分割错位的人脸。两位作者用了 Midjourney、ChatGPT、海螺 H3 和 Claude Opus 5.5，再靠 Premiere 和 Boris FX 做了大量手工剪辑。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487&amp;lang=zh">镜头、虹膜与光的连续片头</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>ORIGIN、MATTER、LIGHT 等字样居中出现，背后的圆形从相机镜头过渡到虹膜，再化成一束光。这条 30 秒片头由 Runway 上的 Seedance 2.5 生成，提示词在帖串里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/TaoRInne/status/2095086312319746202"><img src="https://pbs.twimg.com/amplify_video_thumb/2095083749683957760/img/Veo7f2qtXLzcY2gl?format=webp&amp;name=small" alt="文字穿梭其间的时尚杂志感短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taorinne-746202&amp;lang=zh">文字穿梭其间的时尚杂志感短片</a></b><br><sub>海螺 H3 · @TaoRInne · 🔖 81</sub><br>阳光下的人像特写、花朵和硬朗的图形画面快速碰撞，单词在屏幕上划过，像一本会动的时尚杂志。用参考图加 MiniMax H3 制作（帖子标注了 Midjourney），提示词是可自行替换五个关键词的模板。</td><td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3?format=webp&amp;name=small" alt="一个滑板少年连换九种画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226&amp;lang=zh">一个滑板少年连换九种画风</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>穿红外套的滑手一路不停，画面从动漫切到写实，再变成霓虹线框。作者说 PixVerse V7 在一次 60 秒生成里换了九种画风，价格是每秒 0.14 美元。</td><td width="33%" valign="top"><a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="https://pbs.twimg.com/amplify_video_thumb/2091194427658366976/img/aUl-JvZ4oSdA6qZc?format=webp&amp;name=small" alt="彩色几何体落下拼出东京天际线" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorwithwifi-394463&amp;lang=zh">彩色几何体落下拼出东京天际线</a></b><br><sub>Seedance 2.5 · @noorwithwifi · 🔖 34</sub><br>球体、长条和圆柱落到米色背景上，拼出东京天际线，炸成彩纸后又围着晴空塔重新聚拢，最后按五种颜色分成五列。整段动效只靠一条 Seedance 2.5 文字提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2090280005632938130"><img src="https://pbs.twimg.com/amplify_video_thumb/2090278374581387264/img/46_Ld1_kTF0NmALt?format=webp&amp;name=small" alt="扇舞者与巨型动态文字的无缝循环" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-938130&amp;lang=zh">扇舞者与巨型动态文字的无缝循环</a></b><br><sub>海螺 H3 · @Cia0_exe · 🔖 23</sub><br>舞者挥动巨大的折扇，彩虹残影、层叠大字和纷飞纸片组成一段无缝循环。用 Runway 上的 MiniMax H3，只给一张参考，配一段 7235 字的中文提示词。</td><td width="33%" valign="top"><a href="https://x.com/CharaspowerAI/status/2106398901267812627"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2106398870762631168/pu/img/yDTQW3yG8LiDxZzV?format=webp&amp;name=small" alt="一滴燃油爆出熔钢“BURN”标题" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charaspowerai-812627&amp;lang=zh">一滴燃油爆出熔钢“BURN”标题</a></b><br><sub>海螺 H3 · @CharaspowerAI · 🔖 22</sub><br>一滴燃油被火花点着，引爆一连串火球和火焰龙卷，熔化的金属在漩涡里铸出四个字母，先发亮再冷却开裂。整段火焰片头由一条 MiniMax H3 提示词写成。</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/2114024432666873954"><img src="https://pbs.twimg.com/amplify_video_thumb/2114024368867246080/img/D-QhGiB4A_8bG048?format=webp&amp;name=small" alt="十五段片头与台标动画合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-873954&amp;lang=zh">十五段片头与台标动画合集</a></b><br><sub>海螺 H3 · @HBCoop_ · 🔖 18</sub><br>十五段片头和台标动画连播，有太空舷窗上的片名，也有裂石上的刻字。其中十三段用 MiniMax H3，两段用 Seedance，配乐来自 ElevenLabs，大部分提示词在回复链接的文档里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Dheepanratnam/status/2086312209919963371"><img src="https://pbs.twimg.com/amplify_video_thumb/2086310070996856833/img/t_Ix2obb_LiMWg4h?format=webp&amp;name=small" alt="老图鉴里的小鸟自己起稿上色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dheepanratnam-963371&amp;lang=zh">老图鉴里的小鸟自己起稿上色</a></b><br><sub>海螺 H3 · @Dheepanratnam · 🔖 14</sub><br>翻开的旧图鉴上，一只停在枝头的小鸟先出铅笔稿，接着描墨、上色，对页还浮出一枚鸟蛋。MiniMax H3 根据参考图一镜 15 秒做成。</td><td width="33%" valign="top"><a href="https://x.com/bmx_ai13/status/2077208527840391188"><img src="https://pbs.twimg.com/amplify_video_thumb/2077163019491217409/img/gMZPudu0dCc0NJEy?format=webp&amp;name=small" alt="定格牌堆：牌面插画飞速切换" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bmx_ai13-391188&amp;lang=zh">定格牌堆：牌面插画飞速切换</a></b><br><sub>Seedance 2.0 · @bmx_ai13 · 🔖 14</sub><br>固定俯拍深红底上的一小叠牌，最上面那张每秒换好几次黑白红插画。这支方形艺术短片由 Seedance 2.0 按原帖里的长提示词生成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=opener_ai-099381&amp;lang=zh">复古剪纸风片头《Ink After Dark》</a></b><br><sub>海螺 H3 · @opener_ai · 🔖 14</sub><br>黑衣女子拖着一条长长的纸带走过朱红底色，打字机部件一个个特写闪过，最后落下粗衬线大标题。借 Apiframe 用 MiniMax H3 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="Syren 混剪：从电视购物到像素格斗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746&amp;lang=zh">Syren 混剪：从电视购物到像素格斗</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>混剪从马卡龙色的电视购物主持人、1940 年代黑白电台播音员，一路切到动态大字、雨夜霓虹街、播客对谈和像素风选角界面。Synthesia 称整条视频都由按提示词做视频的工具 Syren 生成。</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2082774526098874724"><img src="https://pbs.twimg.com/amplify_video_thumb/2082772865410338816/img/wQZjhenyhl6nJlWM?format=webp&amp;name=small" alt="超大字体衬托的动漫女剑客循环短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-874724&amp;lang=zh">超大字体衬托的动漫女剑客循环短片</a></b><br><sub>海螺 H3 · @Cia0_exe · 🔖 10</sub><br>动漫女剑客奔跑、横剑亮相，长剑炸成玻璃碎片又拼回原样，超大字体铺满画面。作者用 Midjourney V8.2 搭配 MiniMax H3 制作，按时间分镜写的长提示词贴在评论区，大部分是英文。</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083090068378616089"><img src="https://pbs.twimg.com/amplify_video_thumb/2083087808584101888/img/YJQUBTO4YrEgmQRA?format=webp&amp;name=small" alt="符文光环执剑者的网页首屏动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-616089&amp;lang=zh">符文光环执剑者的网页首屏动画</a></b><br><sub>海螺 H3 · @Cia0_exe · 🔖 9</sub><br>金发人物在云端的巨大符文光环里高举水晶巨剑，整支按网页首屏动画来设计：光环兼作加载进度条，左侧留给标题。用 Midjourney V8.2 和 MiniMax H3 制作，中文长提示词贴在回复里。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083525563491524882"><img src="https://pbs.twimg.com/amplify_video_thumb/2083520887723360256/img/u845oB7aCkvkyBMi?format=webp&amp;name=small" alt="墨色剑客与金纹长刃" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-524882&amp;lang=zh">墨色剑客与金纹长刃</a></b><br><sub>海螺 H3 · @Cia0_exe · 🔖 9</sub><br>蓝发红衣的女剑客扛着一把碎裂后又用金缝补回的长刃，墨色翻涌，画面里闪过英文字幕和“墨”“金继”大字。MiniMax H3 根据一张角色参考图和近五千字的中文提示词生成。</td><td width="33%" valign="top"><a href="https://x.com/Naonekozamurai/status/2094340753195725179"><img src="https://pbs.twimg.com/amplify_video_thumb/2094340043196518400/img/SWsUN-WUFOgNZGgT?format=webp&amp;name=small" alt="铁人三项黑色剪影动态图形" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=naonekozamurai-725179&amp;lang=zh">铁人三项黑色剪影动态图形</a></b><br><sub>海螺 H3 · @Naonekozamurai · 🔖 9</sub><br>一个全黑剪影依次游泳、骑车、跑步，背景换成不同的高饱和色块，项目名大字跟着节拍动，结尾斜切三分屏同时呈现三项。由 MiniMax H3 按分段计时的提示词生成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shinebynous-622337&amp;lang=zh">七种花在纯黑背景上接连变形</a></b><br><sub>海螺 H3 · @Shinebynous · 🔖 6</sub><br>纯黑背景上，一朵花的花瓣不断折叠、分裂成新品种，从马蹄莲一路变到喜马拉雅蓝罂粟，拖着丝绸般的光轨，镜头缓缓推近。在 Krea 上用 MiniMax H3，按顺序喂了七张花的参考图。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-304740&amp;lang=zh">全球创作者用 Step-Video 接力 24 小时的短片</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>一支创作者作品混剪，字幕多以“Imagine”开头：北极熊弹吉他、宇航员在月球上玩红球、一家人围桌吃饭、兵马俑前的古装长者、在城市上空跃起的海豚。片尾写明这是全球创作者用 Step-Video 经 24 小时接力做成的。</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083180088775045626"><img src="https://pbs.twimg.com/amplify_video_thumb/2083178671440023552/img/VMAqXAYVXbVbBr_s?format=webp&amp;name=small" alt="双枪女角色用动作演示网页交互" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-045626&amp;lang=zh">双枪女角色用动作演示网页交互</a></b><br><sub>海螺 H3 · @Cia0_exe · 🔖 5</sub><br>薄荷绿短发的女枪手在宫殿大厅里拔枪、侧滑、射击，每个动作对应一种网页交互，比如悬停、滚动和提交。用 MiniMax H3 搭配 Midjourney V8.2 做成可循环的网页首屏动画，中文长提示词放在回复里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/AdobeVideo/status/1838956684837847412"><img src="https://pbs.twimg.com/media/GYVJWzpXsAAeT9e?format=webp&amp;name=small" alt="沙滩、霓虹和冰晶拼成的字" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adobevideo-847412&amp;lang=zh">沙滩、霓虹和冰晶拼成的字</a></b><br><sub>Adobe Firefly Video Model · @AdobeVideo · 🔖 5</sub><br>三段文字特效配着逐字打出的提示词播放：湿沙滩上的 LOVE 被海浪抹掉，镜头从 NEON 霓虹招牌拉远露出赛博朋克小巷，冰晶生长拼出 ICE。这是 Adobe 发布的 Firefly Video Model 展示片，三段都没有上传图片，只靠文字生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="同一座灯塔，Syren 的十种动画风格" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044&amp;lang=zh">同一座灯塔，Syren 的十种动画风格</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>竖屏卡片里灯塔、帆船和落日不变，依次换成黏土、蓝图、合成波霓虹、剪纸、热成像、字符画、孔版印刷、赛璐璐动画、液态铬和皮影风。Synthesia 称各版本之间只改了对画风的描述。</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990516055884194"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990407234637824/img/I876wspj27fbE4Fo?format=webp&amp;name=small" alt="四个模型同题对比：小海龟下海" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-884194&amp;lang=zh">四个模型同题对比：小海龟下海</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>评测机构 Artificial Analysis 让四个模型用同一张首帧和同一段提示词出题：Utopai X 版里小海龟在沙滩上爬出一串印子，被浪一卷，接着在水下游走，后面依次是 Dreamina Seedance 2.5、MiniMax H3（768p）和 FLUX 3。原帖里手机打转和空中飞人两题是另外的视频，这条里看不到。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,25 +57,46 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q.jpg" alt="橙色圆点串起的动效设计自荐片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305&amp;lang=zh">橙色圆点串起的动效设计自荐片</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>15 秒动态图形：一颗橙色圆点在大号黑字间弹跳穿梭，最后定格出“Opus 5.5，动效设计师”。发帖的设计工作室创始人说只用了三轮提示。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116&amp;lang=zh">纯代码做出的十五种动画风格合集</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>三分钟合集展示十五种可商用水准的风格，扁平矢量、赛博朋克雷达界面、像素游戏都有，画面、配乐和音效全由 Opus 5.5 写代码生成。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg" alt="捏海绵弹小球，带动文字变形" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129&amp;lang=zh">捏海绵弹小球，带动文字变形</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>画面一边是捏海绵、弹小球的实拍，另一边是跟着同步变形的大字，还能在自制面板里调参数。作者指导 Opus 5.6 完成，思路来自经典动画法则。</td>
+<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q?format=webp&amp;name=small" alt="橙色圆点串起的动效设计自荐片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305&amp;lang=zh">橙色圆点串起的动效设计自荐片</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>15 秒动态图形：一颗橙色圆点在大号黑字间弹跳穿梭，最后定格出“Opus 5.5，动效设计师”。发帖的设计工作室创始人说只用了三轮提示。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116&amp;lang=zh">纯代码做出的十五种动画风格合集</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>三分钟合集展示十五种可商用水准的风格，扁平矢量、赛博朋克雷达界面、像素游戏都有，画面、配乐和音效全由 Opus 5.5 写代码生成。</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6?format=webp&amp;name=small" alt="捏海绵弹小球，带动文字变形" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129&amp;lang=zh">捏海绵弹小球，带动文字变形</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>画面一边是捏海绵、弹小球的实拍，另一边是跟着同步变形的大字，还能在自制面板里调参数。作者指导 Opus 5.6 完成，思路来自经典动画法则。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619&amp;lang=zh">一句提示把网页做成暗调电影感动效</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。</td><td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg" alt="三个模型按同一提示词做引导动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013&amp;lang=zh">三个模型按同一提示词做引导动画</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>三台手机样机并排，对比 Fable 5.2、GPT 6.3 Astra 和 Opus 5.6 按同一提示词做的开屏和引导页动画，小物件纷纷落入画面，全部由代码生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Xrpj6ZEkk/"><img src="https://i0.hdslb.com/bfs/archive/31226dfe0bd4c76b344f80ed1ec0560fb096a715.jpg@640w.webp" alt="代码做出的24种视频风格合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xrpj6zekk&amp;lang=zh">代码做出的24种视频风格合集</a></b><br><sub>Claude Opus 5.5 · @哈库那玛塔塔AI · 🔖 337</sub><br>用 Claude Opus 5.5 做的 24 种风格样片，从黏土定格、水墨到地铁线路图动画、综艺花字厨房小剧场，每段标着风格名。提示词要私信作者索取。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chrisgpt-218494&amp;lang=zh">用动效片向剪辑师下战书</a></b><br><sub>Claude Fable 5.2 · @ChrisGPT · 🔖 1.1k</sub><br>竖屏动效片依次切换挤压拉伸的弹跳球、网点漫画风剪刀、会笑的声波小脸，末尾还补一句配乐也是自己做的。作者说这是 Fable 5.2 给剪辑师的宣言：这活儿它要接手了。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619&amp;lang=zh">一句提示把网页做成暗调电影感动效</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>雅致的标题卡、游走的金色细线和旋转光环组成一段暗调电影感动效。作者说只用一个提示词，Gemini 3.1 Pro 就让一个 HTML 页面动了起来。</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2104674464868762046"><img src="https://pbs.twimg.com/amplify_video_thumb/2104672991703433216/img/bH3z6pQ-9dOuDQ-E?format=webp&amp;name=small" alt="一镜到底的方形界面变形循环" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-762046&amp;lang=zh">一镜到底的方形界面变形循环</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 1k</sub><br>Claude Opus 5.5 用代码渲染的 22 秒方形动效：输入框里的一句提问接连变形成音乐播放器等界面，中间没有一次剪辑。原帖附有可套用到自家产品的提示词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996&amp;lang=zh">动态文字配粒子光环的宣传短片</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi.jpg" alt="立体方块字配超大标题快切" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999&amp;lang=zh">立体方块字配超大标题快切</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>15 秒动效：方块拼成的立体字、点阵和超大窄体标题在高饱和底色上快速切换。作者称把之前给 GPT 6.3 的同一份提示词交给 Opus 5.6，不到五分钟一次出片。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012&amp;lang=zh">杂志排版风的动效原理演示短片</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。</td>
+<td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A?format=webp&amp;name=small" alt="三个模型按同一提示词做引导动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013&amp;lang=zh">三个模型按同一提示词做引导动画</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>三台手机样机并排，对比 Fable 5.2、GPT 6.3 Astra 和 Opus 5.6 按同一提示词做的开屏和引导页动画，小物件纷纷落入画面，全部由代码生成。</td><td width="33%" valign="top"><a href="https://x.com/Jimosax/status/2127763502379200749"><img src="https://pbs.twimg.com/amplify_video_thumb/2127763413787119616/img/4cHwARM7Bxdqylbt?format=webp&amp;name=small" alt="纯代码动效集锦：图块、粒子、角色" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jimosax-200749&amp;lang=zh">纯代码动效集锦：图块、粒子、角色</a></b><br><sub>Claude Sonnet 5.5 · @Jimosax · 🔖 793</sub><br>15 秒动效合集，从几何拼块跳到发光粒子球，再到蹦跳的红色小角色。全部由 Claude Sonnet 5.5 配合 Make The Film skill 用代码写成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1koSKzwEqZ/"><img src="https://i0.hdslb.com/bfs/archive/5d5ed17315cfeec111199267f6a0eb850a66fc6c.jpg@640w.webp" alt="能飞进去的构成主义海报世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1koskzweqz&amp;lang=zh">能飞进去的构成主义海报世界</a></b><br><sub>Claude Opus 5.6 · @东亚最后的神人 · 🔖 301</sub><br>红、米白、青绿的构成主义图形和俄文字样，过渡到复古未来风的 3D 城市、发光圆环和电台播报场景，全部是浏览器里的实机录屏。上传者说这是用一句话要求展示 Claude Opus 5.6 的审美，并在评论区贴出了提示词全文。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647&amp;lang=zh">Gemini 内测版纯代码动效作品集</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298&amp;lang=zh">天使油画与战机混剪的迷幻快闪</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>26 秒高速拼贴快剪：油画天使、红色天空里成群的战机、像涡轮的瞳孔和巨型字幕。Opus 5.6 Max 按作者写得很细的要求做了 4 个多小时，提示词贴在回复里；作者认为还是能看出是 AI 做的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600&amp;lang=zh">四个模型同题做演示的四宫格对比</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>两分钟四宫格：Sonnet 5.6、Opus 5.6、Opus 5.5 和 GPT-6.3 Astra 用相同提示词做“黎明前的高速公路”动画、3D 格斗游戏、网游官网、寿司店等演示，发帖人认为 Opus 5.6 明显最强。</td>
+<td width="33%" valign="top"><a href="https://x.com/nayuengin/status/2135157348918603994"><img src="https://pbs.twimg.com/amplify_video_thumb/2135157181825851392/img/CbgKPy38VpuLTjJM?format=webp&amp;name=small" alt="纯代码短片：公式长成星球和蒲公英" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nayuengin-603994&amp;lang=zh">纯代码短片：公式长成星球和蒲公英</a></b><br><sub>Claude Opus 5.6 · @nayuengin · 🔖 298</sub><br>作者让它只靠代码做支让人大吃一惊的短片当见面礼，生图和 AI 配乐都不许用。Opus 5.6 max 交出 160 秒成片：角落打出公式，画面长出星球和蒲公英，源代码也会铺满全屏，日文提示词全文在帖里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kloss_xyz-610054&amp;lang=zh">液态镀铬风的九十秒动效作品集</a></b><br><sub>Claude Opus 5.5 · @kloss_xyz · 🔖 276</sub><br>黑底上流动着五彩金属液滴和仿仪表界面小字的 90 秒动效片，由 Claude Opus 5.5 按一份很长的美术指导写代码做成，作者把提示词贴了出来。</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2107822293653041659"><img src="https://pbs.twimg.com/amplify_video_thumb/2107822027188924416/img/xfOoZDmjCc7r4pUQ?format=webp&amp;name=small" alt="代码复刻：热成像侧脸与像素小物" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-041659&amp;lang=zh">代码复刻：热成像侧脸与像素小物</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 269</sub><br>Opus 5.5 纯靠代码翻做了 @jordanarchivess 的一支短片：打字字幕、热成像侧脸和像素小物件跟着旁白节奏切换。分享的提示词用一张 HTML 画布加 Playwright 逐帧渲染。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867&amp;lang=zh">霓虹字和多米诺向对手模型叫板</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>让 Opus 5.6 做一支动效片，秀自己怎么碾压 GPT-6.3 Astra，它交出 34 秒作品：玻璃质感的霓虹字、光滑小球和倒下的多米诺，顺手调侃了一把对手。</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN.jpg" alt="一个圆串起瞳孔、月球和黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023&amp;lang=zh">一个圆串起瞳孔、月球和黑洞</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 和 5.5 拿同一提示词各做 15 秒纯代码动画：靠一个圆在眼睛、黑胶、月亮、咖啡杯、空间站和黑洞间不断变身。作者认为 5.6 越切越快、用推镜过渡，还自己添了时钟、日食和橙子。</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM.jpg" alt="齿轮、鸟居与火鸟的全 3D 视觉秀" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054&amp;lang=zh">齿轮、鸟居与火鸟的全 3D 视觉秀</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>让 Opus 5.6（中档）认真做一支现代版全 3D megademo，20 分钟出头就交出约两分半：齿轮转动、水上鸟居、火焰化作火鸟，连音乐也自带。</td>
+<td width="33%" valign="top"><a href="https://x.com/notdwd/status/2105031774904766641"><img src="https://pbs.twimg.com/amplify_video_thumb/2105029513612853248/img/cFdPhGlxu7ZOfcZH?format=webp&amp;name=small" alt="一颗橙色小球演示代码做动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=notdwd-766641&amp;lang=zh">一颗橙色小球演示代码做动画</a></b><br><sub>Claude Opus 5.5 · @notdwd · 🔖 253</sub><br>输入框敲出指令，胶片条按节拍盖出小球弹跳的每一格，再像翻页书一样播放，最后小球落成句号。Claude Opus 5.5 约 5 分钟做出这支带合成音效的 12 秒动画。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996&amp;lang=zh">动态文字配粒子光环的宣传短片</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>18 秒宣传片：白底逐字打出标语，接着文字穿过彩色粒子光环，旁边弹出社交帖子卡片。作者说 Gemini 4 凭一条提示词就生成了。</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi?format=webp&amp;name=small" alt="立体方块字配超大标题快切" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999&amp;lang=zh">立体方块字配超大标题快切</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>15 秒动效：方块拼成的立体字、点阵和超大窄体标题在高饱和底色上快速切换。作者称把之前给 GPT 6.3 的同一份提示词交给 Opus 5.6，不到五分钟一次出片。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012&amp;lang=zh">杂志排版风的动效原理演示短片</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>版面像杂志一样密，用分层视差卡片和随声音跳动的频谱图演示动效原理。作者只用一句话让 Antigravity 里的 Gemini 4 Argon 做一条 45 秒的动效展示片，代码放在 GitHub 上。</td><td width="33%" valign="top"><a href="https://x.com/mouri45/status/2107036053949575311"><img src="https://pbs.twimg.com/amplify_video_thumb/2107035456953315328/img/kfdEHTXg2WqJypNq?format=webp&amp;name=small" alt="以 VR 眼镜为题做出 22 种视频" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mouri45-575311&amp;lang=zh">以 VR 眼镜为题做出 22 种视频</a></b><br><sub>Claude Opus 5.5 · @mouri45 · 🔖 149</sub><br>作者让 Claude Opus 5.5 展示自己能做哪些视频，它以 Meta VR 眼镜为题做了 22 种非官方介绍片，再合成一条标注各自技术的合集，部分图片和片段用的是 Meta 官方素材。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=samibizconsult-906928&amp;lang=zh">一句话炸开成 26 万粒子短片</a></b><br><sub>DeepSeek 4.1 · @SamiBizConsult · 🔖 131</sub><br>屏幕上敲出一句话，随即化作光核、粒子风暴和一座孤碑，最后亮出片名。作者把创意和执行全交给 DeepSeek V4.1 Flash，它用 79 分钟写出 WebGL2 引擎，驱动 26 万粒子并做好同步音效，花费约 0.78 美元。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647&amp;lang=zh">Gemini 内测版纯代码动效作品集</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>动态文字、旋转图形、着色器仪表盘和虹彩飘带在 15 秒里轮番登场。作者让代号 Krypton 的未发布 Gemini 版本用纯代码做一段“求职作品集”。</td><td width="33%" valign="top"><a href="https://x.com/FornYapayZeka/status/2131821027994845539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131820962769215488/img/sAzO-ZVGIarM6AZx?format=webp&amp;name=small" alt="蓝色独眼吉祥物串场的动效剪辑" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fornyapayzeka-845539&amp;lang=zh">蓝色独眼吉祥物串场的动效剪辑</a></b><br><sub>GPT · @FornYapayZeka · 🔖 75</sub><br>一个蓝色独眼角色穿梭在纸卡、软件窗口和发光的指纹转盘之间，整段动效节奏很快。作者用 Astra 做剪辑，并说让 Fable 当顾问时效果最好。</td><td width="33%" valign="top"><a href="https://x.com/tennbaitrend/status/2135112831666442661"><img src="https://pbs.twimg.com/amplify_video_thumb/2135112562270433280/img/td_LHhS9hQRfc3v2?format=webp&amp;name=small" alt="纯代码写出的海、眼睛与黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tennbaitrend-442661&amp;lang=zh">纯代码写出的海、眼睛与黑洞</a></b><br><sub>Claude Opus 5.6 · @tennbaitrend · 🔖 63</sub><br>片子从落日海面开始，屏幕上打出当时的请求，接着是云海群峰、巨大的眼睛、黑洞、漫画风富士山和源代码，最后回到海面。作者说画面连同音乐全靠 Claude Opus 5.6 写的 78,543 个字符代码运行，没有摄像机和素材。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298&amp;lang=zh">天使油画与战机混剪的迷幻快闪</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>26 秒高速拼贴快剪：油画天使、红色天空里成群的战机、像涡轮的瞳孔和巨型字幕。Opus 5.6 Max 按作者写得很细的要求做了 4 个多小时，提示词发出来后又被作者删了；作者认为还是能看出是 AI 做的。</td><td width="33%" valign="top"><a href="https://x.com/heyiamnick/status/2109174851412119558"><img src="https://pbs.twimg.com/amplify_video_thumb/2109174003533553665/img/Wcxt5v7Fkcl5C6cP?format=webp&amp;name=small" alt="一根铅笔线升级成蓝图和全息光线" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=heyiamnick-119558&amp;lang=zh">一根铅笔线升级成蓝图和全息光线</a></b><br><sub>Claude Opus 5.5 · @heyiamnick · 🔖 54</sub><br>30 秒循环动效作品集，把 Claude 当动效设计师来介绍：一根线从米色纸面走到蓝图，再走到黑底青色光线，全程不离开画面。作者公开了发给 Claude Opus 5.5 的完整创意说明。</td><td width="33%" valign="top"><a href="https://x.com/arjunsh1607/status/2104295133432922126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104294375207636992/img/TrvH978Gur_2jLOa?format=webp&amp;name=small" alt="一句话做出的工作室作品集动效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=arjunsh1607-922126&amp;lang=zh">一句话做出的工作室作品集动效</a></b><br><sub>Claude Opus 5.5 · @arjunsh1607 · 🔖 48</sub><br>给 Pixelup Labs 做的 15 秒作品集：项目页面、石台上的笔记本电脑、超大的业绩数字，四角带着影视时间码。Claude Opus 5.5 开 Ultracode 档，只凭一句需求完成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buildfastwithai-844291&amp;lang=zh">用 Rust 写出来的卡点动效片</a></b><br><sub>Claude Opus 5.5 · @BuildFastWithAI · 🔖 22</sub><br>Opus 5.5 用 Rust 视频库 fframes 做的 30 秒动效片，粒子、着色器、3D 段落接连登场，还有随声音律动的圆环。作者称 1800 帧全靠数据检查，一次都没播放过。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tankazunori0914-156748&amp;lang=zh">问今天星期几，答成一段动态图形</a></b><br><sub>Claude Opus 5.5 · @tankazunori0914 · 🔖 20</sub><br>作者让 Opus 5.5 用一段 30 秒的动态图形回答今天星期几，它依次亮出星期、日期、周数和今年第几天，配乐用 Python 现场合成。作者说连导出约 11 分钟，工具是 HyperFrames。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Adidotdev/status/2114000799156277357"><img src="https://pbs.twimg.com/amplify_video_thumb/2113999810135273472/img/rx_YMWUW7jMWZasS?format=webp&amp;name=small" alt="纯 SVG 电子管唱机爆炸图" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adidotdev-277357&amp;lang=zh">纯 SVG 电子管唱机爆炸图</a></b><br><sub>Kimi 3.1 · @Adidotdev · 🔖 16</sub><br>直驱电子管唱机的爆炸拆解动画，全部用等距 SVG 画出，四阶明暗，米色底像技术图版。作者用 Kimi K3.1 加一个 Anatomy skill 做成，不用任何外部素材，约 18 分钟完成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600&amp;lang=zh">四个模型同题做演示的四宫格对比</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>两分钟四宫格：Sonnet 5.6、Opus 5.6、Opus 5.5 和 GPT-6.3 Astra 用相同提示词做“黎明前的高速公路”动画、3D 格斗游戏、网游官网、寿司店等演示，发帖人认为 Opus 5.6 明显最强。</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2135190955145728363"><img src="https://pbs.twimg.com/amplify_video_thumb/2135190391754289152/img/Sib7UTJLYpjTZGyH?format=webp&amp;name=small" alt="一匹边跑边换画风的马" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-728363&amp;lang=zh">一匹边跑边换画风的马</a></b><br><sub>Claude Opus 5.6 · @RezAIT00 · 🔖 8</sub><br>一匹马不停奔跑，从写实的夕阳浅滩跑进铅笔速写本、日漫草地、桌上的折纸和像素世界，最后化成发光粒子回到水面。作者说这是 Claude Opus 5.6 纯用代码做的，没用 Blender 和视频模型，动用 8 个代理花了大约一小时。</td><td width="33%" valign="top"><a href="https://x.com/diegocabezas01/status/2102170004795899965"><img src="https://pbs.twimg.com/amplify_video_thumb/2102079613786632192/img/KsN_D3jOhFVTSdnO?format=webp&amp;name=small" alt="循环动画里的小机械臂码方块" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diegocabezas01-899965&amp;lang=zh">循环动画里的小机械臂码方块</a></b><br><sub>Grok 4.7 · @diegocabezas01 · 🔖 7</sub><br>挂在导轨上的机械臂在木架上抓起彩色方块重新码放，画面是柔和的扁平插画风。Grok 4.7（xhigh 档）通过 Grok Build 命令行，在空文件夹里按一行提示词写出来。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867&amp;lang=zh">霓虹字和多米诺向对手模型叫板</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>让 Opus 5.6 做一支动效片，秀自己怎么碾压 GPT-6.3 Astra，它交出 34 秒作品：玻璃质感的霓虹字、光滑小球和倒下的多米诺，顺手调侃了一把对手。</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN?format=webp&amp;name=small" alt="一个圆串起瞳孔、月球和黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023&amp;lang=zh">一个圆串起瞳孔、月球和黑洞</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 和 5.5 拿同一提示词各做 15 秒纯代码动画：靠一个圆在眼睛、黑胶、月亮、咖啡杯、空间站和黑洞间不断变身。作者认为 5.6 越切越快、用推镜过渡，还自己添了时钟、日食和橙子。</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM?format=webp&amp;name=small" alt="齿轮、鸟居与火鸟的全 3D 视觉秀" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054&amp;lang=zh">齿轮、鸟居与火鸟的全 3D 视觉秀</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>让 Opus 5.6（中档）认真做一支现代版全 3D megademo，20 分钟出头就交出约两分半：齿轮转动、水上鸟居、火焰化作火鸟，连音乐也自带。</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1vbSKzHEkw/"><img src="https://i1.hdslb.com/bfs/archive/83d20928992c149370d004e4fec63179de093224.jpg@640w.webp" alt="四模型同题：天文钟、瓶中海、纸鹤" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vbskzhekw&amp;lang=zh">四模型同题：天文钟、瓶中海、纸鹤</a></b><br><sub>Claude Opus 5.6 · @是科学吖 · 🔖 3</sub><br>两分钟纯代码对决：Opus 5.6、Opus 5.5、Fable 5.2 和 GPT-6.3 Astra 按 max 档分别写单文件离线网页，题目是宋代水运天文钟、瓶中风暴和自己折成的纸鹤。出题和剪辑的也是 Opus 5.6；片中列出用时与花费（它三题约 81 分钟、估算 25.9 美元）。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1osSPzLE5F/"><img src="https://i1.hdslb.com/bfs/archive/b803e8053f81a25a48c48f70b5e0d2d5dd69f26b.jpg@640w.webp" alt="诗词汉字化作冬至山河" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1osspzle5f&amp;lang=zh">诗词汉字化作冬至山河</a></b><br><sub>Claude Opus 5.6 · @Ai咖啡因 · 🔖 2</sub><br>59 秒冬至主题国风动画：古诗词里的字重组成日轮、寒梅、驿站孤灯、归雁、飞雪和朝阳，由作者与 Claude Opus 5.6 合作完成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tcballard-576395&amp;lang=zh">三个模型比拼像素 Logo 动画</a></b><br><sub>Claude Opus 5.6 · @tcballard · 🔖 1</sub><br>非官方小测试：Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 用同一提示词各做一条 30 秒的 Omarchy Logo 动画，复古海报色块、线框立体字和像素字标轮番上场。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="一匹奔马穿越走马灯里的艺术史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22&amp;lang=zh">一匹奔马穿越走马灯里的艺术史</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>指令完全放开、只强调审美，Opus 5.6（Extra）做出 70 秒走马灯：同一匹奔马依次化作石刻浮雕、梵高笔触、彩色玻璃等风格。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="一匹奔马穿越走马灯里的艺术史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22&amp;lang=zh">一匹奔马穿越走马灯里的艺术史</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>指令完全放开、只强调审美，Opus 5.6（Extra）做出 70 秒走马灯：同一匹奔马依次化作石刻浮雕、梵高笔触、彩色玻璃等风格。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeDesign/comments/1yr3owr/wow_opus_56_just_one_shotted_this/"><img src="https://external-preview.redd.it/wow-opus-5-6-just-one-shotted-this-v0-N2s2b3FhOHh1NDlpMT73yzJDiWwrb19BCuAgXL3LW93ZIOl0QPHNF_Mc0CfM.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=46e05c1009934503b2bbd425960c3b87fbef6289" alt="东西都能抓能扔的物理感网站" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rare_guide_9830-1yr3owr&amp;lang=zh">东西都能抓能扔的物理感网站</a></b><br><sub>Claude Opus 5.6 · u/Rare_Guide_9830</sub><br>录屏浏览一个叫 Heft 的工作室网站：杠铃片、飘动的缎面、绕着磁铁的铁屑、积木字母和拆墙铁球都跟着鼠标反应。发帖人说 Opus 5.6 一次就做成了。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1yqsqtl/animation_test_for_opus_56/"><img src="https://external-preview.redd.it/animation-test-for-opus-5-6-v0-ZDJtM3hyZHN2MTlpMdFGMw5tQ3hqAlDVqPW4EDFTgcisVzCD5Y09uGQ6msGL.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4699f26f0b62bc1f147f77611976f0fcf8b1e973" alt="一个红球串起的动画样片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=psychological_rate11-1yqsqtl&amp;lang=zh">一个红球串起的动画样片</a></b><br><sub>Claude Opus 5.6 · u/Psychological_Rate11</sub><br>短片从大字标题卡开始，依次是黑白手绘打斗、层叠落日海面上的纸船、几千个点拼成的鲸鱼和等距视角城市里的不可能楼梯，一个红球在场景之间接力。发帖人称这是对 Claude Opus 5.6 的动画测试，片尾写明全部在 Claude 里完成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=web-claudedev-motion&amp;lang=zh">点阵地图信息图在 Claude Motion 里动起来</a></b><br><sub>Claude Opus 5.6 · @Anthropic</sub><br>在 Claude Motion 编辑器里，一张信息图被做成五个场景：蓝、紫、绿色圆点在世界地图上聚成建筑，最后回到完整海报。Anthropic 说只给了一句让附图动起来的话，Opus 5.6 就做成了，这段是 Osebo 的演示，做了加速。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -50,7 +104,7 @@
 
 ### 单个形状变形的 UI 动效循环
 
-<a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA.jpg" alt="单个形状变形的 UI 动效循环" width="480"></a>
+<a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA?format=webp&amp;name=small" alt="单个形状变形的 UI 动效循环" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-24 · **Claude Opus 5.5** · 🔖 21.3k · ▶ 1.2M · `模板` · Playwright · ffmpeg · Python
 
@@ -154,7 +208,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>作者称不含渲染约 1.5 小时；按 API 价约 81 美元，约占 Max 20x 周额度的 3%。</sub>
+<sub>不含渲染约 1.5 小时；按 API 价约 81 美元，约占 Max 20x 周额度的 3%。</sub>
 
 <sub>用同一条提示词做过的还有: [@stephanlivera](https://x.com/stephanlivera/status/2103315922098470926), [@kenn](https://x.com/kenn/status/2103337314021937232), [@RaphaelAubryy](https://x.com/RaphaelAubryy/status/2103416909857190360), [@waiting4asi_](https://x.com/waiting4asi_/status/2103417955568767433), [@itsuki_dev](https://x.com/itsuki_dev/status/2103438087204618392), [@ajith_io](https://x.com/ajith_io/status/2103449416325890146), [@sudo_kiran](https://x.com/sudo_kiran/status/2103463886372696074), [@toddsaunders](https://x.com/toddsaunders/status/2103486372715864429), [@himanshutwtxs](https://x.com/himanshutwtxs/status/2103495232637882858), [@fionntobin](https://x.com/fionntobin/status/2103510776690479597), [@LeonKohli](https://x.com/LeonKohli/status/2103517696038191220), [@safarkhanshuvo](https://x.com/safarkhanshuvo/status/2103520091552059752) +32</sub>
 
@@ -164,7 +218,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### 手游高光时刻动效模板
 
-<a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb.jpg" alt="手游高光时刻动效模板" width="480"></a>
+<a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb?format=webp&amp;name=small" alt="手游高光时刻动效模板" width="480"></a>
 
 [@op7418](https://x.com/op7418) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1.6k · ▶ 142.1k · `模板` · Three.js · GSAP · Canvas · Web Audio
 
@@ -340,7 +394,7 @@ Finally tell me: how long each stage lasts, and which parameters adjust the inte
 
 ### max 档的动效简历短片
 
-[@darel023](https://x.com/darel023) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `短描述`
+[@heydarylll](https://x.com/heydarylll) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `短描述`
 
 max 档做的 15 秒动效简历短片：第一秒给钩子，接着是字体、形状、镜头运动和色彩变化，节奏像卡着音乐剪。
 
@@ -356,15 +410,15 @@ You're a world-class motion designer, and this is your 15-second résumé reel. 
 
 </details>
 
-<sub>Effort: max · 作者称 max 档跑了约 1 小时。</sub>
+<sub>推理强度: max · max 档跑了约 1 小时。</sub>
 
-[原帖 ↗](https://x.com/darel023/status/2103424524297420829)
+[原帖 ↗](https://x.com/heydarylll/status/2103424524297420829)
 
 ---
 
 ### 创作者品牌动态文字片头
 
-<a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X.jpg" alt="创作者品牌动态文字片头" width="480"></a>
+<a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X?format=webp&amp;name=small" alt="创作者品牌动态文字片头" width="480"></a>
 
 [@techhalla](https://x.com/techhalla) · 2026-09-25 · **Claude Opus 5.5** · 🔖 332 · ▶ 33.9k · `详细规格`
 
@@ -476,7 +530,7 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 </details>
 
-<sub>作者称共 14 分钟：思考 8 分钟，装依赖和写 HTML 2 分钟，修复和出片 4 分钟。</sub>
+<sub>共 14 分钟：思考 8 分钟，装依赖和写 HTML 2 分钟，修复和出片 4 分钟。</sub>
 
 [原帖 ↗](https://x.com/techhalla/status/2103411244468498547) · 提示词发在[这条回复](https://x.com/techhalla/status/2103411247618146715)里。
 
@@ -484,7 +538,7 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 ### 高阶动效技法作品集
 
-<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="高阶动效技法作品集" width="480"></a>
+<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y?format=webp&amp;name=small" alt="高阶动效技法作品集" width="480"></a>
 
 [@lukasersil](https://x.com/lukasersil) · 2026-09-26 · **Claude Opus 5.5** · 🔖 111 · ▶ 8.9k · `短描述`
 
@@ -502,7 +556,7 @@ Create a bold, dynamic 15-second motion graphics showreel that feels like the ul
 
 </details>
 
-<sub>Effort: max</sub>
+<sub>推理强度: max</sub>
 
 [原帖 ↗](https://x.com/lukasersil/status/2103742861971726495)
 
@@ -534,7 +588,7 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 </details>
 
-<sub>作者称只用了一个提示词。</sub>
+<sub>只用了一个提示词。</sub>
 
 [原帖 ↗](https://x.com/prasenx/status/2103538744695693512) · 提示词发在[这条回复](https://x.com/prasenx/status/2103706945123487925)里。
 
@@ -542,7 +596,7 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 ### 自带钢琴配乐的 90 秒作品集
 
-<a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA.jpg" alt="自带钢琴配乐的 90 秒作品集" width="480"></a>
+<a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA?format=webp&amp;name=small" alt="自带钢琴配乐的 90 秒作品集" width="480"></a>
 
 [@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 75 · ▶ 46.2k · `短描述`
 
@@ -566,8 +620,6 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 
 ### 高级审美的 15 秒动效视频
 
-<a href="https://x.com/ChatGptAstra/status/2103834787647807540"><img src="https://pbs.twimg.com/amplify_video_thumb/2103834731167264768/img/cHxyp922JQDILh2G.jpg" alt="高级审美的 15 秒动效视频" width="480"></a>
-
 [@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · **Claude Opus 5.5** · 🔖 63 · ▶ 10.2k · `一句话`
 
 一句中文提示词生成的 15 秒动态图形视频，只要求「动态设计师的高级审美」。
@@ -590,7 +642,7 @@ With the refined taste of a motion designer, make a dynamic 15-second motion gra
 
 ### 应聘动效设计师的作品集
 
-<a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR.jpg" alt="应聘动效设计师的作品集" width="480"></a>
+<a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR?format=webp&amp;name=small" alt="应聘动效设计师的作品集" width="480"></a>
 
 [@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · **Claude Opus 5.5** · 🔖 56 · ▶ 5.2k · `一句话`
 
@@ -654,19 +706,19 @@ make a dynamic 20-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>作者称渲染约一个半小时，总花费 14 美元。</sub>
+<sub>渲染约一个半小时，总花费 14 美元。</sub>
 
 [原帖 ↗](https://x.com/monokern/status/2103563538828832979)
 
 ---
 
-### 可换主题和品牌色的作品集模板
+### 可换主题和品牌色的动效样片模板（示例讲 Jev）
 
-<a href="https://x.com/polydao/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS.jpg" alt="可换主题和品牌色的作品集模板" width="480"></a>
+<a href="https://x.com/Mr_Buzzoni/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS?format=webp&amp;name=small" alt="可换主题和品牌色的动效样片模板（示例讲 Jev）" width="480"></a>
 
-[@polydao](https://x.com/polydao) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `模板`
+[@Mr_Buzzoni](https://x.com/Mr_Buzzoni) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `模板`
 
-简历作品集提示词的填空版，可填时长、主题和品牌色，声音卡剪辑点；在 Claude Code 里用 max 档跑。
+简历作品集提示词的填空版，可填时长、主题和品牌色，声音卡剪辑点；在 Claude Code 里用 max 档跑。示例成片讲的是 TypeSafe AI 的 Jev 模型和 “Jev engineering”：LLM 负责写、Jev 负责判断、代码负责执行。
 
 ```text
 Make a dynamic [24]-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. Go all out.
@@ -686,13 +738,13 @@ Only about [TOPIC]. Style: [BRAND COLORS], sound synced to the cuts.
 
 <sub>素材: 品牌素材</sub>
 
-[原帖 ↗](https://x.com/polydao/status/2103783134206566862)
+[原帖 ↗](https://x.com/Mr_Buzzoni/status/2103783134206566862)
 
 ---
 
 ### 一句问候生成的动效作品集
 
-<a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34.jpg" alt="一句问候生成的动效作品集" width="480"></a>
+<a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34?format=webp&amp;name=small" alt="一句问候生成的动效作品集" width="480"></a>
 
 [@zheke](https://x.com/zheke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 23 · ▶ 7.7k · `一句话`
 
@@ -740,13 +792,13 @@ create a motion design video of a poster breaking out of its own frame.
 
 ### 卡点变形 UI 动效模板
 
-<a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW.jpg" alt="卡点变形 UI 动效模板" width="480"></a>
+<a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW?format=webp&amp;name=small" alt="卡点变形 UI 动效模板" width="480"></a>
 
 [@diamai_](https://x.com/diamai_) · 2026-09-27 · **Claude Opus 5.5** · 🔖 14 · ▶ 1k · `模板` · Python · Playwright · ffmpeg
 
-30 秒方形视频，一个 UI 元素踩着节拍在 8–12 个状态间变形，用 Playwright 子帧渲染出运动模糊。
+30 秒 4:5 竖版视频，一个 UI 元素踩着节拍在 8–12 个状态间变形，用 Playwright 子帧渲染出运动模糊。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Make me a 30-second motion design video in code, 1080x1080, 60 fps. The music is [path to your track].
@@ -794,7 +846,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 </details>
 
-<sub>素材: 音乐 · 作者称在 M3 MacBook 上渲染不到 2 分钟。</sub>
+<sub>素材: 音乐 · 在 M3 MacBook 上渲染不到 2 分钟。</sub>
 
 [原帖 ↗](https://x.com/diamai_/status/2104191375809954126) · 提示词发在[这条回复](https://x.com/diamai_/status/2104195085508157697)里。
 
@@ -802,7 +854,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 ### 作品集压轴动效短片
 
-<a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi.jpg" alt="作品集压轴动效短片" width="480"></a>
+<a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi?format=webp&amp;name=small" alt="作品集压轴动效短片" width="480"></a>
 
 [@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.9k · `一句话`
 
@@ -824,11 +876,11 @@ Create a motion graphics video that feels like the centerpiece of a world-class 
 
 ---
 
-### 求职作品集式动效短片
+### 股票资讯应用 Stockwhiz 的作品集风动效广告
 
 [@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 6k · `一句话`
 
-15 秒动效短片，定位成求职作品集里的压轴作品；作者还给了 Opus 几张网站截图。
+15 秒动效广告，宣传股票资讯应用 Stockwhiz，依次展示实时新闻、财报数字、目标价和自选股。定位成求职作品集里的压轴作品；作者还给了 Opus 几张网站截图。
 
 ```text
 Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
@@ -850,7 +902,7 @@ Create a bold, dynamic 15-second motion graphics video that showcases your best 
 
 ### 3D 徽章解锁界面动效
 
-<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D 徽章解锁界面动效" width="480"></a>
+<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_?format=webp&amp;name=small" alt="3D 徽章解锁界面动效" width="480"></a>
 
 [@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.1k · `短描述` · Figma
 
@@ -869,7 +921,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 
 </details>
 
-<sub>素材: 图片</sub>
+<sub>素材: 图片 · 作者在回复里附了推广或返佣链接。</sub>
 
 [原帖 ↗](https://x.com/BThreeAgency/status/2103739079745827092)
 
@@ -915,7 +967,7 @@ Make this even more insane and futuristic, with such intricate details that when
 
 </details>
 
-<sub>作者称推理了 31 分钟，花费 4.20 美元 token。</sub>
+<sub>推理了 31 分钟，花费 4.20 美元 token。</sub>
 
 [原帖 ↗](https://x.com/kopert0x/status/2103872213812158914) · 提示词发在[这条回复](https://x.com/kopert0x/status/2103872310675439629)里。
 
@@ -961,7 +1013,7 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 </details>
 
-<sub>作者称一次对话，约 1 小时。</sub>
+<sub>一次对话，约 1 小时。</sub>
 
 [原帖 ↗](https://x.com/Dannnnnok/status/2103846630088716687) · 提示词发在[这条回复](https://x.com/Dannnnnok/status/2103847239885939019)里。
 
@@ -969,7 +1021,7 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 ### 人生循环动效作品集
 
-<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="人生循环动效作品集" width="480"></a>
+<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0?format=webp&amp;name=small" alt="人生循环动效作品集" width="480"></a>
 
 [@loicRambo](https://x.com/loicRambo) · 2026-09-25 · **Claude Opus 5.5** · 🔖 7 · ▶ 392 · `短描述`
 
@@ -993,7 +1045,7 @@ make a dynamic 20-second motion graphics and animation video that shows what an 
 
 ### 文字搭成平台的演讲短片
 
-<a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW.jpg" alt="文字搭成平台的演讲短片" width="480"></a>
+<a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW?format=webp&amp;name=small" alt="文字搭成平台的演讲短片" width="480"></a>
 
 [@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.9k · `详细规格` · SVG · Canvas
 
@@ -1062,7 +1114,7 @@ Make a dynamic 15-second motion graphics video of me introducing myself to a rec
 
 ### 不许提问的 15 秒作品集
 
-<a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ.jpg" alt="不许提问的 15 秒作品集" width="480"></a>
+<a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ?format=webp&amp;name=small" alt="不许提问的 15 秒作品集" width="480"></a>
 
 [@levabashidze](https://x.com/levabashidze) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 181 · `一句话`
 
@@ -1108,11 +1160,11 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ---
 
-### 代码驱动动画的渲染配方
+### 获客工具 Klairon 的法语广告
 
 [@xelandre__](https://x.com/xelandre__) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `一句话` · Playwright · ffmpeg
 
-渲染配方：HTML/JS 按时间逐帧计算，Playwright 截帧，ffmpeg 合成带运动模糊和音效的 MP4。
+30 秒法语广告，推销获客工具 Klairon：它盯着目标公司的换岗、招聘、发帖等动向，替创始人写好消息并发给值得联系的人。做法来自一句话渲染配方：HTML/JS 按时间逐帧计算，Playwright 截帧，ffmpeg 合成带运动模糊和音效的 MP4。
 
 ```text
 Code-driven animation: an HTML/JS page where every frame is calculated from the time, captured frame by frame with headless Chrome (Playwright), then assembled with ffmpeg into an MP4 with motion blur and code-generated sound.
@@ -1154,8 +1206,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### 放手让它自由发挥的动效片
 
-<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="放手让它自由发挥的动效片" width="480"></a>
-
 [@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 456 · `短描述`
 
 不给方向、不许调用记忆和技能，让 Opus 5.5 自选风格和主题，做出 45 秒动效片。
@@ -1172,7 +1222,7 @@ Please do not reference any previous memories or skills. I've been seeing all of
 
 </details>
 
-<sub>Effort: high</sub>
+<sub>推理强度: high</sub>
 
 [原帖 ↗](https://x.com/nolkeeg/status/2103841917603635633)
 
@@ -1180,7 +1230,7 @@ Please do not reference any previous memories or skills. I've been seeing all of
 
 ### 附带渲染方法的作品集提示词
 
-<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="附带渲染方法的作品集提示词" width="480"></a>
+<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE?format=webp&amp;name=small" alt="附带渲染方法的作品集提示词" width="480"></a>
 
 [@aichrislee](https://x.com/aichrislee) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 238 · `短描述` · Playwright · ffmpeg
 
@@ -1206,211 +1256,15 @@ Do not ask me any questions. Just build it and give me the MP4.
 
 </details>
 
-<sub>作者称用时 36 分钟。</sub>
+<sub>用时 36 分钟。</sub>
 
 [原帖 ↗](https://x.com/aichrislee/status/2103878567540961335)
 
 ---
 
-### 精灵球变形的图鉴 UI 动效
-
-<a href="https://x.com/TheGrootDev/status/2103516567824966114"><img src="https://pbs.twimg.com/amplify_video_thumb/2103516534241120256/img/la4WoyATEbAUArza.jpg" alt="精灵球变形的图鉴 UI 动效" width="480"></a>
-
-[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `详细规格` · Playwright · ffmpeg
-
-14 秒方形 UI 循环：精灵球随 120 BPM 节拍变成图鉴各界面，Playwright 渲染出运动模糊。
-
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
-
-```text
-<inputs>
-Ask me for: my featured Pokémon or starter trio, 8–12 Pokémon-themed UI states, and a royalty-free song around 120 BPM with a playful adventure or electronic feel. Confirm that the song’s license permits the intended use.Default palette: warm off-white, black, and Poké Ball red. Pokémon artwork keeps its original colors.
-</inputs>
-
-<direction>
-A Pokémon-inspired UI motion film with Dribbble-level polish. Imagine a beautifully designed modern Pokédex: playful, precise, and instantly http://recognizable.One shape, never cut: a Poké Ball continuously morphs into every interface component by changing its size, radius, and color. Its central button, dividing line, and outer shell become the controls and structure of each new state. Content swaps with a short blur and carefully separated enter/exit timing.
-
-A visible cursor drives every interaction with clicks, drags, and hover gestures. Use a light warm-gray canvas, clean Geist typography, consistent icon strokes, and crisp Pokémon artwork.
-
-Use tightly damped springs with only a tiny overshoot. The camera smoothly reframes each state so the interface stays large and readable. The ending returns exactly to the opening Poké Ball for a seamless loop.
-
-Banned: excessive bouncing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, generic dashboard layouts, abrupt scene changes, and unrelated floating elements.
-</direction>
-
-<structure>
-120 BPM, 4/4 time, 7 bars: 28 beats, approximately 14 seconds. Something intentional happens on every http://beat.Bar 1 — Poké Ball activation
-
-1. A closed Poké Ball sits centered; the cursor approaches.
-2. The cursor clicks its central button.
-3. The button becomes a circular scanning loader.
-4. The scan resolves into a check, and the shell stretches into a compact Pokédex.
-
-Bar 2 — Pokémon discovery
-5. The Pokédex expands to reveal the featured Pokémon.
-6. Its name, number, and type appear in a quick stagger.
-7. The cursor clicks the cry/play control.
-8. The control morphs into pause while a compact waveform animates.
-
-Bar 3 — Trainer controls
-9. The waveform flattens into a volume slider.
-10. The cursor drags its Poké Ball-shaped knob to maximum.
-11. Dragging beyond maximum elastically stretches the slider.
-12. On release, it settles and compresses into a shiny-mode toggle.
-
-Bar 4 — Pokémon details
-13. The cursor flips shiny mode; the artwork changes to the correct shiny variant.
-14. The toggle knob stretches into a liquid tab indicator.
-15. The cursor selects “Stats.”
-16. The card opens into a clean Pokémon stat chart.
-
-Bar 5 — Stats to search
-17. Stat bars draw themselves in sync with the beat.
-18. The cursor hovers over a bar; a readable tooltip appears.
-19. The chart retracts into the same container.
-20. The container compresses into a Pokédex search field.
-
-Bar 6 — Find and select
-21. The search field expands into a command palette.
-22. A short Pokémon name is typed; matching results filter.
-23. The cursor selects a result, revealing its miniature artwork and type.
-24. Enter confirms; the palette folds into an “Added to team” toast.
-
-Bar 7 — Return to the Poké Ball
-25. The toast’s confirmation mark becomes the Poké Ball’s central button.
-26. The toast contracts; its edges become the circular shell.
-27. The red upper half, white lower half, and black dividing line settle into place.
-28. The cursor returns along a smooth path, matching the opening position and velocity as the loop wraps.
-
-Use the chosen Pokémon consistently throughout. Keep visible text brief enough to read at this pace.
-</structure>
-
-<build>
-1. Build one self-contained HTML file with a square 1440×1440 composition. Compute every animated style from time inside seek(t): no CSS transitions, timers, or state carried between frames.
-2. Keep one persistent outer element throughout the sequence. Its internal artwork, labels, and controls may change, but the main silhouette must visibly connect every state.
-3. Use closed-form spring step responses. For repeated target changes, sum one spring response per change so animation remains a pure function of time.
-4. Give the tab indicator’s two edges different springs so the leading edge stretches ahead of the trailing edge. Apply the same technique to the toggle knob.
-5. Make drags direct manipulation: while held, values follow cursor position. On release, use a closed-form spring matching the release position and velocity.
-6. Analyze the supplied song with numpy to estimate the beat grid, verify the downbeat, and align the sequence. If the tempo differs from 120 BPM, adapt the timing to the actual music.
-7. Use licensed UI sounds and align their measured transient peaks with clicks, confirmations, and morph accents.
-8. Render with Playwright at four subframes per output frame. Blend each group of four with ffmpeg into a 60fps video for motion blur.
-9. Render one preview frame per beat before the full video. Fix anything cramped, unreadable, visually disconnected, or off the beat grid.
-10. Package artwork and fonts inside the HTML so rendering does not depend on network requests.
-</build><gotchas>
-Never put will-change on anything the camera scales; text can become blurry.Give outgoing and incoming content separate timing so labels never overlap during a morph.
-
-Use accurate Pokémon artwork, names, types, shiny colors, and stats. Do not invent variants or stretch character artwork when the container changes shape.
-
-Keep the main container recognizable through every transition. Pokémon artwork is content inside the morphing interface, not a replacement for the persistent shape.
-
-Match the loop boundary exactly: geometry, content, camera, cursor position, and cursor velocity. Export the interval [0, duration) without duplicating the endpoint frame. Make the audio loop cleanly too.
-</gotchas>
-
-<start>
-Ask me for the inputs, then show me the proposed Pokémon state list on the 28-beat grid before writing any code.
-</start>
-```
-
-<details><summary>中文译文</summary>
-
-```text
-<inputs>
-向我要这些：我的主打宝可梦或御三家、8–12 个宝可梦主题的 UI 状态，以及一首 120 BPM 左右、带俏皮冒险感或电子感的免版税歌曲。确认这首歌的授权允许预期用途。默认配色：暖米白、黑色和精灵球红。宝可梦原画保留原本的颜色。
-</inputs>
-
-<direction>
-一部受宝可梦启发的 UI 动效短片，达到 Dribbble 级的精致度。想象一台设计精美的现代宝可梦图鉴：俏皮、精准、一眼就能认出来。一个形状，全程不切镜：精灵球通过改变大小、圆角和颜色，连续变形成每一个界面组件。它的中央按钮、分割线和外壳变成每个新状态的控件和结构。内容切换时带一个短暂的模糊，入场和出场的时间要仔细错开。
-
-一个可见的光标用点击、拖拽和悬停手势驱动每一次交互。使用浅暖灰画布、干净的 Geist 字体、统一的图标描边，以及清晰锐利的宝可梦原画。
-
-使用阻尼很紧、只带一点点过冲的弹簧。镜头平滑地为每个状态重新取景，让界面始终够大、看得清。结尾精确回到开场的精灵球，形成无缝循环。
-
-禁止：过度弹跳、粒子爆发、辉光、UI 外框上的渐变、不统一的图标描边、空白时间、千篇一律的仪表盘布局、突兀的场景切换，以及无关的漂浮元素。
-</direction>
-
-<structure>
-120 BPM，4/4 拍，7 小节：28 拍，约 14 秒。每一拍都要有刻意安排的动作。第 1 小节 — 激活精灵球
-
-1. 一个闭合的精灵球居中；光标靠近。
-2. 光标点击它的中央按钮。
-3. 按钮变成一个圆形扫描加载器。
-4. 扫描完成变成对勾，外壳拉伸成一个小巧的宝可梦图鉴。
-
-第 2 小节 — 发现宝可梦
-5. 图鉴展开，露出主打宝可梦。
-6. 它的名字、编号和属性快速错落出现。
-7. 光标点击叫声/播放控件。
-8. 控件变形为暂停，同时一段小巧的波形动起来。
-
-第 3 小节 — 训练家控件
-9. 波形压平成一个音量滑块。
-10. 光标把精灵球形状的滑钮拖到最大。
-11. 拖过最大值时，滑块被弹性拉长。
-12. 松手后，它回稳并压缩成一个闪光模式开关。
-
-第 4 小节 — 宝可梦详情
-13. 光标打开闪光模式；原画换成正确的闪光版本。
-14. 开关滑钮拉伸成一个液态的标签页指示器。
-15. 光标选中“Stats”。
-16. 卡片展开成一张干净的宝可梦能力值图表。
-
-第 5 小节 — 从能力值到搜索
-17. 能力值条随节拍自己画出来。
-18. 光标悬停在一根条上；出现一个清晰可读的提示框。
-19. 图表缩回同一个容器。
-20. 容器压缩成图鉴的搜索框。
-
-第 6 小节 — 查找与选择
-21. 搜索框展开成一个命令面板。
-22. 输入一个简短的宝可梦名字；匹配结果随之筛选。
-23. 光标选中一个结果，露出它的小图和属性。
-24. 回车确认；面板折叠成一条“Added to team”提示。
-
-第 7 小节 — 回到精灵球
-25. 提示里的确认标记变成精灵球的中央按钮。
-26. 提示框收缩；它的边缘变成圆形外壳。
-27. 红色上半部、白色下半部和黑色分割线归位。
-28. 光标沿一条平滑路径返回，在循环衔接处与开场的位置和速度一致。
-
-全程统一使用选定的宝可梦。画面上的文字要足够简短，保证在这个节奏下读得完。
-</structure>
-
-<build>
-1. 做一个自包含的 HTML 文件，画面为 1440×1440 的正方形。所有动画样式都在 seek(t) 里由时间算出：不用 CSS transition、不用定时器，帧与帧之间不保留状态。
-2. 整个序列始终保留一个持久的外层元素。内部的原画、标签和控件可以变，但主体轮廓必须在视觉上把每个状态连起来。
-3. 使用闭式解的弹簧阶跃响应。目标值多次改变时，每次改变叠加一个弹簧响应，让动画保持为时间的纯函数。
-4. 给标签页指示器的两条边用不同的弹簧，让前沿先于后沿拉伸。开关滑钮也用同样的手法。
-5. 拖拽要做成直接操控：按住时数值跟随光标位置。松手时，用一个与松手时位置和速度相匹配的闭式弹簧。
-6. 用 numpy 分析提供的歌曲，估算节拍网格，核对强拍，并对齐整个序列。如果速度不是 120 BPM，就按实际音乐调整时间。
-7. 使用有授权的 UI 音效，把它们实测的瞬态峰值对齐到点击、确认和变形的重音上。
-8. 用 Playwright 渲染，每个输出帧 4 个子帧。用 ffmpeg 把每 4 个一组混合成 60fps 视频，得到运动模糊。
-9. 渲染完整视频之前，先每拍渲染一张预览帧。修掉任何拥挤、看不清、视觉上断开或不在节拍网格上的地方。
-10. 把原画和字体打包进 HTML，让渲染不依赖网络请求。
-</build><gotchas>
-绝不要给任何被镜头缩放的元素加 will-change，否则文字可能变糊。出场和入场的内容要分开计时，保证变形过程中标签永不重叠。
-
-使用准确的宝可梦原画、名字、属性、闪光配色和能力值。不要编造变体，容器变形时也不要拉伸角色原画。
-
-每次过渡都要让主容器保持可辨认。宝可梦原画是变形界面里的内容，不是那个持久形状的替代品。
-
-循环边界要精确匹配：几何形状、内容、镜头、光标位置和光标速度。导出区间 [0, duration)，不要重复终点帧。音频也要能干净地循环。
-</gotchas>
-
-<start>
-先向我要这些输入，然后在写任何代码之前，给我看在 28 拍网格上拟定的宝可梦状态列表。
-</start>
-```
-
-</details>
-
-<sub>素材: 音乐 · 作者称在 Claude app 里来回追加了几轮。</sub>
-
-[原帖 ↗](https://x.com/TheGrootDev/status/2103516567824966114) · 提示词发在[这条回复](https://x.com/TheGrootDev/status/2103517147783946448)里。
-
----
-
 ### 火焰中的武士演武
 
-<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="火焰中的武士演武" width="480"></a>
+<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P?format=webp&amp;name=small" alt="火焰中的武士演武" width="480"></a>
 
 [@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · **Claude Opus 5.5** · ♥ 6 · ▶ 511 · `一句话`
 
@@ -1429,30 +1283,6 @@ make a samurai dude in only javascript and have him doing a routine in a single 
 </details>
 
 [原帖 ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
-
----
-
-### 根据简历做的 30 秒作品集
-
-[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · **Claude Opus 5.5** · ♥ 2 · ▶ 66 · `一句话`
-
-把流行的作品集提示词改一改，根据作者简历生成 30 秒个人技能短片。
-
-```text
-make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are for me for my skills, like it's your showreel for a résumé. go all out.  based on my resume and instructions i gave you.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 30 秒的动态图形视频，展示你是多么出色的动效设计师，为我、为我的技能而做，就像简历里的作品集一样。拿出全部本事。依据我的简历和我给你的说明。
-```
-
-</details>
-
-<sub>素材: 数据</sub>
-
-[原帖 ↗](https://x.com/soroucsh/status/2103986528527765885)
 
 ---
 
@@ -1550,7 +1380,7 @@ make a dynamic 15 second motion graphics video that shows what an incredible mot
 
 ### 只用作品集素材的 20 秒视频
 
-<a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX.jpg" alt="只用作品集素材的 20 秒视频" width="480"></a>
+<a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX?format=webp&amp;name=small" alt="只用作品集素材的 20 秒视频" width="480"></a>
 
 [@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · **Claude Opus 5.5** · ▶ 106 · `一句话`
 
@@ -1568,7 +1398,7 @@ Make a 20 second video about my portfolio from scratch, using only the portfolio
 
 </details>
 
-<sub>素材: 品牌素材 · 作者称全程 7 分钟。</sub>
+<sub>素材: 品牌素材 · 全程 7 分钟。</sub>
 
 [原帖 ↗](https://x.com/kikelopezdesign/status/2103527289619173471)
 
@@ -1622,7 +1452,7 @@ Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. M
 
 ### 给挑剔评委看的动效广告
 
-<a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL.jpg" alt="给挑剔评委看的动效广告" width="480"></a>
+<a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL?format=webp&amp;name=small" alt="给挑剔评委看的动效广告" width="480"></a>
 
 [@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · **Claude Opus 5.5** · ▶ 76 · `一句话`
 
@@ -1646,7 +1476,7 @@ Create a dynamic 15-second motion graphics ad that showcases the full extent of 
 
 ### 10 秒动效设计师作品集
 
-<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10 秒动效设计师作品集" width="480"></a>
+<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p?format=webp&amp;name=small" alt="10 秒动效设计师作品集" width="480"></a>
 
 [@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · **Claude Opus 5.5** · ▶ 70 · `一句话`
 
@@ -1670,7 +1500,7 @@ make a dynamic 10-second motion graphics video that shows what an incredible mot
 
 ### UI 动效设计师 15 秒作品集
 
-<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI 动效设计师 15 秒作品集" width="480"></a>
+<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW?format=webp&amp;name=small" alt="UI 动效设计师 15 秒作品集" width="480"></a>
 
 [@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · **Claude Opus 5.5** · ▶ 45 · `短描述`
 

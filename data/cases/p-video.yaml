@@ -1,0 +1,247 @@
+entries:
+- id: teesjnr-790043
+  model: p-video
+  version: 2 Pro
+  category: story
+  mode: text
+  access: none
+  title: Woman steps onto an eerie thirteenth floor
+  title_zh: 女子走进诡异的十三楼走廊
+  url: https://x.com/teesjnr/status/2119891631767790043
+  author: teesjnr
+  author_name: Taheer
+  platform: x
+  date: '2026-11-09'
+  description: A lift display lights up 13 and a woman in a trench coat ends up alone in a dim hospital-like corridor. This short supernatural mystery came from Pruna's P-Video-2-Pro.
+  description_zh: 电梯亮出数字 13，穿风衣的女子独自走进昏暗、像医院一样的走廊，是一段灵异悬疑小短片。用 Pruna P-Video-2-Pro 生成。
+  craft: Open on a glowing floor number, then cut to a symmetrical corridor holding one still figure to pay off the unease.
+  craft_zh: 先用发光的楼层数字特写埋悬念，再切到对称长廊里孤零零站着的人，不安感一下就到位。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119890856266108928/img/cSfh9jtiblM-UdDO.jpg
+    video: https://video.twimg.com/amplify_video/2119890856266108928/vid/avc1/472x270/NWIHVIEPKN2IJpvE.mp4?tag=29
+    duration: 29
+    width: 1890
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119890856266108928/vid/avc1/1260x720/hVXSk1o-1K73aBj4.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 130
+    views: 11579
+- id: promptsin-699169
+  model: p-video
+  version: 2 Pro
+  category: story
+  mode: text
+  access: none
+  title: Old Press Operator Silences His Oak-Leaf Stamp
+  title_zh: 老师傅亲手停下压了几十年橡叶的冲床
+  url: https://x.com/PromptSin/status/2128819474954699169
+  author: PromptSin
+  author_name: PromptSin
+  platform: x
+  date: '2026-12-04'
+  description: In a workshop, a veteran who has long run a press striking oak-leaf discs shuts it down one morning. Close-ups of copper blanks and the die carry the story, made with PrunaAI's P-Video-2-Pro.
+  description_zh: 车间里一台几十年只压橡叶图案的冲压机，某天早晨被最熟悉它的老师傅亲手停下。铜片和模具的微距镜头撑起叙事，用PrunaAI的P-Video-2-Pro制作。
+  craft: Carry the emotion through tactile macro inserts of hands, copper discs and the die.
+  craft_zh: 用手、铜片和模具的微距特写传递情绪。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128819449449099264/img/o_eZ9o1JM25RZgq6.jpg
+    video: https://video.twimg.com/amplify_video/2128819449449099264/vid/avc1/472x270/uKxgxVlLdcyT6uRL.mp4?tag=16
+    duration: 35
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2128819449449099264/vid/avc1/1260x720/1LwIEavKcT6coSYr.mp4?tag=16
+  metrics:
+    bookmarks: 1
+    likes: 24
+    views: 983
+- id: zeng_wt-913695
+  model: p-video
+  version: 2 Pro
+  category: music
+  mode: image
+  access: none
+  title: Candlelit Christmas Ballad Sung by a Window
+  title_zh: 烛光窗前的圣诞守候MV
+  url: https://x.com/zeng_wt/status/2133819720142913695
+  author: zeng_wt
+  author_name: Zeng 💜
+  platform: x
+  date: '2026-12-18'
+  description: A one-minute music video with a 35mm look about waiting at a window at Christmas. p-image-2 supplied keyframes and stills, P-Video-2-Pro-Avatar did the lip-synced singing and P-Video-2-Pro made the mood cutaways.
+  description_zh: 一分钟的35毫米胶片感MV，讲圣诞夜守在窗边等待的心情。关键帧和静帧来自p-image-2，对口型演唱用P-Video-2-Pro-Avatar，氛围空镜用P-Video-2-Pro。
+  craft: 'Split the work: an avatar model for singing close-ups, a general video model for atmospheric cutaways.'
+  craft_zh: 分工生成：唱歌特写交给数字人模型，氛围空镜交给通用视频模型。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - dialogue
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133819628375670786/img/mLmiW4F0mzNKMzCM.jpg
+    video: https://video.twimg.com/amplify_video/2133819628375670786/vid/avc1/480x270/emMHFpp0iNfQVA9g.mp4?tag=16
+    duration: 63
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2133819628375670786/vid/avc1/1280x720/mIoFN2oN79cWHpNh.mp4?tag=16
+  metrics:
+    likes: 3
+    views: 190
+    bookmarks: 0
+- id: plangtoni-268013
+  model: p-video
+  version: 2 Pro
+  category: story
+  mode: refs
+  access: none
+  title: Knight Rides Out Through a Frozen Portcullis
+  title_zh: 风雪城门下，骑士率先出征
+  url: https://x.com/PlangtonI/status/2128555463990268013
+  author: PlangtonI
+  author_name: plangtonID
+  platform: x
+  date: '2026-12-03'
+  description: 'A grim winter war vignette: ranks wait in the snow, a rider passes under an iron gate and a knight raises his sword beside a torn banner. Made with PrunaAI''s P-Video-2-Pro reference model.'
+  description_zh: 冰天雪地里，军队列阵、骑士穿过铁闸城门，又在残旗旁高举长剑，讲一个明知败局仍率先出击的故事。用PrunaAI的P-Video-2-Pro参考图模型制作。
+  craft: Send the rider from a dark gateway toward a bright snowfield so he reads as a backlit silhouette at the decisive moment.
+  craft_zh: 让骑手从昏暗城门走向明亮雪地，用逆光剪影突出决定性时刻。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128554750824370176/img/tzJdhp_7zaEiZdCI.jpg
+    video: https://video.twimg.com/amplify_video/2128554750824370176/vid/avc1/480x270/3KpDz6oyT7cSGcMx.mp4?tag=14
+    duration: 29
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2128554750824370176/vid/avc1/1280x720/GuqAWkh0amaJRqW-.mp4?tag=14
+  metrics:
+    likes: 13
+    views: 815
+    bookmarks: 0
+- id: apilpirman-471118
+  model: p-video
+  version: 2 Pro
+  category: story
+  mode: refs
+  access: none
+  title: Twilight Cherry Blossoms and Kimonos from Six Stills
+  title_zh: 六张静帧拼出的和服夜樱场景
+  url: https://x.com/apilpirman/status/2127338487716471118
+  author: apilpirman
+  author_name: Apil
+  platform: x
+  date: '2026-11-30'
+  description: Six still images become a 23-second sequence of temple eaves, weeping cherry trees and women in kimono. The creator fed the stills to P-Video-2-Pro's reference model as keyframes.
+  description_zh: 作者把6张静帧做成约23秒的场景：寺院屋檐、垂枝樱和穿和服的女子，静帧作为关键帧交给P-Video-2-Pro参考模型。
+  craft: Match dusk lighting and soft background focus on all keyframe stills before animating, so the cuts feel continuous.
+  craft_zh: 动起来之前先让每张关键帧的黄昏光线和浅景深一致，跨镜头剪辑才连得上。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - reference
+  - keyframes
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127338396783935488/img/tXftUGZIqKnQX734.jpg
+    video: https://video.twimg.com/amplify_video/2127338396783935488/vid/avc1/480x270/FSUiIKmqfeE2d4ra.mp4?tag=29
+    duration: 23
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127338396783935488/vid/avc1/1280x720/gXAI59V1cb6XQf4N.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 15
+    views: 1089
+- id: lordartcry-513939
+  model: p-video
+  version: 2 Pro
+  category: social
+  mode: refs
+  access: partial
+  title: Elevator Encounter Gives Grandpa a Giant White Afro
+  title_zh: 电梯偶遇爆炸头，大爷也跟着潮了
+  url: https://x.com/lordartcry/status/2120402650315513939
+  author: lordartcry
+  author_name: LordArtCry
+  platform: x
+  date: '2026-11-11'
+  description: 'A vertical comedy skit: an older man gapes at a young passenger''s huge platinum afro in a lift, then reappears beside him with a snow-white one and new clothes. Made with PrunaAI''s reference model; the timed prompt is in the replies.'
+  description_zh: 竖屏搞笑短片：大爷在电梯里被年轻人的超大爆炸头惊到，转眼自己也顶着雪白爆炸头、换上潮装一起亮相。用PrunaAI参考模型制作，带时间轴的提示词放在回复里。
+  craft: Script the gag second by second and give each character a separate reference image so faces and outfits stay locked.
+  craft_zh: 提示词按秒写清动作和声音，每个角色单独给参考图，锁住长相和服装。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - vertical
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120402381792067584/img/DOY0YVFAZ0Y_JevY.jpg
+    video: https://video.twimg.com/amplify_video/2120402381792067584/vid/avc1/320x568/Cm9CafDBvVNfpq-O.mp4?tag=29
+    duration: 25
+    width: 1080
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120402381792067584/vid/avc1/720x1280/0rN9HfnfOUO7sqaK.mp4?tag=29
+  metrics:
+    likes: 17
+    views: 12864
+    bookmarks: 0
+- id: apilpirman-119049
+  model: p-video
+  version: 2 Pro
+  category: story
+  mode: refs
+  access: none
+  title: Retro Japanese Pulp Hero Faces a Glowing-Eyed Beast
+  title_zh: 昭和风怪片：胡子枪手与发光眼巨兽对峙
+  url: https://x.com/apilpirman/status/2130686707356119049
+  author: apilpirman
+  author_name: Apil
+  platform: x
+  date: '2026-12-09'
+  description: A moustached gunman in a zebra-striped suit squares off against a shadowy creature with glowing eyes under a purple dusk, in a 4:3 frame that nods to vintage Japanese cinema. Generated with P-Video-2-Pro's reference model.
+  description_zh: 紫色暮色下，穿斑马纹西装、留翘胡子的持枪男子对上山后亮着眼睛的黑影，4:3画幅向日本老电影致意。用P-Video-2-Pro参考模型生成。
+  craft: Commit to a 4:3 frame, a saturated purple sky and extreme eye close-ups to sell a period genre look.
+  craft_zh: 4:3画幅、浓紫天空加眼部大特写，年代类型片的味道一下就出来了。
+  styles:
+  - retro
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130686622710861824/img/WB7lgRjSMAHXwOZs.jpg
+    video: https://video.twimg.com/amplify_video/2130686622710861824/vid/avc1/360x270/gVsI-6QnKn60RenW.mp4?tag=29
+    duration: 21
+    width: 1440
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2130686622710861824/vid/avc1/960x720/J9DSaFXXJhEC3LDc.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 15
+    views: 945

@@ -1,4 +1,4 @@
-# Gemini（Gemini）
+# Gemini
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/gemini.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=gemini&lang=zh)
 
@@ -10,7 +10,7 @@
 | **发布时间** | 2026-11-10 |
 | **状态** | 可用 |
 | **厂商** | 谷歌 |
-| **哪里能用** | Gemini 应用、搜索 AI 模式和 Antigravity（需 Google AI Ultra）；API 和 AI Studio（付费层） |
+| **哪里能用** | Gemini 应用（需 Google AI Ultra）；搜索 AI 模式和 Antigravity（AI Pro 与 Ultra）；API 和 AI Studio（付费层） |
 | **价格** | 每百万 token：Carbon 输入 $4、输出 $20；Helium $1.50 / $7.50 |
 
 ## Gemini 提示词怎么写
@@ -49,7 +49,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **Markdown 标题分块，规则放最前，结构统一，并明确要细节。**
 
@@ -71,7 +71,15 @@ Build in as much detail as the idea can carry.
 
 [官方提示指南 ↗](https://aistudio.google.com/docs/prompting-strategies) · [Gemini ↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
 
-## 社区案例（5）
+## 社区案例（15）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/thtbee_/status/2113662031379464549"><img src="https://pbs.twimg.com/amplify_video_thumb/2113657347436576768/img/fMU6BCa9U2Dy315-?format=webp&amp;name=small" alt="水墨黑猫追着蝴蝶走进星夜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thtbee_-464549&amp;lang=zh">水墨黑猫追着蝴蝶走进星夜</a></b><br><sub>Gemini 4 · @thtbee_ · 🔖 402</sub><br>毛茸茸的水墨黑猫追着小蝴蝶走过白纸，蓝墨一晕，画面翻成带光环的夜空。Gemini 4 Carbon 用 Three.js 花 57 分钟做完，作者觉得声音偏嘈杂。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ### ✨ 动效设计与作品集
 
@@ -84,11 +92,46 @@ Build in as much detail as the idea can carry.
 </tr>
 </table>
 
+### 📜 历史与纪录
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leslienooteboom-563872&amp;lang=zh">复原被炸毁的考文垂大教堂</a></b><br><sub>Gemini 4 · @LeslieNooteboom · 🔖 17</sub><br>从城市屋顶俯瞰，叠出老照片和平面图，再走进复原后的中殿：高窗、长椅和吊灯。Gemini 4 Carbon 研究历史图纸和照片后，把这座被毁的大教堂重新建了出来。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 MV 与歌词动画
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IamEmily2050/status/2120605361615073681"><img src="https://pbs.twimg.com/amplify_video_thumb/2120604980159959040/img/Zijz4TsaWKwHskw5?format=webp&amp;name=small" alt="月光沙龙里的无缝循环小提琴独奏" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-073681&amp;lang=zh">月光沙龙里的无缝循环小提琴独奏</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 41</sub><br>藏蓝长裙的琴手在月光下的巴黎沙龙里独奏，镜头在全身和弓弦特写之间切换。作者给 Gemini 4 Carbon 一份很长的提示词，要求用 Blender 建模、Three.js 渲染、真实琴音采样，做出三分钟无缝循环。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/fofrAI/status/2120188535152222407"><img src="https://pbs.twimg.com/amplify_video_thumb/2120186628467511296/img/S2-y1UYhSaQ1b3ap?format=webp&amp;name=small" alt="透光海面下的鱼群与蝠鲼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fofrai-222407&amp;lang=zh">透光海面下的鱼群与蝠鲼</a></b><br><sub>Gemini 4 · @fofrAI · 🔖 180</sub><br>从水下仰望，阳光穿过起伏的水面，鱼群聚拢又散开，一只蝠鲼缓缓游来。画面由 Gemini 4 Carbon 自己写的 CUDA C++ 特效引擎渲染。</td><td width="33%" valign="top"><a href="https://x.com/PokeBenchTV/status/2123666452863472042"><img src="https://pbs.twimg.com/amplify_video_thumb/2123664331745185792/img/j6d5c1E6BkH43hQA?format=webp&amp;name=small" alt="穿过层层金环飞向黑洞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pokebenchtv-472042&amp;lang=zh">穿过层层金环飞向黑洞</a></b><br><sub>Gemini 4 · @PokeBenchTV · 🔖 1</sub><br>镜头掠过黑色石柱和旋转的金环，慢慢逼近被引力扭弯的吸积盘。作者只要求别用任何生成器、做点惊艳的东西，Gemini 4 Neon 花 24 分钟自写渲染引擎，按广义相对论模拟黑洞并合成配乐。</td><td width="33%" valign="top"><a href="https://x.com/Adidotdev/status/2120208990089175300"><img src="https://pbs.twimg.com/amplify_video_thumb/2120208900280782848/img/9FgucXXlRSSaAdAF?format=webp&amp;name=small" alt="白化珊瑚礁重新绽放色彩" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adidotdev-175300&amp;lang=zh">白化珊瑚礁重新绽放色彩</a></b><br><sub>Gemini 4 · @Adidotdev · 🔖 3</sub><br>发白的礁石围着贝壳里的发光珍珠一点点染上颜色，鱼群涌入，最后镜头升出海面。Gemini 4 Carbon 用 Three.js 和 GLSL 写出这部 32 秒短片，连管弦配乐也是代码合成的。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sunset_evm-812198&amp;lang=zh">边滚边奏乐的霓虹弹珠塔</a></b><br><sub>Gemini 4 · @sunset_evm · 🔖 1</sub><br>钢珠沿彩色管道盘旋而下，拨动小叶轮，再沿会发声的木琴台阶一路弹跳，最后坐升降机回到塔顶。Gemini 4 Carbon 在 swarm 模式下用单个 Three.js 文件做成。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎮 游戏与角色
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=som_samantray-1ybi0lt&amp;lang=zh">纯网页代码做出雨夜霓虹小巷</a></b><br><sub>Gemini Neon · u/som_samantray · ♥ 751</sub><br>第一人称走过湿漉漉的霓虹小巷，叠着执法记录仪风格的界面，整段动画全靠代码做出。一群 Gemini Neon 智能体照着 Nano Banana 生成的概念图，用 HTML 和 JavaScript 复刻场景，大约一个半小时做到这个程度，帧率 60。</td><td width="33%" valign="top"><a href="https://x.com/thebuggeddev/status/2121637379090055185"><img src="https://pbs.twimg.com/amplify_video_thumb/2121635142943080448/img/cQ2vvWNxALYuQT1y?format=webp&amp;name=small" alt="给苔藓石巨人绑骨练招" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thebuggeddev-055185&amp;lang=zh">给苔藓石巨人绑骨练招</a></b><br><sub>Gemini 4 · @thebuggeddev · 🔖 22</sub><br>苔藓石巨人在立石环绕的查看器里待机、出拳、砸地。作者只给了一个 Tripo 模型，Gemini 4 Carbon 在无界面 Blender 里绑了 66 根骨骼，自己写 IK 和布料解算，做出 8 段动画，战斗招式全是它自己想的。</td><td width="33%" valign="top"><a href="https://x.com/chetaslua/status/2116795545205543398"><img src="https://pbs.twimg.com/amplify_video_thumb/2116795195316719617/img/TNJfBKoY6zKWTR6i?format=webp&amp;name=small" alt="四款模型同题画鹈鹕骑自行车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-543398&amp;lang=zh">四款模型同题画鹈鹕骑自行车</a></b><br><sub>Claude Fable · @chetaslua · 🔖 238</sub><br>2×2 分屏对比 Opus 5.5 High、Astra Max、Gemini 4 Carbon Max 和一个新的 Fable 版本做同一道“鹈鹕骑车”题，还放大了鸟喙和脚踏。作者认为 Fable 的细节和物理感最强。</td>
+</tr>
+</table>
+
 ### 🔁 改编与视频编辑
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2127700121794359434"><img src="https://pbs.twimg.com/amplify_video_thumb/2127699813932343296/img/aui4r4PeVjbg_jzd.jpg" alt="机器人测试片段逐拍复刻成卡通" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-359434&amp;lang=zh">机器人测试片段逐拍复刻成卡通</a></b><br><sub>Gemini 4 · @leaf_sanren · 🔖 303</sub><br>左边是带刀机器人攻击训练假人的参考片段，右边用代码重画成粗描边的美式搞笑卡通风，机位、站位和节奏都对得上。作者给了 Gemini 4 一套五步提示词，让它用 Canvas2D 和 HyperFrames 写出来。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2127700121794359434"><img src="https://pbs.twimg.com/amplify_video_thumb/2127699813932343296/img/aui4r4PeVjbg_jzd?format=webp&amp;name=small" alt="机器人测试片段逐拍复刻成卡通" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-359434&amp;lang=zh">机器人测试片段逐拍复刻成卡通</a></b><br><sub>Gemini 4 · @leaf_sanren · 🔖 303</sub><br>左边是带刀机器人攻击训练假人的参考片段，右边用代码重画成粗描边的美式搞笑卡通风，机位、站位和节奏都对得上。作者给了 Gemini 4 一套五步提示词，让它用 Canvas2D 和 HyperFrames 写出来。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

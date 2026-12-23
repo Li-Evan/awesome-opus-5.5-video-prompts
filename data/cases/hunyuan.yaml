@@ -1,0 +1,93 @@
+entries:
+- id: laszlogaal_-620604
+  model: hunyuan
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: Black-and-white window-seat naps in coarse film grain
+  title_zh: 黑白胶片颗粒里，旅人靠窗打盹
+  url: https://x.com/laszlogaal_/status/1891840450287620604
+  author: laszlogaal_
+  author_name: László Gaál
+  platform: x
+  date: '2025-02-18'
+  description: Monochrome travellers gaze and doze beside their windows on a long journey in 4:3, rendered locally with HunyuanVideo on a five-year-old, non-workstation GPU. A self-trained LoRA for rough 8mm grain plus a grade in post give it an old-film feel.
+  description_zh: 黑白 4:3 画面里，旅人靠着车窗发呆、打盹。全片用 HunyuanVideo 在一张服役五年的普通显卡上本地渲染，再靠自训的粗颗粒 8 毫米胶片 LoRA 和后期调色做出老电影味。
+  craft: A self-trained 8mm-grain LoRA plus a grade in post gives open text-to-video footage one consistent period look.
+  craft_zh: 自训一个模拟 8 毫米颗粒的 LoRA，再加后期调色，开源文生视频也能有统一的年代质感。
+  styles:
+  - photoreal
+  - retro
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1891839299294986242/pu/img/Q5GDk7GBQJcOUjb4.jpg
+    video: https://video.twimg.com/ext_tw_video/1891839299294986242/pu/vid/avc1/336x270/V_NYSgEu2QhZ26FV.mp4?tag=14
+    duration: 112
+    width: 1440
+    height: 1156
+    video_hd: https://video.twimg.com/ext_tw_video/1891839299294986242/pu/vid/avc1/896x720/mza7LS6DmDSrNX3x.mp4?tag=14
+  metrics:
+    bookmarks: 17
+    likes: 30
+    views: 2411
+- id: kijaidesign-426694
+  model: hunyuan
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Rally car turned into a charging hippo
+  title_zh: 视频重绘：越野车变身踏水河马
+  url: https://x.com/Kijaidesign/status/1864440991836426694
+  author: Kijaidesign
+  author_name: Jukka Seppänen
+  platform: x
+  date: '2024-12-04'
+  description: A stacked before-and-after where footage of a rally car kicking up dust becomes a hippo charging through water, using HunyuanVideo video-to-video. The creator sampled 101 frames at 768x432 in about two minutes within 20GB of VRAM.
+  description_zh: 上下对照画面：原片是越野车扬尘飞驰，经 HunyuanVideo 视频重绘后变成河马踏水狂奔。作者称用自己写的节点，不到 20GB 显存，约两分钟就采样出 101 帧 768×432 画面。
+  craft: Use video-to-video to borrow a clip's motion and camera path for a completely different subject.
+  craft_zh: 用视频转视频借走原片的运动轨迹和机位，换成一个毫不相干的主角。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1864440520413466624/pu/img/3z_SloSIAp3RzXvB.jpg
+    video: https://video.twimg.com/ext_tw_video/1864440520413466624/pu/vid/avc1/320x360/WXhA7vHQTOEzFdv5.mp4?tag=12
+    duration: 4
+    width: 768
+    height: 864
+    video_hd: https://video.twimg.com/ext_tw_video/1864440520413466624/pu/vid/avc1/720x810/G37XpwwVmXEvb7Be.mp4?tag=12
+  metrics:
+    bookmarks: 247
+    likes: 551
+    views: 68113
+- id: yt-0tugbrdbxu0
+  model: hunyuan
+  version: ''
+  category: ugc
+  mode: text
+  access: none
+  title: Amateur-Snapshot Realism from a Boring-Reality Hunyuan LoRA
+  title_zh: 像随手拍一样真实的日常片段
+  url: https://www.youtube.com/watch?v=0tuGBrDbXU0
+  author: KudzuEye
+  handle: kudzueye
+  author_name: KudzuEye
+  platform: youtube
+  date: '2025-02-05'
+  description: Candid clips of ordinary moments, like a man eating pie at an event or a woman waving as she poses with a man in front of a red bus, show off a Hunyuan LoRA built for an unpolished amateur-camera look with finer detail.
+  description_zh: 一组随手拍风格的日常片段，比如活动上捧着派大吃的男人、在红色双层巴士前和同伴合影挥手的女人，用来展示一个主打业余相机质感、细节更好的 Hunyuan LoRA。
+  craft: To escape the glossy AI look, chase flat flash light, cluttered backgrounds and casual framing with a style LoRA.
+  craft_zh: 想摆脱 AI 的油光感，就用风格 LoRA 追求直闪光、杂乱背景和随手构图。
+  styles:
+  - documentary
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/0tuGBrDbXU0/maxresdefault.jpg
+    duration: 77
+    width: 1920
+    height: 1080
+  metrics:
+    views: 3255

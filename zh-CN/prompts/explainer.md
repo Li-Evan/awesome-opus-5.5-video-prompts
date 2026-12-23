@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/explainer.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=explainer&lang=zh)
 
-科学、数学、技术和原理讲解，常带旁白和图示。 共 50 个，按收藏数排序。
+科学、数学、技术和原理讲解，常带旁白和图示。共 93 个，按收藏数排序。
 
 跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
 
@@ -10,16 +10,28 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1djz9bwejw&amp;lang=zh">可灵与 Seedance 同题对比</a></b><br><sub>Kling 3.0 · @赛博聊AI · 🔖 3.7k</sub><br>竖屏上下对比：屏幕上方打出提示词，下面分别是可灵 3.0 和 Seedance 2.0 的结果，题材有宫廷帝王、烈焰神猴和持枪西装男。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV15BXHBHEU9/"><img src="https://i2.hdslb.com/bfs/archive/a4f93499cc201441fa58c507f40ba4d31dea59a5.jpg@640w.webp" alt="泳圈浣熊示范可灵3.0六个技巧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv15bxhbheu9&amp;lang=zh">泳圈浣熊示范可灵3.0六个技巧</a></b><br><sub>Kling 3.0 · @AI导演Henry · 🔖 2k</sub><br>用一只戴草帽墨镜、躺在泳圈里喝果汁的浣熊当例子，讲用可灵 3.0 做视频的六条实战心得。</td><td width="33%" valign="top"><a href="https://x.com/enepty/status/2079459279552286905"><img src="https://pbs.twimg.com/amplify_video_thumb/2079459251907678208/img/IQVbiHOIrtLsSXwC.jpg" alt="剪纸风延时：炒饭摊从开火到爆满" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=enepty-286905&amp;lang=zh">剪纸风延时：炒饭摊从开火到爆满</a></b><br><sub>Gemini Omni · @enepty · 🔖 824</sub><br>泛黄的地图纸上，贴纸风厨师炒起印尼炒饭，小摊搭好，人群顺着虚线路线涌来，很快坐满了。作者用 Gemini 生成，并公开了文字提示词。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1djZ9BWEjW/"><img src="https://i0.hdslb.com/bfs/archive/cc0926522d75db9c84f44fc89401ab994b3addde.jpg@640w.webp" alt="可灵与 Seedance 同题对比" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1djz9bwejw&amp;lang=zh">可灵与 Seedance 同题对比</a></b><br><sub>Kling 3.0 · @赛博聊AI · 🔖 3.7k</sub><br>竖屏上下对比：屏幕上方打出提示词，下面分别是可灵 3.0 和 Seedance 2.0 的结果，题材有宫廷帝王、烈焰神猴和持枪西装男。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1EF93BhEii/"><img src="https://i0.hdslb.com/bfs/archive/6dd50acf0f29e490d3d5a197c59cc4fc1955aa41.jpg@640w.webp" alt="首尾帧运镜实例逐条拆解" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ef93bheii&amp;lang=zh">首尾帧运镜实例逐条拆解</a></b><br><sub>Seedance 2.0 · @Neo小海 · 🔖 2.7k</sub><br>竖版拆解：每段成片下面摆着首帧、尾帧和提示词，能看清两张静帧怎么带出运镜，用 Seedance 2.0 生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV15BXHBHEU9/"><img src="https://i2.hdslb.com/bfs/archive/a4f93499cc201441fa58c507f40ba4d31dea59a5.jpg@640w.webp" alt="泳圈浣熊示范可灵 3.0 六个技巧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv15bxhbheu9&amp;lang=zh">泳圈浣熊示范可灵 3.0 六个技巧</a></b><br><sub>Kling 3.0 · @AI导演Henry · 🔖 2k</sub><br>用一只戴草帽墨镜、躺在泳圈里喝果汁的浣熊当例子，讲用可灵 3.0 做视频的六条实战心得。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2084227244533411987"><img src="https://pbs.twimg.com/amplify_video_thumb/2084226947924819968/img/fuXdL1m6LgGMDr4V.jpg" alt="立体字母配实物的启蒙动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-411987&amp;lang=zh">立体字母配实物的启蒙动画</a></b><br><sub>Hailuo (MiniMax H3) H3 · @umesh_ai · 🔖 527</sub><br>圆润的立体字母轮流登场，沙滩球、走路的小鸭子等实物出现在大写字母的位置，下方拼出单词。用 MiniMax H3 生成，提示词随帖公开。</td><td width="33%" valign="top"><a href="https://x.com/AmbitiousXU/status/1934534276953116942"><img src="https://pbs.twimg.com/amplify_video_thumb/1934533584511279104/img/t4i2Jkql0Nm6aWVt.jpg" alt="多分镜运镜写法对照演示" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ambitiousxu-116942&amp;lang=zh">多分镜运镜写法对照演示</a></b><br><sub>Seedance 3.0 · @AmbitiousXU · 🔖 308</sub><br>手袋、果汁瓶和折纸风人偶的图片，被即梦 3.0 做成五秒左右的多镜头短片，旁边直接写出对应的运镜描述。作者认为快速切分镜比一镜到底更有看头。</td><td width="33%" valign="top"><a href="https://x.com/BennyDaBall_OG/status/2124643039654093293"><img src="https://pbs.twimg.com/amplify_video_thumb/2124642242371403777/img/XUxywl9sf3aQmUt2.jpg" alt="MiniMax H3 加速方案同屏对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bennydaball_og-093293&amp;lang=zh">MiniMax H3 加速方案同屏对比</a></b><br><sub>Hailuo (MiniMax H3) H3 · @BennyDaBall_OG · 🔖 170</sub><br>餐馆和甜品店的样片旁边直接标出耗时，把蒸馏版 pi-H3 和其他 H3 加速方案逐个对比。单张 RTX 5090 上，2 步模式生成 5 秒 1344×768 带声音视频只要 13.3 秒，原版要 131.8 秒。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1ifsR6mE7i/"><img src="https://i2.hdslb.com/bfs/archive/13b600dc6cb4dd1593ee976e27a54e1c0df346d3.jpg@640w.webp" alt="小绵羊带你认识七宗罪" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ifsr6me7i&amp;lang=zh">小绵羊带你认识七宗罪</a></b><br><sub>Vidu Q4 · @叫我聪明羊羊 · 🔖 1.5k</sub><br>一只毛茸茸的小羊用信息卡片、房间小剧场和奇幻大字标题讲解七宗罪，用 Vidu Q4 制作。</td><td width="33%" valign="top"><a href="https://x.com/ICO_AIvideo/status/2129007964480819435"><img src="https://pbs.twimg.com/amplify_video_thumb/2129005075448332288/img/QrB3i8qi82_zNZ7O?format=webp&amp;name=small" alt="动画少年自己讲解这段怎么做的" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ico_aivideo-819435&amp;lang=zh">动画少年自己讲解这段怎么做的</a></b><br><sub>MAGI 2 · @ICO_AIvideo · 🔖 1.2k</sub><br>让机器人修理铺测试片段里的少年出镜讲制作过程：把参考图和台词交给 MAGI-2 生成，再用 Seed Audio 1.5 重做配音和音效，这次还顺带试了 ElevenLabs。</td><td width="33%" valign="top"><a href="https://x.com/enepty/status/2079459279552286905"><img src="https://pbs.twimg.com/amplify_video_thumb/2079459251907678208/img/IQVbiHOIrtLsSXwC?format=webp&amp;name=small" alt="剪纸风延时：炒饭摊从开火到爆满" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=enepty-286905&amp;lang=zh">剪纸风延时：炒饭摊从开火到爆满</a></b><br><sub>Gemini Omni · @enepty · 🔖 824</sub><br>泛黄的地图纸上，贴纸风厨师炒起印尼炒饭，小摊搭好，人群顺着虚线路线涌来，很快坐满了。作者用 Gemini 生成，并公开了文字提示词。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ItsmeAjayKV/status/2116238764695810400"><img src="https://pbs.twimg.com/amplify_video_thumb/2116236229369032704/img/LE2suDHUnhPNiuFS.jpg" alt="滑杆对比两套 H3 加速方案" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itsmeajaykv-810400&amp;lang=zh">滑杆对比两套 H3 加速方案</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ItsmeAjayKV · 🔖 105</sub><br>雾气笼罩的山谷小镇，用滑杆对比 MiniMax H3 的两套加速方案。在 RTX 3090 加 64GB 内存上，6 步的 Pika H3 Flex 用时 666 秒，比 8 步的 VDN-H3 快，不过作者认为 VDN 的声音更好。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/JoelKwartler/status/1995530996960391612"><img src="https://pbs.twimg.com/amplify_video_thumb/1995530243277533184/img/dYA5H-DY4ILAQdc9.jpg" alt="同样提示词对比两代 Runway" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=joelkwartler-391612&amp;lang=zh">同样提示词对比两代 Runway</a></b><br><sub>Runway 4.5 · @JoelKwartler · 🔖 78</sub><br>鸟、拿着苹果跑步的男人、穿过小镇的火车，上下画面分别是 2023 年的 Gen-2 和 2025 年底的 Gen-4.5。两代用的是同一批简短提示词，直接标在画面上。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/nijokestu/status/2133577962238726408"><img src="https://pbs.twimg.com/amplify_video_thumb/2133577165253849088/img/dIyDTpdtGraFHnXs.jpg" alt="把分镜和设定拼成首帧的图解" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nijokestu-726408&amp;lang=zh">把分镜和设定拼成首帧的图解</a></b><br><sub>Kling 4.5 · @nijokestu · 🔖 32</sub><br>竖屏图解：把分镜格和角色道具设定拼成一张横图，当作可灵 4.5 Preview 的首帧，再逐格对照生成出的片段。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-411987&amp;lang=zh">立体字母配实物的启蒙动画</a></b><br><sub>海螺 H3 · @umesh_ai · 🔖 527</sub><br>圆润的立体字母轮流登场，沙滩球、走路的小鸭子等实物出现在大写字母的位置，下方拼出单词。用 MiniMax H3 生成，提示词随帖公开。</td><td width="33%" valign="top"><a href="https://x.com/yunta_tsai/status/2091397023484576069"><img src="https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT?format=webp&amp;name=small" alt="一束光怎么变成手机里的照片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yunta_tsai-576069&amp;lang=zh">一束光怎么变成手机里的照片</a></b><br><sub>Grok Imagine · @yunta_tsai · 🔖 325</sub><br>8 分钟两段式科普，讲清从光子到照片的全过程，全靠在手机上聊天做出来：Grok Imagine 出素材，Grok Voice 配音，Grok 机器人做原理图示。</td><td width="33%" valign="top"><a href="https://x.com/AmbitiousXU/status/1934534276953116942"><img src="https://pbs.twimg.com/amplify_video_thumb/1934533584511279104/img/t4i2Jkql0Nm6aWVt?format=webp&amp;name=small" alt="多分镜运镜写法对照演示" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ambitiousxu-116942&amp;lang=zh">多分镜运镜写法对照演示</a></b><br><sub>Seedance · @AmbitiousXU · 🔖 308</sub><br>手袋、果汁瓶和折纸风人偶的图片，被即梦 3.0 做成五秒左右的多镜头短片，旁边直接写出对应的运镜描述。作者认为快速切分镜比一镜到底更有看头。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/FellMentKE/status/2133581730405908549"><img src="https://pbs.twimg.com/amplify_video_thumb/2133581697128206336/img/jyzqxbI4mWB7szQ5.jpg" alt="把参考拼板当首帧喂给可灵" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fellmentke-908549&amp;lang=zh">把参考拼板当首帧喂给可灵</a></b><br><sub>Kling 4.5 · @FellMentKE · 🔖 4</sub><br>带字幕的小教程外加成品动画：一张图左边放角色和表情、右边放场景环境，整张图作为首帧交给可灵 4.5 Preview。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/BennyDaBall_OG/status/2124643039654093293"><img src="https://pbs.twimg.com/amplify_video_thumb/2124642242371403777/img/XUxywl9sf3aQmUt2?format=webp&amp;name=small" alt="MiniMax H3 加速方案同屏对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bennydaball_og-093293&amp;lang=zh">MiniMax H3 加速方案同屏对比</a></b><br><sub>海螺 H3 · @BennyDaBall_OG · 🔖 170</sub><br>样片有冲浪和开大脚车的波士顿梗、端派的餐馆女服务员和甜甜圈店，旁边直接标出耗时，把蒸馏版 pi-H3 和其他 H3 加速方案逐个对比。单张 RTX 5090 上，2 步模式生成 5 秒 1344×768 带声音视频只要 13.3 秒，原版要 131.8 秒。</td><td width="33%" valign="top"><a href="https://x.com/ItsmeAjayKV/status/2116238764695810400"><img src="https://pbs.twimg.com/amplify_video_thumb/2116236229369032704/img/LE2suDHUnhPNiuFS?format=webp&amp;name=small" alt="滑杆对比两套 H3 加速方案" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itsmeajaykv-810400&amp;lang=zh">滑杆对比两套 H3 加速方案</a></b><br><sub>海螺 H3 · @ItsmeAjayKV · 🔖 105</sub><br>雾气笼罩的山谷小镇，用滑杆对比 MiniMax H3 的两套加速方案。在 RTX 3090 加 64GB 内存上，6 步的 Pika H3 Flex 用时 666 秒，比 8 步的 VDN-H3 快，不过作者认为 VDN 的声音更好。</td><td width="33%" valign="top"><a href="https://x.com/LatentSpacer/status/2123340773852615150"><img src="https://pbs.twimg.com/amplify_video_thumb/2123340637940445184/img/mtSuMOTpdasOT9TE?format=webp&amp;name=small" alt="黑猩猩电台主播讲解 LongCat Avatar" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=latentspacer-615150&amp;lang=zh">黑猩猩电台主播讲解 LongCat Avatar</a></b><br><sub>LongCat-Video Avatar 1.6 · @LatentSpacer · 🔖 98</sub><br>戴耳机的黑猩猩电台主播主持一档聊“会说话的照片”的深夜热线节目，先后接进两位黑猩猩听众的来电，旁边弹出模型输入和分段接续的示意图。作者把 LongCat Video Avatar 1.6 移植到 ComfyUI，用首帧图、提示词和语音驱动这个说话角色。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-960664&amp;lang=zh">微距镜头看完整个补牙过程</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 80</sub><br>黑色背景里，牙钻清掉龋坏，针头挤入填充材料，抛光头给臼齿收尾。作者把分镜图传给 Gemini Omni 生成，按时间写的提示词放在回复里。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/JoelKwartler/status/1995530996960391612"><img src="https://pbs.twimg.com/amplify_video_thumb/1995530243277533184/img/dYA5H-DY4ILAQdc9?format=webp&amp;name=small" alt="同样提示词对比两代 Runway" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=joelkwartler-391612&amp;lang=zh">同样提示词对比两代 Runway</a></b><br><sub>Runway 4.5 · @JoelKwartler · 🔖 78</sub><br>鸟、拿着苹果跑步的男人、穿过小镇的火车，上下画面分别是 2023 年的 Gen-2 和 2025 年底的 Gen-4.5。两代用的是同一批简短提示词，直接标在画面上。</td><td width="33%" valign="top"><a href="https://x.com/cocktailpeanut/status/2085893756688167396"><img src="https://pbs.twimg.com/amplify_video_thumb/2085891450970238976/img/c83yGrB6J_K4lMGS?format=webp&amp;name=small" alt="六个动作全做对，撤销指令却没照办" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cocktailpeanut-167396&amp;lang=zh">六个动作全做对，撤销指令却没照办</a></b><br><sub>海螺 H3 · @cocktailpeanut · 🔖 41</sub><br>朴素的测试房间里，固定镜头下一个人依次做完六个动作，随后画外音要求撤销最后三个。作者拿它试 MiniMax H3 会不会推理：列出来的动作都做对了，撤销那一步却没有照办。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ozuozuai99/status/2078854293818622124"><img src="https://pbs.twimg.com/amplify_video_thumb/2078853516249174016/img/PnMyjGXMXCTk1d5W?format=webp&amp;name=small" alt="手绘动画麻婆豆腐，十二镜讲完做法" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozuozuai99-622124&amp;lang=zh">手绘动画麻婆豆腐，十二镜讲完做法</a></b><br><sub>Seedance 2.0 · @ozuozuai99 · 🔖 34</sub><br>15 秒日式手绘料理动画：掌心切豆腐、炒肉末、豆瓣酱爆出红油、勾芡收汁，画面里只有手、食材和厨具。不用参考图，纯文字提示词交给 Seedance 2.0。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/nijokestu/status/2133577962238726408"><img src="https://pbs.twimg.com/amplify_video_thumb/2133577165253849088/img/dIyDTpdtGraFHnXs?format=webp&amp;name=small" alt="把分镜和设定拼成首帧的图解" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nijokestu-726408&amp;lang=zh">把分镜和设定拼成首帧的图解</a></b><br><sub>Kling 4.5 · @nijokestu · 🔖 32</sub><br>竖屏图解：把分镜格和角色道具设定拼成一张横图，当作可灵 4.5 Preview 的首帧，再逐格对照生成出的片段。</td><td width="33%" valign="top"><a href="https://x.com/LeeLinAI123/status/2082814797083545947"><img src="https://pbs.twimg.com/amplify_video_thumb/2082813562137804801/img/h9jfOQ1-NW_lgAjU?format=webp&amp;name=small" alt="埃菲尔铁塔照图纸逐块拼装" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leelinai123-545947&amp;lang=zh">埃菲尔铁塔照图纸逐块拼装</a></b><br><sub>Gemini Omni · @LeeLinAI123 · 🔖 23</sub><br>在一张复古工程图背景上，铁塔的格构支腿、平台和塔尖依次归位。用 Gemini Omni 以一张参考图当首帧生成，超长提示词把每个部件和装配顺序都列清楚了。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2123091364090982831"><img src="https://pbs.twimg.com/amplify_video_thumb/2123024462404866049/img/ZtZXv1G7J0_p18eA?format=webp&amp;name=small" alt="用一张照片推演攀岩路线" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-982831&amp;lang=zh">用一张照片推演攀岩路线</a></b><br><sub>PAN 2 · @IFM_AI · 🔖 5</sub><br>从一张室内岩壁照片出发，演示依次推演跃抓、交叉手和高抬脚，再换不同体型，还试了用户自己的爬法：先掉下来，换个方案再爬。IFM 称这是概念演示，所有攀爬画面都由 PAN 2 生成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/FellMentKE/status/2133581730405908549"><img src="https://pbs.twimg.com/amplify_video_thumb/2133581697128206336/img/jyzqxbI4mWB7szQ5?format=webp&amp;name=small" alt="把参考拼板当首帧喂给可灵" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fellmentke-908549&amp;lang=zh">把参考拼板当首帧喂给可灵</a></b><br><sub>Kling 4.5 · @FellMentKE · 🔖 4</sub><br>带字幕的小教程外加成品动画：一张九宫格拼板放着角色设定、场景、动作参考线、配色和开场镜头，整张作为首帧交给可灵 4.5 Preview。生成后再把开头停在拼板上的半秒剪掉。</td><td width="33%" valign="top"><a href="https://x.com/SenseTime_AI/status/2131413948889174334"><img src="https://pbs.twimg.com/amplify_video_thumb/2131413543455162368/img/MFyX4gGQVV4C59-x?format=webp&amp;name=small" alt="卡通老师带你练咖啡店点单英语" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sensetime_ai-174334&amp;lang=zh">卡通老师带你练咖啡店点单英语</a></b><br><sub>SenseNova-Realita 1.0 · @SenseTime_AI · ♥ 1</sub><br>名叫 Luna 的 3D 卡通老师带着练咖啡店点单的英语，旁边的面板出选择题、记进度。商汤称这个由 SenseNova-Realita 驱动的老师能在讲解和倾听之间切换，实时回应点击和说话。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dialmair1-282017&amp;lang=zh">PAN 2 加物理引擎：抛球搬到月球会怎样</a></b><br><sub>PAN 2 · @Dialmair1 · ♥ 1</sub><br>男子在白墙前扔球，叠加曲线标出按物理应走的轨迹，应用随后展示月球重力下的抛球和两车碰撞测试。发帖人说，Arcadia 项目先让 PAN 2 从一张图生成几个版本，再由物理引擎把球重画到计算出的抛物线上。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -27,16 +39,49 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/deedydas/status/2104957026199900220"><img src="https://pbs.twimg.com/amplify_video_thumb/2104956923028402176/img/lBEfj6AOLy3EcRSu.jpg" alt="四分钟动画讲清算力云的生意账" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deedydas-900220&amp;lang=zh">四分钟动画讲清算力云的生意账</a></b><br><sub>Claude Opus 5.5 · @deedydas · 🔖 4.4k</sub><br>柔和渐变的动画页面讲 CoreWeave 这类算力云公司怎么赚钱，从成本分层一路讲到内部收益率。作者用 Claude Code 里的 Opus 5.5 制作，并分享了配音、动效库、关键帧和自查环节的整套做法。</td><td width="33%" valign="top"><a href="https://x.com/xikhar/status/2127886539103609325"><img src="https://pbs.twimg.com/amplify_video_thumb/2127885329940283392/img/BHKj2pdn3uuNLjjv.jpg" alt="像素银河城游戏的 AI 制作拆解" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xikhar-609325&amp;lang=zh">像素银河城游戏的 AI 制作拆解</a></b><br><sub>Claude Fable 5.2 · @xikhar · 🔖 3.9k</sub><br>这条 AI 做的讲解视频依次展示划了重点的总提示词、锁定的角色和场景参考图，以及几个 Agent 分头搭建、另几个 Agent 专门把关的流程。游戏用 Fable 5.2 加 fal MCP 做成，帖里链接的完整提示词是做游戏用的那一份。</td><td width="33%" valign="top"><a href="https://x.com/claudeai/status/2135097194029949001"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg" alt="一镜从红杉林钻进原子世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=claudeai-949001&amp;lang=zh">一镜从红杉林钻进原子世界</a></b><br><sub>Claude Opus 5.6 · @claudeai · 🔖 1.9k</sub><br>Anthropic 官方演示：Opus 5.6 用代码做出 98 秒不间断放大，从参天红杉一直钻到单个原子，角落的比例尺实时标出当前尺度。</td>
+<td width="33%" valign="top"><a href="https://x.com/konstantinsaifo/status/2104094723887501736"><img src="https://pbs.twimg.com/amplify_video_thumb/2104094523999563776/img/8GpsNkqJCzLpDPuq?format=webp&amp;name=small" alt="可剖开调节的猛禽火箭发动机模型" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=konstantinsaifo-501736&amp;lang=zh">可剖开调节的猛禽火箭发动机模型</a></b><br><sub>Claude Opus 5.5 · @konstantinsaifo · 🔖 5.1k</sub><br>作者让 Opus 5.5 讲清火箭发动机原理，它做出一个网页版猛禽 3 模型：能剖开，能跟着氧和甲烷的流向看两套涡轮泵，还能调推力观察尾焰里的马赫环。视频就是这个页面的演示。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deedydas-900220&amp;lang=zh">四分钟动画讲清算力云的生意账</a></b><br><sub>Claude Opus 5.5 · @deedydas · 🔖 4.4k</sub><br>柔和渐变的动画页面讲 CoreWeave 这类算力云公司怎么赚钱，从成本分层一路讲到内部收益率。作者用 Claude Code 里的 Opus 5.5 制作，并分享了配音、动效库、关键帧和自查环节的整套做法。</td><td width="33%" valign="top"><a href="https://x.com/xikhar/status/2127886539103609325"><img src="https://pbs.twimg.com/amplify_video_thumb/2127885329940283392/img/BHKj2pdn3uuNLjjv?format=webp&amp;name=small" alt="像素银河城游戏的 AI 制作拆解" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xikhar-609325&amp;lang=zh">像素银河城游戏的 AI 制作拆解</a></b><br><sub>Claude Fable 5.2 · @xikhar · 🔖 3.9k</sub><br>这条 AI 做的讲解视频依次展示划了重点的总提示词、锁定的角色和场景参考图，以及几个 Agent 分头搭建、另几个 Agent 专门把关的流程。游戏用 Fable 5.2 加 fal MCP 做成，帖里链接的完整提示词是做游戏用的那一份。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/nickfloats/status/2127906640082948231"><img src="https://pbs.twimg.com/amplify_video_thumb/2127904412240576512/img/P8f9Hh-ZZbcBrqaT.jpg" alt="Claude 把一套画风拆成数学规律" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nickfloats-948231&amp;lang=zh">Claude 把一套画风拆成数学规律</a></b><br><sub>Claude Fable · @nickfloats · 🔖 1.5k</sub><br>作者丢给 Claude Fable 一文件夹 Midjourney 图，让它找出画风背后的规律并拍成片：从色彩明度分析，到反应扩散的光环，再到布满纹路的 3D 世界。帖子里有完整提示词。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1VxhD6jE5V/"><img src="https://i1.hdslb.com/bfs/archive/592e6c4d16c7faa9a3c3b1ca995f7cdc9258ee8f.jpg@640w.webp" alt="纯代码做的星舰发射回收科普" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vxhd6je5v&amp;lang=zh">纯代码做的星舰发射回收科普</a></b><br><sub>Claude Opus 5.5 · @风之谷AI · 🔖 586</sub><br>一条一分钟左右的星舰科普，从黄昏的发射台讲到筷子夹火箭，画面和音效由 Claude Opus 5.5 写代码做出（Blender、Remotion），旁白用语音合成。作者称耗时约 5 小时，用掉 200 美元套餐周额度的 18%。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-179741&amp;lang=zh">动画讲解怎样让 Opus 做好视频</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 473</sub><br>四分钟动画教程，接着作者之前的风格合集，讲清怎样用 Opus 5.5 分几轮打磨视频，附提示词和技巧，比如另开子代理给成片打分。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=emollick-699390&amp;lang=zh">黄铜齿轮语言模型现身说法</a></b><br><sub>Claude Opus 5.6 · @emollick · 🔖 2.4k</sub><br>3D 长片带你参观一台房间大小、由黄铜片、滑轮和转轮组成的机器，它能回答茶烫不烫，沿途标出词元、注意力和训练过程。作者说 Claude Opus 5.6 做出并训练了这个小模型，这部 12 分钟的片子也由它写稿、做动画、配乐，全靠代码，旁白用 ElevenLabs 朗读。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1XRa56CELL"><img src="https://i1.hdslb.com/bfs/archive/86ec9100841c11bf5e7b980154aa71c2fea2febe.jpg@640w.webp" alt="一句提问走完 DeepSeek 内部全程" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xra56cell&amp;lang=zh">一句提问走完 DeepSeek 内部全程</a></b><br><sub>DeepSeek 4.1 · @Knappy · 🔖 2.1k</sub><br>6 分多钟的科普片，拿“飞机为什么能产生升力”这个问题当例子，看它依次经过分词、注意力、专家路由、KV 缓存和采样，最后答案逐字蹦出来。画面是 DeepSeek V4.1 Flash 用 Three.js 和 OpenGL 写的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=deedydas-407965&amp;lang=zh">七分钟动画带你读懂 SQLite 源码</a></b><br><sub>Claude Opus 5.5 · @deedydas · 🔖 2k</sub><br>从 SQLite 是干什么的讲起，经过代码地图、一条查询的全过程、核心抽象，一直讲到带连接顺序优化的真实执行轨迹。整支片子由 Opus 5.5 生成，旁白用 Gemini 3.8 TTS。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/afrog692245/status/2105355591095108035"><img src="https://pbs.twimg.com/amplify_video_thumb/2105353018103459840/img/QKuLLVuoULrGIONP.jpg" alt="动画讲解 AI 是怎么生成视频的" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=afrog692245-108035&amp;lang=zh">动画讲解 AI 是怎么生成视频的</a></b><br><sub>Claude Opus 5.5 · @afrog692245 · 🔖 306</sub><br>近六分钟的动画课，用图示和字幕讲清噪声扩散、潜空间压缩和流匹配如何生成视频。作者称只用一句话就让 Opus 5.5 做出来，原话放在评论区。</td><td width="33%" valign="top"><a href="https://x.com/CrazyKaomei/status/2132311549654229183"><img src="https://pbs.twimg.com/amplify_video_thumb/2132311014675013632/img/fCpllU9ATmAB4L6D.jpg" alt="纯代码复刻热门科普频道画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=crazykaomei-229183&amp;lang=zh">纯代码复刻热门科普频道画风</a></b><br><sub>GPT 6.3 · @CrazyKaomei · 🔖 270</sub><br>混剪从电机磁场示意图跳到古代船队，再到科幻货运飞船，每段模仿一种科普频道的画风。这是作者开源讲解视频 Skill 的演示，由 GPT-6.3 Astra 纯代码渲染。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agentchengfeng-927525&amp;lang=zh">十五种科普动画风格逐个演示</a></b><br><sub>Claude Opus 5.5 · @agentchengfeng · 🔖 246</sub><br>用代码渲染十五种知识类视频风格，皮影、绘本、卡点大字等，每种旁边配着对应提示词。动画由 Opus 5.5 编写，配乐取自网络素材。</td>
+<td width="33%" valign="top"><a href="https://x.com/claudeai/status/2135097194029949001"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78?format=webp&amp;name=small" alt="一镜从红杉林钻到原子再拉回来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=claudeai-949001&amp;lang=zh">一镜从红杉林钻到原子再拉回来</a></b><br><sub>Claude Opus 5.6 · @claudeai · 🔖 1.9k</sub><br>Anthropic 官方演示：Opus 5.6 用代码做出 98 秒不间断缩放，从红杉林上空出发，约三分之二处钻到单个原子，再一路拉回整片森林，角落的比例尺实时标出当前尺度。</td><td width="33%" valign="top"><a href="https://x.com/nickfloats/status/2127906640082948231"><img src="https://pbs.twimg.com/amplify_video_thumb/2127904412240576512/img/P8f9Hh-ZZbcBrqaT?format=webp&amp;name=small" alt="Claude 把一套画风拆成数学规律" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nickfloats-948231&amp;lang=zh">Claude 把一套画风拆成数学规律</a></b><br><sub>Claude Fable · @nickfloats · 🔖 1.5k</sub><br>作者丢给 Claude Fable 一文件夹 Midjourney 图，让它找出画风背后的规律并拍成片：从色彩明度分析，到反应扩散的光环，再到布满纹路的 3D 世界。帖子里有完整提示词。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimevzulari-256293&amp;lang=zh">羊皮纸动画讲最速降线之谜</a></b><br><sub>Claude Opus 5.5 · @AIMevzulari · 🔖 837</sub><br>羊皮纸背景上用斜坡和曲线说明，为什么笔直的路反而滑得慢，从伽利略的圆弧一路讲到伯努利的摆线。作者把这个问题讲给 Opus 5.5，它做出了一部完整动画。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=akokoi1-904322&amp;lang=zh">从双缝干涉到黑洞的物理之美</a></b><br><sub>Claude Opus 5.5 · @akokoi1 · 🔖 125</sub><br>76 秒的影片从电子双缝干涉滑到地球与金星连线织出的五瓣花，再到发光的黑洞，配中文字幕和尺度标注。Opus 5.5 写代码完成，帖子里附了这条一句话提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/exitcode0dev/status/2129798514855260301"><img src="https://pbs.twimg.com/amplify_video_thumb/2129751715817893888/img/-alz90gcxrsi-qlt.jpg" alt="一镜到底：从硅原子拉到地球轨道" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=exitcode0dev-260301&amp;lang=zh">一镜到底：从硅原子拉到地球轨道</a></b><br><sub>Claude Sonnet 5.6 · @exitcode0dev · 🔖 19</sub><br>58 秒一镜到底：从芯片线路拉远到书桌上的笔记本、城市灯火，直到地球入画，左下角一直标着尺度。画面和声音都由 Claude Sonnet 5.6 写代码生成，用作者的笔记本显卡渲染。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1azsnzkekp&amp;lang=zh">用代码动画教老外认汉字</a></b><br><sub>Claude Opus 5.6 · @逗比国国王</sub><br>24 秒 720 帧的英文识字动画，给外国朋友看：张开双臂的人就是“大”，头上再加一笔就成了“天”。画面和配乐由 Opus 5.6 用代码生成，音效取自 Pixabay。</td>
+<td width="33%" valign="top"><a href="https://x.com/techartist_/status/2105350783416021472"><img src="https://pbs.twimg.com/amplify_video_thumb/2105350420080279554/img/6QGw9WGpKvbdm9U2?format=webp&amp;name=small" alt="分阶段建起、可透视的3D房屋" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techartist_-021472&amp;lang=zh">分阶段建起、可透视的3D房屋</a></b><br><sub>Claude Opus 5.5 · @techartist_ · 🔖 766</sub><br>一栋可交互的 3D 房子从地基、骨架、管线、外墙一步步建到完工，透视模式下能看到里面的水管、电线和风道。由 Opus 5.5 用 Three.js 和 WebGPU 做成。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/finnardley/status/2117033492332552696"><img src="https://pbs.twimg.com/amplify_video_thumb/2117028574381080576/img/rNjJB2s36guxAO8z?format=webp&amp;name=small" alt="扁平卡通讲鮟鱇鱼冷知识" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=finnardley-552696&amp;lang=zh">扁平卡通讲鮟鱇鱼冷知识</a></b><br><sub>Claude Opus · @finnardley · 🔖 647</sub><br>竖屏动物冷知识短片：粗描边剪纸式角色、弹出字幕，几秒换一个场景，主角是鮟鱇鱼。作者把流程浓缩成给 Claude Opus 的一段提示词，角色素材交给任意支持参考图的绘图模型。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1VxhD6jE5V/"><img src="https://i1.hdslb.com/bfs/archive/592e6c4d16c7faa9a3c3b1ca995f7cdc9258ee8f.jpg@640w.webp" alt="纯代码做的星舰发射回收科普" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vxhd6je5v&amp;lang=zh">纯代码做的星舰发射回收科普</a></b><br><sub>Claude Opus 5.5 · @风之谷AI · 🔖 586</sub><br>一条一分钟左右的星舰科普，从黄昏的发射台讲到筷子夹火箭，画面和音效由 Claude Opus 5.5 写代码做出（Blender、Remotion），旁白用语音合成。作者称耗时约 5 小时，用掉 200 美元套餐周额度的 18%。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=voxyz_ai-345550&amp;lang=zh">可拖动黑洞的引力透镜互动实验室</a></b><br><sub>Claude Opus 5.5 · @Voxyz_ai · 🔖 507</sub><br>一个 3D 互动实验室：拖动黑洞，背后的星系会弯成弧线，对齐时合成完整的环，画面配有光路讲解。Opus 5.5 先凭一条提示词做出初版，趁作者睡觉又打磨三轮，全程约 5.5 小时，按 API 价约 90 美元。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1CAH16WEW3/"><img src="https://i1.hdslb.com/bfs/archive/e856a3d7b07a0b7560ca55fff8e90b4a8c08150e.jpg@640w.webp" alt="AI 当场编瞎话，红笔逮个正着" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1cah16wew3&amp;lang=zh">AI 当场编瞎话，红笔逮个正着</a></b><br><sub>Claude Opus 5.5 · @iamroody · 🔖 489</sub><br>铅笔手绘风科普 AI 为什么会编造：Claude 在片里当场瞎说，红笔逐个圈出来。分镜和代码都是 Claude Opus 5.5 写的，画面用 Python 画，声音用 numpy 合成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-179741&amp;lang=zh">动画讲解怎样让 Opus 做好视频</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 473</sub><br>四分钟动画教程，接着作者之前的风格合集，讲清怎样用 Opus 5.5 分几轮打磨视频，附提示词和技巧，比如另开子 Agent给成片打分。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/VictorTaelin/status/2103299766473875778"><img src="https://pbs.twimg.com/amplify_video_thumb/2103299369931821056/img/PtRFNzOdkGpwO0c_?format=webp&amp;name=small" alt="从房间一路钻到夸克的代码动画" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=victortaelin-875778&amp;lang=zh">从房间一路钻到夸克的代码动画</a></b><br><sub>Claude Opus 5.5 · @VictorTaelin · 🔖 382</sub><br>Claude Opus 5.5 用 HTML 加 three.js 写成：从房间钻进 MacBook，穿过 M4 芯片和原子，一直到夸克。这是此前 Fable 版本的升级，作者说一次成型，提示词链接放在回复里。</td><td width="33%" valign="top"><a href="https://x.com/Daniel_Farinax/status/2087897669067026888"><img src="https://pbs.twimg.com/amplify_video_thumb/2087896259831164928/img/yZ7VzdruNY4qUpql?format=webp&amp;name=small" alt="涡扇发动机爆炸图点火运转" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=daniel_farinax-026888&amp;lang=zh">涡扇发动机爆炸图点火运转</a></b><br><sub>Grok 4.6 · @Daniel_Farinax · 🔖 337</sub><br>涡扇发动机一级级拆开，风扇、压气机、涡轮依次分离，点火后泛起热光、转速上升、轰鸣作响。全部由 Grok 4.6 用 Three.js 程序化建模，没下载任何模型。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=afrog692245-108035&amp;lang=zh">动画讲解 AI 是怎么生成视频的</a></b><br><sub>Claude Opus 5.5 · @afrog692245 · 🔖 306</sub><br>近六分钟的动画课，用图示和字幕讲清噪声扩散、潜空间压缩和流匹配如何生成视频。作者称只用一句话就让 Opus 5.5 做出来，原话放在评论区。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/CrazyKaomei/status/2132311549654229183"><img src="https://pbs.twimg.com/amplify_video_thumb/2132311014675013632/img/fCpllU9ATmAB4L6D?format=webp&amp;name=small" alt="纯代码复刻热门科普频道画风" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=crazykaomei-229183&amp;lang=zh">纯代码复刻热门科普频道画风</a></b><br><sub>GPT 6.3 · @CrazyKaomei · 🔖 270</sub><br>混剪从电机磁场示意图跳到古代船队，再到科幻货运飞船，每段模仿一种科普频道的画风。这是作者开源讲解视频 Skill 的演示，由 GPT-6.3 Astra 纯代码渲染。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agentchengfeng-927525&amp;lang=zh">十五种科普动画风格逐个演示</a></b><br><sub>Claude Opus 5.5 · @agentchengfeng · 🔖 246</sub><br>用代码渲染十五种知识类视频风格，皮影、绘本、卡点大字等，每种旁边配着对应提示词。动画由 Opus 5.5 编写，配乐取自网络素材。</td><td width="33%" valign="top"><a href="https://x.com/thebuggeddev/status/2107449104926482912"><img src="https://pbs.twimg.com/amplify_video_thumb/2107446630786146304/img/XI4prtBH05pj5PJJ?format=webp&amp;name=small" alt="纯代码复原 1857 年野战炮和实时图纸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thebuggeddev-482912&amp;lang=zh">纯代码复原 1857 年野战炮和实时图纸</a></b><br><sub>Claude Opus 5.5 · @thebuggeddev · 🔖 245</sub><br>Claude Opus 5.5 在一张羊皮纸风格的页面里做出可交互的 3D 野战炮，调仰角、开炮时，旁边的工程图都从同一个模型实时渲染。全部是 Three.js 加 WebGPU 的程序化代码，没用任何外部模型和贴图。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/konstantinsaifo/status/2104216976801587629"><img src="https://pbs.twimg.com/amplify_video_thumb/2104216509564211201/img/15fqgGujKE7a5KLW?format=webp&amp;name=small" alt="3D实验室里拆解核聚变反应堆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=konstantinsaifo-587629&amp;lang=zh">3D实验室里拆解核聚变反应堆</a></b><br><sub>Claude Opus 5.5 · @konstantinsaifo · 🔖 173</sub><br>浏览器里的3D实验室摆着一台能拆解的核聚变装置，把等离子体推到1.5亿度，整座城市随之亮起。这是作者让 Claude Opus 5.5 做的，还附了在线体验链接。</td><td width="33%" valign="top"><a href="https://x.com/kisaka_ki/status/2107054815255859326"><img src="https://pbs.twimg.com/amplify_video_thumb/2107054745353637888/img/0esswVlVNuKGiNZr?format=webp&amp;name=small" alt="泥石流涌向村庄的三维模拟" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kisaka_ki-859326&amp;lang=zh">泥石流涌向村庄的三维模拟</a></b><br><sub>Claude Opus 5.5 · @kisaka_ki · 🔖 153</sub><br>泥石流从山谷冲向村庄，画面同步显示时间、受损房屋数和上游流量曲线。作者说只是随手给 Claude Opus 5.5 写了段日语需求，原话全贴在帖里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=akokoi1-904322&amp;lang=zh">从双缝干涉到黑洞的物理之美</a></b><br><sub>Claude Opus 5.5 · @akokoi1 · 🔖 125</sub><br>76 秒的影片从电子双缝干涉滑到地球与金星连线织出的五瓣花，再到发光的黑洞，配中文字幕和尺度标注。Opus 5.5 写代码完成，帖子里附了这条一句话提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/gabrielchua/status/2122772868270579949"><img src="https://pbs.twimg.com/amplify_video_thumb/2122772170048946176/img/mJufzWpUxRjvWWw6?format=webp&amp;name=small" alt="GPT 讲解如何复刻整个新加坡" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-579949&amp;lang=zh">GPT 讲解如何复刻整个新加坡</a></b><br><sub>GPT 6.2 · @gabrielchua · 🔖 83</sub><br>GPT-6.2 Astra 给自己做的新加坡 1:1 复刻拍了支两分钟讲解片：街区地图、12 万多盏路灯、在 Slack 里汇报进度的一群智能体。整个项目用了 100 多个 Codex 线程，跑了 100 多个小时。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=x7mdnet-157811&amp;lang=zh">撕纸拼贴风讲解一桩津贴官司</a></b><br><sub>Claude Opus 5.5 · @X7mdNet · 🔖 69</sub><br>用撕纸文书、高亮句子和大号数字，讲清一名学生追讨津贴的案子怎样从行政法院走到上诉法院。作者给了 PDF 和图片，要求做成 Vox 那种风格，Claude Opus 5.5 用代码做了出来。</td><td width="33%" valign="top"><a href="https://x.com/claudeai/status/2135145206483726410"><img src="https://pbs.twimg.com/amplify_video_thumb/2135139925351698433/img/Xya_P7YTapccgc2V?format=webp&amp;name=small" alt="钻进动物细胞里的 3D 课程" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=claudeai-726410&amp;lang=zh">钻进动物细胞里的 3D 课程</a></b><br><sub>Claude Sonnet 5.6 · @claudeai · 🔖 60</sub><br>镜头从整个细胞钻进细胞膜和核膜，每到一处打出章节标题，最后拉远成一片细胞。Anthropic 说这门 3D 课程是 @kevin_t_ngo 用 Sonnet 5.6 做的。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/claudeai/status/2135145210166251836"><img src="https://pbs.twimg.com/amplify_video_thumb/2135140847578497024/img/kmFigpKrCvaNOcan?format=webp&amp;name=small" alt="拆解机械表看清机芯" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=claudeai-251836&amp;lang=zh">拆解机械表看清机芯</a></b><br><sub>Claude Opus 5.6 · @claudeai · 🔖 57</sub><br>绿色绒垫上的写实机械表走动，拆成表壳、夹板、齿轮和发条，又装回原状，并特写摆轮和红宝石轴承。Anthropic 的 Claude 官方账号称这是用 Opus 5.6 做的三维作品，用来展示零件如何协同工作。</td><td width="33%" valign="top"><a href="https://x.com/cagrimbakirci/status/2104011756397842869"><img src="https://pbs.twimg.com/amplify_video_thumb/2104011341828653056/img/fDa-GO0j9bNAUv4x?format=webp&amp;name=small" alt="眼睛进化史，视网膜画面是算出来的" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cagrimbakirci-842869&amp;lang=zh">眼睛进化史，视网膜画面是算出来的</a></b><br><sub>Claude Opus 5.5 · @cagrimbakirci · 🔖 50</sub><br>从感光点到杯状眼、针孔眼、晶状体眼再到相机型眼，旁边同步显示每个阶段能看到什么，结尾指出寒武纪长到够这只眼睛进化 146 次。作者称 Opus 5.5 一次做成，视网膜图像全是算出来的。</td><td width="33%" valign="top"><a href="https://x.com/shironagasu_ai/status/2135242425681756354"><img src="https://pbs.twimg.com/media/HaHnfFeaAAAGnPI?format=webp&amp;name=small" alt="插画小城里复盘上帝视角短片制作" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shironagasu_ai-756354&amp;lang=zh">插画小城里复盘上帝视角短片制作</a></b><br><sub>Claude Opus 5.6 · @shironagasu_ai · 🔖 20</sub><br>插画风的 3D 小城带你回看那支“上帝视角”短片是怎么做出来的，字幕逐条列出试了什么、卡在哪、怎么解决。作者趁 Claude Opus 5.6 发布拿它练手，做了这段幕后花絮；原片用的是 Kling 4.5 Preview、Suno、nijijourney 和 Claude Opus 5.5。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=egeberkina-949521&amp;lang=zh">交互地层沙盘演示地震怎么发生</a></b><br><sub>Claude Opus 5.5 · @egeberkina · 🔖 20</sub><br>Opus 5.5 把 60 秒地震科普做成了一个仿佛在实时推演的沙盘：板块沿断层卡住、应力累积、突然滑动，地震波向外扩散，地震仪跟着抖。完整提示词在原帖。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/exitcode0dev/status/2129798514855260301"><img src="https://pbs.twimg.com/amplify_video_thumb/2129751715817893888/img/-alz90gcxrsi-qlt?format=webp&amp;name=small" alt="一镜到底：从硅原子拉到地球轨道" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=exitcode0dev-260301&amp;lang=zh">一镜到底：从硅原子拉到地球轨道</a></b><br><sub>Claude Sonnet 5.6 · @exitcode0dev · 🔖 19</sub><br>58 秒一镜到底：从芯片线路拉远到书桌上的笔记本、城市灯火，直到地球入画，左下角一直标着尺度。画面和声音都由 Claude Sonnet 5.6 写代码生成，用作者的笔记本显卡渲染。</td><td width="33%" valign="top"><a href="https://x.com/Daniel_Farinax/status/2102108210928796066"><img src="https://pbs.twimg.com/amplify_video_thumb/2102106820223418369/img/znOQ6ulD1XtY5-tv?format=webp&amp;name=small" alt="运转中的金表层层拆开" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=daniel_farinax-796066&amp;lang=zh">运转中的金表层层拆开</a></b><br><sub>Grok 4.7 · @Daniel_Farinax · 🔖 12</sub><br>绿盘金表拆成表圈、日历环和一层层机板，再重新合拢，机芯全程照常走动。Grok 4.7 在 Grok Build 里从零生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ItsmeAjayKV/status/2120598391738818728"><img src="https://pbs.twimg.com/amplify_video_thumb/2120597469755301888/img/QWiY7EYDI6KiH1An?format=webp&amp;name=small" alt="一次生成的V8发动机剖面模拟" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itsmeajaykv-818728&amp;lang=zh">一次生成的V8发动机剖面模拟</a></b><br><sub>Qwen 4 Max · @ItsmeAjayKV · 🔖 11</sub><br>可旋转查看的V8发动机剖面模拟，带控制面板和点火顺序，引擎声也是代码合成的。Qwen 4 Max预览版一次生成，不用工具和外部素材，总共约8.5万token。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1AiUyzMEpF/"><img src="https://i1.hdslb.com/bfs/archive/a6dd398b14b9c14e0cba6e631e9a67661c8ac971.png@640w.webp" alt="从宇宙网一路放大到夸克" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1aiuyzmepf&amp;lang=zh">从宇宙网一路放大到夸克</a></b><br><sub>Claude Opus 5.6 · @在学ai的芯芯 · 🔖 3</sub><br>镜头不停往里钻，从宇宙纤维结构到银河、地球、雪花、冰晶格，再到原子核和粒子，每层都挂比例尺，最后一口气拉回太空。作者说每一帧都是 Claude Opus 5.6 编写的着色器在网页里算出来的，接的是 NASA 和地形公开数据，没碰图像和视频生成模型。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aijoey-778722&amp;lang=zh">黏菌靠气味走出3D迷宫</a></b><br><sub>Qwen 4 Max · @aijoey · 🔖 1</sub><br>两百万个模拟黏菌个体在迷宫里扩散，在两处食物间长出通道，食物一挪网络就改道。代码里没有寻路算法，只靠追随化学气味，另叠加BFS最短路做对照。由Qwen 4 Max编写。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jensenloke-701761&amp;lang=zh">新加坡地铁站上的旅行商问题演示</a></b><br><sub>Qwen 4 Max · @jensenloke · 🔖 1</sub><br>一个离线网页用新加坡地铁站的真实坐标，依次演示穷举带来的组合爆炸、贪心、2-opt、模拟退火和精确动态规划，最后让BFS、Dijkstra和A*赛跑。由Claude Code里的Qwen 4 Max写成。</td><td width="33%" valign="top"><a href="https://x.com/adocomplete/status/2135120855386747208"><img src="https://pbs.twimg.com/amplify_video_thumb/2135119578569334784/img/1ZP0a7JWepHznNhZ?format=webp&amp;name=small" alt="从掌机屏幕一路放大到晶体管" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adocomplete-747208&amp;lang=zh">从掌机屏幕一路放大到晶体管</a></b><br><sub>Claude Opus 5.6 · @adocomplete · 🔖 1</sub><br>红色掌机上跑着一个挖水道的小游戏，画面从屏幕像素一路放大到芯片版图、逻辑门直到单个晶体管，每层都有标注。作者在分享用 Claude Opus 5.6 做的得意作品时展示了它：游戏运行在浏览器实时模拟的、由逻辑门搭成的 8 位 CPU 上。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1auU6zuEcs/"><img src="https://i1.hdslb.com/bfs/archive/ff722363b0fcbb0b2898e293af81c07c32771b3a.jpg@640w.webp" alt="雌二醇酯为什么释放有快有慢" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1auu6zuecs&amp;lang=zh">雌二醇酯为什么释放有快有慢</a></b><br><sub>Claude Opus 5.6 · @Isomeria · 🔖 1</sub><br>简洁的 3D 画面展示激素的四环母核、换上不同酯链，看它从油滴进到水里，再把释放曲线做成立体色带来比较，字幕标着数据来源。按作者说明，视觉和声音全靠 Claude Opus 5.6 写代码生成，旁白用 AI 合成，内容只讲原理、不算用药指导。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=1vP23Ya0COs"><img src="https://i.ytimg.com/vi/1vP23Ya0COs/maxresdefault.jpg" alt="3D 地图讲波士顿把高速路埋进地下" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-1vp23ya0cos&amp;lang=zh">3D 地图讲波士顿把高速路埋进地下</a></b><br><sub>Claude Opus 5.6 · @Motionscript</sub><br>风格化的波士顿 3D 地图先亮出老高速路，再剖开地面看隧道，沿斜拉桥前进，最后拉远成地球，沿途配大号数字。发布方说这是 Claude Opus 5.6 用他们的开源动效引擎 Motionscript、基于公开地图数据做的。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1aZSNzkEKP/"><img src="https://i2.hdslb.com/bfs/archive/33f2458e6fdb136fcddb5954942f49adf569c2af.jpg@640w.webp" alt="用代码动画教老外认汉字" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1azsnzkekp&amp;lang=zh">用代码动画教老外认汉字</a></b><br><sub>Claude Opus 5.6 · @逗比国国王</sub><br>24 秒 720 帧的英文识字动画，给外国朋友看：张开双臂的人就是“大”，头上再加一笔就成了“天”。画面和配乐由 Opus 5.6 用代码生成，音效取自 Pixabay。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mudawn-1yr02ha&amp;lang=zh">用实拍样片讲清几种提亮曲线</a></b><br><sub>Claude Opus 5.6 · u/MuDawn</sub><br>深色界面的讲解片在白狗和室内女子的样片上对比几种提亮公式，旁边同步画出曲线、方程和滑杆。发帖人说，自己的开发流程交给 Opus 5.6，做成了这支视频。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=huge_king7234-1yqnl3a&amp;lang=zh">从太阳讲起的太阳系解说片</a></b><br><sub>Claude Opus 5.6 · u/Huge_King7234</sub><br>宽银幕画面从太阳一路向外飞过各颗行星，屏幕标出距离、配字幕解说，最后太阳缩成夜空里的一颗普通星星。发帖人说只用了两条提示词，画面由 Claude Opus 5.6 写代码渲染，旁白是 AI 配音，配乐是原创。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -104,7 +149,7 @@ We're going to try a little test. Do you think you could render a recipe motion 
 
 近 5 分钟的线稿风高中地理课，讲「大气环流」，中英双语字幕加配乐，TTS 解说通过 TTS.md 和 .env 接入。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会用到密钥。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会用到密钥。
 
 ```text
 做一个动画，讲解高中地理知识点“大气环流”。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜，字幕用中英双语，解说用TTS，如果 TTS 接口有关闭水印的参数就关掉，文档在TTS.md，API KEY 和音色分别是 .env 里的 APIKEY 和 VOICE，最终视频要能直接导出。
@@ -118,7 +163,7 @@ Make an animation explaining the high school geography topic "atmospheric circul
 
 </details>
 
-<sub>作者称 Opus 用时 26 分钟，token 消耗很低；走 Claude 订阅一条约 0.2–0.5 美元。</sub>
+<sub>Opus 用时 26 分钟，token 消耗很低；走 Claude 订阅一条约 0.2–0.5 美元。</sub>
 
 [原帖 ↗](https://x.com/akokoi1/status/2102606609574941028)
 
@@ -170,7 +215,7 @@ Please use Manim to make me a video for learning the concept of the derivative. 
 
 ### 九种画风讲递归
 
-<a href="https://x.com/emollick/status/2103688362960019567"><img src="https://pbs.twimg.com/amplify_video_thumb/2103687838420131840/img/HC_R1rLMlIn0SvvN.jpg" alt="九种画风讲递归" width="480"></a>
+<a href="https://x.com/emollick/status/2103688362960019567"><img src="https://pbs.twimg.com/amplify_video_thumb/2103687838420131840/img/HC_R1rLMlIn0SvvN?format=webp&amp;name=small" alt="九种画风讲递归" width="480"></a>
 
 [@emollick](https://x.com/emollick) · 2026-09-26 · **Claude Opus 5.5** · 🔖 292 · ▶ 72.1k · `一句话` · SVG · Python
 
@@ -194,7 +239,7 @@ A video explaining recursion, where every explanation about recursion has a radi
 
 ### LLM 上下文窗口如何累积
 
-<a href="https://x.com/joaoli13/status/2102805376466891137"><img src="https://pbs.twimg.com/amplify_video_thumb/2102800964352614400/img/a3E7qhdV9rLzgFSk.jpg" alt="LLM 上下文窗口如何累积" width="480"></a>
+<a href="https://x.com/joaoli13/status/2102805376466891137"><img src="https://pbs.twimg.com/amplify_video_thumb/2102800964352614400/img/a3E7qhdV9rLzgFSk?format=webp&amp;name=small" alt="LLM 上下文窗口如何累积" width="480"></a>
 
 [@joaoli13](https://x.com/joaoli13) · 2026-09-23 · **Claude Opus 5.5** · 🔖 174 · ▶ 31.5k · `短描述`
 
@@ -228,7 +273,7 @@ PROMPT2:
 
 ### 自由电子激光科普视频
 
-<a href="https://x.com/Frenchie_/status/2103731959918948730"><img src="https://pbs.twimg.com/amplify_video_thumb/2103731855941865472/img/bSU-nf2mfunSje6t.jpg" alt="自由电子激光科普视频" width="480"></a>
+<a href="https://x.com/Frenchie_/status/2103731959918948730"><img src="https://pbs.twimg.com/amplify_video_thumb/2103731855941865472/img/bSU-nf2mfunSje6t?format=webp&amp;name=small" alt="自由电子激光科普视频" width="480"></a>
 
 [@Frenchie_](https://x.com/Frenchie_) · 2026-09-26 · **Claude Opus 5.5** · 🔖 167 · ▶ 73.6k · `一句话`
 
@@ -254,7 +299,7 @@ Calibre une musique d’ambiance et des effets sonores
 
 </details>
 
-<sub>作者称 1 个提示词、约 1 小时，用掉 Max x5 方案 1% 的额度。</sub>
+<sub>1 个提示词、约 1 小时，用掉 Max x5 方案 1% 的额度。</sub>
 
 [原帖 ↗](https://x.com/Frenchie_/status/2103731959918948730) · 提示词发在[这条回复](https://x.com/Frenchie_/status/2103745539473018995)里。
 
@@ -290,7 +335,7 @@ You can use any tools or install tools, and you can search the web
 
 ### AI 数据中心内部 3D 短片
 
-<a href="https://x.com/Sayan_shanky/status/2103736579449868515"><img src="https://pbs.twimg.com/amplify_video_thumb/2103736171977461760/img/8B_zzyArcz6ZYJdr.jpg" alt="AI 数据中心内部 3D 短片" width="480"></a>
+<a href="https://x.com/Sayan_shanky/status/2103736579449868515"><img src="https://pbs.twimg.com/amplify_video_thumb/2103736171977461760/img/8B_zzyArcz6ZYJdr?format=webp&amp;name=small" alt="AI 数据中心内部 3D 短片" width="480"></a>
 
 [@Sayan_shanky](https://x.com/Sayan_shanky) · 2026-09-26 · **Claude Opus 5.5** · 🔖 40 · ▶ 4.3k · `一句话`
 
@@ -308,7 +353,7 @@ show me what goes on inside an AI data centre.
 
 </details>
 
-<sub>作者称用时约 35 分钟，消耗约 7% 的额度。</sub>
+<sub>用时约 35 分钟，消耗约 7% 的额度。</sub>
 
 <sub>用同一条提示词做过的还有: [@mdaman010](https://x.com/mdaman010/status/2103845689713111079)</sub>
 
@@ -318,7 +363,7 @@ show me what goes on inside an AI data centre.
 
 ### 萌物讲解大语言模型原理
 
-<a href="https://x.com/eyishazyer/status/2103454597641891922"><img src="https://pbs.twimg.com/amplify_video_thumb/2103453312842711040/img/CJ3ytFsmeoDcoeIA.jpg" alt="萌物讲解大语言模型原理" width="480"></a>
+<a href="https://x.com/eyishazyer/status/2103454597641891922"><img src="https://pbs.twimg.com/amplify_video_thumb/2103453312842711040/img/CJ3ytFsmeoDcoeIA?format=webp&amp;name=small" alt="萌物讲解大语言模型原理" width="480"></a>
 
 [@eyishazyer](https://x.com/eyishazyer) · 2026-09-25 · **Claude Opus 5.5** · 🔖 25 · ▶ 7.1k · `详细规格` · Remotion · SVG · Canvas · TTS
 
@@ -520,7 +565,7 @@ TTS 旁白：温暖、友好、略带好奇的语气
 
 ### 色轮与八种配色和谐
 
-<a href="https://x.com/koldo2k/status/2104114329322704965"><img src="https://pbs.twimg.com/amplify_video_thumb/2104114275564318720/img/xXOUKEj1VKLtWNtE.jpg" alt="色轮与八种配色和谐" width="480"></a>
+<a href="https://x.com/koldo2k/status/2104114329322704965"><img src="https://pbs.twimg.com/amplify_video_thumb/2104114275564318720/img/xXOUKEj1VKLtWNtE?format=webp&amp;name=small" alt="色轮与八种配色和谐" width="480"></a>
 
 [@koldo2k](https://x.com/koldo2k) · 2026-09-27 · **Claude Opus 5.5** · 🔖 22 · ▶ 2.7k · `短描述`
 
@@ -538,7 +583,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 
 </details>
 
-<sub>作者称用了约 50 分钟、3 版草稿；一次性跑这个提示词大约需要 30–40 分钟。</sub>
+<sub>用了约 50 分钟、3 版草稿；一次性跑这个提示词大约需要 30–40 分钟。</sub>
 
 <sub>用同一条提示词做过的还有: [@koldo2k](https://x.com/koldo2k/status/2104114332430741714)</sub>
 
@@ -548,7 +593,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 
 ### SEO 与 GEO 对比动画讲解
 
-<a href="https://x.com/oscarmartin/status/2102731669853573582"><img src="https://pbs.twimg.com/amplify_video_thumb/2102731541998678016/img/oyiUs_BKBJ-aH-SA.jpg" alt="SEO 与 GEO 对比动画讲解" width="480"></a>
+<a href="https://x.com/oscarmartin/status/2102731669853573582"><img src="https://pbs.twimg.com/amplify_video_thumb/2102731541998678016/img/oyiUs_BKBJ-aH-SA?format=webp&amp;name=small" alt="SEO 与 GEO 对比动画讲解" width="480"></a>
 
 [@oscarmartin](https://x.com/oscarmartin) · 2026-09-23 · **Claude Opus 5.5** · 🔖 22 · ▶ 2.9k · `多工具流程`
 
@@ -570,7 +615,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 
 </details>
 
-<sub>素材: 参考视频 · 作者称只用了三条很随意的提示词。</sub>
+<sub>素材: 参考视频 · 只用了三条很随意的提示词。</sub>
 
 [原帖 ↗](https://x.com/oscarmartin/status/2102731669853573582)
 
@@ -578,7 +623,7 @@ Explain the color wheel in a dynamic ~20-second motion graphics video, same ener
 
 ### Lemo-Opuscar 白板教程
 
-<a href="https://x.com/lemomo_ai/status/2104070024575242622"><img src="https://pbs.twimg.com/amplify_video_thumb/2104056361764216832/img/-M4LLJ0IjWLnB2g4.jpg" alt="Lemo-Opuscar 白板教程" width="480"></a>
+<a href="https://x.com/lemomo_ai/status/2104070024575242622"><img src="https://pbs.twimg.com/amplify_video_thumb/2104056361764216832/img/-M4LLJ0IjWLnB2g4?format=webp&amp;name=small" alt="Lemo-Opuscar 白板教程" width="480"></a>
 
 [@lemomo_ai](https://x.com/lemomo_ai) · 2026-09-27 · **Claude Opus 5.5** · 🔖 20 · ▶ 6.3k · `一句话`
 
@@ -596,7 +641,7 @@ Create a tutorial video explaining how to create videos using Lemo-Opuscar skill
 
 </details>
 
-<sub>作者称一句 prompt、一次回答、一次确认，直接出片。</sub>
+<sub>一句 prompt、一次回答、一次确认，直接出片。</sub>
 
 [原帖 ↗](https://x.com/lemomo_ai/status/2104070024575242622)
 
@@ -654,7 +699,7 @@ Quality is paramount. Build verification loops: render stills of every scene and
 
 </details>
 
-<sub>作者称一条提示词、约 45 分钟、花费 0 美元。</sub>
+<sub>一条提示词、约 45 分钟、花费 0 美元。</sub>
 
 [原帖 ↗](https://x.com/AstroTheWizard/status/2103629247751618782) · 提示词发在[这条回复](https://x.com/AstroTheWizard/status/2103629715219034144)里。
 
@@ -752,8 +797,6 @@ Can you make me a video of LLM progression, like models that is from January of 
 
 ### 白俄罗斯鸡尾酒配方动画
 
-<a href="https://x.com/Sarut0biSasuke/status/2103418429248069973"><img src="https://pbs.twimg.com/amplify_video_thumb/2103418324017156096/img/--H01siR-2EJvhd7.jpg" alt="白俄罗斯鸡尾酒配方动画" width="480"></a>
-
 [@Sarut0biSasuke](https://x.com/Sarut0biSasuke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.4k · `短描述` · SVG · ffmpeg
 
 30 秒 1080p 配方讲解动画，从空杯做到一杯白俄罗斯；SVG 逐帧在无头浏览器里渲染，再交给 ffmpeg 合成。
@@ -770,7 +813,7 @@ Render a recipe motion graphic animation using JavaScript or HTML (whatever you 
 
 </details>
 
-<sub>素材: 图片 · 作者称约 25 分钟，一次提示，没有追加修改。</sub>
+<sub>素材: 图片 · 约 25 分钟，一次提示，没有追加修改。</sub>
 
 [原帖 ↗](https://x.com/Sarut0biSasuke/status/2103418429248069973)
 
@@ -800,7 +843,7 @@ All right, this is an empty repo. Make me a 3-minute animated visualization usin
 
 ### 梯度下降 3D 讲解动画
 
-<a href="https://x.com/anirockshady/status/2103195903012032809"><img src="https://pbs.twimg.com/amplify_video_thumb/2103195784065765376/img/QXIEJjv_V3CL50yh.jpg" alt="梯度下降 3D 讲解动画" width="480"></a>
+<a href="https://x.com/anirockshady/status/2103195903012032809"><img src="https://pbs.twimg.com/amplify_video_thumb/2103195784065765376/img/QXIEJjv_V3CL50yh?format=webp&amp;name=small" alt="梯度下降 3D 讲解动画" width="480"></a>
 
 [@anirockshady](https://x.com/anirockshady) · 2026-09-24 · **Claude Opus 5.5** · 🔖 2 · ▶ 100 · `短描述`
 
@@ -818,7 +861,7 @@ Create a 3D animation of a Path Points in this case  ball reaching approximation
 
 </details>
 
-<sub>作者称没用 Blender MCP，用掉 8% 的会话额度。</sub>
+<sub>没用 Blender MCP，用掉 8% 的会话额度。</sub>
 
 [原帖 ↗](https://x.com/anirockshady/status/2103195903012032809) · 提示词发在[这条回复](https://x.com/anirockshady/status/2103195906895929576)里。
 
@@ -848,7 +891,7 @@ make a dynamic 60-second motion graphics video that shows what an incredible mot
 
 ### 3D 角色讲 Next.js
 
-<a href="https://x.com/gamemangaanime/status/2104043852684259802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103982838379155456/img/ZrzbADGvTvjWh961.jpg" alt="3D 角色讲 Next.js" width="480"></a>
+<a href="https://x.com/gamemangaanime/status/2104043852684259802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103982838379155456/img/ZrzbADGvTvjWh961?format=webp&amp;name=small" alt="3D 角色讲 Next.js" width="480"></a>
 
 [@gamemangaanime](https://x.com/gamemangaanime) · 2026-09-27 · **Claude Opus 5.5** · ♥ 1 · ▶ 270 · `一句话` · TTS
 
@@ -866,7 +909,7 @@ Tripo 3D 角色讲 3 分多钟「AI 时代为何还用 Next.js 16」，Gemini TT
 
 </details>
 
-<sub>素材: 图片 · 作者称只用了 Gemini TTS 的免费额度，Opus 把全部语音合进一次请求。</sub>
+<sub>素材: 图片 · 只用了 Gemini TTS 的免费额度，Opus 把全部语音合进一次请求。</sub>
 
 [原帖 ↗](https://x.com/gamemangaanime/status/2104043852684259802)
 
@@ -890,7 +933,7 @@ Lee este artículo [URL] y conviértelo en un vídeo vertical y horizontal con R
 
 </details>
 
-<sub>素材: 脚本, Logo · 作者称给 Claude Code 看了几条喜欢的视频推文，一上午就搭好了视频引擎。</sub>
+<sub>素材: 脚本, Logo · 给 Claude Code 看了几条喜欢的视频推文，一上午就搭好了视频引擎。</sub>
 
 <sub>用同一条提示词做过的还有: [@Oscar_sanmillan](https://x.com/Oscar_sanmillan/status/2103114701785952659)</sub>
 
@@ -920,7 +963,7 @@ regarding video effects / script completeness / voice matching / music and sound
 
 </details>
 
-<sub>素材: 脚本 · 作者称用时约 1 小时。</sub>
+<sub>素材: 脚本 · 用时约 1 小时。</sub>
 
 [原帖 ↗](https://x.com/howlemont/status/2104023028481077357) · 提示词发在[这条回复](https://x.com/howlemont/status/2104023736370503897)里。
 
@@ -928,7 +971,7 @@ regarding video effects / script completeness / voice matching / music and sound
 
 ### 令牌桶限流动画图解
 
-<a href="https://x.com/ParkerRex/status/2103206747846701462"><img src="https://pbs.twimg.com/amplify_video_thumb/2103205278728474624/img/D6ih3lsu4WkYEIfK.jpg" alt="令牌桶限流动画图解" width="480"></a>
+<a href="https://x.com/ParkerRex/status/2103206747846701462"><img src="https://pbs.twimg.com/amplify_video_thumb/2103205278728474624/img/D6ih3lsu4WkYEIfK?format=webp&amp;name=small" alt="令牌桶限流动画图解" width="480"></a>
 
 [@ParkerRex](https://x.com/ParkerRex) · 2026-09-24 · **Claude Opus 5.5** · ▶ 149 · `一句话` · Canvas
 
@@ -946,7 +989,7 @@ explain a token bucket rate limiter, canvas only, no libraries, every frame a pu
 
 </details>
 
-<sub>作者称用时 193 秒，花费 0.7 美元。</sub>
+<sub>用时 193 秒，花费 0.7 美元。</sub>
 
 [原帖 ↗](https://x.com/ParkerRex/status/2103206747846701462)
 
@@ -954,7 +997,7 @@ explain a token bucket rate limiter, canvas only, no libraries, every frame a pu
 
 ### 定格漫画讲注意力论文
 
-<a href="https://x.com/Jhoni_Ceron/status/2103996925527924910"><img src="https://pbs.twimg.com/amplify_video_thumb/2103995482355744768/img/83r5eZ_zbzP4Nhei.jpg" alt="定格漫画讲注意力论文" width="480"></a>
+<a href="https://x.com/Jhoni_Ceron/status/2103996925527924910"><img src="https://pbs.twimg.com/amplify_video_thumb/2103995482355744768/img/83r5eZ_zbzP4Nhei?format=webp&amp;name=small" alt="定格漫画讲注意力论文" width="480"></a>
 
 [@Jhoni_Ceron](https://x.com/Jhoni_Ceron) · 2026-09-26 · **Claude Opus 5.5** · ▶ 105 · `多工具流程` · ElevenLabs
 
@@ -978,7 +1021,7 @@ Has reingeniería en este video, que sea único, inolvidable, sencillamente geni
 
 </details>
 
-<sub>素材: 脚本 · 作者称用时约半小时，用掉 5 小时额度的 30%。</sub>
+<sub>素材: 脚本 · 用时约半小时，用掉 5 小时额度的 30%。</sub>
 
 [原帖 ↗](https://x.com/Jhoni_Ceron/status/2103996925527924910) · 提示词发在[这条回复](https://x.com/Jhoni_Ceron/status/2103997432136688032)里。
 

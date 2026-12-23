@@ -1,0 +1,72 @@
+entries:
+- id: xieenze_jr-364373
+  model: sana-video
+  version: '2.5'
+  category: showreel
+  mode: text
+  access: none
+  title: 'SANA-Video 2.5 reel: speech, shots, sound effects'
+  title_zh: SANA-Video 2.5 发布样片：对白、分镜、音效
+  url: https://x.com/xieenze_jr/status/2127441648804364373
+  author: xieenze_jr
+  author_name: Enze Xie
+  platform: x
+  date: '2026-11-30'
+  description: A 74-second reel shows spoken lines in live-action, anime and 3D looks, a three-shot baby-dragon story, sound-matched creature, space-battle and explosion clips, then speed figures. It was posted for the release, and the project page says each clip and its audio came from SANA-Video 2.5.
+  description_zh: 74 秒样片依次展示实拍感、动漫和 3D 画风下的对白，一只小飞龙的三镜头故事，恐龙、太空战、爆炸等带音效的片段，最后给出速度数据。这条样片随版本发布一起放出，项目页写明各片段及声音均由 SANA-Video 2.5 生成。
+  craft: Split a tiny story into a few timed shots and give only the key beats a short line; one generation can carry the character through all of them.
+  craft_zh: 把小故事拆成几个标明起始时间的镜头，只在关键处给一句短台词，一次生成就能让角色贯穿始终。
+  styles:
+  - photoreal
+  - anime
+  - cg3d
+  techniques:
+  - multishot
+  - dialogue
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127441464921882625/img/aW2APa76mgmF2tJI.jpg
+    video: https://video.twimg.com/amplify_video/2127441464921882625/vid/avc1/480x270/wi-9Fw3UCZB9Xoox.mp4?tag=29
+    duration: 74
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2127441464921882625/vid/avc1/1280x720/VAmkLqvFNolp6vjB.mp4?tag=29
+  metrics:
+    bookmarks: 282
+    likes: 298
+    views: 22596
+- id: xieenze_jr-760764
+  model: sana-video
+  version: '2.0'
+  category: showreel
+  access: none
+  title: 'SANA-Video 2.0 montage: bottle village to popcorn'
+  title_zh: SANA-Video 2.0 混剪：从瓶中村庄到爆米花
+  url: https://x.com/xieenze_jr/status/2080515566964760764
+  author: xieenze_jr
+  author_name: Enze Xie
+  platform: x
+  date: '2026-07-24'
+  description: A 24-second montage moves from a tiny village sealed in a bottle on a rough sea to fireworks over a snowy cabin, a fish riding a bicycle, a soaring hawk and bursting popcorn, ending on a grid of clips. Enze Xie posted it to announce SANA-Video 2.0 and its hybrid-attention design.
+  description_zh: 24 秒混剪从风浪中封着小村庄的玻璃瓶，切到雪屋上空的烟花、骑自行车的鱼、翱翔的鹰和炸开的爆米花，最后拼成多宫格。Enze Xie 用它发布采用混合注意力设计的 SANA-Video 2.0。
+  craft: An odd but concrete single subject, such as a village in a bottle, makes a few seconds of video readable at a glance.
+  craft_zh: 主体单一、具体又出奇（比如瓶中村庄），几秒钟的视频也能一眼看懂。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - slowmo
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H.jpg
+    video: https://video.twimg.com/amplify_video/2080515508412256256/vid/avc1/480x270/j9XGw83dJJCiplzu.mp4?tag=29
+    duration: 24
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2080515508412256256/vid/avc1/1280x720/JRNaonM3vhC0NEeX.mp4?tag=29
+  metrics:
+    bookmarks: 219
+    likes: 353
+    views: 25951

@@ -1,4 +1,4 @@
-# Muse Video（Muse Video）
+# Muse Video
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/muse-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=muse-video&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 4–30 秒 |
 | **分辨率** | 720p |
 | **声音** | 对白、配乐、音效 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 名人、政治人物和大型影视公司角色会被拦。API 生成结果保留 30 天，不是零数据留存。
 
@@ -49,7 +49,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **每个素材打标签说明用途，10 秒左右只做一件事。**
 
@@ -119,7 +119,7 @@ Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=0,22)</sub>
 
 ### 只重做结尾：续接生成
 
@@ -153,7 +153,7 @@ Pip 高约 20 cm（8 英寸），Wren 高约 10 cm（4 英寸）。每个镜头�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=22)</sub>
 
 ### 摩卡壶与虹吸壶分屏科普
 
@@ -191,7 +191,7 @@ References: @Image1 is stage 1 and the first frame; @Image2 is stage 2, at about
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=0,15)</sub>
 
 ### 科普片续接并落在最终图上
 
@@ -229,7 +229,7 @@ References: @Image1 is the final stage drawing and the last frame.
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=15)</sub>
 
 ### 一镜到底气泡水广告：果园到泳池
 
@@ -259,7 +259,7 @@ BRIGHTWATER 气泡水的 20 秒广告，一个快速运动的连续镜头，不�
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3)</sub>
 
 ### 雪天茶铺无缝循环首屏视频
 
@@ -277,21 +277,21 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 </details>
 
-<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。</sub>
+<sub>[Meta Model Cookbook (Muse Video)](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md) · [MIT](https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/LICENSE) · 版权归 Meta Platforms, Inc. 及关联公司（MIT）；视频提示词从 cookbook 的 README 中原样摘录，另附中文翻译。 · [▶ 官方样片](https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c)</sub>
 
-## 社区案例（20）
+## 社区案例（31）
 
-### 🎬 叙事短片与电影感
+### 🎬 故事与短片
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=henrydaubrez-829791&amp;lang=zh">九分钟手绘风森林小动物寓言</a></b><br><sub>Muse Video 2 · @henrydaubrez · 🔖 67</sub><br>九分多钟、带旁白的森林小动物寓言，画风像上世纪七十年代的手绘长片。作者拿到 Muse Video 2 内测资格后十天做完，靠续接上一段推进剧情，主要精力花在旁白和节奏上。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maxescu-514178&amp;lang=zh">一镜到底：探测车驾驶员的告别</a></b><br><sub>Muse Video 2 · @maxescu · 🔖 315</sub><br>以一张 Midjourney V9 图片为起点，Muse Video 2 生成 25 秒不切镜的特写：女驾驶员最后一次停好探测车，轻声和它道别。帖子给出完整提示词，台词和镜头选择都写清了。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/maxescu/status/2134999097668968607"><img src="https://pbs.twimg.com/amplify_video_thumb/2134998924310061057/img/e99PqEazuS6MKm9D.jpg" alt="一张剧照扩成科幻喜剧预告片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maxescu-968607&amp;lang=zh">一张剧照扩成科幻喜剧预告片</a></b><br><sub>Muse Video 2 · @maxescu · 🔖 150</sub><br>上面是一张 Midjourney V9 电影感剧照，下面是它扩出的 25 秒预告片：控制台、飞船、机库，同一个世界和色调，剪得飞快还带台词和笑点。Muse Video 2 按帖子里的短提示词生成。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=henrydaubrez-829791&amp;lang=zh">九分钟手绘风森林小动物寓言</a></b><br><sub>Muse Video 2 · @henrydaubrez · 🔖 67</sub><br>九分多钟、带旁白的森林小动物寓言，画风像上世纪七十年代的手绘长片。作者拿到 Muse Video 2 内测资格后十天做完，靠续接上一段推进剧情，主要精力花在旁白和节奏上。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maxescu-514178&amp;lang=zh">一镜到底：探测车驾驶员的告别</a></b><br><sub>Muse Video 2 · @maxescu · 🔖 315</sub><br>以一张 Midjourney V9 图片为起点，Muse Video 2 生成 25 秒不切镜的特写：女驾驶员最后一次停好探测车，轻声和它道别。帖子给出完整提示词，台词和镜头选择都写清了。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/maxescu/status/2134999097668968607"><img src="https://pbs.twimg.com/amplify_video_thumb/2134998924310061057/img/e99PqEazuS6MKm9D?format=webp&amp;name=small" alt="一张剧照扩成科幻喜剧预告片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maxescu-968607&amp;lang=zh">一张剧照扩成科幻喜剧预告片</a></b><br><sub>Muse Video 2 · @maxescu · 🔖 150</sub><br>上面是一张 Midjourney V9 电影感剧照，下面是它扩出的 25 秒预告片：控制台、飞船、机库，同一个世界和色调，剪得飞快还带台词和笑点。Muse Video 2 按帖子里的短提示词生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/marcusyul/status/2133338116295725156"><img src="https://pbs.twimg.com/amplify_video_thumb/2133338091419267072/img/Pfg7uXHC4OrPCozA.jpg" alt="同一间小餐馆拍出几代电影质感" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=marcusyul-725156&amp;lang=zh">同一间小餐馆拍出几代电影质感</a></b><br><sub>Muse Video 2 · @marcusyul · 🔖 92</sub><br>同一位男客和女服务员守着餐馆吧台，画面从五十年代黑白、浓艳彩色、七十年代胶片颗粒一路变到现代特写。作者称这段 30 秒 Muse Video 2 视频只用了一条提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Saccc_c/status/2133363014489592136"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362498531438592/img/1u_BqXLHMR_dBugT.jpg" alt="漫画分镜变成的桌上对决动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=saccc_c-592136&amp;lang=zh">漫画分镜变成的桌上对决动画</a></b><br><sub>Muse Video 2 · @Saccc_c · 🔖 64</sub><br>阳光小院里，老人和少年在桌上推盘对决，下方同步展示黑白漫画分镜。作者先用 Higgsfield 画分镜，再当参考图交给 Muse Video 2，一次生成 30 秒动画，花费约 1.2 美元。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/leaf_sanren/status/2105645639703183753"><img src="https://pbs.twimg.com/amplify_video_thumb/2105645218175557632/img/vTa-8qxPEWbJR06k.jpg" alt="闪光灯下的超近距离真实肤质人像" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-183753&amp;lang=zh">闪光灯下的超近距离真实肤质人像</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 1.5k</sub><br>镜头在极近距离绕着一位年轻女子的脸缓缓移动，偶尔有现场闪光灯亮起。用 Meta 的 Muse 生成，作者在帖子里贴出了按秒分段的中文长提示词。</td>
+<td width="33%" valign="top"><a href="https://x.com/yangleiocx3/status/2106341712100532723"><img src="https://pbs.twimg.com/amplify_video_thumb/2106341470475022336/img/7Mo4N6_abwgtpLq_?format=webp&amp;name=small" alt="烟雨稻田里牵牛少女一镜到底" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangleiocx3-532723&amp;lang=zh">烟雨稻田里牵牛少女一镜到底</a></b><br><sub>Muse Video · @yangleiocx3 · 🔖 116</sub><br>少女举着荷叶挡雨，爬上水牛背仰面躺下，镜头一路升高，拍出整片稻田。Muse 一镜生成，帖里有完整的中文提示词。</td><td width="33%" valign="top"><a href="https://x.com/marcusyul/status/2133338116295725156"><img src="https://pbs.twimg.com/amplify_video_thumb/2133338091419267072/img/Pfg7uXHC4OrPCozA?format=webp&amp;name=small" alt="同一间小餐馆拍出几代电影质感" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=marcusyul-725156&amp;lang=zh">同一间小餐馆拍出几代电影质感</a></b><br><sub>Muse Video 2 · @marcusyul · 🔖 92</sub><br>同一位男客和女服务员守着餐馆吧台，画面从五十年代黑白、浓艳彩色、七十年代胶片颗粒一路变到现代特写。作者称这段 30 秒 Muse Video 2 视频只用了一条提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Saccc_c/status/2133363014489592136"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362498531438592/img/1u_BqXLHMR_dBugT?format=webp&amp;name=small" alt="漫画分镜变成的桌上对决动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=saccc_c-592136&amp;lang=zh">漫画分镜变成的桌上对决动画</a></b><br><sub>Muse Video 2 · @Saccc_c · 🔖 64</sub><br>阳光小院里，老人和少年在桌上推盘对决，下方同步展示黑白漫画分镜。作者先用 Higgsfield 画分镜，再当参考图交给 Muse Video 2，一次生成 30 秒动画，花费约 1.2 美元。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Yobert88ace/status/2130943227817804012"><img src="https://pbs.twimg.com/amplify_video_thumb/2130942939270696960/img/Zs-1mxNmJqk8U4UZ.jpg" alt="有无导演技能，同款动画片头对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yobert88ace-804012&amp;lang=zh">有无导演技能，同款动画片头对比</a></b><br><sub>Muse Video · @Yobert88ace · 🔖 193</sub><br>24 秒的原创片头讲千禧年小城男孩偶遇神秘生物。同样用 Muse 做两版，左边直接生成，右边装开源技能 muse-video-skill；作者认为装技能后运镜更有电影感，但连续性出过错。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/leaf_sanren/status/2105645639703183753"><img src="https://pbs.twimg.com/amplify_video_thumb/2105645218175557632/img/vTa-8qxPEWbJR06k?format=webp&amp;name=small" alt="闪光灯下的超近距离真实肤质人像" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-183753&amp;lang=zh">闪光灯下的超近距离真实肤质人像</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 1.5k</sub><br>镜头在极近距离绕着一位年轻女子的脸缓缓移动，偶尔有现场闪光灯亮起。用 Meta 的 Muse 生成，作者在帖子里贴出了按秒分段的中文长提示词。</td><td width="33%" valign="top"><a href="https://x.com/Yobert88ace/status/2130943227817804012"><img src="https://pbs.twimg.com/amplify_video_thumb/2130942939270696960/img/Zs-1mxNmJqk8U4UZ?format=webp&amp;name=small" alt="有无导演技能，同款动画片头对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yobert88ace-804012&amp;lang=zh">有无导演技能，同款动画片头对比</a></b><br><sub>Muse Video · @Yobert88ace · 🔖 193</sub><br>24 秒的原创片头讲千禧年小城男孩偶遇神秘生物。同样用 Muse 做两版，左边直接生成，右边装开源技能 muse-video-skill；作者认为装技能后运镜更有电影感，但连续性出过错。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -299,7 +299,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/mattshumer_/status/2133332472737787904"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332384225308672/img/VVNJ3eaQQf6yYOnc.jpg" alt="机械虫型战争机器爬过城市高楼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mattshumer_-787904&amp;lang=zh">机械虫型战争机器爬过城市高楼</a></b><br><sub>Muse Video 2 · @mattshumer_ · 🔖 374</sub><br>黑色虫形机器人爬过楼体外墙，近距离展示机械细节，又和蜜蜂似的小无人机对上，还有个蜜蜂骑上机器蚂蚁、被打上“CENSORED”的搞笑镜头。作者说只用一条文字提示词，就在 Higgsfield 上让 Muse Video 2 出了含 20 个切镜的 30 秒成片，花费 1.2 美元。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/mattshumer_/status/2133332472737787904"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332384225308672/img/VVNJ3eaQQf6yYOnc?format=webp&amp;name=small" alt="机械虫型战争机器爬过城市高楼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mattshumer_-787904&amp;lang=zh">机械虫型战争机器爬过城市高楼</a></b><br><sub>Muse Video 2 · @mattshumer_ · 🔖 374</sub><br>黑色虫形机器人爬过楼体外墙，近距离展示机械细节，又和蜜蜂似的小无人机对上，还有个蜜蜂骑上机器蚂蚁、被打上“CENSORED”的搞笑镜头。作者说只用一条文字提示词，就在 Higgsfield 上让 Muse Video 2 出了含 20 个切镜的 30 秒成片，花费 1.2 美元。</td><td width="33%" valign="top"><a href="https://x.com/jarvis11x/status/2105686832063434859"><img src="https://pbs.twimg.com/amplify_video_thumb/2105684402546094081/img/IuGW_2At_IQUBJNv?format=webp&amp;name=small" alt="霓虹雨夜里的一分钟功夫对决" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jarvis11x-434859&amp;lang=zh">霓虹雨夜里的一分钟功夫对决</a></b><br><sub>Muse Video · @jarvis11x · 🔖 86</sub><br>黑衣人与灰蓝长衫的对手在霓虹环绕的雨夜天台上快速拆招。整段 60 秒由 Muse Video 生成，分 6 段写的分镜提示词贴在回复里。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -307,13 +307,16 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/gillesguerraz/status/2133648217438847404"><img src="https://pbs.twimg.com/amplify_video_thumb/2133647724419457024/img/5ChCIDvkmL44hK4M.jpg" alt="同一句台词演出四种情绪的试镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gillesguerraz-847404&amp;lang=zh">同一句台词演出四种情绪的试镜</a></b><br><sub>Muse Video 2 · @gillesguerraz · 🔖 2.3k</sub><br>固定机位的试镜特写：画外的选角导演依次报出自豪、内疚、释然、怀疑，她每次演出对应的情绪，再说同一句三个词的短台词，口型也对得上。Muse Video 2 按帖子里带时间轴的提示词生成 30 秒一镜到底。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/bobolv235824/status/2125565638341263658"><img src="https://pbs.twimg.com/amplify_video_thumb/2125564363046359040/img/9peWw3IL0_JIBabZ.jpg" alt="素颜质感的女生面部特写" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bobolv235824-263658&amp;lang=zh">素颜质感的女生面部特写</a></b><br><sub>Muse Video · @bobolv235824 · 🔖 7.5k</sub><br>竖屏近景拍一位年轻女子的脸，她眼神和角度微微变化，皮肤纹理和碎发清晰可见。用 Muse 生成，评论区放出了长达 3500 词的完整提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/venturetwins/status/2133637348395266115"><img src="https://pbs.twimg.com/amplify_video_thumb/2133636864808718336/img/FnRbmsx7ieOvyBwb.jpg" alt="手机随拍大叔遛卷毛狗" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-266115&amp;lang=zh">手机随拍大叔遛卷毛狗</a></b><br><sub>Muse Video 2 · @venturetwins · 🔖 671</sub><br>竖屏手持画面里，一位大叔在车道上用蓝色牵引绳遛卷毛狗，乍看就是邻居随手拍的手机视频。Muse Video 2 纯文字一次生成。</td>
+<td width="33%" valign="top"><a href="https://x.com/gillesguerraz/status/2133648217438847404"><img src="https://pbs.twimg.com/amplify_video_thumb/2133647724419457024/img/5ChCIDvkmL44hK4M?format=webp&amp;name=small" alt="同一句台词演出四种情绪的试镜" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gillesguerraz-847404&amp;lang=zh">同一句台词演出四种情绪的试镜</a></b><br><sub>Muse Video 2 · @gillesguerraz · 🔖 2.3k</sub><br>固定机位的试镜特写：画外的选角导演依次报出自豪、内疚、释然、怀疑，她每次演出对应的情绪，再说同一句三个词的短台词，口型也对得上。Muse Video 2 按帖子里带时间轴的提示词生成 30 秒一镜到底。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/bobolv235824/status/2125565638341263658"><img src="https://pbs.twimg.com/amplify_video_thumb/2125564363046359040/img/9peWw3IL0_JIBabZ?format=webp&amp;name=small" alt="素颜质感的女生面部特写" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bobolv235824-263658&amp;lang=zh">素颜质感的女生面部特写</a></b><br><sub>Muse Video · @bobolv235824 · 🔖 7.5k</sub><br>竖屏近景拍一位年轻女子的脸，她眼神和角度微微变化，皮肤纹理和碎发清晰可见。用 Muse 生成，评论区放出了长达 3500 词的完整提示词。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/venturetwins/status/2133637348395266115"><img src="https://pbs.twimg.com/amplify_video_thumb/2133636864808718336/img/FnRbmsx7ieOvyBwb?format=webp&amp;name=small" alt="手机随拍大叔遛卷毛狗" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-266115&amp;lang=zh">手机随拍大叔遛卷毛狗</a></b><br><sub>Muse Video 2 · @venturetwins · 🔖 671</sub><br>竖屏手持画面里，一位大叔在车道上用蓝色牵引绳遛卷毛狗，乍看就是邻居随手拍的手机视频。Muse Video 2 纯文字一次生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/OriSilver/status/2133708028155199697"><img src="https://pbs.twimg.com/amplify_video_thumb/2133707257309257728/img/mZBpRbV_3NtGytcw.jpg" alt="UGC 风格的手部拆包装特写" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=orisilver-199697&amp;lang=zh">UGC 风格的手部拆包装特写</a></b><br><sub>Muse Video 2 · @OriSilver · 🔖 980</sub><br>25 秒竖屏短片：戴戒指的手在暖光里展开长纸条、撕开小包装，用 Muse Video 2 做出普通用户随手拍的质感。作者另附一篇讲提示词写法的长文。</td><td width="33%" valign="top"><a href="https://x.com/msjiaozhu/status/2134502568089018453"><img src="https://pbs.twimg.com/amplify_video_thumb/2134502519510573056/img/CWlsE8pmbJHXla6s.jpg" alt="傍晚观景台上的旅行口播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=msjiaozhu-018453&amp;lang=zh">傍晚观景台上的旅行口播</a></b><br><sub>Muse Video 2 · @msjiaozhu · 🔖 748</sub><br>年轻女子对着镜头聊天，转身看暮色中的河景，再回头微笑，人物始终一致，还带台湾腔。Muse Video 2 直出 30 秒，提示词在评论区。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/SUOHA_AI/status/2134569983120212199"><img src="https://pbs.twimg.com/amplify_video_thumb/2134566936260313088/img/vxPf3UHG7JlVZCKM.jpg" alt="街头生活感短片：两代 Muse 对比" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=suoha_ai-212199&amp;lang=zh">街头生活感短片：两代 Muse 对比</a></b><br><sub>Muse Video 2 · @SUOHA_AI · 🔖 408</sub><br>上下对比旧版 Muse Video 和 Muse Video 2：提示词照旧、只换主角，拍一位年轻女生拿着饮料逛小巷。作者觉得新版的长相、穿搭和手里的东西稳得多。</td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/OriSilver/status/2133708028155199697"><img src="https://pbs.twimg.com/amplify_video_thumb/2133707257309257728/img/mZBpRbV_3NtGytcw?format=webp&amp;name=small" alt="UGC 风格的软糖开袋特写" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=orisilver-199697&amp;lang=zh">UGC 风格的软糖开袋特写</a></b><br><sub>Muse Video 2 · @OriSilver · 🔖 980</sub><br>25 秒竖屏短片：戴戒指的手在暖光里打开一袋肌酸软糖，展示背面标签，把三颗软糖叠在指尖，做出普通用户随手拍的质感。用 Muse Video 2 生成，作者另附一篇讲提示词写法的长文。</td><td width="33%" valign="top"><a href="https://x.com/msjiaozhu/status/2134502568089018453"><img src="https://pbs.twimg.com/amplify_video_thumb/2134502519510573056/img/CWlsE8pmbJHXla6s?format=webp&amp;name=small" alt="傍晚观景台上的旅行口播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=msjiaozhu-018453&amp;lang=zh">傍晚观景台上的旅行口播</a></b><br><sub>Muse Video 2 · @msjiaozhu · 🔖 748</sub><br>年轻女子对着镜头聊天，转身看暮色中的河景，再回头微笑，人物始终一致，还带台湾腔。Muse Video 2 直出 30 秒，提示词在评论区。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/7998l201/status/2106557061454803234"><img src="https://pbs.twimg.com/amplify_video_thumb/2106556785331224576/img/ODhqrrJiEZXk56jd?format=webp&amp;name=small" alt="玄关蹲下帮她扣鞋，换来额头一吻" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=7998l201-803234&amp;lang=zh">玄关蹲下帮她扣鞋，换来额头一吻</a></b><br><sub>Muse Video · @7998l201 · 🔖 720</sub><br>她在门口单脚蹦着，高跟鞋的带子怎么也扣不上，男友蹲下帮她扣好，她弯腰亲了他一下。Muse 生成的 10 秒竖屏一镜到底，提示词按男友第一人称来写，中文全文在原帖。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/DDJCXX/status/2134891617249292529"><img src="https://pbs.twimg.com/amplify_video_thumb/2134886410205446145/img/SKCvdouM-47PWwX4.jpg" alt="车内独白：精修版对比瑕疵版" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ddjcxx-292529&amp;lang=zh">车内独白：精修版对比瑕疵版</a></b><br><sub>Muse Video 2 · @DDJCXX · 🔖 198</sub><br>两条都由 Muse Video 2 纯文字生成、说同一句话：左边按常见的高清电影感写法，精致得像广告；右边主动要求瑕疵，昏暗疲惫，像手机随手拍。完整写法见作者长文。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/SUOHA_AI/status/2134569983120212199"><img src="https://pbs.twimg.com/amplify_video_thumb/2134566936260313088/img/vxPf3UHG7JlVZCKM?format=webp&amp;name=small" alt="街头生活感短片：两代 Muse 对比" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=suoha_ai-212199&amp;lang=zh">街头生活感短片：两代 Muse 对比</a></b><br><sub>Muse Video 2 · @SUOHA_AI · 🔖 408</sub><br>上下对比旧版 Muse Video 和 Muse Video 2：提示词照旧、只换主角，拍一位年轻女生拿着饮料逛小巷。作者觉得新版的长相、穿搭和手里的东西稳得多。</td><td width="33%" valign="top"><a href="https://x.com/DDJCXX/status/2134891617249292529"><img src="https://pbs.twimg.com/amplify_video_thumb/2134886410205446145/img/SKCvdouM-47PWwX4?format=webp&amp;name=small" alt="车内独白：精修版对比瑕疵版" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ddjcxx-292529&amp;lang=zh">车内独白：精修版对比瑕疵版</a></b><br><sub>Muse Video 2 · @DDJCXX · 🔖 198</sub><br>两条都由 Muse Video 2 纯文字生成、说同一句话：左边按常见的高清电影感写法，精致得像广告；右边主动要求瑕疵，昏暗疲惫，像手机随手拍。完整写法见作者长文。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/leaf_sanren/status/2116479544127300077"><img src="https://pbs.twimg.com/amplify_video_thumb/2116468567508217856/img/2oPUxlmkmJvSs--v?format=webp&amp;name=small" alt="车里随手自拍般的写实短片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-300077&amp;lang=zh">车里随手自拍般的写实短片</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 184</sub><br>头发乱蓬蓬的绿卫衣男生坐在副驾，对着手机腼腆一笑，窗外街景缓缓后退。作者从抖音视频反推提示词，让 Muse 先出一张故意拍砸的自拍，再图生视频，两段提示词都公开了。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/7998l201/status/2106185393574203745"><img src="https://pbs.twimg.com/amplify_video_thumb/2106184663991820288/img/sTHDJpfetjzlHngP?format=webp&amp;name=small" alt="雨街同撑一把伞的暧昧瞬间" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=7998l201-203745&amp;lang=zh">雨街同撑一把伞的暧昧瞬间</a></b><br><sub>Muse Video · @7998l201 · 🔖 35</sub><br>竖屏手机实拍感镜头：女生挤在同一把伞下，替对方擦掉脸上的雨水，然后笑着跑开。纯文字生成，中文提示词按秒安排动作，并写明镜头和声音。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -321,7 +324,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q.jpg" alt="藏区石板巷里的牦牛与红袍行人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611&amp;lang=zh">藏区石板巷里的牦牛与红袍行人</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>手持镜头跟着一头牦牛和一位红袍行人走进挂满经幡的湿石板小巷，远处是雪山。作者参照抖音热门视频反推提示词，再交给 Muse 生成，帖子里公开了两条完整版本。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q?format=webp&amp;name=small" alt="藏区石板巷里的牦牛与红袍行人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611&amp;lang=zh">藏区石板巷里的牦牛与红袍行人</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>手持镜头跟着一头牦牛和一位红袍行人走进挂满经幡的湿石板小巷，远处是雪山。作者参照抖音热门视频反推提示词，再交给 Muse 生成，帖子里公开了两条完整版本。</td><td width="33%" valign="top"><a href="https://x.com/zhu185178/status/2116558883405853182"><img src="https://pbs.twimg.com/amplify_video_thumb/2116558358933327872/img/h_0Te4n3e2AHTYtP?format=webp&amp;name=small" alt="把《清明上河图》里的宋朝街市拍活" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zhu185178-853182&amp;lang=zh">把《清明上河图》里的宋朝街市拍活</a></b><br><sub>Muse Video · @zhu185178 · 🔖 337</sub><br>码头上扛货的脚夫、人挤人的拱桥、摊贩成排的街市，照着《清明上河图》还原出北宋的市井日常。作者用 Muse 制作。</td><td width="33%" valign="top"><a href="https://x.com/PixelAigc/status/2106621355865133102"><img src="https://pbs.twimg.com/amplify_video_thumb/2106621271597551616/img/Idm18Yi071jFRdvH?format=webp&amp;name=small" alt="唐宴上李白举杯演绎《将进酒》" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pixelaigc-133102&amp;lang=zh">唐宴上李白举杯演绎《将进酒》</a></b><br><sub>Muse Video · @PixelAigc · 🔖 45</sub><br>45 秒写实电影风的《将进酒》：红灯笼下宾客满座，景别不断变化，李白端杯朝夜空敬酒。只用一段简短的中文提示词，交给 Muse 生成。</td>
 </tr>
 </table>
 
@@ -329,7 +332,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv.jpg" alt="按分轨演奏的多机位乐队 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261&amp;lang=zh">按分轨演奏的多机位乐队 MV</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/techhalla/status/2133323010308477261"><img src="https://pbs.twimg.com/media/HZsXFTDWUAAKysv?format=webp&amp;name=small" alt="按分轨演奏的多机位乐队 MV" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=techhalla-477261&amp;lang=zh">按分轨演奏的多机位乐队 MV</a></b><br><sub>Muse Video 2 · @techhalla · 🔖 523</sub><br>一支约 6 分钟的教程视频，以复古郊区风乐队 MV 为例：鼓手、主唱各自跟着分开的音轨演奏演唱，中间穿插家里场景和骑车的孩子。先从一张全员画面做出 8 个机位的起始帧，再用上一段的尾帧接下一段 5 秒片段。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -337,7 +340,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/vastxie/status/2133357152974844198"><img src="https://pbs.twimg.com/amplify_video_thumb/2133356408125239296/img/3OzEI5U2VA7GyKIf.jpg" alt="水墨长镜头：红伞行人过石桥" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vastxie-844198&amp;lang=zh">水墨长镜头：红伞行人过石桥</a></b><br><sub>Muse Video 2 · @vastxie · 🔖 275</sub><br>同一段水墨长镜头，不给参考图，上面是 Muse Video 2（30 秒），下面是 Kling 4.5（45 秒）：红伞行人穿过山崖、石桥和瀑布。提示词全文贴在评论里。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vastxie-844198&amp;lang=zh">水墨长镜头：红伞行人过石桥</a></b><br><sub>Muse Video 2 · @vastxie · 🔖 275</sub><br>同一段水墨长镜头，不给参考图，上面是 Muse Video 2（30 秒），下面是 Kling 4.5（45 秒）：红伞行人穿过山崖、石桥和瀑布。提示词全文贴在评论里。</td><td width="33%" valign="top"><a href="https://x.com/henrydaubrez/status/2133698122790695369"><img src="https://pbs.twimg.com/amplify_video_thumb/2133698005182373888/img/GZAZVM7LoEhy5dtI?format=webp&amp;name=small" alt="旧电器铺里转一整圈回到原点" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=henrydaubrez-695369&amp;lang=zh">旧电器铺里转一整圈回到原点</a></b><br><sub>Muse Video · @henrydaubrez · 🔖 126</sub><br>作者拿自己项目 Junkyard King 的一场戏测试 Muse Video：只给了点唱机一角、店门外景等两三张参考图，镜头就在堆满旧收音机和电视机的铺子里转一整圈回到起始画面，道具和布局从头到尾没走样。</td><td width="33%" valign="top"><a href="https://x.com/voidJan/status/2108198418728595864"><img src="https://pbs.twimg.com/amplify_video_thumb/2108196805137883138/img/EASTDVjoMDJbn0cf?format=webp&amp;name=small" alt="《星月夜》厚涂笔触流动起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=voidjan-595864&amp;lang=zh">《星月夜》厚涂笔触流动起来</a></b><br><sub>Muse Video · @voidJan · 🔖 79</sub><br>梵高画风的村路和屋顶在翻涌的蓝色夜空下流动，最后落到《星月夜》原作上并打出作品信息。作者用 Muse 和一段很短的风格提示词生成。</td>
 </tr>
 </table>
 
@@ -345,7 +348,15 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2133594565752021034"><img src="https://pbs.twimg.com/amplify_video_thumb/2133592769004544001/img/iGPW4bUaKbnD7uKi.jpg" alt="视频模型打样再做成游戏特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kevin_t_ngo-021034&amp;lang=zh">视频模型打样再做成游戏特效</a></b><br><sub>Muse Video 2 · @kevin_t_ngo · 🔖 2.1k</sub><br>传送环电弧、裂开的熔岩方块、蔓延的藤蔓左右对照：左边是 Muse Video 2 快速打的特效样稿，右边是 Astra 6.3 照着做出的游戏可用版本。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2133594565752021034"><img src="https://pbs.twimg.com/amplify_video_thumb/2133592769004544001/img/iGPW4bUaKbnD7uKi?format=webp&amp;name=small" alt="视频模型打样再做成游戏特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kevin_t_ngo-021034&amp;lang=zh">视频模型打样再做成游戏特效</a></b><br><sub>Muse Video 2 · @kevin_t_ngo · 🔖 2.1k</sub><br>传送环电弧、裂开的熔岩方块、蔓延的藤蔓左右对照：左边是 Muse Video 2 快速打的特效样稿，右边是 Astra 6.3 照着做出的游戏可用版本。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 爆款、搞笑与创意特效
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/osu7u/status/2134230798459159003"><img src="https://pbs.twimg.com/amplify_video_thumb/2134230770134953984/img/8SpxrqtifrAQBa8N?format=webp&amp;name=small" alt="女生在雪地里踩出一张大笑脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=osu7u-159003&amp;lang=zh">女生在雪地里踩出一张大笑脸</a></b><br><sub>Muse Video 2 · @osu7u · 🔖 1.6k</sub><br>手机随手拍的质感：女生在公园雪地里用脚画出一张大笑脸，最后摔得仰面躺倒。点子来自一条 Instagram 短视频，作者用 ChatGPT 生成首帧，再用 Muse Video 2 图生视频。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/7998l201/status/2106735739107258714"><img src="https://pbs.twimg.com/amplify_video_thumb/2106735647520399360/img/lqgcTgvEBj1Yun5w?format=webp&amp;name=small" alt="男友视角：热舞女友一头撞上门框" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=7998l201-258714&amp;lang=zh">男友视角：热舞女友一头撞上门框</a></b><br><sub>Muse Video · @7998l201 · 🔖 46</sub><br>全程男友第一视角：女生在温馨卧室里热舞，转着转着撞上门框，捂着额头凑近镜头皱眉抱怨。提示词按节拍分段写好，Muse 一镜到底生成了这 10 秒。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -353,7 +364,7 @@ One continuous shot, no cuts, static locked-off camera. Inside the cozy miniatur
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/genel_ai/status/2119356659877191832"><img src="https://pbs.twimg.com/amplify_video_thumb/2119351277583007744/img/ey5Cp_zQbZU08gBK.jpg" alt="按平面图预演的办公室走位" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-191832&amp;lang=zh">按平面图预演的办公室走位</a></b><br><sub>Muse Video · @genel_ai · 🔖 354</sub><br>女子走进忙碌的开放办公室，上方同步播放固定站位的灰色 Blender 预演。作者让 Muse 按平面图搭预演，用预演首尾帧让 Muse Video 生成实拍风画面，抽帧对照平面图纠偏，人物替换用可灵 4.0。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/genel_ai/status/2119356659877191832"><img src="https://pbs.twimg.com/amplify_video_thumb/2119351277583007744/img/ey5Cp_zQbZU08gBK?format=webp&amp;name=small" alt="按平面图预演的办公室走位" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-191832&amp;lang=zh">按平面图预演的办公室走位</a></b><br><sub>Muse Video · @genel_ai · 🔖 354</sub><br>女子走进忙碌的开放办公室，上方同步播放固定站位的灰色 Blender 预演。作者让 Muse 按平面图搭预演，用预演首尾帧让 Muse Video 生成实拍风画面，抽帧对照平面图纠偏，人物替换用可灵 4.0。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

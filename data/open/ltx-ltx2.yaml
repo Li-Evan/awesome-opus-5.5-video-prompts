@@ -1,0 +1,73 @@
+model: ltx
+source_name: "LTX-2 repository"
+source_url: https://github.com/Lightricks/LTX-2
+license: Apache-2.0
+license_url: https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE
+change_note: "Prompts copied unchanged from the README and the LTX-2 trainer's sample configs (YAML line folds joined). © Lightricks, Apache-2.0: the licence of the code repository; model weights are licensed separately."
+change_note_zh: "提示词原样取自 README 和 LTX-2 训练器的示例配置（YAML 折行已合并）。© Lightricks，Apache-2.0，这是代码仓库的许可证；模型权重另有许可证。"
+prompts:
+  - id: ltx-ltx2-001
+    title: "Man praising a tool straight to camera"
+    title_zh: "对镜头夸“最好用的工具”"
+    category: ugc
+    styles: [photoreal]
+    techniques: [dialogue, soundtrack]
+    note: "Describes the frame first, then sounds and quoted lines in order, down to the sniffs between sentences."
+    note_zh: "先描述画面，再按顺序写声音和台词，连两句话之间的吸鼻声都写上。"
+    url: "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/README.md?plain=1#L59"
+    prompt: |-
+      A medium close-up shot features a Caucasian man with a beard, wearing a green and white baseball cap without any letters on the front, and a light blue shirt over a white t-shirt. He is positioned in the center of the frame, looking intently directly at the camera, his eyes focused on camera. His facial expression is one of deep concentration, with his brow slightly raised. As he looks straight at the camera, a quick sniff sound is heard, and then he speaks with a deep male voice and a satisfied tone, saying, 'I think it's so good.' The camera remains static throughout, maintaining a shallow depth of field, which keeps the man in sharp focus while the background is softly blurred, showing a beige wall behind him. After a brief pause, another short, audible sniff is heard. The man then continues to speak, his voice maintaining the same quality, as he states, 'So good. So good.' He elaborates further, emphasizing his point with a final statement, 'This got to be, it's got to be the best tool I've ever seen.'
+    prompt_zh: |-
+      中近景：一个留胡子的白人男子，戴一顶正面没有任何字样的绿白相间棒球帽，白 T 恤外面套一件浅蓝衬衫。他位于画面中央，专注地直视镜头，眼睛盯着镜头。神情非常专注，眉毛微微挑起。他直视镜头时，传来一声很快的吸鼻声，然后他用低沉的男声、满意的语气说：'I think it's so good.' 全程镜头固定，浅景深，人物清晰、背景柔和虚化，身后能看到一面米色墙。停顿片刻后又传来一声短促清楚的吸鼻声。接着他用同样的声音继续说：'So good. So good.' 他进一步强调，最后说：'This got to be, it's got to be the best tool I've ever seen.'
+  - id: ltx-ltx2-002
+    title: "Working at a desk in a home office"
+    title_zh: "在家办公的书桌一角"
+    category: story
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Action first, light second, then one dedicated sentence listing every sound."
+    note_zh: "先写动作，再写光线，最后单独一句把所有声音列出来。"
+    url: "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L201"
+    prompt: |-
+      A woman with long brown hair sits at a wooden desk in a cozy home office, typing on a laptop while occasionally glancing at notes beside her. Soft natural light streams through a large window, casting warm shadows across the room. She pauses to take a sip from a ceramic mug, then continues working with focused concentration. The audio captures the gentle clicking of keyboard keys, the soft rustle of papers, and ambient room tone with occasional distant bird chirps from outside.
+    prompt_zh: |-
+      一位棕色长发的女子坐在温馨家庭办公室的木书桌前，敲着笔记本电脑，偶尔瞄一眼旁边的笔记。柔和的自然光从大窗户照进来，在房间里投下暖色的影子。她停下来端起陶瓷马克杯喝了一口，然后继续专心工作。声音里有轻轻的键盘敲击声、纸张的沙沙声、房间的环境底噪，偶尔传来窗外远处的鸟鸣。
+  - id: ltx-ltx2-003
+    title: "Chef plating a dish with tweezers"
+    title_zh: "厨师用镊子摆盘"
+    category: launch
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Pairs precise hand movements with matching kitchen sounds."
+    note_zh: "精细的手部动作，配上对得上的后厨声音。"
+    url: "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/t2v_lora.yaml#L208"
+    prompt: |-
+      A chef in a white uniform stands in a professional kitchen, carefully plating a gourmet dish with precise movements. Steam rises from freshly cooked vegetables as he arranges them with tweezers. The stainless steel surfaces gleam under bright overhead lights, and various pots simmer on the stove behind him. The audio features the sizzling of pans, the clinking of utensils against plates, and the ambient hum of kitchen ventilation.
+    prompt_zh: |-
+      一位穿白色厨师服的厨师站在专业厨房里，动作精准地给一道精致菜肴摆盘。他用镊子摆放刚出锅的蔬菜，热气升腾。不锈钢台面在明亮的顶灯下发亮，身后灶台上几口锅正小火炖着。声音里有煎锅的滋滋声、餐具碰盘子的叮当声和厨房排风扇的嗡嗡声。
+  - id: ltx-ltx2-004
+    title: "Stroll along a path in a sunny park"
+    title_zh: "晴天公园里的小路漫步"
+    category: story
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Slow continuous motion plus layered outdoor sound; the repository uses it to validate video-to-video training."
+    note_zh: "舒缓连续的动作，加上一层层户外声音；仓库里用来验证视频到视频训练。"
+    url: "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L221"
+    prompt: |-
+      A man in a casual blue jacket walks along a winding path through a lush green park on a bright sunny afternoon. Tall oak trees line the pathway, their leaves rustling gently in the breeze. Dappled sunlight creates shifting patterns on the ground as he strolls at a relaxed pace, occasionally looking up at the scenery around him. The audio captures footsteps on gravel, birds singing in the trees, distant children playing, and the soft whisper of wind through the foliage.
+    prompt_zh: |-
+      一个穿蓝色休闲夹克的男人，在晴朗的午后沿着郁郁葱葱的公园里一条蜿蜒小路走着。高大的橡树立在路两旁，树叶在微风里轻轻作响。阳光透过树叶在地上投下晃动的光斑，他悠闲地走着，偶尔抬头看看周围的风景。声音里有踩在碎石路上的脚步声、树上的鸟叫、远处孩子的嬉闹和风吹树叶的沙沙声。
+  - id: ltx-ltx2-005
+    title: "Orange tabby watching birds from a windowsill"
+    title_zh: "窗台上盯着小鸟的橘猫"
+    category: social
+    styles: [photoreal]
+    techniques: [soundtrack]
+    note: "Small movements such as ear twitches keep a still subject alive, and the sound stays soft."
+    note_zh: "耳朵抖动这类小动作让静坐的猫活起来，声音保持轻柔。"
+    url: "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/packages/ltx-trainer/configs/v2v_ic_lora.yaml#L232"
+    prompt: |-
+      A fluffy orange tabby cat sits perfectly still on a wooden windowsill, its green eyes intently tracking small birds hopping on a branch just outside the glass. The cat's ears twitch and rotate, following every movement. Warm afternoon light illuminates its fur, creating a soft golden glow. Behind the cat, a cozy living room with a bookshelf and houseplants is visible. The audio features gentle purring, occasional soft meows, muffled bird chirps through the window, and quiet ambient room sounds.
+    prompt_zh: |-
+      一只毛茸茸的橘色虎斑猫一动不动地坐在木窗台上，绿眼睛紧盯着玻璃外树枝上蹦跳的小鸟。猫耳朵不时抖动、转向，跟着小鸟的每一个动作。午后暖光照在它的毛上，泛出柔和的金色。猫身后是一间有书架和绿植的温馨客厅。声音里有轻轻的呼噜声、偶尔的小声喵叫、隔着窗户闷闷的鸟鸣和安静的室内环境声。

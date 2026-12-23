@@ -1,37 +1,211 @@
 entries:
-- id: nrqa__-654990
+- id: kellyeld-041630
   model: pika
-  version: H3 Flex
-  category: story
-  mode: refs
-  access: partial
-  title: Masquerade assassination thriller built from character sheets
-  title_zh: 靠角色设定图拍出的舞会刺杀短片
-  url: https://x.com/nrqa__/status/2115867448897654990
-  author: nrqa__
-  author_name: Nelly;
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Red assemblage insects and faces morph in sequence
+  title_zh: 红色拼贴装置里昆虫变人脸
+  url: https://x.com/kellyeld/status/2013277289862041630
+  author: kellyeld
+  author_name: Kelly Boesch🏳️‍🌈
   platform: x
-  date: '2026-10-29'
-  description: A masked ballroom dance ends in a quiet assassination, framed by a foggy park bench and a gilded revolving door. Every shot came from Pika H3 Flex reference-to-video, in 15-second takes at 768p that mostly rendered within a minute.
-  description_zh: 假面舞会上一场悄无声息的刺杀，前后是雾夜公园的长椅和金色旋转门。全片用 Pika H3 Flex 的参考图生视频完成，每段 15 秒、768p，多数一分钟内出片。
-  craft: Make grey-backdrop character sheets, write each clip as a shot list that cuts about every two seconds, and reveal the face only in close-ups so identity holds.
-  craft_zh: 先做灰底角色设定图，提示词按分镜表写、约两秒一切，远景只拍背影、脸只在特写里出现，人物才不走样。
+  date: '2026-01-19'
+  description: 'A concept reel for a Carl Jung video: textured red mixed-media panels of insects and a face shift into one another through Pika keyframes, set to a Suno track called Transformation.'
+  description_zh: 为荣格主题视频做的另一版概念：红色综合材料画板上的昆虫与人脸靠 Pika 关键帧依次变化，配乐是 Suno 生成的《Transformation》。
+  craft: Keep one framing and palette across keyframes so the morphs read as a single artwork evolving.
+  craft_zh: 各关键帧保持同样的构图和配色，变形看起来就像一件作品在生长。
   styles:
-  - photoreal
+  - surreal
   techniques:
-  - dialogue
-  - multishot
-  - reference
-  - soundtrack
+  - keyframes
+  - transition
+  tools:
+  - suno
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2013277125663424513/img/ZNqGM4g7Hf2v7Cpa.jpg
+    video: https://video.twimg.com/amplify_video/2013277125663424513/vid/avc1/320x320/e1Tq6nxJpzvYm2wr.mp4?tag=21
+    duration: 138
+    width: 1440
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2013277125663424513/vid/avc1/720x720/qVJHDFg3lQWY5UFa.mp4?tag=21
+  metrics:
+    bookmarks: 304
+    likes: 1146
+    views: 33047
+- id: kellyeld-457690
+  model: pika
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Surreal painted portraits morph with fish and birds
+  title_zh: 超现实彩妆肖像与鱼鸟接力变身
+  url: https://x.com/kellyeld/status/2017975296998457690
+  author: kellyeld
+  author_name: Kelly Boesch🏳️‍🌈
+  platform: x
+  date: '2026-02-01'
+  description: 'A Pika keyframe video for the creator''s own song, with self-written lyrics and Suno music: a centred sitter keeps changing face paint and headgear while fish and birds join in.'
+  description_zh: 作者自己填词、Suno 作曲，再用 Pika 关键帧做成 MV：居中的人像不断换脸妆、换头饰，身边的鱼和鸟也跟着登场。
+  craft: Keep one centred portrait framing across keyframes so every costume change reads as a morph.
+  craft_zh: 关键帧都用同一个居中构图，换装换景看起来就是连续变形。
+  styles:
+  - surreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - suno
   quality: 4
   media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2115867138900836352/img/8E4zrYW0Gjz9LJMH.jpg
-    video: https://video.twimg.com/amplify_video/2115867138900836352/vid/avc1/476x270/FCDHSu0rlmiVPLGV.mp4?tag=29
-    duration: 62
-    width: 1906
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2017975067175706624/img/VeUTUp-Wld5NBPIZ.jpg
+    video: https://video.twimg.com/amplify_video/2017975067175706624/vid/avc1/480x270/3ui2h3l9vXdnqI_z.mp4?tag=21
+    duration: 179
+    width: 1920
     height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2115867138900836352/vid/avc1/1270x720/6vvQxiwdpJdpWz8x.mp4?tag=29
+    video_hd: https://video.twimg.com/amplify_video/2017975067175706624/vid/avc1/1280x720/PHcA_zS3c8xX8U_O.mp4?tag=21
   metrics:
-    bookmarks: 18
-    likes: 157
-    views: 94212
+    bookmarks: 120
+    likes: 781
+    views: 17203
+- id: kellyeld-725525
+  model: pika
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Walkers Cross a City of Stacked Floating Rooms
+  title_zh: 行人穿过层叠盒子堆成的怪城
+  url: https://x.com/kellyeld/status/2032453281180725525
+  author: kellyeld
+  author_name: Kelly Boesch🏳️‍🌈
+  platform: x
+  date: '2026-03-13'
+  description: A three-minute music video where small figures walk streets lined with stacked rooms that break into a rocky path over a grey void. Midjourney images were animated with Pika keyframes for a song reworked in Suno.
+  description_zh: 三分钟 MV：小人走在房间层层堆叠的街道上，城市慢慢碎成灰色虚空里的一条岩石路。图片用 Midjourney，动画靠 Pika 关键帧，歌曲在 Suno 里重新做过。
+  craft: Keep figures walking forward through every keyframe, giving a steady thread while the world keeps changing around them.
+  craft_zh: 让小人在每个关键帧里都往前走，场景怎么变，都有一条稳定的动线串着。
+  styles:
+  - surreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - midjourney
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2032453042344460288/img/g-7pUXzoespuaOEy.jpg
+    video: https://video.twimg.com/amplify_video/2032453042344460288/vid/avc1/480x270/-5rj1tqMLdtPc77j.mp4?tag=21
+    duration: 189
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2032453042344460288/vid/avc1/1280x720/kIIiF5czk6i1qICv.mp4?tag=21
+  metrics:
+    bookmarks: 52
+    likes: 267
+    views: 12386
+- id: yt-t37_nxs_qqw
+  model: pika
+  version: '2.1'
+  category: story
+  mode: image
+  access: none
+  title: A Lone Android Witnesses Planets' Final Hours
+  title_zh: 孤独机器人记录星球末日
+  url: https://www.youtube.com/watch?v=T37_nxS_qQw
+  author: Director Dave Clark
+  handle: Afraid2Sleep
+  author_name: Director Dave Clark
+  platform: youtube
+  date: '2025-01-29'
+  description: A two-minute sci-fi short about a solitary android that travels from world to world collecting what remains of civilisations right before cosmic disasters. Dave Clark built it with Midjourney and Pika 2.1.
+  description_zh: 约两分钟的科幻短片：一台机器人赶在宇宙灾难降临前穿梭各个星球，记录文明最后的数据。作者用Midjourney和Pika 2.1制作。
+  craft: Set a tiny lone figure against huge skies and blasts to convey scale and solitude.
+  craft_zh: 让渺小的孤影对着巨大的天幕和爆炸，尺度感和孤独感一起出来。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/T37_nxS_qQw/maxresdefault.jpg
+    duration: 134
+    width: 1920
+    height: 1080
+  metrics:
+    views: 7495
+- id: yt-6c-k6m2th90
+  model: pika
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Faceless DJs Trail Neon Light in Keyframe MV
+  title_zh: 蒙面DJ拖出霓虹光轨的MV
+  url: https://www.youtube.com/watch?v=6C-K6M2TH90
+  author: Kelly Boesch AI Art
+  handle: kellyeld2323
+  author_name: Kelly Boesch AI Art
+  platform: youtube
+  date: '2025-09-15'
+  description: Masked DJ figures in bright clothes melt into streaks of colour over their turntables. Midjourney stills were animated with Pika's keyframe feature, Pikaframes, and set to a Suno track.
+  description_zh: 几位戴面罩的DJ在唱盘后化成一道道彩色光轨。静帧用Midjourney生成，再用Pika的关键帧功能Pikaframes做动画，配Suno生成的歌曲。
+  craft: Animate between keyframes and let long colour trails carry the rhythm from figure to figure.
+  craft_zh: 在关键帧之间做动画，用长长的彩色拖尾带出节奏。
+  styles:
+  - surreal
+  - cg3d
+  techniques:
+  - keyframes
+  tools:
+  - midjourney
+  - suno
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/6C-K6M2TH90/maxresdefault.jpg
+    duration: 131
+    width: 1920
+    height: 1080
+  metrics:
+    views: 249353
+- id: yt-jsxineqdona
+  model: pika
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: First Love and Its Fading, in Film Frames
+  title_zh: 热恋渐渐褪色的胶片爱情短片
+  url: https://www.youtube.com/watch?v=JSxINEqDOnA
+  author: Julie Wieland
+  handle: JulieWDesign
+  author_name: Julie Wieland
+  platform: youtube
+  date: '2023-08-22'
+  description: The short follows the giddy start of a relationship and the moment its colour drains away, told through filmic portraits. Julie Wieland made it using Midjourney, Pika and Premiere.
+  description_zh: 短片讲一段恋情从甜得发亮到慢慢褪色，用胶片质感的人像画面串起来。作者用Midjourney、Pika Labs和Premiere制作。
+  craft: Shift from warm colour to black-and-white to mark where the relationship cools.
+  craft_zh: 用暖色转黑白来标记感情降温的节点。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/JSxINEqDOnA/maxresdefault.jpg
+    duration: 105
+    width: 1920
+    height: 1080
+  metrics:
+    views: 20225

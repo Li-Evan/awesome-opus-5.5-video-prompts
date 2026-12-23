@@ -114,6 +114,7 @@ prompts:
     title: "Pig splashing in a farm mud pond"
     title_zh: "农场泥塘里扑腾的猪"
     category: social
+    mode: image
     styles: [photoreal]
     techniques: [reference]
     note: "Image-to-video prompt that restates the frame, then adds splashes and ripples for motion."

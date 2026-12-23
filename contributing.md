@@ -11,19 +11,21 @@ A case qualifies when all of these are true:
 1. **It is the creator's own post** (X, Reddit, Bilibili, YouTube, 小红书, LINUX DO, or their own page) and the video plays there.
 2. **The model is stated** in the post, its thread, or the creator's replies. Guessing from the look is not enough.
 3. **It is worth studying**: a striking result, a clear technique, or a useful workflow.
-4. **It is not an ad, engagement bait ("comment to get the prompt"), or spam.** No deepfakes of real people, no lookalikes of copyrighted characters, nothing NSFW.
+4. **It is not an ad, engagement bait or spam.** Not accepted: posts that are themselves a paid partnership or sponsored, sell a membership or reseller, lead with a price or discount code, carry a sign-up or referral link, or ask you to comment or DM for the prompt. Real work is still welcome when the creator adds a promo or referral link in a reply, or posts it under a maker's creator program (tags like `#KlingAICPP`); the card says so. Demos from a model's maker, whether posted by the company or its staff, are welcome and labelled *maker demo*. No deepfakes of real people, no lookalikes of copyrighted characters, nothing NSFW.
 
 Not accepted: other people's lists, galleries, and prompt directories (link the creator's post instead; the build fails on known aggregators), and anything that leaks API keys or private data.
 
 ## Prompts
 
 - **Your own work:** include the full prompt verbatim (`access: full`).
-- **Openly licensed prompts** (model makers' docs under CC BY, MIT, Apache…): add them to `data/open/` with the source and license.
+- **Openly licensed prompts** (model makers' docs under CC BY, MIT, Apache…): add them to `data/open/` with the source and license, then run `uv run scripts/sync_licenses.py` to keep a copy of the license text in `licenses/`.
 - **Someone else's post:** do not copy their prompt here. Set `access: post` (the prompt is in their post) or `access: none`, and describe the method in your own words in `craft`.
+- **Creators** can add their own prompt with the [author form](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=add-prompt.yml).
+- **Rewrites:** `data/remix.yaml` holds prompts we wrote from a video's frames, keyed by case id. They are always shown as ours and untested, never as the creator's. No real people, brands or franchise characters.
 
 ## How to add a case
 
-Everything under `README*.md`, `models/`, `prompts/`, `guide/`, `zh-CN/`, `index.html`, `llms.txt`, `sitemap.xml`, `site/data.json` and `site/prompts.json` is generated. Do not edit it by hand.
+Everything under `README*.md`, `models/`, `prompts/`, `guide/`, `zh-CN/`, `m/`, `index.html`, `llms.txt`, `sitemap.xml`, `feed.xml`, `site/data.json` and `site/prompts.json` is generated. Do not edit it by hand.
 
 1. Add an entry to `data/cases/<model>.yaml` (model slugs are in [`data/models.yaml`](data/models.yaml); categories, looks, techniques and input modes are in [`data/taxonomy.yaml`](data/taxonomy.yaml)).
 
@@ -73,6 +75,12 @@ Don't want to edit YAML? [Open an issue](https://github.com/Li-Evan/awesome-opus
 ## New or updated models
 
 Models live in [`data/models.yaml`](data/models.yaml): version, specs, where to use it, and a short prompting guide. Check every number against the maker's own pages and link the official guide. Mark discontinued models `status: retired` instead of deleting them.
+
+A case that shows the same prompt on several models lists the others in `also`, for example `also: [kling, veo]`, so filtering by any of them finds it.
+
+The model picker reads [`data/specs.yaml`](data/specs.yaml): change it together with the profile, and leave a field out when the maker does not state it.
+
+Camera moves, shot sizes and angles live in [`data/moves.yaml`](data/moves.yaml); each `id` has a small animation in `site/template.html`. Its `q` is one word or a synonym group from [`data/taxonomy.yaml`](data/taxonomy.yaml), which is how the site counts real examples.
 
 ## Same prompt, different video
 

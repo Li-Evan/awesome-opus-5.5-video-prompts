@@ -205,6 +205,8 @@ entries:
     views: 25443
   techniques:
   - compare
+  also:
+  - kling
 - id: aifreak_tool-359951
   model: runway
   version: '4.5'
@@ -220,6 +222,8 @@ entries:
   date: '2026-01-22'
   description: A cartoon tortoise with a little bird sidekick rides a cloud between brick towers hanging in the sky. The creator tried Runway Gen-4.5 right at release and felt the 3D animation was close to cinema quality.
   description_zh: 一只黄色卡通乌龟趴在云朵上飞行，身边跟着小鸟伙伴，红砖塔楼悬在云海间。作者在 Runway Gen-4.5 一发布就试用，觉得画质已经接近动画电影。
+  craft: 'Animate one still of the tortoise with a single prompt that lists its actions in order: fly, lift the goggles, spot a pursuer, then speed away.'
+  craft_zh: 让一张乌龟静图动起来，只用一条提示词按顺序写清它要做的事：飞行、掀起护目镜、发现后面的追兵、加速逃走。
   styles:
   - cg3d
   quality: 3
@@ -234,3 +238,456 @@ entries:
     bookmarks: 53
     likes: 156
     views: 16135
+- id: rayisdoingfilm-353784
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: partial
+  title: Drawn red path guides a forest creature
+  title_zh: 画条红线指挥森林小精灵走位
+  url: https://x.com/rayisdoingfilm/status/1951644970785353784
+  author: rayisdoingfilm
+  author_name: Ray (movie arc)
+  platform: x
+  date: '2025-08-02'
+  description: Runway Aleph reworks a source video so the creature travels along a red motion path drawn on an added sketch image. The short prompt is in the replies.
+  description_zh: 给 Runway Aleph 一段原视频，再附一张画了红线的草图，小生物就沿着红线走位；提示词很短，放在回复里。
+  craft: 'Pass directions as an extra image: sketch the route and tell the video editor to follow it.'
+  craft_zh: 把走位直接画在图上当指令，让模型照着线走。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1951644029541564416/img/h6ebB0ZxXq_GW4P-.jpg
+    video: https://video.twimg.com/amplify_video/1951644029541564416/vid/avc1/480x270/oaIkADEEUK3n-iSn.mp4?tag=21
+    duration: 35
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/1951644029541564416/vid/avc1/1280x720/k10DjLYvoUa9O9jn.mp4?tag=21
+  metrics:
+    bookmarks: 329
+    likes: 356
+    views: 47513
+- id: ofaleco-019427
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: partial
+  title: Aleph restyles two park clips with one-line prompts
+  title_zh: 两段公园实拍，一句话换出八种场景
+  url: https://x.com/oFaleco/status/1950133789407019427
+  author: oFaleco
+  author_name: oFaléco
+  platform: x
+  date: '2025-07-29'
+  description: 'Early-access Runway Aleph tests sit above their source clips with the text used: a man strolling and a man on a bench are each restyled four ways. The results range from a thunderstorm, snow, sunset and spring flowers to a psychedelic world, a wrecked city and a war scene.'
+  description_zh: 作者抢先试用 Runway Aleph，视频上半是改后画面和指令，下半是原片：老人散步和男子坐长椅两段实拍，各换了四种场景。有雷雨、雪景、夕阳、春日花丛，也有迷幻世界、废墟和战火。
+  craft: Keep the original framing and subject, and rebuild the world around them with one short instruction.
+  craft_zh: 保留原片的机位和人物，只用一句话把周围的世界换掉。
+  styles:
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1950133268713517056/img/SN8UghFGDG0vS57w.jpg
+    video: https://video.twimg.com/amplify_video/1950133268713517056/vid/avc1/320x426/8GTCcgAcFCkJ0UlY.mp4?tag=21
+    duration: 40
+    width: 1440
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1950133268713517056/vid/avc1/720x960/UIGGRGWVdo8qPJGc.mp4?tag=21
+  note: The creator is in Runway's Creative Partners Program.
+  note_zh: 作者是 Runway Creative Partners 计划成员。
+  metrics:
+    bookmarks: 156
+    likes: 290
+    views: 18758
+- id: simeonnz-037036
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: post
+  title: Marked-Up First Frame Adds Underwater Smoke Plumes
+  title_zh: 首帧画标注，给水下镜头加彩色烟团
+  url: https://x.com/simeonnz/status/1953058182450037036
+  author: simeonnz
+  author_name: aroha
+  platform: x
+  date: '2025-08-06'
+  description: Runway Aleph adds purple and orange plumes to footage of a diver seated before a sunken structure, following instructions drawn on the first frame. The marked frame and original clip are in the replies.
+  description_zh: 潜水者坐在水下遗迹前，Runway Aleph 照着画在首帧上的标注，往原片里加进紫色和橙色的烟团。标注图和原片在回复里。
+  craft: Draw the effects onto the first frame, point the text prompt at that image and ask it to leave the opening frames untouched.
+  craft_zh: 把想要的特效直接画在首帧上，文字提示词指向这张图，并要求开头几帧保持原样。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - keyframes
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1953057265663320064/img/mKfKFSlpCOMAU3W6.jpg
+    video: https://video.twimg.com/amplify_video/1953057265663320064/vid/avc1/480x270/jdeAX62wWx8pWKDk.mp4?tag=21
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1953057265663320064/vid/avc1/1280x720/uo6cMoC-p8fCBSEf.mp4?tag=21
+  metrics:
+    bookmarks: 110
+    likes: 145
+    views: 28095
+- id: jerrod_lew-566134
+  model: runway
+  version: Aleph 2
+  category: remix
+  mode: video
+  access: none
+  title: One skateboard move carried across swapped worlds
+  title_zh: 一段滑板动作换了几个世界
+  url: https://x.com/jerrod_lew/status/2058291000561566134
+  author: jerrod_lew
+  author_name: Jerrod Lew
+  platform: x
+  date: '2026-05-23'
+  description: 'The same skateboarder glides down a sunset highway, past big cats on a forest road and over the sea on a glowing hoverboard. The creator explains Aleph 2 can edit from any frame: Nano Banana 2 redraws that frame and the change is applied to the whole clip.'
+  description_zh: 同一个滑板女孩，先滑在黄昏的公路上，又在林间小路上被猛兽尾随，还踩着发光悬浮板掠过海面。作者说 Aleph 2 可以从任意一帧改起：先用 Nano Banana 2 按提示词重画这一帧，再把改动套到整段视频上。
+  craft: Edit one still frame first, then propagate it through the clip so the original motion survives.
+  craft_zh: 先改好其中一帧画面，再把改动套到整段视频上，原有动作就能保住。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2058290945796517888/img/T6zMrWqENzvkUpOK.jpg
+    video: https://video.twimg.com/amplify_video/2058290945796517888/vid/avc1/480x270/LSI1jbprMfnntCaU.mp4?tag=14
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2058290945796517888/vid/avc1/1280x720/Y97lLJrnjculH_1u.mp4?tag=14
+  metrics:
+    bookmarks: 29
+    likes: 104
+    views: 6708
+- id: yt-gw34giogl4g
+  model: runway
+  version: '4'
+  category: story
+  mode: image
+  access: none
+  title: Shot-reverse-shot talk between two consistent sci-fi characters
+  title_zh: 科幻餐吧里的双人正反打对话戏
+  url: https://www.youtube.com/watch?v=gW34giOGl4g
+  author: Director Dave Clark
+  handle: Afraid2Sleep
+  author_name: Director Dave Clark
+  platform: youtube
+  date: '2025-04-12'
+  description: A man and a woman talk across a table in a teal-lit sci-fi canteen, covered like a live-action scene with a two-shot, close-ups and over-the-shoulders. ChatGPT helped plan the shots, Veo and Runway Gen-4 turned stills into video, and Dreamina or OmniHuman handled lip sync.
+  description_zh: 一男一女在青绿灯光的科幻餐吧里隔桌交谈，像实拍一样用双人、特写和过肩镜头来回覆盖。分镜靠 ChatGPT 帮忙设计，Runway Gen-4 和 Veo 做图生视频，对口型用 Dreamina 或 OmniHuman。
+  craft: Plan full scene coverage (two-shot, over-the-shoulder, close-up) before generating, so an AI dialogue cuts like real filmmaking.
+  craft_zh: 生成前先按实拍的机位覆盖列好分镜（双人、过肩、特写），AI 对话戏剪起来才像电影。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - dialogue
+  - reference
+  tools:
+  - veo
+  - higgsfield
+  - magnific
+  - elevenlabs
+  - davinci
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/gW34giOGl4g/maxresdefault.jpg
+    duration: 44
+    width: 1920
+    height: 1080
+  metrics:
+    views: 4270
+- id: diesol-564295
+  model: runway
+  version: '4.5'
+  category: worlds
+  mode: image
+  access: none
+  title: Alternate 1984 Mars Bathed in Orange Haze
+  title_zh: 平行时空里的1984年火星
+  url: https://x.com/Diesol/status/2015465756482564295
+  author: Diesol
+  author_name: Dave Clark
+  platform: x
+  date: '2026-01-25'
+  description: 'A two-minute piece of retro-future Mars world-building: wrecked hulls, crews in rock tunnels and lone figures crossing red dust. Diesol animated the stills with Runway''s Gen-4.5.'
+  description_zh: 约两分钟的复古未来火星世界观短片：坠毁的飞船残骸、岩洞里的小队、红色尘雾中独行的人影。作者用Runway Gen-4.5把静帧做成动态。
+  craft: Hold one burnt-orange palette and backlit haze across every shot so a new world feels coherent.
+  craft_zh: 全片统一焦橙色调和逆光尘雾，新世界的质感一下就立住了。
+  styles:
+  - photoreal
+  - retro
+  - cyber
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - nano-banana
+  - davinci
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2015465267791327232/img/Qm7wqkf7ZM799_VU.jpg
+    video: https://video.twimg.com/amplify_video/2015465267791327232/vid/avc1/480x270/GUdVoZBWGlAayjye.mp4?tag=21
+    duration: 124
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2015465267791327232/vid/avc1/1280x720/Ddftd8JgA_nUHKrK.mp4?tag=21
+  metrics:
+    bookmarks: 101
+    likes: 259
+    views: 18802
+- id: tomlikesrobots-952347
+  model: runway
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Anime Girl Fades from a Sunlit Street
+  title_zh: 阳光街道上慢慢消失的少女
+  url: https://x.com/TomLikesRobots/status/2015202621728952347
+  author: TomLikesRobots
+  author_name: TomLikesRobots🤖
+  platform: x
+  date: '2026-01-24'
+  description: A short anime story called Missing, where a girl with a bob walks a quiet sunny street and slowly turns translucent. Keyframes were built from a single image with Nano Banana, animated in Runway Gen-4.5 and scored with Suno.
+  description_zh: 动画短片《Missing》：短发少女走在安静的阳光街道上，身影渐渐变得透明。作者从一张图出发，用Nano Banana生成关键帧，再用Runway Gen-4.5做成动态，配乐用Suno。
+  craft: Convey loss by letting the character turn see-through inside an otherwise ordinary sunny frame.
+  craft_zh: 画面一切如常，只让人物渐渐透明，失落感就出来了。
+  styles:
+  - anime
+  techniques:
+  - reference
+  - soundtrack
+  tools:
+  - nano-banana
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2015201026446385152/img/Imz_X76VFlVMxKt1.jpg
+    video: https://video.twimg.com/amplify_video/2015201026446385152/vid/avc1/480x270/shLYX0_Y-4NXmu3l.mp4?tag=21
+    duration: 52
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2015201026446385152/vid/avc1/1280x720/4YIXFRTpPBeAYaAT.mp4?tag=21
+  metrics:
+    bookmarks: 20
+    likes: 45
+    views: 6302
+- id: coffeevectors-462178
+  model: runway
+  version: Act Two
+  category: remix
+  mode: video
+  access: none
+  title: Phone Face Acting Drives a Veo 3 Scene
+  title_zh: 手机表演驱动Veo场景里的角色
+  url: https://x.com/CoffeeVectors/status/1947346043529462178
+  author: CoffeeVectors
+  author_name: CoffeeVectors
+  platform: x
+  date: '2025-07-21'
+  description: 'A Veo 3 shot of a woman in a red-lit corridor gets a new performance: Runway Act Two maps the creator''s own iPhone face close-up onto her, and ElevenLabs swaps the voice. The original clip is shown for comparison.'
+  description_zh: Veo 3生成的红光走廊场景里，女角色的脸部表演换成了作者用iPhone自拍的特写，由Runway Act Two驱动，声音经ElevenLabs变声，并附原片对照。
+  craft: Let the video model handle set, blocking and ambient sound, then use performance transfer to direct the line delivery.
+  craft_zh: 场景、走位和环境声交给视频模型，台词节奏和表演用动作迁移来精调。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - dialogue
+  tools:
+  - veo
+  - elevenlabs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1947345831360598016/img/74FczGku92pCZT8q.jpg
+    video: https://video.twimg.com/amplify_video/1947345831360598016/vid/avc1/314x270/5hmoR7IeyiYoAkvn.mp4?tag=21
+    duration: 30
+    width: 1920
+    height: 1650
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/1947345831360598016/vid/avc1/836x720/BMkKSV8dspQAtcKS.mp4?tag=21
+  metrics:
+    bookmarks: 397
+    likes: 514
+    views: 30097
+- id: martinnebelong-268674
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: partial
+  title: Rough 3D sculpt becomes a photoreal fisherman mini-story
+  title_zh: 手捏雕塑变身写实老渔夫小故事
+  url: https://x.com/MartinNebelong/status/1951684278951268674
+  author: MartinNebelong
+  author_name: Martin Nebelong
+  platform: x
+  date: '2025-08-02'
+  description: Runway Aleph reshapes one of the creator's rough Dreams sculpts into a jungle elder, then a storm-tossed fisherman who later turns up on a motel TV and in a dockside interview, with captions narrating each change. The first two versions play beneath the original for comparison, Sora video-to-video cleans up detail, and the creator's reply credits Runway Act-Two for the lip-sync.
+  description_zh: 作者把自己在 Dreams 里捏的粗雕塑交给 Runway Aleph，改成丛林老人，再改成风浪里的渔夫，随后他出现在汽车旅馆的电视上、在码头接受采访，画面字幕逐段交代变化。前两版和原雕塑上下对照，细节用 Sora 视频到视频补过，作者在回复里说口型是用 Runway Act-Two 做的。
+  craft: Lock pose and framing with a rough 3D sculpt, move the character through new scenes with short edit instructions, then run a second video-to-video pass just for detail.
+  craft_zh: 先用粗雕塑锁定姿势和构图，再用短指令让同一角色换场景，最后单独走一遍视频到视频补细节。
+  styles:
+  - photoreal
+  - cg3d
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1951684185287979008/pu/img/aMtK4WlRyJ1JQOKc.jpg
+    video: https://video.twimg.com/ext_tw_video/1951684185287979008/pu/vid/avc1/320x426/qN_Hsg7Fnp_UIAeY.mp4?tag=12
+    duration: 25
+    width: 1080
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/1951684185287979008/pu/vid/avc1/720x960/0YT121Bm9MCdhJqc.mp4?tag=12
+  metrics:
+    bookmarks: 23
+    likes: 71
+    views: 21000
+- id: yt-zt--pv0gmf8
+  model: runway
+  version: '4.5'
+  category: social
+  mode: text
+  access: none
+  title: Voice memo becomes a giant river eel comedy
+  title_zh: 一段语音备忘录变成河中巨鳗喜剧
+  url: https://www.youtube.com/watch?v=zT--pV0gMf8
+  author: daito manabe
+  handle: daito
+  author_name: daito manabe
+  platform: youtube
+  date: '2026-05-21'
+  description: From one iPhone voice memo plus a brief request, Codex with custom skills wrote the script, ran Runway Gen-4.5 through its API, added Japanese subtitles and uploaded a one-minute comedy with no shot-by-shot editing. Night fishermen and an enormous eel-like fish set up a deadpan joke about a Nakameguro delicacy served at a formal dinner.
+  description_zh: 只给了一段 iPhone 语音和一句要求，Codex 配合自定义技能写脚本、调用 Runway Gen-4.5 接口生成画面、压上日语字幕再传到 YouTube，全程没有逐镜头手剪。片子从夜里河道捕鱼和水中巨鳗讲起，最后落到一桌人一本正经品尝“中目黑产”美味的冷笑话。
+  craft: Let an agent own the whole chain, splitting each 15-second scene into the 10- and 5-second clips the API allows and then stitching and checking the file itself.
+  craft_zh: 把整条链路交给智能体：按接口支持的时长把每场 15 秒拆成 10 秒和 5 秒两段生成，再让它自己拼接、检查成片。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - multishot
+  tools:
+  - codex
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/zT--pV0gMf8/maxresdefault.jpg
+    duration: 60
+    width: 1920
+    height: 1080
+  metrics:
+    views: 666
+- id: yt-eosthymv8xs
+  model: runway
+  version: Aleph
+  category: remix
+  mode: video
+  access: none
+  title: Masked driver short grown from one stock shot
+  title_zh: 一个素材镜头扩出蒙面司机短片
+  url: https://www.youtube.com/watch?v=eOsTHYMv8xs
+  author: Sachin Shrestha
+  handle: noizfactory
+  author_name: Sachin Shrestha
+  platform: youtube
+  date: '2025-07-29'
+  description: Only the opening street view is Pexels stock; Runway Aleph generated what follows, including a black SUV in heavy rain, a masked figure at the wheel, a drive-through speaker and a bespectacled driver at dusk. The creator calls it a first version and sees the method helping with rough cuts and VFX planning.
+  description_zh: 只有开头的街景是 Pexels 素材，之后雨中的黑色 SUV、蒙面司机、快餐车道的点餐机和黄昏里戴眼镜的司机，都由 Runway Aleph 生成。作者说这只是初版，认为这种做法适合做粗剪和特效预演。
+  craft: Use one ordinary stock shot as the seed and have Aleph invent the following angles, a fast way to rough out a sequence before any real shoot.
+  craft_zh: 拿一个普通素材镜头起头，让 Aleph 接着生成后续机位，不用实拍就能先拼出一版预演。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/eOsTHYMv8xs/maxresdefault.jpg
+    duration: 66
+    width: 1920
+    height: 1080
+  metrics:
+    views: 5885
+- id: yt-yzefgqg2ou8
+  model: runway
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Veiled woman in a black desert turns vengeful
+  title_zh: 黑色荒漠里披纱女子的无声复仇
+  url: https://www.youtube.com/watch?v=yZefgqg2OU8
+  author: Alex Naghavi
+  handle: AlexNaghavi
+  author_name: Alex Naghavi
+  platform: youtube
+  date: '2025-04-28'
+  description: A 48-hour Runway Gen:48 contest entry, this dialogue-free short sets a lavish banquet in a black desert and follows a veiled woman whose endless giving turns into revenge. Visuals used Midjourney and Runway, with sound by Dan Taplin, and it took a People's Choice honor.
+  description_zh: 为 Runway Gen:48 比赛在 48 小时内赶出的无对白短片：黑色荒漠里摆开一桌盛宴，一直在付出的披纱女子最终走向复仇。画面用 Midjourney 和 Runway 制作，声音由 Dan Taplin 负责，拿到了比赛的观众票选荣誉。
+  craft: Pair one veiled figure with a still-life feast, then swing the palette from slate grey to saturated red so the turn reads without dialogue.
+  craft_zh: 让一个披纱人物配一桌静物盛宴，再把色调从冷灰转到浓红，不靠台词也能看出情绪反转。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - multishot
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/yZefgqg2OU8/maxresdefault.jpg
+    duration: 123
+    width: 1920
+    height: 1080
+  metrics:
+    views: 12418
+- id: yt-3ufu9qox2ec
+  model: runway
+  version: '4'
+  category: story
+  mode: refs
+  access: none
+  title: Gothic claymation-style hunt for grandma's vanished cats
+  title_zh: 哥特黏土风：寻找奶奶失踪的猫
+  url: https://www.youtube.com/watch?v=3UFU9qoX2Ec
+  author: Paige Piskin
+  handle: PaigePiskinTV
+  author_name: Paige Piskin
+  platform: youtube
+  date: '2025-04-28'
+  description: 'A silent clay-look short: while her family packs up a late grandmother''s old house, a girl finds a note about the cats, visits the grave and meets a black cat there. It was made for Runway''s Gen48 in about four hours, using Gen-4 reference images and designs from Krea and ChatGPT.'
+  description_zh: 黏土动画质感的无对白短片：一家人到过世奶奶的老宅收拾遗物，小女孩发现一张托付猫咪的字条，又在墓地遇见一只黑猫。作者为 Runway Gen48 比赛花约 4 小时做完，用 Gen-4 的参考图功能生成，角色和场景设计借助了 Krea 与 ChatGPT。
+  craft: Treat character and location references like storyboard assets in Gen-4, which keeps a stylised cast recognisable from shot to shot.
+  craft_zh: 把角色图和场景图当分镜素材组合着喂给 Gen-4，风格化的角色换了镜头也认得出来。
+  styles:
+  - stopmotion
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/3UFU9qoX2Ec/maxresdefault.jpg
+    duration: 95
+    width: 1920
+    height: 1080
+  metrics:
+    views: 1260

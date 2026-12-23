@@ -1,4 +1,4 @@
-# SkyReels（SkyReels）
+# SkyReels
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/skyreels.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=skyreels&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 3–15 秒 |
 | **分辨率** | 480p / 720p / 1080p |
 | **声音** | 默认关闭，需手动打开；带参考视频时没有声音 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 开源的 V3 支持 1–4 张参考图生视频、视频续写和数字人口播。
 
@@ -46,7 +46,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **每个标签都用上、各管一样；记得打开声音。**
 
@@ -55,5 +55,15 @@ The woman in @image1 walks through the night market in @image2, stops at a stall
 ```
 
 [SkyReels ↗](https://www.skyreels.ai/)
+
+## 社区案例（1）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=FaKpfEHijOY"><img src="https://i.ytimg.com/vi/FaKpfEHijOY/maxresdefault.jpg" alt="黑暗中被光束照亮的奇异生物" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-fakpfehijoy&amp;lang=zh">黑暗中被光束照亮的奇异生物</a></b><br><sub>SkyReels · @Mauricio Tonon</sub><br>一组安静的奇异生物，有长着蓝色翅膀的龙、双眼发光的狐猴和通体荧光的水母，各自孤零零地待在近乎全黑的画面里。静帧用 Google Imagen 生成，再用 SkyReels 图生视频，作者说一次都没重抽。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

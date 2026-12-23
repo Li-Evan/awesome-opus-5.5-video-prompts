@@ -192,6 +192,8 @@ entries:
   date: '2026-12-16'
   description: A black mechanical insect scrambles across a building, shows off its parts in macro and confronts a smaller bee-like drone, with a cheeky CENSORED stamp over a bee climbing onto an ant robot. The creator says one text prompt on Higgsfield's Muse Video 2 returned a 30-second, 20-cut edit for $1.20.
   description_zh: 黑色虫形机器人爬过楼体外墙，近距离展示机械细节，又和蜜蜂似的小无人机对上，还有个蜜蜂骑上机器蚂蚁、被打上“CENSORED”的搞笑镜头。作者说只用一条文字提示词，就在 Higgsfield 上让 Muse Video 2 出了含 20 个切镜的 30 秒成片，花费 1.2 美元。
+  craft: One text prompt produced the whole edit, and a threat that escalates from a few crawling robots to a swarm to a tower-toppling giant holds its many cuts together.
+  craft_zh: 一条文字提示词就出了整段成片；威胁从几只爬行机器虫变成虫群，再变成撞塌高楼的巨兽，一串镜头因此连成了一个故事。
   styles:
   - photoreal
   - cyber
@@ -214,7 +216,8 @@ entries:
   version: '2'
   category: ugc
   mode: text
-  access: none
+  access: post
+  prompt_url: https://x.com/venturetwins/status/2133638554358313070
   title: Phone video of a man walking his curly dog
   title_zh: 手机随拍大叔遛卷毛狗
   url: https://x.com/venturetwins/status/2133637348395266115
@@ -258,6 +261,8 @@ entries:
   date: '2026-12-20'
   description: A young woman talks to camera, turns to take in a river view at dusk and comes back smiling, keeping the same face and a Taiwanese accent. A 30-second Muse Video 2 generation with the prompt in the comments.
   description_zh: 年轻女子对着镜头聊天，转身看暮色中的河景，再回头微笑，人物始终一致，还带台湾腔。Muse Video 2 直出 30 秒，提示词在评论区。
+  craft: Supply separate references for the person, place and face, then script one unbroken 30-second take by the second, with lines, gestures and camera distance changes.
+  craft_zh: 人物、场景、脸部分别给参考图，再按秒写一条 30 秒长镜头的台词、动作和镜头远近变化。
   styles:
   - photoreal
   - documentary
@@ -320,15 +325,15 @@ entries:
   category: ugc
   mode: text
   access: none
-  title: UGC-style close-up of hands opening a packet
-  title_zh: UGC 风格的手部拆包装特写
+  title: UGC-style close-up of hands showing off gummies
+  title_zh: UGC 风格的软糖开袋特写
   url: https://x.com/OriSilver/status/2133708028155199697
   author: OriSilver
   author_name: Ori Silver
   platform: x
   date: '2026-12-17'
-  description: A 25-second vertical clip in which ringed hands unfold a long paper slip and tear open a small packet in warm window light, made with Muse Video 2 in the style of user-shot footage. The creator links their own write-up on prompting it.
-  description_zh: 25 秒竖屏短片：戴戒指的手在暖光里展开长纸条、撕开小包装，用 Muse Video 2 做出普通用户随手拍的质感。作者另附一篇讲提示词写法的长文。
+  description: A 25-second vertical, phone-style clip in which ringed hands open a pouch of creatine gummies in warm window light, show the back label and stack three gummies on their fingertips. Made with Muse Video 2; the creator links their own write-up on prompting it.
+  description_zh: 25 秒竖屏短片：戴戒指的手在暖光里打开一袋肌酸软糖，展示背面标签，把三颗软糖叠在指尖，做出普通用户随手拍的质感。用 Muse Video 2 生成，作者另附一篇讲提示词写法的长文。
   craft: A tight handheld close-up on hands, lit by window light, reads as real phone footage without ever needing a face.
   craft_zh: 只拍手部，手持近景配窗边自然光，不用露脸就很像手机实拍。
   styles:
@@ -350,6 +355,8 @@ entries:
     views: 67990
 - id: vastxie-844198
   model: muse-video
+  also:
+  - kling
   version: '2'
   category: worlds
   mode: text
@@ -370,6 +377,7 @@ entries:
   - fantasy
   techniques:
   - onetake
+  - compare
   tools:
   - kling
   quality: 4
@@ -380,6 +388,7 @@ entries:
     width: 1080
     height: 1222
     video_hd: https://video.twimg.com/amplify_video/2133356408125239296/vid/avc1/720x814/V144H5f6_A5lNhwp.mp4?tag=29
+    dark: true
   metrics:
     bookmarks: 275
     likes: 424
@@ -706,3 +715,389 @@ entries:
     bookmarks: 193
     likes: 172
     views: 21025
+- id: osu7u-159003
+  model: muse-video
+  version: '2'
+  category: social
+  mode: image
+  access: none
+  title: Woman stamps a giant smiley into fresh snow
+  title_zh: 女生在雪地里踩出一张大笑脸
+  url: https://x.com/osu7u/status/2134230798459159003
+  author: osu7u
+  author_name: おすず
+  platform: x
+  date: '2026-12-19'
+  description: With the jitter of phone footage, a woman traces a giant smiley into park snow with her boot, then tumbles onto her back. The poster rebuilt an Instagram reel idea in Muse Video 2, starting from a ChatGPT-generated first frame.
+  description_zh: 手机随手拍的质感：女生在公园雪地里用脚画出一张大笑脸，最后摔得仰面躺倒。点子来自一条 Instagram 短视频，作者用 ChatGPT 生成首帧，再用 Muse Video 2 图生视频。
+  craft: Shaky framing and flat overcast light make the clip read as a real phone video.
+  craft_zh: 手持晃动加上冬天阴天的平光，让它看起来就像真的手机视频。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134230770134953984/img/8SpxrqtifrAQBa8N.jpg
+    video: https://video.twimg.com/amplify_video/2134230770134953984/vid/avc1/480x270/-m63HkBMLmEbS1vL.mp4?tag=29
+    duration: 21
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2134230770134953984/vid/avc1/1280x720/JDMo76ds1Ks2_17Z.mp4?tag=29
+  metrics:
+    bookmarks: 1579
+    likes: 4128
+    views: 896055
+- id: jarvis11x-434859
+  model: muse-video
+  version: ''
+  category: action
+  mode: text
+  access: partial
+  title: One-Minute Kung Fu Duel Under Neon Rain
+  title_zh: 霓虹雨夜里的一分钟功夫对决
+  url: https://x.com/jarvis11x/status/2105686832063434859
+  author: jarvis11x
+  author_name: Jarvis｜AI 商业实验室
+  platform: x
+  date: '2026-10-01'
+  description: A fighter in black and another in a gray-blue robe trade fast strikes and kicks on a rain-soaked rooftop ringed by neon signs. The 60-second piece was made with Muse Video, and the replies share a shot-by-shot prompt for its six segments.
+  description_zh: 黑衣人与灰蓝长衫的对手在霓虹环绕的雨夜天台上快速拆招。整段 60 秒由 Muse Video 生成，分 6 段写的分镜提示词贴在回复里。
+  craft: Split the minute into six 10-second segments that share one style line and the same character and set sheets.
+  craft_zh: 把一分钟拆成 6 个 10 秒分镜段，每段复用同一句风格词和固定的角色、场景设定。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105684402546094081/img/IuGW_2At_IQUBJNv.jpg
+    video: https://video.twimg.com/amplify_video/2105684402546094081/vid/avc1/480x270/TCMErYZ8aBmD6gTR.mp4?tag=29
+    duration: 60
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2105684402546094081/vid/avc1/1280x720/TdJhNDrK1DHv5N-o.mp4?tag=29
+  metrics:
+    bookmarks: 86
+    likes: 85
+    views: 42715
+- id: zhu185178-853182
+  model: muse-video
+  version: ''
+  category: history
+  mode: text
+  access: none
+  title: Song Dynasty Street Life From a Famous Scroll
+  title_zh: 把《清明上河图》里的宋朝街市拍活
+  url: https://x.com/zhu185178/status/2116558883405853182
+  author: zhu185178
+  author_name: Feicai
+  platform: x
+  date: '2026-10-31'
+  description: Dockside porters, a busy arched bridge and packed shop streets reimagine Northern Song daily life as photoreal footage, based on the Qingming Festival scroll. The creator made it with Muse.
+  description_zh: 码头上扛货的脚夫、人挤人的拱桥、摊贩成排的街市，照着《清明上河图》还原出北宋的市井日常。作者用 Muse 制作。
+  craft: Anchoring a historical scene to a well-known painting hands the model concrete architecture, crowds and props to rebuild.
+  craft_zh: 拿一幅家喻户晓的古画当蓝本，建筑、人群和器物都有了具体依据。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116558358933327872/img/h_0Te4n3e2AHTYtP.jpg
+    video: https://video.twimg.com/amplify_video/2116558358933327872/vid/avc1/480x270/M7RLFKvInzvp5XS9.mp4?tag=29
+    duration: 60
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2116558358933327872/vid/avc1/1280x720/wAnbyCzKMAb2UN3o.mp4?tag=29
+  metrics:
+    bookmarks: 337
+    likes: 853
+    views: 89300
+- id: henrydaubrez-695369
+  model: muse-video
+  version: ''
+  category: worlds
+  mode: refs
+  access: none
+  title: Full 360 turn inside a cluttered radio workshop
+  title_zh: 旧电器铺里转一整圈回到原点
+  url: https://x.com/henrydaubrez/status/2133698122790695369
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-17'
+  description: 'A Muse Video test from the creator''s project Junkyard King: given a few reference angles of the shop, the camera swings round a room stacked with old radios and TVs and returns to its opening view, with props and layout holding all the way.'
+  description_zh: 作者拿自己项目 Junkyard King 的一场戏测试 Muse Video：只给了点唱机一角、店门外景等两三张参考图，镜头就在堆满旧收音机和电视机的铺子里转一整圈回到起始画面，道具和布局从头到尾没走样。
+  craft: 'To cover a small set, ask for a full turn that ends on the opening frame: one take gives every angle and exposes any drift in the layout.'
+  craft_zh: 拍小场景可以让镜头转一整圈再回到第一帧：一条素材拿到所有角度，布局有没有走样也一眼看得出。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  - onetake
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133698005182373888/img/GZAZVM7LoEhy5dtI.jpg
+    video: https://video.twimg.com/amplify_video/2133698005182373888/vid/avc1/480x270/EerUD67tvp-Qy9Ir.mp4?tag=29
+    duration: 14
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2133698005182373888/vid/avc1/1280x720/TUrdppW17Gn4Sthd.mp4?tag=29
+  metrics:
+    bookmarks: 126
+    likes: 164
+    views: 5928
+- id: 7998l201-803234
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Doorway Shoe-Buckle Moment Ending in a Forehead Kiss
+  title_zh: 玄关蹲下帮她扣鞋，换来额头一吻
+  url: https://x.com/7998l201/status/2106557061454803234
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: A woman hops at the front door, fighting a heel strap, until her partner kneels to fasten it and she leans down to kiss him. A 10-second vertical take from Muse, prompted as the boyfriend's point of view, with the full Chinese prompt in the post.
+  description_zh: 她在门口单脚蹦着，高跟鞋的带子怎么也扣不上，男友蹲下帮她扣好，她弯腰亲了他一下。Muse 生成的 10 秒竖屏一镜到底，提示词按男友第一人称来写，中文全文在原帖。
+  craft: Tie each camera move to the viewer's body, crouching to help and rising to meet her eyes, so a single take stays believably handheld.
+  craft_zh: 让镜头跟着视角主人的身体走，蹲下帮忙、起身对视，一镜到底也像手机随手拍的。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  - timeline
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106556785331224576/img/ODhqrrJiEZXk56jd.jpg
+    video: https://video.twimg.com/amplify_video/2106556785331224576/vid/avc1/320x568/HtS6mRgfT6Kh44sV.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106556785331224576/vid/avc1/720x1280/VZYLfliPCKrNQTP6.mp4?tag=29
+  metrics:
+    bookmarks: 720
+    likes: 1219
+    views: 227599
+- id: leaf_sanren-300077
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: image
+  access: post
+  title: Unpolished car selfie vlog made to feel real
+  title_zh: 车里随手自拍般的写实短片
+  url: https://x.com/leaf_sanren/status/2116479544127300077
+  author: leaf_sanren
+  author_name: Leaf Yeah!
+  platform: x
+  date: '2026-10-31'
+  description: A shaggy-haired man in a green hoodie smiles shyly at his phone in a passenger seat as the street slides by. Working from a Douyin clip, the creator had Muse make a deliberately bad selfie still and then animate it, and posted both prompts.
+  description_zh: 头发乱蓬蓬的绿卫衣男生坐在副驾，对着手机腼腆一笑，窗外街景缓缓后退。作者从抖音视频反推提示词，让 Muse 先出一张故意拍砸的自拍，再图生视频，两段提示词都公开了。
+  craft: Start from a flawed selfie frame, tilted and overexposed with clutter behind, so the video inherits that realism.
+  craft_zh: 首帧故意做成歪斜、过曝、背景杂乱的废片自拍，后面的视频就自带真实感。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116468567508217856/img/2oPUxlmkmJvSs--v.jpg
+    video: https://video.twimg.com/amplify_video/2116468567508217856/vid/avc1/320x568/krldjsQYSmuQiKUC.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2116468567508217856/vid/avc1/720x1280/cGAr3VC6-uZkDD0p.mp4?tag=29
+  metrics:
+    bookmarks: 184
+    likes: 140
+    views: 19720
+- id: yangleiocx3-532723
+  model: muse-video
+  version: ''
+  category: story
+  mode: text
+  access: post
+  title: Girl and water buffalo through misty rice fields
+  title_zh: 烟雨稻田里牵牛少女一镜到底
+  url: https://x.com/yangleiocx3/status/2106341712100532723
+  author: yangleiocx3
+  author_name: 阿磊
+  platform: x
+  date: '2026-10-03'
+  description: A girl shelters under a lotus leaf, climbs onto her buffalo and lies back as the camera rises high over the paddies, all in one Muse take; the Chinese prompt is in the post.
+  description_zh: 少女举着荷叶挡雨，爬上水牛背仰面躺下，镜头一路升高，拍出整片稻田。Muse 一镜生成，帖里有完整的中文提示词。
+  craft: Write one unbroken shot as timed beats, moving from a low push along a ditch to a slow rise into a top-down view.
+  craft_zh: 把一个长镜头按秒拆开写：贴着水沟低机位前推，最后缓缓升成俯拍。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - camera
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106341470475022336/img/7Mo4N6_abwgtpLq_.jpg
+    video: https://video.twimg.com/amplify_video/2106341470475022336/vid/avc1/480x270/BZuwrbh1ezPl6J4Y.mp4?tag=29
+    duration: 19
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106341470475022336/vid/avc1/1280x720/XXCAw69-xqdx91dG.mp4?tag=29
+  metrics:
+    bookmarks: 116
+    likes: 128
+    views: 16802
+- id: voidjan-595864
+  model: muse-video
+  version: ''
+  category: worlds
+  mode: text
+  access: post
+  title: Starry Night Comes Alive in Flowing Impasto
+  title_zh: 《星月夜》厚涂笔触流动起来
+  url: https://x.com/voidJan/status/2108198418728595864
+  author: voidJan
+  author_name: Jan
+  platform: x
+  date: '2026-10-08'
+  description: A Van Gogh-style village road and rooftops drift under a churning blue sky before the shot settles on the original Starry Night with a caption. The creator made it with Muse from a short style prompt.
+  description_zh: 梵高画风的村路和屋顶在翻涌的蓝色夜空下流动，最后落到《星月夜》原作上并打出作品信息。作者用 Muse 和一段很短的风格提示词生成。
+  craft: Name the painter, the brushwork, two dominant blues, warm accents and the sky motion; that short recipe holds a coherent impasto look.
+  craft_zh: 写清画家、笔触、两种主蓝色、暖色点缀和天空怎么转，几句话就能稳住厚涂质感。
+  styles:
+  - illustration
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2108196805137883138/img/EASTDVjoMDJbn0cf.jpg
+    video: https://video.twimg.com/amplify_video/2108196805137883138/vid/avc1/480x270/ZxcxNyn0MHs4KUFn.mp4?tag=29
+    duration: 38
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2108196805137883138/vid/avc1/1280x720/VwVxk3_JdOzrIrr0.mp4?tag=29
+  metrics:
+    bookmarks: 79
+    likes: 89
+    views: 12632
+- id: pixelaigc-133102
+  model: muse-video
+  version: ''
+  category: history
+  mode: text
+  access: post
+  title: Li Bai raises his cup at a Tang banquet
+  title_zh: 唐宴上李白举杯演绎《将进酒》
+  url: https://x.com/PixelAigc/status/2106621355865133102
+  author: PixelAigc
+  author_name: PixelAIGC
+  platform: x
+  date: '2026-10-04'
+  description: A 45-second live-action-style staging of Li Bai's poem Invitation to Wine, with a crowded lantern-lit feast, changing shot sizes and a toast toward the night sky. Muse generated it from a short Chinese prompt.
+  description_zh: 45 秒写实电影风的《将进酒》：红灯笼下宾客满座，景别不断变化，李白端杯朝夜空敬酒。只用一段简短的中文提示词，交给 Muse 生成。
+  craft: Name the poem, dynasty and mood, then ask for varied shot sizes and camera movement and let the model dress the scene.
+  craft_zh: 点明诗、朝代和情绪，再要求多景别和运镜，服饰道具和宴会细节交给模型去补。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106621271597551616/img/Idm18Yi071jFRdvH.jpg
+    video: https://video.twimg.com/amplify_video/2106621271597551616/vid/avc1/480x270/SJ7SEWTVlavet50Y.mp4?tag=29
+    duration: 45
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106621271597551616/vid/avc1/1280x720/g5kkIHlzTNeI9u2K.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 45
+    likes: 54
+    views: 13533
+- id: 7998l201-258714
+  model: muse-video
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: POV dance ends with a bump into the doorframe
+  title_zh: 男友视角：热舞女友一头撞上门框
+  url: https://x.com/7998l201/status/2106735739107258714
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: Seen through her partner's eyes, a young woman dances in a cozy bedroom, spins into the door frame, clutches her forehead and leans in to pout. Muse made the ten-second single take from a beat-by-beat prompt.
+  description_zh: 全程男友第一视角：女生在温馨卧室里热舞，转着转着撞上门框，捂着额头凑近镜头皱眉抱怨。提示词按节拍分段写好，Muse 一镜到底生成了这 10 秒。
+  craft: Make the camera the boyfriend who never appears, keep handheld shake and room sound, and time the gag in two-second beats.
+  craft_zh: 把机位当成男友的视线、本人不出镜，保留手持晃动和现场声，笑点按两秒一拍来排。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - onetake
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106735647520399360/img/lqgcTgvEBj1Yun5w.jpg
+    video: https://video.twimg.com/amplify_video/2106735647520399360/vid/avc1/320x568/X3bjVXr27WTIVYW2.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106735647520399360/vid/avc1/720x1280/HzaIqyRrErJ8SPeU.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 43
+    views: 8435
+- id: 7998l201-203745
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: Flirty shared-umbrella moment on a rainy street
+  title_zh: 雨街同撑一把伞的暧昧瞬间
+  url: https://x.com/7998l201/status/2106185393574203745
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-03'
+  description: A vertical, phone-style shot of a woman crowding under a shared umbrella, wiping rain from her date's face and then dashing off laughing. Muse made it from text alone, using a second-by-second Chinese script with camera and sound notes.
+  description_zh: 竖屏手机实拍感镜头：女生挤在同一把伞下，替对方擦掉脸上的雨水，然后笑着跑开。纯文字生成，中文提示词按秒安排动作，并写明镜头和声音。
+  craft: Rewrite the viewer's own actions as changes the lens can see, so a hug becomes her leaning into the camera.
+  craft_zh: 把拍摄者“你”的动作改写成画面里看得见的变化，比如搂紧就写成她往镜头靠。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106184663991820288/img/sTHDJpfetjzlHngP.jpg
+    video: https://video.twimg.com/amplify_video/2106184663991820288/vid/avc1/320x568/_gqCeVErWv3k6vjL.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106184663991820288/vid/avc1/720x1280/NXRAhQy6sC6hxTU5.mp4?tag=29
+  metrics:
+    bookmarks: 35
+    likes: 33
+    views: 14985

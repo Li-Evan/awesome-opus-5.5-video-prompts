@@ -198,6 +198,7 @@ prompts:
     title: Drone-like rise revealing a wide landscape
     title_zh: 无人机式升起展现辽阔风景
     category: worlds
+    mode: image
     styles: []
     techniques: [reference, camera]
     note: 'Image-to-video: the source still (a blue pickup before sunflowers) already sets subject and style, so the prompt only moves the camera.'

@@ -1,0 +1,35 @@
+entries:
+- id: alexgnewmedia-864927
+  model: ovi
+  version: '1.0'
+  category: story
+  access: post
+  title: Tense two-shot at a foggy military camp
+  title_zh: 雾夜军营里的紧张双人对话
+  url: https://x.com/alexgnewmedia/status/1974819659967864927
+  author: alexgnewmedia
+  author_name: '@alexgnewmedia'
+  platform: x
+  date: '2025-10-05'
+  description: A woman in a white sleeveless top and a man in a dark coat hold a tense exchange under floodlights in thick fog while soldiers move among vehicles behind them. It is one of the creator's early Ovi tests, with dialogue and sound generated together with the picture.
+  description_zh: 探照灯和浓雾里，穿白色无袖上衣的女子与深色大衣男子紧张地对话，身后士兵在车辆间走动。这是作者早期的 Ovi 测试片段之一，对白和音效与画面一起生成。
+  craft: Put the speakers, their lines and the background action in one prompt so voice and blocking arrive together.
+  craft_zh: 把人物、台词和背景动作写进同一条提示，对白与走位一次生成。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1974819295050813441/img/h92A4qgi_Y5FfsJ2.jpg
+    video: https://video.twimg.com/amplify_video/1974819295050813441/vid/avc1/476x270/PL-hMpvB0MHYbQ_N.mp4?tag=21
+    duration: 5
+    width: 960
+    height: 544
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/1974819295050813441/vid/avc1/960x544/_KL7wcOsX_DcNgjR.mp4?tag=21
+  metrics:
+    bookmarks: 2
+    likes: 4
+    views: 470

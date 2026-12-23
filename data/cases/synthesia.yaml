@@ -1,0 +1,108 @@
+entries:
+- id: synthesiaio-300281
+  model: synthesia
+  version: Express-3
+  category: launch
+  access: none
+  title: 'Express-3 Launch: Presenter Turns Into Cartoon Scientist'
+  title_zh: Express-3 发布片：讲解员当场变卡通科学家
+  url: https://x.com/synthesiaIO/status/2098023689669300281
+  author: synthesiaIO
+  author_name: Synthesia 🎥
+  platform: x
+  date: '2026-09-10'
+  description: A presenter in a wood-panelled office turns into a 3D-animated scientist in a lab, a second presenter changes outfits, and a teal furry mascot is then generated from a typed description in Avatar Builder. Synthesia released it as the introduction of Express-3, which it says also creates stylized characters from a prompt or preset.
+  description_zh: 木墙办公室里的讲解员变成实验室里的 3D 卡通科学家，另一位讲解员换了几身衣服，最后在 Avatar Builder 里按一句描述生成青蓝色毛怪吉祥物。Synthesia 用它发布 Express-3，并称它也能按提示词或预设做风格化角色。
+  craft: Change one presenter into a cartoon version on screen, so viewers see the style range happen to a single character.
+  craft_zh: 让同一个讲解员在画面里直接变成卡通版，观众一眼就看出风格跨度。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - transition
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2098023430863925255/img/o-93taZOfCw-VUAj.jpg
+    video: https://video.twimg.com/amplify_video/2098023430863925255/vid/avc1/480x270/fj2oNYNC2xcZzoEu.mp4?tag=29
+    duration: 35
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2098023430863925255/vid/avc1/1280x720/dnLXcx_HSERM_OqH.mp4?tag=29
+  metrics:
+    bookmarks: 63
+    likes: 92
+    views: 8498
+- id: synthesiaio-430746
+  model: synthesia
+  version: Syren
+  category: showreel
+  access: none
+  title: One Syren Reel, From Teleshopping to Pixel Art
+  title_zh: Syren 混剪：从电视购物到像素格斗
+  url: https://x.com/synthesiaIO/status/2109643938097430746
+  author: synthesiaIO
+  author_name: Synthesia 🎥
+  platform: x
+  date: '2026-10-12'
+  description: The montage jumps from a pastel teleshopping host and a 1940s black-and-white radio announcer to kinetic type, a rainy neon street, a podcast panel and a pixel-art fighter select screen. Synthesia says every part came from Syren, its prompt-driven video creation tool.
+  description_zh: 混剪从马卡龙色的电视购物主持人、1940 年代黑白电台播音员，一路切到动态大字、雨夜霓虹街、播客对谈和像素风选角界面。Synthesia 称整条视频都由按提示词做视频的工具 Syren 生成。
+  craft: Give each segment a familiar format to imitate, such as a shopping channel or a game menu, so every style switch reads as a new joke.
+  craft_zh: 每段都套一种大家熟悉的节目形式，比如电视购物或游戏菜单，换风格就像抖一个新包袱。
+  styles:
+  - retro
+  - motion
+  - pixel
+  - photoreal
+  techniques:
+  - multishot
+  - transition
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl.jpg
+    video: https://video.twimg.com/amplify_video/2109643882367438849/vid/avc1/480x270/iqlAQ37y4kR7_DXf.mp4?tag=29
+    duration: 33
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2109643882367438849/vid/avc1/1280x720/-XPzZWgc4KgSC67Q.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 45
+    views: 2507
+- id: synthesiaio-155044
+  model: synthesia
+  version: Syren
+  category: showreel
+  access: none
+  title: One Lighthouse, Ten Animation Styles in Syren
+  title_zh: 同一座灯塔，Syren 的十种动画风格
+  url: https://x.com/synthesiaIO/status/2123047303376155044
+  author: synthesiaIO
+  author_name: Synthesia 🎥
+  platform: x
+  date: '2026-11-18'
+  description: A vertical card keeps the same lighthouse, sailboat and setting sun while cycling through claymation, blueprint, synthwave, paper cutout, thermal, ASCII, risograph, cel anime, liquid chrome and shadow puppet looks. According to Synthesia, the versions differ only in how the look was described.
+  description_zh: 竖屏卡片里灯塔、帆船和落日不变，依次换成黏土、蓝图、合成波霓虹、剪纸、热成像、字符画、孔版印刷、赛璐璐动画、液态铬和皮影风。Synthesia 称各版本之间只改了对画风的描述。
+  craft: Lock the composition and change only the style words, then list the versions so the differences are easy to compare.
+  craft_zh: 构图锁死、只换风格词，再排成清单，差别一看就懂。
+  styles:
+  - stopmotion
+  - illustration
+  - anime
+  - cyber
+  techniques:
+  - vertical
+  - transition
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt.jpg
+    video: https://video.twimg.com/amplify_video/2123047241858351104/vid/avc1/320x568/kFMgufagybnYEoji.mp4?tag=14
+    duration: 16
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2123047241858351104/vid/avc1/720x1280/qxPOu2IS9ufbaS3I.mp4?tag=14
+  metrics:
+    bookmarks: 2
+    likes: 9
+    views: 1169

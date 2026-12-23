@@ -1,0 +1,130 @@
+entries:
+- id: ifm_ai-459892
+  model: pan
+  version: '2'
+  category: worlds
+  mode: image
+  access: none
+  title: Same wave, three pop-up times, one works
+  title_zh: 同一道浪，三个起身时机只有一个成功
+  url: https://x.com/IFM_AI/status/2120199816198459892
+  author: IFM_AI
+  author_name: Institute of Foundation Models
+  platform: x
+  date: '2026-11-10'
+  description: One surfer and wave are simulated three times with a pop-up at 3, 6 or 9 seconds; only the 6-second try rides it, and the 9-second one is swallowed by the break. IFM made the runs with PAN 2 from the same first frame and added a timeline marking each action.
+  description_zh: 同一位冲浪者和同一道浪推演三次，分别在第 3、6、9 秒起身，只有第 6 秒那次顺利驾浪，第 9 秒那次被碎浪吞没。IFM 用同一张首帧让 PAN 2 生成三段，并加时间轴标出动作时刻。
+  craft: Keep the first frame fixed and change only when the action happens, so timing alone decides the outcome.
+  craft_zh: 首帧不变，只改动作发生的时间点，结果差异就全由时机决定。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  quality: 5
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120193725133627395/img/PuH8Gkw50hPv7CLd.jpg
+    video: https://video.twimg.com/amplify_video/2120193725133627395/vid/avc1/480x270/pVj_xQZjyNHgz_Mp.mp4?tag=29
+    duration: 72
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120193725133627395/vid/avc1/1280x720/0UXC0ERS37VZyfwU.mp4?tag=29
+  metrics:
+    likes: 25
+    views: 1468
+- id: ifm_ai-982831
+  model: pan
+  version: '2'
+  category: explainer
+  mode: image
+  access: none
+  title: Planning a bouldering climb from one photo
+  title_zh: 用一张照片推演攀岩路线
+  url: https://x.com/IFM_AI/status/2123091364090982831
+  author: IFM_AI
+  author_name: Institute of Foundation Models
+  platform: x
+  date: '2026-11-18'
+  description: Starting from a photo of a climbing-gym wall, the demo plays out a jump, a crossed-hands reach and a high step, then tries other body types and a user's own plan, which ends in a fall before a new one is tried. IFM presents it as a concept demo in which PAN 2 generated all the climbing footage.
+  description_zh: 从一张室内岩壁照片出发，演示依次推演跃抓、交叉手和高抬脚，再换不同体型，还试了用户自己的爬法：先掉下来，换个方案再爬。IFM 称这是概念演示，所有攀爬画面都由 PAN 2 生成。
+  craft: Break a plan into named physical moves and play each from the same photo, so outcomes can be compared side by side.
+  craft_zh: 把计划拆成几个具体动作，从同一张照片分别推演，再并排比较结果。
+  styles:
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123024462404866049/img/ZtZXv1G7J0_p18eA.jpg
+    video: https://video.twimg.com/amplify_video/2123024462404866049/vid/avc1/480x270/UfZ2gAVYfzBlZKDF.mp4?tag=29
+    duration: 77
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2123024462404866049/vid/avc1/1280x720/_0mAK6UgE83rSdAQ.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 18
+    views: 1547
+- id: ifm_ai-333974
+  model: pan
+  version: '2'
+  category: worlds
+  access: none
+  title: Stacked blocks survive the camera looking away
+  title_zh: 镜头移开再回来，积木原样还在
+  url: https://x.com/IFM_AI/status/2120199817469333974
+  author: IFM_AI
+  author_name: Institute of Foundation Models
+  platform: x
+  date: '2026-11-10'
+  description: A child stacks a red block on a blue one, the view swings away to a cat by the wall, then returns to the same stack. IFM uses the PAN 2 clip to show that objects keep their identity and order while out of view.
+  description_zh: 小孩把红积木叠到蓝积木上，视线转向墙边的猫，再转回来时积木仍按原样叠着。IFM 用这段 PAN 2 画面说明物体移出视野后身份和顺序保持不变。
+  craft: 'Look away and back inside one take: colour-coded objects make any memory slip easy to spot.'
+  craft_zh: 在一个镜头里移开再移回，用颜色分明的物体，记忆出错一眼就能看出来。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - onetake
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120193725242679298/img/LJqaZfexbT01TYpD.jpg
+    video: https://video.twimg.com/amplify_video/2120193725242679298/vid/avc1/480x270/cRV_UA7NCqAg5DGy.mp4?tag=29
+    duration: 41
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120193725242679298/vid/avc1/1280x720/dFPwsmeTtSmt6LrO.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 27
+    views: 1118
+- id: dialmair1-282017
+  model: pan
+  version: '2'
+  category: explainer
+  mode: image
+  access: none
+  title: Physics-checked what-if throws built on PAN 2
+  title_zh: PAN 2 加物理引擎：抛球搬到月球会怎样
+  url: https://x.com/Dialmair1/status/2132277140880282017
+  author: Dialmair1
+  author_name: Dialmair
+  platform: x
+  date: '2026-12-14'
+  description: A man throws a ball beside a plain wall while overlays trace where physics says it should go, and the app then shows a Moon-gravity throw and a two-car crash test. The poster says the Arcadia project has PAN 2 generate takes from one picture, after which a physics engine redraws the ball on the computed arc.
+  description_zh: 男子在白墙前扔球，叠加曲线标出按物理应走的轨迹，应用随后展示月球重力下的抛球和两车碰撞测试。发帖人说，Arcadia 项目先让 PAN 2 从一张图生成几个版本，再由物理引擎把球重画到计算出的抛物线上。
+  craft: When a trajectory must be exact, compute it with a physics engine and let the video model supply the look.
+  craft_zh: 轨迹必须准确时，用物理引擎算路径，视频模型只负责画面质感。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132276501781549056/img/RFstv4g7JQcILVNG.jpg
+    video: https://video.twimg.com/amplify_video/2132276501781549056/vid/avc1/480x270/aHGevmtoOrNiSCZx.mp4?tag=14
+    duration: 90
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2132276501781549056/vid/avc1/1280x720/qHbxemwxpDiP6Sdh.mp4?tag=14
+  metrics:
+    likes: 1
+    views: 43

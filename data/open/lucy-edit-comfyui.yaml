@@ -1,0 +1,126 @@
+model: lucy
+source_name: "Lucy Edit ComfyUI nodes"
+source_url: https://github.com/DecartAI/Lucy-Edit-ComfyUI
+license: MIT
+license_url: https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/LICENSE
+change_note: "Prompts copied unchanged from the example workflow, the README prompting guide and its demo captions. They were written for Lucy Edit, Decart's instruction-based editing model. © 2025 Decart AI, MIT."
+change_note_zh: "提示词原样取自示例工作流、README 的写法指南和演示说明；原文是给 Decart 的指令式改视频模型 Lucy Edit 写的。© 2025 Decart AI，MIT。"
+prompts:
+  - id: lucy-edit-comfyui-001
+    title: "Outfit into a white satin wedding gown"
+    title_zh: "换上白色缎面婚纱"
+    category: remix
+    styles: [photoreal]
+    techniques: []
+    note: "After the change verb it lists fabric, fit, sleeves, hem and light, far clearer than 'change the clothes'."
+    note_zh: "在“换衣服”后面列清面料、版型、袖子、裙摆和光线，比一句“换件衣服”清楚得多。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/examples/basic-lucy-edit-dev.json"
+    prompt: |-
+      Change the outfit to a white wedding dress with flowing satin fabric, fitted bodice, lace sleeves, soft pleats, delicate embroidery along the neckline, subtle pearl sheen, floor-length hem, natural studio lighting, and centered composition.
+    prompt_zh: |-
+      把衣服换成白色婚纱：飘逸的缎面、合身的上身、蕾丝袖、柔和的褶子、领口精致刺绣、淡淡的珍珠光泽、拖地长裙摆，自然棚拍光，主体居中构图。
+  - id: lucy-edit-comfyui-002
+    title: "Shirt into a patterned kimono"
+    title_zh: "衬衫换成花纹和服"
+    category: remix
+    styles: [photoreal]
+    techniques: []
+    note: "Uses the 'Change' trigger word for clothing, then names the new garment's shape and fabric."
+    note_zh: "用 Change 开头改衣服，再补新衣服的版型和面料。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L187"
+    prompt: |-
+      Change the shirt to a kimono with wide sleeves and patterned fabric.
+    prompt_zh: |-
+      把衬衫换成宽袖、花纹布料的和服。
+  - id: lucy-edit-comfyui-003
+    title: "Person replaced by a striped tiger"
+    title_zh: "把人换成一只条纹老虎"
+    category: remix
+    styles: [photoreal, surreal]
+    techniques: []
+    note: "'Replace' swaps the whole subject; fur, build and eyes say what the new one looks like."
+    note_zh: "用 Replace 换掉整个主体，再描述毛色、体格和眼睛。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L192"
+    prompt: |-
+      Replace the person with a tiger, striped orange fur, muscular build, and glowing green eyes.
+    prompt_zh: |-
+      把人换成一只老虎：橙色带条纹的皮毛、健壮的体格、发亮的绿眼睛。
+  - id: lucy-edit-comfyui-004
+    title: "Person replaced by a 2D anime character"
+    title_zh: "把人换成二维动漫角色"
+    category: remix
+    styles: [anime]
+    techniques: []
+    note: "A style word plus a few visible traits; the new character keeps the original motion."
+    note_zh: "风格词加几个看得见的特征，新角色沿用原来的动作。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L193"
+    prompt: |-
+      Replace the person with an 2D anime character, big eyes, blue gown and battle scars.
+    prompt_zh: |-
+      把人换成一个二维动漫角色：大眼睛、蓝色长袍、带战斗伤疤。
+  - id: lucy-edit-comfyui-005
+    title: "Apple becomes a glowing crystal ball"
+    title_zh: "苹果变成发光水晶球"
+    category: remix
+    styles: [fantasy]
+    techniques: []
+    note: "An object swap at a similar size, which the guide says preserves structure best."
+    note_zh: "换一个大小差不多的东西，官方说这种替换最稳。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L198"
+    prompt: |-
+      Replace the apple with a glowing crystal ball emitting blue light.
+    prompt_zh: |-
+      把苹果换成一颗发蓝光的水晶球。
+  - id: lucy-edit-comfyui-006
+    title: "Jacket recoloured to glossy deep red leather"
+    title_zh: "夹克改成亮面深红皮"
+    category: remix
+    styles: [photoreal]
+    techniques: []
+    note: "A colour change written with material and finish, which helps one of the less reliable edit types."
+    note_zh: "改颜色时带上材质和光泽，让这类不太稳的编辑更准。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L203"
+    prompt: |-
+      Change the jacket color to deep red leather with a glossy finish.
+    prompt_zh: |-
+      把夹克改成表面光亮的深红色皮质。
+  - id: lucy-edit-comfyui-007
+    title: "Add a jewelled golden crown"
+    title_zh: "加一顶镶宝石的金王冠"
+    category: remix
+    styles: [fantasy]
+    techniques: []
+    note: "'Add' for a wearable prop, with its material and decoration named."
+    note_zh: "用 Add 加能戴在身上的道具，写清材质和装饰。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L208"
+    prompt: |-
+      Add a golden crown on the person’s head, decorated with ornate jewels.
+    prompt_zh: |-
+      给人头上加一顶镶满华丽宝石的金色王冠。
+  - id: lucy-edit-comfyui-008
+    title: "Sunny beach turned into a snowy tundra"
+    title_zh: "阳光海滩变雪原"
+    category: remix
+    styles: [photoreal]
+    techniques: []
+    note: "'Transform' changes the whole scene; the guide warns it may change the person's look too."
+    note_zh: "用 Transform 改整个场景；官方提醒人物长相也可能跟着变。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L213"
+    prompt: |-
+      Transform the sunny beach into a snowy tundra with falling snowflakes.
+    prompt_zh: |-
+      把阳光海滩变成飘着雪花的雪原冻土。
+  - id: lucy-edit-comfyui-009
+    title: "Man replaced by an alien in the same jacket"
+    title_zh: "换成穿同款夹克的外星人"
+    category: remix
+    styles: [cyber, surreal]
+    techniques: []
+    note: "Keeping 'the same leather jacket' in the sentence holds the outfit while the body changes."
+    note_zh: "句子里保留“同一件皮夹克”，换了人但衣服不变。"
+    url: "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md?plain=1#L103"
+    clip: {"video": "https://github.com/user-attachments/assets/0ac94178-ce03-4e9d-9326-676fe6146bc6", "from": "https://github.com/DecartAI/Lucy-Edit-ComfyUI/blob/cc9bca62467bebd467d81d7a464f08df523f405e/README.md", "license": "not stated"}
+    prompt: |-
+      Replace the man with an alien wearing the same leather jacket.
+    prompt_zh: |-
+      把这个男人换成穿着同一件皮夹克的外星人。

@@ -236,7 +236,6 @@ entries:
     likes: 1261
 - id: hauntedplayback-1wwo7uu
   model: midjourney-video
-  version: '8.2'
   category: worlds
   mode: image
   access: none
@@ -410,15 +409,15 @@ entries:
   category: story
   mode: image
   access: none
-  title: Lone traveler crosses snowfields beneath giant planets
-  title_zh: 巨大行星下独行万年的旅人
+  title: Lone travelers roam alien worlds beneath giant planets
+  title_zh: 巨大行星下的独行旅人
   url: https://www.reddit.com/r/midjourney/comments/1s0as44/a_10000_year_journey_to_find_you/
   author: NegroCollegeFund
   author_name: NegroCollegeFund
   platform: reddit
   date: '2026-03-22'
-  description: A two-minute animated short following a young woman in a space suit across snowy ground, under towering clouds and enormous planets.
-  description_zh: 两分钟动画短片：穿宇航服的年轻女子走过雪原，头顶是高耸的云团和大得离谱的行星。
+  description: A two-minute animated short in which lone travelers, mostly young women with backpacks or space gear, cross snow, deserts, cliffs and shallow seas under towering clouds and enormous planets.
+  description_zh: 两分钟动画短片：背着背包或穿着太空装备的旅人（多是年轻女子）走过雪地、沙漠、悬崖和浅海，头顶是高耸的云团和大得离谱的行星。
   craft: Placing one small lone figure against towering clouds and huge planets sells the scale.
   craft_zh: 让一个小小的身影独自面对高耸的云团和巨大行星，尺度感一下就出来了。
   styles:
@@ -578,15 +577,15 @@ entries:
   category: story
   mode: image
   access: none
-  title: Eerie hillside gathering and hazmat crew at estate
-  title_zh: 庄园里的诡异聚会与防护服人员
+  title: Camcorder wedding ends in panic and hazmat suits
+  title_zh: DV 里的婚礼大乱与防护服人员
   url: https://www.reddit.com/r/midjourney/comments/1y4ci9b/warrawong_estate/
   author: metr0punk
   author_name: metr0punk
   platform: reddit
   date: '2026-11-24'
-  description: A 25-second vertical found-footage vignette of a dark-clad crowd beside rows of white chairs, then people in protective suits tending an old man in a wheelchair.
-  description_zh: 25 秒竖屏伪纪录片段：白椅子旁聚着一群穿深色衣服的人，接着穿防护服的人围着一位坐轮椅的老人。
+  description: 'A 25-second vertical found-footage piece: a hillside wedding with a bride in white breaks into a stampede, then people in hazmat suits and gas masks restrain a bald, snarling child in a wheelchair. It ends on a fictional agency''s archive card.'
+  description_zh: 25 秒竖屏伪纪录片段：山坡上的婚礼突然大乱，新娘穿着白纱、宾客四散奔逃，接着穿防护服、戴防毒面具的人按住一个坐轮椅、龇着牙的光头小孩，结尾是虚构机构的存档字卡。
   craft: Never explaining the event lets faded, documentary-looking shots do the unsettling work.
   craft_zh: 全程不解释发生了什么，单靠褪色的纪实画面制造不安。
   styles:
@@ -737,3 +736,177 @@ entries:
     video_hd: https://v.redd.it/4dfjva4d397i1/CMAF_1080.mp4
   metrics:
     likes: 109
+- id: egeberkina-852050
+  model: midjourney-video
+  version: ''
+  category: showreel
+  mode: image
+  access: partial
+  title: Teal space toys morph in a seamless loop
+  title_zh: 青绿色太空玩具循环变形动画
+  url: https://x.com/egeberkina/status/1953479810098852050
+  author: egeberkina
+  author_name: Ege
+  platform: x
+  date: '2025-08-07'
+  description: A telescope satellite, a rover and a tiny astronaut in matching teal turn into one another on a white backdrop. The creator animated the loop in Midjourney's HD video mode, starting from a look built with GPT-4o JSON prompting.
+  description_zh: 纯白背景上，同一套青绿配色的望远镜卫星、月球车和小宇航员依次变形过渡，首尾相接。作者用 Midjourney 的高清视频模式做循环动画，画面风格来自 GPT-4o 的 JSON 提示词。
+  craft: Lock one color scheme and a white backdrop across every still so each morph reads as one object changing shape.
+  craft_zh: 所有静帧统一配色、统一白底，变形时就像同一件东西在换样子。
+  styles:
+  - cg3d
+  techniques:
+  - transition
+  - loop
+  - structured
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1953478093638692865/img/9qXlY0OBMYXE_UZ4.jpg
+    video: https://video.twimg.com/amplify_video/1953478093638692865/vid/avc1/402x270/fKFrlcuMz2Wk4xYA.mp4?tag=21
+    duration: 16
+    width: 1608
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1953478093638692865/vid/avc1/1072x720/Q0wUdie0ZXnrzCCe.mp4?tag=21
+  metrics:
+    bookmarks: 1938
+    likes: 2048
+    views: 224183
+- id: nickfloats-217473
+  model: midjourney-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Curly-haired boy drifts from plaza to beach
+  title_zh: 卷发男孩从广场一路逛到海滩
+  url: https://x.com/nickfloats/status/1937957412373217473
+  author: nickfloats
+  author_name: Nick St. Pierre
+  platform: x
+  date: '2025-06-25'
+  description: In an animated-feature look, one boy goes from a busy square to flowery rocks and a deck chair beside a seagull. The creator says it all grew out of one still, pushed into new scenes by extending the Midjourney video again and again.
+  description_zh: 三维动画质感的卷发男孩，从热闹广场走到礁石花丛，又躺上沙滩椅和海鸥作伴。作者说整段只起于一帧画面，靠 Midjourney 的视频续写一步步把角色带进新场景。
+  craft: Start from one strong frame and use each extension to steer the same character somewhere new.
+  craft_zh: 从一张定好的首帧出发，每次续写都把同一个角色带去新地方。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1937955973571702785/img/bVhECZnOhFJUSkHA.jpg
+    video: https://video.twimg.com/amplify_video/1937955973571702785/vid/avc1/480x270/SLuSFpWRrWx-8Oct.mp4?tag=21
+    duration: 32
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1937955973571702785/vid/avc1/1280x720/iUkc9SPcU3__cZtJ.mp4?tag=21
+  metrics:
+    bookmarks: 1136
+    likes: 2258
+    views: 177005
+- id: nickfloats-844461
+  model: midjourney-video
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Cozy Midjourney moodboard in warm film tones
+  title_zh: 暖调胶片感的惬意情绪短片
+  url: https://x.com/nickfloats/status/1944758449599844461
+  author: nickfloats
+  author_name: Nick St. Pierre
+  platform: x
+  date: '2025-07-14'
+  description: A two-minute reel of hills seen from a moving window, an open book by the sea and quiet tabletop moments, all Midjourney video. The creator reports 115 jobs yielding 460 clips for roughly $23 in under an hour.
+  description_zh: 2 分钟情绪短片：车窗外的山丘、海边摊开的书、桌上的静物，全部用 Midjourney 视频生成。作者称 115 个任务出了 460 段素材，花约 23 美元，不到一小时。
+  craft: Overproduce cheap short clips, then cut together only the ones that share one warm palette.
+  craft_zh: 先批量生成便宜的短片段，再只挑色调一致的剪到一起。
+  styles:
+  - retro
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1944750769766359040/img/btzKTjDUjSuADd76.jpg
+    video: https://video.twimg.com/amplify_video/1944750769766359040/vid/avc1/484x270/sBPBlTyQAv5sLzmr.mp4?tag=14
+    duration: 125
+    width: 1920
+    height: 1068
+    video_hd: https://video.twimg.com/amplify_video/1944750769766359040/vid/avc1/1294x720/tw2_u9c4D3DOG1Yo.mp4?tag=14
+  metrics:
+    bookmarks: 391
+    likes: 662
+    views: 36173
+- id: artedeingenio-306010
+  model: midjourney-video
+  version: ''
+  category: social
+  mode: image
+  access: post
+  title: Toddler strums a doodled electric guitar
+  title_zh: 小朋友弹着手绘涂鸦电吉他
+  url: https://x.com/Artedeingenio/status/1959222438417306010
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2025-08-23'
+  description: Midjourney blends a child's-drawing style code into a realistic toddler shot, so the guitar reads as a doodle. The image and video prompts, sref numbers included, are in the post.
+  description_zh: Midjourney 把儿童画风格的 sref 混进写实画面，真实感十足的小朋友抱着一把涂鸦吉他弹得起劲；出图和视频提示词连 sref 编号都在帖里。
+  craft: Pair a child-drawing style code with a realistic child and pick from the batch, since only one or two of four usually blend both.
+  craft_zh: 儿童画 sref 配写实孩子，四张里通常只有一两张混得好，挑着用。
+  styles:
+  - photoreal
+  - illustration
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1959222278173999104/img/I2ecgL55yC2186jn.jpg
+    video: https://video.twimg.com/amplify_video/1959222278173999104/vid/avc1/320x320/pp-GZB823VEMQZPU.mp4?tag=21
+    duration: 5
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1959222278173999104/vid/avc1/720x720/58NC5m_W0jIzCAsc.mp4?tag=21
+  metrics:
+    bookmarks: 253
+    likes: 308
+    views: 27116
+- id: nickfloats-488339
+  model: midjourney-video
+  version: ''
+  category: game
+  mode: image
+  access: partial
+  title: Curly-haired boy conjures fire across video extensions
+  title_zh: 卷发小男孩玩火球的续写短片
+  url: https://x.com/nickfloats/status/1937574619000488339
+  author: nickfloats
+  author_name: Nick St. Pierre
+  platform: x
+  date: '2025-06-24'
+  description: A 3D-style boy conjures a fireball and carries on through further actions, built by extending a Midjourney video with six prompts in turn. Audio came later from ElevenLabs voice conversion and stock effects.
+  description_zh: 一个 3D 动画风的小男孩变出火球，又接着做别的动作，整段靠 Midjourney 视频按六条提示词一次次续写。声音是后期用 ElevenLabs 变声和素材音效配的。
+  craft: Give each extension one short, clear action so character and style carry over from clip to clip.
+  craft_zh: 每次续写只给一个简短明确的动作，角色和画风更容易接得上。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  - soundtrack
+  tools:
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1937574310018711552/img/nb_MC8YKiLTq5ROv.jpg
+    video: https://video.twimg.com/amplify_video/1937574310018711552/vid/avc1/480x270/wGASMJiU1k6fzuWQ.mp4?tag=21
+    duration: 20
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/1937574310018711552/vid/avc1/1280x720/if4MCqG2HarhGsiC.mp4?tag=21
+  metrics:
+    bookmarks: 196
+    likes: 468
+    views: 57635

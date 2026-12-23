@@ -103,4 +103,22 @@ Adds camera-move codes and a separate action track for the cat and the train in 
 
 <sub>[PAN 2 example prompts](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/inference/prompts/examples.json#L13) · [Apache-2.0](https://github.com/ifm-ai/PAN2/blob/0fb907b6e16a82ead6d691d1de2eef6299c71e9a/LICENSE) · Prompts copied unchanged from examples.json: the plain-language originals and their structured rewrites.</sub>
 
+## Community cases (4)
+
+### 🧠 Explainers and Education
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2123091364090982831"><img src="https://pbs.twimg.com/amplify_video_thumb/2123024462404866049/img/ZtZXv1G7J0_p18eA?format=webp&amp;name=small" alt="Planning a bouldering climb from one photo" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-982831">Planning a bouldering climb from one photo</a></b><br><sub>PAN 2 · @IFM_AI · 🔖 5</sub><br>Starting from a photo of a climbing-gym wall, the demo plays out a jump, a crossed-hands reach and a high step, then tries other body types and a user&#x27;s own plan, which ends in a fall before a new one is tried. IFM presents it as a concept demo in which PAN 2 generated all the climbing footage.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dialmair1-282017">Physics-checked what-if throws built on PAN 2</a></b><br><sub>PAN 2 · @Dialmair1 · ♥ 1</sub><br>A man throws a ball beside a plain wall while overlays trace where physics says it should go, and the app then shows a Moon-gravity throw and a two-car crash test. The poster says the Arcadia project has PAN 2 generate takes from one picture, after which a physics engine redraws the ball on the computed arc.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2120199816198459892"><img src="https://pbs.twimg.com/amplify_video_thumb/2120193725133627395/img/PuH8Gkw50hPv7CLd?format=webp&amp;name=small" alt="Same wave, three pop-up times, one works" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-459892">Same wave, three pop-up times, one works</a></b><br><sub>PAN 2 · @IFM_AI · ♥ 25</sub><br>One surfer and wave are simulated three times with a pop-up at 3, 6 or 9 seconds; only the 6-second try rides it, and the 9-second one is swallowed by the break. IFM made the runs with PAN 2 from the same first frame and added a timeline marking each action.</td><td width="33%" valign="top"><a href="https://x.com/IFM_AI/status/2120199817469333974"><img src="https://pbs.twimg.com/amplify_video_thumb/2120193725242679298/img/LJqaZfexbT01TYpD?format=webp&amp;name=small" alt="Stacked blocks survive the camera looking away" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ifm_ai-333974">Stacked blocks survive the camera looking away</a></b><br><sub>PAN 2 · @IFM_AI · 🔖 1</sub><br>A child stacks a red block on a blue one, the view swings away to a cat by the wall, then returns to the same stack. IFM uses the PAN 2 clip to show that objects keep their identity and order while out of view.</td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

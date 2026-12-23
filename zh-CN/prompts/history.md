@@ -2,7 +2,7 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/history.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=history&lang=zh)
 
-时间线、文明、历史场景、自然和纪录片风格。 共 32 个，按收藏数排序。
+时间线、文明、历史场景、自然和纪录片风格。共 62 个，按收藏数排序。
 
 跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
 
@@ -10,10 +10,25 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1mYd8BqELa/"><img src="https://i2.hdslb.com/bfs/archive/79d6c00ab5eb27bdb837c42b703f725476d37810.jpg@640w.webp" alt="用手边小物讲人类飞天梦" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1myd8bqela&amp;lang=zh">用手边小物讲人类飞天梦</a></b><br><sub>Wan 2.7 · @冒牌行星 · 🔖 712</sub><br>三分多钟的历史短片，用墨盘里的羽毛、指间的小火箭、笔记本旁的相机这些特写，讲人类上天的千年执念；与通义万相合作，用 Wan 2.7 制作。</td><td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_.jpg" alt="古代旅人一路走到长安" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952&amp;lang=zh">古代旅人一路走到长安</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>带字幕的远行短片：从层层瀑布花园出发，经过印度，最后在星空下抵达长安。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q.jpg" alt="藏区石板巷里的牦牛与红袍行人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611&amp;lang=zh">藏区石板巷里的牦牛与红袍行人</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>手持镜头跟着一头牦牛和一位红袍行人走进挂满经幡的湿石板小巷，远处是雪山。作者参照抖音热门视频反推提示词，再交给 Muse 生成，帖子里公开了两条完整版本。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1xtwJzXE4M/"><img src="https://i1.hdslb.com/bfs/archive/58bc882dee6e826bedd93b7fb0a9a4c21ed41917.jpg@640w.webp" alt="以木兰串起的北魏群像预告" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xtwjzxe4m&amp;lang=zh">以木兰串起的北魏群像预告</a></b><br><sub>Seedance · @木蘭MULAN · 🔖 14.5k</sub><br>一部筹备中的北魏历史动画剧集的概念预告，借木兰带出改革时期孝文帝与冯太后的群像。作者断续做了约一个月，用 Seedance 生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qmoFBzEkF/"><img src="https://i0.hdslb.com/bfs/archive/4820f5dd218db00469f59c4925029ae8a5c7604e.jpg@640w.webp" alt="1944 年父亲挑着孩子闯关东" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qmofbzekf&amp;lang=zh">1944 年父亲挑着孩子闯关东</a></b><br><sub>Kling · @梦象AIGC · 🔖 4.4k</sub><br>背景是 1944 年闹饥荒的山东：一位父亲挑起两个娃往东北逃，片子讲的是一个普通人为求活命做出的狠心决定。作者打了可灵标签。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qBem6HEtk/"><img src="https://i2.hdslb.com/bfs/archive/1063f4314f23f5e8417c404c0d7e49f2c8a11f6e.jpg@640w.webp" alt="跟着《望海潮》词句游宋代杭州" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qbem6hetk&amp;lang=zh">跟着《望海潮》词句游宋代杭州</a></b><br><sub>Kling · @世界草稿WD · 🔖 2.9k</sub><br>把柳永笔下的杭州拍成一趟漫游：楼阁、湖面和长堤上的马队依次出现，原词同步打在画面上。用可灵生成。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/"><img src="https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb" alt="像修复老影像一样看古罗马日常" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=frontbackend-1uo146e&amp;lang=zh">像修复老影像一样看古罗马日常</a></b><br><sub>Midjourney Video · u/frontbackend · ♥ 1.1k</sub><br>约八分半的概念片，把古罗马做成像修复出来的老影像：军营、写着字的临街墙面、照料驴子的男人，还配了字幕。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1mYd8BqELa/"><img src="https://i2.hdslb.com/bfs/archive/79d6c00ab5eb27bdb837c42b703f725476d37810.jpg@640w.webp" alt="用手边小物讲人类飞天梦" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1myd8bqela&amp;lang=zh">用手边小物讲人类飞天梦</a></b><br><sub>Wan 2.7 · @冒牌行星 · 🔖 712</sub><br>三分多钟的历史短片，用墨盘里的羽毛、指间的小火箭、笔记本旁的相机这些特写，讲人类上天的千年执念；与通义万相合作，用 Wan 2.7 制作。</td><td width="33%" valign="top"><a href="https://x.com/Goodmanprotocol/status/2107530733212590250"><img src="https://pbs.twimg.com/amplify_video_thumb/2107530636550696960/img/j4NLPPeejkGALu1K?format=webp&amp;name=small" alt="像用 DV 跟拍十九世纪的托斯卡纳农女" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=goodmanprotocol-590250&amp;lang=zh">像用 DV 跟拍十九世纪的托斯卡纳农女</a></b><br><sub>Seedance 2.5 · @Goodmanprotocol · 🔖 432</sub><br>假装一百多年前就有家用摄像机：农家姑娘穿过麦田、喂鸡、打井水、摸摸驴，走到门口才发现有人在拍。</td><td width="33%" valign="top"><a href="https://x.com/zhu185178/status/2116558883405853182"><img src="https://pbs.twimg.com/amplify_video_thumb/2116558358933327872/img/h_0Te4n3e2AHTYtP?format=webp&amp;name=small" alt="把《清明上河图》里的宋朝街市拍活" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zhu185178-853182&amp;lang=zh">把《清明上河图》里的宋朝街市拍活</a></b><br><sub>Muse Video · @zhu185178 · 🔖 337</sub><br>码头上扛货的脚夫、人挤人的拱桥、摊贩成排的街市，照着《清明上河图》还原出北宋的市井日常。作者用 Muse 制作。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/umesh_ai/status/2088220187682304079"><img src="https://pbs.twimg.com/amplify_video_thumb/2088219524495712256/img/StUhqc5A66MIJmSF?format=webp&amp;name=small" alt="一镜到底从石器时代走到未来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-304079&amp;lang=zh">一镜到底从石器时代走到未来</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 306</sub><br>一段 Seedance 2.5 文生视频提示词，让同一个男人在 30 秒连续镜头里从石器时代一路走进高楼林立的未来城市，造型随时代不断变化。完整提示词在回复里。</td><td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2097563915354063328"><img src="https://pbs.twimg.com/amplify_video_thumb/2097563776136687616/img/P2ZQumxVly26zx86?format=webp&amp;name=small" alt="仿 1989 年西柏林街头实录" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-063328&amp;lang=zh">仿 1989 年西柏林街头实录</a></b><br><sub>Seedance 2.5 · @oggii_0 · 🔖 86</sub><br>人潮穿过西柏林的路口，双层巴士和老式汽车从旁驶过，天色灰白，像当年的录像带转成了数字版。Seedance 2.5 按时间轴分段的提示词生成 30 秒，要的是历史影像的真实感，不是电影式重现。</td><td width="33%" valign="top"><a href="https://x.com/oggii_0/status/2092938748073849067"><img src="https://pbs.twimg.com/amplify_video_thumb/2092938310318800898/img/iWwpX5ylgih-7HH7?format=webp&amp;name=small" alt="通勤车窗外一路倒退回恐龙时代" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=oggii_0-849067&amp;lang=zh">通勤车窗外一路倒退回恐龙时代</a></b><br><sub>Seedance 2.5 · @oggii_0 · 🔖 63</sub><br>挤满人的磁悬浮车厢里，窗外一路倒回过去：燃烧的古城、冰原上的猛犸象，最后是有恐龙的原始丛林。用 Seedance 2.5 在 Higgsfield 上生成；帖内提示词是只写到古埃及吉萨的 30 秒版本，冰河时代和恐龙那两段不在里面。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2000155538680901952"><img src="https://pbs.twimg.com/amplify_video_thumb/2000154975859773440/img/9lpOoHRKu-9gaX4_?format=webp&amp;name=small" alt="古代旅人一路走到长安" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-901952&amp;lang=zh">古代旅人一路走到长安</a></b><br><sub>Veo 3 · @servasyy_ai · 🔖 58</sub><br>带英文字幕的丝路短片：从金字塔下的驼队出发，经过巴比伦空中花园和印度集市，最后抵达挂着灯笼的长安城门。画面先用 Nano Banana 出图，再让 Veo 3 做成几段动画拼起来，原图提示词有公开。</td><td width="33%" valign="top"><a href="https://x.com/leaf_sanren/status/2115780679669858611"><img src="https://pbs.twimg.com/amplify_video_thumb/2115779867879108609/img/T9Y4DAPoTw-ehh5Q?format=webp&amp;name=small" alt="藏区石板巷里的牦牛与红袍行人" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leaf_sanren-858611&amp;lang=zh">藏区石板巷里的牦牛与红袍行人</a></b><br><sub>Muse Video · @leaf_sanren · 🔖 50</sub><br>手持镜头跟着一头牦牛和一位红袍行人走进挂满经幡的湿石板小巷，远处是雪山。作者参照抖音热门视频反推提示词，再交给 Muse 生成，帖子里公开了两条完整版本。</td><td width="33%" valign="top"><a href="https://x.com/PixelAigc/status/2106621355865133102"><img src="https://pbs.twimg.com/amplify_video_thumb/2106621271597551616/img/Idm18Yi071jFRdvH?format=webp&amp;name=small" alt="唐宴上李白举杯演绎《将进酒》" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=pixelaigc-133102&amp;lang=zh">唐宴上李白举杯演绎《将进酒》</a></b><br><sub>Muse Video · @PixelAigc · 🔖 45</sub><br>45 秒写实电影风的《将进酒》：红灯笼下宾客满座，景别不断变化，李白端杯朝夜空敬酒。只用一段简短的中文提示词，交给 Muse 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ZephyraLeigh/status/2097919526432370965"><img src="https://pbs.twimg.com/amplify_video_thumb/2097919095299805184/img/7Adz3S_su_kk7G4v?format=webp&amp;name=small" alt="1906年巴黎早市的默片小故事" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=zephyraleigh-370965&amp;lang=zh">1906年巴黎早市的默片小故事</a></b><br><sub>海螺 H3 · @ZephyraLeigh · 🔖 23</sub><br>三位虚构的长裙女子逛巴黎集市，中间穿插默片字幕卡。用 MiniMax H3 Max 生成，提示词分栏目写、时间轴三秒一段，看着像一段老档案影像。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/FutureVibesAi/status/2096549119234085017"><img src="https://pbs.twimg.com/amplify_video_thumb/2096549009062322176/img/X52ZJReID7DSp7tr?format=webp&amp;name=small" alt="杂志大标题风格的罗马竖屏短片" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=futurevibesai-085017&amp;lang=zh">杂志大标题风格的罗马竖屏短片</a></b><br><sub>海螺 H3 · @FutureVibesAi · 🔖 19</sub><br>小摩托穿街走巷、大理石雕像、斗兽场几组画面配上大号衬线标题，剪成一支竖屏短片。作者称 MiniMax H3 用一条提示词做出全片，提示词放在帖子下面。</td><td width="33%" valign="top"><a href="https://x.com/Yesandyou_/status/2088998841395921185"><img src="https://pbs.twimg.com/amplify_video_thumb/2088998792817459200/img/WBmU38vVpswUN8g8?format=webp&amp;name=small" alt="微距延时：番茄苗从破土到开花" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yesandyou_-921185&amp;lang=zh">微距延时：番茄苗从破土到开花</a></b><br><sub>Seedance 2.5 · @Yesandyou_ · 🔖 16</sub><br>固定机位的微距镜头里，小苗从黑土里钻出，长高抽枝，最后长成开满黄花的番茄植株。Seedance 2.5 以参考图为起点，按秒写好每个生长阶段。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/junwatu/status/2084840152715911311"><img src="https://pbs.twimg.com/amplify_video_thumb/2084838400956448768/img/AekGl1tUbBI5Jxd-?format=webp&amp;name=small" alt="爪哇早市里的手持一镜到底" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=junwatu-911311&amp;lang=zh">爪哇早市里的手持一镜到底</a></b><br><sub>海螺 H3 · @junwatu · 🔖 5</sub><br>镜头跟着端肉丸汤的小贩挤过窄道，绕过菜摊、低垂的篷布和摩托车，走向市场深处的小摊。只靠文字提示词，MiniMax H3 生成了这段日惹早市。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/midjourney/comments/1uo146e/roman_empire_restored_footage_concept/"><img src="https://external-preview.redd.it/Y3FubDd6aGNvZWJoMTU9U4IRThRlVUfbt_tYyqOg2BzF06W8jtG8F2s-WdKt.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=04d3c8bc80bb7d79cab42dfe88290249f867c7eb" alt="像修复老影像一样看古罗马日常" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=frontbackend-1uo146e&amp;lang=zh">像修复老影像一样看古罗马日常</a></b><br><sub>Midjourney · u/frontbackend · ♥ 1.1k</sub><br>约八分半的概念片，把古罗马做成像修复出来的老影像：军营、写着字的临街墙面、照料驴子的男人，还配了字幕。</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/generativeAI/comments/1ul8iw8/made_with_seedance_20_on_easypeasyai_singapore_in/"><img src="https://external-preview.redd.it/eGI5eHA0aGt5cWFoMVn-lQXofZ8sSDh-8sInA-_SjxSp4uHjpm13iWWuJNO8.png?format=pjpg&amp;auto=webp&amp;s=bdad436bc80714aee858db172c7b1c00344840af" alt="千禧年新加坡组屋里的 DV 日常" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dimoff2000-1ul8iw8&amp;lang=zh">千禧年新加坡组屋里的 DV 日常</a></b><br><sub>Seedance 2.0 · u/DIMOFF2000 · ♥ 149</sub><br>朋友拿 DV 跟拍一个年轻女子：她走过老组屋的开放走廊、晾衣服、和人闲聊，还原 2000 年前后的新加坡。帖子里附了分段写好的 Seedance 2.0 提示词。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/agnesai_sapiens/status/2072209311640522886"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2072209281613459456/pu/img/Z7h5R-jz7JRRBQb2?format=webp&amp;name=small" alt="雪豹从结冰的山脊上跃出" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agnesai_sapiens-522886&amp;lang=zh">雪豹从结冰的山脊上跃出</a></b><br><sub>Agnes Video 2.5 Preview · @agnesai_sapiens · ♥ 17</sub><br>先是雪豹趴在长着地衣的石头间，琥珀色眼睛和挂霜爪子的特写；接着从雪脊上一跃而出，背后是层层蓝色雪山，最后爪子踩进细雪。结尾是一页接口推广画面。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="一条提示词跟拍一匹孤狼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rgfox8_5j18&amp;lang=zh">一条提示词跟拍一匹孤狼</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>同一匹毛尖泛银、琥珀色眼睛的狼，在金色光线下的森林和山坡上站立、喝水、趴着休息，全片约两分钟。AWS 用 Nova Reel 1.1 自动模式、一条提示词生成，展示角色跨镜头保持一致。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -21,13 +36,28 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-168580&amp;lang=zh">把人类发明史压成一天，再推想未来</a></b><br><sub>Claude Fable 5.5 · @imjustnewatai · 🔖 5.1k</sub><br>星空时间轴把人类发明史当作一天来走，时钟一路跳动，之后进入注明“只是设想”的未来。作者说 Claude Fable 5.5 只凭一句话就做出了这部三分钟动画和原创配乐，没用任何实拍素材。</td><td width="33%" valign="top"><a href="https://x.com/treyscalez/status/2129510962940072293"><img src="https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR.jpg" alt="纸质地图风讲解北美独立战争" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=treyscalez-072293&amp;lang=zh">纸质地图风讲解北美独立战争</a></b><br><sub>Claude Opus 5.5 · @treyscalez · 🔖 2.1k</sub><br>复古地图、帆船和纸质标签配上旁白，讲完英国加税、倾茶事件和 1775 至 1783 年的战争。作者用 Opus 5.5 写代码做成，并在长文里附上所用的技能包。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kewai386772-046855&amp;lang=zh">提灯走进佛教石窟的沉浸导览</a></b><br><sub>Claude Opus 5.5 · @KeWai386772 · 🔖 1.7k</sub><br>两分半左右的博物馆式石窟导览：一点灯光照亮满墙小佛壁画和悬浮的坐佛像，配中英双语字幕。作者称用 Opus 5.5 完成，提示词已经放出。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-168580&amp;lang=zh">把人类发明史压成一天，再推想未来</a></b><br><sub>Claude Fable · @imjustnewatai · 🔖 5.1k</sub><br>星空时间轴把人类发明史当作一天来走，时钟一路跳动，之后进入注明“只是设想”的未来。作者说 Claude Fable 5.5 只凭一句话就做出了这部三分钟动画和原创配乐，没用任何实拍素材。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。</td><td width="33%" valign="top"><a href="https://x.com/treyscalez/status/2129510962940072293"><img src="https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR?format=webp&amp;name=small" alt="纸质地图风讲解北美独立战争" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=treyscalez-072293&amp;lang=zh">纸质地图风讲解北美独立战争</a></b><br><sub>Claude Opus 5.5 · @treyscalez · 🔖 2.1k</sub><br>复古地图、帆船和纸质标签配上旁白，讲完英国加税、倾茶事件和 1775 至 1783 年的战争。作者用 Opus 5.5 写代码做成，并在长文里附上所用的技能包。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=emollick-241122&amp;lang=zh">从宇宙大爆炸一路演到宇宙终结</a></b><br><sub>Claude Fable 5.2 · @emollick · 🔖 1.2k</sub><br>约 8 分钟的长片从 138 亿年前的宇宙大爆炸讲起，经过十亿年后搬动地球轨道的工程和黑洞时代的宇宙级建设，画面标着年份和论文出处。画面由 Fable 5.2 用代码做成，旁白用 ElevenLabs 配音；主提示词贴在帖里，作者说后来只稍微指点过几句。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/camperaigg/status/2132842466051244049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132838113181638656/img/lyxTLRKDm0qJnknN.jpg" alt="从原始人到 AI 接管的文明史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=camperaigg-244049&amp;lang=zh">从原始人到 AI 接管的文明史</a></b><br><sub>Claude Opus 5.6 · @camperaigg · 🔖 1.2k</sub><br>一分钟影像时间线，从草原上的原始人类走到工业时代街区，再到火箭群升空、AI 取代人类。作者称 Opus 5.6 纯用 three.js 制作，耗时 122 分钟、花费 23 美元。</td><td width="33%" valign="top"><a href="https://x.com/babaohuang/status/2132660321609449526"><img src="https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg" alt="代码复原圆明园，再现焚毁" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=babaohuang-449526&amp;lang=zh">代码复原圆明园，再现焚毁</a></b><br><sub>Claude Sonnet 5.6 · @babaohuang · 🔖 157</sub><br>9 分 39 秒的字幕纪录片：俯瞰复原出的圆明园黄花阵迷宫和湖景建筑群，最后是焚毁它的那场大火。作者称全片由灰度版 Sonnet 5.6 花两个晚上做完。</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2128470679649489017"><img src="https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz.jpg" alt="行军蚁搭起活体桥梁与蚁巢" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-489017&amp;lang=zh">行军蚁搭起活体桥梁与蚁巢</a></b><br><sub>Claude Sonnet 5.6 · @RezAIT00 · 🔖 47</sub><br>微距自然纪录片：蚁群在林地上铺开、架起活体桥梁，还能看到装满白色幼体的蚁巢剖面。整支方形视频由 Claude Sonnet 5.6（next）写代码生成。</td>
+<td width="33%" valign="top"><a href="https://x.com/camperaigg/status/2132842466051244049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132838113181638656/img/lyxTLRKDm0qJnknN?format=webp&amp;name=small" alt="从原始人到 AI 接管的文明史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=camperaigg-244049&amp;lang=zh">从原始人到 AI 接管的文明史</a></b><br><sub>Claude Opus 5.6 · @camperaigg · 🔖 1.2k</sub><br>一分钟影像时间线，从草原上的原始人类走到工业时代街区，再到火箭群升空、AI 取代人类。作者称 Opus 5.6 纯用 three.js 制作，耗时 122 分钟、花费 23 美元。</td><td width="33%" valign="top"><a href="https://x.com/Jimosax/status/2132180309798183023"><img src="https://pbs.twimg.com/amplify_video_thumb/2132179645202345984/img/P5L839HZWjBZXhxb?format=webp&amp;name=small" alt="从 1848 年老照片复原辛辛那提河岸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jimosax-183023&amp;lang=zh">从 1848 年老照片复原辛辛那提河岸</a></b><br><sub>GPT 6.3 · @Jimosax · 🔖 966</sub><br>只给了一张 1848 年的老照片，一群 GPT-6.3 Astra 智能体自己写出显卡路径追踪渲染器和物理声音引擎，重建了码头、蒸汽船和街道，没用视频模型，也没用 Blender。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=imjustnewatai-197771&amp;lang=zh">代码动画讲述人类未来 150 年</a></b><br><sub>Claude Fable · @imjustnewatai · 🔖 604</sub><br>Claude Fable 5.5 一手包办剧本、代码动画和配乐，做出 4 分钟时间线短片：从卢德分子砸机器、1986 年数学老师抗议计算器，一直讲到 2176 年一个觉得核聚变很无聊的孩子。原帖写的是 Fable 5.5，Anthropic 并没有发布过这个版本。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2135215369724055619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215231467208704/img/Vf2bq_2Djk0bjWtz.jpg" alt="金光一扫，罗马废墟变回盛世" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-055619&amp;lang=zh">金光一扫，罗马废墟变回盛世</a></b><br><sub>Claude Opus 5.6 · @servasyy_ai · 🔖 24</sub><br>20 秒 1080p 飞越斗兽场和罗马广场，一道金光扫过，残垣复原成帝国盛期。Opus 5.6（高思考档）写了 3698 行 Python 驱动 Blender，36 套程序化材质、零外部素材；连同 6 轮自查返工和 Colab L4 上约 1.5 小时的渲染，一共 3 小时 50 分。</td><td width="33%" valign="top"><a href="https://x.com/KawaiiSamizu/status/2135205538409382114"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148795235041281/img/Qtw9pKxq8yNy-OIl.jpg" alt="沙画两分钟讲完美国 250 年" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kawaiisamizu-382114&amp;lang=zh">沙画两分钟讲完美国 250 年</a></b><br><sub>Claude Opus 5.6 · @KawaiiSamizu · ♥ 7</sub><br>只给一句话，Opus 5.6 就做出两分钟的模拟沙画，从血泪之路、妇女选举权一路演到登月，没借助 Blender 或 three.js；作者还拿几个月前 Opus 5.5 的同题版本做对照。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanhua1010-680363&amp;lang=zh">大字时间轴串起中国古今发现</a></b><br><sub>Claude Opus 5.5 · @yanhua1010 · 🔖 232</sub><br>从光沿直线传播、1405 年的船队一直讲到发现脉冲星，大字标题配线描图沿时间轴推进。由 Claude Opus 5.5 用 HyperFrames、three.js 和 ffmpeg 做成。</td><td width="33%" valign="top"><a href="https://x.com/babaohuang/status/2132660321609449526"><img src="https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj?format=webp&amp;name=small" alt="代码复原圆明园，再现焚毁" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=babaohuang-449526&amp;lang=zh">代码复原圆明园，再现焚毁</a></b><br><sub>Claude Sonnet 5.6 · @babaohuang · 🔖 157</sub><br>9 分 39 秒的字幕纪录片：俯瞰复原出的圆明园黄花阵迷宫和湖景建筑群，最后是焚毁它的那场大火。作者称全片由灰度版 Sonnet 5.6 花两个晚上做完。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fornyapayzeka-007331&amp;lang=zh">纳芙蒂蒂胸像：从眼睛到全貌</a></b><br><sub>Claude Opus 5.6 · @FornYapayZeka · 🔖 114</sub><br>博物馆展陈风格的短片，从一只眼睛的微距拉到黑底上的纳芙蒂蒂胸像全貌。场景由 Claude Opus 5.6 在 Blender 里搭建，作者说搭了一个多小时，最后租 GPU 渲完。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ishuagra02/status/2125345032697999523"><img src="https://pbs.twimg.com/amplify_video_thumb/2125339691155390464/img/xrZ2wet6OhXfQ_K2?format=webp&amp;name=small" alt="一根红白线串起各地民间艺术" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishuagra02-999523&amp;lang=zh">一根红白线串起各地民间艺术</a></b><br><sub>Claude Opus 5.6 · @ishuagra02 · 🔖 107</sub><br>一根红白相间的线从古希腊瓶画风的织布人，穿到极光下的因纽特翻绳游戏，再到手印和舞者围成的圆环，讲人类各地的文化。作者认为自己在发布前被灰度分到了 Opus 5.6，估算 API 费用约 112 美元。</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2128470679649489017"><img src="https://pbs.twimg.com/amplify_video_thumb/2128470620945960960/img/ghTHcYImcSmRhywz?format=webp&amp;name=small" alt="行军蚁搭起活体桥梁与蚁巢" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-489017&amp;lang=zh">行军蚁搭起活体桥梁与蚁巢</a></b><br><sub>Claude Sonnet 5.6 · @RezAIT00 · 🔖 47</sub><br>微距自然纪录片：蚁群在林地上铺开、架起活体桥梁，还能看到装满白色幼体的蚁巢剖面。整支方形视频由 Claude Sonnet 5.6（next）写代码生成。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1E6ng6EE6t"><img src="https://i1.hdslb.com/bfs/archive/a248049e6b44599bce3c979e0a3f0399969e5630.jpg@640w.webp" alt="一条 3D 长街走过深圳 44 年" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1e6ng6ee6t&amp;lang=zh">一条 3D 长街走过深圳 44 年</a></b><br><sub>DeepSeek 4.1 · @MakerJackie · 🔖 46</sub><br>36 秒沿着一条 3D 长街往前走，从 1978 年的渔村一路走到 2024 年的深圳湾天际线。作者说建模、运镜、代码到成片都交给了 DeepSeek V4.1 Flash。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/servasyy_ai/status/2135215369724055619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215231467208704/img/Vf2bq_2Djk0bjWtz?format=webp&amp;name=small" alt="金光一扫，罗马废墟变回盛世" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=servasyy_ai-055619&amp;lang=zh">金光一扫，罗马废墟变回盛世</a></b><br><sub>Claude Opus 5.6 · @servasyy_ai · 🔖 24</sub><br>20 秒 1080p 飞越斗兽场和罗马广场，一道金光扫过，残垣复原成帝国盛期。Opus 5.6（高思考档）写了 3698 行 Python 驱动 Blender，36 套程序化材质、零外部素材；连同 6 轮自查返工和 Colab L4 上约 1.5 小时的渲染，一共 3 小时 50 分。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1VQSNz2E29/"><img src="https://i2.hdslb.com/bfs/archive/d405b415f9e5c464200183303bee4a195134fccc.jpg@640w.webp" alt="鹈鹕骑车穿越六千年艺术史" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vqsnz2e29&amp;lang=zh">鹈鹕骑车穿越六千年艺术史</a></b><br><sub>Claude Opus 5.6 · @NoneXyz · 🔖 19</sub><br>同一只骑车鹈鹕依次变成埃及壁画、汉画像石拓片、宋代山水、莫卧儿细密画、浮世绘、星月夜、示波器、8-bit 游戏、蒸汽波和竖屏短视频，最后走进博物馆。作者说用 Opus 5.6（xhigh）花了约 1.5 小时。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=leslienooteboom-563872&amp;lang=zh">复原被炸毁的考文垂大教堂</a></b><br><sub>Gemini 4 · @LeslieNooteboom · 🔖 17</sub><br>从城市屋顶俯瞰，叠出老照片和平面图，再走进复原后的中殿：高窗、长椅和吊灯。Gemini 4 Carbon 研究历史图纸和照片后，把这座被毁的大教堂重新建了出来。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yanliudesign-839698&amp;lang=zh">细线动画里的西雅图小史</a></b><br><sub>Claude Opus 5.5 · @yanliudesign · 🔖 17</sub><br>15 秒细线动画串起西雅图：派克市场抛在半空的三文鱼、一杯咖啡、1994 年亚马逊的纸箱。画面和音乐全由 Claude 用代码写出。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shitunote-117349&amp;lang=zh">代码生成清明上河图式汴京市井</a></b><br><sub>Kimi 3.1 · @shitunote · 🔖 10</sub><br>仿《清明上河图》的低多边形汴京：弯曲的河道、虹桥、船只和行人都由 Kimi K3.1 Pro 用 Three.js 写出来，再做成带中文旁白的导览视频。两段提示词都贴在原帖里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hajimetwi3-479548&amp;lang=zh">从大爆炸倒数到你的书桌前</a></b><br><sub>Claude Opus 5.6 · @hajimetwi3 · 🔖 7</sub><br>屏幕下方倒数着距离“你”还剩多少年，画面从大爆炸、星系、黑洞、早期地球、海洋、花开一路走到电脑前的人，配日英字幕。作者说只提了一句简短要求，Claude Code（Opus 5.6 Max）就把画面和音乐做进了一个 285KB 的 HTML 文件。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/yoerendev/status/2135370333368770569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135369236411457536/img/GIaZLVGrFZmquxV8?format=webp&amp;name=small" alt="巨型翼龙捕猎短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yoerendev-770569&amp;lang=zh">巨型翼龙捕猎短片</a></b><br><sub>Claude Opus 5.6 · @yoerendev · 🔖 3</sub><br>巨大的翼龙飞越远古河谷，俯冲捕食滩地上的小动物，再朝着太阳飞走，开头有片名卡。作者说影片和声音都是 Claude Opus 5.6 用 three.js 做的，没用视频模型和现成 3D 素材，公开仓库显示也没有贴图和录音文件。</td><td width="33%" valign="top"><a href="https://x.com/Michaelzsguo/status/2135149145966923778"><img src="https://pbs.twimg.com/amplify_video_thumb/2135148795235041281/img/Qtw9pKxq8yNy-OIl?format=webp&amp;name=small" alt="沙画两分钟讲完美国 250 年" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=michaelzsguo-923778&amp;lang=zh">沙画两分钟讲完美国 250 年</a></b><br><sub>Claude Opus 5.6 · @Michaelzsguo · ♥ 4</sub><br>只给一句话，Opus 5.6 就做出两分钟的模拟沙画，从血泪之路、妇女选举权一路演到登月，没借助 Blender 或 three.js；作者还拿它和自己 9 月用 Opus 5.5 做的同题版本对照。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1r3UrzdEqL/"><img src="https://i1.hdslb.com/bfs/archive/db30c028a14cc5f92fb5d9cc92ad9fb18b2df67b.jpg@640w.webp" alt="白鹈鹕骑复古摩托穿越五千年" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1r3urzdeql&amp;lang=zh">白鹈鹕骑复古摩托穿越五千年</a></b><br><sub>Claude Opus 5.6 · @小徐未央 · ♥ 1</sub><br>白鹈鹕骑着复古摩托，先后驶过金字塔和神庙石柱、唐代长安街市、大航海码头和蒸汽机车厂房。创意和选曲来自上传者；上传者说建模、动画、镜头、音效和剪辑由 Claude Opus 5.6 写代码完成、交给 Blender 渲染，共 480 帧，部分素材来自 Poly Haven（CC0）。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4MXhYaKyyTU"><img src="https://i.ytimg.com/vi/4MXhYaKyyTU/maxresdefault.jpg" alt="应县木塔拆成几万个构件再装回去" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4mxhyakyytu&amp;lang=zh">应县木塔拆成几万个构件再装回去</a></b><br><sub>Claude Opus 5.6 · @everfly不乱说</sub><br>先近看风铎、金身佛像和层层叠叠的斗拱，再看整座塔分解成五万多个构件、重新合拢，最后在暮色里亮灯。作者说由 Claude Code 里的 Claude Opus 5.6 写代码、在 Blender 中建模渲染，依据公开的测绘资料，没有实拍和视频模型，榫卯声音跟着构件动作同步。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -67,7 +97,7 @@ You have complete creative control. Surprise me.
 
 </details>
 
-<sub>素材: 图片 · 作者称搭建 90 分钟、渲染 4 小时，花了 40 美元云端 agent 额度。</sub>
+<sub>素材: 图片 · 搭建 90 分钟、渲染 4 小时，花了 40 美元云端 agent 额度。</sub>
 
 <sub>用同一条提示词做过的还有: [@WinterArc2125](https://x.com/WinterArc2125/status/2103116689944502720)</sub>
 
@@ -75,11 +105,37 @@ You have complete creative control. Surprise me.
 
 ---
 
+### 线稿动画速览中华五千年
+
+<a href="https://x.com/akokoi1/status/2102583898865873225"><img src="https://pbs.twimg.com/amplify_video_thumb/2102583173507158016/img/zZ_aW-t8p1L-0GLf?format=webp&amp;name=small" alt="线稿动画速览中华五千年" width="480"></a>
+
+[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 748 · ▶ 171.2k · `一句话`
+
+2 分 38 秒的线稿动画，配有音乐，用轻松有趣的方式快速回顾中华五千年历史。
+
+```text
+做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
+```
+
+<details><summary>English translation</summary>
+
+```text
+Make an animation that quickly recaps five thousand years of Chinese history. Keep the style light and fun, use line art as the animation format, add fitting music, and make sure it is truly captivating
+```
+
+</details>
+
+<sub>用的是 Max (5x) 订阅，消耗 5 小时额度的 3%、周额度的 1%。</sub>
+
+[原帖 ↗](https://x.com/akokoi1/status/2102583898865873225) · 提示词发在[这条回复](https://x.com/akokoi1/status/2102584165220962502)里。
+
+---
+
 ### 1906 年旧金山市场街复原
 
-<a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="https://pbs.twimg.com/amplify_video_thumb/2102465460545675264/img/ILlgAuA7ctODSBai.jpg" alt="1906 年旧金山市场街复原" width="480"></a>
+<a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="https://pbs.twimg.com/amplify_video_thumb/2102465460545675264/img/ILlgAuA7ctODSBai?format=webp&amp;name=small" alt="1906 年旧金山市场街复原" width="480"></a>
 
-[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · **Claude Opus 5.5** · 🔖 433 · ▶ 169.9k · `详细规格` · Blender · Python
+[@alexalbert__](https://x.com/alexalbert__) · 2026-09-22 · **Claude Opus 5.5** · 厂商演示 · 🔖 433 · ▶ 169.9k · `详细规格` · Blender · Python
 
 用 Blender Python 按保险地图、老影片和旧照片复原 1906 年地震前的旧金山市场街，沿街推进 10 秒。
 
@@ -133,7 +189,7 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 
 </details>
 
-<sub>作者称一个提示词、没有修改，用掉 Pro 账户 5 小时额度的约 30%。</sub>
+<sub>一个提示词、没有修改，用掉 Pro 账户 5 小时额度的约 30%。</sub>
 
 <sub>用同一条提示词做过的还有: [@Michaelzsguo](https://x.com/Michaelzsguo/status/2102593579604377636)</sub>
 
@@ -142,8 +198,6 @@ Make a 2-minute sand animation that tells the story of 250 years of U.S. history
 ---
 
 ### 《中华文明史》史诗编年片
-
-<a href="https://x.com/dotey/status/2103964025683927166"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961534720360448/img/YAzcNoKyq4Tk0IsR.jpg" alt="《中华文明史》史诗编年片" width="480"></a>
 
 [@dotey](https://x.com/dotey) · 2026-09-26 · **Claude Opus 5.5** · 🔖 251 · ▶ 36.5k · `短描述` · ffmpeg
 
@@ -177,7 +231,7 @@ Maps are schematic only; do not draw real modern or contemporary people; check t
 
 ### 从人类诞生到 Opus 5.5
 
-<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v.jpg" alt="从人类诞生到 Opus 5.5" width="480"></a>
+<a href="https://x.com/songkeys/status/2102743212922384673"><img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v?format=webp&amp;name=small" alt="从人类诞生到 Opus 5.5" width="480"></a>
 
 [@songkeys](https://x.com/songkeys) · 2026-09-23 · **Claude Opus 5.5** · 🔖 216 · ▶ 36.6k · `短描述`
 
@@ -195,7 +249,7 @@ Create a short origami / doodle-style animation showing humanity’s development
 
 </details>
 
-<sub>Effort: max · 作者称用了 2 轮提示（第二轮是对分镜草稿的修改意见）、3 小时，max effort，约 1.3 亿 token（按 API 价约 60 美元）。</sub>
+<sub>推理强度: max · 用了 2 轮提示（第二轮是对分镜草稿的修改意见）、3 小时，max effort，约 1.3 亿 token（按 API 价约 60 美元）。</sub>
 
 [原帖 ↗](https://x.com/songkeys/status/2102743212922384673) · 提示词发在[这条回复](https://x.com/songkeys/status/2102995593111163246)里。
 
@@ -219,19 +273,19 @@ make a video highlighting key moments in the history of AI.
 
 </details>
 
-<sub>作者称只用了一个提示词。</sub>
+<sub>只用了一个提示词。</sub>
 
 [原帖 ↗](https://x.com/kloss_xyz/status/2103652674336067876)
 
 ---
 
-### 1 分钟看完印尼 81 年历史
+### 印尼 81 年历史：加不加 Tesseract 对比
 
-<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi.jpg" alt="1 分钟看完印尼 81 年历史" width="480"></a>
+<a href="https://x.com/hanifproduktif/status/2102695622042411419"><img src="https://pbs.twimg.com/amplify_video_thumb/2102694805210099712/img/TW-FBEEGs8QuMcJi?format=webp&amp;name=small" alt="印尼 81 年历史：加不加 Tesseract 对比" width="480"></a>
 
 [@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-23 · **Claude Opus 5.5** · 🔖 118 · ▶ 10.7k · `一句话` · ElevenLabs
 
-59 秒线描动画，轻松有趣地回顾印尼 81 年的历史，配音乐和 ElevenLabs 旁白。
+59 秒上下分屏对比，轻松有趣的线描动画回顾印尼 81 年历史，配音乐和 ElevenLabs 旁白。上半是只用 Opus 5.5 做的版本，下半是 Opus 5.5 加 Tesseract 的版本，画得更丰富、上了色。
 
 ```text
 Create an animation that quickly recaps the 81 years of Indonesian history. The style should be simple, lighthearted and fun, in a line drawing animation format, with suitable music and voiceover added. The video should be less than 1 minute
@@ -245,7 +299,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 
 </details>
 
-<sub>作者称每支视频约 9000 印尼盾，其中 ElevenLabs 约 2000。</sub>
+<sub>每支视频约 9000 印尼盾，其中 ElevenLabs 约 2000。作者在回复里附了推广或返佣链接。</sub>
 
 [原帖 ↗](https://x.com/hanifproduktif/status/2102695622042411419)
 
@@ -273,7 +327,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 
 </details>
 
-<sub>作者称从发出提示词到出片约 20 分钟。</sub>
+<sub>从发出提示词到出片约 20 分钟。</sub>
 
 [原帖 ↗](https://x.com/mellow_neet2000/status/2103487198758834408)
 
@@ -281,7 +335,7 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 
 ### 3D 重现坛之浦之战
 
-<a href="https://x.com/tetumemo/status/2102652072252584046"><img src="https://pbs.twimg.com/amplify_video_thumb/2102650776539791360/img/Sadc4NxaayPoPP2D.jpg" alt="3D 重现坛之浦之战" width="480"></a>
+<a href="https://x.com/tetumemo/status/2102652072252584046"><img src="https://pbs.twimg.com/amplify_video_thumb/2102650776539791360/img/Sadc4NxaayPoPP2D?format=webp&amp;name=small" alt="3D 重现坛之浦之战" width="480"></a>
 
 [@tetumemo](https://x.com/tetumemo) · 2026-09-23 · **Claude Opus 5.5** · 🔖 45 · ▶ 14.7k · `短描述`
 
@@ -305,33 +359,11 @@ Create an animation that quickly recaps the 81 years of Indonesian history. The 
 
 </details>
 
+<sub>作者在回复里附了推广或返佣链接。</sub>
+
 <sub>用同一条提示词做过的还有: [@tetumemo](https://x.com/tetumemo/status/2102652076702716273)</sub>
 
 [原帖 ↗](https://x.com/tetumemo/status/2102652072252584046) · 提示词发在[这条回复](https://x.com/tetumemo/status/2102652076702716273)里。
-
----
-
-### 线稿动画速览中华五千年
-
-[@akokoi1](https://x.com/akokoi1) · 2026-09-23 · **Claude Opus 5.5** · 🔖 26 · ▶ 8.3k · `一句话`
-
-2 分 38 秒的线稿动画，配有音乐，用轻松有趣的方式快速回顾中华五千年历史。
-
-```text
-做一个动画，快速回顾中华五千年的历史。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜
-```
-
-<details><summary>English translation</summary>
-
-```text
-Make an animation that quickly recaps five thousand years of Chinese history. Keep the style light and fun, use line art as the animation format, add fitting music, and make sure it is truly captivating
-```
-
-</details>
-
-<sub>作者称用的是 Max (5x) 订阅，消耗 5 小时额度的 3%、周额度的 1%。</sub>
-
-[原帖 ↗](https://x.com/akokoi1/status/2102584165220962502)
 
 ---
 
@@ -353,7 +385,7 @@ réalise une vidéo résumant la vie politique au Maroc depuis l’indépendance
 
 </details>
 
-<sub>作者称以这条为基础，一共用了两三条提示词。</sub>
+<sub>以这条为基础，一共用了两三条提示词。</sub>
 
 [原帖 ↗](https://x.com/TrigLyceee/status/2103804459986161719)
 
@@ -377,7 +409,7 @@ futuristic motion graphics about the evolution of cameras.
 
 </details>
 
-<sub>作者称几乎没用掉多少每周额度。</sub>
+<sub>几乎没用掉多少每周额度。</sub>
 
 [原帖 ↗](https://x.com/sachingmt/status/2104077647206821899)
 
@@ -385,11 +417,11 @@ futuristic motion graphics about the evolution of cameras.
 
 ### 沙画香港百年史
 
-<a href="https://x.com/harryworld/status/2103495753335460295"><img src="https://pbs.twimg.com/amplify_video_thumb/2103495077926707200/img/YYBGxFDPsxfA6HGx.jpg" alt="沙画香港百年史" width="480"></a>
+<a href="https://x.com/harryworld/status/2103495753335460295"><img src="https://pbs.twimg.com/amplify_video_thumb/2103495077926707200/img/YYBGxFDPsxfA6HGx?format=webp&amp;name=small" alt="沙画香港百年史" width="480"></a>
 
 [@harryworld](https://x.com/harryworld) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 545 · `一句话`
 
-2 分钟沙画风动画，讲香港百年历史，配背景音乐和音效，作者同时贴出了 GPT-6 Astra 的版本做对比。
+2 分钟沙画风动画，讲香港百年历史，配背景音乐和音效，视频下半屏是它，上半屏是 GPT-6 Astra 的版本。
 
 ```text
 Make a 2-minute sand animation that tells the story of 100 years of Hong Kong history. Keep it lively, engaging, and tasteful. Add appropriate background music and sound design.
@@ -413,7 +445,7 @@ Make a 2-minute sand animation that tells the story of 100 years of Hong Kong hi
 
 用 GSAP 做的 1 分钟动态图形，讲拉斯维加斯 Sphere 从骨架到 Metallica 首演，用了 3 张图片。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Render a fun motion graphic animation using the GSAP animation platform (see below) to show a brief history of The Sphere in Las Vegas from start to today (start with a minimal architecture to completed venue) - Explainer video style - Talk about how bands now play there, The Wizard of Oz film and next how on Oct 1 2026 Metallica will make their debut - and guess who is attending? We are! Should be a 30-60s video depending on the info. Use the images in the folder.
@@ -443,7 +475,7 @@ https://gsap.com/
 
 </details>
 
-<sub>素材: 图片 · 作者称一次跑完、没有提问，用时 25 分钟。</sub>
+<sub>素材: 图片 · 一次跑完、没有提问，用时 25 分钟。</sub>
 
 <sub>用同一条提示词做过的还有: [@RetropunkAI](https://x.com/RetropunkAI/status/2103237991091060898)</sub>
 
@@ -475,11 +507,11 @@ Create an animation entirely in code featuring a growth montage of the history o
 
 ### Google 发展史动画纪录片
 
-[@aakashbuildsAI](https://x.com/aakashbuildsAI) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 390 · `详细规格` · Python · TTS
+[@aakashverma](https://x.com/aakashverma) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 390 · `详细规格` · Python · TTS
 
 2–3 分钟 4K 动画讲 Google 历史，Python 逐帧渲染，每年配当时真实的 logo，配乐也是代码生成。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 ROLE
@@ -611,19 +643,19 @@ http://google.com 于 1997 年注册。
 
 </details>
 
-[原帖 ↗](https://x.com/aakashbuildsAI/status/2104141972135121079) · 提示词发在[这条回复](https://x.com/aakashbuildsAI/status/2104142785083285517)里。
+[原帖 ↗](https://x.com/aakashverma/status/2104141972135121079) · 提示词发在[这条回复](https://x.com/aakashbuildsAI/status/2104142785083285517)里。
 
 ---
 
 ### apple.com 风格的苹果史
 
-<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO.jpg" alt="apple.com 风格的苹果史" width="480"></a>
+<a href="https://x.com/bhushanpawar_ai/status/2104203816782700707"><img src="https://pbs.twimg.com/amplify_video_thumb/2104203569721442304/img/a8pKuzD224MtQazO?format=webp&amp;name=small" alt="apple.com 风格的苹果史" width="480"></a>
 
 [@bhushanpawar_ai](https://x.com/bhushanpawar_ai) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 101 · `短描述`
 
 90 秒 1080p 苹果史动效片，仿 apple.com 白底风格，用户照片放进圆角卡片，配乐随情绪起伏。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会访问网址。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会访问网址。
 
 ```text
 Create a 90-second 1080p MP4 motion graphic on Apple's history (1976–2026) in http://apple.com style: white/light-grey backgrounds, dark text, Inter font, short headlines ending in a period, lots of white space. Open on the Apple logo, then "The story of Apple." Follow Steve Jobs' arc: garage, Apple II, IPO, Macintosh, forced out, NeXT/Pixar, return, iMac, iPod, iPhone, App Store, iPad, a tribute (1955–2011), then Tim Cook, Apple Watch, $1 trillion, M1, Vision Pro. End on "50 years of Apple." Use my uploaded photos in rounded cards with a slow zoom, and simple flat illustrations for products. Fast, beat-synced cuts. Original music that follows the mood: hopeful, then dark when Jobs is forced out, triumphant at his return, solo piano for the tribute, then a big finale.
@@ -661,7 +693,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 
 </details>
 
-<sub>作者称用时约 2 小时，用掉每周额度的 50%。</sub>
+<sub>用时约 2 小时，用掉每周额度的 50%。</sub>
 
 [原帖 ↗](https://x.com/aimanhasnoname/status/2102547809140355250)
 
@@ -669,7 +701,7 @@ make me a model of the Hundenberg on blender make me a realistic video of the ac
 
 ### 两分钟 AI 历史预告片
 
-[@linke1427832](https://x.com/linke1427832) · 2026-09-27 · **Claude Opus 5.5** · ▶ 212 · `短描述`
+[@aimer17_x](https://x.com/aimer17_x) · 2026-09-27 · **Claude Opus 5.5** · ▶ 212 · `短描述`
 
 2 分钟纪录片预告风格的 AI 历史短片，1920x1080、60fps，画面和配乐全部由代码生成。
 
@@ -693,13 +725,13 @@ Compose the soundtrack yourself, fully synthesized in code. No samples, no audio
 
 </details>
 
-[原帖 ↗](https://x.com/linke1427832/status/2104099543839343079)
+[原帖 ↗](https://x.com/aimer17_x/status/2104099543839343079)
 
 ---
 
 ### 小三角龙讲恐龙进化史
 
-<a href="https://x.com/moyingy66/status/2103110271711728101"><img src="https://pbs.twimg.com/amplify_video_thumb/2103110105273356289/img/pseEpmSeTXOYrOgF.jpg" alt="小三角龙讲恐龙进化史" width="480"></a>
+<a href="https://x.com/moyingy66/status/2103110271711728101"><img src="https://pbs.twimg.com/amplify_video_thumb/2103110105273356289/img/pseEpmSeTXOYrOgF?format=webp&amp;name=small" alt="小三角龙讲恐龙进化史" width="480"></a>
 
 [@moyingy66](https://x.com/moyingy66) · 2026-09-24 · **Claude Opus 5.5** · ▶ 69 · `一句话`
 
@@ -717,7 +749,7 @@ Implement it purely in code: from the perspective of a little Triceratops, tell 
 
 </details>
 
-<sub>作者称一键直出。</sub>
+<sub>一键直出。</sub>
 
 [原帖 ↗](https://x.com/moyingy66/status/2103110271711728101)
 

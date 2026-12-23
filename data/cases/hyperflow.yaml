@@ -1,0 +1,35 @@
+entries:
+- id: cgpixel23-1y0antl
+  model: hyperflow
+  version: H3 Flash
+  category: story
+  mode: refs
+  access: partial
+  title: Viking beach and harbour ride on 6GB VRAM
+  title_zh: 6GB显存跑出维京海滩和海港骑行
+  url: https://www.reddit.com/r/comfyui/comments/1y0antl/hyperflow_h3_flash_faster_generation_with_6gb_of/
+  author: cgpixel23
+  author_name: cgpixel23
+  platform: reddit
+  date: '2026-11-19'
+  description: A test reel for the distilled HyperFlow H3 Flash, including one shot where pictures of a woman, a mint scooter and a seaside courtyard combine into a single ride, plus a Viking, a cyclist and a forest chase. The creator reports about 0.7 megapixels in roughly 20 minutes on a 6GB card at six steps.
+  description_zh: 蒸馏版 HyperFlow H3 Flash 的测试合集：先依次亮出女子、薄荷绿踏板车和海边小院的图片，再合成她骑车入场的镜头；后面还有冲向长船的维京人、下坡的车手和林中追逐。作者称 6GB 显卡跑 6 步、约 70 万像素，大概要 20 分钟。
+  craft: On a small GPU, pair a six-step distilled model with sparse attention and upscale in a separate pass.
+  craft_zh: 显存小就用 6 步蒸馏模型配稀疏注意力，放大单独再做一遍。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  tools:
+  - comfyui
+  quality: 3
+  watch_url: https://www.reddit.com/r/comfyui/comments/1y0antl/hyperflow_h3_flash_faster_generation_with_6gb_of/
+  media:
+    thumb: https://external-preview.redd.it/YWpzbXdpMnl2azJpMYhC5_PCcLYcls9kZMfjXATEdoxu-FNOPuPNytlnmOqG.png?width=640&crop=smart&format=pjpg&auto=webp&s=17b2781d20b6e902fcbe226c8ac64f10ba2ec9f7
+    video: https://v.redd.it/wrgcycrevk2i1/CMAF_360.mp4
+    duration: 39
+    width: 1876
+    height: 1080
+    video_hd: https://v.redd.it/wrgcycrevk2i1/CMAF_1080.mp4
+  metrics:
+    likes: 215

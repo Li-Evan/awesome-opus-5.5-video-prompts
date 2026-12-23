@@ -1,4 +1,4 @@
-# Genie（Genie）
+# Genie
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/genie.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=genie&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 实时生成，单次最长 120 秒 |
 | **分辨率** | 720p（16:9），24 帧 |
 | **声音** | 48kHz 立体声：环境声、音效、人声 |
-| **输入方式** | 纯文字, 图生视频 |
+| **输入方式** | 纯文字、图生视频 |
 
 服务器在美国、西欧和日本，离得远操作会变慢；超过 60 到 90 秒画面容易走样。
 
@@ -46,7 +46,7 @@ Audio: [接触声和环境声]。
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **视角、固定好的布局、一条触发规则和接触声。**
 
@@ -139,5 +139,23 @@ A wooden shop door opens ahead and a merchant waves, saying "Come in out of the 
 </details>
 
 <sub>[Gemini Skills Genie 4 guide](https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/skills/genie-4-live-world/SKILL.md#3-mid-session-input-steering--dialogue) · [Apache-2.0](https://github.com/google-gemini/gemini-skills/blob/main/LICENSE) · 提示词取自该 Skill 的 Python 和 JSON 示例（按字符串解码后的值原样摘录），另附中文翻译。</sub>
+
+## 社区案例（3）
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/levelsio/status/2017058034325901809"><img src="https://pbs.twimg.com/amplify_video_thumb/2017057646117818368/img/OPUuWkP3qzoBYZYd?format=webp&amp;name=small" alt="开着荷兰帆船游览17世纪新阿姆斯特丹" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=levelsio-901809&amp;lang=zh">开着荷兰帆船游览17世纪新阿姆斯特丹</a></b><br><sub>Genie 3 · @levelsio · 🔖 671</sub><br>一艘挂荷兰国旗的古帆船自由航行，岸边是木屋和风车，像一个能开着玩的 17 世纪新阿姆斯特丹。作者用 Nano Banana Pro 生成首帧，请别人在 Genie 3 里运行，声音是事后自己配的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=emollick-334084&amp;lang=zh">一句话生成哥特城市再放出巨龙</a></b><br><sub>Genie 4 · @emollick · 🔖 356</sub><br>第一人称走在一座灰色石城里，街上有机器人和马匹，Genie 4 大约一分钟就按一句话生成出来。之后作者边逛边让它加上巨龙和一个友善的水獭角色。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎮 游戏与角色
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=venturetwins-568324&amp;lang=zh">提灯探洞遇幽灵的可玩世界</a></b><br><sub>Genie 4 · @venturetwins · 🔖 646</sub><br>第三人称探索昏暗洞穴：提灯的冒险者先后撞见紫色光芒和幽灵身影，声音也由模型生成。这是作者用 Genie 4 早期体验版做的，开场提示词定下场景和角色，之后还能用提示词改变世界。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

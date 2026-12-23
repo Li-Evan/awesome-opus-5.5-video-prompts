@@ -2,7 +2,7 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/launch.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=launch)
 
-Launch films, app and SaaS promos, brand spots and commercials. 148 cases, most saved first.
+Launch films, app and SaaS promos, brand spots and commercials. 224 cases, most saved first.
 
 Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
 
@@ -10,13 +10,76 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13ecyzae6a">Sixteen-panel storyboard grids turned into product ads</a></b><br><sub>Seedance 2.0 · @料到Ai · 🔖 6.1k</sub><br>Five ad examples, such as a family meal, a street fashion walk and nail polish, each shown with its 16-panel storyboard image and prompt for Seedance 2.0.</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2087426195583607042"><img src="https://pbs.twimg.com/amplify_video_thumb/2087425574579118080/img/c6yeTgui_RrnvRQP.jpg" alt="Summer soft-drink ad prompted through Claude Code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-607042">Summer soft-drink ad prompted through Claude Code</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 1.4k</sub><br>An ad for a made-up drink, AOI WATER: a fictional young actress runs along a white seawall and drinks under a blue sky. A Claude Code skill built from official prompt guides wrote the Seedance 2.5 text-to-video prompt, shared in replies.</td><td width="33%" valign="top"><a href="https://x.com/Hss1128_/status/2083509466725802172"><img src="https://pbs.twimg.com/amplify_video_thumb/2083509099078246400/img/epOoxMYWXuH6tV8U.jpg" alt="Exploded-view keyboard commercial straight from Seedance" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hss1128_-802172">Exploded-view keyboard commercial straight from Seedance</a></b><br><sub>Seedance 2.5 · @Hss1128_ · 🔖 1k</sub><br>A product spot pulls a mechanical keyboard&#x27;s switch and internal layers apart in mid-air, each captioned in Japanese. The creator says Seedance 2.5 output it directly from an enormously long prompt.</td>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV13ecYzAE6a/"><img src="https://i2.hdslb.com/bfs/archive/ed51ec8210f50417fa92a1ac2c712662aac1f6cc.jpg@640w.webp" alt="Sixteen-panel storyboard grids turned into product ads" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv13ecyzae6a">Sixteen-panel storyboard grids turned into product ads</a></b><br><sub>Seedance 2.0 · @料到Ai · 🔖 6.1k</sub><br>Five ad examples, such as a family meal, a street fashion walk and nail polish, each shown with its 16-panel storyboard image and prompt for Seedance 2.0.</td><td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2019907959342370924"><img src="https://pbs.twimg.com/amplify_video_thumb/2019905651447611392/img/cCGd3_aRKunp2KWV?format=webp&amp;name=small" alt="Drag a Product Photo, Try It On Live" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-370924">Drag a Product Photo, Try It On Live</a></b><br><sub>Lucy 2.0 · @DecartAI · 🔖 2.1k</sub><br>Next to online store pages, people on webcam appear wearing the dragged-in sweaters, suits, dresses and jackets, and an office sofa turns into the white one from a listing. Decart posted it as a Lucy 2.0 real-time virtual try-on demo.</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1848762405779574990"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1848745801926795264/pu/img/ONMVPClUBWNoHmDu?format=webp&amp;name=small" alt="Mochi 1 Preview Launch Reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-574990">Mochi 1 Preview Launch Reel</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1.6k</sub><br>A fast montage of separate photoreal clips: a fur-clad traveller on sea ice, a woman in red among lanterns, a swimmer with sharks, a lava crater, desert dunes, animals and a campfire. Genmo posted it as the launch reel for the open-source Mochi 1 preview.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/buraktuyan/status/2092008235075084363"><img src="https://pbs.twimg.com/amplify_video_thumb/2092006069383950336/img/2xfU9Xwto45-XKik.jpg" alt="WinRAR&#x27;s endless trial told as family drama" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buraktuyan-084363">WinRAR&#x27;s endless trial told as family drama</a></b><br><sub>Seedance 2.5 · @buraktuyan · 🔖 526</sub><br>A 30-second spec ad turns the joke of WinRAR&#x27;s never-ending free trial into a quiet family story spanning decades. The creator wrote the script, had ChatGPT expand it to a prompt of about 14,000 characters, added image and voice references, and ran over 20 tests at 480p before 720p finals in Seedance 2.5.</td><td width="33%" valign="top"><a href="https://x.com/aimikoda/status/2094279178602283013"><img src="https://pbs.twimg.com/amplify_video_thumb/2094278802457124864/img/mZNzZnzYJhMtslYf.jpg" alt="Floating burger layers with type woven between them" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-283013">Floating burger layers with type woven between them</a></b><br><sub>Hailuo (MiniMax H3) H3 · @aimikoda · 🔖 478</sub><br>A burger splits into hovering layers above a wooden table while big white words curve around the patty, cheese and onion rings. Text-to-video in MiniMax H3 from a full prompt that the creator says adapts to other foods.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-927427">Glass panels assemble into an app&#x27;s promo spot</a></b><br><sub>Seedance 2.0 · @op7418 · 🔖 365</sub><br>App windows and glassy feature cards tilt, float and fan out before the CodePilot logo appears. The creator made it with Seedance 2.0 and turned the approach into a skill that asks for product details and screenshots.</td>
+<td width="33%" valign="top"><a href="https://x.com/iamneubert/status/2099199895039336459"><img src="https://pbs.twimg.com/amplify_video_thumb/2099199797060349952/img/p3ey28gkcFgpPlty?format=webp&amp;name=small" alt="Boss texts mid-vacation, then the canyon appears" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamneubert-336459">Boss texts mid-vacation, then the canyon appears</a></b><br><sub>Seedance 2.5 · @iamneubert · 🔖 1.6k</sub><br>A traveller peers at her phone, then the view pulls far back from her yellow off-roader to a vast red-rock canyon and an end card. The creator had an agent on Runway write the Seedance 2.5 prompt and shares it in replies with a full breakdown.</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2087426195583607042"><img src="https://pbs.twimg.com/amplify_video_thumb/2087425574579118080/img/c6yeTgui_RrnvRQP?format=webp&amp;name=small" alt="Summer soft-drink ad prompted through Claude Code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-607042">Summer soft-drink ad prompted through Claude Code</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 1.4k</sub><br>An ad for a made-up drink, AOI WATER: a fictional young actress runs along a white seawall and drinks under a blue sky. A Claude Code skill built from official prompt guides wrote the Seedance 2.5 text-to-video prompt, shared in replies.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai__tsubaki-287648">Fashion lookbook where model turns and items rotate</a></b><br><sub>Seedance 2.5 · @AI__TSUBAKI · 🔖 1.2k</sub><br>A Korean-style outfit card comes to life: the model spins once into a fresh pose while every garment cut-out revolves in its slot and the layout holds still. It pairs Seedance 2.5 with GPT Image 2.5, and the prompt is posted.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2101930638022410525"><img src="https://pbs.twimg.com/amplify_video_thumb/2101930263722795009/img/2uKVaBLcYKHITR-W.jpg" alt="Auto Shop Promo From Brakes to Showroom" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-410525">Auto Shop Promo From Brakes to Showroom</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 265</sub><br>Gloved hands fit a brake disc and tend a white car&#x27;s front before a red coupe appears on a studio turntable, a reel template for garages. A storyboard goes into Gemini Omni with the prompt shared in the thread.</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY.jpg" alt="Potato Becomes Crisps in a Food Commercial" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334">Potato Becomes Crisps in a Food Commercial</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>A potato bursts from sunlit soil, slices itself in mid-air and ends up as golden chips in a bowl, a 10-second spot from Veo 3.1. The timecoded JSON prompt is in the post.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-640919">Black-Gloved Hands Assemble a Coffee Midair</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 135</sub><br>Against pure black, gloved hands work a coffee splash, milk and a billow of foam into a cup, pitched as a cafe website clip. A storyboard goes into Gemini Omni with the prompt in the thread.</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1qsc5zxEyn/"><img src="https://i1.hdslb.com/bfs/archive/1b4596f950dcc3dcf6471f6d83ebade8fc5f6456.jpg@640w.webp" alt="Shadowed choir and dancers in a spec spot" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1qsc5zxeyn">Shadowed choir and dancers in a spec spot</a></b><br><sub>Seedance 2.0 · @作曲奥校-陈文戈 · 🔖 1.1k</sub><br>A composer&#x27;s experimental spot for Seedance 2.0 moves from a dimly lit choir in suits to contemporary dancers on a bare blue stage and ends on the model&#x27;s name card.</td><td width="33%" valign="top"><a href="https://x.com/Hss1128_/status/2083509466725802172"><img src="https://pbs.twimg.com/amplify_video_thumb/2083509099078246400/img/epOoxMYWXuH6tV8U?format=webp&amp;name=small" alt="Exploded-view keyboard commercial straight from Seedance" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hss1128_-802172">Exploded-view keyboard commercial straight from Seedance</a></b><br><sub>Seedance 2.5 · @Hss1128_ · 🔖 1k</sub><br>A product spot pulls a mechanical keyboard&#x27;s switch and internal layers apart in mid-air, each captioned in Japanese. The creator says Seedance 2.5 output it directly from an enormously long prompt.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1zrjdzSERR/"><img src="https://i1.hdslb.com/bfs/archive/c2462525b82c0e088bc14c5d346bd0a7d974c472.jpg@640w.webp" alt="A perfume ad told through one couple&#x27;s lifetime" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1zrjdzserr">A perfume ad told through one couple&#x27;s lifetime</a></b><br><sub>Veo 3 · @AI小玩家Tom · 🔖 885</sub><br>A perfume commercial told through one couple, cutting between their school days and old age among autumn leaves. The creator says it took a day and cost US$125 on Veo 3.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tavus-152627">Image-to-Replica Turns One Picture Into a Speaker</a></b><br><sub>Tavus Phoenix-4 · @tavus · 🔖 833</sub><br>A motion-graphics launch film walks through uploading a headshot and picking a voice, then fans out video-call windows with cartoon, illustrated and realistic characters. Tavus says a single picture, such as a mascot or an AI-designed face, is enough to make a conversational avatar on the same Phoenix-4 pipeline as its other ones.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1puFfzHE7M/"><img src="https://i0.hdslb.com/bfs/archive/84c2d023d8be19275dfe7450d65072a6225c9126.jpg@640w.webp" alt="Timed ad prompts for car, fan and juice" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1puffzhe7m">Timed ad prompts for car, fan and juice</a></b><br><sub>Seedance 2.0 · @my3d · 🔖 794</sub><br>Three mini commercials, for a red sports car, a handheld fan and an orange drink, with the image and video prompts for each written out in the post. Made with Seedance 2.0.</td><td width="33%" valign="top"><a href="https://x.com/krea_ai/status/1980358158376988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="Krea Realtime open-source launch reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krea_ai-988747">Krea Realtime open-source launch reel</a></b><br><sub>Krea Realtime 14B · @krea_ai · 🔖 716</sub><br>Krea&#x27;s launch clip cuts between a hummingbird at red flowers, a purple bloom close-up, a red sports car drifting on a forest road and an armoured rider galloping at golden hour, with title cards announcing open weights, 11 fps and 14 billion parameters before a six-panel grid. The announcement describes a 14B autoregressive model distilled from Wan 2.1 text-to-video that generates at 11 fps on a single B200.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/1910455736284721499"><img src="https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf?format=webp&amp;name=small" alt="Higgsfield Mix stacks camera moves in one shot" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-721499">Higgsfield Mix stacks camera moves in one shot</a></b><br><sub>Higgsfield Cinema Studio DoP · @higgsfield_ai · 🔖 564</sub><br>A fast montage labels motion presets on screen, from car explosions and a cracking lens to pairings such as timelapse with FPV and a crash zoom with tentacles. Higgsfield released it in April 2025 to launch Mix, which stacks presets in one shot on its own DoP image-to-video model.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chillaikalan__-824452">Pink salt scrub jar assembles piece by piece</a></b><br><sub>Veo 3.1 · @ChillaiKalan__ · 🔖 550</sub><br>With the camera locked on an empty red set, a glass jar of pink salt scrub, its lid, berries, white blossoms and leaves arrive one by one until the pack shot is complete. Made with Nano Banana Pro and Veo 3.1; the step-by-step prompt is in the post.</td><td width="33%" valign="top"><a href="https://x.com/buraktuyan/status/2092008235075084363"><img src="https://pbs.twimg.com/amplify_video_thumb/2092006069383950336/img/2xfU9Xwto45-XKik?format=webp&amp;name=small" alt="WinRAR&#x27;s endless trial told as family drama" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buraktuyan-084363">WinRAR&#x27;s endless trial told as family drama</a></b><br><sub>Seedance 2.5 · @buraktuyan · 🔖 526</sub><br>A 30-second spec ad turns the joke of WinRAR&#x27;s never-ending free trial into a quiet family story spanning decades. The creator wrote the script, had ChatGPT expand it to a prompt of about 14,000 characters, added image and voice references, and ran over 20 tests at 480p before 720p finals in Seedance 2.5.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/aimikoda/status/2094279178602283013"><img src="https://pbs.twimg.com/amplify_video_thumb/2094278802457124864/img/mZNzZnzYJhMtslYf?format=webp&amp;name=small" alt="Floating burger layers with type woven between them" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aimikoda-283013">Floating burger layers with type woven between them</a></b><br><sub>Hailuo H3 · @aimikoda · 🔖 478</sub><br>A burger splits into hovering layers above a wooden table while big white words curve around the patty, cheese and onion rings. Text-to-video in MiniMax H3 from a full prompt that the creator says adapts to other foods.</td><td width="33%" valign="top"><a href="https://x.com/AiwithLariab/status/2078686427219697781"><img src="https://pbs.twimg.com/amplify_video_thumb/2078686261049741312/img/Or2_7ADVrP4PpJbM?format=webp&amp;name=small" alt="Shampoo ad built from a ten-frame storyboard" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithlariab-697781">Shampoo ad built from a ten-frame storyboard</a></b><br><sub>Seedance 2.0 · @AiwithLariab · 🔖 418</sub><br>A fictional anti-dandruff bottle appears amid mint, cucumber slices and swirling water in a polished beauty spot. GPT Image 2 laid out a ten-panel storyboard sheet and Seedance 2.0 brought it to life.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-920040">GWM Worlds 2 launch: worlds played live</a></b><br><sub>Runway GWM Worlds 2 · @runwayml · 🔖 402</sub><br>Runway&#x27;s film cuts between playable scenes labelled as generated with GWM Worlds 2, including a dinosaur ride, a snow motorbike, a desert swordfighter, a soldier in a ruined city and a toy car race. Arrow-key overlays, action timelines and written world prompts show how scenes are steered while they stream.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/DecartAI/status/2118397449978913075"><img src="https://pbs.twimg.com/amplify_video_thumb/2118397362095755264/img/aJn8mKAaZ4FkWHhp?format=webp&amp;name=small" alt="Lucy 2.6 Launch Film" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=decartai-913075">Lucy 2.6 Launch Film</a></b><br><sub>Lucy 2.6 · @DecartAI · 🔖 389</sub><br>Live webcam footage gains a chrome face mask, a coral feather jacket, a white wolf in a flower-trimmed coat and added props such as a chandelier, with side-by-side comparisons against Lucy 2.5. Decart posted it to introduce Lucy 2.6, its real-time video editing model.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=op7418-927427">Glass panels assemble into an app&#x27;s promo spot</a></b><br><sub>Seedance 2.0 · @op7418 · 🔖 365</sub><br>App windows and glassy feature cards tilt, float and fan out before the CodePilot logo appears. The creator made it with Seedance 2.0 and turned the approach into a skill that asks for product details and screenshots.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-822040">Black-gloved hand swipes through designer sofas</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 345</sub><br>From an uploaded storyboard, Gemini Omni makes a first-person furniture ad: a gloved hand flicks sofa after sofa across a dark studio before the final pick lands in a styled living room. The prompt is in a reply.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/higgsfield_ai/status/2087609525734183414"><img src="https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3?format=webp&amp;name=small" alt="Cinema Studio 4 launch film tours its controls" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=higgsfield_ai-183414">Cinema Studio 4 launch film tours its controls</a></b><br><sub>Higgsfield Cinema Studio 4.0 · @higgsfield_ai · 🔖 281</sub><br>A film crew shoots a jungle rope-bridge scene, then the film runs through camera-move presets, lighting setups, hex color palettes, an emotion wheel and a 30-second shot extended into a prequel and sequel. Higgsfield posted it as the launch film for Cinema Studio 4, and its title and end cards name the product.</td><td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2101930638022410525"><img src="https://pbs.twimg.com/amplify_video_thumb/2101930263722795009/img/2uKVaBLcYKHITR-W?format=webp&amp;name=small" alt="Scale model build turns into a showroom car ad" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-410525">Scale model build turns into a showroom car ad</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 265</sub><br>Gloved hands assemble a scale model car, fitting its engine, brakes and headlights and spraying the white body red, until it sits on a studio turntable looking full-size, a reel template for garages. A storyboard goes into Gemini Omni with the prompt shared in the thread.</td><td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2094644333882540334"><img src="https://pbs.twimg.com/amplify_video_thumb/2094644292270833664/img/kwce1ZBq_0-eQPIY?format=webp&amp;name=small" alt="Potato Becomes Crisps in a Food Commercial" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-540334">Potato Becomes Crisps in a Food Commercial</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 241</sub><br>A potato bursts from sunlit soil, slices itself in mid-air and ends up as golden chips in a bowl, a 10-second spot from Veo 3.1. The timecoded JSON prompt is in the post.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Baidu_Inc/status/1941151611755393210"><img src="https://pbs.twimg.com/amplify_video_thumb/1941050497521078272/img/nhXyWpjGbyZI2h-z?format=webp&amp;name=small" alt="A Rainy-Night Romance Launches MuseSteamer" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=baidu_inc-393210">A Rainy-Night Romance Launches MuseSteamer</a></b><br><sub>MuseSteamer · @Baidu_Inc · 🔖 222</sub><br>On wet neon streets a young man waits while a woman sips coffee by a rain-streaked window and later walks away under a clear umbrella, told with Chinese subtitles and closing on a title card. Baidu used the half-minute film to announce MuseSteamer, which it says turns one image into video with Chinese dialogue and sound effects.</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2097891416798282216"><img src="https://pbs.twimg.com/amplify_video_thumb/2097890534102892544/img/L5_pL6--75xQYDtc?format=webp&amp;name=small" alt="Three Little Pigs retold as a home-builder ad" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-282216">Three Little Pigs retold as a home-builder ad</a></b><br><sub>Hailuo H3 · @ponzponz15 · 🔖 215</sub><br>The wolf flattens the straw and brick houses, while the third pig relaxes in a home that a fictional housing company turns out to have built. The poster made this flat-illustration commercial with MiniMax H3 Max and shared its shot-by-shot prompt in a reply.</td><td width="33%" valign="top"><a href="https://x.com/totaku_original/status/2057416683728564323"><img src="https://pbs.twimg.com/media/HI1ouvFaoAAwE57?format=webp&amp;name=small" alt="Monochrome product film for a made-up gaming mouse" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=totaku_original-564323">Monochrome product film for a made-up gaming mouse</a></b><br><sub>Kling 2.0 · @totaku_original · 🔖 200</sub><br>Stark macro shots of a knurled scroll wheel and glossy shell end on a clean brand card. This promo for an invented product used Kling 2.0, Hailuo, Nano Banana and Midjourney.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video launch: minutes-long continuous shots" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-763838">LongCat-Video launch: minutes-long continuous shots</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>Meituan&#x27;s open-sourcing post pairs two takes of over four minutes, a night drive through city traffic and a ballerina dancing in a gilded opera house, with short clips of robot hands at a desk and a girl in a yellow coat flying over a beach in three styles. It presents a 13.6B base model that handles text-to-video, image-to-video and video continuation.</td><td width="33%" valign="top"><a href="https://x.com/lepadphone/status/2084637679254376793"><img src="https://pbs.twimg.com/amplify_video_thumb/2084634255381147648/img/oUZLnMebYbX-BFPn?format=webp&amp;name=small" alt="Chrome shapes and red lasers stage a fashion ad" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=lepadphone-376793">Chrome shapes and red lasers stage a fashion ad</a></b><br><sub>Hailuo H3 · @lepadphone · 🔖 186</sub><br>A dark-clad model moves through giant silver forms, bursts through a shattering white backdrop and runs on slabs high above a city, and the spot ends on black with rows of glass frames and the word OUTSIDE. MiniMax H3 produced it from one prompt, which sits in the replies.</td><td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345755590644058"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="Boreal-H3 launch film made with Creatify&#x27;s ad agent" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-644058">Boreal-H3 launch film made with Creatify&#x27;s ad agent</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 180</sub><br>A 46-second launch film with title cards: a wingsuit dive, a splashing perfume bottle, a drifting red sports car, leggings ads built from flat product photos, a camera lens pulled apart, one young man across kitchen shots and a building going from day to night. Near the end it shows the agent chat that produced it, then a &quot;Your turn&quot; card.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-640919">Black-Gloved Hands Assemble a Coffee Midair</a></b><br><sub>Gemini Omni · @KrevixAi · 🔖 135</sub><br>Against pure black, gloved hands work a coffee splash, milk and a billow of foam into a cup, pitched as a cafe website clip. A storyboard goes into Gemini Omni with the prompt in the thread.</td><td width="33%" valign="top"><a href="https://x.com/KrevixAi/status/2097749964361232675"><img src="https://pbs.twimg.com/amplify_video_thumb/2097749718441033728/img/YZWhEBFmPqwCpKs3?format=webp&amp;name=small" alt="Gloved Hands Build a Model That Turns Real" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krevixai-232675">Gloved Hands Build a Model That Turns Real</a></b><br><sub>Seedance 2.0 · @KrevixAi · 🔖 116</sub><br>A 10-second property ad: black-gloved hands fit together a concrete frame, lift the finished block like a model, then the view reaches a lit apartment. Seedance 2.0 follows a 12-shot storyboard; the prompt is in the replies.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sensetime_ai-065633">Late-night AI companion throws a birthday</a></b><br><sub>SenseNova-Realita 1.0 · @SenseTime_AI · 🔖 88</sub><br>A man on his couch chats with an AI livestream host on his phone, joins her on a voice call, says it is his birthday and she comes back with a candle-lit cake. SenseTime posted this story film to open-source SenseNova-Realita, a streaming audio-video model it says you can direct while it generates.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=codewithhajra-674842">Five-look penthouse fashion reel with a hidden loop</a></b><br><sub>Seedance 2.5 · @codewithhajra · 🔖 72</sub><br>A woman models five outfits around a penthouse lounge as the camera rises, tilts and barrel-rolls, finishing behind the same dark object it started from so the 15 seconds repeat cleanly. Made with Seedance 2.5 on ImagineArt, with the scene plan posted.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/tokyo_Valentine/status/1975305063900881386"><img src="https://pbs.twimg.com/amplify_video_thumb/1975271445803769857/img/szOndD7cKwu2hRd9?format=webp&amp;name=small" alt="One Illustration Becomes a Fast-Cut Runway Show" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tokyo_valentine-881386">One Illustration Becomes a Fast-Cut Runway Show</a></b><br><sub>Sora 2 · @tokyo_Valentine · 🔖 72</sub><br>From an attached drawing, Sora 2 invents a whole catwalk collection in related looks and new colors, jumping between models, close-ups and wide shots. The creator posts the prompt for anyone to reuse.</td><td width="33%" valign="top"><a href="https://x.com/genel_ai/status/2083477122895733012"><img src="https://pbs.twimg.com/amplify_video_thumb/2083476528659365888/img/yAB9OhxUoCPTIKcZ?format=webp&amp;name=small" alt="Showa-Style Japanese TV Commercial for Barley Tea" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genel_ai-733012">Showa-Style Japanese TV Commercial for Barley Tea</a></b><br><sub>FLUX Video 3 · @genel_ai · 🔖 72</sub><br>A faded 4:3 spot dressed up as a Showa-era Japanese commercial: two women chat on a wooden veranda with an electric fan and morning glories, then barley tea is poured over ice, the family drinks it outside and a package shot closes it. Made with FLUX 3 Video.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2104102096882802907"><img src="https://pbs.twimg.com/amplify_video_thumb/2104102062703476736/img/5g4PeZF8g0hUfUfX?format=webp&amp;name=small" alt="Dragon Fruit Churned Into Sorbet in Macro" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-802907">Dragon Fruit Churned Into Sorbet in Macro</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 72</sub><br>A ten-second food spot follows a magenta pitaya from the first cut, through a frosty churning drum, to a ridged scoop on a dark backdrop. The whole JSON prompt is posted.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=utopaistudios-793639">Utopai X launch reel of film-style quick cuts</a></b><br><sub>Utopai X · @UtopaiStudios · 🔖 66</sub><br>Fifteen seconds of quick cuts: a figure walking a dim office corridor, an astronaut&#x27;s glove, a boxer training beside his seated coach, a vintage-plane pilot, a 3D-animated girl with a violin in a boat, a bellboy, a black muscle car on wet night streets. The corridor shot opens and closes the reel, with &quot;UTOPAI X&quot; on screen throughout.</td><td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2098023689669300281"><img src="https://pbs.twimg.com/amplify_video_thumb/2098023430863925255/img/o-93taZOfCw-VUAj?format=webp&amp;name=small" alt="Express-3 Launch: Presenter Turns Into Cartoon Scientist" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-300281">Express-3 Launch: Presenter Turns Into Cartoon Scientist</a></b><br><sub>Synthesia Express-3 · @synthesiaIO · 🔖 63</sub><br>A presenter in a wood-panelled office turns into a 3D-animated scientist in a lab, a second presenter changes outfits, and a teal furry mascot is then generated from a typed description in Avatar Builder. Synthesia released it as the introduction of Express-3, which it says also creates stylized characters from a prompt or preset.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/noorlewisx/status/2096826123330138410"><img src="https://pbs.twimg.com/amplify_video_thumb/2096826069827649536/img/JBC6h2kwPjyrB7bX?format=webp&amp;name=small" alt="Alpine fashion film that frames a face with skis" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorlewisx-138410">Alpine fashion film that frames a face with skis</a></b><br><sub>Seedance 2.5 · @noorlewisx · 🔖 59</sub><br>A woman in cream faux fur strides across a sunlit snow slope with skis on her shoulder, then peers over them and between their tips in tight close-ups. Seedance 2.5 made it from a short fashion-editorial prompt.</td><td width="33%" valign="top"><a href="https://x.com/tavus/status/2098478822425546784"><img src="https://pbs.twimg.com/amplify_video_thumb/2098474881407234048/img/fZj_hv6m03Y_1NvA?format=webp&amp;name=small" alt="Charlie, a Cartoon PAL From One Image" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tavus-546784">Charlie, a Cartoon PAL From One Image</a></b><br><sub>Tavus Phoenix-4.5 · @tavus · 🔖 59</sub><br>Inside a retro desktop window, a 3D cartoon boy named Charlie talks to camera, flips into anime and clay looks, and brings in cartoon, anime and animal characters. According to Tavus, Phoenix-4.5 needs only one picture to make a character that can hold a live conversation.</td><td width="33%" valign="top"><a href="https://x.com/BFAVicky/status/2020267913316561195"><img src="https://pbs.twimg.com/amplify_video_thumb/2020267730302046208/img/8Q03U6m-aCFWteIh?format=webp&amp;name=small" alt="Chrome whale-tail perfume rises from dark liquid waves" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bfavicky-561195">Chrome whale-tail perfume rises from dark liquid waves</a></b><br><sub>Seedance 2.0 · @BFAVicky · 🔖 49</sub><br>A perfume spot with a galaxy-filled orb, a mirrored whale-tail topper and rolling deep-blue water. The creator fed Seedance 2.0 a script image and a product image, asking for a natural female English voiceover and no pasted-on product look.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Fujimoto_hina/status/2107732918932328800"><img src="https://pbs.twimg.com/amplify_video_thumb/2107732874346778624/img/pr_vawTPmc1DqeoX?format=webp&amp;name=small" alt="Tiny artisans peel a giant banana for gelato" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fujimoto_hina-328800">Tiny artisans peel a giant banana for gelato</a></b><br><sub>Veo 3.1 · @Fujimoto_hina · 🔖 42</sub><br>A macro food-commercial diorama in which centimetre-tall workers with ladders, ropes and tools process an enormous banana on dark rock. Veo 3.1 generated the ten seconds from a JSON prompt.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345">Kandinsky 6.0 launch reel with synced sound</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>A vertical montage runs through a news reporter with a UFO and dinosaurs behind, a hedgehog getting a haircut, a mouse dancing before cats, a pug drummer with a poodle singer, a toy-brick builder and a desert selfie run, ending on a Kandinsky 6.0 Video title. Kandinsky Lab posted it to announce the open-source 3B Lite and 29B Pro models, which generate video with synchronized audio.</td><td width="33%" valign="top"><a href="https://x.com/AIwithNatalia/status/2103481825096278257"><img src="https://pbs.twimg.com/amplify_video_thumb/2103480327113195520/img/gEb20DvRguKTn_fQ?format=webp&amp;name=small" alt="Rapid-cut beauty editorial among scattered newspapers" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithnatalia-278257">Rapid-cut beauty editorial among scattered newspapers</a></b><br><sub>Seedance 2.5 · @AIwithNatalia · 🔖 33</sub><br>A woman holding one reclining pose among newspapers anchors a 15-second campaign of split-second macros: earrings, red nails, lipstick and white sunglasses. Generated on FishCreative using Seedance 2.5 and a reference image.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2096091586002399331"><img src="https://pbs.twimg.com/amplify_video_thumb/2096089697873498112/img/ombU4XyBCbLsIhtd?format=webp&amp;name=small" alt="Japanese House Tour Built from a Floor Plan" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-399331">Japanese House Tour Built from a Floor Plan</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 27</sub><br>One presenter shows an invented single-storey home room by room, speaking Japanese over captions. Codex with GPT Images 2.0 drew the floor plan and reference views, Seedance 2.5 took seven images, and the creator suggests adding on-screen text outside the video model.</td><td width="33%" valign="top"><a href="https://x.com/tanabe_fragm/status/2088446104287477944"><img src="https://pbs.twimg.com/amplify_video_thumb/2088445396960108547/img/JafUb3j_3PTFJGER?format=webp&amp;name=small" alt="Ukiyo-e Scroll Comes Alive for a Tokyo Promo" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-477944">Ukiyo-e Scroll Comes Alive for a Tokyo Promo</a></b><br><sub>Seedance 2.5 · @tanabe_fragm · 🔖 25</sub><br>A hand scroll opens toward the left and its woodblock city starts moving, drifting on until Mount Fuji. The creator made this tourism promo from text with Seedance 2.5 and ran the same idea on MiniMax H3 for comparison.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/AdobeVideo/status/1834623180272468006"><img src="https://pbs.twimg.com/media/GXXkDjzWwAEIlnq?format=webp&amp;name=small" alt="Meet the Firefly Video Model" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adobevideo-468006">Meet the Firefly Video Model</a></b><br><sub>Adobe Firefly Video Model · @AdobeVideo · 🔖 21</sub><br>Adobe&#x27;s preview film cuts between an editing suite, the Generate Video screen with camera-motion presets, and clips such as a woman putting on glasses in the rain, a dog among wildflowers, a reindeer and water freezing into a word. Several clips are captioned as real Firefly Video Model output made in under two minutes, and the film also shows Generative Extend in Premiere Pro.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Artedeingenio/status/2097262898368114973"><img src="https://pbs.twimg.com/amplify_video_thumb/2097262452895350784/img/Vr1azgnTMJzEc6jO?format=webp&amp;name=small" alt="Earbud Commercial With an Exploded-View Breakdown" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artedeingenio-114973">Earbud Commercial With an Exploded-View Breakdown</a></b><br><sub>Hailuo H3 · @Artedeingenio · 🔖 20</sub><br>A wireless earbud spot that moves from brushed-metal close-ups to an exploded view of the internal parts and rings of sound radiating off one bud. Made with MiniMax Design H3, with the prompt posted underneath.</td><td width="33%" valign="top"><a href="https://x.com/Caden_Flux/status/2103788406392213575"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788369948114946/img/PulQLOw_w6W9Q6sS?format=webp&amp;name=small" alt="Playful fashion mugshot edit against a height chart" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=caden_flux-213575">Playful fashion mugshot edit against a height chart</a></b><br><sub>Seedance 2.0 · @Caden_Flux · 🔖 18</sub><br>A model in a fur jacket poses before a police height chart, winks and lifts a joke wanted board, intercut with beauty close-ups. Seedance 2.0 works from a character sheet and a beat-by-beat prompt.</td><td width="33%" valign="top"><a href="https://x.com/Strength04_X/status/2008521548555235749"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2008521230706704384/pu/img/HG5m7h_bW0L0IwW_?format=webp&amp;name=small" alt="Seed grows into apple tree, then juice carton" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=strength04_x-235749">Seed grows into apple tree, then juice carton</a></b><br><sub>Veo 3.1 · @Strength04_X · 🔖 16</sub><br>A time-lapse ad concept where a seed takes root, becomes a fruit-laden apple tree and ends as a juice carton among fallen apples. The post gives the full JSON prompt and pairs this Veo 3.1 take with a Sora 2 Pro run of it.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Maercihh/status/2083407991114805571"><img src="https://pbs.twimg.com/amplify_video_thumb/2083407918704316416/img/SZQ8c68DLAovAq25?format=webp&amp;name=small" alt="Serum Ad Chained Together by Match Cuts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maercihh-805571">Serum Ad Chained Together by Match Cuts</a></b><br><sub>Hailuo H3 · @Maercihh · 🔖 16</sub><br>A woman spots tired skin in the mirror, applies a serum and ends up smiling with the bottle. MiniMax H3 followed an uploaded eight-frame storyboard, with every shot-to-shot hand-off written into the prompt.</td><td width="33%" valign="top"><a href="https://x.com/itxsarmadd/status/2099447346061087216"><img src="https://pbs.twimg.com/amplify_video_thumb/2099447273969356800/img/zq-f6DxCG5CKaggb?format=webp&amp;name=small" alt="Salted caramel donut spot with glossy macro pours" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=itxsarmadd-087216">Salted caramel donut spot with glossy macro pours</a></b><br><sub>Hailuo H3 · @itxsarmadd · 🔖 15</sub><br>A 15-second dessert commercial opens a box of donuts, pours caramel over one in close-up, pulls another apart and ends on a splashy box shot. The creator pairs Nano Banana 2 with MiniMax H3 on Hailuo AI; the post shares an eight-scene storyboard prompt, not a separate video prompt.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195">Open-Sora 1.2 reel: wildlife, portraits, neon city</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>A watermarked demo montage moves from a sunset lake and red sea cliffs to animals, period portraits, a 3D-style curly-haired girl, a neon city, ruined towers and an armored figure in a forest. Title cards call out any aspect ratio, 720p and stable portraits, then end on the GitHub link.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=linbin46984-589142">MovieRoll Shows Minute-Long Continuous Video</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>A woman on a studio set performs six actions across one continuous minute and ends by raising a MovieRoll sign, followed by method diagrams, grids of Base and Distilled clips and side-by-side tests against other long-video methods. Co-author Bin Lin posted the reel with the Peking University and Tencent Hunyuan release, and most footage is sped up 2.5x to 4x.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/mi7_crypto/status/2083042578883383681"><img src="https://pbs.twimg.com/amplify_video_thumb/2083027608263102464/img/Uf_r7K2AuTU-GQ3y?format=webp&amp;name=small" alt="Fictional soda ad built from a generated storyboard" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mi7_crypto-383681">Fictional soda ad built from a generated storyboard</a></b><br><sub>Hailuo H3 · @mi7_crypto · 🔖 11</sub><br>A beach commercial for a made-up fizzy drink plays above the storyboard sheet that guided it. The creator drew the sheet with GPT Image 2, fed it to MiniMax H3 as a reference and posted the prompts in replies.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amcontroo-637965">Camera Lens Commercial with an Exploded Glass View</a></b><br><sub>Hailuo H3 · @AmControo · 🔖 11</sub><br>The lens barrel, its floating glass elements and the assembled product appear in turn under short on-screen slogans. The creator made the whole ad in MiniMax H3 from one reference image and left the prompt in the comments.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/ShamiWeb3/status/2096388928416919829"><img src="https://pbs.twimg.com/amplify_video_thumb/2096388454389301248/img/eBogQXr3mE7NJVtR?format=webp&amp;name=small" alt="One sip floats a woman into a dream sky" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shamiweb3-919829">One sip floats a woman into a dream sky</a></b><br><sub>Seedance 2.5 · @ShamiWeb3 · 🔖 10</sub><br>A 60-second spot for a canned drink called Aqua Lagoon: a sip lifts a woman out of her kitchen into a weightless turquoise dreamworld, then a match cut lands her back. The long prompt scripts camera behaviour and sound cues shot by shot.</td><td width="33%" valign="top"><a href="https://x.com/noorwithwifi/status/2082897758084907132"><img src="https://pbs.twimg.com/amplify_video_thumb/2082897532448116736/img/qzCoyRxBb_3-ROlb?format=webp&amp;name=small" alt="Iridescent Cape and Jumpsuit Flow Across Desert Dunes" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorwithwifi-907132">Iridescent Cape and Jumpsuit Flow Across Desert Dunes</a></b><br><sub>Hailuo H3 · @noorwithwifi · 🔖 10</sub><br>A model strides over sand in low sun while close-ups and wide shots linger on the shimmering folds of her jumpsuit and billowing cape. A short MiniMax H3 prompt asked for a 12-second luxury fashion film.</td><td width="33%" valign="top"><a href="https://x.com/SadiaMalik182/status/2082776032042783085"><img src="https://pbs.twimg.com/amplify_video_thumb/2082775806666002432/img/fdFy_tI03kIixAwt?format=webp&amp;name=small" alt="Black-gown perfume spot in a golden corridor" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sadiamalik182-783085">Black-gown perfume spot in a golden corridor</a></b><br><sub>Hailuo H3 · @SadiaMalik182 · 🔖 9</sub><br>A 15-second concept commercial moves from a crystal bottle on black marble to a model in a dark gown crossing a gilded hall and raising the flacon to her face. One MiniMax H3 prompt laid out the timed scenes and audio.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/xavier_mitjana/status/2082549709240160587"><img src="https://pbs.twimg.com/amplify_video_thumb/2082549359028076544/img/PMQJROMBjKOmhc0B?format=webp&amp;name=small" alt="Neon Diner Burger Ad With Unsettling Grins" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xavier_mitjana-160587">Neon Diner Burger Ad With Unsettling Grins</a></b><br><sub>Hailuo H3 · @xavier_mitjana · 🔖 9</sub><br>A dark-comedy burger spot in a red-and-green diner, cutting quickly between flaming bacon, a grinning waiter and wild-eyed customers biting into huge burgers. Made with Hailuo H3 from the prompt in the post.</td><td width="33%" valign="top"><a href="https://x.com/Dheepanratnam/status/2084201268977844521"><img src="https://pbs.twimg.com/amplify_video_thumb/2084199237286301696/img/exr3ykg7KaJrc3-H?format=webp&amp;name=small" alt="Hushed off-roader concept ad on a misty moor" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dheepanratnam-844521">Hushed off-roader concept ad on a misty moor</a></b><br><sub>Hailuo H3 · @Dheepanratnam · 🔖 9</sub><br>A rushing waterfall, a wheel captioned with a wading depth and a red deer by the parked vehicle sell the Cairn Munro concept. ChatGPT image tools designed the look and lettering; MiniMax H3 animated it.</td><td width="33%" valign="top"><a href="https://x.com/AmControo/status/2083552263449035223"><img src="https://pbs.twimg.com/amplify_video_thumb/2083552214413463552/img/7cntwN5-u09Tpk2U?format=webp&amp;name=small" alt="Coffee ad spells words out of beans and steam" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amcontroo-035223">Coffee ad spells words out of beans and steam</a></b><br><sub>Hailuo H3 · @AmControo · 🔖 7</sub><br>An invented coffee brand, Aurelia, gets a kitchen spot where words take shape from steam, floating beans and poured coffee while a woman enjoys a cup. MiniMax H3 made it from reference images and a scene-by-scene prompt shared in the replies.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/sipteaandcoffee/status/2090780603872624826"><img src="https://pbs.twimg.com/amplify_video_thumb/2090777348551647233/img/5T_QU3mPYaUmHy3L?format=webp&amp;name=small" alt="Pink-Clad Chef in a Glossy Bakery Commercial" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=sipteaandcoffee-624826">Pink-Clad Chef in a Glossy Bakery Commercial</a></b><br><sub>Seedance 2.5 · @sipteaandcoffee · 🔖 7</sub><br>Macro shots follow a pastry chef from an egg cracked into flour through dough, donuts and raspberry glaze to a boxed product. A spec ad built on Renoise with Seedance 2.5 from a storyboard and a timed prompt.</td><td width="33%" valign="top"><a href="https://x.com/mi7_crypto/status/2083042584755376250"><img src="https://pbs.twimg.com/amplify_video_thumb/2083029420999380992/img/Ehtvb77pRDqO6oZX?format=webp&amp;name=small" alt="Eight-cut summer soda commercial with Japanese dialogue" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mi7_crypto-376250">Eight-cut summer soda commercial with Japanese dialogue</a></b><br><sub>Hailuo H3 · @mi7_crypto · 🔖 5</sub><br>Two friends splash, play and sip a made-up sparkling drink on a bright beach, with dolphins leaping behind the bottle near the end. MiniMax H3 built it from an image board used purely as reference plus a timed cut list.</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="Prompt cards reveal Open-Sora 1.0 landscape clips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788">Prompt cards reveal Open-Sora 1.0 landscape clips</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>Title cards type out prompts and then show the results: a rocky coast from above, a waterfall, hot air balloons over a snowy valley, sunflowers, a starry lake and night traffic. HPC-AI Tech posted it as Open-Sora&#x27;s generation results, with the model weights offered on GitHub.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/AIwithJessica/status/2093127123687108856"><img src="https://pbs.twimg.com/amplify_video_thumb/2093126623721902080/img/WFd-tke1DIx3eeLY?format=webp&amp;name=small" alt="Rainbow Hair Makeover in a Neon Retro Salon" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwithjessica-108856">Rainbow Hair Makeover in a Neon Retro Salon</a></b><br><sub>Seedance 2.5 · @AIwithJessica · 🔖 1</sub><br>A nervous customer gets pastel rainbow color from a silver-haired stylist and beams at the mirror reveal. The 30-second salon spot came from Seedance 2.5 via FishCreative, using timed shots and short spoken lines.</td><td width="33%" valign="top"><a href="https://x.com/not_fukuda/status/2079229027529941299"><img src="https://pbs.twimg.com/amplify_video_thumb/2079228991870009344/img/ktso-yOnjFtoQLxW?format=webp&amp;name=small" alt="Color-Coded Fashion Squad Meets a Rolling Silver Bag" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=not_fukuda-941299">Color-Coded Fashion Squad Meets a Rolling Silver Bag</a></b><br><sub>BACH 1.0 · @not_fukuda · 🔖 1</sub><br>Models in single-color outfits strut and pose around a chrome bag on wheels in a white neon studio. The 45-second clip is one BACH 1.0 generation fed a character sheet of a ten-color cast, posted as raw output.</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="Crystal horse figurine turns on a white stand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940">Crystal horse figurine turns on a white stand</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>A faceted crystal horse figurine turns on a white stand in the clip shown here. Kandinsky Lab posted it with a second, lava-fountain clip as two 5-second demos of its Kandinsky 5.0 Video Lite image-to-video model.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="Pasta City Ad for a Fictional Brand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-g87nawcszq0">Pasta City Ad for a Fictional Brand</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>A sunlit hill town built from pasta, with meatball-lined streets, gives way to a steaming cannelloni tube, a family dinner and boxes from the fictional Cafaro brand. Amazon Ads made it with Nova Reel to show how an advertiser could picture a boxed pasta product.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=fcHphMPnUyk"><img src="https://i.ytimg.com/vi/fcHphMPnUyk/hqdefault.jpg" alt="3D Cartoon Ad for a Can-Collector App" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-fchphmpnuyk">3D Cartoon Ad for a Can-Collector App</a></b><br><sub>Hedra Character-3 · @TADApix Ai Studio</sub><br>An old explorer perched on a can in the outback pitches CanGuru, a made-up app for can collectors, with phone screens, a can swap stall and a carnival tent. The creator says ChatGPT 4o drew the characters and backgrounds, Hedra AI Studio animated them and Kling added a few inserts; the AI work and editing took about three and a half hours, and a motion designer animated the app screens separately.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,10 +87,25 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gauravsbuilding-711402">Launch reel of tunnels, phones and race loops</a></b><br><sub>Claude Opus 5.5 · @gauravsbuilding · 🔖 1.2k</sub><br>A 15-second launch video flies down a corridor of screens, bursts into a phone and laps a racetrack labelled with content steps. The creator left Opus 5.5 running in Ultracode mode for twelve hours to produce it.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=onmoonagency-474158">Pastel launch film for a payments product</a></b><br><sub>Claude Opus 5.6 · @OnmoonAgency · 🔖 981</sub><br>A 75-second promo for a payments product called Resub, with a bouncing logo, app icons and animated panels for payouts and stored card tokens, posted by an agency as an Opus 5.6 motion-design piece.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liu8in-776664">Minimal black launch teaser recreated by Kimi K3</a></b><br><sub>Kimi 3 · @liu8in · 🔖 877</sub><br>White type, grid squares and waveform sticks on black announce long context, many input types and that K3 is open. The poster had Kimi K3 recreate a leomeethewoo motion piece in HyperFrames with light prompting and left the result untuned.</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=everestchris6-399895">Code-built foldable phone launch film with reusable brief</a></b><br><sub>Claude Opus 5.5 · @everestchris6 · 🔖 2.8k</sub><br>Hinge close-ups, oversized spec callouts and a look inside the batteries form a keynote-style foldable phone spot animated by Opus 5.5. The post hands over a fill-in template built around GSAP and Three.js.</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2106526359589675085"><img src="https://pbs.twimg.com/amplify_video_thumb/2106523995885486080/img/o1mc-hsnHei0A3XE?format=webp&amp;name=small" alt="Voice-synced launch film with liquid glass panels" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-675085">Voice-synced launch film with liquid glass panels</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 1.4k</sub><br>A square 22-second promo for an image model types each caption as the narrator says it, between photo collages and frosted panels. The creator shares the long Claude Opus 5.5 prompt, which calls ElevenLabs for the voice and Whisper for word timing.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gauravsbuilding-711402">Launch reel of tunnels, phones and race loops</a></b><br><sub>Claude Opus 5.5 · @gauravsbuilding · 🔖 1.2k</sub><br>A 15-second launch video flies down a corridor of screens, bursts into a phone and laps a racetrack labelled with content steps. The creator left Opus 5.5 running in Ultracode mode for twelve hours to produce it.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/rayjbjang/status/2065044487655641380"><img src="https://pbs.twimg.com/amplify_video_thumb/2065043957646508032/img/CbIyll6KBeoa6nFf.jpg" alt="Brand World launch film in clean kinetic type" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rayjbjang-641380">Brand World launch film in clean kinetic type</a></b><br><sub>Claude Fable 5 · @rayjbjang · 🔖 581</sub><br>A cream-background promo names the product Brand World, edits a poster headline with a cursor and ends on a wall of ad creatives. The poster credits Claude Fable 5 with the entire video in one shot.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/chetaslua/status/2135152253741011212"><img src="https://pbs.twimg.com/media/HaGVjRMb0AA6FV4.jpg" alt="Thread Knits a Sneaker in Code-Rendered Ad" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-011212">Thread Knits a Sneaker in Code-Rendered Ad</a></b><br><sub>Claude Opus 5.6 · @chetaslua · 🔖 441</sub><br>A 36-second sneaker spot rendered purely in code by GPT Ada (top, taken from Higgsfield arena) and Claude Opus 5.6 (bottom) from one brief: yarn builds up the shoe&#x27;s upper, the mould inside slides away and someone steps in. The poster prefers Ada&#x27;s taste.</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=onmoonagency-474158">Pastel launch film for a payments product</a></b><br><sub>Claude Opus 5.6 · @OnmoonAgency · 🔖 981</sub><br>A 75-second promo for a payments product called Resub, with a bouncing logo, app icons and animated panels for payouts and stored card tokens, posted by an agency as an Opus 5.6 motion-design piece.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=liu8in-776664">Minimal black launch teaser recreated by Kimi K3</a></b><br><sub>Kimi 3 · @liu8in · 🔖 877</sub><br>White type, grid squares and waveform sticks on black announce long context, many input types and that K3 is open. The poster had Kimi K3 recreate a leomeethewoo motion piece in HyperFrames with light prompting and left the result untuned.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yarhmm-341449">Arabic kinetic-type promo for a tech learning platform</a></b><br><sub>Claude Opus 5.5 · @YarHmm · 🔖 586</sub><br>A 55-second vertical promo in Arabic that moves through track labels, quizzes and a points leaderboard for learners. The creator made it with Opus 5.5 and reports spending about a quarter of the five-hour usage limit.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/rayjbjang/status/2065044487655641380"><img src="https://pbs.twimg.com/amplify_video_thumb/2065043957646508032/img/CbIyll6KBeoa6nFf?format=webp&amp;name=small" alt="Brand World launch film in clean kinetic type" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rayjbjang-641380">Brand World launch film in clean kinetic type</a></b><br><sub>Claude Fable 5 · @rayjbjang · 🔖 581</sub><br>A cream-background promo names the product Brand World, edits a poster headline with a cursor and ends on a wall of ad creatives. The poster credits Claude Fable 5 with the entire video in one shot.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/chetaslua/status/2135152253741011212"><img src="https://pbs.twimg.com/media/HaGVjRMb0AA6FV4?format=webp&amp;name=small" alt="Thread Knits a Sneaker in Code-Rendered Ad" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-011212">Thread Knits a Sneaker in Code-Rendered Ad</a></b><br><sub>Claude Opus 5.6 · @chetaslua · 🔖 441</sub><br>A 36-second sneaker spot rendered purely in code by GPT Ada (top, taken from Higgsfield arena) and Claude Opus 5.6 (bottom) from one brief: yarn builds up the shoe&#x27;s upper, the mould inside slides away and someone steps in. The poster prefers Ada&#x27;s taste.</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2105927781678747965"><img src="https://pbs.twimg.com/amplify_video_thumb/2105927334729502720/img/yZZvvWv1sOfR0LdS?format=webp&amp;name=small" alt="Looping launch ad unfolds inside a period" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-747965">Looping launch ad unfolds inside a period</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 380</sub><br>Opus 5.5 codes a 24-second square launch video on one canvas: screens keep morphing inside the wordmark&#x27;s dot and the last frame loops back to the first. The whole template prompt is shared.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=majin_appsheet-693327">Japanese kinetic type promo rendered purely from code</a></b><br><sub>Claude Opus 5.5 · @Majin_AppSheet · 🔖 338</sub><br>Serif Japanese lines, a red sunburst and a stamped banner build into a promo for a prompt method named Shin Majin-shiki. Claude Opus 5.5 in Claude Code drew each frame with HyperFrames and timed effects to music from Lyria, with no video model involved.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vectorcrossprod-436573">Callout-labelled promo for a 3D-printed PCB enclosure</a></b><br><sub>Claude Opus 5.5 · @VectorCrossProd · 🔖 269</sub><br>A short product film turns a three-part enclosure around, labelling its battery inputs, heat-set inserts and DIN-rail clip. The creator says Claude Opus 5.5 designed the printable case for an existing board and then animated it, all through prompts in Claude Code.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=notdwd-536984">Museum objects as planet horizons, rebuilt in code</a></b><br><sub>Claude Opus 5.5 · @notdwd · 🔖 217</sub><br>Claude&#x27;s own film plays on the left and an Opus 5.5 code rebuild on the right, with matching cuts and pacing, placeholder words and open-access museum photos. The creator says it took about half an hour and posts a frame-by-frame prompt.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/saltyAom/status/2104677989728620933"><img src="https://pbs.twimg.com/amplify_video_thumb/2104672201622618113/img/Ipi5MeM0ate_IIXy?format=webp&amp;name=small" alt="Elysia framework promo drawn entirely in WebGL" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=saltyaom-620933">Elysia framework promo drawn entirely in WebGL</a></b><br><sub>Claude Opus 5.5 · @saltyAom · 🔖 119</sub><br>A motion-design film pitches the Elysia web framework with 3D block terrain and bold type. The creator supplied the storyboard and references, had Claude Opus 5.5 code the canvas and algorithmic audio, and exported it frame by frame after 13 rounds of revision.</td><td width="33%" valign="top"><a href="https://x.com/ArchiveExplorer/status/2106732275685560622"><img src="https://pbs.twimg.com/amplify_video_thumb/2106732080574988288/img/zj1dn0NV6NVI1GE9?format=webp&amp;name=small" alt="Finished Ad Beside Its Own Synced Wireframe" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=archiveexplorer-560622">Finished Ad Beside Its Own Synced Wireframe</a></b><br><sub>Claude Opus 5.5 · @ArchiveExplorer · 🔖 80</sub><br>A habit-app ad plays on the left while its boxes, guides and outlined type run in step on the right. The creator made it with Opus 5.5 and jev and shares a nine-beat script and a wireframe-first method.</td><td width="33%" valign="top"><a href="https://x.com/wustep/status/2104610435571884086"><img src="https://pbs.twimg.com/media/HTUUF2EXYAEiRs5?format=webp&amp;name=small" alt="Code-built Notion trailer for new column permissions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=wustep-884086">Code-built Notion trailer for new column permissions</a></b><br><sub>Claude Opus 5.5 · @wustep · 🔖 79</sub><br>A crisp white feature trailer walks through locking sensitive columns such as salary and legal notes. A Notion staffer outside the video team made it over a weekend with Remotion and Claude Opus 5.5, going through 33 takes and about $400 in credits.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thinkingtraces-041809">Voice Assistant Demo That Plays Like a Story</a></b><br><sub>Claude Opus 5.5 · @thinkingtraces · 🔖 77</sub><br>Beside a phone mockup with a pulsing orb, captions and delivery cues animate a short exchange about landing a job in London. Opus 5.5 made the video to show the creator&#x27;s homemade talk-button assistant.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=0xnicc0-516612">One UI shape morphs through a whole launch film</a></b><br><sub>Claude Opus 5.5 · @0xnicc0 · 🔖 67</sub><br>A prompt bar turns into a button, a progress ring, a preview window and a toast, then back again without a cut. The post credits the render to Claude Opus 5.5 and includes a reusable prompt.</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2106101258834551116"><img src="https://pbs.twimg.com/amplify_video_thumb/2106100402835869696/img/LXDT_GPsLqMfR17L?format=webp&amp;name=small" alt="Poster-loud launch trailer animated around stock clips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-551116">Poster-loud launch trailer animated around stock clips</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 40</sub><br>A square, 25-second teaser for an AI creator-casting product, with bold type, op-art bursts and die-cut stickers framing free stock clips and portraits. Opus 5.5 gathered the footage, cut it to a music drop and animated it all in code.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ryan_morr-666741">Launch Film: Shut the Lid, Agents Keep Working</a></b><br><sub>Claude Opus 5.5 · @ryan_morr · 🔖 13</sub><br>A feature launch spot for the Hoplite Mac app: task cards shift to the cloud as the laptop shuts and finish while you sleep, carried by big headlines with red italic accents. Opus 5.5 built it from a one-sentence brief.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/vibecoding/comments/1yqzeqo/wow_opus_56_is_great_at_apppromo_videos_for_your/"><img src="https://external-preview.redd.it/wow-opus-5-6-is-great-at-app-promo-videos-for-your-projects-v0-MHhuamNpcHZ2MzlpMW-_91JkLlCvt0Hr0CXtK-O6oIN9Tu5prAIdDm6Z2ffU.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=a9f8aff07fcf339a8e77a2f0e56519a9dbe7d32d" alt="Product film for a Mac remote-desktop app on a foldable phone" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=irrationalslumber-1yqzeqo">Product film for a Mac remote-desktop app on a foldable phone</a></b><br><sub>Claude Opus 5.6 · u/irrational-slumber</sub><br>A 3D foldable phone and a laptop turn against yellow and blue backdrops while large headlines walk through the keyboard, open apps, voice input and mobile data, ending on the app&#x27;s logo. The poster says Opus 5.6 made it for their app in code, modelling the devices, rendering sample screen art in Blender and synthesizing synced music in Python.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=web-anthropic-syrup">Syrup pours over a stack of pancakes</a></b><br><sub>Claude Opus 5.6 · @Anthropic</sub><br>A 20-second food spot follows an amber drop into a stream of syrup that pools around butter and blueberries and runs down a steaming stack against warm bokeh. Anthropic says the liquid physics and the lighting renderer behind it were coded from scratch by Opus 5.6, with nothing imported.</td>
 </tr>
 </table>
 
@@ -51,7 +129,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 
 </details>
 
-<sub>Author: about 1 minute and ~$2 in raw API cost.</sub>
+<sub>About 1 minute and ~$2 in raw API cost.</sub>
 
 [Original post ↗](https://x.com/deedydas/status/2102787937482252537)
 
@@ -59,7 +137,7 @@ make a modern slick and punchy video for a modern startup that works on inferenc
 
 ### Apple-keynote style launch film template
 
-<a href="https://x.com/twoclipping/status/2103835273813496100"><img src="https://pbs.twimg.com/amplify_video_thumb/2103830256347910144/img/YsUzKmE5XqGD9NZR.jpg" alt="Apple-keynote style launch film template" width="480"></a>
+<a href="https://x.com/twoclipping/status/2103835273813496100"><img src="https://pbs.twimg.com/amplify_video_thumb/2103830256347910144/img/YsUzKmE5XqGD9NZR?format=webp&amp;name=small" alt="Apple-keynote style launch film template" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3.8k · ▶ 149.7k · `Template` · SVG · Canvas · Playwright · ffmpeg
 
@@ -149,15 +227,13 @@ Ask me for the inputs, then show me the beat map and 4 stills (open, glass, stag
 
 </details>
 
-<sub>Inputs: Brand kit, Images, Music, Footage · Author: cost $0, no external tools.</sub>
+<sub>Inputs: Brand kit, Images, Music, Footage · Cost $0, no external tools. A reply from the creator adds a promo or referral link.</sub>
 
 [Original post ↗](https://x.com/twoclipping/status/2103835273813496100)
 
 ---
 
 ### Cosmos launch video in HyperFrames
-
-<a href="https://x.com/kaolti/status/2103481296018092204"><img src="https://pbs.twimg.com/amplify_video_thumb/2103480314626539520/img/RtNxx6qWwdAK5CL4.jpg" alt="Cosmos launch video in HyperFrames" width="480"></a>
 
 [@kaolti](https://x.com/kaolti) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.8k · ▶ 82.5k · `Pipeline` · HyperFrames
 
@@ -189,7 +265,7 @@ As I'm looking at it, in some places it feels a bit slow. In some places it feel
 
 </details>
 
-<sub>Author: 2 prompts, no references.</sub>
+<sub>2 prompts, no references.</sub>
 
 [Original post ↗](https://x.com/kaolti/status/2103481296018092204) · Prompt posted in [this reply](https://x.com/kaolti/status/2103481493532148036).
 
@@ -197,7 +273,7 @@ As I'm looking at it, in some places it feels a bit slow. In some places it feel
 
 ### Minimal product launch video template
 
-<a href="https://x.com/twoclipping/status/2102554209166000267"><img src="https://pbs.twimg.com/amplify_video_thumb/2102553635750125568/img/FhzzVrDbiRbpVBMN.jpg" alt="Minimal product launch video template" width="480"></a>
+<a href="https://x.com/twoclipping/status/2102554209166000267"><img src="https://pbs.twimg.com/amplify_video_thumb/2102553635750125568/img/FhzzVrDbiRbpVBMN?format=webp&amp;name=small" alt="Minimal product launch video template" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-23 · **Claude Opus 5.5** · 🔖 1.4k · ▶ 55.4k · `Template` · Playwright · ffmpeg · Python
 
@@ -281,9 +357,35 @@ drop：一个圆从按钮里展开，进入一个深色场景。
 
 </details>
 
-<sub>Inputs: Brand kit, Footage, Music · Author: cost 0.</sub>
+<sub>Inputs: Brand kit, Footage, Music · Cost 0.</sub>
 
 [Original post ↗](https://x.com/twoclipping/status/2102554209166000267)
+
+---
+
+### Cartoon JS ad from a script
+
+<a href="https://x.com/Lucas_IA_/status/2103152093733253544"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103152070308065280/pu/img/jdyBjBieDWwyXMTR?format=webp&amp;name=small" alt="Cartoon JS ad from a script" width="480"></a>
+
+[@Lucas_IA_](https://x.com/Lucas_IA_) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 67k · `Template` · HyperFrames · ElevenLabs · Whisper · Suno
+
+A template for cartoon ads drawn in JavaScript; it depends on the author's own Claude Code skill with ElevenLabs voice, Whisper timing and HyperFrames rendering.
+
+```text
+Fais-moi une ad au format cartoon JS pour [marque]. Voici le script : [colle ton script]
+```
+
+<details><summary>English translation</summary>
+
+```text
+Make me an ad in the cartoon JS format for [brand]. Here is the script: [paste your script]
+```
+
+</details>
+
+<sub>Inputs: Script, Brand kit</sub>
+
+[Original post ↗](https://x.com/Lucas_IA_/status/2103152093733253544) · Prompt posted in [this reply](https://x.com/Lucas_IA_/status/2103152108224573507).
 
 ---
 
@@ -305,7 +407,7 @@ Make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one prompt, almost an hour.</sub>
+<sub>Inputs: Brand kit · One prompt, almost an hour.</sub>
 
 [Original post ↗](https://x.com/ann_nnng/status/2103723183899852885) · Prompt posted in [this reply](https://x.com/ann_nnng/status/2103759390386057227).
 
@@ -337,7 +439,7 @@ I want you to create a highly professional SaaS product launch video. Go and fin
 
 ### Product video for Distilbook
 
-<a href="https://x.com/ajith_io/status/2103469807375208546"><img src="https://pbs.twimg.com/amplify_video_thumb/2103468768802615296/img/-D4Bgp8BO_e9WSyf.jpg" alt="Product video for Distilbook" width="480"></a>
+<a href="https://x.com/ajith_io/status/2103469807375208546"><img src="https://pbs.twimg.com/amplify_video_thumb/2103468768802615296/img/-D4Bgp8BO_e9WSyf?format=webp&amp;name=small" alt="Product video for Distilbook" width="480"></a>
 
 [@ajith_io](https://x.com/ajith_io) · 2026-09-25 · **Claude Opus 5.5** · 🔖 839 · ▶ 112k · `One-shot`
 
@@ -355,7 +457,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 </details>
 
-<sub>Author: around 1 hour; about 1% of the weekly limit on the $200 plan.</sub>
+<sub>Around 1 hour; about 1% of the weekly limit on the $200 plan.</sub>
 
 <sub>Also rendered from this prompt by: [@itisRazak](https://x.com/itisRazak/status/2103517930424332386)</sub>
 
@@ -365,7 +467,7 @@ Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook
 
 ### 30-second business explainer template
 
-<a href="https://x.com/alex_prompter/status/2103499977632997524"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499934280585216/img/Q9KDv9vq9R-KuDaY.jpg" alt="30-second business explainer template" width="480"></a>
+<a href="https://x.com/alex_prompter/status/2103499977632997524"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499934280585216/img/Q9KDv9vq9R-KuDaY?format=webp&amp;name=small" alt="30-second business explainer template" width="480"></a>
 
 [@alex_prompter](https://x.com/alex_prompter) · 2026-09-25 · **Claude Opus 5.5** · 🔖 673 · ▶ 43.1k · `Template`
 
@@ -383,7 +485,7 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 </details>
 
-<sub>Inputs: Brand kit</sub>
+<sub>Inputs: Brand kit · A reply from the creator adds a promo or referral link.</sub>
 
 [Original post ↗](https://x.com/alex_prompter/status/2103499977632997524)
 
@@ -391,9 +493,9 @@ Adopt the role of an expert motion designer. Build a 30-second animated explaine
 
 ### Food-ordering app launch film in one take
 
-<a href="https://x.com/twoclipping/status/2104022075782332440"><img src="https://pbs.twimg.com/amplify_video_thumb/2104021819627864064/img/zycZnL-F14ILzXtl.jpg" alt="Food-ordering app launch film in one take" width="480"></a>
+<a href="https://x.com/twoclipping/status/2104022075782332440"><img src="https://pbs.twimg.com/amplify_video_thumb/2104021819627864064/img/zycZnL-F14ILzXtl?format=webp&amp;name=small" alt="Food-ordering app launch film in one take" width="480"></a>
 
-[@twoclipping](https://x.com/twoclipping) · 2026-09-27 · **Claude Opus 5.5** · 🔖 481 · ▶ 31.9k · `Template` · Playwright · ffmpeg
+[@twoclipping](https://x.com/twoclipping) · 2026-09-27 · **Claude Opus** · 🔖 481 · ▶ 31.9k · `Template` · Playwright · ffmpeg
 
 A 15-second 1080p product launch film in one continuous take where every scene morphs out of the last, cut to a 130 BPM song; rendered with Playwright and ffmpeg.
 
@@ -565,7 +667,7 @@ Make a modern slick and punchy video for wrapscribe, check the wholebase to lear
 
 ### Product story told by one morphing shape
 
-<a href="https://x.com/verbove/status/2103483957266268381"><img src="https://pbs.twimg.com/amplify_video_thumb/2103483857836134400/img/ymXwmW0WgvP80pxi.jpg" alt="Product story told by one morphing shape" width="480"></a>
+<a href="https://x.com/verbove/status/2103483957266268381"><img src="https://pbs.twimg.com/amplify_video_thumb/2103483857836134400/img/ymXwmW0WgvP80pxi?format=webp&amp;name=small" alt="Product story told by one morphing shape" width="480"></a>
 
 [@verbove](https://x.com/verbove) · 2026-09-25 · **Claude Opus 5.5** · 🔖 387 · ▶ 19.1k · `Template` · Canvas · ffmpeg
 
@@ -719,7 +821,7 @@ H.264 + yuv420p
 
 ### 30-second showreel-style promo for Kody
 
-<a href="https://x.com/kentcdodds/status/2103638102333858193"><img src="https://pbs.twimg.com/media/HTGewiSbkAAYD0o.jpg" alt="30-second showreel-style promo for Kody" width="480"></a>
+<a href="https://x.com/kentcdodds/status/2103638102333858193"><img src="https://pbs.twimg.com/media/HTGewiSbkAAYD0o?format=webp&amp;name=small" alt="30-second showreel-style promo for Kody" width="480"></a>
 
 [@kentcdodds](https://x.com/kentcdodds) · 2026-09-26 · **Claude Opus 5.5** · 🔖 335 · ▶ 35.2k · `Brief` · Remotion
 
@@ -741,15 +843,13 @@ Start with research. You make all decisions. Feel free to make multiple videos. 
 
 </details>
 
-<sub>Author: about an hour and a half.</sub>
+<sub>About an hour and a half.</sub>
 
 [Original post ↗](https://x.com/kentcdodds/status/2103638102333858193) · Prompt posted in [this reply](https://x.com/kentcdodds/status/2103638494388076905).
 
 ---
 
 ### Motion-designer promo video for mdfor.dev
-
-<a href="https://x.com/HO_BA/status/2103845264649761062"><img src="https://pbs.twimg.com/amplify_video_thumb/2103844160612564992/img/AgKjqlrBOXqriKD0.jpg" alt="Motion-designer promo video for mdfor.dev" width="480"></a>
 
 [@HO_BA](https://x.com/HO_BA) · 2026-09-26 · **Claude Opus 5.5** · 🔖 324 · ▶ 49.1k · `Brief` · Remotion
 
@@ -793,7 +893,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 
 </details>
 
-<sub>Author: about 5 minutes, one shot.</sub>
+<sub>About 5 minutes, one shot.</sub>
 
 [Original post ↗](https://x.com/davidmarcus/status/2103275618045686217)
 
@@ -801,7 +901,7 @@ make a punchy and modern short video for social that promotes @lightspark capabi
 
 ### Pig love-note story that teases an app
 
-<a href="https://x.com/jackfriks/status/2103132260589338762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103131986701230082/img/9PcFlH2KPZDZVz_U.jpg" alt="Pig love-note story that teases an app" width="480"></a>
+<a href="https://x.com/jackfriks/status/2103132260589338762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103131986701230082/img/9PcFlH2KPZDZVz_U?format=webp&amp;name=small" alt="Pig love-note story that teases an app" width="480"></a>
 
 [@jackfriks](https://x.com/jackfriks) · 2026-09-24 · **Claude Opus 5.5** · 🔖 194 · ▶ 53.5k · `One-shot`
 
@@ -819,7 +919,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 
 </details>
 
-<sub>Inputs: Images · Author: one shot, no edits.</sub>
+<sub>Inputs: Images · One shot, no edits.</sub>
 
 <sub>Also rendered from this prompt by: [@jackfriks](https://x.com/jackfriks/status/2103134485910892602)</sub>
 
@@ -829,7 +929,7 @@ can you help me use the pig assets on new branch of lovelee to make a 9:16 short
 
 ### Motion-designer promo video for any website
 
-<a href="https://x.com/melvynx/status/2103714680577638493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103714633022660608/img/4FEeSzXVDGyk7aqL.jpg" alt="Motion-designer promo video for any website" width="480"></a>
+<a href="https://x.com/melvynx/status/2103714680577638493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103714633022660608/img/4FEeSzXVDGyk7aqL?format=webp&amp;name=small" alt="Motion-designer promo video for any website" width="480"></a>
 
 [@melvynx](https://x.com/melvynx) · 2026-09-26 · **Claude Opus 5.5** · 🔖 166 · ▶ 30k · `Template`
 
@@ -847,7 +947,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Inputs: Brand kit · Author: under 10 minutes.</sub>
+<sub>Inputs: Brand kit · Under 10 minutes.</sub>
 
 [Original post ↗](https://x.com/melvynx/status/2103714680577638493)
 
@@ -871,7 +971,7 @@ make a 15-second promo video for Stuff
 
 </details>
 
-<sub>Inputs: Brand kit · Author: first try.</sub>
+<sub>Inputs: Brand kit · First try.</sub>
 
 [Original post ↗](https://x.com/austnstuff/status/2104020914413441103)
 
@@ -879,7 +979,7 @@ make a 15-second promo video for Stuff
 
 ### Launch video for otto.doti.gg Ideate
 
-<a href="https://x.com/condzxyz/status/2102863918033178789"><img src="https://pbs.twimg.com/amplify_video_thumb/2102863656069255168/img/dQ_UHgzfUhJp8JS9.jpg" alt="Launch video for otto.doti.gg Ideate" width="480"></a>
+<a href="https://x.com/condzxyz/status/2102863918033178789"><img src="https://pbs.twimg.com/amplify_video_thumb/2102863656069255168/img/dQ_UHgzfUhJp8JS9?format=webp&amp;name=small" alt="Launch video for otto.doti.gg Ideate" width="480"></a>
 
 [@condzxyz](https://x.com/condzxyz) · 2026-09-23 · **Claude Opus 5.5** · 🔖 129 · ▶ 15.8k · `One-shot`
 
@@ -899,7 +999,7 @@ Make a video for https://otto.doti.gg/ideate of EXTREME quality, don't make mist
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one prompt.</sub>
+<sub>Inputs: Brand kit · One prompt.</sub>
 
 [Original post ↗](https://x.com/condzxyz/status/2102863918033178789) · Prompt posted in [this reply](https://x.com/condzxyz/status/2102875096092491998).
 
@@ -907,7 +1007,7 @@ Make a video for https://otto.doti.gg/ideate of EXTREME quality, don't make mist
 
 ### Product promo made with Playwright and FFmpeg
 
-<a href="https://x.com/thallisribeiro/status/2103107359727829318"><img src="https://pbs.twimg.com/amplify_video_thumb/2103106937088786432/img/35N6v4ZNr7iOs3GO.jpg" alt="Product promo made with Playwright and FFmpeg" width="480"></a>
+<a href="https://x.com/thallisribeiro/status/2103107359727829318"><img src="https://pbs.twimg.com/amplify_video_thumb/2103106937088786432/img/35N6v4ZNr7iOs3GO?format=webp&amp;name=small" alt="Product promo made with Playwright and FFmpeg" width="480"></a>
 
 [@thallisribeiro](https://x.com/thallisribeiro) · 2026-09-24 · **Claude Opus 5.5** · 🔖 114 · ▶ 7.8k · `One-shot` · Playwright · ffmpeg
 
@@ -927,7 +1027,7 @@ Use only: JavaScript, Playwright and FFmpeg. Make a modern, elegant and impactfu
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one prompt.</sub>
+<sub>Inputs: Brand kit · One prompt.</sub>
 
 [Original post ↗](https://x.com/thallisribeiro/status/2103107359727829318) · Prompt posted in [this reply](https://x.com/thallisribeiro/status/2103134082267750805).
 
@@ -935,7 +1035,7 @@ Use only: JavaScript, Playwright and FFmpeg. Make a modern, elegant and impactfu
 
 ### Milestone launch video for MotionSites AI
 
-<a href="https://x.com/viktoroddy/status/2103802280617402509"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800410326945792/img/vjPCCzyDFZ6EfMOG.jpg" alt="Milestone launch video for MotionSites AI" width="480"></a>
+<a href="https://x.com/viktoroddy/status/2103802280617402509"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800410326945792/img/vjPCCzyDFZ6EfMOG?format=webp&amp;name=small" alt="Milestone launch video for MotionSites AI" width="480"></a>
 
 [@viktoroddy](https://x.com/viktoroddy) · 2026-09-26 · **Claude Opus 5.5** · 🔖 114 · ▶ 11.7k · `One-shot`
 
@@ -953,7 +1053,7 @@ Create a launch video for MotionSites AI, just hit 1 million monthly visitors af
 
 </details>
 
-<sub>Author: generated in 4 minutes, with one change.</sub>
+<sub>Generated in 4 minutes, with one change.</sub>
 
 [Original post ↗](https://x.com/viktoroddy/status/2103802280617402509)
 
@@ -991,7 +1091,7 @@ Rules: all demo data is fake (made-up people and companies, no real leads). Show
 
 </details>
 
-<sub>Inputs: Brand kit, Logo · Author: about 40 minutes and $20.62.</sub>
+<sub>Inputs: Brand kit, Logo · About 40 minutes and $20.62.</sub>
 
 [Original post ↗](https://x.com/iuditg/status/2103920117025554453) · Prompt posted in [this reply](https://x.com/iuditg/status/2103920119487586307).
 
@@ -999,7 +1099,7 @@ Rules: all demo data is fake (made-up people and companies, no real leads). Show
 
 ### Brand reel from nothing but a URL
 
-<a href="https://x.com/justinmfarrugia/status/2103822390870569266"><img src="https://pbs.twimg.com/amplify_video_thumb/2103820504968675328/img/clYCvV8zIjupLTCQ.jpg" alt="Brand reel from nothing but a URL" width="480"></a>
+<a href="https://x.com/justinmfarrugia/status/2103822390870569266"><img src="https://pbs.twimg.com/amplify_video_thumb/2103820504968675328/img/clYCvV8zIjupLTCQ?format=webp&amp;name=small" alt="Brand reel from nothing but a URL" width="480"></a>
 
 [@justinmfarrugia](https://x.com/justinmfarrugia) · 2026-09-26 · **Claude Opus 5.5** · 🔖 87 · ▶ 8.2k · `One-shot`
 
@@ -1019,7 +1119,7 @@ make a reel for https://curated.supply
 
 </details>
 
-<sub>Inputs: Brand kit · Author: single pass, no fine-tuning.</sub>
+<sub>Inputs: Brand kit · Single pass, no fine-tuning.</sub>
 
 [Original post ↗](https://x.com/justinmfarrugia/status/2103822390870569266)
 
@@ -1027,7 +1127,7 @@ make a reel for https://curated.supply
 
 ### SaaS launch video from a website
 
-<a href="https://x.com/gouthamjay8/status/2103816261339910269"><img src="https://pbs.twimg.com/amplify_video_thumb/2103815750389768192/img/PsaYtA-4ptaOkHOs.jpg" alt="SaaS launch video from a website" width="480"></a>
+<a href="https://x.com/gouthamjay8/status/2103816261339910269"><img src="https://pbs.twimg.com/amplify_video_thumb/2103815750389768192/img/PsaYtA-4ptaOkHOs?format=webp&amp;name=small" alt="SaaS launch video from a website" width="480"></a>
 
 [@gouthamjay8](https://x.com/gouthamjay8) · 2026-09-26 · **Claude Opus 5.5** · 🔖 75 · ▶ 7.1k · `Template`
 
@@ -1045,7 +1145,7 @@ I want you to create a highly professional SaaS product launch video. Go and loo
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one shot.</sub>
+<sub>Inputs: Brand kit · One shot.</sub>
 
 [Original post ↗](https://x.com/gouthamjay8/status/2103816261339910269) · Prompt posted in [this reply](https://x.com/gouthamjay8/status/2103816558523159008).
 
@@ -1073,7 +1173,7 @@ One thing to keep in mind: it should be cool as fck.
 
 </details>
 
-<sub>Inputs: Reference video, Brand kit · Author: final version, no manual edits.</sub>
+<sub>Inputs: Reference video, Brand kit · Final version, no manual edits.</sub>
 
 [Original post ↗](https://x.com/ajith_io/status/2103541149709615243)
 
@@ -1081,7 +1181,7 @@ One thing to keep in mind: it should be cool as fck.
 
 ### Distilbook explainer with an Oppenheimer-style score
 
-<a href="https://x.com/ajith_io/status/2103800569584562538"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800326029787136/img/YWu2Y3Nq01psafxf.jpg" alt="Distilbook explainer with an Oppenheimer-style score" width="480"></a>
+<a href="https://x.com/ajith_io/status/2103800569584562538"><img src="https://pbs.twimg.com/amplify_video_thumb/2103800326029787136/img/YWu2Y3Nq01psafxf?format=webp&amp;name=small" alt="Distilbook explainer with an Oppenheimer-style score" width="480"></a>
 
 [@ajith_io](https://x.com/ajith_io) · 2026-09-26 · **Claude Opus 5.5** · 🔖 62 · ▶ 5.2k · `One-shot`
 
@@ -1109,7 +1209,7 @@ Make a dynamic 40-second motion graphics video on Distilbook that shows what an 
 
 [@fire_ozgur](https://x.com/fire_ozgur) · 2026-09-25 · **Claude Opus 5.5** · 🔖 61 · ▶ 27k · `Brief`
 
-A 15-second motion graphics intro for the author's X account, built from his logo and X cover image with no manual edits.
+A 15-second motion graphics intro for the author's X account, built from the account’s logo and X cover image with no manual edits.
 
 ```text
 Ne kadar iyi bir grafik tasarımcısı olduğunu bilmek istiyorum. Bana bunu kanıtlamak için 15 saniyelik bir hareketli grafik videosu hazırlamanı istiyorum. Benim hesabımla ilgili bir tanıtım yapmanı istiyorum. Logo'mu ve  X'te kapak resmimi paylaşıyorum, bunları da kullan.
@@ -1123,7 +1223,7 @@ I want to know how good a graphic designer you are. To prove it to me, I want yo
 
 </details>
 
-<sub>Inputs: Logo, Images · Author: one prompt, no edits.</sub>
+<sub>Inputs: Logo, Images · One prompt, no edits.</sub>
 
 [Original post ↗](https://x.com/fire_ozgur/status/2103459971174130104)
 
@@ -1153,7 +1253,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one shot.</sub>
+<sub>Inputs: Brand kit · One shot.</sub>
 
 [Original post ↗](https://x.com/MustaphaFenzar/status/2103708363074973906) · Prompt posted in [this reply](https://x.com/MustaphaFenzar/status/2103708532747174223).
 
@@ -1185,7 +1285,7 @@ make me an animation to explain why celld earns its place.
 
 ### 55-second brand film template with archival footage
 
-<a href="https://x.com/notdwd/status/2103995183255998633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103993352626774016/img/D3j7CunT4umR54dy.jpg" alt="55-second brand film template with archival footage" width="480"></a>
+<a href="https://x.com/notdwd/status/2103995183255998633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103993352626774016/img/D3j7CunT4umR54dy?format=webp&amp;name=small" alt="55-second brand film template with archival footage" width="480"></a>
 
 [@notdwd](https://x.com/notdwd) · 2026-09-26 · **Claude Opus 5.5** · 🔖 48 · ▶ 4.1k · `Template` · Three.js · Playwright · ffmpeg · Python
 
@@ -1279,7 +1379,7 @@ np.roll 会让像素回绕，在画面边缘画出彩色线条，所以要用钳
 
 ### 20-second launch video for founder.page
 
-<a href="https://x.com/RatheeJaisal/status/2103774864742154698"><img src="https://pbs.twimg.com/amplify_video_thumb/2103774351396880384/img/_aGzxq9BE8dXq8jf.jpg" alt="20-second launch video for founder.page" width="480"></a>
+<a href="https://x.com/RatheeJaisal/status/2103774864742154698"><img src="https://pbs.twimg.com/amplify_video_thumb/2103774351396880384/img/_aGzxq9BE8dXq8jf?format=webp&amp;name=small" alt="20-second launch video for founder.page" width="480"></a>
 
 [@RatheeJaisal](https://x.com/RatheeJaisal) · 2026-09-26 · **Claude Opus 5.5** · 🔖 43 · ▶ 3.3k · `One-shot`
 
@@ -1297,7 +1397,7 @@ build me a beautiful launch video 20 seconds or under that shows all our key fea
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one shot.</sub>
+<sub>Inputs: Brand kit · One shot.</sub>
 
 [Original post ↗](https://x.com/RatheeJaisal/status/2103774864742154698)
 
@@ -1349,7 +1449,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Spotify-style music product film
 
-<a href="https://x.com/brainextends/status/2103801834930606193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103801393534652417/img/duzCcucyFHeAlkgx.jpg" alt="Spotify-style music product film" width="480"></a>
+<a href="https://x.com/brainextends/status/2103801834930606193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103801393534652417/img/duzCcucyFHeAlkgx?format=webp&amp;name=small" alt="Spotify-style music product film" width="480"></a>
 
 [@brainextends](https://x.com/brainextends) · 2026-09-26 · **Claude Opus 5.5** · 🔖 40 · ▶ 4.5k · `Spec`
 
@@ -1687,7 +1787,7 @@ Spotify 图标必须从封面汇聚的同一中心位置出现
 
 </details>
 
-<sub>Author: one-shotted.</sub>
+<sub>One-shotted.</sub>
 
 [Original post ↗](https://x.com/brainextends/status/2103801834930606193)
 
@@ -1695,7 +1795,7 @@ Spotify 图标必须从封面汇聚的同一中心位置出现
 
 ### 15-second brand promo template
 
-<a href="https://x.com/Oriebir_br/status/2103603449971757395"><img src="https://pbs.twimg.com/amplify_video_thumb/2103588638768439297/img/O7tA1fCFZRv2yzUT.jpg" alt="15-second brand promo template" width="480"></a>
+<a href="https://x.com/Oriebir_br/status/2103603449971757395"><img src="https://pbs.twimg.com/amplify_video_thumb/2103588638768439297/img/O7tA1fCFZRv2yzUT?format=webp&amp;name=small" alt="15-second brand promo template" width="480"></a>
 
 [@Oriebir_br](https://x.com/Oriebir_br) · 2026-09-25 · **Claude Opus 5.5** · 🔖 36 · ▶ 4.3k · `Template`
 
@@ -1713,7 +1813,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Inputs: Brand kit, Images · Effort: max · Author: under 2 minutes spent on the prompt.</sub>
+<sub>Inputs: Brand kit, Images · Effort: max · Under 2 minutes spent on the prompt.</sub>
 
 [Original post ↗](https://x.com/Oriebir_br/status/2103603449971757395) · Prompt posted in [this reply](https://x.com/Oriebir_br/status/2103987265961869547).
 
@@ -1721,7 +1821,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Mac desktop teaser for a notch browser
 
-<a href="https://x.com/jake11moran/status/2103237884564414633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103237577138692096/img/H2c936Vj7VIhyhHx.jpg" alt="Mac desktop teaser for a notch browser" width="480"></a>
+<a href="https://x.com/jake11moran/status/2103237884564414633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103237577138692096/img/H2c936Vj7VIhyhHx?format=webp&amp;name=small" alt="Mac desktop teaser for a notch browser" width="480"></a>
 
 [@jake11moran](https://x.com/jake11moran) · 2026-09-24 · **Claude Opus 5.5** · 🔖 30 · ▶ 7.5k · `Brief` · HyperFrames
 
@@ -1759,7 +1859,7 @@ Motion should feel slow and polished - one continuous camera over one Mac deskto
 
 </details>
 
-<sub>Inputs: Reference video · Author: a single prompt, dictated by voice.</sub>
+<sub>Inputs: Reference video · A single prompt, dictated by voice.</sub>
 
 <sub>Also rendered from this prompt by: [@jake11moran](https://x.com/jake11moran/status/2103239225902874874)</sub>
 
@@ -1785,7 +1885,7 @@ Design an animation that introduces this project’s features, like a profession
 
 </details>
 
-<sub>Inputs: Brand kit · Author: about 30 minutes and roughly 15% of the 5-hour quota.</sub>
+<sub>Inputs: Brand kit · About 30 minutes and roughly 15% of the 5-hour quota.</sub>
 
 [Original post ↗](https://x.com/ezshine/status/2103501705698750731)
 
@@ -1809,7 +1909,7 @@ Make this PayBox logo into a reel. Pretend you are a world-class motion designer
 
 </details>
 
-<sub>Inputs: Logo, Reference video · Author: done in one pass.</sub>
+<sub>Inputs: Logo, Reference video · Done in one pass.</sub>
 
 [Original post ↗](https://x.com/0xValure/status/2103603025579331584) · Prompt posted in [this reply](https://x.com/0xValure/status/2103603029224354245).
 
@@ -1883,47 +1983,19 @@ use javascript for it. be detailed and accurate. it should be visually stunning
 
 </details>
 
-<sub>Inputs: Brand kit · Author: made in a single shot.</sub>
+<sub>Inputs: Brand kit · Made in a single shot.</sub>
 
 [Original post ↗](https://x.com/dale_vaz/status/2103290592679879074)
 
 ---
 
-### HyperFrames launch video template
+### Hype video for a golf club's Fox Chase Invitational
 
-<a href="https://x.com/noahxops/status/2103538922194366945"><img src="https://pbs.twimg.com/amplify_video_thumb/2103534383777116161/img/Yw9HZgAHWYz_pF8P.jpg" alt="HyperFrames launch video template" width="480"></a>
-
-[@noahxops](https://x.com/noahxops) · 2026-09-25 · **Claude Opus 5.5** · 🔖 19 · ▶ 1.2k · `Template` · HyperFrames
-
-A fill-in-your-brand launch video template: Opus researches the website, builds a HyperFrames Studio project, then reviews its own pacing for social media.
-
-```text
-Create a launch video for (ur brand) using HyperFrames. Research (ur website) yourself and identify its unique value proposition, then communicate that proposition accurately. Make the video exciting, engaging, modern, and worthy of a contemporary product launch. Its UI, colors, typography, branding, design language, and motion language should feel unmistakably Cosmos. Choose the concept, story, copy, pacing, imagery, and animation yourself. Build a complete, playable HyperFrames Studio project in this folder, review it at normal speed, and give me the Studio link.
-want you to examine your result visually. I want you to examine the rhythm of it, the speed of it, everything, and look for ways to improve it. Remember that the goal is to make it exciting, more energetic, and more fit for social media, meaning probably quicker cuts and just more subtle detail and more subtle polish across the board.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-用 HyperFrames 为（你的品牌）制作一支发布视频。自己去研究（你的网站），找出它独特的价值主张，然后准确地传达出来。让视频令人兴奋、抓人、现代，配得上一场当代的产品发布。它的 UI、配色、字体、品牌、设计语言和动效语言都要一眼就是 Cosmos 的感觉。概念、故事、文案、节奏、画面和动画都由你自己决定。在这个文件夹里搭建一个完整、可播放的 HyperFrames Studio 项目，以正常速度回看一遍，然后把 Studio 链接给我。
-我想让你从视觉上检查你的成果。检查它的节奏、速度，所有方面，找找可以改进的地方。记住，目标是让它更令人兴奋、更有活力、更适合社交媒体，也就是说大概需要更快的剪辑，以及整体上更多细腻的细节和更细致的打磨。
-```
-
-</details>
-
-<sub>Inputs: Brand kit</sub>
-
-[Original post ↗](https://x.com/noahxops/status/2103538922194366945)
-
----
-
-### Hype video for a club fox chase event
-
-<a href="https://x.com/DaveRogenmoser/status/2103249424075899271"><img src="https://pbs.twimg.com/amplify_video_thumb/2103247261199147008/img/W6I07-so6PGcLJMx.jpg" alt="Hype video for a club fox chase event" width="480"></a>
+<a href="https://x.com/DaveRogenmoser/status/2103249424075899271"><img src="https://pbs.twimg.com/amplify_video_thumb/2103247261199147008/img/W6I07-so6PGcLJMx?format=webp&amp;name=small" alt="Hype video for a golf club&#x27;s Fox Chase Invitational" width="480"></a>
 
 [@DaveRogenmoser](https://x.com/DaveRogenmoser) · 2026-09-24 · **Claude Opus 5.5** · 🔖 17 · ▶ 3.2k · `Brief` · Remotion
 
-A 26-second all-code hype video with music for a club’s fox chase event; the prompt leaves the tool choice, such as Remotion, to Opus.
+A 26-second all-code hype video with music for the Fox Chase Invitational, a golf event at The Mackenzie Club, with balls chasing a trail of paw prints to the flag. The prompt leaves the tool choice, such as Remotion, to Opus.
 
 ```text
 Make a dope polished 30 second video for our Mackenzie Club fox chase event using whatever tools you think are best. tessaract, etc. it should be all code (that's what people on X are saying). Cool music. Hype video. Use Tessaract or Remotion or whatever you think is best. Make it amazing and interesting.
@@ -1937,7 +2009,7 @@ Make a dope polished 30 second video for our Mackenzie Club fox chase event usin
 
 </details>
 
-<sub>Author: 1 prompt plus 2 small tweaks; about 9 minutes of his time and about 3 hours of agent work.</sub>
+<sub>1 prompt plus 2 small tweaks; about 9 minutes of his time and about 3 hours of agent work.</sub>
 
 [Original post ↗](https://x.com/DaveRogenmoser/status/2103249424075899271)
 
@@ -1961,7 +2033,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 
 </details>
 
-<sub>Inputs: Brand kit · Author (in a reply): about five minutes.</sub>
+<sub>Inputs: Brand kit · About five minutes (said in a reply).</sub>
 
 [Original post ↗](https://x.com/hqmank/status/2103831140033241156)
 
@@ -1969,7 +2041,7 @@ Make a dynamic 20-second motion graphics launch video for my open-source project
 
 ### Supademo launch video on the beat
 
-<a href="https://x.com/jhylee95/status/2103604431627452427"><img src="https://pbs.twimg.com/amplify_video_thumb/2103604391110463488/img/osxkfCSj7y1XnXjU.jpg" alt="Supademo launch video on the beat" width="480"></a>
+<a href="https://x.com/jhylee95/status/2103604431627452427"><img src="https://pbs.twimg.com/amplify_video_thumb/2103604391110463488/img/osxkfCSj7y1XnXjU?format=webp&amp;name=small" alt="Supademo launch video on the beat" width="480"></a>
 
 [@jhylee95](https://x.com/jhylee95) · 2026-09-25 · **Claude Opus 5.5** · 🔖 13 · ▶ 892 · `Brief`
 
@@ -1995,7 +2067,7 @@ You're a world-class motion designer building a Supademo launch video. Research 
 
 ### Sprites ad platform promo from its own UI
 
-<a href="https://x.com/AnnaCher___/status/2103571096549433425"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570995806375936/img/sleoZ_IcPyEwLMh-.jpg" alt="Sprites ad platform promo from its own UI" width="480"></a>
+<a href="https://x.com/AnnaCher___/status/2103571096549433425"><img src="https://pbs.twimg.com/amplify_video_thumb/2103570995806375936/img/sleoZ_IcPyEwLMh-?format=webp&amp;name=small" alt="Sprites ad platform promo from its own UI" width="480"></a>
 
 [@AnnaCher___](https://x.com/AnnaCher___) · 2026-09-25 · **Claude Opus 5.5** · 🔖 13 · ▶ 1.8k · `Spec` · Playwright · ffmpeg · Python
 
@@ -2115,7 +2187,7 @@ Create a professional product launch video with motion graphics. You have access
 
 </details>
 
-<sub>Inputs: Brand kit · Author: two prompts for this cut; the follow-up asked for a royalty-free song and a slower, more professional result. A third attempt with &quot;Use GSAP&quot; came out better.</sub>
+<sub>Inputs: Brand kit · Two prompts for this cut; the follow-up asked for a royalty-free song and a slower, more professional result. A third attempt with &quot;Use GSAP&quot; came out better.</sub>
 
 [Original post ↗](https://x.com/sachaarbonel/status/2103614797501673648)
 
@@ -2123,11 +2195,11 @@ Create a professional product launch video with motion graphics. You have access
 
 ### Website showreel from the author's footage
 
-<a href="https://x.com/andginja/status/2103492000733618685"><img src="https://pbs.twimg.com/amplify_video_thumb/2103491185536806912/img/KgKs1S58QtAznGGw.jpg" alt="Website showreel from the author&#x27;s footage" width="480"></a>
+<a href="https://x.com/andginja/status/2103492000733618685"><img src="https://pbs.twimg.com/amplify_video_thumb/2103491185536806912/img/KgKs1S58QtAznGGw?format=webp&amp;name=small" alt="Website showreel from the author&#x27;s footage" width="480"></a>
 
 [@andginja](https://x.com/andginja) · 2026-09-25 · **Claude Opus 5.5** · 🔖 11 · ▶ 967 · `One-shot`
 
-A 15-second showreel for the author's website: Opus cut his own footage, animated everything in code and composed the music.
+A 15-second showreel for the author's website: Opus cut the author’s own footage, animated everything in code and composed the music.
 
 ```text
 make a 15-second showreel about my website. Go all out.
@@ -2242,7 +2314,7 @@ unreadable frames before delivering it. The goal is a memorable showreel, not a 
 
 ### Fill-in showreel prompt for your project
 
-<a href="https://x.com/en______ra/status/2104035188061986980"><img src="https://pbs.twimg.com/amplify_video_thumb/2104034731428134912/img/EZIS3LohWGDN972X.jpg" alt="Fill-in showreel prompt for your project" width="480"></a>
+<a href="https://x.com/en______ra/status/2104035188061986980"><img src="https://pbs.twimg.com/amplify_video_thumb/2104034731428134912/img/EZIS3LohWGDN972X?format=webp&amp;name=small" alt="Fill-in showreel prompt for your project" width="480"></a>
 
 [@en______ra](https://x.com/en______ra) · 2026-09-27 · **Claude Opus 5.5** · 🔖 10 · ▶ 694 · `Template`
 
@@ -2361,7 +2433,7 @@ make a 20-second motion graphics manifesto for DreamFort: "superintelligence sho
 
 ### Alan AI brand motion graphic
 
-<a href="https://x.com/prasad_pilla/status/2103728953785496049"><img src="https://pbs.twimg.com/amplify_video_thumb/2103727928219664384/img/i8FNJz3YQ_06sEEo.jpg" alt="Alan AI brand motion graphic" width="480"></a>
+<a href="https://x.com/prasad_pilla/status/2103728953785496049"><img src="https://pbs.twimg.com/amplify_video_thumb/2103727928219664384/img/i8FNJz3YQ_06sEEo?format=webp&amp;name=small" alt="Alan AI brand motion graphic" width="480"></a>
 
 [@prasad_pilla](https://x.com/prasad_pilla) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 3.4k · `One-shot`
 
@@ -2387,7 +2459,7 @@ make a dynamic 15 second motion graphics video that shows what an incredible mot
 
 ### Product demo video with a /brag skill
 
-<a href="https://x.com/VisheshBaghell/status/2103772327146119508"><img src="https://pbs.twimg.com/amplify_video_thumb/2103772214030159872/img/rlcTb1Zmnk9oc24H.jpg" alt="Product demo video with a /brag skill" width="480"></a>
+<a href="https://x.com/VisheshBaghell/status/2103772327146119508"><img src="https://pbs.twimg.com/amplify_video_thumb/2103772214030159872/img/rlcTb1Zmnk9oc24H?format=webp&amp;name=small" alt="Product demo video with a /brag skill" width="480"></a>
 
 [@VisheshBaghell](https://x.com/VisheshBaghell) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 2.2k · `One-shot`
 
@@ -2405,7 +2477,7 @@ build me a product demo for my site using /brag skill. make sure to emphasize on
 
 </details>
 
-<sub>Inputs: Brand kit · Author: within an hour.</sub>
+<sub>Inputs: Brand kit · Within an hour.</sub>
 
 [Original post ↗](https://x.com/VisheshBaghell/status/2103772327146119508)
 
@@ -2477,7 +2549,7 @@ The video must be super smooth, render at 60fps. Use motion blur on text between
 
 ### Bento.surf product video after web research
 
-<a href="https://x.com/bizibeast/status/2103696876130505124"><img src="https://pbs.twimg.com/amplify_video_thumb/2103696725949206529/img/M9lTbC9byRlZdu0D.jpg" alt="Bento.surf product video after web research" width="480"></a>
+<a href="https://x.com/bizibeast/status/2103696876130505124"><img src="https://pbs.twimg.com/amplify_video_thumb/2103696725949206529/img/M9lTbC9byRlZdu0D?format=webp&amp;name=small" alt="Bento.surf product video after web research" width="480"></a>
 
 [@bizibeast](https://x.com/bizibeast) · 2026-09-26 · **Claude Opus 5.5** · 🔖 6 · ▶ 770 · `One-shot`
 
@@ -2503,7 +2575,7 @@ Research http://Bento.surf. Make a dynamic 40-second motion graphics video on ht
 
 ### LINUX DO community promo film
 
-<a href="https://linux.do/t/topic/2953805"><img src="https://i0.hdslb.com/bfs/archive/06cb0833a832cd2ece7fcd0fcc8639caa27e42cc.jpg" alt="LINUX DO community promo film" width="480"></a>
+<a href="https://linux.do/t/topic/2953805"><img src="https://i0.hdslb.com/bfs/archive/06cb0833a832cd2ece7fcd0fcc8639caa27e42cc.jpg@672w.webp" alt="LINUX DO community promo film" width="480"></a>
 
 @czm (LINUX DO) · 2026-09-26 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.5k · `One-shot`
 
@@ -2521,33 +2593,69 @@ Make me a promo film for Linuxdo, including sound effects and music. You can use
 
 </details>
 
-<sub>Author: about 8M tokens including cache hits, and roughly an hour.</sub>
+<sub>About 8M tokens including cache hits, and roughly an hour.</sub>
 
 [Original post ↗](https://linux.do/t/topic/2953805) · [Watch the video ↗](https://www.bilibili.com/video/BV1AQhX6TEjZ)
 
 ---
 
-### GravityDEX x Gojo Satoru hype edit
+### Interactive HyperFrames event teaser template
 
-[@MicheleHarmonic](https://x.com/MicheleHarmonic) · 2026-09-24 · **Claude Opus 5.5** · 🔖 5 · ▶ 2.1k · `One-shot`
+[@Bob_zaimu](https://x.com/Bob_zaimu) · 2026-09-27 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.9k · `Template` · HyperFrames
 
-A 38-second hype edit that pairs the GravityDEX brand with the anime character Gojo Satoru, from a single one-line prompt.
+A reusable Japanese template for a 30-second 1920×1080 event teaser in HyperFrames: interview first, storyboard and music picks for approval, then render.
+
+> ⚠ Read before pasting into an agent: this prompt installs packages, opens web links.
 
 ```text
-Make a GravityDEX x Gojo Satoru edit that goes hard
+あなたは告知動画のディレクターです。HyperFrames（npx hyperframes）で、30秒・1920×1080・ナレーションなしの告知動画を、私と会話しながら作ってください。
+
+■進め方
+1. まず私に1つずつ質問して内容を集める（何の告知か／伝えたい一言／タイトル／日時（年も）／参加方法と申込み先／登壇者／特典／ロゴ（透過PNG推奨）／伏せたいこと）。分からないことは作らずに聞く。
+2. そろったら10場面前後の絵コンテ（storyboard.html）を作ってファイルリンクで見せ、OpenTracks（http://opentracks.com）から「かっこいい・盛り上がる」BGM候補を3曲、試聴リンク付きで出す。私がOKするまで制作しない。
+3. OK後に制作。BGMの一番盛り上がる頭を「問い」の場面に合わせ、切り替えを拍にそろえる。BGMは背景でうっすら。lint・checkを通し、コマ一覧を自分の目で確かめてから書き出す。
+4. 完成MP4と、完成画面入りの絵コンテをリンクで渡す。BGMの山が合っているか、耳での確認を私に頼む。
+
+■デザイン（毎回これで）
+・濃紺 #0B1024 の背景に、紙色 #F2EFE8 の場面を2つ挟む
+・ゴールド #FFC940＝望ましい側・日付／マゼンタ #E0367F＝否定／シアン #5CE1E6＝全編を通る1本の線（仕切り→下線→打ち消し線→最後の枠）
+・見出し Noto Sans JP 900（使う文字だけ埋め込む）、数字 Archivo Black、ラベル JetBrains Mono、英字の差し色 Instrument Serif Italic
+・四隅にトンボ・場面番号・タイムコード・日時、下端に進行バー
+・演出：1語ずつ組み上げて大きくドン／左右の対比とvs／デザインツール風の選択枠／集中線で問い／打ち消し線／数字のカウント（中身は「？」で伏せる）／マーカー線／タイトルは長めに静止／斜めの帯と紙吹雪／最後に日付ドン
+・流れ：断言→対立→問い→通説の否定→答えの予告（伏せる）→タイトル→登壇者と参加方法→特典→日付
+
+■約束
+答えは言いすぎず、当日への期待で終える。写真・ロゴは私が渡したものだけ使う。BGM・効果音のダウンロードは私が選んでから。投稿は私がする。
 ```
 
-<details><summary>中文译文</summary>
+<details><summary>English translation</summary>
 
 ```text
-做一个够带劲的 GravityDEX x 五条悟剪辑
+You are the director of an announcement video. Using HyperFrames (npx hyperframes), make a 30-second, 1920×1080 announcement video with no narration, while talking it through with me.
+
+■How we work
+1. First, ask me questions one at a time to gather the content (what is being announced / the one line I want to get across / title / date and time (including the year) / how to join and where to sign up / speakers / perks / logo (transparent PNG recommended) / anything to keep hidden). If you don't know something, ask instead of making it up.
+2. Once everything is in, make a storyboard of about 10 scenes (storyboard.html) and show it to me as a file link, and give me 3 BGM candidates from OpenTracks (http://opentracks.com) that feel "cool and hype", with preview links. Don't start production until I say OK.
+3. After my OK, produce it. Line up the start of the BGM's biggest build-up with the "question" scene, and align the cuts to the beat. Keep the BGM faint in the background. Pass lint and check, and look through the frame list with your own eyes before exporting.
+4. Give me the finished MP4 and the storyboard with the finished frames as links. Ask me to check by ear whether the BGM's peak lines up.
+
+■Design (use this every time)
+・Dark navy #0B1024 background, with two paper-colored #F2EFE8 scenes in between
+・Gold #FFC940 = the desirable side and dates / magenta #E0367F = negation / cyan #5CE1E6 = one line running through the whole video (divider → underline → strikethrough → final frame)
+・Headings in Noto Sans JP 900 (embed only the characters used), numbers in Archivo Black, labels in JetBrains Mono, English accent words in Instrument Serif Italic
+・Crop marks, scene number, timecode and date/time in the four corners; a progress bar along the bottom edge
+・Effects: build it up one word at a time, then slam it in big / left-right contrast and vs / a design-tool-style selection box / the question with speed lines / strikethrough / number count-up (contents hidden as "?") / marker lines / hold the title a little longer / diagonal bands and confetti / slam the date in at the end
+・Flow: assertion → conflict → question → debunking the common belief → teaser of the answer (kept hidden) → title → speakers and how to join → perks → date
+
+■Promises
+Don't give away too much of the answer; end on anticipation for the day. Use only the photos and logo I provide. Download BGM and sound effects only after I choose them. I will do the posting.
 ```
 
 </details>
 
-<sub>Inputs: Brand kit</sub>
+<sub>Inputs: Logo, Images</sub>
 
-[Original post ↗](https://x.com/MicheleHarmonic/status/2103111448352244175)
+[Original post ↗](https://x.com/Bob_zaimu/status/2104078753085395184) · Prompt posted in [this reply](https://x.com/Bob_zaimu/status/2104081236881006606).
 
 ---
 
@@ -2601,11 +2709,11 @@ Create a high energy launch video, showing live stats from the website, show tha
 
 ---
 
-### Portfolio-site intro with its own music
+### Folio reading-service intro with its own music
 
 [@BogdanDragomir](https://x.com/BogdanDragomir) · 2026-09-27 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.8k · `One-shot`
 
-A 15-second intro for a portfolio-site builder, with music Opus composed itself and the cuts synced to it; no other tools used.
+A 15-second intro for Folio (myfolio.so), which gathers forwarded newsletters and saved articles into one issue delivered to your e-reader. Opus composed the music itself and synced the cuts to it; no other tools were used.
 
 > ⚠ Read before pasting into an agent: this prompt opens web links.
 
@@ -2651,7 +2759,7 @@ Make me an Ad for Quick Elements. Go ALL OUT. design me something will blow the 
 
 </details>
 
-<sub>Inputs: Brand kit · Author: it worked for 1.5 hours.</sub>
+<sub>Inputs: Brand kit · It worked for 1.5 hours.</sub>
 
 [Original post ↗](https://x.com/deweytn/status/2102787822855893072)
 
@@ -2675,7 +2783,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible wor
 
 </details>
 
-<sub>Inputs: Brand kit · Author: 11 minutes.</sub>
+<sub>Inputs: Brand kit · 11 minutes.</sub>
 
 [Original post ↗](https://x.com/Astrodevil_/status/2103600734017392708)
 
@@ -2683,7 +2791,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible wor
 
 ### Portfolio video with a self-critique loop
 
-<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835493410693120/img/lA17ZvStdM8s6Za8.jpg" alt="Portfolio video with a self-critique loop" width="480"></a>
+<a href="https://x.com/heyiammallik/status/2103837803587293397"><img src="https://pbs.twimg.com/amplify_video_thumb/2103835493410693120/img/lA17ZvStdM8s6Za8?format=webp&amp;name=small" alt="Portfolio video with a self-critique loop" width="480"></a>
 
 [@heyiammallik](https://x.com/heyiammallik) · 2026-09-26 · **Claude Opus 5.5** · 🔖 4 · ▶ 409 · `Brief`
 
@@ -2747,7 +2855,7 @@ make a modern slick and punchy video for sherwood protocol. feel free to take br
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one-shot.</sub>
+<sub>Inputs: Brand kit · One-shot.</sub>
 
 [Original post ↗](https://x.com/imthatcarlos/status/2102849219388133592)
 
@@ -2755,7 +2863,7 @@ make a modern slick and punchy video for sherwood protocol. feel free to take br
 
 ### Release hype reel for Perceptron Mk1.5
 
-<a href="https://x.com/Subraiz24/status/2104089865537331298"><img src="https://pbs.twimg.com/amplify_video_thumb/2104089823510437888/img/kfbYSWI-LJhjPVuq.jpg" alt="Release hype reel for Perceptron Mk1.5" width="480"></a>
+<a href="https://x.com/Subraiz24/status/2104089865537331298"><img src="https://pbs.twimg.com/amplify_video_thumb/2104089823510437888/img/kfbYSWI-LJhjPVuq?format=webp&amp;name=small" alt="Release hype reel for Perceptron Mk1.5" width="480"></a>
 
 [@Subraiz24](https://x.com/Subraiz24) · 2026-09-27 · **Claude Opus 5.5** · 🔖 3 · ▶ 575 · `Brief`
 
@@ -2773,7 +2881,7 @@ You are a world class motion designer and you need to make a 15 second release/h
 
 </details>
 
-<sub>Author: 10 minutes.</sub>
+<sub>10 minutes.</sub>
 
 [Original post ↗](https://x.com/Subraiz24/status/2104089865537331298) · Prompt posted in [this reply](https://x.com/Subraiz24/status/2104089866996994209).
 
@@ -2805,7 +2913,7 @@ make a dynamic 15-second motion graphics video for AIsa. Go all out.
 
 ### Ren app launch motion graphic
 
-<a href="https://x.com/macrohou/status/2103545787875733862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103545006157889536/img/jwj0xW-2HarPPUqw.jpg" alt="Ren app launch motion graphic" width="480"></a>
+<a href="https://x.com/macrohou/status/2103545787875733862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103545006157889536/img/jwj0xW-2HarPPUqw?format=webp&amp;name=small" alt="Ren app launch motion graphic" width="480"></a>
 
 [@macrohou](https://x.com/macrohou) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 629 · `One-shot`
 
@@ -2823,7 +2931,7 @@ A 30-second launch motion graphic for the Ren app, made with access to its repo;
 
 </details>
 
-<sub>Inputs: Brand kit · Author: after each video, told it to one-up the previous one (&quot;Show me your full capabilities&quot;, &quot;Make it the best one yet&quot;).</sub>
+<sub>Inputs: Brand kit · After each video, told it to one-up the previous one (&quot;Show me your full capabilities&quot;, &quot;Make it the best one yet&quot;).</sub>
 
 [Original post ↗](https://x.com/macrohou/status/2103545787875733862)
 
@@ -2855,9 +2963,9 @@ make the most impressive demo video for (company name)
 
 ### 15-second brand reel for Reflex
 
-<a href="https://x.com/reflex_cloud/status/2103552840027304046"><img src="https://pbs.twimg.com/amplify_video_thumb/2103552536779141120/img/GxhY3z6FxpK20ymG.jpg" alt="15-second brand reel for Reflex" width="480"></a>
+<a href="https://x.com/abstract_pbc/status/2103552840027304046"><img src="https://pbs.twimg.com/amplify_video_thumb/2103552536779141120/img/GxhY3z6FxpK20ymG?format=webp&amp;name=small" alt="15-second brand reel for Reflex" width="480"></a>
 
-[@reflex_cloud](https://x.com/reflex_cloud) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 407 · `Brief`
+[@abstract_pbc](https://x.com/abstract_pbc) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 407 · `Brief`
 
 A 15-second brand reel for Reflex with a first-second hook, typography, shape play and camera moves, and Opus told to pick its tools from scratch.
 
@@ -2879,7 +2987,7 @@ Make it promote our brand, reflex. inc. Proceed as if you were starting with zer
 
 <sub>Inputs: Brand kit</sub>
 
-[Original post ↗](https://x.com/reflex_cloud/status/2103552840027304046)
+[Original post ↗](https://x.com/abstract_pbc/status/2103552840027304046)
 
 ---
 
@@ -2923,7 +3031,7 @@ Make a showreel-style motion graphics video for my portfolio website, http://sho
 
 ### Narrated explainer for a language-learning app
 
-<a href="https://x.com/1stnoel_/status/2103247530259603851"><img src="https://pbs.twimg.com/amplify_video_thumb/2103246862220140546/img/zmtKlwtnHyEMr5AY.jpg" alt="Narrated explainer for a language-learning app" width="480"></a>
+<a href="https://x.com/1stnoel_/status/2103247530259603851"><img src="https://pbs.twimg.com/amplify_video_thumb/2103246862220140546/img/zmtKlwtnHyEMr5AY?format=webp&amp;name=small" alt="Narrated explainer for a language-learning app" width="480"></a>
 
 [@1stnoel_](https://x.com/1stnoel_) · 2026-09-24 · **Claude Opus 5.5** · 🔖 3 · ▶ 459 · `One-shot` · TTS
 
@@ -2975,7 +3083,7 @@ Prompt 2: "now apply it"
 
 ### Product explainer for Distilbook
 
-<a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="https://pbs.twimg.com/amplify_video_thumb/2103486232395444224/img/rB2EKRCXBv4Lwg2m.jpg" alt="Product explainer for Distilbook" width="480"></a>
+<a href="https://x.com/sudo_kiran/status/2103486573476254201"><img src="https://pbs.twimg.com/amplify_video_thumb/2103486232395444224/img/rB2EKRCXBv4Lwg2m?format=webp&amp;name=small" alt="Product explainer for Distilbook" width="480"></a>
 
 [@sudo_kiran](https://x.com/sudo_kiran) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 673 · `One-shot`
 
@@ -3025,7 +3133,7 @@ make  1 dynamic 15-second motion graphics video that shows what an incredible mo
 
 ### Showreel-style promo for the org2html project
 
-[@kyonax_on_tech](https://x.com/kyonax_on_tech) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 263 · `Brief`
+[@kyonax](https://x.com/kyonax) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 263 · `Brief`
 
 A 15-second promo for the author's org2html project that extends the résumé showreel prompt with use cases, flow, an ASCII logo and the brand palette.
 
@@ -3045,9 +3153,9 @@ Make sure to showcase properly the usecases, the flow, properly show everything 
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one shot, no iterations; under 1% of a $200 subscription.</sub>
+<sub>Inputs: Brand kit · One shot, no iterations; under 1% of a $200 subscription.</sub>
 
-[Original post ↗](https://x.com/kyonax_on_tech/status/2103482598144049316)
+[Original post ↗](https://x.com/kyonax/status/2103482598144049316)
 
 ---
 
@@ -3084,8 +3192,6 @@ steps are:
 ---
 
 ### Rynok Online promo from reference videos
-
-<a href="https://x.com/Mortid_X/status/2104001655587181052"><img src="https://pbs.twimg.com/amplify_video_thumb/2104000947181527040/img/wDWKTp9GTtiM88aH.jpg" alt="Rynok Online promo from reference videos" width="480"></a>
 
 [@Mortid_X](https://x.com/Mortid_X) · 2026-09-27 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.7k · `Brief`
 
@@ -3129,7 +3235,7 @@ http://x.com/motion_conquest/status/2103510103622308152?s=20
 
 </details>
 
-<sub>Inputs: Reference video, Screenshots · Author: 1 minute writing the prompt, 60 minutes generating the video.</sub>
+<sub>Inputs: Reference video, Screenshots · 1 minute writing the prompt, 60 minutes generating the video.</sub>
 
 [Original post ↗](https://x.com/Mortid_X/status/2104001655587181052) · Prompt posted in [this reply](https://x.com/Mortid_X/status/2104001659055596004).
 
@@ -3137,7 +3243,7 @@ http://x.com/motion_conquest/status/2103510103622308152?s=20
 
 ### Octostudio promo from the showreel prompt
 
-<a href="https://x.com/DesignByFusun/status/2103672001206559069"><img src="https://pbs.twimg.com/amplify_video_thumb/2103671886827712512/img/-A9Jsbj95Y2S0oCM.jpg" alt="Octostudio promo from the showreel prompt" width="480"></a>
+<a href="https://x.com/DesignByFusun/status/2103672001206559069"><img src="https://pbs.twimg.com/amplify_video_thumb/2103671886827712512/img/-A9Jsbj95Y2S0oCM?format=webp&amp;name=small" alt="Octostudio promo from the showreel prompt" width="480"></a>
 
 [@DesignByFusun](https://x.com/DesignByFusun) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 407 · `One-shot`
 
@@ -3241,7 +3347,7 @@ Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL
 
 ### Vertical product promo of everyday spending
 
-<a href="https://x.com/felipemoller/status/2103846311149936736"><img src="https://pbs.twimg.com/amplify_video_thumb/2103846156685979648/img/a4gC5AH5tIZe1EWy.jpg" alt="Vertical product promo of everyday spending" width="480"></a>
+<a href="https://x.com/felipemoller/status/2103846311149936736"><img src="https://pbs.twimg.com/amplify_video_thumb/2103846156685979648/img/a4gC5AH5tIZe1EWy?format=webp&amp;name=small" alt="Vertical product promo of everyday spending" width="480"></a>
 
 [@felipemoller](https://x.com/felipemoller) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 296 · `Brief` · Playwright · ffmpeg
 
@@ -3265,7 +3371,7 @@ Make it in 9:16 format.
 
 </details>
 
-<sub>Inputs: Brand kit · Author: took more than one prompt; this is the base prompt.</sub>
+<sub>Inputs: Brand kit · Took more than one prompt; this is the base prompt.</sub>
 
 [Original post ↗](https://x.com/felipemoller/status/2103846311149936736) · Prompt posted in [this reply](https://x.com/felipemoller/status/2103847070419546556).
 
@@ -3273,7 +3379,7 @@ Make it in 9:16 format.
 
 ### Remotion product showcase from a live URL
 
-<a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="https://pbs.twimg.com/amplify_video_thumb/2103733769098481664/img/lE4_GCWf-9o8cqV5.jpg" alt="Remotion product showcase from a live URL" width="480"></a>
+<a href="https://x.com/lester_tyy/status/2103733819568480587"><img src="https://pbs.twimg.com/amplify_video_thumb/2103733769098481664/img/lE4_GCWf-9o8cqV5?format=webp&amp;name=small" alt="Remotion product showcase from a live URL" width="480"></a>
 
 [@lester_tyy](https://x.com/lester_tyy) · 2026-09-26 · **Claude Opus 5.5** · 🔖 2 · ▶ 185 · `One-shot` · Remotion
 
@@ -3325,7 +3431,7 @@ Make a ODATANO edit that goes hard
 
 ### Self-made trailer for a Tron game
 
-<a href="https://x.com/0xRathi/status/2102986585004511319"><img src="https://pbs.twimg.com/amplify_video_thumb/2102986032291729408/img/D7p1sJ5gkBD803tp.jpg" alt="Self-made trailer for a Tron game" width="480"></a>
+<a href="https://x.com/0xRathi/status/2102986585004511319"><img src="https://pbs.twimg.com/amplify_video_thumb/2102986032291729408/img/D7p1sJ5gkBD803tp?format=webp&amp;name=small" alt="Self-made trailer for a Tron game" width="480"></a>
 
 [@0xRathi](https://x.com/0xRathi) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 536 · `One-shot`
 
@@ -3375,7 +3481,7 @@ I want you to create a highly professional SaaS product launch video for Slidefo
 
 ### 30-second pitch video from site and logo
 
-<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="https://pbs.twimg.com/amplify_video_thumb/2103856910231388160/img/EWTi3mrYLllRDN5H.jpg" alt="30-second pitch video from site and logo" width="480"></a>
+<a href="https://x.com/SPEARwtf/status/2103857153308029058"><img src="https://pbs.twimg.com/amplify_video_thumb/2103856910231388160/img/EWTi3mrYLllRDN5H?format=webp&amp;name=small" alt="30-second pitch video from site and logo" width="480"></a>
 
 [@SPEARwtf](https://x.com/SPEARwtf) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 323 · `One-shot`
 
@@ -3399,11 +3505,11 @@ Create a 30sec pitch video for @chaindotwtf
 
 ---
 
-### Punchy launch video for an inference startup
+### Punchy launch video for LeadWing, a real-estate CRM
 
 [@lepadev](https://x.com/lepadev) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 24.8k · `One-shot`
 
-A 30-second slick promo for an unnamed AI inference startup, made without any video generation model or extra libraries.
+A 30-second slick promo for LeadWing, a follow-up CRM for independent real-estate agents, showing clients going quiet and ready-written messages in their own languages. It was made without any video generation model or extra libraries.
 
 ```text
 make a modern slick and punchy video for a modern startup that works on inference
@@ -3421,73 +3527,15 @@ no video gen model, no additional libraries.
 
 </details>
 
+<sub>The video advertises LeadWing, a product the shared prompt never mentions.</sub>
+
 [Original post ↗](https://x.com/lepadev/status/2103101681806475414) · Prompt posted in [this reply](https://x.com/lepadev/status/2103105157265592471).
-
----
-
-### Interactive HyperFrames event teaser template
-
-[@Bob_zaimu](https://x.com/Bob_zaimu) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 449 · `Template` · HyperFrames
-
-A reusable Japanese template for a 30-second 1920×1080 event teaser in HyperFrames: interview first, storyboard and music picks for approval, then render.
-
-> ⚠ Read before pasting into an agent: this prompt installs packages, opens web links.
-
-```text
-あなたは告知動画のディレクターです。HyperFrames（npx hyperframes）で、30秒・1920×1080・ナレーションなしの告知動画を、私と会話しながら作ってください。
-
-■進め方
-1. まず私に1つずつ質問して内容を集める（何の告知か／伝えたい一言／タイトル／日時（年も）／参加方法と申込み先／登壇者／特典／ロゴ（透過PNG推奨）／伏せたいこと）。分からないことは作らずに聞く。
-2. そろったら10場面前後の絵コンテ（storyboard.html）を作ってファイルリンクで見せ、OpenTracks（http://opentracks.com）から「かっこいい・盛り上がる」BGM候補を3曲、試聴リンク付きで出す。私がOKするまで制作しない。
-3. OK後に制作。BGMの一番盛り上がる頭を「問い」の場面に合わせ、切り替えを拍にそろえる。BGMは背景でうっすら。lint・checkを通し、コマ一覧を自分の目で確かめてから書き出す。
-4. 完成MP4と、完成画面入りの絵コンテをリンクで渡す。BGMの山が合っているか、耳での確認を私に頼む。
-
-■デザイン（毎回これで）
-・濃紺 #0B1024 の背景に、紙色 #F2EFE8 の場面を2つ挟む
-・ゴールド #FFC940＝望ましい側・日付／マゼンタ #E0367F＝否定／シアン #5CE1E6＝全編を通る1本の線（仕切り→下線→打ち消し線→最後の枠）
-・見出し Noto Sans JP 900（使う文字だけ埋め込む）、数字 Archivo Black、ラベル JetBrains Mono、英字の差し色 Instrument Serif Italic
-・四隅にトンボ・場面番号・タイムコード・日時、下端に進行バー
-・演出：1語ずつ組み上げて大きくドン／左右の対比とvs／デザインツール風の選択枠／集中線で問い／打ち消し線／数字のカウント（中身は「？」で伏せる）／マーカー線／タイトルは長めに静止／斜めの帯と紙吹雪／最後に日付ドン
-・流れ：断言→対立→問い→通説の否定→答えの予告（伏せる）→タイトル→登壇者と参加方法→特典→日付
-
-■約束
-答えは言いすぎず、当日への期待で終える。写真・ロゴは私が渡したものだけ使う。BGM・効果音のダウンロードは私が選んでから。投稿は私がする。
-```
-
-<details><summary>English translation</summary>
-
-```text
-You are the director of an announcement video. Using HyperFrames (npx hyperframes), make a 30-second, 1920×1080 announcement video with no narration, while talking it through with me.
-
-■How we work
-1. First, ask me questions one at a time to gather the content (what is being announced / the one line I want to get across / title / date and time (including the year) / how to join and where to sign up / speakers / perks / logo (transparent PNG recommended) / anything to keep hidden). If you don't know something, ask instead of making it up.
-2. Once everything is in, make a storyboard of about 10 scenes (storyboard.html) and show it to me as a file link, and give me 3 BGM candidates from OpenTracks (http://opentracks.com) that feel "cool and hype", with preview links. Don't start production until I say OK.
-3. After my OK, produce it. Line up the start of the BGM's biggest build-up with the "question" scene, and align the cuts to the beat. Keep the BGM faint in the background. Pass lint and check, and look through the frame list with your own eyes before exporting.
-4. Give me the finished MP4 and the storyboard with the finished frames as links. Ask me to check by ear whether the BGM's peak lines up.
-
-■Design (use this every time)
-・Dark navy #0B1024 background, with two paper-colored #F2EFE8 scenes in between
-・Gold #FFC940 = the desirable side and dates / magenta #E0367F = negation / cyan #5CE1E6 = one line running through the whole video (divider → underline → strikethrough → final frame)
-・Headings in Noto Sans JP 900 (embed only the characters used), numbers in Archivo Black, labels in JetBrains Mono, English accent words in Instrument Serif Italic
-・Crop marks, scene number, timecode and date/time in the four corners; a progress bar along the bottom edge
-・Effects: build it up one word at a time, then slam it in big / left-right contrast and vs / a design-tool-style selection box / the question with speed lines / strikethrough / number count-up (contents hidden as "?") / marker lines / hold the title a little longer / diagonal bands and confetti / slam the date in at the end
-・Flow: assertion → conflict → question → debunking the common belief → teaser of the answer (kept hidden) → title → speakers and how to join → perks → date
-
-■Promises
-Don't give away too much of the answer; end on anticipation for the day. Use only the photos and logo I provide. Download BGM and sound effects only after I choose them. I will do the posting.
-```
-
-</details>
-
-<sub>Inputs: Logo, Images</sub>
-
-[Original post ↗](https://x.com/Bob_zaimu/status/2104081236881006606)
 
 ---
 
 ### Showreel prompt aimed at a product site
 
-<a href="https://x.com/0xScoffie/status/2103779700954779830"><img src="https://pbs.twimg.com/amplify_video_thumb/2103779072488755200/img/q1aAPYfIDJYktaZW.jpg" alt="Showreel prompt aimed at a product site" width="480"></a>
+<a href="https://x.com/0xScoffie/status/2103779700954779830"><img src="https://pbs.twimg.com/amplify_video_thumb/2103779072488755200/img/q1aAPYfIDJYktaZW?format=webp&amp;name=small" alt="Showreel prompt aimed at a product site" width="480"></a>
 
 [@0xScoffie](https://x.com/0xScoffie) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 401 · `One-shot`
 
@@ -3565,7 +3613,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Investment platform promo
 
-<a href="https://x.com/rammanq/status/2103788796022034553"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788749343617024/img/7ApS2rfAZSFxWtuP.jpg" alt="Investment platform promo" width="480"></a>
+<a href="https://x.com/rammanq/status/2103788796022034553"><img src="https://pbs.twimg.com/amplify_video_thumb/2103788749343617024/img/7ApS2rfAZSFxWtuP?format=webp&amp;name=small" alt="Investment platform promo" width="480"></a>
 
 [@rammanq](https://x.com/rammanq) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 250 · `One-shot`
 
@@ -3615,7 +3663,7 @@ make a dynamic 20-second motion graphics video for my newsletter that shows what
 
 ### Promo video for an open-source PPTX tool
 
-<a href="https://x.com/feiflow/status/2104039666093572362"><img src="https://pbs.twimg.com/amplify_video_thumb/2104039167982219264/img/eH_xgqdD7sYz1gin.jpg" alt="Promo video for an open-source PPTX tool" width="480"></a>
+<a href="https://x.com/feiflow/status/2104039666093572362"><img src="https://pbs.twimg.com/amplify_video_thumb/2104039167982219264/img/eH_xgqdD7sYz1gin?format=webp&amp;name=small" alt="Promo video for an open-source PPTX tool" width="480"></a>
 
 [@feiflow](https://x.com/feiflow) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 248 · `One-shot`
 
@@ -3641,7 +3689,7 @@ I need to promote deckuse, help me make an animated video with sound effects and
 
 ### SaaS-style promo for an email verifier
 
-<a href="https://x.com/KmAsiff/status/2103810247131549880"><img src="https://pbs.twimg.com/amplify_video_thumb/2103810053266710528/img/AOKxdAhs2r6_lmUo.jpg" alt="SaaS-style promo for an email verifier" width="480"></a>
+<a href="https://x.com/KmAsiff/status/2103810247131549880"><img src="https://pbs.twimg.com/amplify_video_thumb/2103810053266710528/img/AOKxdAhs2r6_lmUo?format=webp&amp;name=small" alt="SaaS-style promo for an email verifier" width="480"></a>
 
 [@KmAsiff](https://x.com/KmAsiff) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 205 · `Brief`
 
@@ -3723,7 +3771,7 @@ One more thing: max @MonidHQ  spend is 37 dollars
 
 ### Risograph-style studio intro
 
-<a href="https://x.com/rneayan/status/2103401006281441493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103400837309743104/img/aWk04-Af8Hgk0iAk.jpg" alt="Risograph-style studio intro" width="480"></a>
+<a href="https://x.com/rneayan/status/2103401006281441493"><img src="https://pbs.twimg.com/amplify_video_thumb/2103400837309743104/img/aWk04-Af8Hgk0iAk?format=webp&amp;name=small" alt="Risograph-style studio intro" width="480"></a>
 
 [@rneayan](https://x.com/rneayan) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 336 · `One-shot`
 
@@ -3749,7 +3797,7 @@ make about my studio with Risograph style
 
 ### Vertical promo for a motorcycle navigation app
 
-<a href="https://x.com/Bilimfili1/status/2103743617848459762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103743327665373184/img/I7yPxCE-z--YfkqT.jpg" alt="Vertical promo for a motorcycle navigation app" width="480"></a>
+<a href="https://x.com/Bilimfili1/status/2103743617848459762"><img src="https://pbs.twimg.com/amplify_video_thumb/2103743327665373184/img/I7yPxCE-z--YfkqT?format=webp&amp;name=small" alt="Vertical promo for a motorcycle navigation app" width="480"></a>
 
 [@Bilimfili1](https://x.com/Bilimfili1) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 2.6k · `Brief` · ElevenLabs
 
@@ -3817,7 +3865,7 @@ use this image only as a style/vibe refference image and create a Opus 5.5 launc
 
 ### Apple-keynote launch film in one take
 
-<a href="https://x.com/thejohnnyhuy/status/2104149058562506887"><img src="https://pbs.twimg.com/amplify_video_thumb/2104106386166812672/img/1tUQULvPIUI0K3WW.jpg" alt="Apple-keynote launch film in one take" width="480"></a>
+<a href="https://x.com/thejohnnyhuy/status/2104149058562506887"><img src="https://pbs.twimg.com/amplify_video_thumb/2104106386166812672/img/1tUQULvPIUI0K3WW?format=webp&amp;name=small" alt="Apple-keynote launch film in one take" width="480"></a>
 
 [@thejohnnyhuy](https://x.com/thejohnnyhuy) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1 · ▶ 478 · `Spec` · Playwright · ffmpeg · SVG · Canvas
 
@@ -3919,7 +3967,7 @@ Ask me for the inputs, then show me the beat map and 4 stills (open, glass, stag
 
 ### Story-driven app promo in Three.js
 
-<a href="https://x.com/Anilraok/status/2103087766662009118"><img src="https://pbs.twimg.com/amplify_video_thumb/2103086574787493888/img/woD58rR9joVjoX3I.jpg" alt="Story-driven app promo in Three.js" width="480"></a>
+<a href="https://x.com/Anilraok/status/2103087766662009118"><img src="https://pbs.twimg.com/amplify_video_thumb/2103086574787493888/img/woD58rR9joVjoX3I?format=webp&amp;name=small" alt="Story-driven app promo in Three.js" width="480"></a>
 
 [@Anilraok](https://x.com/Anilraok) · 2026-09-24 · **Claude Opus 5.5** · 🔖 1 · ▶ 175 · `One-shot` · Three.js
 
@@ -3993,7 +4041,7 @@ Make Motiongraphic about my studio with Oscilloscope style
 
 ### Startup promo with real product screenshots
 
-<a href="https://x.com/zigapoto/status/2103746671591256286"><img src="https://pbs.twimg.com/amplify_video_thumb/2103746447338344448/img/9dTqELaECltAeA7f.jpg" alt="Startup promo with real product screenshots" width="480"></a>
+<a href="https://x.com/zigapoto/status/2103746671591256286"><img src="https://pbs.twimg.com/amplify_video_thumb/2103746447338344448/img/9dTqELaECltAeA7f?format=webp&amp;name=small" alt="Startup promo with real product screenshots" width="480"></a>
 
 [@zigapoto](https://x.com/zigapoto) · 2026-09-26 · **Claude Opus 5.5** · ♥ 6 · ▶ 237 · `Brief` · Playwright · ffmpeg
 
@@ -4011,7 +4059,7 @@ make a modern slick and punchy video for a startup that works on agentic analyti
 
 </details>
 
-<sub>Inputs: Brand kit · Author: no manual edits, one correction given afterward.</sub>
+<sub>Inputs: Brand kit · No manual edits, one correction given afterward.</sub>
 
 [Original post ↗](https://x.com/zigapoto/status/2103746671591256286) · Prompt posted in [this reply](https://x.com/zigapoto/status/2103746698660942208).
 
@@ -4059,7 +4107,7 @@ Make an animated clip about Tented's image gen capabilities where users ask for 
 
 </details>
 
-<sub>Inputs: Screenshots · Author: one-shot.</sub>
+<sub>Inputs: Screenshots · One-shot.</sub>
 
 [Original post ↗](https://x.com/justincooperman/status/2103201167367188876)
 
@@ -4107,7 +4155,7 @@ make a dynamic motion graphics video about this project and its unique features 
 
 </details>
 
-<sub>Inputs: Brand kit · Author: not a one-shot; adjusted afterward through several follow-up prompts.</sub>
+<sub>Inputs: Brand kit · Not a one-shot; adjusted afterward through several follow-up prompts.</sub>
 
 [Original post ↗](https://x.com/paukraft/status/2103766223133585863) · Prompt posted in [this reply](https://x.com/paukraft/status/2103766225775915138).
 
@@ -4139,7 +4187,7 @@ Create a motion design video of a slow-reveal transition. Draw the logo as a wir
 
 ### App promo from a Turkish prompt
 
-<a href="https://x.com/cansincengiz_me/status/2103532681774424245"><img src="https://pbs.twimg.com/amplify_video_thumb/2103531878984675328/img/YjdaDNWipO2oGLJZ.jpg" alt="App promo from a Turkish prompt" width="480"></a>
+<a href="https://x.com/cansincengiz_me/status/2103532681774424245"><img src="https://pbs.twimg.com/amplify_video_thumb/2103531878984675328/img/YjdaDNWipO2oGLJZ?format=webp&amp;name=small" alt="App promo from a Turkish prompt" width="480"></a>
 
 [@cansincengiz_me](https://x.com/cansincengiz_me) · 2026-09-25 · **Claude Opus 5.5** · ♥ 2 · ▶ 139 · `One-shot`
 
@@ -4186,30 +4234,6 @@ make a dynamic 15-second motion graphics video promo about gene spectra, use ass
 <sub>Inputs: Brand kit</sub>
 
 [Original post ↗](https://x.com/madebyjmayala/status/2103578285892649220)
-
----
-
-### Cartoon JS ad from a script
-
-[@Lucas_IA_](https://x.com/Lucas_IA_) · 2026-09-24 · **Claude Opus 5.5** · ♥ 1 · ▶ 1.1k · `Template` · HyperFrames · ElevenLabs · Whisper · Suno
-
-A template for cartoon ads drawn in JavaScript; it depends on the author's own Claude Code skill with ElevenLabs voice, Whisper timing and HyperFrames rendering.
-
-```text
-Fais-moi une ad au format cartoon JS pour [marque]. Voici le script : [colle ton script]
-```
-
-<details><summary>English translation</summary>
-
-```text
-Make me an ad in the cartoon JS format for [brand]. Here is the script: [paste your script]
-```
-
-</details>
-
-<sub>Inputs: Script, Brand kit</sub>
-
-[Original post ↗](https://x.com/Lucas_IA_/status/2103152108224573507)
 
 ---
 
@@ -4265,7 +4289,7 @@ I Want you to make a modern slick and punchy video for http://datagran.io with a
 
 ### Hand-drawn collage animation of an About page
 
-<a href="https://x.com/TomAndrieu96707/status/2103411144899875264"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410538109657088/img/7BIvM6cMaWdjVLUr.jpg" alt="Hand-drawn collage animation of an About page" width="480"></a>
+<a href="https://x.com/TomAndrieu96707/status/2103411144899875264"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410538109657088/img/7BIvM6cMaWdjVLUr?format=webp&amp;name=small" alt="Hand-drawn collage animation of an About page" width="480"></a>
 
 [@TomAndrieu96707](https://x.com/TomAndrieu96707) · 2026-09-25 · **Claude Opus 5.5** · ♥ 1 · ▶ 198 · `One-shot`
 
@@ -4291,7 +4315,7 @@ Create a pure javascript animation. 30s-60s whimsical hand drawn collage style w
 
 ### 10-second ad reel from one image
 
-<a href="https://x.com/GonzaloMacagno/status/2102897651008344202"><img src="https://pbs.twimg.com/amplify_video_thumb/2102897211436683264/img/T2XJWDCcYrr_Zb2k.jpg" alt="10-second ad reel from one image" width="480"></a>
+<a href="https://x.com/GonzaloMacagno/status/2102897651008344202"><img src="https://pbs.twimg.com/amplify_video_thumb/2102897211436683264/img/T2XJWDCcYrr_Zb2k?format=webp&amp;name=small" alt="10-second ad reel from one image" width="480"></a>
 
 [@GonzaloMacagno](https://x.com/GonzaloMacagno) · 2026-09-23 · **Claude Opus 5.5** · ♥ 1 · ▶ 166 · `One-shot`
 
@@ -4309,7 +4333,7 @@ I need you to put together a reel with this info in 10 seconds, really ad-like
 
 </details>
 
-<sub>Inputs: Images · Author: under 1 minute.</sub>
+<sub>Inputs: Images · Under 1 minute.</sub>
 
 [Original post ↗](https://x.com/GonzaloMacagno/status/2102897651008344202)
 
@@ -4317,7 +4341,7 @@ I need you to put together a reel with this info in 10 seconds, really ad-like
 
 ### 30-second promo video for bklink
 
-<a href="https://x.com/PalashBagchi11/status/2102924409124389221"><img src="https://pbs.twimg.com/amplify_video_thumb/2102924270045401088/img/3S2WW6qdpC6jBoha.jpg" alt="30-second promo video for bklink" width="480"></a>
+<a href="https://x.com/PalashBagchi11/status/2102924409124389221"><img src="https://pbs.twimg.com/amplify_video_thumb/2102924270045401088/img/3S2WW6qdpC6jBoha?format=webp&amp;name=small" alt="30-second promo video for bklink" width="480"></a>
 
 [@PalashBagchi11](https://x.com/PalashBagchi11) · 2026-09-24 · **Claude Opus 5.5** · ♥ 1 · ▶ 158 · `One-shot`
 
@@ -4341,7 +4365,7 @@ make a 30 sec modern slick and punchy video for bklink
 
 ### App update reel from the showreel prompt
 
-<a href="https://x.com/ammar8jasim/status/2103925219412865457"><img src="https://pbs.twimg.com/amplify_video_thumb/2103925187313827840/img/7ErpgqLcrBUzC-Ow.jpg" alt="App update reel from the showreel prompt" width="480"></a>
+<a href="https://x.com/ammar8jasim/status/2103925219412865457"><img src="https://pbs.twimg.com/amplify_video_thumb/2103925187313827840/img/7ErpgqLcrBUzC-Ow?format=webp&amp;name=small" alt="App update reel from the showreel prompt" width="480"></a>
 
 [@ammar8jasim](https://x.com/ammar8jasim) · 2026-09-26 · **Claude Opus 5.5** · ♥ 1 · ▶ 55 · `One-shot`
 
@@ -4393,8 +4417,6 @@ build me good logo animation with GLEA, use cool motion, shapes, morphing, and e
 
 ### Pitch video for an Amazon wholesale company
 
-<a href="https://x.com/ceowinkz/status/2103647124126683602"><img src="https://pbs.twimg.com/amplify_video_thumb/2103646927636037632/img/gPvO5dVjos1EeW0_.jpg" alt="Pitch video for an Amazon wholesale company" width="480"></a>
-
 [@ceowinkz](https://x.com/ceowinkz) · 2026-09-26 · **Claude Opus 5.5** · ▶ 278 · `One-shot`
 
 A 15-second motion graphics pitch for an Amazon wholesale seller, made to show brands why they should let the company sell their products.
@@ -4419,7 +4441,7 @@ make a dynamic 15 second motion graphics video pitching my Amazon wholesale comp
 
 ### Website promo from a bare URL
 
-<a href="https://x.com/anas0ra/status/2103490331815952637"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489980324589568/img/hiYHaMPjrUuuai01.jpg" alt="Website promo from a bare URL" width="480"></a>
+<a href="https://x.com/anas0ra/status/2103490331815952637"><img src="https://pbs.twimg.com/amplify_video_thumb/2103489980324589568/img/hiYHaMPjrUuuai01?format=webp&amp;name=small" alt="Website promo from a bare URL" width="480"></a>
 
 [@anas0ra](https://x.com/anas0ra) · 2026-09-25 · **Claude Opus 5.5** · ▶ 223 · `One-shot`
 
@@ -4447,7 +4469,7 @@ make me a nice video for https://heeya.fr
 
 ### App launch video with a 3D phone
 
-<a href="https://x.com/SteeveDor7/status/2104027894217572848"><img src="https://pbs.twimg.com/amplify_video_thumb/2104027826298957824/img/va-kJ533lv4qxitw.jpg" alt="App launch video with a 3D phone" width="480"></a>
+<a href="https://x.com/SteeveDor7/status/2104027894217572848"><img src="https://pbs.twimg.com/amplify_video_thumb/2104027826298957824/img/va-kJ533lv4qxitw?format=webp&amp;name=small" alt="App launch video with a 3D phone" width="480"></a>
 
 [@SteeveDor7](https://x.com/SteeveDor7) · 2026-09-27 · **Claude Opus 5.5** · ▶ 127 · `One-shot`
 
@@ -4517,7 +4539,7 @@ can we add some trendy music underneath?
 
 </details>
 
-<sub>Inputs: Brand kit · Author: four messages sent in a row, each shown between triple quotes.</sub>
+<sub>Inputs: Brand kit · Four messages sent in a row, each shown between triple quotes.</sub>
 
 [Original post ↗](https://x.com/iamMXFSCHR/status/2103619221296955831)
 
@@ -4549,7 +4571,7 @@ make a 1-min promo for this product from the codebase.
 
 ### Social promo for a betting odds site
 
-<a href="https://x.com/Victorrayy/status/2103229525236842802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103229484862476288/img/hyb2a0NUWtU9q7T0.jpg" alt="Social promo for a betting odds site" width="480"></a>
+<a href="https://x.com/Victorrayy/status/2103229525236842802"><img src="https://pbs.twimg.com/amplify_video_thumb/2103229484862476288/img/hyb2a0NUWtU9q7T0?format=webp&amp;name=small" alt="Social promo for a betting odds site" width="480"></a>
 
 [@Victorrayy](https://x.com/Victorrayy) · 2026-09-24 · **Claude Opus 5.5** · ▶ 100 · `One-shot`
 
@@ -4569,7 +4591,7 @@ can you generate a promo video for socials for http://oddsightseer.com? ensure t
 
 </details>
 
-<sub>Inputs: Brand kit · Author: one prompt.</sub>
+<sub>Inputs: Brand kit · One prompt.</sub>
 
 [Original post ↗](https://x.com/Victorrayy/status/2103229525236842802) · Prompt posted in [this reply](https://x.com/Victorrayy/status/2103232490291020159).
 
@@ -4603,7 +4625,7 @@ Make a professional explainer video for https://anuprerna.com for a first-time v
 
 ### App launch reel with French on-screen text
 
-<a href="https://x.com/hugon001/status/2103425679618609629"><img src="https://pbs.twimg.com/amplify_video_thumb/2103425625906163712/img/WbCLzJu3HBZ5FmKl.jpg" alt="App launch reel with French on-screen text" width="480"></a>
+<a href="https://x.com/hugon001/status/2103425679618609629"><img src="https://pbs.twimg.com/amplify_video_thumb/2103425625906163712/img/WbCLzJu3HBZ5FmKl?format=webp&amp;name=small" alt="App launch reel with French on-screen text" width="480"></a>
 
 [@hugon001](https://x.com/hugon001) · 2026-09-25 · **Claude Opus 5.5** · ▶ 83 · `One-shot`
 
@@ -4621,7 +4643,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible app
 
 </details>
 
-<sub>Inputs: Brand kit · Effort: high · Author: finished in 12 minutes in Claude desktop on Mac.</sub>
+<sub>Inputs: Brand kit · Effort: high · Finished in 12 minutes in Claude desktop on Mac.</sub>
 
 [Original post ↗](https://x.com/hugon001/status/2103425679618609629) · Prompt posted in [this reply](https://x.com/hugon001/status/2103425683313799263).
 

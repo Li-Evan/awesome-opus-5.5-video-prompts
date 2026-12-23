@@ -1,0 +1,573 @@
+# Fill-in prompt templates, written for this list (not copied from any creator). Rendered to guide/templates.md
+# and the gallery site. Replace every [bracket] with your own words. `models` are good fits, by their documented specs.
+title: Prompt Templates
+title_zh: 提示词模板
+intro: >-
+  Twenty-four fill-in templates for the jobs people actually make videos for. Replace the [brackets], keep the structure.
+  Written for this list; each one names models whose documented limits fit the job.
+intro_zh: >-
+  24 个填空模板，对应大家最常做的视频。把【】里的内容换成你的，结构保留。模板是本库自己写的；
+  推荐模型按各家公开的时长、声音、参考图能力来选。
+
+templates:
+  - id: product-hero
+    title: Product hero shot
+    title_zh: 产品主视觉特写
+    category: launch
+    techniques: [camera, slowmo]
+    match: [["product film", "product shot", "product spot", "product video", "pack shot", "packshot", "产品广告", "产品片", "perfume", "香水", "flacon", "exploded view", "exploded-view", "爆炸拆解", "earbud", "耳机广告", "wristwatch", "腕表", "sneaker ad", "球鞋广告", "serum ad", "shampoo ad", "coffee ad", "咖啡广告", "甜品广告"]]
+    examples: ["artedeingenio-114973", "bfavicky-561195", "totaku_original-564323"]
+    engine: generate
+    models: [veo, seedance, kling]
+    use: One 8-second shot that makes a single product look expensive.
+    use_zh: 用一个 8 秒镜头把一件产品拍得很高级。
+    template: |-
+      Macro close-up of [product, material and colour] standing on [surface] in a [dark / bright] studio.
+      Camera: slow 90-degree orbit, ending front-on with the logo facing the lens.
+      Light: one hard rim light from the left, soft fill from below; a single water drop slides down [part].
+      Look: commercial product film, shallow depth of field, no people, no on-screen text.
+      Sound: a low swell, then one crisp [click / pour / snap] on the final frame.
+    template_zh: |-
+      微距特写：【产品，材质和颜色】立在【台面】上，【暗调 / 亮调】影棚。
+      运镜：缓慢环绕 90 度，最后正对镜头，Logo 朝前。
+      光线：左侧一束硬轮廓光，下方柔和补光；一滴水沿着【部位】滑落。
+      画风：商业产品片，浅景深，不出现人，画面里不加字。
+      声音：低频铺垫渐强，最后一帧一声干脆的【咔哒 / 倒水声 / 响指】。
+    tip: Logos warp when they move; keep the label facing the camera and nearly still.
+    tip_zh: Logo 一动就容易变形，让标签正对镜头、尽量不动。
+
+  - id: product-ad-15s
+    title: 15-second product ad
+    title_zh: 15 秒产品广告分镜
+    category: launch
+    techniques: [multishot, timeline]
+    match: [["ad", "ads", "commercial", "advert", "brand film", "广告", "品牌片"]]
+    examples: ["shamiweb3-919829", "genel_ai-733012", "maercihh-805571"]
+    engine: generate
+    models: [seedance, kling, wan, hailuo]
+    use: A complete small ad with a hook, a use moment and a payoff.
+    use_zh: 一支有钩子、有使用场景、有收尾的完整小广告。
+    template: |-
+      15-second vertical ad for [product] aimed at [audience]. Same product and colours in every shot.
+      0-3s: Hook. [The annoying problem], extreme close-up, fast push-in.
+      3-9s: [Person, age and outfit] uses the product in [place]; medium shot, handheld.
+      9-13s: The result, [visible change], slow-motion detail.
+      13-15s: Product alone on [surface], camera locked off.
+      Voiceover, friendly and unhurried: "[one line under 12 words]". Light music, no subtitles.
+    template_zh: |-
+      15 秒竖屏广告，卖【产品】给【人群】。每个镜头里产品和配色保持一致。
+      0–3 秒：钩子。【烦人的问题】大特写，快速推近。
+      3–9 秒：【人物：年龄、穿着】在【场景】里使用产品；中景，手持。
+      9–13 秒：用完的效果【看得见的变化】，慢动作细节。
+      13–15 秒：产品单独放在【台面】上，固定机位。
+      旁白，语气亲切不急：「【不超过 15 个字的一句话】」。轻快配乐，不要字幕。
+    tip: Put the product in the first frame of an image reference if the model accepts one; text alone drifts.
+    tip_zh: 模型支持参考图就把产品图传上去，只靠文字描述，产品很容易走样。
+
+  - id: food-asmr
+    title: Food ASMR macro
+    title_zh: 美食解压微距
+    category: social
+    techniques: [slowmo, soundtrack]
+    match: [["美食", "烹饪", "下厨", "cooking", "food commercial", "food film", "burger", "汉堡", "dessert", "甜品", "甜点", "pastry", "糕点", "donut", "甜甜圈", "buns", "包子", "饺子", "dumpling", "noodle", "面条", "ramen", "拉面", "sushi", "寿司", "steak", "牛排", "pizza", "披萨", "cake", "蛋糕", "chocolate", "巧克力", "caramel", "焦糖", "syrup", "糖浆", "sorbet", "gelato", "冰淇淋", "smoothie", "espresso", "拉花", "sizzl", "滋滋"], ["asmr", "macro", "close-up", "slow motion", "微距", "特写", "慢动作", "解压"]]
+    examples: ["1littlecoder-613316", "goodmanprotocol-808734", "fujimoto_hina-802907"]
+    engine: generate
+    models: [veo, kling, hailuo]
+    use: Satisfying close-ups where the sound does half the work.
+    use_zh: 靠声音撑起一半观感的解压特写。
+    template: |-
+      Extreme macro of [food] on a [board / pan / plate]. A [knife / spoon / hand] slowly [cuts / pours / breaks] it.
+      We see [the texture: crust cracking, filling stretching, steam rising]. Slow motion, locked-off camera.
+      Warm side light, dark background.
+      Audio: crisp, close-miked [crunch / sizzle / pour] sounds only. No music, no voice.
+    template_zh: |-
+      【食物】放在【砧板 / 平底锅 / 盘子】上的超微距。一把【刀 / 勺子 / 手】慢慢地【切开 / 浇上 / 掰开】它。
+      能看清【质感：酥皮碎裂、馅料拉丝、热气升起】。慢动作，固定机位。
+      暖色侧光，深色背景。
+      声音：只要贴近收音的【脆响 / 滋啦声 / 倒液体声】。不要配乐，不要人声。
+    tip: Name one action and one sound; two actions turn into mush.
+    tip_zh: 只写一个动作、一种声音，两个动作会糊成一团。
+
+  - id: fashion-film
+    title: Editorial fashion film
+    title_zh: 时尚大片
+    category: story
+    techniques: [camera]
+    match: [["fashion", "couture", "lookbook", "runway show", "fashion show", "beauty editorial", "时装", "时尚短片", "时尚大片", "时尚杂志", "走秀", "高定", "秀场", "paparazzi"]]
+    examples: ["taorinne-746202", "aiwithnatalia-278257", "diplomeme-250653"]
+    engine: generate
+    models: [kling, seedance, veo]
+    use: A lookbook that feels like a magazine shoot in motion.
+    use_zh: 像杂志大片动起来的穿搭短片。
+    template: |-
+      A model in [outfit, fabric and colour] walks through [location] at [time of day].
+      Shot 1: wide, low angle, the fabric catching the wind. Shot 2: medium, turning to camera. Shot 3: close-up of [detail].
+      Camera moves slowly and smoothly; no zooms. Film look: [35mm / medium format], [muted / saturated] palette.
+      Ambient sound of [place] and a slow, minimal beat.
+    template_zh: |-
+      模特穿着【服装：面料、颜色】，在【时间】走过【地点】。
+      镜头 1：低角度全景，衣料被风带起。镜头 2：中景，回头看镜头。镜头 3：【细节】特写。
+      运镜缓慢平稳，不变焦。胶片感：【35mm / 中画幅】，【低饱和 / 浓郁】色调。
+      声音：【地点】的环境声加一段缓慢、极简的节拍。
+    tip: Describe fabric behaviour (flowing, stiff, glossy); it is what sells clothes on video.
+    tip_zh: 写清面料怎么动（飘、挺、发亮），视频里卖衣服靠的就是这个。
+
+  - id: ugc-testimonial
+    title: UGC talking-to-camera
+    title_zh: 真人口播种草
+    category: ugc
+    techniques: [dialogue, vertical]
+    match: [["ugc", "selfie", "vlog", "talks to camera", "talking to camera", "chats to camera", "talks to the camera", "chats to the camera", "speaking to the camera", "to-camera", "testimonial", "unboxing", "product review", "自拍", "口播", "带货", "种草", "开箱", "对着镜头说话", "对着镜头聊"], ["dialogue", "对白", "talk", "chat", "says", "speak", "口播", "说话", "聊", "台词"]]
+    examples: ["taaruk_-612348", "goodmanprotocol-780363", "aitalesnbh-845016"]
+    engine: generate
+    models: [veo, seedance, grok-imagine, kling]
+    use: A casual phone-style recommendation that does not feel like an ad.
+    use_zh: 像随手拍的手机口播，看着不像广告。
+    template: |-
+      Vertical phone selfie video. [Person: age, hair, casual clothes] sits in [everyday place], natural window light,
+      slightly handheld. They hold up [product] and speak to the camera, relaxed, a little amused:
+      "[Line 1, the problem]. [Line 2, what changed]."
+      Small natural gestures, one quick glance at the product. Room tone only, no music, no subtitles.
+    template_zh: |-
+      竖屏手机自拍。【人物：年龄、发型、日常穿着】坐在【生活场景】里，自然窗光，轻微手持晃动。
+      举起【产品】对着镜头说话，放松、带点笑意：
+      「【第一句：以前的麻烦】。【第二句：现在的变化】。」
+      手势自然，低头看一眼产品。只有房间环境声，不要配乐，不要字幕。
+    tip: Keep lines short (about two words per second); long lines come out rushed or garbled.
+    tip_zh: 台词要短（每秒三四个字），一长就赶、就糊。
+
+  - id: street-interview
+    title: Street interview
+    title_zh: 街头采访
+    category: ugc
+    techniques: [dialogue]
+    match: [["street interview", "vox pop", "man on the street", "interviewer", "sit-down interview", "interview reel", "holds a microphone to", "holding a microphone to", "街头采访", "街访", "采访路人", "路人采访", "递话筒"]]
+    examples: ["xiaoying_eth-251394", "bili-bv12nlh6vehd", "aitalesnbh-845016"]
+    engine: generate
+    models: [veo, kling, gemini-omni]
+    use: A vox pop with a question, an unexpected answer and a reaction.
+    use_zh: 一问一答加反应的街访。
+    template: |-
+      Street interview on [busy place] at [time]. Handheld camera, shallow depth of field, a microphone enters frame.
+      Interviewer (off camera): "[short question]?"
+      [Interviewee: age, style] thinks for a beat, then says, deadpan: "[surprising answer]."
+      The interviewer laughs softly. Audio: traffic and crowd, clear voices, no music.
+    template_zh: |-
+      【热闹地点】的街头采访，【时间】。手持镜头，浅景深，话筒伸进画面。
+      采访者（画外）：「【简短问题】？」
+      【受访者：年龄、打扮】顿一下，一本正经地说：「【出人意料的回答】。」
+      采访者轻笑。声音：车流和人声，对白清楚，不要配乐。
+    tip: Say who speaks each line; models otherwise give both lines to one face.
+    tip_zh: 每句台词都写明谁说，否则两句话常常都安在一个人嘴上。
+
+  - id: dialogue-scene
+    title: Two-person dramatic scene
+    title_zh: 两人对手戏
+    category: story
+    techniques: [dialogue, multishot]
+    match: [["confront", "interrogat", "standoff", "face off", "faces off", "face each other", "arguing", "breakup", "conversation", "shot-reverse", "over-the-shoulder", "talk across", "talk over", "clash over", "dinner talk", "dialogue scene", "trade lines", "grumble", "pleads", "对峙", "对质", "争执", "审讯", "盘问", "对坐", "对话戏", "对白戏", "对手戏", "分手", "文戏"], ["dialogue", "对白"]]
+    examples: ["gillesguerraz-219019", "ludoviccreator-137913", "ozansihay-100352"]
+    engine: generate
+    models: [veo, kling, seedance]
+    use: A short scene with tension carried by faces and two lines.
+    use_zh: 用表情和两句台词撑起张力的小场景。
+    template: |-
+      [Setting, time, weather]. [Character A: face, clothes] and [Character B: face, clothes] sit [facing / side by side].
+      Shot 1: over-the-shoulder on B. A says quietly: "[line]."
+      Shot 2: close-up on B's face; a long pause, eyes lowering. B answers: "[line]."
+      Shot 3: wide, B stands and leaves frame.
+      Restrained acting, soft practical lights, [ambient sound]. No music until the last shot.
+    template_zh: |-
+      【场景、时间、天气】。【角色甲：长相、穿着】和【角色乙：长相、穿着】【面对面 / 并排】坐着。
+      镜头 1：从乙身后拍甲。甲低声说：「【台词】。」
+      镜头 2：乙的脸部特写，长停顿，眼神垂下。乙回答：「【台词】。」
+      镜头 3：全景，乙起身走出画面。
+      表演克制，柔和的场景光，【环境声】。最后一镜才进配乐。
+    tip: Write what the face does ("eyes lowering"), not the emotion's name.
+    tip_zh: 写脸上在做什么（「眼神垂下」），别只写情绪名称。
+
+  - id: trailer-30s
+    title: 30-second film trailer
+    title_zh: 30 秒电影预告
+    category: story
+    techniques: [multishot, timeline, soundtrack]
+    match: [["trailer", "teaser", "预告"]]
+    examples: ["tuyetloanp81840-595523", "krishnabio1-450388", "cia0_exe-613775"]
+    engine: generate
+    models: [seedance, kling, wan]
+    use: A trailer that builds from quiet to loud with one recurring character.
+    use_zh: 从安静到爆发、同一个主角贯穿的预告片。
+    template: |-
+      30-second trailer for an original [genre] film. Protagonist in every shot: [face, hair, clothing, one odd detail].
+      0-6s: quiet establishing shot of [world]. 6-12s: the first sign of [threat or mystery].
+      12-20s: three fast shots of [conflict], cutting on the beat. 20-26s: the protagonist faces [it], slow push-in.
+      26-30s: black screen, then one striking image and silence.
+      Score: low drone rising into percussion. Consistent [colour palette] throughout.
+    template_zh: |-
+      原创【类型】电影的 30 秒预告。主角每个镜头都出现：【长相、发型、穿着、一个特别的细节】。
+      0–6 秒：安静地交代【世界】。6–12 秒：【威胁或谜团】第一次露头。
+      12–20 秒：三个【冲突】快镜头，踩点剪。20–26 秒：主角直面【它】，缓慢推近。
+      26–30 秒：黑场，然后一个震撼画面，静音收。
+      配乐：低频铺底渐入打击乐。全片统一【色调】。
+    tip: Repeat the same identity line word for word; paraphrasing it changes the face.
+    tip_zh: 主角描述逐字重复，换个说法脸就变了。
+
+  - id: one-take-tour
+    title: FPV one-take fly-through
+    title_zh: 一镜到底穿越
+    category: worlds
+    techniques: [onetake, camera]
+    match: [["fpv", "fly-through", "flythrough", "fly through", "flies through", "drone shot", "drone-style", "wingsuit", "skims", "flight past", "unbroken flight", "穿越机", "翼装", "一路飞"]]
+    examples: ["liyue_ai-426977", "sebatheepan-927857", "studio_yebisu-831873"]
+    engine: generate
+    models: [seedance, kling, veo]
+    use: One continuous flight that travels through several spaces.
+    use_zh: 一口气飞过好几个空间的连续镜头。
+    template: |-
+      One continuous FPV drone shot, no cuts. Start on [opening detail], pull back and fly through [doorway / window]
+      into [space 1], dive past [object], rush out over [space 2], climb to reveal [final wide view].
+      Speed: fast in the middle, slowing for the reveal. Morning light, natural motion blur.
+      Sound: wind that changes as we move between spaces.
+    template_zh: |-
+      一镜到底的 FPV 无人机镜头，不剪辑。从【开场细节】开始，拉远穿过【门 / 窗】
+      进入【空间一】，俯冲掠过【物体】，冲出去飞越【空间二】，拉升露出【最后的大全景】。
+      速度：中段快，揭晓时慢下来。晨光，自然运动模糊。
+      声音：风声随空间切换而变化。
+    tip: List the spaces in order with one landmark each; vague routes turn into hidden cuts.
+    tip_zh: 按顺序写清每个空间和一个地标，路线含糊就会偷偷切镜头。
+
+  - id: chase
+    title: Chase sequence
+    title_zh: 追逐戏
+    category: action
+    techniques: [multishot, camera]
+    match: [["追逐", "追车", "追赶", "追捕", "追击", "逃命", "逃亡", "car chase", "chase across", "chase through", "chase scene", "pursuit", "pursuers", "flees", "gives chase"]]
+    examples: ["xaroon_x-489968", "ludoviccreator-640373", "0xbisc-231922"]
+    engine: generate
+    models: [seedance, kling, hailuo]
+    use: A readable chase where the geography stays clear.
+    use_zh: 看得清空间关系的追逐。
+    template: |-
+      [Runner] is chased by [pursuer] through [location with obstacles]. Screen direction: always left to right.
+      Shot 1: wide, both visible. Shot 2: tracking shot beside the runner vaulting [obstacle].
+      Shot 3: low angle, pursuer crashes through [object]. Shot 4: runner's close-up, breathing hard, sees [exit].
+      Handheld energy, motion blur, footsteps and impacts in sync.
+    template_zh: |-
+      【逃跑者】在【有障碍的地点】被【追赶者】追。画面方向始终从左往右。
+      镜头 1：全景，两人都在画面里。镜头 2：侧面跟拍逃跑者翻过【障碍】。
+      镜头 3：低角度，追赶者撞穿【物体】。镜头 4：逃跑者特写，喘着粗气，看到【出口】。
+      手持的紧张感，运动模糊，脚步和撞击声对上画面。
+    tip: Fix the screen direction; without it the two seem to run at each other.
+    tip_zh: 定死画面方向，否则两人看起来像对着跑。
+
+  - id: transformation
+    title: Transformation from first to last frame
+    title_zh: 首尾帧变身
+    category: remix
+    techniques: [keyframes, transition]
+    match: [["transforms", "transformation", "turns into", "turn into", "turning into", "morphs into", "morph into", "morphing into", "变身", "变成", "蜕变", "长成", "化作", "化身", "改造"], ["morph", "start and end frames", "between two stills"]]
+    examples: ["krevixai-938835", "craftian_keskin-853393", "artedeingenio-170039"]
+    engine: generate
+    models: [kling, vidu, veo, pixverse]
+    use: Turn image A into image B with a visible in-between.
+    use_zh: 让图 A 有过程地变成图 B。
+    template: |-
+      First frame: [your image A]. Last frame: [your image B].
+      The [subject] stays in the same position while [part by part, from where to where] turns into [new form]:
+      first [detail], then [detail], finally [detail]. Camera stays locked off.
+      A rising shimmer sound that lands exactly when the change completes.
+    template_zh: |-
+      首帧：【图 A】。尾帧：【图 B】。
+      【主体】位置不动，【从哪里到哪里、一部分一部分地】变成【新形态】：
+      先【细节】，再【细节】，最后【细节】。固定机位。
+      一声渐强的闪烁音效，正好在变完那一刻落下。
+    tip: Make both frames match in framing and size, or the model cuts instead of morphing.
+    tip_zh: 两张图构图和大小要对齐，否则模型直接硬切。
+
+  - id: anime-fight
+    title: Anime duel
+    title_zh: 动漫对决
+    category: action
+    techniques: [multishot]
+    match: [["anime", "动漫", "二次元", "ink-wash", "水墨", "cel-shaded"], ["fight", "duels", "sword duel", "clash", "battles", "打斗", "决斗", "交手", "大战", "激战", "过招", "对打"]]
+    examples: ["glitterpixely-695229", "bili-bv1exuaz5efq", "dani__oros-396477"]
+    engine: generate
+    models: [seedance, vidu, kling]
+    use: A hand-drawn style fight with original characters.
+    use_zh: 原创角色的手绘动画风打斗。
+    template: |-
+      Hand-drawn anime, bold line art, limited-animation timing with sharp smears. Two original characters:
+      [Fighter A: hair, weapon, colour] and [Fighter B: hair, weapon, colour] on [arena].
+      Shot 1: standoff, wind lifting cloth. Shot 2: clash in one explosive frame, impact lines.
+      Shot 3: slow motion as [attack] passes close to a face. Shot 4: both land back to back.
+    template_zh: |-
+      手绘日式动画，线条硬朗，有限动画的节奏加夸张拖影。两个原创角色：
+      【甲：发型、武器、主色】和【乙：发型、武器、主色】站在【场地】上。
+      镜头 1：对峙，衣角被风吹起。镜头 2：一帧炸开的交锋，冲击线。
+      镜头 3：【招式】擦脸而过的慢动作。镜头 4：两人背对背落地。
+    tip: Invent your own characters; names of existing anime get blocked or copied.
+    tip_zh: 用自己编的角色，写现成动漫角色名会被拦或照抄版权形象。
+
+  - id: clay-short
+    title: Claymation mini story
+    title_zh: 黏土定格小故事
+    category: story
+    techniques: [multishot]
+    match: [["claymation", "stop motion", "stop-motion", "clay-animated", "clay animation", "clay-style", "黏土", "定格动画"]]
+    examples: ["yt-3ufu9qox2ec", "bili-bv1x6wf6eehh", "higginswerx-801635"]
+    engine: generate
+    models: [veo, hailuo, pixverse]
+    use: A warm, handmade little story in three beats.
+    use_zh: 三个节拍讲一个手作感的小故事。
+    template: |-
+      Stop-motion claymation with visible fingerprints in the clay and a slightly choppy 12 fps feel.
+      [Clay character] in a tiny [set] wants [thing]. Beat 1: they try [first way] and fail funnily.
+      Beat 2: they get an idea. Beat 3: it works, but [small twist].
+      Soft studio light, miniature depth of field, playful plucked-string music and squishy foley.
+    template_zh: |-
+      黏土定格动画，黏土上看得见指纹，略带 12 帧的顿挫感。
+      【黏土角色】在迷你【布景】里想要【东西】。第一拍：用【第一种办法】，搞笑地失败。
+      第二拍：灵机一动。第三拍：成功了，但【一个小反转】。
+      柔和棚灯，微缩景深，俏皮拨弦配乐加黏糊糊的拟音。
+    tip: Ask for "stop-motion" and "12 fps feel"; "3D animation" gives smooth plastic instead.
+    tip_zh: 要写「定格动画、12 帧感」，只写 3D 动画会变成光滑塑料。
+
+  - id: nature-doc
+    title: Nature documentary moment
+    title_zh: 自然纪录片瞬间
+    category: history
+    techniques: [dialogue, camera]
+    match: [["wildlife", "nature documentary", "nature film", "snow leopard", "wild stallion", "macaques", "yak", "whales", "humpback", "penguins", "heron", "kingfisher", "elephants", "wolf pack", "sea turtle", "a turtle", "野生", "自然纪录", "雪豹", "牦牛", "猕猴", "鲸鱼", "座头鲸", "狼群", "象群", "鹿群", "海龟", "企鹅", "苍鹭", "翠鸟", "难驯野马"], ["documentary", "纪实", "photoreal", "写实"]]
+    examples: ["agnesai_sapiens-522886", "yt-rgfox8_5j18"]
+    engine: generate
+    models: [veo, kling]
+    use: A single wildlife behaviour with calm narration.
+    use_zh: 一个动物行为配上沉稳旁白。
+    template: |-
+      Nature documentary. Telephoto shot of [animal] in [habitat] at dawn, breath visible in cold air.
+      The [animal] [one specific behaviour]. Camera holds, then a slow push-in on the eyes.
+      Narrator, calm and low: "[one sentence of fact or suspense]."
+      Audio: wind, distant birds, the animal's movement; no music.
+    template_zh: |-
+      自然纪录片。黎明时分长焦拍摄【栖息地】里的【动物】，冷空气里能看到呼出的白气。
+      【动物】正在【一个具体行为】。镜头先定住，再缓缓推向眼睛。
+      旁白，低沉平静：「【一句事实或悬念】。」
+      声音：风、远处鸟鸣、动物的动静；不要配乐。
+    tip: Telephoto plus a locked camera sells realism better than sweeping moves.
+    tip_zh: 长焦加固定机位，比大幅运镜更像真纪录片。
+
+  - id: music-video
+    title: Beat-synced music video
+    title_zh: 卡点 MV
+    category: music
+    techniques: [reference, soundtrack, multishot]
+    match: [["music video", "mv", "lyric", "to the beat", "on the beat", "beat-synced", "beat sync", "音乐视频", "卡点", "歌词"]]
+    examples: ["im_shahid7-121659", "miilesus-996543", "bennash-107776"]
+    engine: generate
+    models: [seedance, wan]
+    use: Cuts that land on your own track.
+    use_zh: 让画面踩在你自己的歌上。
+    template: |-
+      Music video for [Audio 1], [genre] at [tempo] BPM. Performer: [look] (from [Image 1]).
+      Cut on every downbeat. Verse: [calm visual idea], slow camera. Chorus: [big visual idea], fast orbit and light bursts.
+      Palette: [two colours]. Keep the performer's face and outfit identical in every shot.
+    template_zh: |-
+      给【音频 1】做 MV，【曲风】，【速度】BPM。表演者：【造型】（来自【图片 1】）。
+      每个重拍切一次镜头。主歌：【安静的画面创意】，慢运镜。副歌：【大场面创意】，快速环绕加光爆。
+      配色：【两种颜色】。每个镜头里表演者的脸和衣服完全一致。
+    tip: Upload the track itself, trimmed to the section you want (reference audio is capped, 45 s on HappyWan); describing the beat in words does not sync.
+    tip_zh: 直接上传音乐，先剪到要用的那一段（参考音频有时长上限，万相 HappyWan 是 45 秒）；光用文字描述节拍卡不上。
+
+  - id: animate-still
+    title: Bring a still image to life
+    title_zh: 让照片动起来
+    category: remix
+    techniques: [reference]
+    match: [["图生视频"], ["comes alive", "painting comes", "a painting", "set in motion", "drift into motion", "gentle motion", "frozen painting", "inside a painting", "ancient painting", "from a single still", "animated it from a single", "still image", "single illustration", "名画", "古画", "原画", "油画", "画中人", "微动", "静帧动起来", "肖像动起来", "老照片"]]
+    examples: ["artedeingenio-505823", "dropdeadlegs84-1rjo1ri", "icreatelife-530847"]
+    engine: generate
+    models: [midjourney-video, grok-imagine, kling, luma-ray]
+    use: Subtle motion from one picture without changing it.
+    use_zh: 一张图轻轻动起来，画面内容不变。
+    template: |-
+      Animate the image. Only these things move: [hair and clothes in a light breeze], [steam / clouds / water],
+      and [one small human action, such as a slow blink or a half smile]. Everything else stays exactly as it is.
+      Camera: very slow push-in. Loop-friendly: end close to where it began.
+    template_zh: |-
+      让这张图动起来。只有这些在动：【微风吹动头发和衣角】、【蒸汽 / 云 / 水】、
+      【一个很小的人物动作，比如缓慢眨眼或嘴角上扬】。其他全部保持原样。
+      运镜：非常缓慢地推近。方便循环：结尾接近开头。
+    tip: Describe only motion; re-describing the picture invites the model to redraw it.
+    tip_zh: 只写动什么，重新描述画面内容，模型就可能重画一张。
+
+  - id: character-refs
+    title: Same character across scenes
+    title_zh: 多场景同一角色
+    category: story
+    techniques: [reference, multishot]
+    match: [["character sheet", "character reference", "reference sheet", "design sheet", "same character", "consistent character", "character consistent", "recurring character", "recurring face", "same woman", "one cast", "locked cast", "cast recognisable", "stays recognisable", "stays consistent", "同一角色", "同一个角色", "角色设定", "人物设定", "人设定图", "张设定图", "三视图", "角色一致性", "人物一致"]]
+    examples: ["0xbisc-287143", "diesol-028515", "muku_sns-338507"]
+    engine: generate
+    models: [seedance, vidu, happyhorse, kling]
+    use: Keep one face, outfit and prop consistent through a short story.
+    use_zh: 一个角色的脸、衣服、道具在小故事里保持一致。
+    template: |-
+      [Image 1] is [name], keep face, hair and outfit identical. [Image 2] is the [prop]. [Image 3] is the [location].
+      Scene 1: [name] finds the [prop] in [location], medium shot. Scene 2: close-up of hands turning it over.
+      Scene 3: wide shot, [name] walks away holding it. Same colour grade and lens throughout.
+    template_zh: |-
+      【图片 1】是【角色名】，脸、发型、衣服保持完全一致。【图片 2】是【道具】。【图片 3】是【场景】。
+      场景 1：【角色名】在【场景】里发现【道具】，中景。场景 2：手翻看道具的特写。
+      场景 3：全景，【角色名】拿着它走远。全片统一调色和镜头焦段。
+    tip: Give every file one job and use the same tag every time you mention it.
+    tip_zh: 每张参考图只派一个用途，每次提到都用同一个编号。
+
+  - id: restyle
+    title: Restyle your own footage
+    title_zh: 实拍视频换风格
+    category: remix
+    techniques: [reference]
+    match: [["video editing", "video-to-video", "video to video", "v2v", "source clip", "source video", "original clip", "原片", "原视频"], ["restyle", "restyling", "recast", "reskin", "video-to-video", "rebuilt as", "restage", "becomes", "swap", "换风格", "换画风", "改风格", "重绘", "转绘", "换成", "改成"]]
+    examples: ["thefinnmckenty-617683", "uncanny_harry-672222", "viggleai-032951"]
+    engine: generate
+    models: [luma-ray, runway, wan, gemini-omni]
+    use: Turn a phone clip into another look while keeping the performance.
+    use_zh: 把手机实拍改成另一种画风，动作表演保留。
+    template: |-
+      Restyle the input video as [target look: watercolor animation / claymation / 1970s film / snowy night].
+      Keep the same people, actions, timing and camera movement. Change [surfaces, light, background] to match:
+      [two or three concrete changes]. Do not add or remove characters.
+    template_zh: |-
+      把输入视频改成【目标风格：水彩动画 / 黏土 / 70 年代胶片 / 雪夜】。
+      人物、动作、节奏、运镜保持不变。把【材质、光线、背景】改成匹配的样子：
+      【两三处具体改动】。不增减人物。
+    tip: State what must stay as clearly as what changes.
+    tip_zh: 「什么不变」要和「什么改变」写得一样清楚。
+
+  - id: saas-launch
+    title: Product launch motion graphics (code)
+    title_zh: 产品发布动效片（代码成片）
+    category: launch
+    techniques: [timeline]
+    match: [["launch video", "launch film", "launch reel", "launch teaser", "launch spot", "launch ad", "launch trailer", "launch motion", "launch template", "product launch", "product video", "saas", "app promo", "app ad", "promo video", "promo for", "teaser for", "hype reel", "发布片", "发布视频", "发布动画", "发布动效", "产品发布", "宣传片"]]
+    examples: ["feiflow-572362", "deedydas-252537", "wustep-884086"]
+    engine: code
+    models: [claude-opus, claude-sonnet, gpt, gemini]
+    use: A 30-second launch video drawn entirely with code, easy to revise.
+    use_zh: 全用代码画的 30 秒发布片，改起来很方便。
+    template: |-
+      Make a 30-second 1920x1080 launch video for [product] with HyperFrames (or Remotion). Use my real assets in
+      ./assets (logo, screenshots, font). Story: problem (0-6s), product reveal (6-12s), three features (12-24s),
+      call to action (24-30s). Show me one still per scene before animating. Make visuals look better.
+    template_zh: |-
+      用 HyperFrames（或 Remotion）给【产品】做一支 30 秒、1920x1080 的发布视频，用 ./assets 里我的真实素材
+      （Logo、截图、字体）。结构：痛点（0–6 秒）、产品亮相（6–12 秒）、三个功能（12–24 秒）、行动号召（24–30 秒）。
+      动画之前，每个场景先给我一张静帧。Make visuals look better.
+    tip: Real screenshots and fonts matter more than any adjective.
+    tip_zh: 给真实截图和字体，比任何形容词都管用。
+
+  - id: explainer-code
+    title: Explain how something works (code)
+    title_zh: 原理讲解动画（代码成片）
+    category: explainer
+    techniques: [dialogue]
+    match: [["explainer", "explains how", "explaining how", "explains why", "explains a", "how it works", "exploded view", "cutaway", "lesson", "manim", "科普", "讲解", "原理"]]
+    examples: ["cagrimbakirci-842869", "itsmeajaykv-818728", "daniel_farinax-026888"]
+    engine: code
+    models: [claude-opus, claude-sonnet, gpt]
+    use: A diagram-driven explainer where every element is accurate.
+    use_zh: 图示驱动、细节准确的讲解视频。
+    template: |-
+      Explain [topic] to [audience] in a 60-second animation (Manim or HTML canvas). First write the script and
+      check every claim; then storyboard five scenes. Show one idea per scene, animate the cause before the effect,
+      keep labels on screen long enough to read. Add a calm voiceover with TTS and burn in captions.
+    template_zh: |-
+      用 60 秒动画（Manim 或 HTML Canvas）给【受众】讲清【主题】。先写旁白稿并逐条核对事实，再分五个场景。
+      每个场景只讲一个点，先演原因再演结果，标注停够看清的时间。配 TTS 旁白，烧录字幕。
+    tip: Ask it to check facts before drawing; a pretty wrong diagram is worse than none.
+    tip_zh: 先让它核对事实再画，画得漂亮但错的图比没有还糟。
+
+  - id: lyric-kinetic
+    title: Kinetic lyric video (code)
+    title_zh: 动态歌词视频（代码成片）
+    category: music
+    techniques: [soundtrack]
+    match: [["lyric", "歌词", "karaoke", "kinetic typography", "动态歌词"]]
+    examples: ["bili-bv1sgay64eg5", "donaldjewkes-587569", "doubleunplussed-181894"]
+    engine: code
+    models: [claude-opus, gpt, gemini]
+    use: Words that move with your song, frame-accurate.
+    use_zh: 歌词逐帧踩着音乐动。
+    template: |-
+      Build a lyric video for ./song.mp3 with Remotion, 1080x1920. Transcribe with word-level timestamps, show one line
+      at a time, emphasise [key words] with scale and colour, and drive background motion from the audio waveform.
+      Palette [two colours], font [name]. Render stills at three beats for me to approve first.
+    template_zh: |-
+      用 Remotion 给 ./song.mp3 做 1080x1920 歌词视频。按字级时间戳转写，一次一行，
+      【关键词】放大换色强调，背景跟着音频波形动。配色【两种颜色】，字体【名称】。先渲三个节拍点的静帧给我确认。
+    tip: Word-level timestamps are what make it feel synced; line-level drifts.
+    tip_zh: 要字级时间戳才跟得上，只按行对时会飘。
+
+  - id: pixel-game
+    title: Pixel-art game trailer
+    title_zh: 像素游戏预告
+    category: game
+    techniques: [multishot, soundtrack]
+    match: [["pixel art", "pixel-art", "8-bit", "16-bit", "pixel game", "像素风", "像素画", "像素艺术", "像素游戏"], ["game concept", "games", "playable", "players", "rpg", "platformer", "metroidvania", "16-bit", "8-bit", "chase", "关卡", "追逐", "球员", "小游戏"]]
+    examples: ["arsalannazir07-476194", "vib3coded-227543", "amirmushich-621819"]
+    models: [claude-opus, seedance, kling]
+    use: A retro trailer for a game that does not exist yet.
+    use_zh: 给还不存在的游戏做一支复古预告。
+    template: |-
+      16-bit pixel art trailer for an original game called [name]. Hero: [sprite description].
+      Shots: title screen with blinking "PRESS START"; side-scrolling run through [level]; a boss [description] appears;
+      a level-up burst; end card with the logo. Crisp pixels, limited palette, chiptune music and 8-bit hits.
+    template_zh: |-
+      给原创游戏【名字】做 16-bit 像素风预告。主角：【像素角色描述】。
+      镜头：闪烁「PRESS START」的标题画面；横版跑过【关卡】；Boss【描述】登场；升级光效；Logo 结束页。
+      像素锐利、色板有限，芯片音乐加 8 位打击音效。
+    tip: With code models, ask for a fixed pixel grid and integer scaling, or edges blur.
+    tip_zh: 用代码模型时要求固定像素网格、整数倍缩放，否则边缘发虚。
+
+  - id: interior-walkthrough
+    title: Architecture walkthrough
+    title_zh: 建筑空间漫游
+    category: worlds
+    techniques: [onetake, camera]
+    match: [["floor plan", "house tour", "apartment", "living room", "bedroom", "interior", "indoor", "grotto", "户型", "室内", "客厅", "卧室", "房间", "毛坯", "房源", "石窟", "样板间"], ["walkthrough", "tour", "walkable", "roams", "glides past", "walks through", "floor plan", "户型", "漫游", "导览", "巡览", "看房", "renovat", "makeover", "装修", "毛坯", "rebuilt", "重建"]]
+    examples: ["amirmushich-484589", "tanabe_fragm-399331", "endfolding79421-536216"]
+    models: [veo, kling, luma-ray]
+    use: A calm, real-estate quality tour of a space.
+    use_zh: 房产宣传级别的安静空间漫游。
+    template: |-
+      Slow gimbal walk through [building type] designed in [style], [materials]. Enter from [entry], pass [room],
+      stop at [focal point] with [view]. Golden-hour sun through [windows] casting long shadows; dust in the light.
+      No people. Soft room tone and distant [outdoor sound].
+    template_zh: |-
+      稳定器缓慢走进【风格】的【建筑类型】，材质是【材料】。从【入口】进来，经过【房间】，
+      停在能看到【景色】的【焦点位置】。黄昏阳光从【窗户】斜照，拉出长影子，光里有浮尘。
+      没有人。轻微室内环境声加远处【户外声音】。
+    tip: Name materials (oak, travertine, brushed steel); "modern house" looks generic.
+    tip_zh: 写具体材料（橡木、洞石、拉丝钢），只写「现代房子」就很大众。
+
+  - id: horror-tension
+    title: Slow-burn horror beat
+    title_zh: 慢热惊悚
+    category: story
+    techniques: [onetake, soundtrack]
+    match: [["horror", "creepy", "haunted", "eerie", "unsettling", "ghost story", "恐怖", "诡异", "瘆", "灵异"]]
+    examples: ["charaspowerai-737053", "teesjnr-790043", "jayron2youtube-1yl3vzm"]
+    engine: generate
+    models: [veo, kling, seedance]
+    use: One unsettling shot that pays off in the last second.
+    use_zh: 一个让人发毛、最后一秒兑现的镜头。
+    template: |-
+      Locked-off shot of [ordinary place] at night, one practical light. [Person] does [mundane action].
+      Very slowly, [one object in the background] [moves / changes] while they do not notice.
+      In the last second the light flickers and [small reveal]. Near silence, a faint hum, one sudden creak.
+    template_zh: |-
+      夜里的【普通场景】固定机位，只有一盏灯。【人物】在做【日常小事】。
+      背景里的【某样东西】极慢地【移动 / 变化】，人物没发现。
+      最后一秒灯闪一下，【小小的揭示】。几乎无声，只有低低的嗡鸣和一声突然的吱呀。
+    tip: Restraint beats gore; keep the change small enough that viewers rewind.
+    tip_zh: 克制比血腥吓人，变化小到让人倒回去看。

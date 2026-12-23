@@ -6,7 +6,7 @@ entries:
   mode: code
   access: post
   title: Van Gogh's Sower rebuilt as a walkable 3D world
-  title_zh: 把梵高《播种者》做成可漫步的3D画
+  title_zh: 把梵高《播种者》做成可漫步的 3D 画
   url: https://x.com/MinLiBuilds/status/2125246857760915944
   author: MinLiBuilds
   author_name: 实践哥 Li
@@ -31,3 +31,205 @@ entries:
     bookmarks: 45
     likes: 77
     views: 273357
+- id: bili-bv1xra56cell
+  model: deepseek
+  version: '4.1'
+  category: explainer
+  mode: code
+  access: none
+  title: Following one prompt through DeepSeek's layers in 3D
+  title_zh: 一句提问走完 DeepSeek 内部全程
+  url: https://www.bilibili.com/video/BV1XRa56CELL
+  author: Knappy
+  author_name: Knappy
+  platform: bilibili
+  date: '2026-09-28'
+  description: A 6.5-minute explainer traces a question about why planes get lift through tokens, attention, expert routing, KV cache and sampling until the reply streams out. DeepSeek V4.1 Flash coded the visuals with Three.js and OpenGL.
+  description_zh: 6 分多钟的科普片，拿“飞机为什么能产生升力”这个问题当例子，看它依次经过分词、注意力、专家路由、KV 缓存和采样，最后答案逐字蹦出来。画面是 DeepSeek V4.1 Flash 用 Three.js 和 OpenGL 写的。
+  craft: Run one concrete question through the whole model so every abstract step gets its own visible object and caption.
+  craft_zh: 全片只追一个具体问题，每个抽象步骤都配一个看得见的物件和一句字幕。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1XRa56CELL
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/86ec9100841c11bf5e7b980154aa71c2fea2febe.jpg@640w.webp
+    duration: 391
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 2117
+    likes: 1743
+    views: 42726
+- id: bili-bv1e6ng6ee6t
+  model: deepseek
+  version: '4.1'
+  category: history
+  mode: code
+  access: none
+  title: Shenzhen's 44 years along one 3D street
+  title_zh: 一条 3D 长街走过深圳 44 年
+  url: https://www.bilibili.com/video/BV1E6ng6EE6t
+  author: MakerJackie
+  author_name: MakerJackie
+  platform: bilibili
+  date: '2026-10-18'
+  description: A 36-second glide along a 3D street runs from a 1978 fishing village to the 2024 Shenzhen Bay skyline. The creator says DeepSeek V4.1 Flash handled the modeling, camera work, code and final cut.
+  description_zh: 36 秒沿着一条 3D 长街往前走，从 1978 年的渔村一路走到 2024 年的深圳湾天际线。作者说建模、运镜、代码到成片都交给了 DeepSeek V4.1 Flash。
+  craft: Lay a timeline out as one street, so each era is simply the next block the camera passes.
+  craft_zh: 把时间线铺成一条街，每个年代就是镜头经过的下一段。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1E6ng6EE6t
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/a248049e6b44599bce3c979e0a3f0399969e5630.jpg@640w.webp
+    duration: 36
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 46
+    likes: 78
+    views: 2680
+- id: superalesha-379052
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Blender rocket climbs from launch pad to orbit
+  title_zh: Blender 火箭从发射台一路飞上太空
+  url: https://x.com/superalesha/status/2111807210976379052
+  author: superalesha
+  author_name: Alexey Fateev
+  platform: x
+  date: '2026-10-18'
+  description: A rocket leaves the pad, passes volumetric clouds and coasts above a sunlit Earth. DeepSeek V4.1 Flash built the Blender scene in almost five hours of work, then 768 Cycles frames took 16 hours to render on RTX 3090s.
+  description_zh: 火箭离开发射台、穿过体积云，最后飞到阳光照亮的地球上空。DeepSeek V4.1 Flash 花近 5 小时搭好 Blender 场景，再用 RTX 3090 渲了 16 小时共 768 帧。
+  craft: Budget render time before asking for volumetric clouds and smoke, which were the slow part here.
+  craft_zh: 要体积云和烟雾之前先预估渲染时间，本片最慢的就是这两样。
+  styles:
+  - cg3d
+  tools:
+  - blender
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111806666555686912/img/I1EGT3HBzQkztoCF.jpg
+    video: https://video.twimg.com/amplify_video/2111806666555686912/vid/avc1/480x270/Kjl7SxubbtheiE32.mp4?tag=29
+    duration: 32
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111806666555686912/vid/avc1/1280x720/sni_fPEKx0W7TONW.mp4?tag=29
+  metrics:
+    bookmarks: 61
+    likes: 284
+    views: 15820
+- id: samibizconsult-906928
+  model: deepseek
+  version: '4.1'
+  category: showreel
+  mode: code
+  access: partial
+  title: A typed wish bursts into a particle film
+  title_zh: 一句话炸开成 26 万粒子短片
+  url: https://x.com/SamiBizConsult/status/2112464983002906928
+  author: SamiBizConsult
+  author_name: سامي المحيميد | مستشار تطوير أعمال
+  platform: x
+  date: '2026-10-20'
+  description: A typed line gives way to a glowing core, a particle storm and a lone monolith before the title card. Left to decide everything, DeepSeek V4.1 Flash wrote a WebGL2 engine driving 262,000 particles with synced sound in 79 minutes, for about $0.78.
+  description_zh: 屏幕上敲出一句话，随即化作光核、粒子风暴和一座孤碑，最后亮出片名。作者把创意和执行全交给 DeepSeek V4.1 Flash，它用 79 分钟写出 WebGL2 引擎，驱动 26 万粒子并做好同步音效，花费约 0.78 美元。
+  craft: Open on a prompt being typed, so everything after it reads as the model's answer.
+  craft_zh: 开场先敲出一句指令，后面的画面就像是在回答它。
+  styles:
+  - cyber
+  techniques:
+  - soundtrack
+  tools:
+  - webgl
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112464728228343808/img/vj1rMPstzfUDf68t.jpg
+    video: https://video.twimg.com/amplify_video/2112464728228343808/vid/avc1/480x270/tiTsONZc3J8D-Yjl.mp4?tag=29
+    duration: 48
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2112464728228343808/vid/avc1/1280x720/G3ra2ElSajZekCLC.mp4?tag=29
+  metrics:
+    bookmarks: 131
+    likes: 114
+    views: 16044
+- id: loktar00-127532
+  model: deepseek
+  version: '4.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Honeybee crawls across a sunflower in macro 3D
+  title_zh: 微距 3D 蜜蜂爬过向日葵花盘
+  url: https://x.com/loktar00/status/2111468860935127532
+  author: loktar00
+  author_name: Loktar 🇺🇸
+  platform: x
+  date: '2026-10-17'
+  description: Macro shots follow a honeybee over a sunflower's seed disc before the camera pulls back to the whole bloom against a soft sky. DeepSeek V4.1 Flash built the 3D scene in a single turn with DeepSeek Harness.
+  description_zh: 微距镜头跟着蜜蜂在花盘上爬动，随后拉远，露出整朵向日葵和柔和的天空。这个 3D 场景是 DeepSeek V4.1 Flash 在 DeepSeek Harness 里一轮做完的。
+  craft: Stay close on one tiny creature, then pull wide to show the whole flower it lives on.
+  craft_zh: 先用微距盯住一只小虫，最后拉远交代它身处的整朵花。
+  styles:
+  - cg3d
+  techniques:
+  - slowmo
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111468564410486784/img/UTb7y_NklAjM3hTB.jpg
+    video: https://video.twimg.com/amplify_video/2111468564410486784/vid/avc1/480x270/LFedxdO_yutbCsmT.mp4?tag=29
+    duration: 90
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111468564410486784/vid/avc1/1280x720/1EdJI0Qgeu4B-K3S.mp4?tag=29
+  metrics:
+    bookmarks: 226
+    likes: 1193
+    views: 44185
+- id: quimedesu-729941
+  model: deepseek
+  version: '4.1'
+  category: self
+  mode: code
+  access: partial
+  title: DeepSeek's self-portrait song as a particle lyric video
+  title_zh: DeepSeek 唱自己的粒子歌词 MV
+  url: https://x.com/quimedesu/status/2112314662712729941
+  author: quimedesu
+  author_name: Ark
+  platform: x
+  date: '2026-10-19'
+  description: Kinetic lyrics, particle swarms and glowing orbits run for nearly five minutes, with words lighting up in time. DeepSeek V4.1 Flash wrote a song about itself and animated it in JavaScript, using about 20 million tokens for $0.30; the creator says the music came from YuE2.
+  description_zh: 近 5 分钟的歌词动画，大字随节奏逐个点亮，背后是粒子群和光环。DeepSeek V4.1 Flash 写了一首唱自己的歌，并用 JavaScript 做成动画，用掉约 2000 万 token、花费约 0.30 美元；作者在回复里说音乐是 YuE2 生成的。
+  craft: Light up each lyric word as it is sung, so a long text-driven video stays easy to follow.
+  craft_zh: 唱到哪个词就点亮哪个词，长篇纯文字 MV 也跟得住。
+  styles:
+  - motion
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112306194308104193/img/p_UgmbiVi1MCppVI.jpg
+    video: https://video.twimg.com/amplify_video/2112306194308104193/vid/avc1/480x270/VMooLljvLMA_oBSd.mp4?tag=29
+    duration: 282
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2112306194308104193/vid/avc1/1280x720/xZy5oVwc9yEEEV9G.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 41
+    views: 4854

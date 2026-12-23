@@ -34,7 +34,7 @@ Kandinsky 6.5 (announced November 26, 2026) is on the Kandinsky site and API wit
 
 - Aim for 180-300 words in one paragraph: shot size, looks, actions in order, light.
 - Use exactly one camera sentence, such as 'The camera is static.'
-- Speech goes as speaker, verb, then <S>exact words<E>.
+- Speech goes as speaker, verb, then &lt;S>exact words&lt;E>.
 - Keep every sound in the closing AUDCAP sentence, not in the scene text.
 - Use quotes only for text that should appear on screen.
 
@@ -98,7 +98,7 @@ Two scarlet macaws with brilliant red, yellow and blue feathers perch on a mossy
 
 ### Woman says one line, then turns to the window
 
-Spoken words go in <S>…<E>; the paired audio caption reads "A clear, natural female voice. Quiet indoor ambience, no music."
+Spoken words go in &lt;S>…&lt;E>; the paired audio caption reads "A clear, natural female voice. Quiet indoor ambience, no music."
 
 ```text
 A cinematic close-up of a young adult woman in soft daylight. She looks into the camera and clearly says <S>Look there!<E>, her lips moving naturally with the words. After finishing the line, she smoothly turns her head to look toward the window beside her. Her hair moves naturally with the turn. She finishes with a warm smile, looking out of the window. Clearly visible, relaxed movement. Static camera, continuous shot.
@@ -108,7 +108,7 @@ A cinematic close-up of a young adult woman in soft daylight. She looks into the
 
 ### Cat turns to the camera and says hello
 
-The smallest talking-shot template: an action chain, then the spoken word wrapped in <S>…<E>.
+The smallest talking-shot template: an action chain, then the spoken word wrapped in &lt;S>…&lt;E>.
 
 ```text
 A cat is lying on a mat, turns toward the camera, opens its mouth and says <S>Hello<E>
@@ -125,5 +125,23 @@ The person walks toward the doorway.
 ```
 
 <sub>[Kandinsky 6.0 examples](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/docs/generation_modes.md?plain=1#L86) · [MIT](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/LICENSE) · Prompts copied unchanged. 001-002 come from the Hugging Face model cards (also marked MIT), 003-006 from the GitHub repository. 002 is a Python string split over several lines in the card's sample code, joined here.</sub>
+
+## Community cases (4)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345">Kandinsky 6.0 launch reel with synced sound</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>A vertical montage runs through a news reporter with a UFO and dinosaurs behind, a hedgehog getting a haircut, a mouse dancing before cats, a pug drummer with a poodle singer, a toy-brick builder and a desert selfie run, ending on a Kandinsky 6.0 Video title. Kandinsky Lab posted it to announce the open-source 3B Lite and 29B Pro models, which generate video with synchronized audio.</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="Crystal horse figurine turns on a white stand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940">Crystal horse figurine turns on a white stand</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>A faceted crystal horse figurine turns on a white stand in the clip shown here. Kandinsky Lab posted it with a second, lava-fountain clip as two 5-second demos of its Kandinsky 5.0 Video Lite image-to-video model.</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9YiXoYVuCGA"><img src="https://i.ytimg.com/vi/9YiXoYVuCGA/maxresdefault.jpg" alt="Anime rain walk: Kandinsky 6.0 Pro comparison" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9yixoyvucga">Anime rain walk: Kandinsky 6.0 Pro comparison</a></b><br><sub>Kandinsky Video 6.0 Pro · @momus</sub><br>Three models animate the same opening frames: a girl in a yellow raincoat climbing rainy stone steps, looking up into the rain and setting a potted seedling on a windowsill. Wan 2.2, Kandinsky 6.0 Pro and MiniMax H3 play in turn and then side by side, each labeled on screen. Creator momus says similar prompts were used for all three.</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=zshO2oy_s1w"><img src="https://i.ytimg.com/vi/zshO2oy_s1w/maxresdefault.jpg" alt="Moon rover story across four open models" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-zsho2oy_s1w">Moon rover story across four open models</a></b><br><sub>Kandinsky Video 6.0 Lite · @Applied AI Notes</sub><br>A 2x2 split shows an astronaut driving a glowing rover across the moon, stopping beside a rocket and climbing out, with Kandinsky 6.0 Lite in the bottom-right panel. Applied AI Notes says each model continued the next scene from its own last frame, with all clips matched at 720p and no audio.</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>Last updated 2026-12-22.</sub>

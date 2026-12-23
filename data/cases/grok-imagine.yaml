@@ -84,6 +84,8 @@ entries:
   date: '2026-04-25'
   description: An office worker at her desk, students in uniform on a Japanese side street and a man cradling a fluffy cat each speak over ambient sound. The creator tried the updated Grok Imagine video generator and says every clip took a single try.
   description_zh: 办公桌旁的上班族、日本小巷里的制服学生、抱着长毛猫的男子，三段都带台词和环境声。作者试用更新后的 Grok Imagine 视频生成，称每段都是一次出片。
+  craft: Tested across face angles, several speakers and a pet, one try each; lived-in details like a scribbled whiteboard keep the scenes believable.
+  craft_zh: 每段一次出片，分别试了不同脸部角度、多人说话和带宠物的场景；写满字的白板这类生活细节让画面更像实拍。
   styles:
   - photoreal
   - documentary
@@ -216,15 +218,15 @@ entries:
   category: social
   mode: text
   access: partial
-  title: Feisty fluffy chick seen from ground level
-  title_zh: 地面视角看暴躁小毛鸡
+  title: Fluffy chicks tussle over a worm, seen from ground level
+  title_zh: 地面视角看小毛鸡抢虫子
   url: https://x.com/dvorahfr/status/2107161388367938035
   author: dvorahfr
   author_name: Déborah
   platform: x
   date: '2026-10-05'
-  description: A plump 3D chick struts, squabbles with a yellow rival and faces off with a passing dragonfly, filmed from near the dirt. Grown in about an hour in Grok Imagine from one short opening prompt.
-  description_zh: 圆滚滚的 3D 小鸡昂首阔步，跟黄色小对手掐架，又和飞过的蜻蜓对峙，全程贴地拍摄。作者从一句简短提示词起步，在 Grok Imagine 里约一小时做完。
+  description: A plump 3D chick meets a big red earthworm, two chicks scrap over it until a hawk carries it off, then they chase a dragonfly down a dirt track. Grown in about an hour in Grok Imagine from one short opening prompt.
+  description_zh: 圆滚滚的 3D 小鸡先撞见一条大红蚯蚓，两只小鸡为它掐架，结果虫子被老鹰抓走，最后它们沿土路追蜻蜓，全程贴地拍摄。作者从一句简短提示词起步，在 Grok Imagine 里约一小时做完。
   craft: A low camera angle plus one clear personality trait gives a tiny animal real presence.
   craft_zh: 低机位加一个鲜明性格词，小动物立刻有了戏。
   styles:
@@ -280,3 +282,394 @@ entries:
     bookmarks: 16
     likes: 126
     views: 5320
+- id: dvorahfr-586538
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Tiny critters with pink umbrellas in the rain
+  title_zh: 撑粉色小伞的小虫穿行雨林
+  url: https://x.com/dvorahfr/status/2086504649251586538
+  author: dvorahfr
+  author_name: Déborah
+  platform: x
+  date: '2026-08-09'
+  description: Small doll-like bugs carry a pink parasol and a lantern over wet leaves and puddles and meet a ladybug. The creator used Grok Imagine to see how long the characters could stay the same, and says they held up.
+  description_zh: 几只玩偶般的小虫撑着粉色小伞、提着灯笼，在滴水的叶片和水洼间穿行，还遇上一只瓢虫。作者用 Grok Imagine 测试角色一致性，称效果很稳。
+  craft: Give each character one signature prop, such as an umbrella or lantern, so they stay recognizable across shots.
+  craft_zh: 给每个角色配一件招牌道具，比如小伞或灯笼，换了镜头也认得出来。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086504556175798272/img/GzM-PAlyAUj9gGr2.jpg
+    video: https://video.twimg.com/amplify_video/2086504556175798272/vid/avc1/320x320/dzIvL10OKsIOAaZp.mp4?tag=29
+    duration: 51
+    width: 1080
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2086504556175798272/vid/avc1/720x720/ncOeS-d-WNV0_FgR.mp4?tag=29
+  metrics:
+    bookmarks: 466
+    likes: 4624
+    views: 893846
+- id: dvorahfr-809004
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: refs
+  access: none
+  title: Goggled cyborg woman roams a ruined wasteland
+  title_zh: 戴护镜的义体女孩走过废土
+  url: https://x.com/dvorahfr/status/2032484076825809004
+  author: dvorahfr
+  author_name: Déborah
+  platform: x
+  date: '2026-03-13'
+  description: A woman in a three-lens headset and a suit fitted with metal parts walks past scrap structures, tangled cables and hazy flats. The creator made character and landscape as separate Grok images, joined them through image references and extended the clip rather than cutting.
+  description_zh: 戴三目护镜、身着机械装束的女孩走过废铁架、缠绕的电缆和雾蒙蒙的荒原。作者先用 Grok 分别做角色和场景，用图片参考合到一起，再靠视频续写避免剪切和画风跳变。
+  craft: Make character and environment as separate images, combine them as references, then extend instead of cutting to keep the style stable.
+  craft_zh: 角色和场景分开出图再一起当参考，往下接用续写而不是剪辑，画风更稳。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2032469438834851840/img/04Y7OwzovKUnAt-3.jpg
+    video: https://video.twimg.com/amplify_video/2032469438834851840/vid/avc1/320x476/C8-b4GSy8HHx19ZK.mp4?tag=21
+    duration: 60
+    width: 2160
+    height: 3218
+    video_hd: https://video.twimg.com/amplify_video/2032469438834851840/vid/avc1/720x1072/eTy90tOqxoYbx0TF.mp4?tag=21
+  metrics:
+    bookmarks: 872
+    likes: 3274
+    views: 18895251
+- id: icreatelife-430763
+  model: grok-imagine
+  version: ''
+  category: game
+  mode: text
+  access: post
+  title: Mock JRPG gameplay through a lantern-lit market
+  title_zh: 灯笼集市里的仿日系 RPG 游戏画面
+  url: https://x.com/icreatelife/status/1987063774449430763
+  author: icreatelife
+  author_name: Kris Kashtanova
+  platform: x
+  date: '2025-11-08'
+  description: The view trails a blonde heroine through a crowded bazaar under slanting light, complete with health bars and a minimap. The creator generated it with Grok Imagine's text-to-video and included the whole prompt.
+  description_zh: 第三人称镜头跟着金发少女穿过挤满人的集市，斜射光柱下血条、小地图一应俱全。作者用 Grok Imagine 文生视频做出来，完整提示词就在帖里。
+  craft: Spell out the HUD pieces, camera angle and game-engine look to get convincing fake gameplay from a video model.
+  craft_zh: 把血条、小地图、镜头视角和引擎渲染感写清楚，模型就能做出像样的假实机画面。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - camera
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1987063720108040194/img/VuuPeYmBCr09uM7y.jpg
+    video: https://video.twimg.com/amplify_video/1987063720108040194/vid/avc1/464x688/pa6Bp_3lB7jCXuMF.mp4?tag=23
+    duration: 6
+    width: 464
+    height: 688
+    video_hd: https://video.twimg.com/amplify_video/1987063720108040194/vid/avc1/464x688/pa6Bp_3lB7jCXuMF.mp4?tag=23
+  metrics:
+    bookmarks: 550
+    likes: 3341
+    views: 1261366
+- id: tetsuoai-665201
+  model: grok-imagine
+  version: '1.5'
+  category: music
+  mode: refs
+  access: none
+  title: Gothic theatre sings how a transformer works
+  title_zh: 哥特剧院里唱懂 Transformer
+  url: https://x.com/tetsuoai/status/2119341048367665201
+  author: tetsuoai
+  author_name: tetsuo
+  platform: x
+  date: '2026-11-08'
+  description: A five-minute music video sings through the transformer paper in a candlelit opera house, with GPT-2 XL attention data and lyrics on screen. AgenC agents worked about 27 hours, mixing Grok Imagine, Seedance 2.5, MiniMax H3 and Blender shots.
+  description_zh: 五分多钟的音乐视频，在烛光歌剧院里把 Transformer 那篇论文唱了一遍，画面叠着 GPT-2 XL 的注意力数据和逐句歌词。作者让 AgenC 的一群 Agent 花约 27 小时完成，混用了 Grok Imagine、Seedance 2.5、MiniMax H3 和 Blender。
+  craft: Overlay a real model's attention data on the sung words so the music video doubles as an explainer.
+  craft_zh: 把真实模型的注意力数据叠在唱词上，MV 同时就是一堂原理课。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - soundtrack
+  - multishot
+  tools:
+  - seedance
+  - suno
+  - blender
+  - comfyui
+  - ffmpeg
+  - python
+  - claude-code
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119335911423127552/img/FKEmQISwyEBJVbQr.jpg
+    video: https://video.twimg.com/amplify_video/2119335911423127552/vid/avc1/480x270/hUCXw4x34ZBq2JMx.mp4?tag=29
+    duration: 326
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2119335911423127552/vid/avc1/1280x720/bnJBiJuFmD8Zivba.mp4?tag=29
+  metrics:
+    bookmarks: 874
+    likes: 2144
+    views: 165721
+- id: artedeingenio-505823
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Retro-Futurist Short in European Graphic Novel Style
+  title_zh: 欧漫画风的复古未来科幻短片
+  url: https://x.com/Artedeingenio/status/2021253509828505823
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2026-02-10'
+  description: 'A three-minute, quiet sci-fi mood piece of snowy launch decks and cluttered control rooms: Midjourney concept art, animated with great restraint in Grok Imagine, with Suno supplying voice-over and score.'
+  description_zh: 一支三分多钟的安静科幻氛围片，雪中的停机平台、杂乱的控制舱；概念图用 Midjourney 画，Grok Imagine 做极轻微的动画，旁白和配乐交给 Suno。
+  craft: Ask for barely perceptible motion so detailed linework stays intact and the scenes feel like living comic panels.
+  craft_zh: 提示词只要几乎察觉不到的微动，精细线稿就不会糊掉，像会呼吸的漫画格。
+  styles:
+  - illustration
+  - cyber
+  techniques:
+  - soundtrack
+  - reference
+  tools:
+  - midjourney
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2021252748855971841/img/Z-yc-JEd7wdBwKDY.jpg
+    video: https://video.twimg.com/amplify_video/2021252748855971841/vid/avc1/486x270/iIqelN0SoOBUct-Z.mp4?tag=21
+    duration: 195
+    width: 2600
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2021252748855971841/vid/avc1/1300x720/OabGMivKbRMABxdF.mp4?tag=21
+  metrics:
+    bookmarks: 613
+    likes: 1924
+    views: 58295
+- id: kaolti-219929
+  model: grok-imagine
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: Moving Mask Reveals a Restyled Macro Beetle World
+  title_zh: 蒙版划开甲虫世界的另一种画风
+  url: https://x.com/kaolti/status/2084650873880219929
+  author: kaolti
+  author_name: Zsolt Kacso
+  platform: x
+  date: '2026-08-04'
+  description: On a mock landing page, a ragged glowing mask sweeps across a macro nature scene to uncover a restyled version underneath. It combines Grok Imagine footage, Kling O1 restyling and Fable.
+  description_zh: 仿官网首屏里，一道发光的撕裂状蒙版扫过微距自然画面，露出换了画风的同一场景。用 Grok Imagine 出画面、Kling O1 改风格，再配合 Fable 搭起来。
+  craft: Restyle a clip with a video-editing model so motion stays aligned, then reveal between the two versions with a moving mask.
+  craft_zh: 用视频编辑模型给原片换画风、动作保持对齐，再用移动蒙版在两版之间揭示。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - transition
+  tools:
+  - kling
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084650558820958208/img/VD2Xne_hTMHoyI7n.jpg
+    video: https://video.twimg.com/amplify_video/2084650558820958208/vid/avc1/478x270/cstIfx-jkIUvGNaJ.mp4?tag=29
+    duration: 26
+    width: 3836
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2084650558820958208/vid/avc1/1278x720/9eB35pkSDJzDmXgv.mp4?tag=29
+  metrics:
+    bookmarks: 672
+    likes: 787
+    views: 40510
+- id: yunta_tsai-576069
+  model: grok-imagine
+  version: ''
+  category: explainer
+  mode: text
+  access: none
+  title: How light becomes the picture on your phone
+  title_zh: 一束光怎么变成手机里的照片
+  url: https://x.com/yunta_tsai/status/2091397023484576069
+  author: yunta_tsai
+  author_name: Yun-Ta Tsai
+  platform: x
+  date: '2026-08-23'
+  description: 'An eight-minute, two-part explainer of the camera pipeline, assembled entirely by chatting on a phone: Grok Imagine made the footage, Grok Voice narrated and the Grok bot built the physics diagrams.'
+  description_zh: 8 分钟两段式科普，讲清从光子到照片的全过程，全靠在手机上聊天做出来：Grok Imagine 出素材，Grok Voice 配音，Grok 机器人做原理图示。
+  craft: Have the model check every frame itself before returning work, so your time goes to direction.
+  craft_zh: 让模型交付前自己逐帧质检，人只管把控大方向。
+  styles:
+  - motion
+  - photoreal
+  techniques:
+  - dialogue
+  tools:
+  - tts
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2091396688061870080/img/w19U_6Tbd79TDEXT.jpg
+    video: https://video.twimg.com/amplify_video/2091396688061870080/vid/avc1/480x270/MssSHGrFgrKoKtxC.mp4?tag=29
+    duration: 485
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2091396688061870080/vid/avc1/1280x720/iQnNM94-Clv4riOG.mp4?tag=29
+  metrics:
+    bookmarks: 325
+    likes: 1215
+    views: 461614
+- id: artedeingenio-490519
+  model: grok-imagine
+  version: ''
+  category: social
+  mode: image
+  access: none
+  title: Nineties anime cooking scenes with ASMR kitchen sounds
+  title_zh: 九十年代动漫风的做饭解压片
+  url: https://x.com/Artedeingenio/status/1990446754022490519
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2025-11-17'
+  description: A young woman kneads dough, works eggs in a pan and slices bread in soft hand-drawn shots. Made with Grok Imagine to look like old-school animation, with quiet kitchen sounds.
+  description_zh: 年轻女子揉面、煎蛋、切面包，一组柔和的手绘风画面。用 Grok Imagine 做出九十年代动画的线条质感，配着轻轻的厨房声响。
+  craft: A plain pale background keeps every eye on the hands, so small cooking motions read clearly.
+  craft_zh: 用干净的浅色底，观众只盯着手上的动作，揉面打蛋这些细节看得很清楚。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1990446364761747456/img/6DSQuoQNrXSals7r.jpg
+    video: https://video.twimg.com/amplify_video/1990446364761747456/vid/avc1/486x270/8o_crlXmAFPx6Pp4.mp4?tag=21
+    duration: 52
+    width: 1950
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1990446364761747456/vid/avc1/1300x720/0HT5D-YcanEV55WH.mp4?tag=21
+  metrics:
+    bookmarks: 206
+    likes: 400
+    views: 37022
+- id: tetsuoai-173780
+  model: grok-imagine
+  version: ''
+  category: music
+  mode: image
+  access: none
+  title: Lyric video of TV eyes and a sleeping colossus
+  title_zh: 满地电视眼与沉睡巨像的歌词 MV
+  url: https://x.com/tetsuoai/status/2131253757338173780
+  author: tetsuoai
+  author_name: tetsuo
+  platform: x
+  date: '2026-12-11'
+  description: Dreamlike scenes, such as a field of old televisions showing eyes and a boat beside a giant sculpted head, carry on-screen lyrics of a dance track. The visuals come from Grok Imagine.
+  description_zh: 一大片播放着眼睛的老电视、水面小船旁的巨大石像头，超现实画面叠着歌词字幕，跟着一首舞曲推进。画面用 Grok Imagine 生成。
+  craft: Set lyrics as captions and search-bar text so the typography becomes part of the surreal world.
+  craft_zh: 把歌词做成字幕和搜索框里的打字，文字本身就成了画面的一部分。
+  styles:
+  - surreal
+  - photoreal
+  techniques:
+  - soundtrack
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106969538961244162/img/RXLEXbW7NXHAtaCU.jpg
+    video: https://video.twimg.com/amplify_video/2106969538961244162/vid/avc1/480x270/JbNb1WafsyParesf.mp4?tag=29
+    duration: 157
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2106969538961244162/vid/avc1/1280x720/24QhDFfDQwkYwdqX.mp4?tag=29
+  metrics:
+    bookmarks: 81
+    likes: 517
+    views: 19981
+- id: minchoi-050384
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: text
+  access: partial
+  title: A lone woman walks rain-soaked Tokyo at night
+  title_zh: 雨夜日本街头的独行女子
+  url: https://x.com/minchoi/status/2127624472048050384
+  author: minchoi
+  author_name: Min Choi
+  platform: x
+  date: '2026-12-01'
+  description: Wet neon roads, a fogged shop window and a tight close-up make a film-like 15-second Grok Imagine sequence. The creator put the prompt in a comment.
+  description_zh: 湿漉漉的霓虹街道、起雾的店铺玻璃、人物大特写，15 秒就拍出电影感。用 Grok Imagine 生成，提示词放在评论里。
+  craft: Go from a wide street to a window to a face so a 15-second clip plays as a full scene.
+  craft_zh: 从街道全景到玻璃窗边，再到脸部特写，15 秒也像一场完整的戏。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127623189031243776/img/DINoqrCnywPVS37j.jpg
+    video: https://video.twimg.com/amplify_video/2127623189031243776/vid/avc1/490x270/FXvxzI6zkLvbIuGR.mp4?tag=25
+    duration: 15
+    width: 1280
+    height: 704
+    video_hd: https://video.twimg.com/amplify_video/2127623189031243776/vid/avc1/490x270/FXvxzI6zkLvbIuGR.mp4?tag=25
+  metrics:
+    bookmarks: 152
+    likes: 240
+    views: 36102
+- id: 94vanai-378954
+  model: grok-imagine
+  version: ''
+  category: worlds
+  mode: image
+  access: post
+  title: Woman rides a giant paper plane above skyscrapers
+  title_zh: 坐着巨型纸飞机飞越摩天楼群
+  url: https://x.com/94vanAI/status/2033699789238378954
+  author: 94vanAI
+  author_name: 𝟡𝟜 ᴾᴸᴬʸᶠᴼᴿᴳᴱ
+  platform: x
+  date: '2026-03-17'
+  description: A woman in a pink knit sweater sits atop an enormous folded paper airplane gliding past glass towers, rivers and parks. Made with Grok Imagine, and the full prompt is in the post.
+  description_zh: 穿粉色针织衫的女生坐在超大纸飞机上，从玻璃高楼、河流和公园上空掠过。用 Grok Imagine 生成，完整提示词就在帖子里。
+  craft: Blow an everyday paper toy up to aircraft size and keep its creases so the surreal image feels physical.
+  craft_zh: 把纸飞机放大到真飞机大小，保留清晰折痕，超现实画面就有了实感。
+  styles:
+  - surreal
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2033699690819293184/img/4Mx5Jf4Z0oecYKaN.jpg
+    video: https://video.twimg.com/amplify_video/2033699690819293184/vid/avc1/488x270/dqyR9Hyk6UShUNfp.mp4?tag=24
+    duration: 6
+    width: 752
+    height: 416
+    video_hd: https://video.twimg.com/amplify_video/2033699690819293184/vid/avc1/488x270/dqyR9Hyk6UShUNfp.mp4?tag=24
+  metrics:
+    bookmarks: 13
+    likes: 33
+    views: 3923

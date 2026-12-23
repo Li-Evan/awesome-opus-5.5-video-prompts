@@ -1,0 +1,30 @@
+entries:
+- id: yt-mfq0bhrcaci
+  model: stable-video
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Glowing infection mutates mushrooms, lizards and humans
+  title_zh: 发光病毒侵染蘑菇、蜥蜴与人类
+  url: https://www.youtube.com/watch?v=mfQ0BHRCacI
+  author: World4AI
+  handle: world4ai
+  author_name: World4AI
+  platform: youtube
+  date: '2023-11-28'
+  description: 'An early AI short about a spreading virus: translucent glowing fungi, a frost-spined lizard and a pale, spore-crowned humanoid emerge from deep shadow. SDXL made the images and Stable Video Diffusion animated them.'
+  description_zh: 一部早期 AI 短片，讲病毒蔓延危及人类：半透明的发光菌菇、长着霜刺的蜥蜴、头顶孢子的苍白人形从黑暗里浮现。先用 SDXL 出图，再用 Stable Video Diffusion 让画面动起来。
+  craft: Repeat one motif, here glowing spores and filaments, on every creature so short separate clips read as one outbreak.
+  craft_zh: 让发光的菌丝和孢子长在每个生物身上，零散的短镜头就能连成一场感染。
+  styles:
+  - surreal
+  - cyber
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg
+    duration: 75
+    width: 1920
+    height: 1080
+  metrics:
+    views: 173

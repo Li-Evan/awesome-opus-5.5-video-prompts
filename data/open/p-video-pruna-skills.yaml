@@ -1,0 +1,169 @@
+model: p-video
+source_name: "Pruna video prompting guides"
+source_url: https://github.com/PrunaAI/pruna-skills
+license: Apache-2.0
+license_url: https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/LICENSE
+change_note: "Prompts copied unchanged from the P-Video prompting guides in Pruna's agent skills. © Pruna AI, Apache-2.0."
+change_note_zh: "提示词原样取自 Pruna 智能体技能里的 P-Video 写法指南。© Pruna AI，Apache-2.0。"
+prompts:
+  - id: p-video-pruna-skills-001
+    title: "Night drift through a neon city"
+    title_zh: "霓虹夜城里的跑车漂移"
+    category: action
+    styles: [cyber, photoreal]
+    techniques: [camera, soundtrack]
+    note: "One line covers subject, camera, road surface and sound."
+    note_zh: "一句话把主体、机位、路面细节和声音都交代了。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L28"
+    prompt: |-
+      A sports car drifting through a neon-lit city at night, cinematic aerial shot, wet asphalt reflections, engine roar and tire screech.
+    prompt_zh: |-
+      一辆跑车在霓虹闪烁的夜晚城市里漂移，电影感航拍，湿沥青路面的倒影，引擎轰鸣和轮胎尖叫。
+  - id: p-video-pruna-skills-002
+    title: "Woman delivers one line to camera"
+    title_zh: "对着镜头说一句台词"
+    category: ugc
+    styles: [photoreal]
+    techniques: [dialogue]
+    note: "Puts the spoken words in quotes and adds a pause before and after for natural lip sync."
+    note_zh: "台词放进引号，前后留停顿，口型更自然。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-prompting.md?plain=1#L40"
+    prompt: |-
+      A woman faces the camera and says "I'll be there in five." She pauses, delivers the line, then rests. Natural mouth motion, soft window light, camera holds steady.
+    prompt_zh: |-
+      一位女子面对镜头说 "I'll be there in five." 她先停一下，说出这句台词，然后停住。口型自然，柔和的窗光，镜头稳住不动。
+  - id: p-video-pruna-skills-003
+    title: "Whisper in a 1970s Roman trattoria"
+    title_zh: "70 年代罗马小馆里的低语"
+    category: story
+    styles: [retro, photoreal]
+    techniques: [dialogue, camera, soundtrack]
+    note: "The locked-in version: era, light, film grain, blocking, one spoken line, camera move and audio cues."
+    note_zh: "定稿版写法：年代、灯光、胶片颗粒、走位、一句台词、运镜和声音全写上。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L62"
+    prompt: |-
+      A narrative film scene, 1970s Roman trattoria at night, warm tungsten, cigarette haze, Super-8 grain. A man and a woman in period clothes sit at a small table with wine. She leans in and quietly says, "Then we leave before sunrise." The camera slowly dollies around the table. Audio: Italian radio pop from a small speaker, plates, low room tone, her line clear and close.
+    prompt_zh: |-
+      一段剧情片场景：1970 年代罗马的小馆子，夜晚，暖黄钨丝灯，烟雾缭绕，超 8 胶片颗粒。穿着那个年代衣服的一男一女坐在一张小桌旁喝酒。她身子前倾，轻声说："Then we leave before sunrise." 镜头绕着桌子缓缓移动。声音：小音箱里的意大利流行电台、盘子碰撞、低低的环境声，她的台词清晰贴耳。
+  - id: p-video-pruna-skills-004
+    title: "Lighthouse keeper in an Atlantic storm"
+    title_zh: "大西洋风暴里的守塔人"
+    category: story
+    styles: [photoreal]
+    techniques: [camera]
+    note: "Orders the beats (close on the keeper, wave hits, pull back) and asks for water physics and scale."
+    note_zh: "按顺序写节拍（贴近守塔人、巨浪拍来、拉远），再要求水体物理和尺度。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L70"
+    prompt: |-
+      A dramatic cinematic shot of an isolated lighthouse standing on a rocky cliff during an enormous Atlantic storm at dusk. The camera begins close to the lighthouse keeper standing outside near the railing as violent wind pulls at his coat. He turns toward the ocean just as a massive wave crashes against the cliff and sends water high above the lighthouse. The camera rapidly pulls back to reveal the scale of the storm. Photorealistic water physics, heavy rain, turbulent clouds, realistic human movement, and epic scale.
+    prompt_zh: |-
+      戏剧感电影镜头：黄昏时分大西洋超级风暴中，一座孤零零的灯塔立在礁岩悬崖上。镜头一开始贴近站在栏杆旁的守塔人，狂风撕扯着他的外套。他转身望向大海，正好一道巨浪拍上悬崖，水花高过灯塔。镜头迅速拉远，露出风暴的巨大规模。真实的水体物理、暴雨、翻滚的乌云、逼真的人物动作和史诗般的尺度。
+  - id: p-video-pruna-skills-005
+    title: "Steaming pour-over kettle on a studio sweep"
+    title_zh: "摄影棚里冒热气的手冲壶"
+    category: launch
+    styles: [photoreal]
+    techniques: []
+    note: "The fast-pass version: subject, setting and one small motion, enough for a first draft."
+    note_zh: "打草稿版：主体、场景加一个小动作就够。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-2-pro-prompting.md?plain=1#L56"
+    prompt: |-
+      A matte stainless pour-over kettle sits on a seamless light-gray studio sweep. Thin steam rises from the spout.
+    prompt_zh: |-
+      一把哑光不锈钢手冲壶放在浅灰色无缝摄影背景上，壶嘴升起细细的热气。
+  - id: p-video-pruna-skills-006
+    title: "Espresso machine B-roll in three beats"
+    title_zh: "意式咖啡机三段式空镜"
+    category: launch
+    styles: [photoreal]
+    techniques: [timeline, camera, onetake]
+    note: "OPEN, MID and CLOSE each say what stays and what moves, ending on a matching product angle."
+    note_zh: "开场、中段、收尾各写清什么不变、什么在动，最后落回产品角度。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L62"
+    prompt: |-
+      OPEN: hold on matte-black espresso machine on white marble bar, soft window daylight, steam wisps from portafilter, shallow depth of field, product hero framing.
+      MID: same machine, slow dolly push-in along the bar; steam curls upward; chrome portafilter catches a soft highlight; marble grain readable.
+      CLOSE: settle on same machine centered in frame, steam still rising, bokeh cafe window behind — match end product angle.
+    prompt_zh: |-
+      开场：定格在白色大理石吧台上的哑光黑意式咖啡机，柔和的窗外日光，手柄处飘出丝丝蒸汽，浅景深，产品主视觉构图。
+      中段：同一台机器，镜头沿吧台缓缓推近；蒸汽打着卷上升；镀铬手柄映出柔和高光；大理石纹理看得清。
+      收尾：同一台机器停在画面正中，蒸汽仍在升起，背后是虚化的咖啡馆窗户，停在结束时的产品角度。
+  - id: p-video-pruna-skills-007
+    title: "Bellhop walks from an elevator onto a terrace"
+    title_zh: "门童走出电梯来到露台"
+    category: story
+    styles: [photoreal]
+    techniques: [timeline, camera, onetake]
+    note: "Names the same person in every beat and ends on a set pose."
+    note_zh: "每一段都点名同一个人，结尾定格姿势。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/prompt-dramaturgy.md?plain=1#L52"
+    prompt: |-
+      OPEN: hold on bellhop in elevator, eye-level, brass reflections, jaw set.
+      MID: brass doors open; same bellhop walks forward in one shoulder-height track onto the terrace; coat catches wind; neon signs flicker once.
+      CLOSE: he stops facing camera, city lights soft behind him — match end pose.
+    prompt_zh: |-
+      开场：定住电梯里的门童，平视，黄铜反光，下巴绷紧。
+      中段：黄铜门打开；同一位门童在一个肩高跟拍镜头里走上露台；外套被风掀起；霓虹招牌闪一下。
+      收尾：他停下面对镜头，身后城市灯光柔和，停在结束姿势上。
+  - id: p-video-pruna-skills-008
+    title: "Swap a T-shirt for a white oxford shirt"
+    title_zh: "视频换装：T 恤换成白衬衫"
+    category: remix
+    styles: [photoreal]
+    techniques: [reference]
+    note: "Names the item to replace, lists what to keep, and closes by saying nothing else changes."
+    note_zh: "点名换哪件、列出保留项，最后强调其他都不动。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L48"
+    prompt: |-
+      Replace the olive-green t-shirt the woman is wearing with the white oxford button-down from the reference.
+      Preserve her face, hair, the earbuds case in her right hand, gestures, speech, studio, lighting, camera, and audio.
+      Only the top she is wearing should change; everything else stays as the source.
+    prompt_zh: |-
+      把这位女士身上的橄榄绿 T 恤换成参考图里的白色牛津纺衬衫。
+      保留她的脸、头发、右手里的耳机盒、手势、说话、影棚、灯光、机位和声音。
+      只换她穿的上衣，其他一切照原视频。
+  - id: p-video-pruna-skills-009
+    title: "Swap an earbuds case for a succulent"
+    title_zh: "把手里的耳机盒换成多肉"
+    category: remix
+    styles: [photoreal]
+    techniques: [reference]
+    note: "The same preserve-list pattern for a handheld object."
+    note_zh: "手持物替换，用同样的“保留清单”写法。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-replace-prompting.md?plain=1#L56"
+    prompt: |-
+      Replace the matte-black earbuds case in the woman's right hand with the terracotta succulent from the reference.
+      Preserve her face, hair, olive t-shirt, gestures, speech, studio, lighting, camera, and audio.
+      Only the object in her hand should change; everything else stays as the source.
+    prompt_zh: |-
+      把女士右手里的哑光黑耳机盒换成参考图里的陶土盆多肉。
+      保留她的脸、头发、橄榄绿 T 恤、手势、说话、影棚、灯光、机位和声音。
+      只换她手里的东西，其他一切照原视频。
+  - id: p-video-pruna-skills-010
+    title: "Repaint only the SUV body"
+    title_zh: "只改 SUV 的车漆"
+    category: remix
+    styles: [photoreal]
+    techniques: []
+    note: "'Change only X. Preserve ...' keeps glass, reflections and camera untouched."
+    note_zh: "“只改 X，其余保留”能守住玻璃、反光和运镜。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L47"
+    clip: {"video": "https://huggingface.co/datasets/pruna-test/documentation-media/resolve/e44745686f3074edb2d05093df969af5b848047f/prompt_guide/p-video-edit/automotive/auto_colorway/output_compressed.mp4", "poster": "https://huggingface.co/datasets/pruna-test/documentation-media/resolve/e44745686f3074edb2d05093df969af5b848047f/prompt_guide/p-video-edit/automotive/auto_colorway/poster.jpeg", "from": "https://docs.pruna.ai/en/stable/docs_pruna_endpoints/performance_models/p-video-edit.html", "license": "Apache-2.0"}
+    prompt: |-
+      Change only the SUV body paint to deep metallic red. Preserve the vehicle geometry, glass, trim, headlights, tires, reflections and shadows. Keep the environment, lighting and camera movement unchanged.
+    prompt_zh: |-
+      只把 SUV 的车漆改成深金属红。保留车身形状、玻璃、饰条、大灯、轮胎、反光和阴影。环境、光线和运镜都不变。
+  - id: p-video-pruna-skills-011
+    title: "Add a roof box from a reference image"
+    title_zh: "按参考图给车顶加行李箱"
+    category: remix
+    mode: video
+    styles: [photoreal]
+    techniques: [reference]
+    note: "Asks the added part to stay rigidly aligned while the camera moves."
+    note_zh: "要求新加的部件在运镜中始终固定对齐。"
+    url: "https://github.com/PrunaAI/pruna-skills/blob/1a69de9103def138809123e2390f8e8f615d5cc1/skills/guides/video-prompting/references/p-video-edit-prompting.md?plain=1#L59"
+    prompt: |-
+      Add the roof cargo box shown in the first reference to the SUV. Match its shape, matte-black material and proportions. Keep it rigidly attached and correctly aligned to the vehicle roof throughout the camera movement. Preserve the vehicle body, windows, trim, wheels, environment and lighting.
+    prompt_zh: |-
+      给 SUV 装上第一张参考图里的车顶行李箱。形状、哑光黑材质和比例都要一致。在整段运镜中牢牢固定在车顶、位置对齐。车身、车窗、饰条、车轮、环境和光线保持不变。

@@ -1,0 +1,37 @@
+model: wan
+source_name: "Wan 2.1 repository"
+source_url: https://github.com/Wan-Video/Wan2.1
+license: Apache-2.0
+license_url: https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt
+change_note: "Prompts copied unchanged from the README commands. Examples shared with Wan 2.2 are not repeated here. © the Wan team (Alibaba), Apache-2.0."
+change_note_zh: "提示词原样取自 README 里的命令；和 Wan 2.2 重复的示例不再收录。© Wan 团队（阿里巴巴），Apache-2.0。"
+prompts:
+  - id: wan-wan21-001
+    title: "Little blue bird takes off (first and last frame)"
+    title_zh: "小蓝鸟起飞（首尾帧）"
+    category: story
+    mode: image
+    styles: [cg3d]
+    techniques: [keyframes, camera]
+    note: "With both end frames given, the text only describes the flight in between and the low camera angle."
+    note_zh: "首尾两帧已经给定，文字只写中间怎么飞和仰拍机位。"
+    url: "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L433"
+    clip: {"video": "https://github.com/user-attachments/assets/d37c589f-4b0f-4aef-bbf8-be854bee78b2", "from": "https://github.com/huggingface/diffusers/pull/11353", "license": "not stated"}
+    prompt: |-
+      CG animation style, a small blue bird takes off from the ground, flapping its wings. The bird’s feathers are delicate, with a unique pattern on its chest. The background shows a blue sky with white clouds under bright sunshine. The camera follows the bird upward, capturing its flight and the vastness of the sky from a close-up, low-angle perspective.
+    prompt_zh: |-
+      CG 动画风格，一只蓝色小鸟从地面起飞，扇动翅膀。小鸟羽毛细腻，胸前有独特花纹。背景是蓝天白云，阳光明媚。镜头跟着小鸟向上移动，用近景仰视角拍下它的飞翔和天空的辽阔。
+  - id: wan-wan21-002
+    title: "Girl and a cartoon snake celebrate New Year"
+    title_zh: "穿红春服的女孩和卡通蛇过年"
+    category: social
+    mode: refs
+    styles: [cg3d]
+    techniques: [reference]
+    note: "A multi-reference prompt that joins both subjects in one action, then adds festive props and light."
+    note_zh: "多张参考图时，把两个主体串进同一个动作，再加节日布置和光线。"
+    url: "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md?plain=1#L518"
+    prompt: |-
+      在一个欢乐而充满节日气氛的场景中，穿着鲜艳红色春服的小女孩正与她的可爱卡通蛇嬉戏。她的春服上绣着金色吉祥图案，散发着喜庆的气息，脸上洋溢着灿烂的笑容。蛇身呈现出亮眼的绿色，形状圆润，宽大的眼睛让它显得既友善又幽默。小女孩欢快地用手轻轻抚摸着蛇的头部，共同享受着这温馨的时刻。周围五彩斑斓的灯笼和彩带装饰着环境，阳光透过洒在她们身上，营造出一个充满友爱与幸福的新年氛围。
+    prompt_en: |-
+      In a joyful scene filled with a festive atmosphere, a little girl in a bright red Spring Festival outfit is playing with her cute cartoon snake. Her Spring Festival outfit is embroidered with golden auspicious patterns, giving off a festive air, and her face is beaming with a radiant smile. The snake's body is an eye-catching green, round and plump in shape, and its wide eyes make it look both friendly and humorous. The little girl cheerfully and gently strokes the snake's head with her hand as they enjoy this heartwarming moment together. Colorful lanterns and ribbons decorate the surroundings, and sunlight streams through onto them, creating a New Year atmosphere full of affection and happiness.

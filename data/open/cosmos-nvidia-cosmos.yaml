@@ -1,0 +1,308 @@
+model: cosmos
+source_name: "NVIDIA Cosmos repository (Cosmos 3 skills)"
+source_url: https://github.com/NVIDIA/cosmos/tree/787c77f61626d47ed1c7a9be08655fe7287bad98/skills
+license: OpenMDW-1.1
+license_url: https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/LICENSE
+change_note: "Prompts copied unchanged from the Cosmos 3 skill assets. © 2026 NVIDIA Corporation & Affiliates, OpenMDW-1.1."
+change_note_zh: "提示词原样取自 Cosmos 3 技能的素材文件。© 2026 NVIDIA Corporation & Affiliates，OpenMDW-1.1。"
+prompts:
+  - id: cosmos-nvidia-cosmos-001
+    title: "Dashcam rockfall and emergency stop (JSON)"
+    title_zh: "行车记录仪拍到落石急刹（结构化 JSON）"
+    category: action
+    mode: image
+    styles: [photoreal, documentary]
+    techniques: [structured, timeline, camera, soundtrack, reference]
+    note: "Splits the first-frame scene into subjects, light, camera and timed actions, and writes the sound second by second."
+    note_zh: "把首帧场景拆成主体、光线、镜头和分段动作，连声音都按秒写。"
+    url: "https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-generate-media/assets/prompts/image2video/car_driving.json"
+    clip: {"video": "https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2vs_output.mp4", "poster": "https://huggingface.co/nvidia/Cosmos3-Super/resolve/db27758060060da6dce1ef468d6ff0f5275bb27d/assets/example_i2v_input.jpg", "from": "https://huggingface.co/nvidia/Cosmos3-Super", "license": "OpenMDW-1.1"}
+    prompt: |-
+      {
+          "subjects": [
+            {
+              "description": "A car (viewed from the driver's perspective/dashcam) traveling along a coastal mountain road. The vehicle's grey dashboard and windshield frame are visible at the bottom of the frame.",
+              "appearance_details": "Grey/dark interior dashboard, windshield wipers visible, clean windshield providing clear view of the road ahead",
+              "relationship": "Primary subject and point-of-view vehicle navigating the mountain road",
+              "location": "Bottom foreground, providing the POV perspective",
+              "relative_size": "Large within frame (dashboard occupies bottom portion)",
+              "orientation": "Facing forward along the road direction",
+              "pose": "",
+              "action": "Driving fast along the curved coastal road, then making a sudden emergency stop",
+              "state_changes": "Transitions from fast forward motion to abrupt deceleration and complete stop",
+              "clothing": "",
+              "expression": "",
+              "gender": "",
+              "age": "",
+              "skin_tone_and_texture": "",
+              "facial_features": "",
+              "number_of_subjects": 1,
+              "number_of_arms": 0,
+              "number_of_legs": 0
+            },
+            {
+              "description": "Falling rocks and debris from the steep rocky mountain cliff face, creating a landslide that tumbles down toward the road surface",
+              "appearance_details": "Grey and brown angular rocks of various sizes, accompanied by dust and smaller debris, mixed with displaced green vegetation",
+              "relationship": "Obstacle that forces the car to make an emergency stop",
+              "location": "Center and center-right of frame, falling from the mountain cliff face toward the road",
+              "relative_size": "Medium within frame, growing larger as rocks approach the road",
+              "orientation": "Falling downward from the cliff face",
+              "pose": "",
+              "action": "Tumbling and cascading down the steep rocky mountainside toward the road",
+              "state_changes": "Begins as small movement on the cliff face, escalates into a significant rockfall with dust cloud",
+              "clothing": "",
+              "expression": "",
+              "gender": "",
+              "age": "",
+              "skin_tone_and_texture": "",
+              "facial_features": "",
+              "number_of_subjects": 0,
+              "number_of_arms": 0,
+              "number_of_legs": 0
+            }
+          ],
+          "background_setting": "A dramatic coastal mountain highway carved along steep rocky cliffs. The road is a well-maintained two-lane highway with white dashed center lines, solid white edge lines, and raised reflective road markers. A metal guardrail runs along the right side protecting from a drop toward the ocean. The mountain rises steeply on the left with exposed grey and brown rock faces partially covered with lush green native vegetation including ferns and shrubs. The ocean is visible in the distance to the right under a partly cloudy blue sky. The road curves sharply to the left around the mountain headland.",
+          "lighting": {
+            "conditions": "Bright natural daylight with partly cloudy skies, strong ambient illumination",
+            "direction": "Top-lit and slightly front-lit from the sun positioned high in the sky",
+            "shadows": "Moderate shadows cast by the mountain cliff creating areas of shade on the road and vegetation, soft shadows from clouds",
+            "illumination_effect": "Bright, clear visibility with good contrast between the sunlit road surface and shaded mountain areas, natural coastal light"
+          },
+          "aesthetics": {
+            "composition": "Driver's POV/dashcam perspective with the road curving ahead as the central leading line, mountain dominating the upper-left portion, ocean visible to the right, dashboard framing the bottom",
+            "color_scheme": "Dominant greens from vegetation, grey-brown rocky cliff faces, dark grey asphalt road with white markings, blue sky and ocean, yellow warning sign providing accent color",
+            "mood_atmosphere": "Initially scenic and adventurous, transitioning to tense and dangerous as the landslide occurs",
+            "patterns": "Repeating metal guardrail posts along the right side, dashed center line markings, layered rock strata on the cliff face"
+          },
+          "cinematography": {
+            "camera_motion": "Forward-moving dashcam perspective with slight vibration from vehicle speed, sudden forward lurch during emergency braking",
+            "framing": "Wide shot from driver's POV through windshield",
+            "camera_angle": "Eye-level from driver's seated position",
+            "depth_of_field": "Deep",
+            "focus": "Road ahead and mountain cliff face in sharp focus",
+            "lens_focal_length": "Wide-angle (approximately 28-35mm equivalent)"
+          },
+          "style_medium": "Live-action video",
+          "artistic_style": "Realistic dashcam footage, dramatic documentary style",
+          "context": "Dashcam footage capturing a dangerous landslide event on a coastal mountain highway, requiring emergency driving maneuver",
+          "actions": [
+            {
+              "time": "0:00-0:03",
+              "description": "The car drives fast along the winding coastal mountain road, approaching the left curve with the road rushing beneath"
+            },
+            {
+              "time": "0:03-0:05",
+              "description": "Rocks begin to dislodge from the steep cliff face ahead, tumbling down with increasing intensity as a landslide develops, dust rising from impacts"
+            },
+            {
+              "time": "0:05-0:07",
+              "description": "The car makes a sudden emergency stop, the camera lurching forward from the deceleration as rocks and debris continue falling onto the road ahead"
+            }
+          ],
+          "text_and_signage_elements": [
+            {
+              "text": "Left curve arrow",
+              "category": "scene_sign",
+              "appearance": "Black arrow on yellow diamond-shaped warning sign, mounted on a metal pole",
+              "spatial_temporal": "Left side of road, visible from 0:00 and passing by as car moves forward",
+              "context": "Road warning sign indicating a sharp left curve ahead, standard highway signage"
+            }
+          ],
+          "segments": [
+            {
+              "segment_index": 0,
+              "time_range": "0:00-0:03",
+              "description": "The car speeds along the scenic coastal mountain highway, navigating the curve. The road surface rushes beneath, white lines blur slightly from speed, and the mountain looms ahead.",
+              "key_changes": "Road perspective shifts as car navigates the curve, passing the warning sign, guardrail moves in peripheral view",
+              "camera": "Forward-moving dashcam with slight road vibration, steady forward momentum"
+            },
+            {
+              "segment_index": 1,
+              "time_range": "0:03-0:05",
+              "description": "Rocks begin breaking loose from the cliff face ahead. Small stones first, then larger boulders cascade down the mountainside creating a growing dust cloud and debris field on and near the road.",
+              "key_changes": "Mountain transitions from static backdrop to active hazard, dust cloud forms, debris appears on road surface ahead",
+              "camera": "Still moving forward but beginning to slow, slight camera shake increases"
+            },
+            {
+              "segment_index": 2,
+              "time_range": "0:05-0:07",
+              "description": "The car performs an emergency stop. The camera pitches forward from sudden braking force. The vehicle comes to a complete halt with the landslide debris visible on the road ahead, dust still settling.",
+              "key_changes": "Rapid deceleration, camera lurches forward then settles, motion stops completely, dust and small rocks still visible falling",
+              "camera": "Abrupt forward pitch from braking, then stabilizes to static as vehicle stops"
+            }
+          ],
+          "transitions": [],
+          "temporal_caption": "The video begins with a dashcam view of a car driving fast along a scenic coastal mountain road, the asphalt rushing beneath and a sharp left curve sign visible on the left. The car navigates the curve at speed with the steep rocky cliff towering above and the ocean visible to the right. Around the 3-second mark, small rocks begin to dislodge from the cliff face ahead, quickly escalating into a significant rockfall with larger boulders tumbling down the mountainside and a dust cloud forming. By second 5, the driver reacts with emergency braking - the camera lurches forward dramatically from the sudden deceleration. The car comes to a complete stop by second 6-7, with the road ahead partially blocked by fallen rocks and debris, dust still settling in the air around the landslide zone.",
+          "audio_description": "Initially the sound of a car engine at moderate-high RPM and tire noise on asphalt with wind passing over the vehicle. Around second 3, the rumbling and cracking sounds of rocks breaking loose begin, growing louder with impacts of stones hitting the road surface and each other. Loud thuds and crashes as larger rocks land. At second 5, the sharp screech of tires braking hard on asphalt, followed by the settling sounds of smaller pebbles and dust, with distant rumbling of the remaining rockfall subsiding.",
+          "resolution": {
+            "W": 1280,
+            "H": 720
+          },
+          "aspect_ratio": "16,9",
+          "duration": "7s",
+          "fps": 24
+        }
+    prompt_zh: |-
+      {
+        "subjects": [
+          {
+            "description": "一辆汽车（从司机视角/行车记录仪看）行驶在沿海山路上。画面底部能看到车内灰色仪表台和挡风玻璃边框。",
+            "appearance_details": "灰色/深色内饰仪表台，能看到雨刮器，挡风玻璃干净，前方道路看得很清楚",
+            "relationship": "主要主体，也是视角所在的车，正沿山路行驶",
+            "location": "画面底部前景，提供第一人称视角",
+            "relative_size": "在画面中占比大（仪表台占了下方一部分）",
+            "orientation": "朝前，顺着道路方向",
+            "pose": "",
+            "action": "沿弯曲的海岸公路快速行驶，然后突然紧急刹车",
+            "state_changes": "从快速前进变成急减速，直到完全停下",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 1,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          },
+          {
+            "description": "陡峭岩石山崖上掉落的石块和碎屑，形成滑坡，朝路面滚下来",
+            "appearance_details": "大小不一的灰色和棕色棱角石块，夹着尘土和小碎石，还混着被带下来的绿色植物",
+            "relationship": "迫使汽车紧急刹车的障碍物",
+            "location": "画面中部和中右侧，从山崖面朝道路掉落",
+            "relative_size": "在画面中大小适中，石块越靠近路面显得越大",
+            "orientation": "从崖面向下坠落",
+            "pose": "",
+            "action": "沿陡峭的岩石山坡翻滚、倾泻到路上",
+            "state_changes": "开始只是崖面上的小动静，逐渐演变成扬起尘云的大落石",
+            "clothing": "",
+            "expression": "",
+            "gender": "",
+            "age": "",
+            "skin_tone_and_texture": "",
+            "facial_features": "",
+            "number_of_subjects": 0,
+            "number_of_arms": 0,
+            "number_of_legs": 0
+          }
+        ],
+        "background_setting": "一条沿陡峭岩壁开凿出来的壮观沿海山路。路是维护良好的双车道公路，有白色虚线中线、白色实线边线和凸起的反光道钉。右侧有金属护栏，挡住通向大海的陡坡。左边山体陡峭，露出的灰色和棕色岩面上部分覆盖着茂盛的本地绿植，包括蕨类和灌木。右边远处能看到大海，天空蓝色、多云。道路在山岬处向左急转。",
+        "lighting": {
+          "conditions": "明亮的自然日光，天空多云间晴，环境光充足",
+          "direction": "太阳高挂，光从顶部打下，略带正面光",
+          "shadows": "山崖投下中等强度的阴影，路面和植被有一部分在阴处，云层带来柔和阴影",
+          "illumination_effect": "能见度高、通透，阳光照亮的路面和背阴的山体对比清楚，自然的海岸光线"
+        },
+        "aesthetics": {
+          "composition": "司机视角/行车记录仪构图，弯向前方的道路是主引导线，山体占左上部分，右侧能看到大海，仪表台框住画面底部",
+          "color_scheme": "以植被的绿色、灰棕色岩壁、带白线的深灰沥青路、蓝天大海为主，黄色警示牌作点缀色",
+          "mood_atmosphere": "一开始风景好、有冒险感，落石发生后变得紧张危险",
+          "patterns": "右侧重复出现的金属护栏立柱、虚线中线标记、崖面上层叠的岩层"
+        },
+        "cinematography": {
+          "camera_motion": "向前行驶的行车记录仪视角，随车速轻微抖动，急刹时画面猛地前冲",
+          "framing": "透过挡风玻璃的司机视角广角镜头",
+          "camera_angle": "司机坐姿的平视高度",
+          "depth_of_field": "大景深",
+          "focus": "前方道路和山崖面清晰对焦",
+          "lens_focal_length": "广角（约等效 28-35mm）"
+        },
+        "style_medium": "实拍视频",
+        "artistic_style": "写实的行车记录仪画面，带戏剧感的纪实风格",
+        "context": "行车记录仪拍下沿海山路上一次危险的滑坡，需要紧急避险驾驶",
+        "actions": [
+          {
+            "time": "0:00-0:03",
+            "description": "汽车沿蜿蜒的沿海山路快速行驶，驶向左弯道，路面从车下飞快掠过"
+          },
+          {
+            "time": "0:03-0:05",
+            "description": "前方陡崖开始掉石头，随着滑坡发展越滚越猛，落地处扬起尘土"
+          },
+          {
+            "time": "0:05-0:07",
+            "description": "汽车突然紧急刹车，急减速让镜头往前一冲，石块和碎屑还在继续落到前方路面上"
+          }
+        ],
+        "text_and_signage_elements": [
+          {
+            "text": "左转弯箭头",
+            "category": "scene_sign",
+            "appearance": "黄色菱形警示牌上的黑色箭头，装在金属杆上",
+            "spatial_temporal": "路左侧，从 0:00 起可见，随汽车前进从旁掠过",
+            "context": "提示前方左急弯的道路警示牌，标准公路标志"
+          }
+        ],
+        "segments": [
+          {
+            "segment_index": 0,
+            "time_range": "0:00-0:03",
+            "description": "汽车沿风景如画的沿海山路疾驰过弯。路面在车下飞掠，白线因车速略微模糊，山体在前方逼近。",
+            "key_changes": "随汽车过弯，道路透视不断变化，掠过警示牌，护栏在视野边缘移动",
+            "camera": "向前行驶的行车记录仪，路面带来轻微抖动，前进势头平稳"
+          },
+          {
+            "segment_index": 1,
+            "time_range": "0:03-0:05",
+            "description": "前方崖面开始松动掉石。先是小石子，接着更大的石块顺着山坡滚落，在路上和路边形成越来越大的尘云和碎石带。",
+            "key_changes": "山体从静止的背景变成眼前的危险，尘云升起，前方路面出现碎石",
+            "camera": "车仍在前进但开始减速，画面抖动略微加强"
+          },
+          {
+            "segment_index": 2,
+            "time_range": "0:05-0:07",
+            "description": "汽车紧急刹停。急刹的力让镜头向前一栽。车完全停下，前方路上能看到滑坡碎石，尘土还没落定。",
+            "key_changes": "急剧减速，镜头猛地前冲后回稳，运动完全停止，尘土和小石子还在往下掉",
+            "camera": "刹车时镜头猛地前倾，车停稳后画面静止"
+          }
+        ],
+        "transitions": [],
+        "temporal_caption": "视频开头是行车记录仪画面：一辆车沿风景优美的沿海山路快速行驶，沥青路面在车下掠过，左侧能看到急左弯警示牌。汽车高速过弯，陡峭的岩壁耸立在上方，右边能看到大海。大约第 3 秒，前方崖面开始掉下小石子，很快演变成大规模落石，更大的石块顺山坡滚下，尘云升起。第 5 秒司机紧急刹车，急减速让镜头猛地向前一冲。第 6-7 秒车完全停下，前方道路被落石和碎屑部分堵住，滑坡区域的尘土还在空中飘。",
+        "audio_description": "一开始是发动机中高转速声、轮胎碾过沥青声和车顶掠过的风声。大约第 3 秒，石头松动的轰隆声和开裂声响起，石块砸到路面和互相撞击的声音越来越响。大石头落地发出沉闷的重响和撞击声。第 5 秒，轮胎急刹摩擦沥青发出尖锐啸叫，随后是小石子和尘土落定的声音，远处剩余落石的轰隆声逐渐平息。",
+        "resolution": {
+          "W": 1280,
+          "H": 720
+        },
+        "aspect_ratio": "16,9",
+        "duration": "7s",
+        "fps": 24
+      }
+  - id: cosmos-nvidia-cosmos-002
+    title: "Slow zoom onto a cliff lighthouse"
+    title_zh: "缓缓推向悬崖灯塔"
+    category: worlds
+    styles: [photoreal]
+    techniques: [camera]
+    note: "Only three facts: the shot angle, the sea under an overcast sky and one slow zoom target."
+    note_zh: "只交代机位、阴天的海面和一个慢推目标，简单好控。"
+    url: "https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/lighthouse.txt"
+    prompt: |-
+      Cinematic high-angle shot of a coastal lighthouse on a rugged cliff. The ocean ripples and shines under overcast light as the camera slowly zooms in on the red-roofed structure.
+    prompt_zh: |-
+      电影感的高角度镜头：崎岖悬崖上的一座海岸灯塔。阴天的光线下海面波光粼粼，镜头慢慢推向那座红顶建筑。
+  - id: cosmos-nvidia-cosmos-003
+    title: "Misty peak beyond still water"
+    title_zh: "静水尽头的雾中山峰"
+    category: worlds
+    styles: [photoreal]
+    techniques: []
+    note: "Orders the view from foreground water to hills to peak, so the depth reads clearly."
+    note_zh: "按前景水面、丘陵、山峰的顺序写，层次一下就出来。"
+    url: "https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/mountain.txt"
+    prompt: |-
+      A serene landscape video of a calm body of water in the foreground, leading up to rolling green pastoral hills and a prominent mountain peak partially shrouded in low-hanging fog under a moody, overcast gray sky.
+    prompt_zh: |-
+      一段宁静的风景视频：前景是平静的水面，往远处是起伏的绿色牧场丘陵和一座被低雾半遮的高耸山峰，天空阴沉灰暗、很有情绪。
+  - id: cosmos-nvidia-cosmos-004
+    title: "Twilight terrace with a solar canopy"
+    title_zh: "黄昏露台与太阳能顶棚"
+    category: worlds
+    styles: [photoreal]
+    techniques: []
+    note: "Names each architectural part precisely, which keeps the structure coherent."
+    note_zh: "把建筑部件一个个点名写清，结构更稳。"
+    url: "https://github.com/NVIDIA/cosmos/blob/787c77f61626d47ed1c7a9be08655fe7287bad98/skills/cosmos3-inference-action/assets/prompts/solar.txt"
+    prompt: |-
+      An architectural video of a modern elevated terrace at twilight, characterized by a large, intricate white geometric canopy supporting integrated solar panels, slatted wooden benches, and a unique cylindrical wooden seating pod, overlooking a distant campus.
+    prompt_zh: |-
+      一段建筑视频：黄昏时分的现代高架露台，特点是一座撑着一体化太阳能板的大型白色几何顶棚、木条长椅和一个独特的圆筒形木质休息舱，远处可以俯瞰一片园区。

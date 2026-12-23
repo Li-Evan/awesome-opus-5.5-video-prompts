@@ -39,4 +39,30 @@ Artificial Analysis lists 3.0 as built on MiniMax H3 and 2.5 on LTX-2.5. The pro
 
 [Official guide ↗](https://wiki.agnes-ai.com/en/docs/agnes-video-25) · [Agnes Video ↗](https://platform.agnes-ai.com)
 
+## Community cases (3)
+
+### 🎬 Stories and Short Films
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/agnesai_sapiens/status/2133860233831387460"><img src="https://pbs.twimg.com/amplify_video_thumb/2133860173068529664/img/7Po2YzBL1eKMX-1_?format=webp&amp;name=small" alt="A passing rain shower across Singapore" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agnesai_sapiens-387460">A passing rain shower across Singapore</a></b><br><sub>Agnes Video 3.0 Preview · @agnesai_sapiens · 🔖 2</sub><br>A 30-second short about home, set on a rainy day in Singapore: a red umbrella, a bus splashing through puddles, a food centre, coffee being poured, shophouses, a train, Marina Bay and an older couple by the water. Agnes 3.0 Pro directed it and Agnes Video 3.0 Preview generated the scenes.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 📜 History and Documentary
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/agnesai_sapiens/status/2072209311640522886"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2072209281613459456/pu/img/Z7h5R-jz7JRRBQb2?format=webp&amp;name=small" alt="Snow leopard springs off a frozen ridge" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agnesai_sapiens-522886">Snow leopard springs off a frozen ridge</a></b><br><sub>Agnes Video 2.5 Preview · @agnesai_sapiens · ♥ 17</sub><br>Close on a snow leopard&#x27;s amber eyes and frosted paw among lichen-covered rocks, then a long leap off a snowy ridge with blue mountains behind, and paws landing in powder snow. The clip ends on a promo card for the Agnes API.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 😂 Viral, Comedy and Effects
+
+<table>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/agnesai_sapiens/status/2070837389946200316"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2070837363920523264/pu/img/w5gVCSA3hhn6sJf0?format=webp&amp;name=small" alt="Two cats cook dinner in a home kitchen" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=agnesai_sapiens-200316">Two cats cook dinner in a home kitchen</a></b><br><sub>Agnes Video 2.5 Preview · @agnesai_sapiens · 🔖 2</sub><br>A vertical clip in which an orange tabby in a tomato-print apron stirs noodles beside a fluffy white cat, chops carrots with a kitchen knife and tastes the soup with its eyes shut. It ends on a promo card for the Agnes API.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

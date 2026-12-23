@@ -1,0 +1,152 @@
+entries:
+- id: higginswerx-801635
+  model: vivix
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Wild-haired puppet boy roams a moonlit miniature village
+  title_zh: 月夜微缩小镇里的定格风木偶男孩
+  url: https://x.com/higginswerx/status/2127943894893801635
+  author: higginswerx
+  author_name: Higginswerx
+  platform: x
+  date: '2026-12-02'
+  description: A blue-skinned puppet child appears on a steam train under a huge moon, then perches on a crooked rooftop near warmly lit windows. One picture from the Slinky model was animated in Vivix, which also supplied the sound; only the voice came from ElevenLabs.
+  description_zh: 蓝皮肤的木偶小孩先出现在大月亮下的蒸汽火车上，又坐到亮着暖窗的歪屋顶上。整支片子从 Slinky 模型生成的一张图出发，用 Vivix 做动画和声音，只有人声来自 ElevenLabs。
+  craft: One key image with a strong handmade style can anchor a miniature world for over a minute of generated shots.
+  craft_zh: 一张手工质感够强的关键图，就能撑起一分多钟的定格风微缩世界。
+  styles:
+  - stopmotion
+  - fantasy
+  techniques:
+  - reference
+  tools:
+  - elevenlabs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127943357167222784/img/oVBPeiy7DRUunptT.jpg
+    video: https://video.twimg.com/amplify_video/2127943357167222784/vid/avc1/480x270/64SYYQXYAXh2i2sn.mp4?tag=14
+    duration: 82
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2127943357167222784/vid/avc1/1280x720/OVyTJtWGVgMyOqz9.mp4?tag=14
+  metrics:
+    bookmarks: 2
+    likes: 11
+    views: 554
+- id: immichaelath-970339
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: refs
+  access: partial
+  title: Robot vacuum takes on a mess of Christmas wrapping
+  title_zh: 扫地机器人大战圣诞包装纸
+  url: https://x.com/ImMichaelaTH/status/2127830307998970339
+  author: ImMichaelaTH
+  author_name: Michaela Ternasky-Holland ✊🏽
+  platform: x
+  date: '2026-12-01'
+  description: 'A round cartoon robot vacuum charges into a living-room heap of torn wrapping, pops out wearing a ribbon and ends on a holiday greeting. The creator''s replies show the reference sheets, one example prompt and the budget: about 34 Vivix takes and some 6.5 hours for 25 seconds.'
+  description_zh: 圆滚滚的卡通扫地机器人一头扎进客厅里的碎包装纸堆，顶着丝带钻出来，最后打出节日祝福。作者在回复里晒出参考图、一段示例提示词和账单：Vivix 约生成 34 次，花了 6.5 小时左右，做出 25 秒成片。
+  craft: Settle the cartoon look with references before introducing first frames, and ask for no music to keep sound clean.
+  craft_zh: 先靠提示词和参考图把动画画风定住，再上首帧；提示词里写明不要配乐，声音更干净。
+  styles:
+  - illustration
+  - anime
+  techniques:
+  - reference
+  tools:
+  - gpt-image
+  - claude-app
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127828161333215233/img/LYkM0sEWgL2Ijn0g.jpg
+    video: https://video.twimg.com/amplify_video/2127828161333215233/vid/avc1/480x270/0w8Zc-KDMdjcrzBl.mp4?tag=14
+    duration: 25
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2127828161333215233/vid/avc1/1280x720/JlaoDcd1jeWDONhA.mp4?tag=14
+  metrics:
+    bookmarks: 1
+    likes: 3
+    views: 257
+- id: dustfinger2077-653712
+  model: vivix
+  version: '1.2'
+  category: story
+  mode: refs
+  access: none
+  title: Goblin sergeant grills an elf over Christmas crimes
+  title_zh: 地精警官审问闯祸的精灵和猴子
+  url: https://x.com/Dustfinger2077/status/2131413684320653712
+  author: Dustfinger2077
+  author_name: DUST
+  platform: x
+  date: '2026-12-11'
+  description: A handcuffed elf and her monkey Pickle are questioned by a ring-covered goblin sergeant about underage mulled wine and a prize gingerbread, ending on a riddle. Vivix W1.2 took image and audio references, and cheap takes let the creator run more than 50 at 2K.
+  description_zh: 戴着手铐的精灵姑娘和她的猴子 Pickle 被满手戒指的地精警官盘问：没满 200 岁就买热红酒，还祸害了得奖姜饼，最后以一个谜语收场。作者用 Vivix W1.2 配图片和音频参考，单条便宜，2K 下抽了 50 多条。
+  craft: Make a short voice sample for each character, for instance in ElevenLabs, and hand it to the video model as an audio reference.
+  craft_zh: 先给每个角色做一小段声音样本（比如用 ElevenLabs），当音频参考喂给视频模型。
+  styles:
+  - fantasy
+  - retro
+  techniques:
+  - dialogue
+  - reference
+  - multishot
+  tools:
+  - elevenlabs
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131413255453020160/img/r3Je360VMUY65_1T.jpg
+    video: https://video.twimg.com/amplify_video/2131413255453020160/vid/avc1/320x320/lwkd7Z73vY-K1XLp.mp4?tag=29
+    duration: 104
+    width: 1440
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2131413255453020160/vid/avc1/720x720/5pOsdZDpsO8PeYwg.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 42
+    likes: 278
+    views: 10224
+- id: yt-b1pdpbqcjhk
+  model: vivix
+  version: '1'
+  category: story
+  mode: refs
+  access: none
+  title: Zombie survival drama atop an unclimbable Arizona mesa
+  title_zh: 亚利桑那孤峰上的丧尸求生爱情片
+  url: https://www.youtube.com/watch?v=B1PDpbQcJHk
+  author: Scene Forge
+  handle: sceneforgescifi
+  author_name: Scene Forge
+  platform: youtube
+  date: '2026-11-05'
+  description: A 31-minute drama of a gyrocopter flyer and his partner, once an ER nurse, holding out on a sheer mesa after the dead rise. Reference pictures and Vivix W1 clips with generated voices were assembled in the creator's own app for about $25 all in.
+  description_zh: 31 分钟的剧情片：开旋翼机的男人和当过急诊护士的伴侣，在丧尸爆发后守着一座爬不上来的高台地。参考图和 Vivix W1 生成的带对白画面在作者自己的制片应用里拼成，总花费约 25 美元。
+  craft: Reuse the same character references across long dialogue scenes and let the video model voice them; video cost here was about $7.
+  craft_zh: 长对话戏反复用同一套角色参考图，声音让视频模型一起生成，这部片的视频费用只花了约 7 美元。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - dialogue
+  - multishot
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/B1PDpbQcJHk/maxresdefault.jpg
+    duration: 1895
+    width: 1920
+    height: 1080
+  note: The post also plugs a platform.
+  note_zh: 正文里顺带推广了一个平台。
+  metrics:
+    views: 236231

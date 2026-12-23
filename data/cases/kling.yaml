@@ -34,44 +34,6 @@ entries:
     bookmarks: 14934
     likes: 34786
     views: 3662628
-- id: ozansihay-009126
-  model: kling
-  version: '4.5'
-  category: worlds
-  mode: text
-  access: none
-  title: Ebru marbling paints a promo film for Turkey
-  title_zh: 用土耳其湿拓画拍国家宣传片
-  url: https://x.com/ozansihay/status/2133164375494009126
-  author: ozansihay
-  author_name: Ozan Sihay
-  platform: x
-  date: '2026-12-16'
-  description: 'A Turkey promo rendered as ebru marbling: the Maiden''s Tower floats on swirling blue, a comb drags red drops, and the film settles on a single tulip. One Kling 4.5 prompt made the 30 seconds, with an ElevenLabs voiceover.'
-  description_zh: 用土耳其传统湿拓画（ebru）拍国家宣传片：少女塔浮在流动的蓝色颜料上，梳子划过红色墨点，最后化成一朵郁金香。30 秒画面只用一段提示词让可灵 4.5 生成，旁白用 ElevenLabs。
-  craft: Paint every landmark on one living marbling surface and let the craft's own comb drive the closing transition.
-  craft_zh: 地标全画在同一块流动的湿拓画面上，再让这门手艺的梳子带出结尾转场。
-  styles:
-  - illustration
-  - surreal
-  techniques:
-  - transition
-  tools:
-  - elevenlabs
-  quality: 5
-  pick: true
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2133163630711414784/img/WzUqDx5RVxYNK-Az.jpg
-    video: https://video.twimg.com/amplify_video/2133163630711414784/vid/avc1/480x270/22PUifqoy0XCSyte.mp4?tag=29
-    duration: 30
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2133163630711414784/vid/avc1/1280x720/bvZPGeA_rhiYhX0Y.mp4?tag=29
-    dark: true
-  metrics:
-    bookmarks: 2081
-    likes: 6716
-    views: 337092
 - id: nbykos-107555
   model: kling
   version: '4.5'
@@ -179,42 +141,6 @@ entries:
     bookmarks: 2323
     likes: 4460
     views: 256034
-- id: axultan-711615
-  model: kling
-  version: '4.5'
-  category: action
-  mode: image
-  access: post
-  title: Water mage versus light mage in a night city
-  title_zh: 水与光两位法师的夜城对决
-  url: https://x.com/axultan/status/2132538020817711615
-  author: axultan
-  author_name: Axultan
-  platform: x
-  date: '2026-12-14'
-  description: 'A white-haired mage and a rival trade water and golden light around a lamplit square with a clock tower, above the manga pages that seeded the clip. The entire instruction to the agent was one line, quoted in the post: manga pages of the duel first, Kling animation second.'
-  description_zh: 钟楼广场的夜色路灯下，白发法师与对手用水流和金光对轰，下方同步展示生成它的漫画分格。给 Agent 的要求只有一句话（帖里有原文）：先画漫画打斗，再用可灵动起来。
-  craft: Name two contrasting powers and ask for manga pages before animation; one sentence is enough for a coherent duel.
-  craft_zh: 点明两种反差明显的能力，要求先画漫画再做动画，一句话就能得到连贯的对决。
-  styles:
-  - anime
-  - fantasy
-  techniques:
-  - reference
-  tools:
-  - higgsfield
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2132537932045291520/img/LR0jRJjb0T1qEZNq.jpg
-    video: https://video.twimg.com/amplify_video/2132537932045291520/vid/avc1/320x340/HSOI03KsYpUIUcKs.mp4?tag=29
-    duration: 30
-    width: 1920
-    height: 2050
-    video_hd: https://video.twimg.com/amplify_video/2132537932045291520/vid/avc1/720x768/d2_UbBn4mVPysWln.mp4?tag=29
-  metrics:
-    bookmarks: 1250
-    likes: 2184
-    views: 115418
 - id: yun_hdy-817912
   model: kling
   version: '4.5'
@@ -246,6 +172,8 @@ entries:
     width: 1888
     height: 1972
     video_hd: https://video.twimg.com/amplify_video/2133538190846001154/vid/avc1/720x752/ISTYoYNka2kmxXQC.mp4?tag=29
+  note: The post also plugs the creator's own app.
+  note_zh: 正文里顺带推广了作者自己的应用。
   metrics:
     bookmarks: 2310
     likes: 2171
@@ -419,6 +347,8 @@ entries:
     width: 1696
     height: 960
     video_hd: https://video.twimg.com/amplify_video/2133484563410382848/vid/avc1/1272x720/XPlqlyDTWygmu9kx.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 397
     likes: 580
@@ -450,49 +380,12 @@ entries:
     width: 1888
     height: 1072
     video_hd: https://video.twimg.com/amplify_video/2132072386019377152/vid/avc1/1268x720/SX8-UA3s8ggo_38V.mp4?tag=29
+  note: Posted under Kling's creator program, which gave early access.
+  note_zh: 作者是 Kling 创作者计划成员，靠它提前用上了这个版本。
   metrics:
     bookmarks: 287
     likes: 526
     views: 24384
-- id: dogukanbuilds-839746
-  model: kling
-  version: '4.5'
-  category: action
-  mode: refs
-  access: partial
-  title: Red-cape duel planned as 72 manga panels
-  title_zh: 72 格漫画分镜打出红披风决斗
-  url: https://x.com/dogukanbuilds/status/2134298961380839746
-  author: dogukanbuilds
-  author_name: DogukanE.
-  platform: x
-  date: '2026-12-19'
-  description: A red-caped fighter takes on a black shadow villain with white eyes, from moonlit rooftops to a sunset showdown, with a 72-panel storyboard tracking along below. Astra outlined the beats, GPT Image 2.6 on fal drew them for about 80 cents, and two panel sheets became the start and end images for Kling 4.5.
-  description_zh: 从月下屋顶打到夕阳下的决战，红披风角色对决白眼黑影反派，下方 72 格分镜随进度点亮。作者让 Astra 拆出情节节点，用 fal 上的 GPT Image 2.6 花约 0.8 美元画完分镜，再拼成两张图当可灵 4.5 的首尾帧。
-  craft: Approve a cheap panel storyboard before paying for video, then draft at 480p (45 seconds cost $2.21) before finals.
-  craft_zh: 先花小钱把分镜审定，再花钱出视频；出片先用 480p 打样，45 秒约 2.21 美元。
-  styles:
-  - anime
-  - fantasy
-  techniques:
-  - keyframes
-  - multishot
-  - reference
-  tools:
-  - gpt-image
-  - fal
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2134234532844875778/img/rAy9Jv7Rx_iDI4xG.jpg
-    video: https://video.twimg.com/amplify_video/2134234532844875778/vid/avc1/292x270/At6HZWmmD-1zdw_q.mp4?tag=29
-    duration: 43
-    width: 1888
-    height: 1736
-    video_hd: https://video.twimg.com/amplify_video/2134234532844875778/vid/avc1/782x720/YkIs-ngSuTU23Cu3.mp4?tag=29
-  metrics:
-    bookmarks: 591
-    likes: 485
-    views: 28533
 - id: techhalla-184617
   model: kling
   version: '4.5'
@@ -521,45 +414,12 @@ entries:
     width: 1920
     height: 1080
     video_hd: https://video.twimg.com/amplify_video/2131698407005679616/vid/avc1/1280x720/rAI8lQGlJn8vDQQQ.mp4?tag=29
+  note: Posted under Kling's creator program (#KlingAICPP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#KlingAICPP）。
   metrics:
     bookmarks: 113
     likes: 334
     views: 23859
-- id: tessmoro-113668
-  model: kling
-  version: '4.5'
-  category: action
-  mode: image
-  access: none
-  title: Two chain fighters take on a clock-faced monster
-  title_zh: 双人甩锁链围猎钟面怪物
-  url: https://x.com/tessmoro/status/2132619326587113668
-  author: tessmoro
-  author_name: Tess
-  platform: x
-  date: '2026-12-14'
-  description: Two dark-clad fighters team up with chains against a clock-faced, centipede-like monster, moving from a metro platform to a rooftop high above the city, where they lash its clock head down. GPT-6.3 Astra drew manga pages first, and a single prompt on Higgsfield's Kling 4.5 did the animation.
-  description_zh: 两名黑衣斗士联手甩锁链，对付一只钟表脸的蜈蚣状怪物，从地铁站台打到夜城高处的屋顶，死死缠住它的钟面脑袋。作者先让 GPT-6.3 Astra 画漫画页，再用一段提示词交给 Higgsfield 上的可灵 4.5 做成动画。
-  craft: Draw the manga pages first and hand them to the video model as the shot plan.
-  craft_zh: 先画好漫画页，当作分镜交给视频模型。
-  styles:
-  - anime
-  techniques:
-  - reference
-  tools:
-  - higgsfield
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2132618964643540992/img/Dk9VlGX6oxTHwj1-.jpg
-    video: https://video.twimg.com/amplify_video/2132618964643540992/vid/avc1/632x270/Ei9De7QdeE3OOW4f.mp4?tag=29
-    duration: 45
-    width: 2176
-    height: 928
-    video_hd: https://video.twimg.com/amplify_video/2132618964643540992/vid/avc1/1688x720/P1RKoStk4nl8dxsg.mp4?tag=29
-  metrics:
-    bookmarks: 94
-    likes: 314
-    views: 20688
 - id: muku_sns-338507
   model: kling
   version: '4.5'
@@ -636,21 +496,23 @@ entries:
     bookmarks: 157
     likes: 271
     views: 34765
+  also:
+  - seedance
 - id: hiromi_sound-094302
   model: kling
   version: '4.5'
   category: story
   mode: image
   access: none
-  title: Girl sprints through warm corridors in exaggerated perspective
-  title_zh: 暖光走廊里夸张透视的狂奔少女
+  title: Late girl sprints to school, then finds it's Sunday
+  title_zh: 迟到少女狂奔到校，才发现是星期天
   url: https://x.com/hiromi_sound/status/2132474192562094302
   author: hiromi_sound
   author_name: HIROMI🌸
   platform: x
   date: '2026-12-14'
-  description: A girl leaps out of bed beside a red alarm clock and tears along a wooden hallway and up a stairwell with streaking motion, with a close shot of red slippers in a shoe cabinet. It grew from one start image; a prompt written for 45 seconds was set to 30 by mistake and Kling 4.5 still fit the story in.
-  description_zh: 少女在红色闹钟旁从床上惊跳起来，沿木地板走廊狂奔、冲上楼梯，身后拖出长长的速度痕迹，还穿插了鞋柜里红拖鞋的特写。作者只给一张图，提示词原本按 45 秒写，误设成 30 秒，可灵 4.5 照样把故事讲完整了。
+  description: A girl jolts awake by a red alarm clock and races through her home, sunny streets and school halls in exaggerated perspective, stowing her red sneakers at the shoe cabinet, only for a calendar to reveal it is Sunday. It grew from one start image; a prompt written for 45 seconds was set to 30 by mistake and Kling 4.5 still fit the story in.
+  description_zh: 少女在红色闹钟旁惊醒，一路狂奔穿过家里走廊、阳光街道和学校楼道，在鞋柜换下红球鞋、冲进空教室，最后日历揭晓今天是星期天。作者只给一张图，提示词原本按 45 秒写，误设成 30 秒，可灵 4.5 照样把故事讲完整了。
   craft: Exaggerated perspective and motion smears sell speed even in an ordinary indoor dash.
   craft_zh: 夸张透视加拖影，普通的室内奔跑也能拍出速度感。
   styles:
@@ -856,8 +718,8 @@ entries:
   author_name: FELIX
   platform: x
   date: '2026-12-17'
-  description: A captioned walkthrough with its anime sword-fight result. The left half of one sheet holds the character and expressions, the right half the setting, and Kling 4.5 Preview takes the whole sheet as its opening image.
-  description_zh: 带字幕的小教程外加成品动画：一张图左边放角色和表情、右边放场景环境，整张图作为首帧交给可灵 4.5 Preview。
+  description: 'A captioned walkthrough with its anime sword-fight result: a nine-panel sheet holding character designs, the setting, motion guides, palette and opening shot goes into Kling 4.5 Preview as the first frame. The half-second that shows the board is then trimmed off.'
+  description_zh: 带字幕的小教程外加成品动画：一张九宫格拼板放着角色设定、场景、动作参考线、配色和开场镜头，整张作为首帧交给可灵 4.5 Preview。生成后再把开头停在拼板上的半秒剪掉。
   craft: Pack character and setting references into one board, upload it as the first frame and state plainly that it is not part of the film.
   craft_zh: 把角色和场景参考拼成一张图当首帧，并在提示词里说清这只是参考板，不是片中画面。
   styles:
@@ -987,6 +849,8 @@ entries:
     bookmarks: 59
     likes: 109
     views: 18075
+  also:
+  - seedance
 - id: curiousrefuge-667443
   model: kling
   version: '2.6'
@@ -1025,6 +889,8 @@ entries:
     bookmarks: 237
     likes: 407
     views: 24940
+  also:
+  - veo
 - id: buildbacknever-1qcoif5
   model: kling
   version: ''
@@ -1165,11 +1031,12 @@ entries:
     duration: 62
     width: 1080
     height: 1920
-    dark: true
   metrics:
     bookmarks: 3676
     likes: 17091
     views: 386198
+  also:
+  - seedance
 - id: bili-bv1hpuvz1edb
   model: kling
   version: '4.5'
@@ -1370,7 +1237,6 @@ entries:
     duration: 54
     width: 1440
     height: 1920
-    dark: true
   metrics:
     bookmarks: 1726
     likes: 1353
@@ -1382,7 +1248,7 @@ entries:
   mode: image
   access: partial
   title: Pool-float raccoon illustrates six Kling 3.0 tips
-  title_zh: 泳圈浣熊示范可灵3.0六个技巧
+  title_zh: 泳圈浣熊示范可灵 3.0 六个技巧
   url: https://www.bilibili.com/video/BV15BXHBHEU9/
   author: AI导演Henry
   author_name: AI导演Henry
@@ -1478,3 +1344,2285 @@ entries:
     bookmarks: 3
     likes: 7
     views: 1822
+- id: bili-bv1xamrz1eqy
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: 'Bold folk-art tale: a ghost reports the living'
+  title_zh: 浓彩线描怪谈：厉鬼反告活人
+  url: https://www.bilibili.com/video/BV1XAmRz1EQy/
+  author: Flicker2045
+  author_name: Flicker2045
+  platform: bilibili
+  date: '2026-12-17'
+  description: 'Episode three of an original folklore series: a childhood warning about something under the bed comes back decades later, when the ghost itself files a complaint about humans. Made with LibTV and tagged as Kling 4.5 Preview.'
+  description_zh: 原创剧集《万妖城怪谈》第三集：主角小时候说床下藏着鬼，没人当真；多年后反倒是那只鬼上门告状，嫌活人搅得它不得安宁。用 LibTV 制作，标注可灵 4.5 Preview。
+  craft: Flat saturated color, wiry ink lines and huge brush-lettered words give each beat a poster-like punch that reads instantly.
+  craft_zh: 大块饱和色配细墨线，关键动作直接砸出大字书法，每一拍都像海报一样一眼看懂。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  - dialogue
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1XAmRz1EQy/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/9f06e4c920006acc33ecef2297235c25939e0bcb.jpg@640w.webp
+    duration: 295
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 143619
+    likes: 511385
+    views: 6432863
+- id: bili-bv1szuaz1egb
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: One offhand word crowns a weasel god of wealth
+  title_zh: 一句戏言让黄鼠狼当上财神
+  url: https://www.bilibili.com/video/BV1SzUaz1EgB/
+  author: Flicker2045
+  author_name: Flicker2045
+  platform: bilibili
+  date: '2026-12-18'
+  description: 'Episode four of the creator''s Chinese folklore series: an offhand remark makes a weasel a god of wealth, and three days later the thunder god comes down to earth to find hundreds of new colleagues. Made with LibTV and tagged as Kling 4.5 Preview.'
+  description_zh: 《万妖城怪谈》第四集：男主一句无心话，竟让一只黄鼠狼当上了财神，三天后雷公下凡一瞧，才发现凭空多了几百号同僚。用 LibTV 制作，标注可灵 4.5 Preview。
+  craft: Flooding the frame with a single purple, crimson or gold field for supernatural beats separates magic from daily life without extra effects.
+  craft_zh: 神怪段落整屏换成紫、红、金的单一主色，不堆特效也能和日常戏拉开。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  - dialogue
+  quality: 5
+  watch_url: https://www.bilibili.com/video/BV1SzUaz1EgB/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/67bb11708c8fb3a03497803faa3246fec5eba902.jpg@640w.webp
+    duration: 300
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 103191
+    likes: 487563
+    views: 6707364
+- id: bili-bv1tfapzyepb
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: A boy buys a paper phone for grandma
+  title_zh: 孩子攒钱给奶奶买纸手机
+  url: https://www.bilibili.com/video/BV1tFApzYEPb/
+  author: WAI-你听
+  author_name: WAI-你听
+  platform: bilibili
+  date: '2026-03-20'
+  description: A Qingming Festival short about a child too young to grasp death who saves up for a cardboard phone to burn for the grandmother who raised him, and a shopkeeper who ends up helping. Tagged with Kling AI and TapNow.
+  description_zh: 清明题材的暖心短片：还不明白什么是离世的孩子，拿着零钱想给养大他的奶奶烧一部纸扎手机，店老板得知实情后追出去帮他了却心愿。标注可灵与 TapNow。
+  craft: Anchor the story on one handmade prop and return to it in close-up, so the emotion lands without exposition.
+  craft_zh: 整个故事盯住一件手作道具，反复给它特写，情绪不用解释就到位。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1tFApzYEPb/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/14195a512da4d1b75d6b976b5c80efe93ac53e99.jpg@640w.webp
+    duration: 301
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 55989
+    likes: 217033
+    views: 4627420
+- id: bili-bv1exuaz5efq
+  model: kling
+  version: '4.5'
+  category: action
+  mode: image
+  access: none
+  title: Ink-wash Erlang Shen battles amid crashing waves
+  title_zh: 水墨二郎神踏浪大战猴王
+  url: https://www.bilibili.com/video/BV1EXUAz5EFQ/
+  author: 龙腾呀ya
+  author_name: 龙腾呀ya
+  platform: bilibili
+  date: '2026-12-15'
+  description: Erlang Shen takes on the Monkey King amid crashing waves and clouds, drawn in a Chinese ink-and-line style. The creator ran it on Kling 4.5 Preview and says the result beat expectations.
+  description_zh: 二郎神与孙悟空在浪涛和云气间交手，整体是水墨加白描的国风画面。作者拿它试可灵 4.5 Preview，直言效果超出预期。
+  craft: Keep nearly everything in grey ink and mark characters with one or two restrained colors so fast action stays readable.
+  craft_zh: 整体只用灰墨，角色身上点一两处克制的颜色，打得再快也分得清谁是谁。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1EXUAz5EFQ/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/97041d6cc00228def4cfd25b3ddeeba3727c43a2.jpg@640w.webp
+    duration: 67
+    width: 1908
+    height: 1080
+  metrics:
+    bookmarks: 27224
+    likes: 102778
+    views: 1006142
+- id: bili-bv1f3utzjewb
+  model: kling
+  version: '4.5'
+  category: action
+  mode: image
+  access: none
+  title: Painterly Monkey King battles across amber skies
+  title_zh: 八分钟厚涂国风斗战胜佛
+  url: https://www.bilibili.com/video/BV1F3UtzJEwB/
+  author: 陶冶AI
+  author_name: 陶冶AI
+  platform: bilibili
+  date: '2026-12-18'
+  description: A solo creator's eight-minute animation casting the Monkey King as a fighter to the core, finished in about ten hours with GPT-6.3 Astra and Kling 4.5.
+  description_zh: 一个人花约十小时做出的 8 分钟国风动画，把孙悟空塑造成一路打到底的斗战胜佛；流程里用到 GPT-6.3 Astra 与可灵 4.5。
+  craft: A dusty amber palette and big silhouettes against glowing skies hold long fight sequences together from shot to shot.
+  craft_zh: 土黄色调配上逆着天光的大剪影，打戏再长、镜头再多，看着也是一个整体。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1F3UtzJEwB/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/0ee861962fbf000d32557fd7065704b63be2566c.jpg@640w.webp
+    duration: 473
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 35415
+    likes: 95451
+    views: 846334
+- id: bili-bv1mzukzbetk
+  model: kling
+  version: ''
+  category: social
+  mode: image
+  access: none
+  title: Anime ChatGPT and Claude spar over a proof
+  title_zh: 拟人 AI 少女为数学证明斗嘴
+  url: https://www.bilibili.com/video/BV1MZUKzBETk/
+  author: 卡斯蒂利亚的骑士
+  author_name: 卡斯蒂利亚的骑士
+  platform: bilibili
+  date: '2026-12-15'
+  description: A 46-second anime skit turns ChatGPT and Claude into two girls on a blank white shore, trading deadpan lines about a proof with a nod to the Riemann hypothesis. Tagged as made with Kling AI.
+  description_zh: 46 秒拟人小剧场：ChatGPT 和 Claude 变成两位动画少女，在空旷的白色水边一本正经地为证明抬杠，还扯上黎曼猜想。作者标注可灵。
+  craft: Reduce the background to two flat planes so all attention goes to faces and the timing of each line.
+  craft_zh: 背景只留两块纯色平面，注意力全落在表情和对白节奏上。
+  styles:
+  - anime
+  techniques:
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1MZUKzBETk/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/9bc30431a29306a47aa739b8caf463ef508e1c1f.jpg@640w.webp
+    duration: 46
+    width: 1280
+    height: 720
+  metrics:
+    bookmarks: 26179
+    likes: 52990
+    views: 487246
+- id: bili-bv1wtnh6qejn
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: American-style teen drama about swapped souls
+  title_zh: 美剧风校园灵魂互换番外
+  url: https://www.bilibili.com/video/BV1wTNh6qEJN/
+  author: Spongecake-
+  author_name: Spongecake-
+  platform: bilibili
+  date: '2026-07-15'
+  description: A side episode of the creator's soul-swap drama The Other Self, staged like an American high-school series with recurring characters sketching, eating and talking around campus. Tagged with Kling AI.
+  description_zh: 原创灵魂互换剧《The Other Self》的番外，拍成美式校园剧的样子，几个固定角色写生、吃饭、聊天。作者打了可灵标签。
+  craft: Soft daylight, shallow focus and small actions such as sketching or eating pasta sell realism better than spectacle.
+  craft_zh: 柔和日光、浅景深，再让角色画画、吃面，这类小动作比大场面更像真人剧。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1wTNh6qEJN/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/2e2c5174cbd3b726331886b71fe73dbbc63dc2e7.jpg@640w.webp
+    duration: 188
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 7902
+    likes: 40293
+    views: 465592
+- id: bili-bv1tznj6oe4u
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: A sunlit day among women in ancient China
+  title_zh: 古风少女采莲做伞的一天
+  url: https://www.bilibili.com/video/BV1tZnJ6oE4U/
+  author: 世界草稿WD
+  author_name: 世界草稿WD
+  platform: bilibili
+  date: '2026-10-19'
+  description: 'A plot-free slice of life in an imagined ancient China: young women harvest lotus, play, chase lambs, pick fruit and craft oil-paper umbrellas in soft green light. Tagged with Kling AI.'
+  description_zh: 没有剧情冲突的古风日常：几个姑娘摘莲蓬、抖空竹、追小羊、糊纸伞，光线清透。作者说这是想象出来的古代生活，打了可灵标签。
+  craft: Skip conflict and string together small shared chores in dappled backlight; the mood itself carries the piece.
+  craft_zh: 不设冲突，只把几件结伴做的小事串起来，靠斑驳逆光撑住氛围。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1tZnJ6oE4U/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/e8c575df36c5190fbf8c99b48346043104f5fffc.jpg@640w.webp
+    duration: 36
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 8679
+    likes: 36912
+    views: 230137
+- id: bili-bv1vvuvzieht
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Journey to the West in shifting painting styles
+  title_zh: 青绿与水墨交替的西游动画
+  url: https://www.bilibili.com/video/BV1vvUVziEht/
+  author: 爱神北海
+  author_name: 爱神北海
+  platform: bilibili
+  date: '2026-12-19'
+  description: 'An eight-minute Journey to the West animation: the creator says GPT-6.3 handled script, images, prompts and editing while Kling 4.5 Preview made the footage, finished in about three hours with almost no rerolls.'
+  description_zh: 8 分钟西游题材动画：作者称剧本、分段、出图、写提示词和剪辑都由 GPT-6.3 完成，画面交给可灵 4.5 Preview，约三小时出片，几乎不用重抽。
+  craft: Change painting tradition by scene, from blue-green landscape to ink to golden silk, while one story thread holds it together.
+  craft_zh: 按场景换画法，青绿山水、水墨、金色绢本轮着来，故事线不断就不显乱。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1vvUVziEht/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/896917aee2b2d9106faa1fa853f7bf29d6c33f11.jpg@640w.webp
+    duration: 487
+    width: 3862
+    height: 2160
+  metrics:
+    bookmarks: 13995
+    likes: 34426
+    views: 585936
+- id: bili-bv1bkns6eewz
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: A capybara courier explains space delivery rules
+  title_zh: 水豚外卖员的宇宙送餐守则
+  url: https://www.bilibili.com/video/BV1BkNs6EEWZ/
+  author: 最后讲述者
+  author_name: 最后讲述者
+  platform: bilibili
+  date: '2026-07-11'
+  description: 'A light side episode of an original sci-fi series: a capybara and its human partners run through delivery rules for couriering meals across the galaxy, from cockpit to alien jungle. Tagged with Kling AI.'
+  description_zh: 原创科幻系列的轻松番外：水豚搭档带着人类骑手，逐条讲跨星系送餐的规矩，画面从驾驶舱一路换到外星丛林。作者标注可灵。
+  craft: Break photoreal scenes with plain black rule cards; each card states a rule and the next shot pays off the gag.
+  craft_zh: 写实镜头之间插黑底守则字卡，字卡先立规矩，下一场就抖包袱。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1BkNs6EEWZ/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/3a7e27f008b80cf43f86b7e4d7420139c5b3a06d.jpg@640w.webp
+    duration: 231
+    width: 2558
+    height: 1440
+  metrics:
+    bookmarks: 3124
+    likes: 28659
+    views: 407786
+- id: bili-bv1qmofbzekf
+  model: kling
+  version: ''
+  category: history
+  mode: image
+  access: none
+  title: A famine-era father carries his children north
+  title_zh: 1944 年父亲挑着孩子闯关东
+  url: https://www.bilibili.com/video/BV1qmoFBzEkF/
+  author: 梦象AIGC
+  author_name: 梦象AIGC
+  platform: bilibili
+  date: '2026-04-19'
+  description: Set in famine-scarred Shandong in 1944, a father shoulders his children in baskets and heads for the northeast, making a brutal choice to stay alive. Tagged with Kling AI.
+  description_zh: 背景是 1944 年闹饥荒的山东：一位父亲挑起两个娃往东北逃，片子讲的是一个普通人为求活命做出的狠心决定。作者打了可灵标签。
+  craft: Overcast, muted color and weathered close-ups give staged history the weight of old documentary photographs.
+  craft_zh: 压低饱和的阴天色调配上风霜感脸部特写，历史场景有老照片般的分量。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1qmoFBzEkF/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/4820f5dd218db00469f59c4925029ae8a5c7604e.jpg@640w.webp
+    duration: 216
+    width: 3866
+    height: 2160
+  metrics:
+    bookmarks: 4390
+    likes: 27432
+    views: 70347
+- id: bili-bv1u3a967ebb
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Atlas finds a way out of holding the sky
+  title_zh: 扛天的阿特拉斯终于能下班
+  url: https://www.bilibili.com/video/BV1u3a967EBb/
+  author: Ryan冰汤圆
+  author_name: Ryan冰汤圆
+  platform: bilibili
+  date: '2026-10-01'
+  description: 'A Greek-myth comedy: Atlas, sentenced to prop up the sky forever, gets a visit from an axe-bearing figure who once split heaven from earth, and retirement gets complicated. Tagged with Kling AI.'
+  description_zh: 希腊神话喜剧：被罚永远扛天的阿特拉斯，等来一位提斧头、当年开天辟地的猛人，退休生活却没那么清净。作者打了可灵标签。
+  craft: Turn a cosmic burden into a household object, here the sky as a giant parasol, and the joke needs no explaining.
+  craft_zh: 把宏大神话落到日常物件上，苍穹变成一把大遮阳伞，笑点不用解释。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1u3a967EBb/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/18a53ddcba78663ee0fae3dcc71e27439acf19c2.jpg@640w.webp
+    duration: 116
+    width: 1440
+    height: 1080
+  metrics:
+    bookmarks: 5693
+    likes: 20014
+    views: 856687
+- id: bili-bv1xaulzkebz
+  model: kling
+  version: '4.5'
+  category: social
+  mode: image
+  access: none
+  title: Schoolboys' stick duel turns into anime battle spectacle
+  title_zh: 放学捡根木棍打出热血番大招
+  url: https://www.bilibili.com/video/BV1XAULzKEBz/
+  author: 编导叶小白
+  author_name: 编导叶小白
+  platform: bilibili
+  date: '2026-12-19'
+  description: An original anime comedy in which friends heading home come across a superb stick and treat it like a legendary weapon, complete with slash arcs and explosions. Generated with Kling 4.5 Preview through OiiOii AI.
+  description_zh: 原创动画短剧：几个少年在放学途中拾到一根好木棍，随即打得弧光乱闪、火花四射，活像热血番决战。借助 OiiOii AI，用可灵 4.5 预览版生成。
+  craft: Stage a tiny everyday moment with full battle-anime effects; the gap between the two is the joke.
+  craft_zh: 把芝麻小事按热血番决战来拍，反差本身就是笑点。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1XAULzKEBz/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/f24648315b8a9b065cf2263140e2acc62d56a963.jpg@640w.webp
+    duration: 48
+    width: 1776
+    height: 1164
+  metrics:
+    bookmarks: 1702
+    likes: 14801
+    views: 143559
+- id: bili-bv19w5y6seuu
+  model: kling
+  version: '3.0'
+  category: game
+  mode: image
+  access: none
+  title: Stylized teaser for original sci-fi game 8 LINK
+  title_zh: 原创游戏《8 LINK》赛博风预告
+  url: https://www.bilibili.com/video/BV19w5y6SEUU/
+  author: uni-rtst
+  author_name: uni-rtst
+  platform: bilibili
+  date: '2026-05-13'
+  description: Armed characters move over neon stairs and misty jungle walkways, cut with close-ups of glowing hardware, in a teaser for an original game. It was made to test Kling 3.0 in 4K, with audio by WAVOXY.
+  description_zh: 原创游戏的风格化预告：武装角色穿过霓虹阶梯和雾气丛林栈道，穿插发光装备特写。用来测试可灵 3.0 的 4K 表现，音频由 WAVOXY 制作。
+  craft: Cut between action and tight close-ups of labeled, glowing gear so an invented game world feels designed.
+  craft_zh: 动作镜头间插入带铭牌和发光细节的装备特写，虚构世界立刻有了设定感。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - multishot
+  - camera
+  - soundtrack
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV19w5y6SEUU/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/3222655d2a55e62927a697355a8b9ec7d4810e1e.jpg@640w.webp
+    duration: 142
+    width: 3840
+    height: 1628
+  metrics:
+    bookmarks: 2301
+    likes: 12232
+    views: 101736
+- id: bili-bv1kzuez3euq
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Red Hare's fate told in painterly Chinese animation
+  title_zh: 国风插画动画讲述赤兔马的结局
+  url: https://www.bilibili.com/video/BV1kZUez3EUq/
+  author: mixzoo
+  author_name: mixzoo
+  platform: bilibili
+  date: '2026-12-18'
+  description: A retelling of the end of Red Hare, the famous Three Kingdoms warhorse, moving from a red horse and foal in a flower field to a candlelit tent in richly colored flat illustration. Made while testing Kling 4.5.
+  description_zh: 讲三国名马赤兔的结局：从花丛中的红马与小马驹，到烛火营帐里的静夜，全片是色彩浓烈的平涂国风。作者用它测试可灵 4.5。
+  craft: Flat painterly shapes with a hot red against deep blue make one animal instantly read as the hero.
+  craft_zh: 大块平涂配红蓝强对比，让一匹马一眼就成了主角。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - multishot
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1kZUez3EUq/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/c666eb8572274e46d167fd42dcbe14394518745e.jpg@640w.webp
+    duration: 185
+    width: 1426
+    height: 1080
+  metrics:
+    bookmarks: 3656
+    likes: 11625
+    views: 91699
+- id: bili-bv1ro4z6derr
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Short-haired girl drifting through a glowing night city
+  title_zh: 夜色都市里独自发呆的短发女孩
+  url: https://www.bilibili.com/video/BV1ro4z6DErR/
+  author: 小王不AI干正事
+  author_name: 小王不AI干正事
+  platform: bilibili
+  date: '2026-11-06'
+  description: A mood piece that stays with one short-haired young woman on an overpass, a roadside railing and by a window while city lights blur behind her, in a look between anime and live action. Generated with Kling.
+  description_zh: 一支情绪短片：短发女孩在天桥上、护栏边、窗前独处，身后灯火化成光斑，画风介于动画和实拍之间。用可灵生成。
+  craft: Heavy bokeh and cool rim light seat a stylized character convincingly inside a photographic city.
+  craft_zh: 大虚化光斑加冷调轮廓光，让风格化人物融进实拍感的城市。
+  styles:
+  - anime
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1ro4z6DErR/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/61b5e7d6c6162a22c3f8e569f045819c82066d37.jpg@640w.webp
+    duration: 42
+    width: 1916
+    height: 1080
+  metrics:
+    bookmarks: 5718
+    likes: 11606
+    views: 78801
+- id: bili-bv14jctzoebt
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: AI models reimagined as angelic and armored figures
+  title_zh: AI 化身天使与战士的智械危机预告
+  url: https://www.bilibili.com/video/BV14jCTzoEbt/
+  author: 最后讲述者
+  author_name: 最后讲述者
+  platform: bilibili
+  date: '2026-12-06'
+  description: 'A cinematic teaser that casts AI models as characters in a machine uprising: an angelic figure cradling a logo-like emblem, an armored sword bearer and a spacefarer sharing the frame with a capybara. Made with Kling as a texture exercise that doubles as a preview of the next episode.'
+  description_zh: 把 AI 模型拟人化的电影感预告：托着徽记的天使、披甲持剑的角色，还有和水豚同框的太空船员接连登场。用可灵生成，作者说这是一次质感练习，顺带当下一期的预告。
+  craft: Borrow a published prompt skill to keep particle-rich, painterly lighting consistent across very different scenes.
+  craft_zh: 借用别人公开的提示词 Skill，让差别很大的场景保持一致的粒子光影质感。
+  styles:
+  - photoreal
+  - fantasy
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV14jCTzoEbt/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/5795201c75780a3c8fa35dfcd691778e89ba4f9a.jpg@640w.webp
+    duration: 94
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 969
+    likes: 7479
+    views: 139020
+- id: bili-bv1wlwtzve4c
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Warm retro mood film across bars and diners
+  title_zh: 暖调胶片质感短片《Sorgen》
+  url: https://www.bilibili.com/video/BV1wLwTzVE4C/
+  author: 90R2
+  author_name: 90R2
+  platform: bilibili
+  date: '2026-03-15'
+  description: An emotional short of sunlit close-ups, a phone call in a neon-lit bar and a quiet talk across a busy table, graded like old film. The maker, a photographer new to AI, reports four days of self-study and 16 hours of work, using Kling.
+  description_zh: 阳光下的特写、霓虹小馆里的电话和热闹餐桌边的对坐拼成情绪短片，色调像老胶片。作者是摄影出身，称只自学 AI 四天，熬了 16 小时用可灵做成。
+  craft: Amber grading, hazy light shafts and soft focus make generated portraits read like period cinema.
+  craft_zh: 琥珀色调、斜射光束和柔焦，让生成人像有老电影剧照味。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1wLwTzVE4C/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/bfea9cf0f4a20b7a145a37edd0865ee1491fae86.jpg@640w.webp
+    duration: 109
+    width: 1942
+    height: 1080
+  metrics:
+    bookmarks: 2480
+    likes: 6400
+    views: 28088
+- id: bili-bv1v33r6cemt
+  model: kling
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Sleeping aboard a vintage train gliding above clouds
+  title_zh: 星空列车卧铺里的治愈睡眠之旅
+  url: https://www.bilibili.com/video/BV1v33R6CEmt/
+  author: 木米Rach
+  author_name: 木米Rach
+  platform: bilibili
+  date: '2026-08-02'
+  description: A calm ambience piece in which a lamp-lit vintage carriage opens onto a glittering platform and a passenger sleeps beneath panoramic windows over clouds and starry sky. Generated with Kling.
+  description_zh: 安静的氛围视频：暖灯照亮的复古车厢停靠站台，乘客在弧形观景窗下熟睡，窗外是云海与星空。用可灵生成。
+  craft: Set warm interior lamps against a cold starry blue and a fantasy vehicle turns into a refuge.
+  craft_zh: 车内暖灯对上窗外冷蓝星空，幻想场景马上有了安全感。
+  styles:
+  - photoreal
+  - fantasy
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1v33R6CEmt/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/eeabec80f4f2b336172ea8617147bfa06951bc92.jpg@640w.webp
+    duration: 88
+    width: 2874
+    height: 2160
+  metrics:
+    bookmarks: 4555
+    likes: 5764
+    views: 98680
+- id: bili-bv1cmrwbqeaf
+  model: kling
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Colossal carved beasts emerging from a sea of clouds
+  title_zh: 云海中浮现的巨型雕纹异兽奇观
+  url: https://www.bilibili.com/video/BV1cMRWBqEaf/
+  author: 玖月AI_
+  author_name: 玖月AI_
+  platform: bilibili
+  date: '2026-05-06'
+  description: Surreal vistas of gigantic, intricately carved heads and a dragon rising out of clouds, with tiny figures on ledges for scale. It is the second episode of the creator's series, made with Kling.
+  description_zh: 超现实异界里，布满雕纹的巨首和巨龙从云海中探出，崖边的小人衬出骇人体量。是作者《云墟神宫》系列的第二集，用可灵生成。
+  craft: Set tiny silhouettes beside densely textured giants to make the scale land.
+  craft_zh: 在纹理密集的巨物旁放一两个小人影，体量感立刻成立。
+  styles:
+  - surreal
+  - fantasy
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1cMRWBqEaf/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/b3a4baae27345320279b1b743f1d6cfe1cd586a8.jpg@640w.webp
+    duration: 30
+    width: 3862
+    height: 2160
+  metrics:
+    bookmarks: 2321
+    likes: 4806
+    views: 92372
+- id: bili-bv1wd826sepx
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Little monkey disciple eats peaches beside his master
+  title_zh: 方寸山小猴徒弟陪师父吃桃
+  url: https://www.bilibili.com/video/BV1WD826SEPX/
+  author: 苏淮远
+  author_name: 苏淮远
+  platform: bilibili
+  date: '2026-08-22'
+  description: A gentle vignette on a misty mountain, where a small monkey in Taoist robes works through a plate of peaches while a white-bearded teacher sits under the tree. Generated with Kling.
+  description_zh: 云雾山间的温馨小品：穿道袍的小猴子对着一盘桃子啃得认真，白胡子师父坐在桃树下。用可灵生成。
+  craft: Soft overcast light and believable fur and fabric keep a mythic scene intimate.
+  craft_zh: 柔和阴天光配上可信的毛发与布料，让神话场景变得亲近。
+  styles:
+  - photoreal
+  - fantasy
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1WD826SEPX/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/61d61ea26c9cb0b4124820f80ec70a881fea75b9.jpg@640w.webp
+    duration: 17
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 734
+    likes: 4501
+    views: 129034
+- id: bili-bv1phmxzrenz
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Blue-eyed girl and vast skies open anime SEIRA
+  title_zh: 白发蓝瞳少女开场的动画《SEIRA》
+  url: https://www.bilibili.com/video/BV1pHmXzREnz/
+  author: AidenGuoai
+  author_name: AidenGuoai
+  platform: bilibili
+  date: '2026-12-17'
+  description: The opening of an original anime, trading close-ups of a pale-haired, blue-eyed girl and a dark-haired figure for wide, quiet skies. The creator credits Kling 4.5 together with Astra 6.3.
+  description_zh: 一部原创动画的开场：白发蓝眼少女与黑发身影的特写，和辽阔安静的天空交替出现。作者注明由可灵 4.5 配合 Astra 6.3 制作。
+  craft: A high-key, washed-blue palette and restrained close-ups hold the whole opening in one mood.
+  craft_zh: 淡蓝高调的色彩加克制的特写，让整段片头气质统一。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  quality: 5
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1pHmXzREnz/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/4043be39cc75c2171604027ab9d8b12db57e433b.jpg@640w.webp
+    duration: 131
+    width: 5064
+    height: 2160
+  metrics:
+    bookmarks: 3363
+    likes: 4479
+    views: 75583
+- id: bili-bv1qbem6hetk
+  model: kling
+  version: ''
+  category: history
+  mode: image
+  access: none
+  title: Song-dynasty Hangzhou unfolds line by line from verse
+  title_zh: 跟着《望海潮》词句游宋代杭州
+  url: https://www.bilibili.com/video/BV1qBem6HEtk/
+  author: 世界草稿WD
+  author_name: 世界草稿WD
+  platform: bilibili
+  date: '2026-09-18'
+  description: Liu Yong's classic poem about Hangzhou becomes a tour of the city, with aerial views of halls, lakes and a mounted procession crossing a causeway while its lines appear on screen. Generated with Kling.
+  description_zh: 把柳永笔下的杭州拍成一趟漫游：楼阁、湖面和长堤上的马队依次出现，原词同步打在画面上。用可灵生成。
+  craft: Treat each line of a poem as the brief for one establishing shot and print the line on screen.
+  craft_zh: 一句词对应一个大全景，再把原句打在画面上。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - camera
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1qBem6HEtk/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/1063f4314f23f5e8417c404c0d7e49f2c8a11f6e.jpg@640w.webp
+    duration: 41
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 2886
+    likes: 3552
+    views: 51055
+- id: bili-bv1muvhb9es2
+  model: kling
+  version: ''
+  category: social
+  mode: image
+  access: none
+  title: A kitten's snacks mysteriously vanish at home
+  title_zh: 小橘猫的零食不翼而飞
+  url: https://www.bilibili.com/video/BV1MUvhB9Es2/
+  author: 小猫吉妮
+  author_name: 小猫吉妮
+  platform: bilibili
+  date: '2025-12-30'
+  description: A photoreal cat short about an orange kitten, Ginny, whose snacks have gone missing, with more cats turning up around the home and balcony. Made with Kling.
+  description_zh: 写实风猫咪短片：橘猫吉妮发现零食不见了，家里和阳台上还有好几只猫陆续登场。用可灵制作。
+  craft: Clearly different coat patterns let viewers track each cat through a story with no human leads.
+  craft_zh: 每只猫花色差别明显，没有人类主角也能一眼认出谁是谁。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1MUvhB9Es2/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/1b08761e0d1638889101e740e1421bf6a5e1bdac.jpg@640w.webp
+    duration: 194
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 2811
+    likes: 2753
+    views: 665890
+- id: bili-bv1xfhy6tet8
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: First-person drama about paying to erase memories
+  title_zh: 第一视角：花钱删掉记忆的故事
+  url: https://www.bilibili.com/video/BV1xfHY6tEt8/
+  author: AIGC-Domy豆妹
+  author_name: AIGC-Domy豆妹
+  platform: bilibili
+  date: '2026-10-03'
+  description: A first-person drama about a service that erases memories for a fee, complete with a price board, a home with a cat and the question of whether habits survive. Made with Kling.
+  description_zh: 第一人称短片，讲一项收费删除记忆的服务：价目牌、家里的猫，还有「习惯会不会留下」的疑问。用可灵制作。
+  craft: Staying inside the character's eyes lets a familiar living room carry the sense that something is missing.
+  craft_zh: 全程主观视角，让熟悉的客厅自己透出「少了点什么」。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1xfHY6tEt8/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/b185f590db2fbc82fa9fe84eadc58cc3794c2f29.jpg@640w.webp
+    duration: 180
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 1437
+    likes: 2536
+    views: 25408
+- id: bili-bv1yfeg6xefn
+  model: kling
+  version: ''
+  category: social
+  mode: image
+  access: none
+  title: A toddler turns a supermarket into a quest
+  title_zh: 小娃把超市逛成了闯关游戏
+  url: https://www.bilibili.com/video/BV1yFeg6XEFn/
+  author: 向北-AI
+  author_name: 向北-AI
+  platform: bilibili
+  date: '2026-09-17'
+  description: A small child treats a grocery trip like a game mission, wandering past grain bins, seafood and snack aisles, with wide-angle close-ups played for laughs. Made with Kling.
+  description_zh: 小朋友把超市当成游戏副本，从杂粮柜逛到海鲜区和零食架，广角怼脸制造笑点。用可灵制作。
+  craft: A fisheye close-up of the child's face turns an ordinary grocery aisle into a comic beat.
+  craft_zh: 鱼眼广角怼脸拍表情，普通的超市货架边立刻有了笑点。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1yFeg6XEFn/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/eefd99d3b33f89f93b6918453a66e4cbc5b14176.jpg@640w.webp
+    duration: 67
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 414
+    likes: 2405
+    views: 786061
+- id: bili-bv1uvutzge1z
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Deep-space crew meets creatures on a megastructure planet
+  title_zh: 深空小队闯进巨构星遇外星生物
+  url: https://www.bilibili.com/video/BV1UvUTzGE1Z/
+  author: 凯文超有AI
+  author_name: 凯文超有AI
+  platform: bilibili
+  date: '2026-12-15'
+  description: 'An original space story: a crew travelling two million light years lands on a planet of colossal structures and meets alien life. Made with the Kling 4.5 preview.'
+  description_zh: 原创太空故事：飞越两百万光年的小队抵达一颗布满巨型结构的星球，撞上了外星生命。用可灵 4.5 预览版制作。
+  craft: One cold grey-green palette across ship, suits and caverns makes a long sci-fi sequence feel like one world.
+  craft_zh: 飞船、宇航服和洞穴统一用冷灰绿色调，长段落看着是同一个世界。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1UvUTzGE1Z/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/13c209e29498c0caca2b096c1b2fb475714f43d2.jpg@640w.webp
+    duration: 204
+    width: 1902
+    height: 1080
+  metrics:
+    bookmarks: 1195
+    likes: 2360
+    views: 153161
+- id: bili-bv1gqhn6be5n
+  model: kling
+  version: '4.0'
+  category: action
+  mode: image
+  access: none
+  title: Red-and-white mech holds off an invasion
+  title_zh: 红白机甲迎战入侵的敌军
+  url: https://www.bilibili.com/video/BV1GQHN6bE5n/
+  author: 鲲灵SpiritEyes-AI
+  author_name: 鲲灵SpiritEyes-AI
+  platform: bilibili
+  date: '2026-10-24'
+  description: A mech stands as humanity's last defence against attackers, cutting from cockpit views to close combat in a burning city. Made with Kling 4.0.
+  description_zh: 机甲作为人类最后的屏障迎战来犯之敌，从驾驶舱视角切到燃烧街头的肉搏。用可灵 4.0 制作。
+  craft: Alternating cockpit views with street-level impacts keeps a giant battle personal.
+  craft_zh: 驾驶舱主观镜头和街头撞击交替，大场面也有代入感。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1GQHN6bE5n/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/3ca2c00e13a5e49f444cce695dbc7a17952e83d0.jpg@640w.webp
+    duration: 81
+    width: 3862
+    height: 2160
+  metrics:
+    bookmarks: 360
+    likes: 1054
+    views: 2724
+- id: bili-bv1cmnr66ebb
+  model: kling
+  version: '4.0'
+  category: story
+  mode: image
+  access: none
+  title: Monochrome clay-style night scene in a cramped room
+  title_zh: 黑白黏土质感的深夜室内戏
+  url: https://www.bilibili.com/video/BV1CMnr66Ebb/
+  author: 机-丹尼尔-玛格
+  author_name: 机-丹尼尔-玛格
+  platform: bilibili
+  date: '2026-10-21'
+  description: A near-black monochrome scene styled like clay stop-motion, following a round-faced man in a small room with close-ups of his hands. Made with Kling 4.
+  description_zh: 近乎黑白的黏土定格风段落：圆脸男人在窄小房间里忙活，穿插双手特写。用可灵 4.0 制作。
+  craft: Near-monochrome grading with clay texture on skin and cloth sells the stop-motion illusion.
+  craft_zh: 压到近乎黑白，皮肤和布料保留黏土颗粒，定格错觉很可信。
+  styles:
+  - stopmotion
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1CMnr66Ebb/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/b69e619bbd9c4c9fc1fadccb9bb2151707b98171.jpg@640w.webp
+    duration: 46
+    width: 3862
+    height: 2160
+  metrics:
+    bookmarks: 991
+    likes: 1029
+    views: 11229
+- id: bili-bv1rh1yzfedy
+  model: kling
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Baroque fable about stealing the final brushstroke
+  title_zh: 巴洛克大厅里争抢最后一笔
+  url: https://www.bilibili.com/video/BV1rh1YzFEdY/
+  author: 洛蕾Gallery
+  author_name: 洛蕾Gallery
+  platform: bilibili
+  date: '2026-12-01'
+  description: A grotesque fable in a vast gilded hall, where a painter who has laboured for thirty days finds someone else eager to add the finishing stroke. Made with Kling.
+  description_zh: 金碧辉煌大厅里的怪诞寓言：画师苦画了三十天，别人却想来添最后一笔抢功。用可灵制作。
+  craft: A packed gallery of onlookers behind the easel raises the stakes of a single brushstroke.
+  craft_zh: 画架后面站满看客，让一笔之争也显得分量十足。
+  styles:
+  - surreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  pick: true
+  watch_url: https://www.bilibili.com/video/BV1rh1YzFEdY/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/59eae56f6f6e2a405a8d67df7311f5d611e602c8.jpg@640w.webp
+    duration: 129
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 576
+    likes: 811
+    views: 437071
+- id: bili-bv18han6sevu
+  model: kling
+  version: '4.0'
+  category: story
+  mode: image
+  access: none
+  title: A botched fringe and a blue-tiled summer pool
+  title_zh: 蓝色泳池边的青春夏日回忆
+  url: https://www.bilibili.com/video/BV18han6sEVU/
+  author: 任意张
+  author_name: 任意张
+  platform: bilibili
+  date: '2026-09-29'
+  description: A nostalgic short about summer and youth set around a blue-tiled pool, with a girl who has botched her own fringe and small clues hidden for a second watch. Made with Kling 4.0.
+  description_zh: 一支讲夏天和青春回忆的短片，蓝瓷砖泳池边有个剪坏刘海的女孩；作者还埋了些小线索，值得再看一遍。用可灵 4.0 制作。
+  craft: Cool tile blues against warm skin light give a memory piece a clean, nostalgic look.
+  craft_zh: 瓷砖的冷蓝衬着皮肤上的暖光，回忆感干净又统一。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV18han6sEVU/
+  media:
+    thumb: https://i1.hdslb.com/bfs/archive/84852c675c6c4a69541646efa0a2c007aeb5d6aa.jpg@640w.webp
+    duration: 89
+    width: 3840
+    height: 2160
+  metrics:
+    bookmarks: 718
+    likes: 789
+    views: 15711
+- id: bili-bv1beah63eud
+  model: kling
+  version: '4.0'
+  category: story
+  mode: refs
+  access: none
+  title: Widescreen suspense short about a spare body double
+  title_zh: 宽银幕悬疑短片《备用替身》
+  url: https://www.bilibili.com/video/BV1BeaH63Eud/
+  author: AI-Talk
+  author_name: AI-Talk
+  platform: bilibili
+  date: '2026-09-29'
+  description: A three-minute thriller in which a short-haired blonde woman is caught in a puzzle over who is real and who is the stand-in, told with spoken dialogue in 21:9. Made with Kling 4.0's all-reference mode during an early-access test.
+  description_zh: 约三分钟的悬疑短片：一位金色短发女子卷入「谁是真人、谁是替身」的谜团，全片带对白、21:9 画幅。创作者在提前内测时用可灵 4.0 全能参考制作。
+  craft: Holding one lead consistent across very different locations lets a thriller jump from a kitchen table to a crowd to a storeroom without losing the viewer.
+  craft_zh: 把主角长相稳住，悬疑片在餐桌、人群、储物间之间跳切，观众也不会跟丢。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - dialogue
+  quality: 4
+  watch_url: https://www.bilibili.com/video/BV1BeaH63Eud/
+  media:
+    thumb: https://i2.hdslb.com/bfs/archive/4973f8a8e51943deaa60c68d6d08cba7250c1d0e.jpg@640w.webp
+    duration: 175
+    width: 2528
+    height: 1080
+  metrics:
+    bookmarks: 340
+    likes: 577
+    views: 30284
+- id: aum3studios-1ym447u
+  model: kling
+  version: '4.5'
+  category: action
+  mode: image
+  access: none
+  title: Monochrome Manga Battle Grown from a Single Image
+  title_zh: 一张图生成的黑白漫画风打斗
+  url: https://www.reddit.com/r/aivideos/comments/1ym447u/kling_45_preview_is_quietly_the_best_and_cheapest/
+  author: aum3studios
+  author_name: aum3studios
+  platform: reddit
+  date: '2026-12-16'
+  description: A black-and-white fight between a skeletal figure and a towering long-limbed creature, driven by streaking speed lines and flashes of white. The creator says Kling 4.5 Preview grew it from one picture without the art style drifting.
+  description_zh: 黑白动画打斗：骷髅般的身影对上手脚细长的巨型怪物，配放射状速度线和白场闪切。作者称只给了 Kling 4.5 Preview 一张图，整段画风都没跑偏。
+  craft: Start from one strongly stylized still and let image-to-video carry a niche look across the whole sequence.
+  craft_zh: 先做一张画风足够鲜明的图，用图生视频把小众风格一路带到底。
+  styles:
+  - illustration
+  - anime
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/aivideos/comments/1ym447u/kling_45_preview_is_quietly_the_best_and_cheapest/
+  media:
+    thumb: https://external-preview.redd.it/bTF6dWtnZWNtdjdpMYq4LCEG9Ksz7JJfcNZW9i9XRRMnPOOtIFEVYUr5GJVW.png?format=pjpg&auto=webp&s=96aaa147fbde5b10277ac0110cf6ddd5809988da
+    video: https://v.redd.it/gc3mpvdcmv7i1/CMAF_360.mp4
+    duration: 30
+    width: 1280
+    height: 546
+    video_hd: https://v.redd.it/gc3mpvdcmv7i1/CMAF_720.mp4
+  metrics:
+    likes: 433
+- id: jayron2youtube-1yl3vzm
+  model: kling
+  version: '4.5'
+  category: story
+  mode: text
+  access: none
+  title: Cry-Wolf Fable Retold as Dark Animated Horror
+  title_zh: 《狼来了》改编的暗黑动画惊悚片
+  url: https://www.reddit.com/r/generativeAI/comments/1yl3vzm/the_boy_who_cried_wolf_with_kling_45/
+  author: JayRon2YouTube
+  author_name: JayRon2YouTube
+  platform: reddit
+  date: '2026-12-15'
+  description: 'The old fable about a false alarm becomes moody animated horror: a wolf-like monster looms over tiled restroom stalls, and a figure sprints toward bright windows framed by fangs. Made with Kling 4.5.'
+  description_zh: 把《狼来了》拍成阴郁的动画惊悚片：狼形怪物从瓷砖厕所的隔间上方逼近，还有一个人影朝着被尖牙包围的明亮窗户狂奔。用 Kling 4.5 生成。
+  craft: Separate story beats by palette, murky green for dread and bleached white for the chase.
+  craft_zh: 用色调分段落：先用压抑的墨绿铺垫恐惧，追逐时切成大片发白的画面。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - multishot
+  quality: 4
+  watch_url: https://www.reddit.com/r/generativeAI/comments/1yl3vzm/the_boy_who_cried_wolf_with_kling_45/
+  media:
+    thumb: https://external-preview.redd.it/emhoczc5dTNsbTdpMdkjXLTzfSqnp9csPyB_zq0TyGnxf8BLJ0YqbhlCxUQf.jpeg?format=pjpg&auto=webp&s=06c17d68b6f5135016605e914034f39b5f90bef8
+    video: https://v.redd.it/pv0k8h04lm7i1/CMAF_360.mp4
+    duration: 30
+    width: 1268
+    height: 720
+    video_hd: https://v.redd.it/pv0k8h04lm7i1/CMAF_720.mp4
+  metrics:
+    likes: 149
+- id: 0xbisc-231922
+  model: kling
+  version: '4.5'
+  category: action
+  mode: image
+  access: none
+  title: A boy chases a runaway coin through town
+  title_zh: 少年满街追一枚滚走的硬币
+  url: https://x.com/0xbisc/status/2132077891601231922
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-12-13'
+  description: 'A hand-drawn-style chase: a boy sprints, vaults rails and dives past an open manhole after a coin, seen through wide, warped angles. The creator, an early Kling 4.5 Preview tester, made the first frame and then got the whole clip in one unedited generation.'
+  description_zh: 手绘风追逐戏：少年为追一枚硬币一路狂奔、翻栏杆、飞身掠过敞开的下水道口，镜头是夸张的广角和鱼眼。作者抢先试用 Kling 4.5 Preview，先生成首帧，再一次生成出整段、没做任何剪辑。
+  craft: Low fisheye angles and a hand pushed huge into the foreground make a flat 2D style feel fast.
+  craft_zh: 超低机位加鱼眼，再把手放大顶到镜头前，平涂画风也能跑出速度感。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - camera
+  - multishot
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132077515493814272/img/Cb_xI-Pd3uqWLl5T.jpg
+    video: https://video.twimg.com/amplify_video/2132077515493814272/vid/avc1/474x270/Ip-KpPdddu0qlzJJ.mp4?tag=29
+    duration: 30
+    width: 1900
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2132077515493814272/vid/avc1/1266x720/FGpKHDt0JR1cALY7.mp4?tag=29
+  note: Posted under Kling's creator program (#KlingAICPP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#KlingAICPP）。
+  metrics:
+    bookmarks: 6164
+    likes: 14015
+    views: 8340720
+- id: halimalrasihi-557861
+  model: kling
+  version: '2.6'
+  category: story
+  mode: image
+  access: partial
+  title: Dinner dialogue cut from a nine-shot grid
+  title_zh: 九宫格机位图拼出一场餐桌对话
+  url: https://x.com/HalimAlrasihi/status/2000625768582557861
+  author: HalimAlrasihi
+  author_name: Halim Alrasihi
+  platform: x
+  date: '2025-12-15'
+  description: A dinner-table conversation plays below a 3x3 grid that highlights the current angle. Nano Banana Pro generated the different shot types and Kling 2.6 animated them with lip sync; the grid prompt is shared.
+  description_zh: 下方播放餐桌对话，上方的 3×3 九宫格同步标出当前机位。各种景别由 Nano Banana Pro 生成，再用 Kling 2.6 做成带口型的对话镜头，九宫格提示词也给了。
+  craft: Generate a 3x3 sheet of wides, over-the-shoulders and close-ups first, then animate each panel so coverage stays consistent.
+  craft_zh: 先用一张九宫格定好全景、过肩和特写，再逐格生成视频，对话戏的人物和机位就能保持一致。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  - reference
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2000608223565393939/img/KsIqATMyfX-_aCF8.jpg
+    video: https://video.twimg.com/amplify_video/2000608223565393939/vid/avc1/320x358/rdj9dd8MKLNRfuN6.mp4?tag=21
+    duration: 44
+    width: 1080
+    height: 1214
+    video_hd: https://video.twimg.com/amplify_video/2000608223565393939/vid/avc1/720x808/KLqtfINUk5-IiTNW.mp4?tag=21
+  metrics:
+    bookmarks: 3309
+    likes: 2360
+    views: 148767
+- id: aimikoda-259244
+  model: kling
+  version: '4.5'
+  category: remix
+  mode: video
+  access: none
+  title: Before-and-after repairs on a glitchy billiards clip
+  title_zh: 台球短片逐帧修瑕疵的前后对比
+  url: https://x.com/aimikoda/status/2133151459533259244
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-12-16'
+  description: A side-by-side breakdown shows a Kling 4.5 Preview clip getting sharper faces and jacket lines and a corrected 8 ball. The creator had GPT-6.3 Astra repair it frame by frame over several rounds, then upscaled the 480p source to 1080p.
+  description_zh: 左右对照展示台球短片的修复：糊掉的脸和外套变清晰，多画了一圈的 8 号球改回正常。原片由 Kling 4.5 Preview 生成，作者让 GPT-6.3 Astra 几轮逐帧修改，再把 480p 放大到 1080p。
+  craft: Call out concrete defects, such as a warped 8 ball or mushy faces, and have an agent repair those frames instead of rerolling the whole clip.
+  craft_zh: 把 8 号球画错、脸糊掉这类具体毛病挑出来，让 Agent 定点修帧，不用整段重抽。
+  styles:
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133151095576801280/img/fQ3VsFidqNbQrLiE.jpg
+    video: https://video.twimg.com/amplify_video/2133151095576801280/vid/avc1/480x270/T6H6piGnwb9BJAVz.mp4?tag=29
+    duration: 66
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133151095576801280/vid/avc1/1280x720/RF6eN-7WjiDU51Rz.mp4?tag=29
+  metrics:
+    bookmarks: 1849
+    likes: 2042
+    views: 104848
+- id: keshiaiart-034158
+  model: kling
+  version: '4.5'
+  category: music
+  mode: image
+  access: none
+  title: Anime girl and white cat dance on beat
+  title_zh: 少女抱着白猫踩点跳舞
+  url: https://x.com/keshiAIart/status/2134619838220034158
+  author: keshiAIart
+  author_name: keshi
+  platform: x
+  date: '2026-12-20'
+  description: On a soft white stage, a black-haired girl dances, steps and cuddles her white cat in time with a Suno track. The creator analyzed the song's tempo, then timed choreography and camera moves second by second for Kling 4.5 Preview image-to-video.
+  description_zh: 纯白场景里，黑长发少女跳舞、迈步、抱起白猫，动作踩着 Suno 的曲子。作者先分析歌曲 BPM，再按秒写好舞步和运镜，用 Kling 4.5 Preview 图生视频。
+  craft: Measure the song's BPM first and pin each move and camera change to beats in a second-by-second prompt, which keeps even image-to-video on tempo.
+  craft_zh: 先测出歌曲 BPM，把舞步和运镜按拍点写成逐秒时间轴，图生视频也能卡上节奏。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - timeline
+  - soundtrack
+  - reference
+  tools:
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134582907683631104/img/OzIOk4_fzP4fQhPw.jpg
+    video: https://video.twimg.com/amplify_video/2134582907683631104/vid/avc1/482x270/SEa1wRqTuaIUgd1p.mp4?tag=29
+    duration: 41
+    width: 2574
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2134582907683631104/vid/avc1/1286x720/w6DXT-kfw19XBWlm.mp4?tag=29
+  metrics:
+    bookmarks: 1337
+    likes: 2909
+    views: 373482
+- id: techhalla-997335
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: post
+  title: Stop-Motion Girl Sleds Ahead of a Snow Avalanche
+  title_zh: 定格动画：红衣女孩雪橇逃雪崩
+  url: https://x.com/techhalla/status/2132440401092997335
+  author: techhalla
+  author_name: TechHalla
+  platform: x
+  date: '2026-12-14'
+  description: 'A 45-second single generation from one starting image with an early-access Kling 4.5 Preview: the prompt asks for a layered cut-paper diorama, locks cast and props, and lays out 13 hard-cut shots.'
+  description_zh: 作者用抢先体验的可灵 4.5 Preview，从一张起始图一次生成 45 秒：提示词要求层叠剪纸的立体布景，锁定角色和道具，并安排了 13 个硬切镜头。
+  craft: Split the prompt into a world block and a locked cast-and-props block so one character survives many hard cuts.
+  craft_zh: 提示词分成「世界观」和「锁定的角色与道具」两块，连切十几个镜头人物也不走样。
+  styles:
+  - stopmotion
+  techniques:
+  - multishot
+  - structured
+  - reference
+  - timeline
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132439802586755072/img/LLI20puv1QwqocXu.jpg
+    video: https://video.twimg.com/amplify_video/2132439802586755072/vid/avc1/482x270/siOc0LWEiNj28yz8.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1072
+    video_hd: https://video.twimg.com/amplify_video/2132439802586755072/vid/avc1/1288x720/cMry8N9sXPrRXPjg.mp4?tag=29
+  metrics:
+    bookmarks: 1082
+    likes: 1070
+    views: 49037
+- id: keshiaiart-746328
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Eight Cat-Café Fans in Consistent Anime Illustration
+  title_zh: 爱逛猫咖的八位少女群像
+  url: https://x.com/keshiAIart/status/2133895397894746328
+  author: keshiAIart
+  author_name: keshi
+  platform: x
+  date: '2026-12-18'
+  description: A 45-second illustrated ensemble introduces eight girls who love cat cafés, cats at their side, and keeps every face and outfit steady across the group shots. Made with Kling 4.5 Preview.
+  description_zh: 45 秒的插画群像短片，出场八个爱逛猫咖的女孩和她们身边的猫，每个人的长相和穿搭在多次合影里都保持一致。用可灵 4.5 Preview 生成。
+  craft: Open on a full lineup, then regroup into pairs and trios so each design gets screen time without blurring together.
+  craft_zh: 先让全员站成一排亮相，再拆成两三人小组，每个角色都有镜头又不会串脸。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133892889847721984/img/1KDm83ouR0Xo8tvr.jpg
+    video: https://video.twimg.com/amplify_video/2133892889847721984/vid/avc1/474x270/ygQW5pM34OaT9yFB.mp4?tag=29
+    duration: 45
+    width: 2532
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2133892889847721984/vid/avc1/1266x720/f32qVgBJ-VQU-Ouo.mp4?tag=29
+  metrics:
+    bookmarks: 607
+    likes: 1971
+    views: 68799
+- id: 0xbisc-731640
+  model: kling
+  version: '3.0'
+  category: social
+  mode: image
+  access: partial
+  title: Pajama Guy Swaps Into Magazine-Style Outfit Cards
+  title_zh: 睡衣小哥换装变身穿搭卡片
+  url: https://x.com/0xbisc/status/2061804939601731640
+  author: 0xbisc
+  author_name: Latte
+  platform: x
+  date: '2026-06-02'
+  description: An illustrated young man in striped pajamas, under a low-battery icon, transforms into styled looks laid out with an itemized list of each piece. The creator paired Kling 3 with GPT Image 2.
+  description_zh: 插画小哥起初穿着条纹睡衣、头顶电量不足图标，随后换上一套套造型，旁边列出单品清单。用 GPT Image 2 加可灵 3 制作。
+  craft: Make the start and end stills first, then let those two frames spin the character once, swapping clothes only in profile.
+  craft_zh: 先做好首尾两张定妆版式图，再用首尾帧让人物原地转一圈，只在侧身时换衣服，变装就不穿帮。
+  styles:
+  - illustration
+  techniques:
+  - transition
+  - keyframes
+  - reference
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061803146381590528/img/GKe3nzgHI_PnrO-s.jpg
+    video: https://video.twimg.com/amplify_video/2061803146381590528/vid/avc1/320x426/0izaIywR5oL5ATC5.mp4?tag=27
+    duration: 15
+    width: 1080
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2061803146381590528/vid/avc1/720x960/9_xwLQQEQQ816XRJ.mp4?tag=27
+  metrics:
+    bookmarks: 846
+    likes: 866
+    views: 53411
+- id: blendibyl-283914
+  model: kling
+  version: '4.5'
+  category: action
+  mode: image
+  access: partial
+  title: Black-caped fighter battles a horned demon on grassland
+  title_zh: 黑斗篷战士草原大战长角魔物
+  url: https://x.com/BlendiByl/status/2132723961058283914
+  author: BlendiByl
+  author_name: Blendi
+  platform: x
+  date: '2026-12-15'
+  description: A 45-second anime battle pits a black-caped fighter against a horned demon cracked with glowing gold, across a sunlit meadow and up into the clouds. Kling 4.5 animated it from a Midjourney frame, and both prompts are in the replies.
+  description_zh: 45 秒动画打戏：披黑斗篷的战士与浑身金色裂纹的长角魔物，从晴空草原一路打上云端。首帧用 Midjourney 生成，再交给 Kling 4.5，两段提示词都在回复里。
+  craft: Design the start frame in Midjourney, then tell Kling to keep that art style while scripting the fight in timed beats that end in calm.
+  craft_zh: 首帧在 Midjourney 定好画风，再让 Kling 沿用这套设定、按时间段排打戏，最后以安静画面收尾。
+  styles:
+  - anime
+  - fantasy
+  techniques:
+  - reference
+  - timeline
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132723232629227520/img/NX0L1UmjeRIZdUtr.jpg
+    video: https://video.twimg.com/amplify_video/2132723232629227520/vid/avc1/482x270/97Q0feVvF__xsccs.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1072
+    video_hd: https://video.twimg.com/amplify_video/2132723232629227520/vid/avc1/1288x720/K0fu_CWj4XIfvis0.mp4?tag=29
+  metrics:
+    bookmarks: 470
+    likes: 1197
+    views: 62192
+- id: koldo2k-699739
+  model: kling
+  version: ''
+  category: worlds
+  mode: image
+  access: none
+  title: Dark silhouette surfs curling pink cloud waves
+  title_zh: 黑色人影在粉色云浪里冲浪
+  url: https://x.com/koldo2k/status/1986856809068699739
+  author: koldo2k
+  author_name: Koldo Huici
+  platform: x
+  date: '2025-11-07'
+  description: A vertical dreamscape where a black figure rides rolling tubes of pink cloud between rocky spires. Made with Midjourney, Kling and Suno, with the creator favoring free flow over prompt engineering.
+  description_zh: 竖屏梦境画面：黑色人影在卷起的粉色云浪与石峰间滑行。用 Midjourney、Kling 和 Suno 制作，作者说没有死抠提示词，让 AI 自由发挥。
+  craft: Shape clouds like breaking surf and a simple silhouette becomes a thrilling ride.
+  craft_zh: 把云塑造成浪的形状，一个简单剪影就有了冲浪大片感。
+  styles:
+  - surreal
+  - cg3d
+  techniques:
+  - vertical
+  tools:
+  - midjourney
+  - suno
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1986856687186141185/img/0zzGsQR5S3vksbGx.jpg
+    video: https://video.twimg.com/amplify_video/1986856687186141185/vid/avc1/320x398/lVx5wWZOUlyDgLol.mp4?tag=21
+    duration: 38
+    width: 1080
+    height: 1348
+    video_hd: https://video.twimg.com/amplify_video/1986856687186141185/vid/avc1/720x898/nDTyv0KuU29MgUOi.mp4?tag=21
+  metrics:
+    bookmarks: 343
+    likes: 1513
+    views: 74849
+- id: keshiaiart-529057
+  model: kling
+  version: '4.5'
+  category: showreel
+  mode: image
+  access: none
+  title: Watercolor characters and a black cat on parade
+  title_zh: 水彩风少女和黑猫结队前行
+  url: https://x.com/keshiAIart/status/2133171658609529057
+  author: keshiAIart
+  author_name: keshi
+  platform: x
+  date: '2026-12-16'
+  description: A cast of painted girls, a white-haired gentleman and a leaping black cat parade across a blank paper backdrop in a 45-second piece made with the Kling 4.5 preview.
+  description_zh: 45 秒短片里，一群水彩风少女、一位白发老先生和跃起的黑猫在留白纸面上结队而过，用 Kling 4.5 预览版制作。
+  craft: A plain paper background lets a large cast and delicate linework stay readable.
+  craft_zh: 背景大面积留白，角色再多、线条再细也看得清。
+  styles:
+  - illustration
+  - anime
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo.jpg
+    video: https://video.twimg.com/amplify_video/2132873782541115398/vid/avc1/480x270/r0dZ-FMB8DRgxE3l.mp4?tag=29
+    duration: 45
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2132873782541115398/vid/avc1/1280x720/ahMFrmxoKiabTHCM.mp4?tag=29
+  metrics:
+    bookmarks: 387
+    likes: 1339
+    views: 62629
+- id: artedeingenio-595582
+  model: kling
+  version: '2.6'
+  category: action
+  mode: text
+  access: post
+  title: Fighter leaps high platforms as a giant beast looms
+  title_zh: 斗士高台飞跃，巨兽迫在眼前
+  url: https://x.com/Artedeingenio/status/1999910501317595582
+  author: Artedeingenio
+  author_name: OscarAI
+  platform: x
+  date: '2025-12-13'
+  description: A fighter sprints and leaps across high platforms in a misty blue chasm while a huge creature looms through the dust. The full Kling 2.6 prompt is in the post.
+  description_zh: 斗士在冷蓝色深渊的高台间疾跑飞跃，庞然巨兽在烟尘中现身。帖子里有 Kling 2.6 完整提示词。
+  craft: Request brief mid-jump pose freezes and exaggerated arcs so fast action has readable beats.
+  craft_zh: 要求腾空瞬间短暂定格、动作弧线夸张，高速动作才有节奏。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1999910352629182467/img/qIeMqplWaKjT7WhU.jpg
+    video: https://video.twimg.com/amplify_video/1999910352629182467/vid/avc1/480x270/bhgtqdY9JLg7qiMs.mp4?tag=21
+    duration: 10
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1999910352629182467/vid/avc1/1280x720/fjgFnujLKSPNYLLb.mp4?tag=21
+  metrics:
+    bookmarks: 550
+    likes: 750
+    views: 138675
+- id: keshiaiart-747768
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Picture-book girl tracks down a fish-stealing cat
+  title_zh: 绘本风小女孩找偷鱼猫算账
+  url: https://x.com/keshiAIart/status/2134987410123747768
+  author: keshiAIart
+  author_name: keshi
+  platform: x
+  date: '2026-12-21'
+  description: A 45-second illustrated story follows a bob-haired child through an old Japanese town until she holds a fish skeleton up to a round white cat. Made with the Kling 4.5 preview.
+  description_zh: 45 秒绘本风小故事：蘑菇头小女孩穿过日式老街，最后举着一副鱼骨头站到圆滚滚的白猫面前。用 Kling 4.5 预览版制作。
+  craft: Tell one tiny, complete story in loose ink-and-wash and land it on a quiet visual punchline.
+  craft_zh: 用淡彩线描讲一个小而完整的故事，最后靠画面抖包袱。
+  styles:
+  - illustration
+  - anime
+  techniques:
+  - multishot
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134984212814168064/img/xxFXjbYweO6-LJfR.jpg
+    video: https://video.twimg.com/amplify_video/2134984212814168064/vid/avc1/482x270/YThbbCwOhmaCmJ8S.mp4?tag=29
+    duration: 45
+    width: 2574
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2134984212814168064/vid/avc1/1286x720/bv4KmeEsb1SG4G40.mp4?tag=29
+  metrics:
+    bookmarks: 311
+    likes: 1455
+    views: 36384
+- id: heydin_ai-952195
+  model: kling
+  version: '2.6'
+  category: story
+  mode: image
+  access: none
+  title: Sci-fi crew drama with consistent character voices
+  title_zh: 科幻对白戏：每个角色声音不串
+  url: https://x.com/heydin_ai/status/2007045986749952195
+  author: heydin_ai
+  author_name: Dinda Prasetyo
+  platform: x
+  date: '2026-01-02'
+  description: A dialogue test of Kling 2.6 native audio with Voice Control, which keeps custom voices steady. Base frames come from Midjourney, and characters were developed as 3×3 grids in Nano Banana Pro.
+  description_zh: 测试 Kling 2.6 原生音频加声音控制，让自定义音色前后一致；底图出自 Midjourney，角色在 Nano Banana Pro 里用 3×3 九宫格打磨。
+  craft: Explore each character as a 3×3 grid before animating, so you can iterate faster.
+  craft_zh: 动起来之前先用九宫格批量试角色，迭代快很多。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - dialogue
+  - reference
+  tools:
+  - midjourney
+  - nano-banana
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/G9p1zpHaoAE325Y.jpg
+    video: https://video.twimg.com/amplify_video/2007045507638829057/vid/avc1/482x270/3OIV49lYpFch-Gb2.mp4?tag=21
+    duration: 47
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2007045507638829057/vid/avc1/1286x720/vD1tEUYHYNh0p8Kp.mp4?tag=21
+  metrics:
+    bookmarks: 299
+    likes: 306
+    views: 105800
+- id: fabianstelzer-274981
+  model: kling
+  version: '2.6'
+  category: story
+  mode: image
+  access: post
+  title: Agent-made black-and-white film of hands and eyes
+  title_zh: 智能体自制黑白短片：手掌、旋梯与眼睛
+  url: https://x.com/fabianstelzer/status/1996551871239274981
+  author: fabianstelzer
+  author_name: fabian
+  platform: x
+  date: '2025-12-04'
+  description: A Glif agent running Claude 4.5 Sonnet planned and produced this monochrome art short on its own with Kling 2.6, starting from one style image and a brief that asked for a surprise.
+  description_zh: 接了 Claude 4.5 Sonnet 的 Glif 智能体拿到一张黑白风格图和一句“给我惊喜”，自己用 Kling 2.6 做完了这支艺术短片。
+  craft: Hand an agent one style image and a short open brief, then let it plan and generate the shots itself.
+  craft_zh: 只给智能体一张风格图和一句开放要求，让它自己拆镜头、出片。
+  styles:
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1996551689042599936/img/sDLy_N3_dmxdOfL3.jpg
+    video: https://video.twimg.com/amplify_video/1996551689042599936/vid/avc1/320x574/h4FV4MZVQon8xre_.mp4?tag=21
+    duration: 40
+    width: 1072
+    height: 1928
+    video_hd: https://video.twimg.com/amplify_video/1996551689042599936/vid/avc1/720x1294/Q11Yqw5K4pGjzygs.mp4?tag=21
+  metrics:
+    bookmarks: 270
+    likes: 269
+    views: 19087
+- id: esotericcofe-501775
+  model: kling
+  version: O1
+  category: remix
+  mode: video
+  access: post
+  title: Tram vanishes from street footage after three-word edit
+  title_zh: 一句话抹掉街拍里的有轨电车
+  url: https://x.com/EsotericCofe/status/1995569817760501775
+  author: EsotericCofe
+  author_name: Nucleus☕️
+  platform: x
+  date: '2025-12-01'
+  description: A side-by-side shows a passing tram removed from handheld street video by Kling O1, without drawing any mask. The whole instruction is just a few words.
+  description_zh: 左右对比：可灵 O1 把手持街拍里开过的有轨电车整个去掉，不用画蒙版，指令只有几个词。
+  craft: For object removal, a short plain instruction that names the object can be enough.
+  craft_zh: 要去掉画面里的东西，直接一句话点名就行。
+  styles:
+  - documentary
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1995569633026605061/img/CUci1TBu3OaqN7M4.jpg
+    video: https://video.twimg.com/amplify_video/1995569633026605061/vid/avc1/302x270/kVM8v2eVCkwvWMb4.mp4?tag=21
+    duration: 5
+    width: 2160
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/1995569633026605061/vid/avc1/810x720/sRXfOYN_c_WoEhQj.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 191
+    likes: 479
+    views: 35809
+- id: totaku_original-564323
+  model: kling
+  version: '2.0'
+  category: launch
+  mode: image
+  access: none
+  title: Monochrome product film for a made-up gaming mouse
+  title_zh: 虚构游戏鼠标的黑白质感广告
+  url: https://x.com/totaku_original/status/2057416683728564323
+  author: totaku_original
+  author_name: TOTAKU™
+  platform: x
+  date: '2026-05-21'
+  description: Stark macro shots of a knurled scroll wheel and glossy shell end on a clean brand card. This promo for an invented product used Kling 2.0, Hailuo, Nano Banana and Midjourney.
+  description_zh: 高反差黑白微距拍滚轮和机身，最后落在干净的品牌页上。这是一支虚构产品的宣传片，用到可灵 2.0、Hailuo、Nano Banana 和 Midjourney。
+  craft: Commit to strict black and white with macro framing so an invented product feels like a real print campaign.
+  craft_zh: 全片只用黑白加微距构图，虚构的产品也能拍出真广告的感觉。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - multishot
+  tools:
+  - midjourney
+  - nano-banana
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/HI1ouvFaoAAwE57.jpg
+    video: https://video.twimg.com/amplify_video/2057415530538213376/vid/avc1/480x270/UYvYUuckdZ64g4qs.mp4?tag=27
+    duration: 16
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2057415530538213376/vid/avc1/1280x720/Bu8N3QDIvcObOFEj.mp4?tag=27
+  metrics:
+    bookmarks: 200
+    likes: 401
+    views: 37672
+- id: henrydaubrez-639693
+  model: kling
+  version: '4.5'
+  category: story
+  mode: refs
+  access: none
+  title: Hunted Alice flees through a painterly underground Wonderland
+  title_zh: 地下仙境里被追猎的爱丽丝
+  url: https://x.com/henrydaubrez/status/2134326470193639693
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-19'
+  description: 'The opening episode of White Rabbit, an original take on Alice in Wonderland: a long-haired Alice runs along mesh catwalks deep underground, a slotted brass helmet fills the frame and she later clings to a huge red airship. Made with Kling 4.5; the creator says every reference goes onto a single plate image.'
+  description_zh: 原创系列《White Rabbit》第一集，重新演绎《爱丽丝梦游仙境》：长发的爱丽丝在地下世界的铁网栈道上奔逃，一顶开着横缝的黄铜头盔占满画面，后来她又扒在巨大的红色飞艇上。用 Kling 4.5 制作，作者说会把所有参考图拼在同一张图上。
+  craft: Composite every reference for a shot onto one plate image to get around a single-reference limit.
+  craft_zh: 把镜头需要的参考全拼到一张图里，绕开只能传一张参考图的限制。
+  styles:
+  - cg3d
+  - surreal
+  - fantasy
+  techniques:
+  - reference
+  - camera
+  - multishot
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HZ6mK0bbsAAlmMM.jpg
+    video: https://video.twimg.com/amplify_video/2134325978247909376/vid/avc1/474x270/1aqW76_8phNTkU1R.mp4?tag=29
+    duration: 41
+    width: 1888
+    height: 1072
+    video_hd: https://video.twimg.com/amplify_video/2134325978247909376/vid/avc1/1268x720/b8hqlVxpRw8paB9E.mp4?tag=29
+  metrics:
+    bookmarks: 25
+    likes: 90
+    views: 4691
+- id: gillesguerraz-472139
+  model: kling
+  version: '4.5'
+  category: social
+  mode: image
+  access: none
+  title: Grotesque heads with sculpted hair mug and talk
+  title_zh: 发型离奇的大头怪人开口说话
+  url: https://x.com/gillesguerraz/status/2132831180571472139
+  author: gillesguerraz
+  author_name: Gilles Guerraz
+  platform: x
+  date: '2026-12-15'
+  description: Puffy-faced characters with sculpted hairstyles grimace and speak against candy-coloured backdrops. Unable to use the LoRA behind the idea, the creator had ChatGPT reverse-engineer the look into prompts, then animated the portraits with Kling 4.5 Preview.
+  description_zh: 一群脸蛋浮肿、发型像雕塑的怪人在糖果色背景前挤眉弄眼、开口说话。作者用不了启发这个点子的那个 LoRA，就让 ChatGPT 反推出提示词，再用 Kling 4.5 Preview 让肖像动起来。
+  craft: If you cannot run a LoRA, have an LLM reverse-engineer prompts for it; much of the style may carry over through text alone.
+  craft_zh: 跑不了某个 LoRA 时，先让大模型帮你反推提示词，那种味道有不少靠文字就能做出来。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132830812005371904/img/QN-mQ85zeIGAAhmb.jpg
+    video: https://video.twimg.com/amplify_video/2132830812005371904/vid/avc1/320x422/3MozZRGLVd1hAq7p.mp4?tag=29
+    duration: 33
+    width: 1248
+    height: 1648
+    video_hd: https://video.twimg.com/amplify_video/2132830812005371904/vid/avc1/720x950/4VYq4wpqCJN0leNy.mp4?tag=29
+  note: Posted under Kling's creator program (#KlingCPP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#KlingCPP）。
+  metrics:
+    bookmarks: 21
+    likes: 42
+    views: 1518
+- id: gillesguerraz-216523
+  model: kling
+  version: '4.5'
+  category: action
+  mode: text
+  access: post
+  title: Rodeo bull ride in shaky smash cuts
+  title_zh: 手持快剪拍出牛仔骑公牛
+  url: https://x.com/gillesguerraz/status/2131416055134216523
+  author: gillesguerraz
+  author_name: Gilles Guerraz
+  platform: x
+  date: '2026-12-11'
+  description: A rider clings to a bucking bull before a crowd, with quick cuts to an overhead view of churned dirt and a tight shot of the animal's eye. A one-line multishot prompt run in Kling 4.5 Preview during early access.
+  description_zh: 骑手在观众面前死死抓住狂跳的公牛，画面快速切到俯拍的泥地和牛眼特写。一句话多镜头提示词，用抢先体验的 Kling 4.5 Preview 生成。
+  craft: One line naming multishot, fast cuts, handheld shake and motion blur can be enough for a tense sports sequence.
+  craft_zh: 一句话点明多镜头、快切、手持晃动和运动模糊，就能出紧张的竞技场面。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131401770446303232/img/glu3CK7kx3vUhBn0.jpg
+    video: https://video.twimg.com/amplify_video/2131401770446303232/vid/avc1/540x270/6z06de_06-q_qnpL.mp4?tag=29
+    duration: 10
+    width: 2016
+    height: 1008
+    video_hd: https://video.twimg.com/amplify_video/2131401770446303232/vid/avc1/1440x720/ggWT-hQw8cY5OHgW.mp4?tag=29
+  note: Posted under Kling's creator program (#KlingAICPP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#KlingAICPP）。
+  metrics:
+    bookmarks: 17
+    likes: 49
+    views: 2132
+- id: henrydaubrez-990688
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Alice meets a sky of red-eyed balloons
+  title_zh: 爱丽丝落错飞艇，全城红眼盯着她
+  url: https://x.com/henrydaubrez/status/2134918016592990688
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-21'
+  description: In a painterly, mist-filled city, a blonde girl touches down on the wrong airship and red-eyed balloon faces turn to watch her. It continues the creator's White Rabbit series, which they say they have been pushing forward with Kling 4.5.
+  description_zh: 雾气弥漫的手绘风城市里，金发女孩落错了飞艇，满天红眼气球脸齐齐盯了过来。这是作者 White Rabbit 系列的后续，作者说最近一直靠 Kling 4.5 推进剧情。
+  craft: Let the red eyes, red lamps and the red blimp underfoot punch out of a blue-violet mist so the threat reads at a glance.
+  craft_zh: 用灰蓝紫的雾做底，只让红眼、红灯和脚下的红飞艇跳出来，被盯上的压迫感一眼就有。
+  styles:
+  - illustration
+  - surreal
+  techniques:
+  - camera
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HaDAPqDbMAAXE_u.jpg
+    video: https://video.twimg.com/amplify_video/2134917598634766336/vid/avc1/474x270/1shKyy4zhVmmIDlj.mp4?tag=29
+    duration: 44
+    width: 1888
+    height: 1072
+    video_hd: https://video.twimg.com/amplify_video/2134917598634766336/vid/avc1/1268x720/eeJjEiQFxyUSsNAV.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 38
+    views: 1889
+- id: dogukanbuilds-671840
+  model: kling
+  version: '4.5'
+  category: action
+  mode: text
+  access: partial
+  title: Ironworks Anime Duel Planned as a Manga Page
+  title_zh: 先画漫画分镜再生成的打斗动画
+  url: https://x.com/dogukanbuilds/status/2133698606393671840
+  author: dogukanbuilds
+  author_name: DogukanE.
+  platform: x
+  date: '2026-12-17'
+  description: Two fighters clash among molten iron and ice while small black-and-white storyboard panels mark each beat. The creator worked with Claude and got footage plus sound from the Kling 4.5 Preview model on Fal using one long text prompt; the manga sheet only helped planning.
+  description_zh: 两人在铁水与冰霜之间对打，下方的黑白分镜小图标出进行到哪一拍。作者用 Claude 和 Fal 上的 Kling 4.5 预览版，靠一段长文字提示词生成带声音的打斗；漫画分镜只给自己看，没喂给模型。
+  craft: Sketch the choreography on a manga sheet first, script it in timed shots, and make every hit move a body.
+  craft_zh: 先把打斗画成一页漫画检查招式，再按秒写分镜；每一击都得把人打飞，打不动人的招就删掉。
+  styles:
+  - anime
+  techniques:
+  - timeline
+  - multishot
+  - camera
+  - soundtrack
+  tools:
+  - fal
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133697901842866176/img/Mdh573O3AR_GhCAQ.jpg
+    video: https://video.twimg.com/amplify_video/2133697901842866176/vid/avc1/480x270/KUQq5U9mgMCXlbGM.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133697901842866176/vid/avc1/1280x720/0RxJtg34D3fwtxrV.mp4?tag=29
+  metrics:
+    bookmarks: 401
+    likes: 288
+    views: 13313
+- id: henrydaubrez-699135
+  model: kling
+  version: '4.5'
+  category: action
+  mode: text
+  access: none
+  title: Fox Warriors Battle Armored Birds in the Dark
+  title_zh: 狐狸战士夜战披甲巨鸟
+  url: https://x.com/henrydaubrez/status/2132710353347699135
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-15'
+  description: 'A stylized 3D war scene from the original MOLT world, shot handheld: a fox fighter faces an armed heron and diving raptors, a shield bursts and a cry rallies the troops. Made with Kling 4.5; the creator notes slight melting at top speed.'
+  description_zh: 原创世界观 MOLT 的黑堡之战，手持感镜头里，狐狸战士迎战持长兵的苍鹭和俯冲猛禽，盾牌崩碎、战吼集结。作者用 Kling 4.5 制作，坦言最快的几帧还会糊化变形。
+  craft: A restless handheld camera and a cold blue palette broken only by firelight keep a crowded melee readable.
+  craft_zh: 手持晃动加冷蓝基调，只留火光一点暖色，混战也看得清谁是谁。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - camera
+  - multishot
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HZjorpYaIAAHQof.jpg
+    video: https://video.twimg.com/amplify_video/2132710260112850944/vid/avc1/474x270/Qm5JgIYs8eq1mNTd.mp4?tag=29
+    duration: 40
+    width: 1888
+    height: 1072
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2132710260112850944/vid/avc1/1268x720/-dNqOx-T5yUMfNmH.mp4?tag=29
+  metrics:
+    bookmarks: 177
+    likes: 439
+    views: 23175
+- id: heyrobinai-975152
+  model: kling
+  version: '4.5'
+  category: action
+  mode: text
+  access: post
+  title: Rain-soaked rooftop sword duel in one 45-second take
+  title_zh: 雨夜屋顶刀光对决，45 秒一镜到底
+  url: https://x.com/heyrobinai/status/2133199020679975152
+  author: heyrobinai
+  author_name: Robin Delta
+  platform: x
+  date: '2026-12-16'
+  description: A silver-haired swordswoman battles a masked ronin across neon rooftops and a giant billboard in one unbroken cel-shaded shot from Kling 4.5 Preview, run on Arcads. The creator drafted at 480p before rendering 1080p and posted the whole prompt.
+  description_zh: 银发女剑客和戴面具的浪人在霓虹楼顶一路打到巨型广告牌上，是 Kling 4.5 Preview（在 Arcads 里）生成的赛璐珞风长镜头。作者先出 480p 草稿再渲 1080p，完整提示词就在帖里。
+  craft: Split a long take into timed beats, give each beat exactly one camera move and spell out the physics of hits, sparks and slides.
+  craft_zh: 把长镜头拆成带时间段的几拍，每拍只给一个运镜，再把撞击、火花、滑退这些物理细节写清楚。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - onetake
+  - timeline
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133198843579633664/img/0HexKGz6I1dTBYy-.jpg
+    video: https://video.twimg.com/amplify_video/2133198843579633664/vid/avc1/356x270/WiU7Zle-Xf6bjAIO.mp4?tag=29
+    duration: 45
+    width: 1648
+    height: 1248
+    video_hd: https://video.twimg.com/amplify_video/2133198843579633664/vid/avc1/950x720/Go7DT8wPK9wkaxfV.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 166
+    likes: 235
+    views: 10607
+- id: diplomeme-342795
+  model: kling
+  version: '4.0'
+  category: worlds
+  mode: text
+  access: post
+  title: Red-jacket traveler crosses Korea from day to night
+  title_zh: 红外套旅人从白天走进首尔夜色
+  url: https://x.com/Diplomeme/status/2105902453770342795
+  author: Diplomeme
+  author_name: ᴍᴜʀᴘʜʏ
+  platform: x
+  date: '2026-10-02'
+  description: One traveler in a red jacket moves from a fast train through Seoul streets and mountain lookouts to the city river at night. Kling 4.0 Flash made it from a long timed shot list that fixes the character, lenses and lighting.
+  description_zh: 穿红外套的旅人从高铁出发，走过首尔街头和山顶观景处，最后来到夜晚的江边。用可灵 4.0 Flash 生成，提示词按秒写分镜，并固定了人物、焦段和光线。
+  craft: Lock face and outfit once, then give every timed shot its own focal length and a motivated cut.
+  craft_zh: 开头一次锁死长相和穿搭，之后每段分镜单独写焦段和剪辑动机。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105901540355776512/img/R9SlK7d0Ox7aw0yv.jpg
+    video: https://video.twimg.com/amplify_video/2105901540355776512/vid/avc1/480x270/DBX7Ah9qk6P50Ci_.mp4?tag=29
+    duration: 20
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2105901540355776512/vid/avc1/1280x720/I1ucY0jSmZbL1MYF.mp4?tag=29
+  note: Posted under Kling's creator program (#KlingECP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#KlingECP）。
+  metrics:
+    bookmarks: 21
+    likes: 74
+    views: 3842
+- id: double_burger_2-288136
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: A runaway tangerine sends the last train skyward
+  title_zh: 一颗橘子滚走，末班车飞上夜空
+  url: https://x.com/double_burger_2/status/2133828344282288136
+  author: double_burger_2
+  author_name: Leo
+  platform: x
+  date: '2026-12-18'
+  description: On the last train, a tangerine rolls from a dozing woman's bag, she lunges after it, and the carriage tips into a flight through painted night clouds before the man beside her quietly puts the fruit back. Titled Last Train, it was made with Niji 8 and Kling 4.5.
+  description_zh: 末班车上，一颗橘子从打瞌睡的女生包里滚了出来，她扑过去追，车厢随即倾斜，飞进手绘的夜空云海；最后旁边的男生悄悄把橘子放回她包里。短片名叫《末班车》，用 Niji 8 和可灵 4.5 制作。
+  craft: 'Hang the story on one small prop: the tangerine sets off the flight and its return closes it, while a steady ochre-and-navy palette ties very different shots together.'
+  craft_zh: 用一个小道具串起故事：橘子滚出来引出飞天段落，放回包里收尾；赭黄配深蓝的固定色调，让差别很大的镜头仍像一个整体。
+  styles:
+  - illustration
+  - anime
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - midjourney
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133828221653417984/img/WR74b39QwIkpnt3-.jpg
+    video: https://video.twimg.com/amplify_video/2133828221653417984/vid/avc1/480x270/88Fxb2Di8SojEMqa.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133828221653417984/vid/avc1/1280x720/RgMLpgyGoF1Uwtbg.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 37
+    views: 2676
+- id: double_burger_2-236962
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: A girl's arm fades into line art on a train
+  title_zh: 列车上，她的手臂褪成了线稿
+  url: https://x.com/double_burger_2/status/2133430356112236962
+  author: double_burger_2
+  author_name: Leo
+  platform: x
+  date: '2026-12-17'
+  description: On a dusk train, a girl's hand is turning into bare line art until the young man opposite colours it back with his last orange crayon, and then his own arm starts to fade. The short, titled Fading, was made with Midjourney V9 and Kling 4.5.
+  description_zh: 黄昏的列车上，女孩的手正褪成线稿，对面的男生用最后一支橘色蜡笔把颜色补了回来，随后自己的手臂开始消失。这支动画短片名叫《褪色》，用 Midjourney V9 和可灵 4.5 制作。
+  craft: 'Turn loss into a drawing rule: a limb dropping from full colour to bare outline shows what is at stake at a glance.'
+  craft_zh: 用画法讲情绪：手臂从上好色的状态退回线稿，“正在消失”一眼就看懂。
+  styles:
+  - anime
+  - surreal
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2133403105186209792/img/-32GZBheEHBorkS8.jpg
+    video: https://video.twimg.com/amplify_video/2133403105186209792/vid/avc1/476x270/HS9r9ZFkkgWAh5WD.mp4?tag=29
+    duration: 40
+    width: 1908
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2133403105186209792/vid/avc1/1272x720/XOQ5VOGGomkOTgYZ.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 36
+    views: 2713
+- id: minchoi-755295
+  model: kling
+  version: '4.0'
+  category: ugc
+  mode: text
+  access: post
+  title: Brunch phone clip with a stolen pancake bite
+  title_zh: 早午餐随拍，松饼被姐妹偷吃一口
+  url: https://x.com/minchoi/status/2111471573395755295
+  author: minchoi
+  author_name: Min Choi
+  platform: x
+  date: '2026-10-17'
+  description: A 30-second unbroken phone clip of a young woman at a café table showing off her lemon pancakes and chatting with an off-camera sister, who sneaks a forkful. It opens the creator's thread of seven Kling 4.0 examples, prompt included.
+  description_zh: 30 秒一镜到底的手机视频：女生在咖啡馆晒柠檬松饼，和画外的姐妹聊天，还被对方偷偷叉走一口。这是作者 7 个 Kling 4.0 示例里的第一个，附完整提示词。
+  craft: Schedule small interruptions by the second in a long take, like food arriving or a stolen bite, so it feels unrehearsed.
+  craft_zh: 长镜头里按秒安排小插曲（服务员上菜、被偷吃一口），看起来就不像排练过。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - onetake
+  - timeline
+  - dialogue
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111468111576563712/img/MbzSebF2545VZc98.jpg
+    video: https://video.twimg.com/amplify_video/2111468111576563712/vid/avc1/320x568/vYvQktpUPTL5gRGG.mp4?tag=29
+    duration: 30
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2111468111576563712/vid/avc1/720x1280/ik2rzGxdL1hXq2y3.mp4?tag=29
+  metrics:
+    bookmarks: 397
+    likes: 263
+    views: 78607
+- id: diplomeme-250653
+  model: kling
+  version: '3.0'
+  category: story
+  mode: text
+  access: post
+  title: Gala arrival montage cut every two seconds
+  title_zh: 红毯盛典快剪：两秒换一个镜头
+  url: https://x.com/Diplomeme/status/2090136981112250653
+  author: Diplomeme
+  author_name: ᴍᴜʀᴘʜʏ
+  platform: x
+  date: '2026-08-19'
+  description: A gowned young woman climbs museum steps through paparazzi flashes, intercut with tight close-ups, fabric details and a grand overhead view of the staircase. Kling 3.0 from a shot-by-shot prompt with a cold, IMAX-blockbuster grade.
+  description_zh: 盛装女子踏上博物馆台阶，闪光灯中穿插脸部特写、裙摆细节和俯瞰大楼梯的全景。用 Kling 3.0 按分镜提示词生成，整体是冷调 IMAX 大片质感。
+  craft: Give every shot a fixed two-second slot with its own framing and camera move.
+  craft_zh: 每个镜头固定给两秒，景别和运镜分别写清楚。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090136537442988032/img/U7zhClDuLbFVMjwA.jpg
+    video: https://video.twimg.com/amplify_video/2090136537442988032/vid/avc1/480x270/hE2OBnC9eZ5VaqUy.mp4?tag=29
+    duration: 15
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2090136537442988032/vid/avc1/1280x720/2asH3r7kmcQtW0mx.mp4?tag=29
+  metrics:
+    bookmarks: 80
+    likes: 148
+    views: 9007
+- id: mayorkingai-930061
+  model: kling
+  version: '4.0'
+  category: story
+  mode: text
+  access: partial
+  title: Cantina boss erupts at courier in Spanish-language drama
+  title_zh: 墨西哥酒馆里老大对手下发飙的对白戏
+  url: https://x.com/MayorKingAI/status/2111902123520930061
+  author: MayorKingAI
+  author_name: MayorkingAI
+  platform: x
+  date: '2026-10-18'
+  description: A cantina boss goes from calm to furious as a courier explains a lost shipment, spoken in Mexican-accented Spanish with English subtitles. The long multi-shot Kling 4.0 prompt sits in the creator's reply.
+  description_zh: 酒馆后厅里，手下回来汇报货丢了，老大从不动声色到拍桌发火，对白是带墨西哥口音的西班牙语，配英文字幕。Kling 4.0 的长篇多镜头提示词放在作者的回复里。
+  craft: Framing tightens and silences lengthen shot by shot while the camera stays on one side of the table.
+  craft_zh: 景别随剧情升温逐步收紧、停顿越来越长，机位始终守在桌子同一侧。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  - camera
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111902083398172672/img/s1sOOwrVeJY0D4OM.jpg
+    video: https://video.twimg.com/amplify_video/2111902083398172672/vid/avc1/480x270/PE3P-6LF7ykgS1e-.mp4?tag=16
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2111902083398172672/vid/avc1/1280x720/pXfpo5FmEQfckv0e.mp4?tag=16
+  metrics:
+    bookmarks: 54
+    likes: 110
+    views: 6148
+- id: mayorkingai-432812
+  model: kling
+  version: '4.0'
+  category: story
+  mode: text
+  access: partial
+  title: Kitchen-table confession of a hidden job loss
+  title_zh: 深夜餐桌上，丈夫坦白早已失业
+  url: https://x.com/MayorKingAI/status/2111427300533432812
+  author: MayorKingAI
+  author_name: MayorkingAI
+  platform: x
+  date: '2026-10-17'
+  description: Late at night in a cramped kitchen, a husband admits he was fired back in June and has faked going to work since; his wife goes from disbelief to hurt to standing by him. Kling 4.0 made the 30-second reverse-angle dialogue scene from a detailed prompt shared in the replies.
+  description_zh: 深夜的小厨房里，丈夫坦白自己六月就被辞退、一直装着在上班；妻子从难以置信到难过，最后决定陪他扛。完整提示词放在回复里，由 Kling 4.0 生成这场 30 秒正反打对白戏。
+  craft: Keep the camera on one side of the table and one warm pendant lamp across every cut, and give the listener's reactions their own shots.
+  craft_zh: 机位始终留在桌子同一侧，全程只用一盏暖色吊灯打主光，听的人的反应也单独给镜头。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111427257587892224/img/kJtAdSehjlJwvIGX.jpg
+    video: https://video.twimg.com/amplify_video/2111427257587892224/vid/avc1/480x270/b6bih6aBWcg8ePzO.mp4?tag=16
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2111427257587892224/vid/avc1/1280x720/xY7-PLPb_KvOrO5B.mp4?tag=16
+  metrics:
+    bookmarks: 35
+    likes: 78
+    views: 5384
+- id: shikoba_86-099777
+  model: kling
+  version: '4.0'
+  category: remix
+  mode: video
+  access: partial
+  title: One park bench clip, re-edited several ways
+  title_zh: 同一段公园长椅视频的多种改法
+  url: https://x.com/shikoba_86/status/2111760132535099777
+  author: shikoba_86
+  author_name: Marco "Shikoba" Riccetti
+  platform: x
+  date: '2026-10-18'
+  description: From one generated park-bench scene, Kling 4.0 swaps the dog for another animal, turns summer into autumn and seats a new friend, keeping actions and dialogue in place. One pass even changes animal, season and jacket together, and the guide says each result was generated once.
+  description_zh: 以一段生成的公园长椅视频为原片，Kling 4.0 把狗换成别的动物、把夏天改成秋天、往长椅上加人，动作和对白都不变。有一版还同时改了动物、季节和外套，作者称每个结果都只生成了一次。
+  craft: State the change and ask for everything else to stay untouched; when several things must change, rework them all from the source clip in a single edit instead of stacking edits.
+  craft_zh: 写清要改什么、其余保持不变；要改好几处就拿原片一次改完，别一轮接一轮叠着改。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111759097963925504/img/1rc-Gi-tynThL4qA.jpg
+    video: https://video.twimg.com/amplify_video/2111759097963925504/vid/avc1/480x270/XNqqfzps4Zb-0v1k.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2111759097963925504/vid/avc1/1280x720/ufpZjStf1h4qzpTd.mp4?tag=29
+  metrics:
+    bookmarks: 31
+    likes: 53
+    views: 3903
+- id: aiwithbloodline-896801
+  model: kling
+  version: '4.0'
+  category: action
+  mode: image
+  access: post
+  title: A Lone Knight Holds the Fortress Gate
+  title_zh: 孤身骑士死守城堡大门
+  url: https://x.com/AiwithBloodline/status/2112796958045896801
+  author: AiwithBloodline
+  author_name: Dr Bloodline | AI
+  platform: x
+  date: '2026-10-21'
+  description: A knight in silver plate and a dark blue cloak watches soldiers advance through the dust, then fights them off at the gate. Made with Kling 4.0 from a character image and five-second beats.
+  description_zh: 身穿银甲、披深蓝斗篷的骑士看着敌兵穿过尘土逼近，随后在城门前与他们交手。用 Kling 4.0 配人物参考图，提示词按每 5 秒一段来写。
+  craft: Give each five-second block one action and name the gear that must stay identical throughout.
+  craft_zh: 每 5 秒只安排一段动作，并点名头盔、盾牌、披风这些全程不能变的装备。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - timeline
+  - reference
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112796465299124224/img/OLwN3JHIcXIQCMy0.jpg
+    video: https://video.twimg.com/amplify_video/2112796465299124224/vid/avc1/480x270/JzqDIIdRKZDWPnYn.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2112796465299124224/vid/avc1/1280x720/URTTA0CfuKXeOM6t.mp4?tag=29
+  note: Posted under Kling's creator program (#klingCPP).
+  note_zh: 作者是按 Kling 创作者计划发的这条（#klingCPP）。
+  metrics:
+    bookmarks: 3
+    likes: 52
+    views: 1510

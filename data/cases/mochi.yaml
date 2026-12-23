@@ -1,0 +1,96 @@
+entries:
+- id: genmoai-574990
+  model: mochi
+  version: 1 preview
+  category: launch
+  mode: text
+  access: none
+  title: Mochi 1 Preview Launch Reel
+  title_zh: Mochi 1 预览版发布合集
+  url: https://x.com/genmoai/status/1848762405779574990
+  author: genmoai
+  author_name: Genmo
+  platform: x
+  date: '2024-10-22'
+  description: 'A fast montage of separate photoreal clips: a fur-clad traveller on sea ice, a woman in red among lanterns, a swimmer with sharks, a lava crater, desert dunes, animals and a campfire. Genmo posted it as the launch reel for the open-source Mochi 1 preview.'
+  description_zh: 一连串写实短镜头：冰原上穿兽皮的旅人、红灯笼中的红裙女子、和鲨鱼一起游泳的人、火山口、沙丘、各种动物和一堆篝火。这是 Genmo 发布开源模型 Mochi 1 预览版时放出的合集。
+  craft: Give each short clip one clear subject and gentle motion; a montage of such shots shows range better than one crowded scene.
+  craft_zh: 每个短镜头只放一个主体、动作放缓，再剪在一起，比一个塞满的大场景更能看出模型能拍多少花样。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1848745801926795264/pu/img/ONMVPClUBWNoHmDu.jpg
+    video: https://video.twimg.com/ext_tw_video/1848745801926795264/pu/vid/avc1/480x270/7D3rZR7ix_gXZorJ.mp4?tag=14
+    duration: 51
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1848745801926795264/pu/vid/avc1/1280x720/LX300PFZJ9bxVMg6.mp4?tag=14
+  metrics:
+    bookmarks: 1640
+    likes: 3574
+    views: 1284878
+- id: genmoai-631833
+  model: mochi
+  version: 1 preview
+  category: social
+  mode: text
+  access: none
+  title: Crocheted Christmas Characters Dance in Snow
+  title_zh: 钩针圣诞小人在雪地跳舞
+  url: https://x.com/genmoai/status/1871809405865631833
+  author: genmoai
+  author_name: Genmo
+  platform: x
+  date: '2024-12-25'
+  description: Crochet-style elves, a Santa by a campfire, red-nosed reindeer, a white bear and a green doll in a Genmo sweater sway and dance on small holiday sets. Genmo posted it as a Christmas greeting made with Mochi.
+  description_zh: 毛线钩出来的小精灵、篝火旁的圣诞老人、红鼻子驯鹿、小白熊和穿 Genmo 毛衣的绿色小人，在迷你节日布景里扭动跳舞。这是 Genmo 用 Mochi 做的圣诞问候。
+  craft: One tactile material, here mostly knitted yarn, makes separately generated clips feel like a single set.
+  craft_zh: 全片基本统一用一种看得出纹理的材质（这里是毛线），分开生成的镜头就像同一套布景。
+  styles:
+  - stopmotion
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1871809107885449216/pu/img/C8VKwK-N5WDRfCsA.jpg
+    video: https://video.twimg.com/ext_tw_video/1871809107885449216/pu/vid/avc1/476x270/wSgNHGU9ltOvchNT.mp4?tag=14
+    duration: 52
+    width: 2544
+    height: 1440
+    video_hd: https://video.twimg.com/ext_tw_video/1871809107885449216/pu/vid/avc1/1272x720/1y1cjJT38hw01lXm.mp4?tag=14
+  metrics:
+    bookmarks: 1
+    likes: 28
+    views: 3724
+- id: yt-knj31gwchks
+  model: mochi
+  version: 1 preview
+  category: story
+  access: none
+  title: A Whole City Runs Home to Create
+  title_zh: 全城人狂奔回家搞创作
+  url: https://www.youtube.com/watch?v=KNJ31GwCHKs
+  author: AiFicFac
+  handle: aificfac
+  author_name: AiFicFac
+  platform: youtube
+  date: '2024-11-10'
+  description: Office workers, a police officer, a builder, a nurse and a waitress sprint through city streets until a crowd floods an avenue beneath a Genmo Mochi 1 card. AI Fiction Factory's short plays on the idea that everyone is rushing to make videos with the new model.
+  description_zh: 上班族、警察、工人、护士和服务员在街头狂奔，最后人潮塞满整条大街，打出 Genmo Mochi 1 字样。AI Fiction Factory 拿“大家都跑着去用新模型做视频”这个梗拍的短片。
+  craft: Repeat one action across very different people, so short unrelated clips read as one story building to a crowd.
+  craft_zh: 让身份各异的人做同一个动作（奔跑），零散短片就能串成一个越滚越大的故事。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg
+    duration: 51
+    width: 1920
+    height: 1080
+  metrics:
+    views: 492

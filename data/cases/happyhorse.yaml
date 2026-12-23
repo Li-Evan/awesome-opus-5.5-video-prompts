@@ -32,6 +32,8 @@ entries:
     width: 1920
     height: 1080
     video_hd: https://video.twimg.com/amplify_video/2071461251335757824/vid/avc1/1280x720/UKGijB3hNyy7JDo3.mp4?tag=28
+  note: Entered in Pollo AI's HappyHorse contest (#PolloHappyHorseChallenge).
+  note_zh: 这是参加 Pollo AI HappyHorse 挑战赛的作品（#PolloHappyHorseChallenge）。
   metrics:
     bookmarks: 14
     likes: 281
@@ -71,40 +73,6 @@ entries:
     bookmarks: 90
     likes: 189
     views: 86497
-- id: just_sharon7-816844
-  model: happyhorse
-  version: '1.0'
-  category: story
-  mode: text
-  access: post
-  title: Ants thank a girl with a living heart
-  title_zh: 蚂蚁排成爱心，答谢喂糖的小女孩
-  url: https://x.com/Just_sharon7/status/2049377314664816844
-  author: Just_sharon7
-  author_name: Sharon Riley
-  platform: x
-  date: '2026-04-29'
-  description: An ant finds candy and fetches the whole colony, and when a watching girl leaves more, the ants line up into a heart. Made with HappyHorse 1.0 on HIX AI, with the shot-by-shot prompt in the post.
-  description_zh: 微距小故事：蚂蚁发现糖果，叫来整队蚁群搬运；旁边的小女孩又放下一颗，蚂蚁们排成爱心道谢。用 HIX AI 上的 HappyHorse 1.0 生成，帖子里有逐镜头提示词。
-  craft: Start in extreme macro, then pull back to reveal who left the candy, turning a tiny action into a story beat.
-  craft_zh: 先用超微距拍蚂蚁，再拉远揭示放糖的人，一个小动作就有了故事转折。
-  styles:
-  - photoreal
-  techniques:
-  - multishot
-  - slowmo
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2049377271753113601/pu/img/bwdx736S8lQ_zOWm.jpg
-    video: https://video.twimg.com/ext_tw_video/2049377271753113601/pu/vid/avc1/480x270/l9IT9BtSeEOb4OWV.mp4?tag=19
-    duration: 15
-    width: 1280
-    height: 720
-    video_hd: https://video.twimg.com/ext_tw_video/2049377271753113601/pu/vid/avc1/1280x720/4pk0Z7mF9Q9gg_kE.mp4?tag=19
-  metrics:
-    bookmarks: 1
-    likes: 144
-    views: 24587
 - id: just_sharon7-436632
   model: happyhorse
   version: '1.1'
@@ -148,8 +116,8 @@ entries:
   access: post
   title: Wuxia heroine skims a karst river among petals
   title_zh: 红衣女侠踏水飞掠喀斯特河谷
-  url: https://x.com/liluocheng13/status/2099025919335874938
-  author: liluocheng13
+  url: https://x.com/Zidanstudio777/status/2099025919335874938
+  author: Zidanstudio777
   author_name: Zidan 子丹
   platform: x
   date: '2026-09-13'
@@ -208,6 +176,8 @@ entries:
     width: 1080
     height: 1440
     video_hd: https://video.twimg.com/amplify_video/2081763647085559808/vid/avc1/720x960/cRN4__N9n05VfFCb.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 17
     likes: 37
@@ -378,8 +348,211 @@ entries:
     duration: 104
     width: 2160
     height: 2880
-    dark: true
   metrics:
     bookmarks: 649
     likes: 231
     views: 2655
+- id: manualdeia-189432
+  model: happyhorse
+  version: '1.1'
+  category: story
+  mode: refs
+  access: partial
+  title: A boy faces giant machines in 90s anime style
+  title_zh: 90 年代日漫风少年决战机械巨兽
+  url: https://x.com/manualdeia/status/2128312086619189432
+  author: manualdeia
+  author_name: Manual de IA | AI Video Tests
+  platform: x
+  date: '2026-12-03'
+  description: Four 15-second scenes follow a boy with a homemade spear through a ruined coast, a flooded subway and a rooftop before he charges a towering machine. Happy Horse 1.1 animated them from GPT Image character art and opening frames, and the linked article walks through the process.
+  description_zh: 四段 15 秒的戏：少年提着自制长矛走过废墟海岸、淹水地铁和天台，最后冲向巨型机器。先用 GPT Image 2.6 出角色设定图和各场首帧，再交给 Happy Horse 1.1 按参考生成，配套长文讲了全过程。
+  craft: Paste one unchanged style block into every prompt, and approve character sheet, empty sets and opening frames as separate images.
+  craft_zh: 每条提示词原样贴同一段画风说明；角色图、空场景、首帧分开出图、分开确认。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - reference
+  - timeline
+  - multishot
+  - dialogue
+  tools:
+  - gpt-image
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2128311585680564224/img/RH3qb0iox_oFC-zo.jpg
+    video: https://video.twimg.com/amplify_video/2128311585680564224/vid/avc1/480x270/VyDluC4O9KZo4vLa.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2128311585680564224/vid/avc1/1280x720/lX2oFlVlJvwr2kbR.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    views: 607
+    likes: 0
+- id: diplomeme-575162
+  model: happyhorse
+  version: '1.1'
+  category: action
+  mode: text
+  access: none
+  title: Phone-style footage of pirates raiding a redcoat ship
+  title_zh: 手机随拍视角：海盗强攻英军战舰
+  url: https://x.com/Diplomeme/status/2087122563667575162
+  author: Diplomeme
+  author_name: ᴍᴜʀᴘʜʏ
+  platform: x
+  date: '2026-08-11'
+  description: Shaky handheld footage puts viewers in the thick of a pirate raid on a British warship, with cannon smoke, close fighting and officers at the rail watching the raiders pull away. The short runs just over a minute and was made with Happy Horse 1.1.
+  description_zh: 晃动的手持画面把人拽进海盗跳帮现场：炮烟弥漫、近身缠斗，军官扶着船舷望着海盗撤走。这支一分多钟的短片用 Happy Horse 1.1 生成。
+  craft: Give a period battle a raw phone-camera look; the mismatch makes it feel eyewitness.
+  craft_zh: 给风帆时代的海战套上手机随手拍的质感，这种反差让人像亲历现场。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087121144738697216/img/gdVXJaR9gHTH3Rdx.jpg
+    video: https://video.twimg.com/amplify_video/2087121144738697216/vid/avc1/480x270/W1C8ALdhNabiM_L0.mp4?tag=29
+    duration: 79
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2087121144738697216/vid/avc1/1280x720/pwhfSEb1Co2gbSF3.mp4?tag=29
+  metrics:
+    bookmarks: 7
+    likes: 86
+    views: 2597
+- id: gilangr90760584-725022
+  model: happyhorse
+  version: '1.1'
+  category: story
+  mode: text
+  access: none
+  title: The Last Canvas, a Golden Painterly Romance
+  title_zh: 《最后一幅画》金色油画感爱情短片
+  url: https://x.com/GilangR90760584/status/2090475030379725022
+  author: GilangR90760584
+  author_name: Gilang Ramadhan
+  platform: x
+  date: '2026-08-20'
+  description: A two-minute HappyHorse short about a woman who can never reach the sun and paints the world below it instead, carried by warm backlit close-ups, forest scenes and subtitled lines.
+  description_zh: 用 HappyHorse 做的两分多钟短片：一个女人够不到太阳，就把阳光下的世界画下来。全片靠暖色逆光特写、林间场景和字幕台词推进。
+  craft: Carry one warm golden light through close-ups, forest wides and two-shots so a long sequence reads as one film.
+  craft_zh: 大特写、林间全景和双人镜头都用同一种金色暖光，整段看起来才像一部完整的片子。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2090470851879882752/img/wrFw9Kln3s0K70QX.jpg
+    video: https://video.twimg.com/amplify_video/2090470851879882752/vid/avc1/480x270/so97wJXyB5CgVpNr.mp4?tag=29
+    duration: 138
+    width: 854
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2090470851879882752/vid/avc1/854x480/VYQOrY7TezIMs9f-.mp4?tag=29
+  metrics:
+    likes: 13
+    views: 225
+    bookmarks: 0
+- id: yt-bma1lofflae
+  model: happyhorse
+  version: '1.1'
+  category: story
+  mode: text
+  access: none
+  title: Old Horse Breeder and Wild Stallion on the Steppe
+  title_zh: 草原老牧马人与难驯野马
+  url: https://www.youtube.com/watch?v=Bma1loFFlAE
+  author: GHOST ENGINE FILMS
+  handle: GHOSTENGINEFILMS
+  author_name: GHOST ENGINE FILMS
+  platform: youtube
+  date: '2026-06-23'
+  description: A one-minute period drama set in the 1800s on Eurasian grasslands follows an ageing horse breeder and a stallion no one can tame. Made with Happy Horse 1.1, with attention to flying manes, dust and heavy robes.
+  description_zh: 背景是十九世纪欧亚草原的一分钟历史短片，讲一位年迈牧马人和一匹驯不服的公马。用 Happy Horse 1.1 生成，作者着重呈现飘动的鬃毛、沙尘和衣料。
+  craft: Alternate a textured face close-up, a rearing-horse silhouette against a pink sky and a cool dusk medium shot to get both intimacy and scale.
+  craft_zh: 老人脸部特写、粉色晚霞前的扬蹄剪影、冷调黄昏中景交替出现，亲密感和史诗感都有了。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/Bma1loFFlAE/maxresdefault.jpg
+    duration: 73
+    width: 1920
+    height: 1080
+  metrics:
+    views: 122
+- id: yt-ysvws404j6m
+  model: happyhorse
+  version: ''
+  category: music
+  mode: text
+  access: none
+  title: A Boy Made of Newspaper Drifts Through a Dream
+  title_zh: 报纸纸片拼成的男孩梦境 MV
+  url: https://www.youtube.com/watch?v=ySVWS404J6M
+  author: BRAINBUSTER TV
+  handle: brainbustertv5179
+  author_name: BRAINBUSTER TV
+  platform: youtube
+  date: '2026-08-06'
+  description: A music short whose hero and whole world are cut from newspapers, magazines and cardboard, gliding past paper planes and giant clock faces. Nearly all footage came from Happy Horse on TapNow in about four hours, with Suno music.
+  description_zh: MV 短片里的男孩和整个世界都用报纸、杂志和纸板碎片做成，他飘过纸飞机和巨大钟面。作者说几乎全部画面在 TapNow 上用 Happy Horse 生成，总共约四小时，配乐用 Suno。
+  craft: Give the character and the sets one physical material (newsprint, cardboard, scraps) so a free-form dream keeps a tactile, unified look.
+  craft_zh: 角色和场景统一用一种实体材料（报纸、纸板、纸屑），天马行空的梦也能保持手作质感和一致性。
+  styles:
+  - stopmotion
+  - surreal
+  techniques:
+  - multishot
+  tools:
+  - suno
+  quality: 4
+  pick: true
+  media:
+    thumb: https://i.ytimg.com/vi/ySVWS404J6M/maxresdefault.jpg
+    duration: 102
+    width: 1920
+    height: 1080
+  metrics:
+    views: 29
+- id: yt-4pkfjo1cjvy
+  model: happyhorse
+  version: '1.1'
+  category: action
+  mode: text
+  access: none
+  title: One Courier Sprints Through Five Movie Genres
+  title_zh: 快递员一路狂奔穿越五种电影世界
+  url: https://www.youtube.com/watch?v=4pKFjO1cjVY
+  author: Douglas Clemens
+  handle: DouglasClemens
+  author_name: Douglas Clemens
+  platform: youtube
+  date: '2026-07-01'
+  description: A 15-second chase keeps the same red-jacketed courier and glowing envelope while the world around him flips from a city street to noir, a frontier town, neon cyberpunk and a castle fantasy. Made on the Happy Horse site with Happy Horse 1.1.
+  description_zh: 15 秒追逐里，穿红色外套的快递员和发光信封始终不变，周围世界从现代街道一路切到黑色电影、西部小镇、赛博朋克和奇幻城堡。用 Happy Horse 官网的 1.1 模型生成。
+  craft: Lock a bold jacket colour and one glowing prop so the hero stays readable while every genre around him changes.
+  craft_zh: 给主角一件醒目的红色外套加一个发光道具，周围换多少种类型片都认得出他。
+  styles:
+  - photoreal
+  techniques:
+  - transition
+  - multishot
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/4pKFjO1cjVY/maxresdefault.jpg
+    duration: 15
+    width: 1920
+    height: 1080
+  metrics:
+    views: 27

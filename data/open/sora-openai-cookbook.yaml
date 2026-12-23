@@ -151,6 +151,7 @@ prompts:
     title: "Image to video: turn, smile and walk out"
     title_zh: "图生视频：转身微笑后走出画面"
     category: story
+    mode: image
     styles: [photoreal]
     techniques: [reference]
     note: "With an input image as the first frame, the prompt only says what happens next."
@@ -200,6 +201,7 @@ prompts:
     title: "Video edit: recolor one character"
     title_zh: "视频编辑：给角色换颜色"
     category: remix
+    mode: video
     styles: []
     techniques: []
     note: "For video edits, name exactly one change and let everything that already works stay put."
@@ -213,6 +215,7 @@ prompts:
     title: "Video edit: add a second monster"
     title_zh: "视频编辑：再钻出一只怪物"
     category: remix
+    mode: video
     styles: []
     techniques: []
     note: "An edit can add an event to existing footage, not only change how it looks."

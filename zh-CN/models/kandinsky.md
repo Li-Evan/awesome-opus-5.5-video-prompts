@@ -1,4 +1,4 @@
-# Kandinsky Video（Kandinsky Video）
+# Kandinsky Video
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/kandinsky.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=kandinsky&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 5 秒 |
 | **分辨率** | 480x864，可超分到 1080p |
 | **声音** | 对口型台词、音效、音乐 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 2026 年 11 月 26 日发布的 Kandinsky 6.5 能在官网和 API 上用，可以做更长的 2K 视频，但没有开放权重。官方没有单独的提示词指南，这里的格式来自仓库里的提示词改写器。
 
@@ -34,7 +34,7 @@
 
 - 写成一段 180 到 300 词：景别、外貌、按顺序的动作、光线。
 - 运镜只用一句话交代，比如“镜头固定不动。”
-- 台词格式：说话人 + 动词 + <S>原话<E>。
+- 台词格式：说话人 + 动词 + &lt;S>原话&lt;E>。
 - 声音只写在末尾的 AUDCAP 里，画面描述里不提声音。
 - 引号只用来写要出现在画面里的文字。
 
@@ -46,7 +46,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **带声音的文生视频，按仓库里改写器的格式写。**
 
@@ -122,7 +122,7 @@ Two scarlet macaws with brilliant red, yellow and blue feathers perch on a mossy
 
 ### 女子说一句话后转头看窗外
 
-台词放进 <S>…<E>；另配声音描述：清晰自然的女声、安静的室内环境音、不要音乐。
+台词放进 &lt;S>…&lt;E>；另配声音描述：清晰自然的女声、安静的室内环境音、不要音乐。
 
 ```text
 A cinematic close-up of a young adult woman in soft daylight. She looks into the camera and clearly says <S>Look there!<E>, her lips moving naturally with the words. After finishing the line, she smoothly turns her head to look toward the window beside her. Her hair moves naturally with the turn. She finishes with a warm smile, looking out of the window. Clearly visible, relaxed movement. Static camera, continuous shot.
@@ -140,7 +140,7 @@ A cinematic close-up of a young adult woman in soft daylight. She looks into the
 
 ### 猫转头对镜头打招呼
 
-最小的开口说话模板：先写动作链，再把台词包进 <S>…<E>。
+最小的开口说话模板：先写动作链，再把台词包进 &lt;S>…&lt;E>。
 
 ```text
 A cat is lying on a mat, turns toward the camera, opens its mouth and says <S>Hello<E>
@@ -173,5 +173,23 @@ The person walks toward the doorway.
 </details>
 
 <sub>[Kandinsky 6.0 examples](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/docs/generation_modes.md?plain=1#L86) · [MIT](https://github.com/kandinskylab/kandinsky-6/blob/5b62392c2c71f354238b4fbd748cd732cb45a303/LICENSE) · 提示词原样复制。001-002 来自 Hugging Face 模型卡（同样标注 MIT），003-006 来自 GitHub 仓库。002 在模型卡示例代码里分多行书写，这里已拼接。</sub>
+
+## 社区案例（4）
+
+### 🚀 产品发布与广告
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-055345&amp;lang=zh">Kandinsky 6.0 带声音的发布混剪</a></b><br><sub>Kandinsky Video 6.0 · @kandinskylab_ai · 🔖 34</sub><br>竖屏混剪：背后有飞碟和恐龙的新闻记者、理发的刺猬、在猫群前跳舞的老鼠、打鼓的巴哥和唱歌的贵宾犬、盖房子的积木小人、沙漠里的奔跑自拍，结尾打出 Kandinsky 6.0 Video 标题。Kandinsky Lab 发这条片子宣布开源 3B 的 Lite 和 29B 的 Pro 两个模型，称能生成带同步声音的视频。</td><td width="33%" valign="top"><a href="https://x.com/kandinskylab_ai/status/1990186903921184940"><img src="https://pbs.twimg.com/amplify_video_thumb/1990186571635544064/img/mZtRa2R1a6orCVD_?format=webp&amp;name=small" alt="水晶马摆件缓缓转身" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kandinskylab_ai-184940&amp;lang=zh">水晶马摆件缓缓转身</a></b><br><sub>Kandinsky Video 5.0 Lite · @kandinskylab_ai · 🔖 1</sub><br>这里播放的是白色底座上的水晶马摆件缓缓转身。Kandinsky Lab 把它和另一段熔岩喷涌的片段一起发出，作为 Kandinsky 5.0 Video Lite 图生视频模型的两条 5 秒演示。</td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9YiXoYVuCGA"><img src="https://i.ytimg.com/vi/9YiXoYVuCGA/maxresdefault.jpg" alt="雨中动画小故事：Kandinsky 等三模型对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-9yixoyvucga&amp;lang=zh">雨中动画小故事：Kandinsky 等三模型对比</a></b><br><sub>Kandinsky Video 6.0 Pro · @momus</sub><br>三个模型从同样的起始画面生成同一组动画镜头：穿黄雨衣的女孩在雨中走上石阶、仰头淋雨、把一盆小苗放上窗台。Wan 2.2、Kandinsky 6.0 Pro 和 MiniMax H3 先依次播放，最后并排对比，画面上标着模型名。作者 momus 说三者用的是相近的提示词。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=zshO2oy_s1w"><img src="https://i.ytimg.com/vi/zshO2oy_s1w/maxresdefault.jpg" alt="月球车故事：四个开源模型同题对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-zsho2oy_s1w&amp;lang=zh">月球车故事：四个开源模型同题对比</a></b><br><sub>Kandinsky Video 6.0 Lite · @Applied AI Notes</sub><br>四宫格画面里，宇航员驾着发光月球车驶过月面，在火箭旁停车下来，右下角一格是 Kandinsky 6.0 Lite。作者 Applied AI Notes 说，各模型都从自己上一场的尾帧接着生成下一场，统一为 720p、无声。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

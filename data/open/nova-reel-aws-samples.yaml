@@ -15,6 +15,7 @@ prompts:
     note: "Nova Reel wants a caption, not a command: subject and motion, then the camera move at the end."
     note_zh: "Nova Reel 要的是画面描述而不是指令：先主体和动态，运镜放在结尾。"
     url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb
+    clip: {"video": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/example_text_to_video.mp4", "from": "https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/01_text_to_video_generation.ipynb", "license": "MIT-0"}
     prompt: |-
       Closeup of a large seashell in the sand, gentle waves flow around the shell. Camera zoom in.
     prompt_zh: |-
@@ -23,6 +24,7 @@ prompts:
     title: "Camera move only, on a source image"
     title_zh: "只写运镜的图生视频"
     category: worlds
+    mode: image
     styles: []
     techniques: [camera, reference]
     note: "With an input image describing the scene, two words of camera motion can be the whole prompt."
@@ -41,6 +43,7 @@ prompts:
     note: "Part one of a chained video: viewpoint, weather, light and a steady dolly forward."
     note_zh: "链式长视频的第一段：视角、天气、光线和匀速前推。"
     url: https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb
+    clip: {"video": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/videos/snow_1.mp4", "poster": "https://cdn.jsdelivr.net/gh/aws-samples/amazon-ai-samples@3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/images/snow_last_frame.jpg", "from": "https://github.com/aws-samples/amazon-ai-samples/blob/3acdd39b3af4b469755e15e8514bd722e6feee77/multimodal-generation/video-generation/notebook/03_chaining_video_generations.ipynb", "license": "MIT-0"}
     prompt: |-
       First person view walking through light snowfall in a forest, sunlight through trees, dolly forward, cinematic
     prompt_zh: |-
@@ -75,6 +78,7 @@ prompts:
     title: "Static shot of a printed tee on the beach"
     title_zh: "固定机位拍海滩上的印花 T 恤"
     category: launch
+    mode: image
     styles: [photoreal]
     techniques: [camera, reference]
     note: "'static camera:' up front plus tiny subject motion keeps an image-to-video product shot stable."

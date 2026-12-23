@@ -1,0 +1,105 @@
+entries:
+- id: naonekozamurai-256818
+  model: bach
+  version: '1.0'
+  category: story
+  mode: text
+  access: none
+  title: Rugged Man in the Rain Melts for a Kitten
+  title_zh: 雨夜硬汉败给一只小橘猫
+  url: https://x.com/Naonekozamurai/status/2102536679064256818
+  author: Naonekozamurai
+  author_name: なお｜AI動画・AI音楽
+  platform: x
+  date: '2026-09-22'
+  description: In a rainy alley a rugged man begs something off screen not to look at him like that, hesitates, and finally scoops up an orange kitten, with English and Japanese subtitles. All footage was generated with BACH 1.0 for a monthly creator challenge.
+  description_zh: 雨夜小巷里，一个硬汉哀求对方别用那种眼神看他，挣扎一番后还是抱起了一只小橘猫，配英日双语字幕。全片用 BACH 1.0 生成，是作者参加月度创作挑战的作品。
+  craft: Withhold what the man is looking at until late, so a plain close-up performance builds to a payoff.
+  craft_zh: 把男人看到的东西藏到后面才亮出来，一段特写表演就有了反转。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102535273028689920/img/KxBM_2iFPzsZkthr.jpg
+    video: https://video.twimg.com/amplify_video/2102535273028689920/vid/avc1/480x270/RzgSrF7cjokHp0av.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2102535273028689920/vid/avc1/1280x720/xYzDhBdLHfOh_NVh.mp4?tag=29
+  note: Entered in BACH's monthly contest (#BACHMonthlyChallenge).
+  note_zh: 这是参加 BACH 月赛的作品（#BACHMonthlyChallenge）。
+  metrics:
+    bookmarks: 1
+    likes: 30
+    views: 2604
+- id: piresido-390224
+  model: bach
+  version: ''
+  category: social
+  mode: text
+  access: none
+  title: Death Takes a Day Off and Chaos Follows
+  title_zh: 死神请假一天，世界乱套了
+  url: https://x.com/PIRESIDO/status/2080581604628390224
+  author: PIRESIDO
+  author_name: Presido
+  platform: x
+  date: '2026-07-24'
+  description: A 30-second 3D-animated comedy in which wild crashes turn into miracles on the TV news while the Grim Reaper relaxes on a beach with a coconut. Made with BACH as the opening episode of the creator's what-if series.
+  description_zh: 30 秒 3D 动画喜剧：车祸爆炸全成了新闻里的“奇迹”，因为死神正捧着椰子在海边度假。用 BACH 制作，是作者“如果……会怎样”系列的第一集。
+  craft: 'Build a what-if joke as cause and effect: show the absurd event, let a news anchor name it, then reveal the culprit off duty.'
+  craft_zh: 把“假如”脑洞拍成因果链：先放离谱场面，用新闻主播点破，最后揭晓始作俑者在摸鱼。
+  styles:
+  - cg3d
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2080581520264146944/img/LBJ4u23wNTXdw1_u.jpg
+    video: https://video.twimg.com/amplify_video/2080581520264146944/vid/avc1/480x270/X5qbedoK5B1pKAa8.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2080581520264146944/vid/avc1/1280x720/1_cteaifeuUsIcEt.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 18
+    views: 473
+- id: not_fukuda-941299
+  model: bach
+  version: '1.0'
+  category: launch
+  mode: refs
+  access: none
+  title: Color-Coded Fashion Squad Meets a Rolling Silver Bag
+  title_zh: 彩色西装女团与银色滚轮包
+  url: https://x.com/not_fukuda/status/2079229027529941299
+  author: not_fukuda
+  author_name: 福田京平 Kyohei Fukuda
+  platform: x
+  date: '2026-07-20'
+  description: Models in single-color outfits strut and pose around a chrome bag on wheels in a white neon studio. The 45-second clip is one BACH 1.0 generation fed a character sheet of a ten-color cast, posted as raw output.
+  description_zh: 纯色穿搭的模特们在白色霓虹棚里围着一只银色滚轮包走位摆拍。这条 45 秒视频由 BACH 1.0 一次生成，参考素材里放了十色时尚战队的角色设定图，作者直接发出原始结果。
+  craft: Give every character its own color, feed them in as one character sheet, and direct the whole 45 seconds with a structured YAML prompt.
+  craft_zh: 给每个角色分配一种颜色，合成一张设定图喂进去，再用结构化 YAML 提示词指挥整段 45 秒。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - structured
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2079228991870009344/img/ktso-yOnjFtoQLxW.jpg
+    video: https://video.twimg.com/amplify_video/2079228991870009344/vid/avc1/480x270/CxEHaovdtFaN2-l5.mp4?tag=29
+    duration: 46
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2079228991870009344/vid/avc1/1280x720/hv7fVQWI0-jc8y_B.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 11
+    views: 896

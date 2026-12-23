@@ -23,6 +23,7 @@ prompts:
     title: "Bring a still to life with a gentle wind"
     title_zh: "一阵微风让静图活起来"
     category: worlds
+    mode: image
     styles: []
     techniques: [reference]
     note: "Image-to-video: the still carries the content; add one soft motion."
@@ -49,6 +50,7 @@ prompts:
     title: "Restyle footage as a cartoon"
     title_zh: "把实拍改成卡通风格"
     category: remix
+    mode: video
     styles: [illustration]
     techniques: []
     note: "Gen-4 Aleph video-to-video restyle: one instruction over existing footage."

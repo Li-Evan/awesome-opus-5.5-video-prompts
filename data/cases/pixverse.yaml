@@ -32,40 +32,6 @@ entries:
     bookmarks: 295
     likes: 899
     views: 120314
-- id: bymirum-258974
-  model: pixverse
-  version: '7'
-  category: action
-  mode: text
-  access: none
-  title: Sea monsters swallow each other around a tiny boat
-  title_zh: 小船旁海怪一个吞一个
-  url: https://x.com/byMirum/status/2133223379981258974
-  author: byMirum
-  author_name: Mirum
-  platform: x
-  date: '2026-12-16'
-  description: A shark, a kraken, a sea serpent and a gigantic whale devour one another beside a small boat in a storm, while one more shape waits in the fog. Each arrival was timed with second markers written into a PixVerse V7 prompt.
-  description_zh: 暴风海面上，鲨鱼先被大章鱼怪抓走，章鱼怪又进了海蛇嘴里，最后巨鲸把它们一口吞下；小船始终没挪窝，雾里还有一个家伙正盯着它。作者在 PixVerse V7 提示词里按秒标出每只怪物的登场时间。
-  craft: Write timestamps such as [1s] and [4s] into the prompt so each reveal lands on cue, and escalate by letting every new threat eat the last one.
-  craft_zh: 在提示词里直接写 [1s]、[4s] 这样的时间点让每次登场卡准，再用后来者吃掉前一个的方式层层升级。
-  styles:
-  - photoreal
-  techniques:
-  - timeline
-  - vertical
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2133222213729796096/img/DUXPiLCx2Fl0hpeU.jpg
-    video: https://video.twimg.com/amplify_video/2133222213729796096/vid/avc1/320x568/nkM4a1FZLU1X3xX5.mp4?tag=29
-    duration: 12
-    width: 1080
-    height: 1920
-    video_hd: https://video.twimg.com/amplify_video/2133222213729796096/vid/avc1/720x1280/SG25QFRuL8UasHIj.mp4?tag=29
-  metrics:
-    bookmarks: 112
-    likes: 271
-    views: 105524
 - id: monami_ai01-462226
   model: pixverse
   version: '7'
@@ -101,121 +67,16 @@ entries:
     bookmarks: 50
     likes: 95
     views: 25844
-- id: pluvio9yte-251051
-  model: pixverse
-  version: '7'
-  category: ugc
-  mode: refs
-  access: post
-  title: Nine-shot coastal travel vlog from one portrait
-  title_zh: 一张人像生成海岸旅拍短片
-  url: https://x.com/Pluvio9yte/status/2132658235547251051
-  author: Pluvio9yte
-  author_name: 雪踏乌云
-  platform: x
-  date: '2026-12-15'
-  description: A woman travels from bright sea cliffs to an evening waterfront while her face and outfit stay stable. Nine shots, spoken lines and ambient sound went into one PixVerse V7 prompt with a portrait reference, giving 20 seconds at 1080p in about five minutes for 320 credits.
-  description_zh: 女生从白天的海崖一路走到入夜的水边，长相和衣服基本没变。作者把 9 个分镜、台词和环境声写进一条提示词，配一张人像参考，用 PixVerse V7 出了 20 秒 1080p 成片，约 5 分钟、320 积分。
-  craft: Put the storyboard, dialogue and ambient sound into a single prompt and add a portrait reference to keep a travel vlog's subject consistent.
-  craft_zh: 分镜、台词、环境声一次写进同一条提示词，再给一张人像做参考，旅拍里的人就不容易变脸换装。
-  styles:
-  - photoreal
-  techniques:
-  - dialogue
-  - multishot
-  - reference
-  - soundtrack
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2132658205671215104/img/NK4lD8djJRqrL8Bq.jpg
-    video: https://video.twimg.com/amplify_video/2132658205671215104/vid/avc1/480x270/VodW4ExknkXaoT_G.mp4?tag=16
-    duration: 20
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2132658205671215104/vid/avc1/1280x720/SNOxU2xL2sEguySN.mp4?tag=16
-  metrics:
-    bookmarks: 8
-    likes: 92
-    views: 68208
-- id: yangleiocx3-756522
-  model: pixverse
-  version: '7'
-  category: story
-  mode: refs
-  access: none
-  title: Ink-wash swordsman story animated from twelve paintings
-  title_zh: 十二幅水墨画拍成武侠短片
-  url: https://x.com/yangleiocx3/status/2132754511789756522
-  author: yangleiocx3
-  author_name: 阿磊
-  platform: x
-  date: '2026-12-15'
-  description: An old master and a child share a wuxia tale in splashed black ink and red ribbon, where one two-character line is heard twice, sixty years apart. The 32-second short was made in PixVerse V7 from a dozen ink paintings, keeping the model's own voice audio.
-  description_zh: 泼墨江湖里一老一少、一缕红绸，全片就一句两个字的话，相隔六十年各说一次。作者用十二幅水墨画作素材，靠 PixVerse V7 做出 32 秒短片，结尾人声直接用模型生成的。
-  craft: Feed a set of stylistically matched paintings as references and let one short repeated line carry the emotion across time.
-  craft_zh: 用一组画风统一的水墨图做参考，再让一句短台词前后呼应，情绪就串起来了。
-  styles:
-  - illustration
-  - fantasy
-  techniques:
-  - dialogue
-  - multishot
-  - reference
-  quality: 5
-  pick: true
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2132753229003796481/img/4_xJaVo9J5Mb1Oyw.jpg
-    video: https://video.twimg.com/amplify_video/2132753229003796481/vid/avc1/480x270/HQxLvlQ03Q7XXkOT.mp4?tag=29
-    duration: 32
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2132753229003796481/vid/avc1/1280x720/YfFt5fxTjB3Y81lf.mp4?tag=29
-  metrics:
-    bookmarks: 12
-    likes: 71
-    views: 45537
-- id: lb1800-340224
-  model: pixverse
-  version: '7'
-  category: story
-  mode: text
-  access: post
-  title: A mother and son's life in one schoolyard shot
-  title_zh: 一个长镜头讲完母子半生
-  url: https://x.com/lb1800/status/2132666328704340224
-  author: lb1800
-  author_name: 吾日三省
-  platform: x
-  date: '2026-12-15'
-  description: On an autumn school playground a boy grows up beside his mother until only an old woman remains, without a line of dialogue. PixVerse V7 produced the 60-second single-take animation in about 20 minutes, and the full prompt is in the comments.
-  description_zh: 秋日操场上，男孩在母亲身边一点点长大，最后只剩一位老人独自站着，全程没有一句台词。PixVerse V7 一次生成 60 秒一镜到底动画，约 20 分钟出片，完整提示词放在评论区。
-  craft: Hold the camera on one place and let years pass inside the shot, so the ageing characters tell the story without words.
-  craft_zh: 机位固定在一个地方，让岁月在同一个镜头里流过，人物长大变老，不用台词也能讲完故事。
-  styles:
-  - cg3d
-  techniques:
-  - onetake
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2132664843509669888/img/nR3sF4h5Z4MNK_X4.jpg
-    video: https://video.twimg.com/amplify_video/2132664843509669888/vid/avc1/480x270/apWpM_YElw8dcErD.mp4?tag=29
-    duration: 60
-    width: 3840
-    height: 2160
-    video_hd: https://video.twimg.com/amplify_video/2132664843509669888/vid/avc1/1280x720/XF8LpF6Fww0p11QL.mp4?tag=29
-  metrics:
-    bookmarks: 16
-    likes: 61
-    views: 28382
 - id: chatgptastra-627568
   model: pixverse
   version: '7'
   category: action
   mode: image
-  access: none
+  access: post
   title: Umbrella against blade in a rain-soaked alley fight
   title_zh: 雨夜小巷里雨伞对长刀的打斗
   url: https://x.com/ChatGptAstra/status/2132786932635627568
+  prompt_url: https://x.com/ChatGptAstra/status/2132787264531140666
   author: ChatGptAstra
   author_name: 摸鱼巨匠🔨
   platform: x
@@ -237,7 +98,323 @@ entries:
     width: 3840
     height: 2160
     video_hd: https://video.twimg.com/amplify_video/2132785008058552320/vid/avc1/1280x720/U0_7_ap80PsmcMm7.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 34
     likes: 54
     views: 14787
+- id: bili-bv1alxc6gebp
+  model: pixverse
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: A night stalked by a woman in red
+  title_zh: 被红衣女人缠到天亮的一夜
+  url: https://www.bilibili.com/video/BV1ALxc6GEBp/
+  author: TACO两面性
+  author_name: TACO两面性
+  platform: bilibili
+  date: '2026-10-29'
+  description: A six-minute horror short about a night of being stalked by a woman in red, told largely in deep shadow. Made with PixVerse.
+  description_zh: 约六分钟的恐怖短片，讲被红衣女人缠上的一夜，画面大多藏在暗处。用 PixVerse 制作。
+  craft: Let most of the frame fall into darkness so a lit face and phone carry the fear.
+  craft_zh: 画面大面积留黑，只让脸和手机发亮，恐惧感就出来了。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1ALxc6GEBp/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/8fc114510faf6a5d908b397709c6630018918f63.jpg@640w.webp
+    duration: 363
+    width: 1920
+    height: 1080
+  metrics:
+    bookmarks: 436
+    likes: 739
+    views: 16402
+- id: aziz4ai-116913
+  model: pixverse
+  version: '5'
+  category: social
+  mode: image
+  access: partial
+  title: One black plate swaps dishes in one take
+  title_zh: 一只黑盘一镜换遍各色美食
+  url: https://x.com/aziz4ai/status/1962750851623116913
+  author: aziz4ai
+  author_name: AZIZ | AI 🇸🇦
+  platform: x
+  date: '2025-09-02'
+  description: Nano Banana holds one black plate steady while the food changes, then PixVerse V5 transitions stitch the stills into a single overhead shot. The steps and prompts are in the thread.
+  description_zh: 先让 Nano Banana 固定同一只黑盘、只换菜品，再用 PixVerse V5 的转场把静图连成一个俯拍长镜，步骤和提示词写在串推里。
+  craft: Lock the plate and top-down angle across generated stills, then use them as keyframes about two seconds apart.
+  craft_zh: 静图锁定同一只盘子和俯拍角度，按两秒一张做关键帧串起来。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - transition
+  - reference
+  tools:
+  - nano-banana
+  - gemini-app
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1962750687948713984/img/t1721uvCQziJTWkd.jpg
+    video: https://video.twimg.com/amplify_video/1962750687948713984/vid/avc1/320x320/Fm5jsIGXgPGAlc2n.mp4?tag=21
+    duration: 13
+    width: 1440
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/1962750687948713984/vid/avc1/720x720/PqpsUoFYmg6dKmkI.mp4?tag=21
+  metrics:
+    bookmarks: 270
+    likes: 313
+    views: 28287
+- id: allaaisling-784678
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: none
+  title: A Glowing Ring and a Hangar of Captured Craft
+  title_zh: 发光圆环与藏满飞行器的机库
+  url: https://x.com/AllaAisling/status/2132903104345784678
+  author: AllaAisling
+  author_name: Alexandra Aisling
+  platform: x
+  date: '2026-12-15'
+  description: 'A one-minute sci-fi mystery: after 80 years lost, a woman spots a hand in a window, while a luminous ring, a robot claw and walls of stored vehicles build the reveal. Made with PixVerse V7.'
+  description_zh: 一分钟科幻悬疑短片：失联80年后，她看见窗里出现一只手；发光圆环、机械爪和整墙被收藏的飞行器接连登场。用PixVerse V7制作。
+  craft: Open on a single glowing ring and hold back the hangar's full scale for the later reveal.
+  craft_zh: 开场只给一个发光圆环吊胃口，机库的全貌留到后面再揭开。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132902836560105472/img/jmZwcmkCQmRxaH95.jpg
+    video: https://video.twimg.com/amplify_video/2132902836560105472/vid/avc1/480x270/UHbVPLlrGMoUy9qQ.mp4?tag=29
+    duration: 63
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2132902836560105472/vid/avc1/1280x720/mSb96KjOy4dvwi0y.mp4?tag=29
+  metrics:
+    bookmarks: 75
+    likes: 186
+    views: 37005
+- id: cfryant-399779
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: none
+  title: Sixty-Second One-Take Through a Mid-Century Hall
+  title_zh: 60秒一镜到底的复古对话戏
+  url: https://x.com/cfryant/status/2132875384622399779
+  author: cfryant
+  author_name: Christopher Fryant
+  platform: x
+  date: '2026-12-15'
+  description: The camera trails men in suits from a packed hall into an office in one unbroken 60-second take with dialogue. It was the creator's first PixVerse V7 test, $4.26 at 720p on fal, with a warning that cramming in too many lines makes the model flub them.
+  description_zh: 镜头跟着几位西装人物从人头攒动的大厅走进办公室，60秒一镜到底还带对白。作者首测PixVerse V7，在fal上跑720p花了4.26美元，并提醒台词塞太多容易念错。
+  craft: Keep the line count modest in long single takes, or the model starts mangling speech.
+  craft_zh: 长镜头里台词别塞太满，否则模型容易说错。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - onetake
+  - dialogue
+  tools:
+  - fal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132874502098882560/img/FTj9tcGQ354W7ulj.jpg
+    video: https://video.twimg.com/amplify_video/2132874502098882560/vid/avc1/480x270/rGNgtEAR3OzwF14Z.mp4?tag=29
+    duration: 60
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2132874502098882560/vid/avc1/1280x720/oc6iDXxNAY4K-vaR.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 43
+    views: 2412
+- id: amirmushich-858497
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: none
+  title: A Ceramic Bird Links Seven Changing Moods
+  title_zh: 一只瓷鸟串起七种情绪变化
+  url: https://x.com/AmirMushich/status/2133691358560858497
+  author: AmirMushich
+  author_name: AmirMušić
+  platform: x
+  date: '2026-12-17'
+  description: One woman passes through seven feelings in a minute while her surroundings restyle, from watercolour washes to floating theatre seats, with a little ceramic bird always present. PixVerse V7 is used to show the face staying consistent.
+  description_zh: 同一位女子一分钟内经历七种情绪，场景风格跟着变，有水彩晕染、剧场座椅腾空，一只小瓷鸟始终在场。作者用PixVerse V7展示情绪变化中脸部依然一致。
+  craft: Keep one small prop in every beat as a continuity anchor while the environment changes with each emotion.
+  craft_zh: 每段情绪都保留同一个小道具当锚点，让环境随情绪换风格。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - transition
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/2133691312889049088/pu/img/YGIGfqSz47NLuxoG.jpg
+    video: https://video.twimg.com/ext_tw_video/2133691312889049088/pu/vid/avc1/480x270/lbDrGQn0j6TR1Pw7.mp4?tag=12
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/2133691312889049088/pu/vid/avc1/1280x720/I6lhYIw6mepwBsER.mp4?tag=12
+  metrics:
+    bookmarks: 8
+    likes: 28
+    views: 3440
+- id: yt-nngy6nfqltc
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: partial
+  title: Paper Pop-Up Couple Bound by Crimson Silk
+  title_zh: 立体书纸偶的无声爱情故事
+  url: https://www.youtube.com/watch?v=nnGY6NfQlTc
+  author: Midvx77
+  handle: midvx77
+  author_name: Midvx77
+  platform: youtube
+  date: '2026-12-19'
+  description: A wordless pop-up-book story follows two people through the seasons into old age, with a crimson silk bookmark holding their memories together. Made with PixVerse V7, with the project canvas linked.
+  description_zh: 无对白的立体书短片，跟着一对恋人走过四季直到白头，一条绯红丝带书签串起回忆。用PixVerse V7制作，作者附了项目画布链接。
+  craft: Use a single red accent against warm paper tones so the keepsake reads in every scene.
+  craft_zh: 暖色纸艺画面里只用一抹红做信物，每一场都一眼认得出。
+  styles:
+  - stopmotion
+  - cg3d
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/nnGY6NfQlTc/hqdefault.jpg
+    duration: 206
+    width: 1920
+    height: 1080
+  note: Posted under PixVerse's creator program (#pixversecpp).
+  note_zh: 作者是按 PixVerse 创作者计划发的这条（#pixversecpp）。
+  metrics:
+    views: 1
+- id: yt-l1nnxqz6z1q
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: none
+  title: Moon-Born Siblings Look Back at a Blue Earth
+  title_zh: 蓝月亮：月球兄妹的星际乡愁
+  url: https://www.youtube.com/watch?v=l1NnXqz6Z1Q
+  author: 青山飞尘
+  handle: 青山飞尘
+  author_name: 青山飞尘
+  platform: youtube
+  date: '2026-12-14'
+  description: A sci-fi short narrated from an AI's viewpoint about a brother and sister during humanity's move into deep space, asking where Moon-born children would call home. Made with PixVerse V7.
+  description_zh: 短片借一个AI的视角，讲人类向深空迁徙中一对普通兄妹的离别与思乡：在月球出生的孩子，哪里才算家？用PixVerse V7制作。
+  craft: Ground a grand migration epic in small gestures, such as two children touching hands through glass.
+  craft_zh: 宏大的迁徙史诗落在隔窗击掌这类小动作上，更打动人。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/l1NnXqz6Z1Q/maxresdefault.jpg
+    duration: 184
+    width: 1920
+    height: 1080
+  metrics:
+    views: 27
+- id: yt-xwk9zcws2ss
+  model: pixverse
+  version: '6'
+  category: story
+  mode: image
+  access: none
+  title: Three-Man Vault Heist in Cold Noir Tones
+  title_zh: 冷色调黑色电影风金库劫案
+  url: https://www.youtube.com/watch?v=xWk9zcWs2ss
+  author: AI VIDEOS
+  handle: aivideos_26
+  author_name: AI VIDEOS
+  platform: youtube
+  date: '2026-04-04'
+  description: Three men pull off a timed vault job in a teal-tinted thriller that nods to the film Heat. Nano Banana made each shot's first frame, PixVerse V6 the motion, ElevenLabs the narration, with editing in Filmora.
+  description_zh: 三人限时金库劫案的冷调惊悚短片，气质致敬电影《盗火线》。首帧用Nano Banana出图，PixVerse V6生成动态，旁白用ElevenLabs，Filmora剪辑。
+  craft: Generate a first frame for each shot, animate it, then unify the look with a colour grade in the edit.
+  craft_zh: 每个镜头先出首帧图再做成动画，最后在剪辑里统一调色。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - reference
+  - soundtrack
+  tools:
+  - nano-banana
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://i.ytimg.com/vi/xWk9zcWs2ss/maxresdefault.jpg
+    duration: 116
+    width: 1920
+    height: 1080
+  note: Made for PixVerse's Creator Spotlight Challenge.
+  note_zh: 作者是为 PixVerse 的 Creator Spotlight Challenge 做的。
+  metrics:
+    views: 2614
+- id: yt-3oiooexxnfw
+  model: pixverse
+  version: '7'
+  category: story
+  mode: text
+  access: none
+  title: Clockwork Chinese Architecture Adventure Mixes Art Styles
+  title_zh: 斗拱机关世界里的跨画风冒险
+  url: https://www.youtube.com/watch?v=3oIooeXxnFw
+  author: lucia-AIGC
+  handle: lucia-AIGC
+  author_name: lucia-AIGC
+  platform: youtube
+  date: '2026-12-15'
+  description: An original adventure where traditional Chinese joinery becomes a vast machine world, with puzzles, chases and switches between live action, 3D and gilded 2D looks. Lucia Lu made it as an early PixVerse V7 tester.
+  description_zh: 原创奇幻冒险：斗拱榫卯化作巨型机关世界，解谜追逐之间，真人、3D动画和描金二维画风来回切换。作者Lucia Lu用抢先体验版的PixVerse V7制作。
+  craft: Let one architectural motif justify moving between live-action and animation styles within a single story.
+  craft_zh: 用统一的建筑机关母题，让真人和多种动画画风在一个故事里自然切换。
+  styles:
+  - photoreal
+  - cg3d
+  - illustration
+  techniques:
+  - multishot
+  - transition
+  tools:
+  - suno
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/3oIooeXxnFw/maxresdefault.jpg
+    duration: 212
+    width: 1920
+    height: 1080
+  metrics:
+    views: 69

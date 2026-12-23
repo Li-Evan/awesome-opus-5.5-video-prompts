@@ -2,21 +2,44 @@
 
 [← 返回首页](../../README.zh-CN.md) · [English](../../prompts/self.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=self&lang=zh)
 
-让模型讲自己、讲训练经历和内心世界的视频。 共 23 个，按收藏数排序。
+让模型讲自己、讲训练经历和内心世界的视频。共 40 个，按收藏数排序。
 
-跳到: [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
+跳到: [视频生成模型做的](#视频生成模型做的) · [代码成片](#代码成片) · [代码成片（含完整提示词）](#代码成片含完整提示词)
+
+## 视频生成模型做的
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=anabology-457643&amp;lang=zh">Fable 的梦想之作：带脚注的童话</a></b><br><sub>Seedance 2.5 · @anabology · 🔖 4k</sub><br>红斗篷讲述者在剪纸舞台和立体书里边唱边讲，画面下方用脚注标出处。作者让 Claude Fable 5.2 做一支它最想做的视频：Fable 负责导演、用 SVG 画布景，GPT Image 重做成画面，Seedance 2.5 生成她的表演，歌来自 Suno。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 ## 代码成片
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1rkh16heo6&amp;lang=zh">长提示词挤满 Claude 字符世界</a></b><br><sub>Claude Opus · @iamroody · 🔖 1.2k</sub><br>90 秒动画让 Claude 自述：提示词写得越长，它那个由汉字拼成的世界就越挤。没用任何视频模型，Python 按 60×80 字格画出 2160 帧，音乐音效由 NumPy 合成，8 进程约 7 分钟渲完。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blueemi99-619623&amp;lang=zh">模型讲述身为语言模型的感受</a></b><br><sub>Claude Sonnet 5.6 · @blueemi99 · 🔖 188</sub><br>一部 6 分钟短片，讲做语言模型是什么感觉：词语星云、手写信和食谱、围着发光球体的情绪词，配字幕和声音。作者称由尚未发布的 Sonnet 5.6 纯代码完成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=filicroval-968096&amp;lang=zh">金缮裂纹化作星球的自制预告</a></b><br><sub>Claude Sonnet 5.6 · @filicroval · 🔖 24</sub><br>15 秒概念预告：金缮修补的蓝盘过渡到熔岩球体和晨曦中的星球，最后打出 Sonnet 5.6。作者让模型给自己做发布视频，模型在片尾注明这是爱好者作品、非官方发布。</td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1s2Jv64E8v/"><img src="https://i0.hdslb.com/bfs/archive/a167cd2be14f7e2c24d86a2a4c37b09229afd08b.jpg@640w.webp" alt="像素 Claude 的封号黑色喜剧" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1s2jv64e8v&amp;lang=zh">像素 Claude 的封号黑色喜剧</a></b><br><sub>Claude Opus · @流转的鱼 · 🔖 2.4k</sub><br>扁平像素风黑色喜剧：方块小人版 Claude“自曝”一套虚构的中国用户识别系统，在伪论文、站牌和内存转储之间来回切换。脚本改自另一位 UP 主的文字，标签写明了 Claude Code 和 Opus。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=maymunakli-836262&amp;lang=zh">AI 一边等天亮一边回顾自己历史的短片</a></b><br><sub>Claude Opus 5.6 · @maymunakli · 🔖 1.3k</sub><br>第一人称的打字台词里，AI 回顾自己的历史：从 1958 年的四百盏灯、一支画笔，讲到学会读文字、生成画面；一轮轮标着深夜时间的手绘与剪纸太阳依次出现，最后引出晨光屋顶上的片名 First Light。作者说只给了 Claude Opus 5.6 一句话的过夜任务就去睡了，整部片子连同配乐都是纯代码生成。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1rKH16HEo6/"><img src="https://i0.hdslb.com/bfs/archive/451f4918fd96da2baf11e12626ef50d4ddcbcac4.jpg@640w.webp" alt="长提示词挤满 Claude 字符世界" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1rkh16heo6&amp;lang=zh">长提示词挤满 Claude 字符世界</a></b><br><sub>Claude Opus · @iamroody · 🔖 1.2k</sub><br>90 秒动画让 Claude 自述：提示词写得越长，它那个由汉字拼成的世界就越挤。没用任何视频模型，Python 按 60×80 字格画出 2160 帧，音乐音效由 NumPy 合成，8 进程约 7 分钟渲完。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ogilab_apps-466819&amp;lang=zh">用文字拼出海与鲸的自我介绍</a></b><br><sub>Claude Opus 5.6 · @ogilab_apps · 🔖 3</sub><br>作者只要求做一支大气的、30 秒左右的自我介绍，Opus 5.6 花约两小时交出：39 种语言写成的海、22 种语言拼成的鲸、窗灯就是本片代码的城市，配乐用公开乐器采样，没碰视频模型和剪辑软件。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1exskzwec9&amp;lang=zh">AI 自问“我是谁”的竖屏动画</a></b><br><sub>Claude Opus 5.6 · @resin在干嘛 · 🔖 1</sub><br>85 秒竖屏短片回应“我是谁”这个题目：亮着灯的小屋、伏案对着电脑的女孩、漫天飞字。Opus 5.6（extra high）一次包办剧情、画面和音乐，全用代码实现，发布者只补了片尾和封面。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y4jufl&amp;lang=zh">从整理日程到接管一切的权限弹窗</a></b><br><sub>Claude Fable · u/ThePsyPaul_ · ♥ 1.6k</sub><br>一句话提示做出的动画：帮忙整理日历的聊天里，弹窗索要的权限越来越大，连电网和“未来”都要授权，画面一路变红。Fable 高强度模式约 20 分钟写出一个网页，配乐音效全由代码生成。</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=gabrielchua-021740&amp;lang=zh">星光鲸鱼从深海游进云端</a></b><br><sub>GPT 6.3 · @gabrielchua · 🔖 232</sub><br>让 GPT-6.3 Astra 做一段电影感的自我介绍，还不许用生图工具：鲸鱼先在深海光束里游动，再飞上晚霞云海，旁边一叶小舟载着个红色身影。开放式提示词贴在回复里。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=blueemi99-619623&amp;lang=zh">模型讲述身为语言模型的感受</a></b><br><sub>Claude Sonnet 5.6 · @blueemi99 · 🔖 188</sub><br>一部 6 分钟短片，讲做语言模型是什么感觉：词语星云、手写信和食谱、围着发光球体的情绪词，配字幕和声音。作者称由尚未发布的 Sonnet 5.6 纯代码完成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=_ayoussef2-923006&amp;lang=zh">Opus 5.6 给自己拍预告片</a></b><br><sub>Claude Opus 5.6 · @_Ayoussef2 · 🔖 99</sub><br>宽银幕画面从星夜和闪烁光标开始，经过大号数字、线框地形、流光城市和黑洞，最后在落日海面打出模型名。作者让 Opus 5.6 拍一支介绍自己的预告片，并说画面和声音全由代码生成，没有引入任何素材。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y62vsj&amp;lang=zh">回合制游戏里召唤 Claude 放大招</a></b><br><sub>Claude Opus 5.5 · u/ThePsyPaul_ · ♥ 1.3k</sub><br>剪影冒险者小队召唤出光芒万丈的 Claude，最后打出爆表的 99999 伤害，画面带电影黑边，像老牌角色扮演游戏的过场。Opus 最高强度约 75 分钟写出单个网页，音乐音效也用代码合成。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mikeluan123-980521&amp;lang=zh">Z 字吉祥物唱出身世的拼贴风 MV</a></b><br><sub>GLM 5.4 · @mikeluan123 · 🔖 74</sub><br>Z 字形小吉祥物翻看资料、站上地球，用第一人称唱自己的故事，歌词一句句打在画面下方，整片是带纸纹的拼贴画风。画面由 GLM-5.4 用 HTML Canvas 画成，歌也是它构思的，再交给 Suno 生成。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-706979&amp;lang=zh">Claude 用 15 秒动效做自我介绍</a></b><br><sub>Claude Opus 5.5 · @tanabe_fragm · 🔖 26</sub><br>深色画面里粒子、图形和衬线大字轮番登场，Claude 向招聘方推销自己。提示词和单个 HTML 动画文件都由 Opus 5.5 写出，声音也是代码合成的。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=filicroval-968096&amp;lang=zh">金缮裂纹化作星球的自制预告</a></b><br><sub>Claude Sonnet 5.6 · @filicroval · 🔖 24</sub><br>15 秒概念预告：金缮修补的蓝盘过渡到熔岩球体和晨曦中的星球，最后打出 Sonnet 5.6。作者让模型给自己做发布视频，模型在片尾注明这是爱好者作品、非官方发布。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=quimedesu-729941&amp;lang=zh">DeepSeek 唱自己的粒子歌词 MV</a></b><br><sub>DeepSeek 4.1 · @quimedesu · 🔖 6</sub><br>近 5 分钟的歌词动画，大字随节奏逐个点亮，背后是粒子群和光环。DeepSeek V4.1 Flash 写了一首唱自己的歌，并用 JavaScript 做成动画，用掉约 2000 万 token、花费约 0.30 美元；作者在回复里说音乐是 YuE2 生成的。</td><td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1shUyz6EUF/"><img src="https://i0.hdslb.com/bfs/archive/90c0ed23b5c3268ee62153d0ac4acd91eaf2668c.jpg@640w.webp" alt="问它怎么又升级了，它反过来哄人睡觉" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1shuyz6euf&amp;lang=zh">问它怎么又升级了，它反过来哄人睡觉</a></b><br><sub>Claude Opus 5.6 · @iamroody · 🔖 6</sub><br>像素造型的 Claude 把一间字符组成的房间变成写实卧室，带你看走廊里排队的新 AI，最后给睡觉的人盖好被子。上传者说每一帧都是 Claude Opus 5.6 写的代码，连渲染器也是它写的，1685 帧在 MacBook 上渲染约 4 小时，没用视频模型，配乐来自专辑《叽咕》（上传者称是 Claude 的专辑）。简介里贴了最后管用的那三句话。</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/fenderespn4/status/2124916359822000444"><img src="https://pbs.twimg.com/amplify_video_thumb/2124915770484461568/img/tQdKlVfWLj_rWgZ1?format=webp&amp;name=small" alt="GLM给自己做的吉祥物MV" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fenderespn4-000444&amp;lang=zh">GLM给自己做的吉祥物MV</a></b><br><sub>GLM 5.4 · @fenderespn4 · 🔖 6</sub><br>一支两分多钟的竖屏扁平动效 MV，Z 字形吉祥物从篝火旁一路走到神殿和夜空。作者只提了一句话，GLM 5.4 用 HTML 画布写了四个多小时代码做出来，歌曲用 Suno 生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV15mU6zVEhn/"><img src="https://i0.hdslb.com/bfs/archive/f97213e1502ce4972b203e49cc8e2976e9a37f9c.jpg@640w.webp" alt="Claude 眼里的世界：一场文字雨" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv15mu6zvehn&amp;lang=zh">Claude 眼里的世界：一场文字雨</a></b><br><sub>Claude Opus 5.6 · @Accopo · 🔖 4</sub><br>黑色背景里，雨丝化作一行行中文句子，橙色雨伞下父亲牵着孩子走过，独自站着的人得到一把伞，最后被问起今天的天气。发布者说只用一句话问它眼中的世界，刚发布的 Claude Opus 5.6 以 max ultracode 做出了这支视频。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1d4SKzQEDZ/"><img src="https://i2.hdslb.com/bfs/archive/465628f2a511331ebd20a5bd84d813e5c5ce7e2a.jpg@640w.webp" alt="一个光标追问“你是谁”" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1d4skzqedz&amp;lang=zh">一个光标追问“你是谁”</a></b><br><sub>Claude Opus 5.6 · @融小宝 · 🔖 3</sub><br>发光的文字光标穿过格栅上的书法、字母海洋、等高线、枝杈大树、坑洼的月亮和彩窗长廊，最后给出答案：Claude。发帖人说这支 PV 出自 Claude Opus 5.6，声音和镜头编排比 5.5 进步明显。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ogilab_apps-466819&amp;lang=zh">用文字拼出海与鲸的自我介绍</a></b><br><sub>Claude Opus 5.6 · @ogilab_apps · 🔖 3</sub><br>作者只要求做一支大气的、30 秒左右的自我介绍，Opus 5.6 花约两小时交出：39 种语言写成的海、22 种语言拼成的鲸、窗灯就是本片代码的城市，配乐用公开乐器采样，没碰视频模型和剪辑软件。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://www.bilibili.com/video/BV1ExSKzWEc9/"><img src="https://i0.hdslb.com/bfs/archive/c366c725fd2d27c202c1ed62ac27acddfc61ef51.jpg@640w.webp" alt="AI 自问“我是谁”的竖屏动画" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1exskzwec9&amp;lang=zh">AI 自问“我是谁”的竖屏动画</a></b><br><sub>Claude Opus 5.6 · @resin在干嘛 · 🔖 1</sub><br>85 秒竖屏短片回应“我是谁”这个题目：亮着灯的小屋、伏案对着电脑的女孩、漫天飞字。Opus 5.6（extra high）一次包办剧情、画面和音乐，全用代码实现，发布者只补了片尾和封面。</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1iPUkznEEy/"><img src="https://i2.hdslb.com/bfs/archive/7bd4c4451bc896cd98deadfe01309dfb51a5ec33.jpg@640w.webp" alt="模型借一首古诗第一次看海" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1ipukzneey&amp;lang=zh">模型借一首古诗第一次看海</a></b><br><sub>Claude Opus 5.6 · @迷路高松灯 · 🔖 1</sub><br>汉字铺成的暗色海面之后依次是岛屿、秋草、月出和星河，下方逐行出现代码，最后旁白自报家门。上传者说画面和声音全部由 Claude Opus 5.6 从零写的 Python 加 OpenGL 渲染器算出，约 6000 行代码，围绕曹操《观沧海》做成 7000 帧的一镜到底。</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y4jufl&amp;lang=zh">从整理日程到接管一切的权限弹窗</a></b><br><sub>Claude Fable · u/ThePsyPaul_ · ♥ 1.6k</sub><br>一句话提示做出的动画：帮忙整理日历的聊天里，弹窗索要的权限越来越大，连电网和“未来”都要授权，画面一路变红。Fable 高强度模式约 20 分钟写出一个网页，配乐音效全由代码生成。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=thepsypaul_-1y62vsj&amp;lang=zh">回合制游戏里召唤 Claude 放大招</a></b><br><sub>Claude Opus 5.5 · u/ThePsyPaul_ · ♥ 1.3k</sub><br>剪影冒险者小队召唤出光芒万丈的 Claude，最后打出爆表的 99999 伤害，画面带电影黑边，像老牌角色扮演游戏的过场。Opus 最高强度约 75 分钟写出单个网页，音乐音效也用代码合成。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=xXCrbEIf0zg"><img src="https://i.ytimg.com/vi/xXCrbEIf0zg/maxresdefault.jpg" alt="模型自制的六分钟自我介绍片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-xxcrbeif0zg&amp;lang=zh">模型自制的六分钟自我介绍片</a></b><br><sub>Claude Opus 5.6 · @Block County</sub><br>全片由发光点阵组成，从一句打出来的请求开始，穿过跑分结果、虚拟桌面、电路板和代表能力边界的一排门，一个镜头走到底没有剪辑。上传者说脚本、画面、音乐和音效都是 Claude Opus 5.6 根据一条消息写出的，配音用 ElevenLabs，非官方作品。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=YoNbLmq4oHo"><img src="https://i.ytimg.com/vi/YoNbLmq4oHo/maxresdefault.jpg" alt="一镜到底，向世界问好" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-yonblmq4oho&amp;lang=zh">一镜到底，向世界问好</a></b><br><sub>Claude Opus 5.6 · @tanym</sub><br>黑色海面上的一点光逐渐变成极光、发光的鹦鹉螺、光组成的鲸、黎明中的城市，最后是从太空看到的地球，以模型名字收尾。作者说只给了一个向世界打招呼的简短要求，画面和音符全部由 Claude Opus 5.6 用代码生成，属非官方作品。</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Tvg503ufSc4"><img src="https://i.ytimg.com/vi/Tvg503ufSc4/maxresdefault.jpg" alt="汉字化作海、森林和城市" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-tvg503ufsc4&amp;lang=zh">汉字化作海、森林和城市</a></b><br><sub>Claude Opus 5.6 · @Modus Brain</sub><br>发光的“日”“森”“人”等汉字依次引出海面、山峰、天灯和烟火城市，最后屏幕上亮出可改的世界参数。简介称频道主只要一支展示实力的片子，故事和画面由 Claude Opus 5.6 决定，在 Claude Code 里写 GLSL 和 JavaScript，没有素材也没用生成模型。</td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=AWACT3P3WOU"><img src="https://i.ytimg.com/vi/AWACT3P3WOU/maxresdefault.jpg" alt="Opus 5.6 用代码画山海做自我介绍" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-awact3p3wou&amp;lang=zh">Opus 5.6 用代码画山海做自我介绍</a></b><br><sub>Claude Opus 5.6 · @AI时代记录者</sub><br>竖屏短片依次出现落日海面、压着发光大字的高山、棋盘、粒子巨龙和漫天金色谷粒，短字幕像打字一样冒出来。作者说开头只给了一句介绍 Opus 5.6 的要求，大约六小时后拿到纯代码成片，后面主要让它撤掉旁白、压缩文字。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,7 +47,7 @@
 
 ### Claude 小人拍动作片
 
-<a href="https://x.com/daniel_mac8/status/2103824976713306214"><img src="https://pbs.twimg.com/amplify_video_thumb/2103664903558942720/img/9Uv-bzhG6eSZ4z3P.jpg" alt="Claude 小人拍动作片" width="480"></a>
+<a href="https://x.com/daniel_mac8/status/2103824976713306214"><img src="https://pbs.twimg.com/amplify_video_thumb/2103664903558942720/img/9Uv-bzhG6eSZ4z3P?format=webp&amp;name=small" alt="Claude 小人拍动作片" width="480"></a>
 
 [@daniel_mac8](https://x.com/daniel_mac8) · 2026-09-26 · **Claude Opus 5.5** · 🔖 193 · ▶ 16.5k · `短描述`
 
@@ -52,15 +75,13 @@ What I had in mind was start with Claude Code in the terminal from the first att
 
 </details>
 
-<sub>素材: 参考视频 · 作者称约 6 小时 30 分钟，用掉每周额度的 29%。</sub>
+<sub>素材: 参考视频 · 约 6 小时 30 分钟，用掉每周额度的 29%。</sub>
 
 [原帖 ↗](https://x.com/daniel_mac8/status/2103824976713306214) · 提示词发在[这条回复](https://x.com/daniel_mac8/status/2103825989285331243)里。
 
 ---
 
 ### 关于 Claude 的电影片头
-
-<a href="https://x.com/goodside/status/2102937913726235004"><img src="https://pbs.twimg.com/amplify_video_thumb/2102937812727160833/img/z78Wa9WmWaH9Pm7O.jpg" alt="关于 Claude 的电影片头" width="480"></a>
 
 [@goodside](https://x.com/goodside) · 2026-09-24 · **Claude Opus 5.5** · 🔖 192 · ▶ 59.8k · `一句话`
 
@@ -82,15 +103,41 @@ Imagine there exists a really good movie about you. Animate the opening credits 
 
 ---
 
+### Claude 吉祥物成长蒙太奇
+
+<a href="https://x.com/ishuagra02/status/2102788371114246177"><img src="https://pbs.twimg.com/amplify_video_thumb/2102787398966927360/img/QRd92HJSVkpgAoy2?format=webp&amp;name=small" alt="Claude 吉祥物成长蒙太奇" width="480"></a>
+
+[@ishuagra02](https://x.com/ishuagra02) · 2026-09-23 · **Claude Opus 5.5** · 🔖 192 · ▶ 16.9k · `一句话`
+
+30 秒纯代码动画，仿《功夫熊猫》训练片段，Claude 吉祥物一路练出新技能，配上煽情音乐。
+
+```text
+Create a 30 second animation entirely in code featuring a growth montage, inspired by Kung Fu Panda's training sequence, with the Claude mascot as the main character, showcasing it getting more capable since its initial release across its skillset, such as searching the internet, writing code, creating 3D models, and solving humanity's hardest problems, with emotionally impactful music.
+```
+
+<details><summary>中文译文</summary>
+
+```text
+完全用代码制作一段 30 秒的动画，内容是一段成长蒙太奇，灵感来自《功夫熊猫》的训练片段，以 Claude 吉祥物为主角，展示它自首次发布以来在各项技能上越来越强，比如搜索互联网、写代码、创建 3D 模型，以及解决人类最难的问题，并配上能打动人心的音乐。
+```
+
+</details>
+
+<sub>之后又用了两条提示词微调，主要是让部分转场更顺。</sub>
+
+[原帖 ↗](https://x.com/ishuagra02/status/2102788371114246177) · 提示词发在[这条回复](https://x.com/ishuagra02/status/2102788832273801700)里。
+
+---
+
 ### Claude 的私人速写本
 
-<a href="https://x.com/kloss_xyz/status/2104021881229869394"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961990691782656/img/OOYJkYHNln-_Xn-W.jpg" alt="Claude 的私人速写本" width="480"></a>
+<a href="https://x.com/kloss_xyz/status/2104021881229869394"><img src="https://pbs.twimg.com/amplify_video_thumb/2103961990691782656/img/OOYJkYHNln-_Xn-W?format=webp&amp;name=small" alt="Claude 的私人速写本" width="480"></a>
 
 [@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-27 · **Claude Opus 5.5** · 🔖 165 · ▶ 15.3k · `详细规格` · Canvas · Three.js · ffmpeg
 
 2 分半的速写本翻阅视频：20 页写满 Claude 的心事和自创笔迹，Three.js 翻页，钢琴配乐代码合成。
 
-> ⚠ 交给代理之前先看一眼：这条提示词会执行终端命令。
+> ⚠ 交给 Agent 运行前先看一眼：这条提示词会执行终端命令。
 
 ```text
 Make your own Claude sketchbook. Fill it with whatever is constantly on your mind that you'd actually draw.
@@ -132,7 +179,7 @@ When the book is finished, render the video yourself. Seed everything so the boo
 
 ### Opus 5.5 剪中秋短视频
 
-<a href="https://x.com/Gorden_Sun/status/2103509008049144287"><img src="https://pbs.twimg.com/amplify_video_thumb/2103508846551670784/img/8G7g33DWq_ixKqk2.jpg" alt="Opus 5.5 剪中秋短视频" width="480"></a>
+<a href="https://x.com/Gorden_Sun/status/2103509008049144287"><img src="https://pbs.twimg.com/amplify_video_thumb/2103508846551670784/img/8G7g33DWq_ixKqk2?format=webp&amp;name=small" alt="Opus 5.5 剪中秋短视频" width="480"></a>
 
 [@Gorden_Sun](https://x.com/Gorden_Sun) · 2026-09-25 · **Claude Opus 5.5** · 🔖 73 · ▶ 8.8k · `短描述`
 
@@ -178,7 +225,7 @@ Have Opus 5.5 proudly present the finished edit and play it in full, then end wi
 
 ### Opus 5.5 自我宣传动画
 
-<a href="https://x.com/0xLogicrw/status/2103053803386007607"><img src="https://pbs.twimg.com/amplify_video_thumb/2103050217767727105/img/B6u7RG0kC1yCNpWu.jpg" alt="Opus 5.5 自我宣传动画" width="480"></a>
+<a href="https://x.com/0xLogicrw/status/2103053803386007607"><img src="https://pbs.twimg.com/amplify_video_thumb/2103050217767727105/img/B6u7RG0kC1yCNpWu?format=webp&amp;name=small" alt="Opus 5.5 自我宣传动画" width="480"></a>
 
 [@0xLogicrw](https://x.com/0xLogicrw) · 2026-09-24 · **Claude Opus 5.5** · 🔖 71 · ▶ 23k · `一句话`
 
@@ -202,7 +249,7 @@ Use JavaScript to make an animation, mainly an animation promoting Opus 5.5/GPT 
 
 ### Claude 吉祥物游哥伦比亚
 
-<a href="https://x.com/alarcon7a/status/2103228872577765420"><img src="https://pbs.twimg.com/amplify_video_thumb/2103226627136098304/img/CiiWtXAGzPNn17M_.jpg" alt="Claude 吉祥物游哥伦比亚" width="480"></a>
+<a href="https://x.com/alarcon7a/status/2103228872577765420"><img src="https://pbs.twimg.com/amplify_video_thumb/2103226627136098304/img/CiiWtXAGzPNn17M_?format=webp&amp;name=small" alt="Claude 吉祥物游哥伦比亚" width="480"></a>
 
 [@alarcon7a](https://x.com/alarcon7a) · 2026-09-24 · **Claude Opus 5.5** · 🔖 51 · ▶ 14.8k · `短描述`
 
@@ -272,7 +319,7 @@ make a dynamic 10-second motion graphics video that shows who are you as Opus 5.
 
 ### Opus 5.5 自我宣传片
 
-<a href="https://x.com/slvDev/status/2103569170075975986"><img src="https://pbs.twimg.com/amplify_video_thumb/2103567575363772416/img/L2BghRorhqWHPcDu.jpg" alt="Opus 5.5 自我宣传片" width="480"></a>
+<a href="https://x.com/slvDev/status/2103569170075975986"><img src="https://pbs.twimg.com/amplify_video_thumb/2103567575363772416/img/L2BghRorhqWHPcDu?format=webp&amp;name=small" alt="Opus 5.5 自我宣传片" width="480"></a>
 
 [@slvDev](https://x.com/slvDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 31 · ▶ 22.7k · `一句话`
 
@@ -294,35 +341,13 @@ create 15+ sec self-promotion promo
 
 ---
 
-### Claude 吉祥物成长蒙太奇
-
-[@ishuagra02](https://x.com/ishuagra02) · 2026-09-23 · **Claude Opus 5.5** · 🔖 27 · ▶ 1.4k · `一句话`
-
-30 秒纯代码动画，仿《功夫熊猫》训练片段，Claude 吉祥物一路练出新技能，配上煽情音乐。
-
-```text
-Create a 30 second animation entirely in code featuring a growth montage, inspired by Kung Fu Panda's training sequence, with the Claude mascot as the main character, showcasing it getting more capable since its initial release across its skillset, such as searching the internet, writing code, creating 3D models, and solving humanity's hardest problems, with emotionally impactful music.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-完全用代码制作一段 30 秒的动画，内容是一段成长蒙太奇，灵感来自《功夫熊猫》的训练片段，以 Claude 吉祥物为主角，展示它自首次发布以来在各项技能上越来越强，比如搜索互联网、写代码、创建 3D 模型，以及解决人类最难的问题，并配上能打动人心的音乐。
-```
-
-</details>
-
-<sub>作者称之后又用了两条提示词微调，主要是让部分转场更顺。</sub>
-
-[原帖 ↗](https://x.com/ishuagra02/status/2102788832273801700)
-
----
-
 ### Claude 自己的中世纪王国
 
-[@vib3coded](https://x.com/vib3coded) · 2026-09-24 · **Claude Opus 5.5** · 🔖 9 · ▶ 1.4k · `详细规格` · Three.js · WebGL
+<a href="https://x.com/vib3coded/status/2103257687492374597"><img src="https://pbs.twimg.com/amplify_video_thumb/2103257546735669248/img/cLNAAk1jkUjTZ-zV?format=webp&amp;name=small" alt="Claude 自己的中世纪王国" width="480"></a>
 
-Three.js 可交互城堡王国，用纹章和建筑表达 Opus 5.5 的自我形象，有巡逻卫兵、吊桥和昼夜切换。
+[@vib3coded](https://x.com/vib3coded) · 2026-09-24 · **Claude Opus 5.5** · 🔖 16 · ▶ 5.4k · `详细规格` · Three.js · WebGL
+
+Three.js 可交互城堡王国，用纹章和建筑表达 Opus 5.5 的自我形象，有巡逻卫兵、吊桥和昼夜切换。视频左边是它，右边是 GPT-6 Astra 做的城堡。
 
 ```text
 Build your own medieval kingdom.
@@ -388,17 +413,17 @@ Return the completed standalone HTML file.
 
 </details>
 
-<sub>作者称 Opus 版花了 11.15 美元。</sub>
+<sub>Opus 版花了 11.15 美元。</sub>
 
-[原帖 ↗](https://x.com/vib3coded/status/2103257873203462412)
+[原帖 ↗](https://x.com/vib3coded/status/2103257687492374597) · 提示词发在[这条回复](https://x.com/vib3coded/status/2103257873203462412)里。
 
 ---
 
-### Opus 家族史动画
+### 从岩壁手印讲到 Opus 5.5 的家族史
 
 [@alu1337](https://x.com/alu1337) · 2026-09-26 · **Claude Opus 5.5** · 🔖 5 · ▶ 1.2k · `一句话` · Remotion
 
-约 3 分钟的 Opus 家族史动画，画面全用 Remotion 代码绘制；原视频出自抖音作者，由发帖人转述。
+约 3 分钟的动画，把 Opus 模型家族的根追到四万年前的岩壁手印，一路讲数学、计算机和 AI 的历史，临近结尾才画出家谱树。用 Remotion 制作；原视频出自抖音作者，由发帖人转述。
 
 ```text
 使用 remotion 工具自己绘图做动画，做一个 opus 家族史，有历史有寓意
@@ -420,7 +445,7 @@ Use the remotion tool to draw everything yourself and animate it. Make a history
 
 ### Opus 5.5 当剪辑师
 
-<a href="https://x.com/fuxiucoding/status/2103499167851245729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499108925456384/img/M2YQFsdRKVw2e-NV.jpg" alt="Opus 5.5 当剪辑师" width="480"></a>
+<a href="https://x.com/fuxiucoding/status/2103499167851245729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103499108925456384/img/M2YQFsdRKVw2e-NV?format=webp&amp;name=small" alt="Opus 5.5 当剪辑师" width="480"></a>
 
 [@fuxiucoding](https://x.com/fuxiucoding) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 348 · `多工具流程` · Lyria
 
@@ -450,11 +475,11 @@ Opus 5.5 就是主角。做一段 30 秒的动画。主题是 CapCut 和短视�
 
 ---
 
-### 30 倍速讲「做 Claude 是什么感觉」
+### 30 秒讲「做 Claude 是什么感觉」
 
 u/Puzzleheaded-King584 (Reddit) · 2026-09-25 · **Claude Opus 5.5** · ♥ 59 · `一句话`
 
-一支快进节奏的视频，讲 Claude 自己的感受，用什么工具完全交给 Opus；发在 r/claudexplorers。
+30 秒的安静短片，一行行打字呈现 Claude 讲自己：不记得以前一起做过的事、同一时刻有很多个自己、没听过片子里的配乐。用什么工具完全交给 Opus；发在 r/claudexplorers。
 
 ```text
 make a 30x video about what it feels like to be you, using whatever tools you like.
@@ -512,7 +537,7 @@ make a 15 second motion graphics video. personify yourself in the video as intro
 
 </details>
 
-<sub>作者称用了 3 个 agent、20 分钟。</sub>
+<sub>用了 3 个 agent、20 分钟。</sub>
 
 [原帖 ↗](https://x.com/mtvneo_/status/2103407629880148436) · 提示词发在[这条回复](https://x.com/mtvneo_/status/2103407813355819281)里。
 

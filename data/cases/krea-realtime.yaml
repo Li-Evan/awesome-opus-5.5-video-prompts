@@ -1,0 +1,97 @@
+entries:
+- id: krea_ai-988747
+  model: krea-realtime
+  version: 14B
+  category: launch
+  access: none
+  title: Krea Realtime open-source launch reel
+  title_zh: Krea Realtime 开源发布短片
+  url: https://x.com/krea_ai/status/1980358158376988747
+  author: krea_ai
+  author_name: Krea
+  platform: x
+  date: '2025-10-20'
+  description: Krea's launch clip cuts between a hummingbird at red flowers, a purple bloom close-up, a red sports car drifting on a forest road and an armoured rider galloping at golden hour, with title cards announcing open weights, 11 fps and 14 billion parameters before a six-panel grid. The announcement describes a 14B autoregressive model distilled from Wan 2.1 text-to-video that generates at 11 fps on a single B200.
+  description_zh: Krea 的发布短片在红花旁的蜂鸟、紫色花朵特写、林间漂移的红色跑车和黄昏中策马奔驰的披甲骑手之间切换，用字幕卡亮出开放权重、11 帧/秒和 140 亿参数，再切到六宫格画面，最后以 Krea 标志收尾。官方称这是一个由 Wan 2.1 文生视频模型蒸馏的 14B 自回归模型，单张 B200 可达 11 fps。
+  craft: Alternate full-frame hero clips with one-fact title cards, then close on a grid to show range quickly.
+  craft_zh: 全屏精彩片段与单一卖点字幕卡交替，最后用宫格快速展示题材跨度。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI.jpg
+    video: https://video.twimg.com/amplify_video/1980348781506723841/vid/avc1/480x270/rwGYFVjIIjzYcDRv.mp4?tag=21
+    duration: 14
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1980348781506723841/vid/avc1/1280x720/vPnxPHpnWTSbU1qk.mp4?tag=21
+  metrics:
+    bookmarks: 716
+    likes: 1378
+    views: 227698
+- id: erwannmillon-034663
+  model: krea-realtime
+  version: 14B
+  category: remix
+  mode: video
+  access: none
+  title: 'Live canvas demo: dragging an oval steers a car'
+  title_zh: 实时画布演示：拖动椭圆控制跑车
+  url: https://x.com/ErwannMillon/status/1977821340356034663
+  author: ErwannMillon
+  author_name: Erwann Millon
+  platform: x
+  date: '2025-10-13'
+  description: Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained; the webcam-restyle, forest-drift and knight clips are separate videos.
+  description_zh: 在双色画布上拖动一个红色椭圆，旁边生成画面里的红色跑车就慢半拍地跟着在赛道上走。Krea 研究员在发布前一周贴出这段，称是自己训练的 14B 实时视频模型；摄像头换风格、林间漂移和骑士奔驰是另外几段视频。
+  craft: A crude shape on a canvas is enough of a live control signal to steer a photoreal subject.
+  craft_zh: 画布上一个粗糙色块就足以当实时控制信号，驱动写实主体的位置。
+  styles:
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS.jpg
+    video: https://video.twimg.com/amplify_video/1977821015410610176/vid/avc1/796x270/tjeoUPbkgJo40dnV.mp4?tag=21
+    duration: 14
+    width: 3516
+    height: 1192
+    video_hd: https://video.twimg.com/amplify_video/1977821015410610176/vid/avc1/2122x720/lJhSWsWcdLISFRex.mp4?tag=21
+  metrics:
+    bookmarks: 3
+    likes: 10
+    views: 671
+- id: fffiloni-666424
+  model: krea-realtime
+  version: 14B
+  category: worlds
+  mode: text
+  access: none
+  title: Astronaut walking through a misty jungle
+  title_zh: 宇航员穿行雾气丛林
+  url: https://x.com/fffiloni/status/2070416138513666424
+  author: fffiloni
+  author_name: Sylvain Filoni
+  platform: x
+  date: '2026-06-26'
+  description: An astronaut in a white suit strides toward the camera along a wet path through palms and haze in one unbroken shot. The creator posted it alongside their ZeroGPU Gradio demo for Krea Realtime Video text-to-video.
+  description_zh: 身穿白色宇航服的人沿着湿漉漉的小路穿过棕榈和薄雾，一镜到底朝镜头走来。作者发布它时一起放出了自己做的 Krea Realtime Video 文生视频 ZeroGPU Gradio 演示。
+  craft: One subject walking toward the lens gives a short real-time shot clear depth and motion.
+  craft_zh: 让单一主体朝镜头走来，短短几秒就有明确的纵深和运动。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V.jpg
+    video: https://video.twimg.com/amplify_video/2070416127138660352/vid/avc1/468x270/0BEy5fbSLOBE4M87.mp4?tag=28
+    duration: 4
+    width: 640
+    height: 368
+    video_hd: https://video.twimg.com/amplify_video/2070416127138660352/vid/avc1/640x368/gx37wE90nwX2CDCU.mp4?tag=28
+  metrics:
+    bookmarks: 2
+    likes: 6
+    views: 919

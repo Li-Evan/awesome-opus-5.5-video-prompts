@@ -1,0 +1,97 @@
+entries:
+- id: higgsfield_ai-183414
+  model: higgsfield
+  version: '4.0'
+  category: launch
+  access: none
+  title: Cinema Studio 4 launch film tours its controls
+  title_zh: Cinema Studio 4 发布片把新功能走一遍
+  url: https://x.com/higgsfield_ai/status/2087609525734183414
+  author: higgsfield_ai
+  author_name: Higgsfield AI 🧩
+  platform: x
+  date: '2026-08-12'
+  description: A film crew shoots a jungle rope-bridge scene, then the film runs through camera-move presets, lighting setups, hex color palettes, an emotion wheel and a 30-second shot extended into a prequel and sequel. Higgsfield posted it as the launch film for Cinema Studio 4, and its title and end cards name the product.
+  description_zh: 开场是剧组在丛林布景里拍吊桥戏，接着依次演示运镜预设、灯光布置、十六进制配色、情绪轮盘，以及把一段 30 秒长镜头往前续出前传、往后续出续集。这是 Higgsfield 官方发布 Cinema Studio 4 时的片子，片头和片尾都打着产品名。
+  craft: Hold the scene steady and change one control at a time, so viewers see exactly what light, color or emotion does.
+  craft_zh: 画面内容不动，每次只改一个设置，灯光、配色或情绪带来的差别一眼就能看出来。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2087603417481121792/img/A5E88ufd5Bi0Y0g3.jpg
+    video: https://video.twimg.com/amplify_video/2087603417481121792/vid/avc1/480x270/C9t0W8neGXOfZQY2.mp4?tag=29
+    duration: 46
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2087603417481121792/vid/avc1/1280x720/cZedDC9oB3sHRzTm.mp4?tag=29
+  metrics:
+    bookmarks: 281
+    likes: 626
+    views: 164016
+- id: higgsfield_ai-721499
+  model: higgsfield
+  version: DoP
+  category: launch
+  mode: image
+  access: none
+  title: Higgsfield Mix stacks camera moves in one shot
+  title_zh: Higgsfield Mix：一个镜头叠两种运镜
+  url: https://x.com/higgsfield_ai/status/1910455736284721499
+  author: higgsfield_ai
+  author_name: Higgsfield AI 🧩
+  platform: x
+  date: '2025-04-10'
+  description: A fast montage labels motion presets on screen, from car explosions and a cracking lens to pairings such as timelapse with FPV and a crash zoom with tentacles. Higgsfield released it in April 2025 to launch Mix, which stacks presets in one shot on its own DoP image-to-video model.
+  description_zh: 节奏很快的混剪，画面上标着预设名字：从汽车爆炸、镜头碎裂，到延时加 FPV、急推加触手这类组合。这是 Higgsfield 在 2025 年 4 月推出 Mix 功能时的演示片，Mix 把几个预设叠进同一个镜头，用的是它自研的图生视频模型 DoP。
+  craft: Pair two presets, such as an overhead crane with a crash zoom, so one generated shot carries both moves.
+  craft_zh: 把两个运镜预设叠起来（比如头顶摇臂接急推），一次生成的镜头里两个动作都有。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1910454421755994112/img/0ODh8Mh6xmhTHBSf.jpg
+    video: https://video.twimg.com/amplify_video/1910454421755994112/vid/avc1/336x270/_EUyeYGwVrNfp_OY.mp4?tag=14
+    duration: 54
+    width: 1350
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/1910454421755994112/vid/avc1/900x720/zZLddGwzW8Gf5U-X.mp4?tag=14
+  metrics:
+    bookmarks: 564
+    likes: 1641
+    views: 651379
+- id: yt-9mlk5vtmd88
+  model: higgsfield
+  version: '4.0'
+  category: story
+  access: none
+  title: Weary commuter starts noticing everything red
+  title_zh: 疲惫的上班族开始看见红色
+  url: https://www.youtube.com/watch?v=9MlK5VTMD88
+  author: EN FILM.
+  handle: enfilm_HS
+  author_name: EN FILM.
+  platform: youtube
+  date: '2026-09-08'
+  description: A tired Tokyo office worker drifts through grey streets until a talk with an old man in a cafe sets him noticing red things and small kindnesses. Hiroki Shioya says all footage was generated inside Higgsfield Cinema Studio with no outside images or references, and only some sound came from Adobe Firefly.
+  description_zh: 疲惫的东京上班族走在灰蒙蒙的街头，在咖啡馆和一位老人聊过之后，开始留意起身边红色的东西和细小的善意。作者 Hiroki Shioya 称画面全部在 Higgsfield Cinema Studio 里生成，没用任何外部图片或参考素材，只有部分声音来自 Adobe Firefly。
+  craft: Keep the opening muted, then repeat one color motif so the character's change reads with very little dialogue.
+  craft_zh: 前段把色彩压低，再让同一种颜色反复出现，人物的转变不靠多少台词也能读出来。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://i.ytimg.com/vi/9MlK5VTMD88/maxresdefault.jpg
+    duration: 332
+    width: 1920
+    height: 1080
+  metrics:
+    views: 62784

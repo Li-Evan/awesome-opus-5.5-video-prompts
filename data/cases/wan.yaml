@@ -1,7 +1,7 @@
 entries:
 - id: mattshumer_-335173
   model: wan
-  version: ''
+  version: HappyWan
   category: action
   mode: video
   access: none
@@ -39,7 +39,7 @@ entries:
     views: 152685
 - id: hulipanpan1-631281
   model: wan
-  version: ''
+  version: HappyWan
   category: remix
   mode: video
   access: post
@@ -69,6 +69,8 @@ entries:
     width: 720
     height: 1280
     video_hd: https://video.twimg.com/amplify_video/2133087344467337216/vid/avc1/720x1280/RSQ7LjrZCg0LkkjC.mp4?tag=29
+  note: The creator says they work at an Alibaba-affiliated company; the prompt points to the apimart API platform.
+  note_zh: 作者自述在阿里系公司工作；提示词里指向 apimart 接口平台。
   metrics:
     bookmarks: 188
     likes: 190
@@ -131,6 +133,7 @@ entries:
   - photoreal
   techniques:
   - camera
+  - compare
   tools:
   - kling
   - veo
@@ -148,78 +151,17 @@ entries:
     bookmarks: 466
     likes: 556
     views: 45483
-- id: timmysofine-548439
-  model: wan
-  version: ''
-  category: ugc
-  mode: image
-  access: post
-  title: A single self-photo becomes a lip-synced street walk
-  title_zh: 一张本人照片生成街头对口型视频
-  url: https://x.com/Timmysofine/status/2130077632926548439
-  author: Timmysofine
-  author_name: Oluwatimileyin✨🦋
-  platform: x
-  date: '2026-12-07'
-  description: The creator walks down a tree-lined brownstone street, smiling and speaking to the camera, all generated from a single picture and one prompt with HappyWan on Pika. The prompt is posted in the replies.
-  description_zh: 画面里是作者的 AI 分身，在种着行道树的红砖街区里走着、跑着，笑着对镜头开口。只用一张自己的照片加一段提示词，在 Pika 上用 HappyWan 生成，提示词放在回复里。
-  craft: For a talk-to-camera clip, one clean photo plus a prompt that sets the location can be enough to hold identity.
-  craft_zh: 做对镜说话的片子，一张清楚的本人照加一段交代场景的提示词，就能把人物稳住。
-  styles:
-  - photoreal
-  techniques:
-  - dialogue
-  - reference
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2130077209524047872/img/nwm93ngaz97IJTH9.jpg
-    video: https://video.twimg.com/amplify_video/2130077209524047872/vid/avc1/634x270/AUZI9VqyRDoWj1y1.mp4?tag=29
-    duration: 24
-    width: 1920
-    height: 816
-    video_hd: https://video.twimg.com/amplify_video/2130077209524047872/vid/avc1/1694x720/pxmOAQ_J-c848ktS.mp4?tag=29
-  metrics:
-    bookmarks: 31
-    likes: 75
-    views: 4393
-- id: ethan_walker_ai-068964
-  model: wan
-  version: ''
-  category: story
-  mode: text
-  access: none
-  title: Radio host's final broadcast as a fireball looms
-  title_zh: 火球压城时老主播的最后广播
-  url: https://x.com/ethan_walker_ai/status/2130077992194068964
-  author: ethan_walker_ai
-  author_name: Ethan Walker
-  platform: x
-  date: '2026-12-07'
-  description: An ageing broadcaster leans into his microphone while a burning red fireball bears down on the skyline and the city answers him. HappyWan on Pika produced the 45-second disaster short, sound included, from a single prompt.
-  description_zh: 一位老主播俯身对着话筒，燃烧的红色火球正朝城市压下来，全城纷纷回应他的广播。这条带声音的 45 秒灾难短片，是在 Pika 上用 HappyWan 凭一段提示词一次生成的。
-  craft: Anchor a disaster story on one small room and one voice, then cut out to the whole city to show what is at stake.
-  craft_zh: 灾难片先守住一个小房间和一个声音，再切到整座城市，危机的分量一下就出来了。
-  styles:
-  - photoreal
-  techniques:
-  - dialogue
-  - multishot
-  - soundtrack
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2130077879228923904/img/u0gCrhHWFEi11oJ6.jpg
-    video: https://video.twimg.com/amplify_video/2130077879228923904/vid/avc1/480x270/hC2a4fWZKH_PsNly.mp4?tag=29
-    duration: 48
-    width: 1920
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2130077879228923904/vid/avc1/1280x720/5ma8Toaa6UOBZeWd.mp4?tag=29
-  metrics:
-    bookmarks: 7
-    likes: 64
-    views: 6929
+  also:
+  - hailuo
+  - kling
+  - luma-ray
+  - pixverse
+  - runway
+  - seedance
+  - veo
 - id: caravfxaigc-468867
   model: wan
-  version: ''
+  version: HappyWan
   category: action
   mode: text
   access: post
@@ -230,8 +172,8 @@ entries:
   author_name: Cara卡拉
   platform: x
   date: '2026-12-05'
-  description: Widescreen shots move between a spiked monster amid flames, a blast full of flying debris and a giant crackling with lightning. The creator tried the model then codenamed Black Falcon on Renoise, praised its very first take and put the prompt in the comments.
-  description_zh: 宽银幕画面里，火海中的带刺巨兽、飞石四溅的爆炸和缠着闪电的巨人轮番出场。作者在 Renoise 上试用当时代号 Black Falcon 的模型，称第一次生成就很惊艳，提示词放在评论区。
+  description: Widescreen shots move between a spiked monster amid flames, a blast full of flying debris and a giant crackling with lightning. The creator tried HappyWan, then codenamed Black Falcon, on Renoise, praised its very first take and put the prompt in the comments.
+  description_zh: 宽银幕画面里，火海中的带刺巨兽、飞石四溅的爆炸和缠着闪电的巨人轮番出场。作者在 Renoise 上试用当时代号 Black Falcon 的 HappyWan，称第一次生成就很惊艳，提示词放在评论区。
   craft: Surround the monsters with foreground fire and flying debris so their size and weight read.
   craft_zh: 让怪兽置身近处的火焰和飞石之中，体量和分量一下就出来了。
   styles:
@@ -247,13 +189,15 @@ entries:
     width: 1470
     height: 630
     video_hd: https://video.twimg.com/amplify_video/2129197614478577665/vid/avc1/1470x630/CVECfD2LxpZk4mGM.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 200
     likes: 295
     views: 28171
 - id: leaf_sanren-910774
   model: wan
-  version: ''
+  version: HappyWan
   category: story
   mode: text
   access: none
@@ -287,7 +231,7 @@ entries:
     views: 15126
 - id: finiyang-424853
   model: wan
-  version: ''
+  version: HappyWan
   category: action
   mode: text
   access: none
@@ -298,8 +242,8 @@ entries:
   author_name: Fini.Yang
   platform: x
   date: '2026-12-06'
-  description: A white-robed spear fighter faces assassins in straw hats under heavy rain, in a 25-second 21:9 wuxia sequence. The model codenamed Black Falcon generated it from text alone, with ten camera setups written out second by second.
-  description_zh: 暴雨竹林中，白衣枪客独自迎战一群戴斗笠的刺客，25 秒 21:9 武侠打戏。用代号 Black Falcon 的模型纯文字生成，提示词按秒写了 10 个机位。
+  description: A white-robed spear fighter faces assassins in straw hats under heavy rain, in a 25-second 21:9 wuxia sequence. HappyWan, then codenamed Black Falcon, generated it from text alone, with ten camera setups written out second by second.
+  description_zh: 暴雨竹林中，白衣枪客独自迎战一群戴斗笠的刺客，25 秒 21:9 武侠打戏。用当时代号 Black Falcon 的 HappyWan 纯文字生成，提示词按秒写了 10 个机位。
   craft: Write a fight as a second-by-second list of camera positions to keep the hero consistent through the action.
   craft_zh: 把打戏按秒写成机位清单，主角在整段动作里更不容易走样。
   styles:
@@ -317,6 +261,8 @@ entries:
     height: 946
     dark: true
     video_hd: https://video.twimg.com/amplify_video/2129477799777886208/vid/avc1/1678x720/RBKGDNDgHKa496rK.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 30
     likes: 60
@@ -342,6 +288,7 @@ entries:
   - photoreal
   techniques:
   - reference
+  - compare
   quality: 3
   media:
     thumb: https://pbs.twimg.com/amplify_video_thumb/1974867604293525505/img/BLZG7VEcbLf27UIM.jpg
@@ -354,6 +301,8 @@ entries:
     bookmarks: 1728
     likes: 1222
     views: 181061
+  also:
+  - sora
 - id: op7418-525088
   model: wan
   version: '2.2'
@@ -388,41 +337,6 @@ entries:
     bookmarks: 93
     likes: 144
     views: 41085
-- id: vibeeverything-080024
-  model: wan
-  version: ''
-  category: story
-  mode: text
-  access: none
-  title: 'Skewer-eating girl: HappyWan against Seedance 2.5'
-  title_zh: 同一提示词，两个模型拍吃串女孩
-  url: https://x.com/VibeEverything/status/2130237120338080024
-  author: VibeEverything
-  author_name: LOOPY
-  platform: x
-  date: '2026-12-08'
-  description: One prompt run on HappyWan (top) and Seedance 2.5 (bottom), stacked so both takes of a young woman snacking on grilled skewers in a warm room can be compared. The poster says HappyWan costs about a third as much.
-  description_zh: 同一条提示词分别跑 HappyWan（上）和 Seedance 2.5（下），两版上下拼在一起对比：暖色房间里，年轻女孩吃着烤串。作者说 HappyWan 的生成成本只有后者的三分之一左右。
-  craft: Stack both outputs in one frame so skin, expression and mood can be compared moment by moment.
-  craft_zh: 把两个结果上下拼在同一帧里，肤质、表情和氛围可以逐秒对着看。
-  styles:
-  - photoreal
-  tools:
-  - seedance
-  quality: 3
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2130236234677325824/img/9DTVwE9MEPV4t4uC.jpg
-    video: https://video.twimg.com/amplify_video/2130236234677325824/vid/avc1/320x360/O8pcPbxe_-fGUecG.mp4?tag=29
-    duration: 15
-    width: 1920
-    height: 2160
-    video_hd: https://video.twimg.com/amplify_video/2130236234677325824/vid/avc1/720x810/hvhymP9wDd7cq7sM.mp4?tag=29
-  metrics:
-    bookmarks: 692
-    likes: 897
-    views: 123427
-  techniques:
-  - compare
 - id: simonecanciello-528973
   model: wan
   version: '3.0'
@@ -462,7 +376,9 @@ entries:
     views: 39864
 - id: double_burger_2-296964
   model: wan
-  version: ''
+  also:
+  - kling
+  version: HappyWan
   category: story
   mode: text
   access: none
@@ -482,6 +398,7 @@ entries:
   - illustration
   techniques:
   - transition
+  - compare
   tools:
   - kling
   quality: 3
@@ -496,44 +413,9 @@ entries:
     bookmarks: 204
     likes: 448
     views: 137071
-- id: hq4ai-845551
-  model: wan
-  version: ''
-  category: action
-  mode: refs
-  access: none
-  title: Wuxia fights from wine hall to open battlefield
-  title_zh: 从酒肆打斗到旷野大战的武侠短片
-  url: https://x.com/hq4ai/status/2130162426842845551
-  author: hq4ai
-  author_name: 汗青 HQ
-  platform: x
-  date: '2026-12-08'
-  description: 'A 142-second wuxia showcase, the creator''s first collaboration with HappyWan: a red-clad fighter leaps past a wine banner and duels among hanging cloth, and soldiers later take on hulking giants in the open. The post reports 45-second single takes and support for up to 50 reference images.'
-  description_zh: 用 HappyWan 做的 142 秒武侠合作片：红衣人掠过酒旗，在晾挂的布匹间缠斗，后面还有士兵在旷野上与巨型怪物厮杀。作者称单条能直出 45 秒，最多支持 50 张参考图。
-  craft: Stage fights among banners and hanging fabric so every swing has something to hit, which shows off weight and physics.
-  craft_zh: 把打戏放在酒旗和挂布之间，兵器每一下都有东西可撞可缠，重量感和物理效果更明显。
-  styles:
-  - photoreal
-  - fantasy
-  techniques:
-  - multishot
-  - reference
-  quality: 4
-  media:
-    thumb: https://pbs.twimg.com/amplify_video_thumb/2130161968917118976/img/lyj3LqUm5nAsev03.jpg
-    video: https://video.twimg.com/amplify_video/2130161968917118976/vid/avc1/640x270/29ljmOa-YydlmSYm.mp4?tag=29
-    duration: 142
-    width: 2560
-    height: 1080
-    video_hd: https://video.twimg.com/amplify_video/2130161968917118976/vid/avc1/1706x720/F4PobAhz6DYbp-tO.mp4?tag=29
-  metrics:
-    bookmarks: 187
-    likes: 446
-    views: 42638
 - id: leaf_sanren-789805
   model: wan
-  version: ''
+  version: HappyWan
   category: remix
   mode: video
   access: post
@@ -605,7 +487,7 @@ entries:
     views: 13977
 - id: churvikv-975049
   model: wan
-  version: '3'
+  version: '3.0'
   category: worlds
   mode: image
   access: post
@@ -925,19 +807,20 @@ entries:
     views: 2391
 - id: loukidefi-912324
   model: wan
-  version: ''
+  version: HappyWan
   category: story
   mode: text
-  access: none
+  access: post
   title: Blizzard monk gets a light from a dragon
   title_zh: 暴风雪中的僧人借龙火点烟
   url: https://x.com/loukidefi/status/2131050892312912324
+  prompt_url: https://x.com/loukidefi/status/2131051514999238818
   author: loukidefi
   author_name: louki🔁
   platform: x
   date: '2026-12-10'
-  description: 'A stacked same-prompt test: HappyWan spins a seven-shot anime story of a snowbound monk in blue glasses lighting up with a dragon''s help, while Wan 3 leaves him standing motionless. No prompt is shared.'
-  description_zh: 同一提示词上下对比：HappyWan 做出七个镜头的动画小故事，戴蓝墨镜的僧人在暴风雪里借龙火点烟；Wan 3 里的僧人则站着一动不动。提示词没公开。
+  description: 'A stacked same-prompt test: HappyWan spins an eight-shot anime story of a snowbound monk in blue glasses lighting up with a dragon''s help, while Wan 3 holds a single shot of the monk walking slowly toward the camera, ending waist-up with a cigarette that never gets lit.'
+  description_zh: 同一提示词上下对比：HappyWan 做出八个镜头的动画小故事，戴蓝墨镜的僧人在暴风雪里借龙火点烟；Wan 3 只有一个长镜头，僧人朝镜头慢慢走近，最后叼着一根始终没点着的烟。
   craft: Test models with a prompt that implies a sequence; it quickly shows which one plans its own shots.
   craft_zh: 用带情节的提示词做对比，很快就能看出哪个模型会自己分镜头讲故事。
   styles:
@@ -960,7 +843,7 @@ entries:
     views: 681
 - id: prometheanaix-458476
   model: wan
-  version: '3'
+  version: '3.0'
   category: ugc
   mode: image
   access: post
@@ -996,12 +879,12 @@ entries:
     views: 19826
 - id: tanluai-258070
   model: wan
-  version: ''
+  version: HappyWan
   category: story
   mode: refs
   access: post
   title: 75-second wuxia one-take driven by block previz
-  title_zh: 白模预演驱动的75秒古风一镜到底
+  title_zh: 白模预演驱动的 75 秒古风一镜到底
   url: https://x.com/TanLuAI/status/2132143723442258070
   author: TanLuAI
   author_name: 探路AI
@@ -1036,7 +919,7 @@ entries:
     views: 104051
 - id: tanluai-884999
   model: wan
-  version: ''
+  version: HappyWan
   category: story
   mode: refs
   access: partial
@@ -1139,3 +1022,885 @@ entries:
     bookmarks: 712
     likes: 3635
     views: 87967
+- id: mementomori2344323-1vwymax
+  model: wan
+  version: '3.0'
+  category: ugc
+  mode: text
+  access: post
+  title: 'Seoul summer home video: Wan 3.0 beside Seedance'
+  title_zh: 首尔夏日随手拍，两个模型同题对比
+  url: https://www.reddit.com/r/Seedance_AI/comments/1vwymax/wan_30_head_to_head_comparison_on_prompt_with/
+  author: mementomori2344323
+  author_name: mementomori2344323
+  platform: reddit
+  date: '2026-08-24'
+  description: Side-by-side takes of a young man's ordinary summer day in an old Seoul neighbourhood, with narrow alleys, a corner shop and a basketball hoop. Wan 3.0 and Seedance 2.5 got the same long prompt, shared in the post.
+  description_zh: 左右对照：首尔老街区里一个年轻人平常的夏日，窄巷、小卖部、篮球框。Wan 3.0 和 Seedance 2.5 用同一段长提示词生成，提示词就在原帖里。
+  craft: Write subject, location and camera style as separate blocks and ask for imperfect home-video footage to keep it believable.
+  craft_zh: 把人物、地点、镜头风格分块写清，再要求像随手拍的家庭录像那样不完美，画面更可信。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - compare
+  - structured
+  - timeline
+  tools:
+  - seedance
+  quality: 3
+  watch_url: https://www.reddit.com/r/Seedance_AI/comments/1vwymax/wan_30_head_to_head_comparison_on_prompt_with/
+  media:
+    thumb: https://external-preview.redd.it/N2tma2hjZnZyYWxoMct-5mI15moaGJLoCrzFCsvH9SupiFhRRIJ9UmWZGuJU.png?format=pjpg&auto=webp&s=243274bd02da0be4aee089b33b3f03ec8fb19969
+    video: https://v.redd.it/71m9uwevralh1/CMAF_360.mp4
+    duration: 26
+    width: 1920
+    height: 1080
+    video_hd: https://v.redd.it/71m9uwevralh1/CMAF_1080.mp4
+  metrics:
+    likes: 81
+  also:
+  - seedance
+- id: simonecanciello-045731
+  model: wan
+  version: '3.0'
+  category: ugc
+  mode: image
+  access: post
+  title: Casual creator monologue with a wired earphone mic
+  title_zh: 捏着耳机麦闲聊的竖屏口播
+  url: https://x.com/simonecanciello/status/2127898999416045731
+  author: simonecanciello
+  author_name: Simone Canc
+  platform: x
+  date: '2026-12-01'
+  description: A woman in a knit sweater chats to the camera from an armchair, holding an earphone mic, in a 15-second selfie-style clip. It was built from one reference image with Wan 3.0 Prime for about a dollar, and the full prompt is in the post.
+  description_zh: 穿针织衫的女生窝在扶手椅里，捏着耳机麦对镜头聊天，是一条 15 秒的自拍口播。用一张参考图加 Wan 3.0 Prime 生成，花费约 1 美元，完整提示词就在帖子里。
+  craft: Lock identity to one reference image and spell out small habits like blinks, eyebrow moves and unplanned smiles so the delivery feels unrehearsed.
+  craft_zh: 用一张参考图锁住人物，再把眨眼、挑眉、随口一笑这些小动作写进提示词，说话才不像念稿。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2127898973893533696/img/baUFDpr71bLKJRc9.jpg
+    video: https://video.twimg.com/amplify_video/2127898973893533696/vid/avc1/320x568/MeIhRS7Z4XYNu3EJ.mp4?tag=29
+    duration: 15
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2127898973893533696/vid/avc1/720x1280/MPlvGAYnCGEmOPg3.mp4?tag=29
+  metrics:
+    bookmarks: 4552
+    likes: 1952
+    views: 215496
+- id: ozansihay-100352
+  model: wan
+  version: HappyWan
+  category: story
+  mode: refs
+  access: partial
+  title: Eighties Turkish sitcom with a green alien flatmate
+  title_zh: 八十年代土耳其情景剧：外星室友
+  url: https://x.com/ozansihay/status/2131705089270100352
+  author: ozansihay
+  author_name: Ozan Sihay
+  platform: x
+  date: '2026-12-12'
+  description: In a 1980s-style student flat, a mustached young man and his green alien roommate trade lines over tea, complete with titles and laugh track. The creator says Astra 6.3 wrote it, designed cast and set with GPT Image and generated footage with HappyWan on fal.
+  description_zh: 八十年代的学生出租屋里，小胡子男生和绿皮肤外星室友就着红茶斗嘴，片头、配乐、观众笑声一样不缺。作者只给了设定，让 Astra 6.3 自己写剧本，用 GPT Image 做角色和场景，再经 fal 用 HappyWan 生成视频。
+  craft: Give an agent the premise, have it write the treatment and script and fix character and set images first, then generate every shot from them.
+  craft_zh: 给 Agent 一个设定，让它先写大纲和剧本、定好角色与场景图，再照着图逐镜生成。
+  styles:
+  - photoreal
+  - retro
+  techniques:
+  - multishot
+  - dialogue
+  - soundtrack
+  tools:
+  - gpt-image
+  - fal
+  - elevenlabs
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131704849204985857/img/dJajNILsbSv2nu-o.jpg
+    video: https://video.twimg.com/amplify_video/2131704849204985857/vid/avc1/480x270/-WSTe2-Gk8camhEz.mp4?tag=29
+    duration: 150
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2131704849204985857/vid/avc1/1280x720/tLsurdlIIl46P5Cc.mp4?tag=29
+  note: A reply from the creator marks this as a promotion for fal.
+  note_zh: 作者在回复里把它标为 fal 的推广。
+  metrics:
+    bookmarks: 1822
+    likes: 2131
+    views: 1209051
+- id: framer_x-658433
+  model: wan
+  version: '3.0'
+  category: remix
+  mode: video
+  access: partial
+  title: One Clip Re-Shot From New Camera Angles
+  title_zh: 同一段动作换机位重拍
+  url: https://x.com/Framer_X/status/2101324357108658433
+  author: Framer_X
+  author_name: Framer 🇱🇹
+  platform: x
+  date: '2026-09-19'
+  description: Wan 3.0 video editing recuts an anthropomorphic wolf's street scene into new angles, from a tight close-up to a bird's-eye view, while the action stays the same, stacked under the source clip for comparison.
+  description_zh: 用 Wan 3.0 的视频编辑功能，给一段拟人狼的街头动画换上近景、侧面、俯视等新机位，动作保持不变，并和原片上下对照。
+  craft: Feed a finished clip back in and ask only for a new viewpoint, turning one take into a set of coverage shots.
+  craft_zh: 把成片喂回去只要求换视角，一条素材就能拆出一组分镜。
+  styles:
+  - anime
+  techniques:
+  - camera
+  - reference
+  - multishot
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2101323459963875328/img/YR5BGhcX9PjuAhLD.jpg
+    video: https://video.twimg.com/amplify_video/2101323459963875328/vid/avc1/320x354/GNn-2WDMsyLi3he1.mp4?tag=29
+    duration: 15
+    width: 1368
+    height: 1518
+    video_hd: https://video.twimg.com/amplify_video/2101323459963875328/vid/avc1/720x798/j97lJoN2KcKTRsFO.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 876
+    likes: 1165
+    views: 66346
+- id: twoclipping-552462
+  model: wan
+  version: '3.0'
+  category: ugc
+  mode: refs
+  access: partial
+  title: Kitchen selfie chat generated from a character sheet
+  title_zh: 一张设定图做出厨房自拍口播
+  url: https://x.com/twoclipping/status/2124837689786552462
+  author: twoclipping
+  author_name: zero
+  platform: x
+  date: '2026-11-23'
+  description: An 11-second video-call style clip of a woman talking in her kitchen, made by Wan 3.0 Prime from a GPT Image 2 character sheet and a script for under two dollars.
+  description_zh: 11 秒视频通话风口播：女子在厨房对着镜头聊天。先用 GPT Image 2 做角色设定图，再连脚本交给 Wan 3.0 Prime，总价不到 2 美元。
+  craft: Turn a photo into a multi-angle character sheet, then feed sheet and script together to keep the face consistent.
+  craft_zh: 把照片扩成多角度设定图，再连脚本一起给视频模型，脸才稳。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - reference
+  - dialogue
+  - vertical
+  tools:
+  - gpt-image
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2124837586149560320/img/5LFfvXb5a_DoHNqY.jpg
+    video: https://video.twimg.com/amplify_video/2124837586149560320/vid/avc1/320x568/-wLLp6Ia3V4jJiXj.mp4?tag=29
+    duration: 11
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2124837586149560320/vid/avc1/720x1280/y3Snf3a56xDThRkn.mp4?tag=29
+  metrics:
+    bookmarks: 540
+    likes: 401
+    views: 25850
+- id: 1littlecoder-613316
+  model: wan
+  version: '2.6'
+  category: social
+  mode: text
+  access: partial
+  title: Knitted knife slices a wool burger in half
+  title_zh: 针织刀切开毛线汉堡
+  url: https://x.com/1littlecoder/status/2000914574338613316
+  author: 1littlecoder
+  author_name: 1LittleCoder💻
+  platform: x
+  date: '2025-12-16'
+  description: A knitted knife cuts a wool hamburger, revealing yarn layers of patty, tomato and lettuce, in a Wan 2.6 text-to-video ASMR clip. The prompt is shared in the thread.
+  description_zh: 针织刀切开毛线汉堡，肉饼、番茄、生菜一层层露出来。这是 Wan 2.6 纯文字生成的 ASMR 小片，提示词在回复里。
+  craft: Remake familiar food in yarn and shoot it like a macro tabletop so the cut feels tactile and surprising.
+  craft_zh: 把熟悉的食物换成毛线材质，用微距台面拍法，切下去格外解压。
+  styles:
+  - stopmotion
+  techniques:
+  - slowmo
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2000914387566215168/img/5zNBJo3Qc8z_r_XC.jpg
+    video: https://video.twimg.com/amplify_video/2000914387566215168/vid/avc1/480x270/MMbat0ooRZqjsG23.mp4?tag=21
+    duration: 5
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2000914387566215168/vid/avc1/1280x720/lCrBoJ9WP4LNbQyH.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 330
+    likes: 615
+    views: 55408
+- id: goodmanprotocol-135159
+  model: wan
+  version: HappyWan
+  category: action
+  mode: text
+  access: post
+  title: 90s-style red and blue mechas duel in rain
+  title_zh: 90 年代动画风红蓝机甲雨夜对决
+  url: https://x.com/Goodmanprotocol/status/2134716332751135159
+  author: Goodmanprotocol
+  author_name: Saul Goodman
+  platform: x
+  date: '2026-12-20'
+  description: A horned crimson mecha and a caped blue-and-white one trade blows in a drenched city under a full moon, cutting to the pilots between clashes. The creator ran a 45-second prompt, written scene by scene, on HappyWan inside Runway.
+  description_zh: 带角的暗红机甲和披着披风的蓝白机甲在满月下的雨城里对砍，交锋之间切到驾驶员特写。作者在 Runway 里用 HappyWan 跑一份分场写好的 45 秒提示词。
+  craft: Break a long fight into timed scenes and slot cockpit close-ups between exchanges to keep the pacing readable.
+  craft_zh: 长打斗按时间分场，交锋之间插驾驶舱特写，节奏更清楚。
+  styles:
+  - anime
+  - cyber
+  techniques:
+  - multishot
+  - timeline
+  tools:
+  - runway
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134715996439244800/img/RvkLU7kxEIJYcMcd.jpg
+    video: https://video.twimg.com/amplify_video/2134715996439244800/vid/avc1/480x270/-m4ItLQGJCG_T0HB.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2134715996439244800/vid/avc1/1280x720/u5T2kz-4mPOsINmc.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 67
+    views: 6712
+- id: henrydaubrez-892597
+  model: wan
+  version: HappyWan
+  category: story
+  mode: refs
+  access: none
+  title: Girl meets a bird-masked keeper of glowing jars
+  title_zh: 红发女孩遇上背着发光瓶子的鸟面人
+  url: https://x.com/henrydaubrez/status/2130702031098892597
+  author: henrydaubrez
+  author_name: Henry Daubrez 🌸💀
+  platform: x
+  date: '2026-12-09'
+  description: A girl with red curls meets a bird-masked figure carrying a cage of glowing jars, in a 45-second animation HappyWan made from the creator's own assets. The post praises its lively performance but finds designs drifting more than with Seedance 2.5.
+  description_zh: 红卷发女孩遇上背着一笼发光瓶子的鸟面怪人，这段 45 秒动画是作者拿自己的素材让 HappyWan 生成的。原帖夸它动作和表演很有生气，但角色设定比 Seedance 2.5 容易走样。
+  craft: Test a new video model with your own character assets and dialogue, and watch reflections closely, where a line can land on the wrong face.
+  craft_zh: 试新模型时用自己的角色素材加对白，特别盯住倒影这类地方，台词很容易安到别人脸上。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  - dialogue
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130701006023577604/img/lSWlaXkPzG5Kd42x.jpg
+    video: https://video.twimg.com/amplify_video/2130701006023577604/vid/avc1/480x270/mO0FwL5IBXF22j9m.mp4?tag=29
+    duration: 45
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2130701006023577604/vid/avc1/1280x720/NFveeO2XQqyYXpAK.mp4?tag=29
+  metrics:
+    bookmarks: 85
+    likes: 279
+    views: 13019
+- id: liluocheng13-752599
+  model: wan
+  version: HappyWan
+  category: story
+  mode: image
+  access: none
+  title: Silk-robed woman with golden lotus before an ornate frame
+  title_zh: 雕花画框前手捧金莲的仕女
+  url: https://x.com/Zidanstudio777/status/2134911104941752599
+  author: Zidanstudio777
+  author_name: Zidan 子丹
+  platform: x
+  date: '2026-12-21'
+  description: A woman in flowing silk cradles a glowing lotus before an ornate frame as clouds gather and light breaks in, mixing Chinese silk painting with a Baroque mood. A Midjourney 9 still was animated in 4K with HappyWan.
+  description_zh: 披着轻纱的女子在雕花画框前捧着发光的金莲，云气聚拢、光束洒下，像国画和巴洛克混在了一起。先用 Midjourney 9 出图，再用 HappyWan 做成 4K 视频。
+  craft: Place the figure before an ornate gilt frame so a portrait reads as a painting coming alive.
+  craft_zh: 人物身后放一个雕花大画框，静态肖像立刻有了画中人活过来的感觉。
+  styles:
+  - fantasy
+  - surreal
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2134910476903723008/img/2znav75JbaqiTeTV.jpg
+    video: https://video.twimg.com/amplify_video/2134910476903723008/vid/avc1/320x568/BHsA0lEKxW3QRPg7.mp4?tag=29
+    duration: 15
+    width: 2160
+    height: 3840
+    video_hd: https://video.twimg.com/amplify_video/2134910476903723008/vid/avc1/720x1280/cmWj7YpdBlm_-F5s.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 163
+    views: 2041
+- id: dani__oros-396477
+  model: wan
+  version: '3.0'
+  category: action
+  mode: text
+  access: partial
+  title: Spear girl versus giant in three-model anime test
+  title_zh: 长枪少女战巨汉的三模型对比
+  url: https://x.com/Dani__oros/status/2084474998459396477
+  author: Dani__oros
+  author_name: Danioros
+  platform: x
+  date: '2026-08-04'
+  description: In a hand-drawn-look arena fight, a girl with a spear takes on a giant who rips slabs out of the floor. One seven-shot prompt, posted in the comments, was run on an early Wan 3.0, Seedance 2.0 and Seedance 2.5.
+  description_zh: 手绘动画风的竞技场打斗：持长枪的少女迎战能掀起地砖石板的巨汉。作者把同一份七镜头提示词分别交给抢先体验的 Wan 3.0、Seedance 2.0 和 2.5，提示词在评论里。
+  craft: Fix left-right staging, one signature colour per fighter and each attack's direction before describing shots.
+  craft_zh: 先定好左右站位、两人各自的代表色和每次攻击的方向，再逐镜头描述。
+  styles:
+  - anime
+  techniques:
+  - compare
+  - multishot
+  - camera
+  tools:
+  - seedance
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084474303987474432/img/2GZ8LBxzIzHzoroJ.jpg
+    video: https://video.twimg.com/amplify_video/2084474303987474432/vid/avc1/480x270/hZ_Px1GGtAn8hpZy.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2084474303987474432/vid/avc1/1280x720/7xaCHL2nEBW45zmo.mp4?tag=29
+  note: Posted under Dreamina's creator program (#DreaminaCPP).
+  note_zh: 作者是按 Dreamina 创作者计划发的这条（#DreaminaCPP）。
+  metrics:
+    bookmarks: 151
+    likes: 245
+    views: 27266
+- id: socialwithaayan-593830
+  model: wan
+  version: '3.0'
+  category: story
+  mode: text
+  access: partial
+  title: Steampunk detective montage through fog and brass
+  title_zh: 雾气与黄铜里的蒸汽朋克侦探
+  url: https://x.com/socialwithaayan/status/2092581849650593830
+  author: socialwithaayan
+  author_name: Muhammad Ayan
+  platform: x
+  date: '2026-08-26'
+  description: A steampunk mystery runs from a foggy gaslit street past a giant clock face, a boiler room, a steam locomotive and a pocket watch to a hidden lab, where a mustached man stares into the lens. Made with wan3.0 on Qwen Create; the prompt is in a reply.
+  description_zh: 蒸汽朋克悬疑短片：从雾气弥漫的煤气灯街道出发，经过大钟表盘、锅炉房、蒸汽机车和一块怀表，最后走进秘密实验室，一个小胡子男人直盯镜头。作者在 Qwen Create 上用 wan3.0 生成，提示词在回复里。
+  craft: Ration zooms to a single quick snap per scene and keep fog and gaslight unchanged, so fast cuts still feel like one city.
+  craft_zh: 每个场景只给一次急推，雾气和煤气灯色调保持一致，快切也像同一座城。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - multishot
+  - transition
+  - camera
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092581821540380672/img/6pRIYTz9ReW5dzse.jpg
+    video: https://video.twimg.com/amplify_video/2092581821540380672/vid/avc1/480x270/Pe9cXfq9UsNdruD8.mp4?tag=14
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2092581821540380672/vid/avc1/1280x720/bCusrhW086okqch-.mp4?tag=14
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 187
+    likes: 115
+    views: 77123
+- id: aitalesnbh-845016
+  model: wan
+  version: '3.0'
+  category: ugc
+  mode: text
+  access: partial
+  title: British tourist's street-food vlog in Mumbai
+  title_zh: 英国游客在孟买吃街头小吃
+  url: https://x.com/AITalesNBH/status/2092352446676845016
+  author: AITalesNBH
+  author_name: AI Tales - Not by Humans
+  platform: x
+  date: '2026-08-25'
+  description: A handheld food vlog follows a British visitor chatting with a street cook over pav bhaji; made with Wan 3.0, with a two-reply prompt built so traveller, city and dish can be swapped.
+  description_zh: 手持拍摄的美食 Vlog：一个英国游客在孟买街头看摊主现做 pav bhaji（蔬菜咖喱配黄油面包），边吃边聊。用 Wan 3.0 生成，提示词分两条发在回复里，游客、城市和菜品都能换。
+  craft: 'Write the vlog as a template: lock pacing and camera behaviour and leave traveller, language, city and dish as slots.'
+  craft_zh: 把 Vlog 提示词写成模板：节奏和运镜固定，游客、语言、城市、菜品留空可换。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - dialogue
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092352395539853312/img/iHj-5_6fcO_CjyWG.jpg
+    video: https://video.twimg.com/amplify_video/2092352395539853312/vid/avc1/480x270/UjaBZ2zBGLxubIb7.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2092352395539853312/vid/avc1/1280x720/30SrTGDRygGPIPBi.mp4?tag=29
+  metrics:
+    bookmarks: 140
+    likes: 163
+    views: 8669
+- id: rosey_watson-153103
+  model: wan
+  version: '3.0'
+  category: social
+  mode: text
+  access: post
+  title: Ghost climbs out of TV for ice cream
+  title_zh: 电视里爬出个鬼，只为抢口冰淇淋
+  url: https://x.com/Rosey_watson/status/2122208493793153103
+  author: Rosey_watson
+  author_name: Rosey Watson
+  platform: x
+  date: '2026-11-16'
+  description: A woman and her white Persian cat are snacking on the sofa when a skeletal ghost crawls from the screen, not to haunt them but to grab dessert, and ends up eating it inside the movie. Made with Wan 3.0 on BudgetPixel.
+  description_zh: 女孩和白色波斯猫窝在沙发上吃冰淇淋，电视里突然爬出个骷髅鬼，不是来吓人的，而是来抢甜点，最后还钻回剧情里吃得很香。用 BudgetPixel 上的 Wan 3.0 生成。
+  craft: Set up a clear comic premise, then end on a callback with the ghost back on screen eating the loot.
+  craft_zh: 先把喜剧设定立清楚，结尾让鬼回到电视里吃战利品，做个呼应。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2122208408929529856/img/2L-VT1kwUhpueCgb.jpg
+    video: https://video.twimg.com/amplify_video/2122208408929529856/vid/avc1/480x270/4oPL7baUf0AKsIUm.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2122208408929529856/vid/avc1/1280x720/RQO6zfYyLp3TAIAW.mp4?tag=29
+  metrics:
+    bookmarks: 36
+    likes: 302
+    views: 41319
+- id: iam_mian7-346612
+  model: wan
+  version: '3.0'
+  category: social
+  mode: text
+  access: post
+  title: Gothic queen transforms amid a swarm of pumpkins
+  title_zh: 哥特女王在漫天南瓜灯中变身
+  url: https://x.com/iam_mian7/status/2112484546734346612
+  author: iam_mian7
+  author_name: Ai Arainz
+  platform: x
+  date: '2026-10-20'
+  description: A sorceress steps out of purple smoke at a haunted mansion, her black gown turning into molten feathers as floating jack-o'-lanterns and flames surround her. Wan 3.0 on BudgetPixel, from a timed scene-by-scene prompt.
+  description_zh: 女巫从紫色烟雾中现身古堡，黑色长裙化作熔岩纹羽衣，漫天南瓜灯和火焰将她环绕。用 BudgetPixel 上的 Wan 3.0 按时间段分场提示词生成。
+  craft: Front-load a hook in the first three seconds, then stage the costume change inside an orbiting shot.
+  craft_zh: 前三秒先抛钩子，再把换装放进环绕运镜里完成。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - timeline
+  - transition
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112484369197572096/img/YwCwmWOxuOq-sXei.jpg
+    video: https://video.twimg.com/amplify_video/2112484369197572096/vid/avc1/480x270/caBqvLZytlzMCUs9.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2112484369197572096/vid/avc1/1280x720/z5qFNAkfqTguEGqf.mp4?tag=29
+  metrics:
+    bookmarks: 33
+    likes: 254
+    views: 41560
+- id: iam_mian7-706753
+  model: wan
+  version: '3.0'
+  category: social
+  mode: image
+  access: post
+  title: Telekinetic Moviegoer Flings Rude Man Into Screen
+  title_zh: 念力女生把踢椅背男扔进丧尸片
+  url: https://x.com/iam_mian7/status/2111024524313706753
+  author: iam_mian7
+  author_name: Ai Arainz
+  platform: x
+  date: '2026-10-16'
+  description: A cinema-goer who rests his shoes on the seat ahead ignores a warning and is hurled by the telekinetic woman in front into the zombie film on screen. Wan 3.0 continued from a supplied first frame using a timed shot script.
+  description_zh: 电影院里男人把鞋搭在前排椅背上，提醒了也不收，被前排女生用念力甩进银幕上的丧尸片。用 Wan 3.0 从一张首帧图往下生成，分镜按秒写。
+  craft: Time the beats from irritation to warning to glowing eyes to lift, so the payoff lands with clear cause and effect.
+  craft_zh: 按秒铺好忍耐、警告、眼睛变色、腾空这几步，最后的爽点才接得住。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - dialogue
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2111023309156716544/img/0y3UarWUoRpcBSVK.jpg
+    video: https://video.twimg.com/amplify_video/2111023309156716544/vid/avc1/480x270/C6JNtVmbZrNkhh4w.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2111023309156716544/vid/avc1/1280x720/RVBkCVItogzyg6Q7.mp4?tag=29
+  metrics:
+    bookmarks: 32
+    likes: 225
+    views: 34355
+- id: taliaaariz-636649
+  model: wan
+  version: '3.0'
+  category: social
+  mode: text
+  access: post
+  title: Jeweled Creatures Unfold Into Stiletto Heels
+  title_zh: 珠宝小动物一踩就变高跟鞋
+  url: https://x.com/TaliaAariz/status/2093213718540636649
+  author: TaliaAariz
+  author_name: Talia
+  platform: x
+  date: '2026-08-28'
+  description: In a marble palace, a ruby snail, a sapphire dragonfly and an emerald beetle each reshape into a matching jeweled heel as a foot presses down. A CGI-style fashion piece made with Wan 3.0.
+  description_zh: 大理石宫殿里，红宝石蜗牛、蓝宝石蜻蜓和祖母绿甲虫被脚一踩，依次变成同色系的珠宝高跟鞋。用 Wan 3.0 生成的时装 CG 短片。
+  craft: Color-match nail polish, creature and shoe and trigger every change with the same step, so a run of morphs reads as one idea.
+  craft_zh: 指甲、小虫、鞋子配成一个色系，每次都靠同一个踩踏动作触发变形，几段连起来就是一个完整创意。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - transition
+  - vertical
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2093213500445265920/img/-1mTooxT_lWPlWnR.jpg
+    video: https://video.twimg.com/amplify_video/2093213500445265920/vid/avc1/320x568/YBX9oqPAN9bV8UHw.mp4?tag=29
+    duration: 29
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2093213500445265920/vid/avc1/720x1280/v2lZY2nw6jJot_y8.mp4?tag=29
+  metrics:
+    bookmarks: 39
+    likes: 178
+    views: 14645
+- id: ai_lifehack55-578482
+  model: wan
+  also:
+  - seedance
+  version: '3.0'
+  category: worlds
+  mode: image
+  access: post
+  title: Color Wakes Up a Monochrome Old Town
+  title_zh: 脚步唤醒黑白古城里的色彩
+  url: https://x.com/ai_lifehack55/status/2117450061915578482
+  author: ai_lifehack55
+  author_name: AIライフハック
+  platform: x
+  date: '2026-11-03'
+  description: 'Each step a woman takes sends bands in her skirt''s three colors across a black-and-white old town. The same prompt plays twice: a tuned Wan 3.0 take first, then an untuned Seedance one.'
+  description_zh: 女人每走一步，和裙子同色的三道色带就从脚下铺开，给黑白古城上色。同一套提示词放了两遍，前半段是调过的 Wan 3.0，后半段是没调过的 Seedance。
+  craft: Keep the world monochrome and let only the outfit and the ground it wakes carry color, so the change reads at a glance.
+  craft_zh: 整个世界保持黑白，只让衣裙和被唤醒的地面带颜色，变化一眼就能看懂。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - timeline
+  - multishot
+  - reference
+  - compare
+  tools:
+  - seedance
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117449754674417664/img/ego2_NDdp_fx5cE3.jpg
+    video: https://video.twimg.com/amplify_video/2117449754674417664/vid/avc1/320x320/7pvyM5-nvem_dTbH.mp4?tag=29
+    duration: 32
+    width: 1920
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2117449754674417664/vid/avc1/720x720/ZMkqK9KiCbHGlEYg.mp4?tag=29
+  metrics:
+    bookmarks: 34
+    likes: 190
+    views: 7757
+- id: fellmentke-504970
+  model: wan
+  version: '3.0'
+  category: action
+  mode: refs
+  access: post
+  title: Tiny scissors grow into giant shears against puppet assassins
+  title_zh: 小剪刀化作巨剪横扫木偶刺客
+  url: https://x.com/FellMentKE/status/2092617578338504970
+  author: FellMentKE
+  author_name: FELIX
+  platform: x
+  date: '2026-08-26'
+  description: In a candlelit theater ringed with shadow-play screens, a woman breathes on small black scissors until they become huge shears and cuts down wooden assassins. Made with Wan 3.0 on Qwen Create from a five-shot timed prompt with a character reference.
+  description_zh: 烛光戏台四周挂着皮影幕布，女主角对着黑铁小剪刀吹一口气，剪刀变成巨剪，随即斩向成群的木偶刺客。用 Qwen Create 上的 Wan 3.0 生成，提示词按时间写了五个镜头，还配了角色参考图。
+  craft: The audio brief keeps only in-world sounds such as bells, splintering wood and metal, with no music.
+  craft_zh: 音频只保留铜铃、木头碎裂、金属撞击这类场内声响，不铺配乐。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - multishot
+  - timeline
+  - camera
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2092617553852141568/img/7EayhLH5njIuMtEC.jpg
+    video: https://video.twimg.com/amplify_video/2092617553852141568/vid/avc1/480x270/_JYwf6M7snckvOYf.mp4?tag=14
+    duration: 15
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2092617553852141568/vid/avc1/1280x720/ioF6SOW5AdU6KDJx.mp4?tag=14
+  note: The post also plugs a platform.
+  note_zh: 正文里顺带推广了一个平台。
+  metrics:
+    bookmarks: 48
+    likes: 115
+    views: 105402
+- id: iam_mian7-124056
+  model: wan
+  version: '3.0'
+  category: action
+  mode: text
+  access: post
+  title: Acrobat leaps through a fire ring onto a horse
+  title_zh: 杂技演员飞身穿火圈落上马背
+  url: https://x.com/iam_mian7/status/2095007196258124056
+  author: iam_mian7
+  author_name: Ai Arainz
+  platform: x
+  date: '2026-09-02'
+  description: In a packed dark arena, an acrobat in red leaps through a burning hoop and ends up astride a white horse. Made with Wan 3.0 Prime from a vertical-format prompt that spells out camera, lighting and physics.
+  description_zh: 座无虚席的昏暗马戏场里，红衣女杂技演员飞身穿过燃烧的圆环，落到白马背上。用 Wan 3.0 Prime 生成，竖屏提示词写清了镜头、光线和物理要求。
+  craft: The stunt is written as one causal chain, from building momentum to touching down on a horse already in motion.
+  craft_zh: 把特技写成一条连贯的动作链：蓄力、起跳、翻身穿过火圈，再落到正在奔跑的马背上。
+  styles:
+  - photoreal
+  techniques:
+  - slowmo
+  - camera
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2095007126985015296/img/VDdRCv04xWHE9hIp.jpg
+    video: https://video.twimg.com/amplify_video/2095007126985015296/vid/avc1/320x568/JGJHp5EbdyEN4lak.mp4?tag=29
+    duration: 10
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2095007126985015296/vid/avc1/720x1280/fU_TiuZykKen2jsH.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 227
+    views: 35222
+- id: inshrah_ali_-664865
+  model: wan
+  version: '3.0'
+  category: game
+  mode: text
+  access: post
+  title: Neon-street gang brawl with a full game HUD
+  title_zh: 霓虹街头帮派混战，带全套游戏界面
+  url: https://x.com/Inshrah_ali_/status/2100809690850664865
+  author: Inshrah_ali_
+  author_name: Ai Girllie
+  platform: x
+  date: '2026-09-18'
+  description: A third-person gang fight on a neon city street, framed like captured open-world gameplay with health and stamina bars, a minimap and mission text. Wan 3.0 made it from a prompt that places each interface element.
+  description_zh: 霓虹街头的第三人称帮派群架，做得像开放世界游戏的实机录屏：血条、体力条、小地图、任务提示一样不少。提示词逐一指定了界面元素的位置，由 Wan 3.0 生成。
+  craft: Pin health, objectives, minimap and action icons to separate corners and demand they stay on screen, so the clip reads as real gameplay.
+  craft_zh: 把血条、任务栏、小地图分别钉在屏幕几个角并要求全程常驻，画面立刻像实机录像。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2100809599503003648/img/TRRCs14lWqMQLiwP.jpg
+    video: https://video.twimg.com/amplify_video/2100809599503003648/vid/avc1/480x270/pe56RmjM6cPTPIPj.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2100809599503003648/vid/avc1/1280x720/T8zd98QfI3E6ytHv.mp4?tag=29
+  metrics:
+    bookmarks: 20
+    likes: 135
+    views: 19400
+- id: tanluai-823822
+  model: wan
+  version: '3.0'
+  category: social
+  mode: image
+  access: partial
+  title: Stop-motion outfit swaps cut from twenty-five stills
+  title_zh: 25 张静图剪出的定格换装
+  url: https://x.com/TanLuAI/status/2096214239815823822
+  author: TanLuAI
+  author_name: 探路AI
+  platform: x
+  date: '2026-09-05'
+  description: A model flips through looks to the beat, each set of items lined up above her. Only the four-second intro is generated video (Wan 3.0, first and last frames); Codex made the stills and edited them to the music.
+  description_zh: 女生踩着节拍不断换装，每套单品排在画面上方。只有开头 4 秒用 Wan 3.0 首尾帧生成视频，后面是 Codex 生成的静图按节奏剪成的定格效果。
+  craft: Spend video credits only on the moving intro and build the rest from stills that a coding agent cuts on the beat.
+  craft_zh: 只把开场动作交给视频模型，其余用静图让编程智能体卡点剪辑，省下大量视频额度。
+  styles:
+  - stopmotion
+  - photoreal
+  techniques:
+  - keyframes
+  tools:
+  - codex
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2096209593684938752/img/zMn3it9cI-tYG8ko.jpg
+    video: https://video.twimg.com/amplify_video/2096209593684938752/vid/avc1/320x480/AyGCq3jamMs7N5oj.mp4?tag=29
+    duration: 19
+    width: 1080
+    height: 1620
+    video_hd: https://video.twimg.com/amplify_video/2096209593684938752/vid/avc1/720x1080/6mpYh_WTdtXZ1Iqp.mp4?tag=29
+  metrics:
+    bookmarks: 39
+    likes: 42
+    views: 7430
+- id: nooneishere2603-191894
+  model: wan
+  version: '3.0'
+  category: story
+  mode: text
+  access: post
+  title: Girl's paintings step off the canvas in Seoul
+  title_zh: 画什么就成真的首尔女孩
+  url: https://x.com/NoOneIsHere2603/status/2094658391369191894
+  author: NoOneIsHere2603
+  author_name: Sheikh Sharik
+  platform: x
+  date: '2026-09-01'
+  description: In a small studio on a rainy day, a girl's painted flower and paper plane come alive, and she follows them out to the balcony, still painting. The 30-second Wan 3.0 short, made on Atlas Cloud, is scripted in three-second beats.
+  description_zh: 下雨天的小画室里，女孩画的红花和纸飞机活了过来，她追到阳台上接着画。用 Atlas Cloud 上的 Wan 3.0，按三秒一拍写成 30 秒短片。
+  craft: Grow one simple magic rule in small steps, so a short story builds without needing any dialogue.
+  craft_zh: 让一条简单的魔法规则一步步升级，不靠对白也能把短故事推起来。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094658269675700224/img/W6XbMlZhoeC7w2ez.jpg
+    video: https://video.twimg.com/amplify_video/2094658269675700224/vid/avc1/480x270/D-h9iX_tqRMWFJk3.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2094658269675700224/vid/avc1/1280x720/F38SlaBMmBanYHgT.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 88
+    views: 2077
+- id: allaaisling-006226
+  model: wan
+  version: '3.0'
+  category: action
+  mode: text
+  access: post
+  title: Desert Speed-Record Car Sets Off a Sonic Boom
+  title_zh: 沙漠极速赛车冲出音爆
+  url: https://x.com/AllaAisling/status/2093509473277006226
+  author: AllaAisling
+  author_name: Alexandra Aisling
+  platform: x
+  date: '2026-08-29'
+  description: A prototype racer keeps accelerating across the desert until a shockwave rings out around it, seen from wheel level and from high above. The long narrative prompt shared in the post was run on Wan 3.0 through OpenArt.
+  description_zh: 试验赛车在沙漠里不断提速，直到车身四周炸开冲击波，镜头在贴地车轮和高空航拍间切换。用 OpenArt 里的 Wan 3.0 生成，长提示词在原帖。
+  craft: Write the escalation as a ladder of speed milestones so intensity keeps rising across one continuous story.
+  craft_zh: 把时速一档档往上写（200、400、600 英里），紧张感就能层层加码。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2093509418264498176/img/SEvIsSZjd8AUizLV.jpg
+    video: https://video.twimg.com/amplify_video/2093509418264498176/vid/avc1/468x270/eFldaRZihfC3_LFs.mp4?tag=29
+    duration: 30
+    width: 832
+    height: 480
+    video_hd: https://video.twimg.com/amplify_video/2093509418264498176/vid/avc1/832x480/WLvp4BftB6UiOb_1.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 38
+    views: 1995
+- id: mrdascreates-550354
+  model: wan
+  version: '3.0'
+  category: worlds
+  mode: text
+  access: partial
+  title: An Anime Girl on a Sunset Sea Cliff
+  title_zh: 夕阳海崖上的动画少女
+  url: https://x.com/MrDasCreates/status/2102339127123550354
+  author: MrDasCreates
+  author_name: Mr Das
+  platform: x
+  date: '2026-09-22'
+  description: Above a seaside village, a girl in a white dress stands at the cliff edge, then runs along the path as the camera circles and follows, ending on a huge sunset over the sea. Generated by Wan 3.0 on PixVerse, with the prompt in the replies.
+  description_zh: 白裙少女迎风站在俯瞰海边村庄的山崖上，随后沿小路奔跑，镜头环绕跟拍，最后停在夕阳铺满海面的大远景。用 PixVerse 上的 Wan 3.0 生成，提示词在回复里。
+  craft: Go from a front view to a back view to a distant wide while holding dress, hair and light constant.
+  craft_zh: 从正面到背影再到大远景逐步拉开，裙子、头发和光线保持一致。
+  styles:
+  - anime
+  techniques:
+  - camera
+  - onetake
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2102337842068471808/img/J7Gj01VmzUu-WzOu.jpg
+    video: https://video.twimg.com/amplify_video/2102337842068471808/vid/avc1/480x270/rrFAsPUvltgSdPzt.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2102337842068471808/vid/avc1/1280x720/rTNM4nYZbEU3Z19J.mp4?tag=29
+  note: Posted under PixVerse's creator program (#PixVerseCPP).
+  note_zh: 作者是按 PixVerse 创作者计划发的这条（#PixVerseCPP）。
+  metrics:
+    bookmarks: 4
+    likes: 42
+    views: 1409

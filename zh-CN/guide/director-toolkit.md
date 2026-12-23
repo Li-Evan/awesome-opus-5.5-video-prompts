@@ -6,7 +6,7 @@
 
 ## 三分钟上手
 
-Claude 本身不输出视频。Opus 5.6 写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim）， 在无头浏览器里逐帧渲染，再用 ffmpeg 合成 MP4。所以它擅长动效、科普讲解和发布片；想改哪里，是改一行代码重新渲染， 而不是重新抽卡。
+Claude 本身不输出视频。Opus 5.6 写代码画出每一帧（HTML Canvas、SVG、Three.js、Remotion、HyperFrames、Manim），在无头浏览器里逐帧渲染，再用 ffmpeg 合成 MP4。所以它擅长动效、科普讲解和发布片；想改哪里，是改一行代码重新渲染，而不是重新抽卡。
 
 1. 打开 Claude Code（或 Claude App），模型选 Opus 5.6。要求里加一句「Make visuals look better.」（画面做得更好看）。这是 Anthropic 官方建议：5.6 不点名要，画面就偏朴素。
 2. 装一个渲染器，让它能直接出 MP4：`npx skills add heygen-com/hyperframes` 或 `npx skills add remotion-dev/skills`。本机需要 Node 22+、Chrome 和 ffmpeg。
@@ -81,7 +81,7 @@ Claude 本身不输出视频。Opus 5.6 写代码画出每一帧（HTML Canvas�
 
 ## 一句话默认病体检表
 
-拿到第一版成片后，先对照这张表体检，再提修改意见。 七个症状来自 @DavidKPiano，对应的改法是本列表整理的。 [↗](https://x.com/DavidKPiano/status/2103919227853783445)
+拿到第一版成片后，先对照这张表体检，再提修改意见。七个症状来自 @DavidKPiano，对应的改法是本列表整理的。 [↗](https://x.com/DavidKPiano/status/2103919227853783445)
 
 | 症状 | 改法 |
 |---|---|

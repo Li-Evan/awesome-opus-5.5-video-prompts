@@ -15,6 +15,7 @@ prompts:
     note: "A numbered shot list, locked signage text, puppet heights and two character sheets hold consistency over 30 seconds."
     note_zh: "用编号分镜、固定招牌文字、角色身高和两张角色设定图，撑住 30 秒的一致性。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=0,22", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md", "license": "MIT"}
     prompt: |-
       Stop-motion animation of handmade felt puppets on a miniature set, with the slightly stepped motion and the tactile felt and knit textures of real stop-motion. No speech. No music. Only soft natural sounds: wind, crunching snow, a door bell, a kettle and tea pouring.
 
@@ -57,11 +58,13 @@ prompts:
     title: "Redo only the ending as a continuation"
     title_zh: "只重做结尾：续接生成"
     category: remix
+    mode: video
     styles: [stopmotion]
     techniques: [reference, soundtrack]
     note: "To fix a weak ending, continue the take from 22 s and restate scene, style, sizes and references instead of regenerating all 30 s."
     note_zh: "结尾不理想时从第 22 秒续接，重申场景、风格、比例和参考图，不必重做整段 30 秒。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac#t=22", "poster": "https://raw.githubusercontent.com/meta-models/meta-model-cookbook/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/assets/frame_25_5s.webp", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/01_multi_shot_story/README.md", "license": "MIT"}
     prompt: |-
       Hard cut to inside the warm, cozy tea shop, after Pip has carried Wren in through the door in the previous video. Wren from @Image2, a felt sparrow puppet in a red bobble hat, sits on the wooden counter next to a tiny teacup. Pip from @Image1, a felt hedgehog puppet in a mustard knitted scarf, lifts a small teapot and pours steaming tea into the cup, the first cup of the day. Wren looks up at Pip.
 
@@ -91,6 +94,7 @@ prompts:
     note: "Four stage drawings are pinned to second marks, each side's physics is stated as levels over time, and labels are locked."
     note_zh: "四张阶段图钉在具体秒数上，两侧的物理过程用随时间变化的液位描述，标签锁死不动。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=0,15", "poster": "https://raw.githubusercontent.com/meta-models/meta-model-cookbook/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/assets/frame_08s.webp", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md", "license": "MIT"}
     prompt: |-
       A 20-second split-screen explainer animation with no speech and no music, one continuous shot with no cuts and a locked-off static camera. It animates between the four stage drawings in order: it starts exactly on the stage drawing in @Image1, passes through the stage drawing in @Image2 at about 8 seconds and the stage drawing in @Image3 at about 15 seconds, and ends on the stage drawing in @Image4. All four drawings show the same scene: a cutaway aluminum moka pot on a gas burner in the left half and a glass siphon coffee maker on a gas burner in the right half, divided by a thin vertical white line, on a plain light warm-gray background. The devices, the burners, the layout and the labels stay exactly as drawn; only the liquids, the bubbles and the right burner's flame change.
 
@@ -119,11 +123,13 @@ prompts:
     title: "Explainer continuation that lands on the final drawing"
     title_zh: "科普片续接并落在最终图上"
     category: explainer
+    mode: video
     styles: [motion, illustration]
     techniques: [onetake, keyframes, soundtrack]
     note: "A continuation restates only what happens in the last 5 seconds and pins the end frame to a drawing."
     note_zh: "续接提示词只描述最后 5 秒发生什么，并把尾帧钉在一张图上。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915#t=15", "poster": "https://raw.githubusercontent.com/meta-models/meta-model-cookbook/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/assets/frame_17_5s.webp", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/02_stage_by_stage_explainer/README.md", "license": "MIT"}
     prompt: |-
       Continue the previous video as one continuous shot with no cuts, with the same locked-off static camera and the same split-screen layout, no speech and no music. These are the last 5 seconds of the explainer, and they end on the stage drawing in @Image1.
 
@@ -152,11 +158,13 @@ prompts:
     title: "One-take sparkling water ad from orchard to pool"
     title_zh: "一镜到底气泡水广告：果园到泳池"
     category: launch
+    mode: image
     styles: [photoreal]
     techniques: [onetake, camera, reference, keyframes, soundtrack]
     note: "A written camera path, a product-lock paragraph and exact end-card text, anchored by first-frame and end-card images."
     note_zh: "写清运镜路线、锁定产品外观、给出片尾卡原文，并用首帧图和片尾图定住两端。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3", "poster": "https://raw.githubusercontent.com/meta-models/meta-model-cookbook/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/assets/poster.webp", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/03_single_image_product_ad/README.md", "license": "MIT"}
     prompt: |-
       A 20-second ad for BRIGHTWATER sparkling water, in one continuous, fast-moving shot, no cuts, no speech. Start on the can from @Image1 among yuzu fruit on a sunlit branch, exactly as in the first frame @Image3. The camera pulls away and flies low and fast through the sunlit yuzu orchard, racing between the trees, and out over a turquoise pool, skimming just above the glittering water toward a second can of the same drink standing still on the stone edge of the pool, visible ahead as the camera approaches. The camera lands on that can, rushing in close to it, as a big splash of pool water erupts high behind and around it, sparkling droplets flying through the sunlight. Then the camera settles, and in the last three seconds it finishes on the end card from @Image4: the can standing at the pool's edge on the right, and on the left, over the turquoise water, large white bold condensed capitals reading exactly "BRIGHTWATER" with the line "Bright by nature." in smaller white type directly below it. The end card lettering stays still and unchanged until the end. The trees, water and sky carry no other writing.
 
@@ -182,6 +190,7 @@ prompts:
     note: "For a web hero loop: locked camera, steady pour, steam and snow, and an empty dark left third for the headline."
     note_zh: "网页首屏循环：固定机位，倒茶、热气和落雪保持匀速，左侧三分之一留暗给标题文字。"
     url: https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md
+    clip: {"video": "https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c", "poster": "https://raw.githubusercontent.com/meta-models/meta-model-cookbook/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/assets/hero_loop.webp", "from": "https://github.com/meta-models/meta-model-cookbook/blob/473a10bff160f9579b7c5c217bea624b0bb5bff7/09_muse_image_video/05_muse_code_image_tool/README.md", "license": "MIT"}
     prompt: |-
       One continuous shot, no cuts, static locked-off camera. Inside the cozy miniature snowy tea shop: Pip from @Image1, a hand-stitched felt hedgehog with brown wool-loop spines, cream face and a mustard-yellow knit scarf, stands behind the wooden counter on the right of frame and gently pours steaming tea from a small copper kettle into a white teacup, a thin steady stream, steam curling upward. Wren from @Image2, a small grey felt sparrow in a red knit beanie with a cream pom-pom, sits on the counter watching the pour, head tilting softly. Snow drifts past the lace-curtained window behind them, warm lamplight glows, hanging lavender sways almost imperceptibly. Calm, slow, seamless motion that loops cleanly from end back to start: the pour, steam and snowfall hold steady throughout. Use @Image4 for the target composition and framing; the left third stays calm, dark and empty. No speech, no music, gentle teashop ambience only. References: Pip is the hedgehog from @Image1; Wren is the sparrow from @Image2; the snowy shop set is @Image3; the composition keyframe is @Image4.
     prompt_zh: |-

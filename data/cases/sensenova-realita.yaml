@@ -1,0 +1,101 @@
+entries:
+- id: kiai_stable-152542
+  model: sensenova-realita
+  version: '1.0'
+  category: ugc
+  mode: image
+  access: none
+  title: One illustration becomes a talking snow fairy
+  title_zh: 一张插画里的雪之妖精开口说话
+  url: https://x.com/kiAI_stable/status/2132311112205152542
+  author: kiAI_stable
+  author_name: きー from KiAI
+  platform: x
+  date: '2026-12-14'
+  description: An anime snow fairy made from a single illustration, shown in the corner, talks and gestures for 23 seconds. The creator says they gave SenseNova-Realita the picture and a Japanese TTS voice and directed motions in 0.7-second steps, rendering in about 2.5 minutes on one cloud RTX PRO 6000.
+  description_zh: 一张动漫插画里的雪之妖精开口说话、做手势，持续 23 秒，角落里放着原图。作者说把插画和日语 TTS 做的声音交给 SenseNova-Realita，按 0.7 秒一段指挥动作，单张云端 RTX PRO 6000 大约两分半出片。
+  craft: Make the voice first, then schedule small gestures against it in short blocks.
+  craft_zh: 先做好配音，再按很短的时间段给角色安排小动作。
+  styles:
+  - anime
+  techniques:
+  - reference
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2132310914594742272/img/vs2xhgZkkYORgQ6j.jpg
+    video: https://video.twimg.com/amplify_video/2132310914594742272/vid/avc1/320x400/UJBdiBXmfBjkYeZH.mp4?tag=29
+    duration: 23
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2132310914594742272/vid/avc1/720x900/K7gqMzuVW4Ne_IYC.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 12
+    views: 822
+- id: sensetime_ai-065633
+  model: sensenova-realita
+  version: '1.0'
+  category: launch
+  mode: image
+  access: none
+  title: Late-night AI companion throws a birthday
+  title_zh: 深夜陪聊的 AI 主播给他过生日
+  url: https://x.com/SenseTime_AI/status/2131413943986065633
+  author: SenseTime_AI
+  author_name: SenseTime
+  platform: x
+  date: '2026-12-11'
+  description: A man on his couch chats with an AI livestream host on his phone, joins her on a voice call, says it is his birthday and she comes back with a candle-lit cake. SenseTime posted this story film to open-source SenseNova-Realita, a streaming audio-video model it says you can direct while it generates.
+  description_zh: 回到家的男人窝在沙发上看手机，和 AI 主播从直播间聊到语音连线，说出今天是自己生日，对方端出点着蜡烛的蛋糕祝他生日快乐。这是商汤开源 SenseNova-Realita 时发的故事短片，官方称这个实时音视频模型可以边生成边指挥。
+  craft: 'Build the avatar demo around one personal request and show it acted on: here a birthday wish brings out a candle-lit cake.'
+  craft_zh: 数字人演示围绕一个私人请求来设计，并把回应演给观众看：这里男主说今天过生日，她就端出点着蜡烛的蛋糕。
+  styles:
+  - photoreal
+  techniques:
+  - dialogue
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131413345957982223/img/k21AC5tmr8JshX4P.jpg
+    video: https://video.twimg.com/amplify_video/2131413345957982223/vid/avc1/480x270/h3E9NnO0Zr5_lJh0.mp4?tag=29
+    duration: 119
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131413345957982223/vid/avc1/1280x720/Xi-tLB812kEyhxQW.mp4?tag=29
+    dark: true
+  metrics:
+    bookmarks: 88
+    likes: 111
+    views: 6618
+- id: sensetime_ai-174334
+  model: sensenova-realita
+  version: '1.0'
+  category: explainer
+  access: none
+  title: Cartoon tutor coaches polite café English
+  title_zh: 卡通老师带你练咖啡店点单英语
+  url: https://x.com/SenseTime_AI/status/2131413948889174334
+  author: SenseTime_AI
+  author_name: SenseTime
+  platform: x
+  date: '2026-12-11'
+  description: A 3D cartoon teacher called Luna walks through ordering at a café while a side panel shows multiple-choice questions and progress. SenseTime says this SenseNova-Realita tutor switches between explaining and listening, responding to clicks and speech in real time.
+  description_zh: 名叫 Luna 的 3D 卡通老师带着练咖啡店点单的英语，旁边的面板出选择题、记进度。商汤称这个由 SenseNova-Realita 驱动的老师能在讲解和倾听之间切换，实时回应点击和说话。
+  craft: Pair the avatar with an on-screen quiz so its speaking, listening and waiting states all get used.
+  craft_zh: 给数字人配一块答题面板，说话、倾听、等待三种状态都能用上。
+  styles:
+  - cg3d
+  techniques:
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131413543455162368/img/MFyX4gGQVV4C59-x.jpg
+    video: https://video.twimg.com/amplify_video/2131413543455162368/vid/avc1/480x270/XJzHDjzsWyxo7V0T.mp4?tag=29
+    duration: 77
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131413543455162368/vid/avc1/1280x720/Xn4NXo-QrSUzhSON.mp4?tag=29
+  metrics:
+    likes: 1
+    views: 284

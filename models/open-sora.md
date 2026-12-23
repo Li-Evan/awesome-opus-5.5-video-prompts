@@ -150,4 +150,14 @@ A plump pig wallows in a muddy pond on a rustic farm, its pink snout poking out 
 
 <sub>[Open-Sora example prompts](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/assets/texts/i2v.csv?plain=1#L2) · [Apache-2.0](https://github.com/hpcaitech/Open-Sora/blob/7ad6a96a135feb81f755c84fb391818718f6beb2/LICENSE) · Prompts copied unchanged from the CSV rows of example.csv and i2v.csv.</sub>
 
+## Community cases (2)
+
+### 🚀 Product Launches and Ads
+
+<table>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195">Open-Sora 1.2 reel: wildlife, portraits, neon city</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>A watermarked demo montage moves from a sunset lake and red sea cliffs to animals, period portraits, a 3D-style curly-haired girl, a neon city, ruined towers and an armored figure in a forest. Title cards call out any aspect ratio, 720p and stable portraits, then end on the GitHub link.</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="Prompt cards reveal Open-Sora 1.0 landscape clips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788">Prompt cards reveal Open-Sora 1.0 landscape clips</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>Title cards type out prompts and then show the results: a rocky coast from above, a waterfall, hot air balloons over a snowy valley, sunflowers, a starry lake and night traffic. HPC-AI Tech posted it as Open-Sora&#x27;s generation results, with the model weights offered on GitHub.</td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

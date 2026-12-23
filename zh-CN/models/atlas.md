@@ -1,4 +1,4 @@
-# Atlas（Atlas）
+# Atlas
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/atlas.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=atlas&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | 单条视频最长 1 分钟 |
 | **分辨率** | API 出 720p 级尺寸；官方称最高 1440p |
 | **声音** | 无声 |
-| **输入方式** | 纯文字, 图生视频, 多参考素材, 视频输入与编辑 |
+| **输入方式** | 纯文字、图生视频、多参考素材、视频输入与编辑 |
 
 2026 年 12 月 21 日公布的 Martel 能从一张图生成可保存的 3D 世界，目前只是研究发布。
 
@@ -44,7 +44,7 @@
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **只描述场景，运镜另外设置。**
 
@@ -127,5 +127,15 @@ From evals/files/bookshop.jpg, make a 4-second push toward the display table wit
 </details>
 
 <sub>[World Labs Atlas skills](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/skills/atlas-flythrough/evals/evals.json) · [Apache-2.0](https://github.com/worldlabsai/skills/blob/6cdb6b9d7af60cc3f92df3a6ace05db8adbe7c04/LICENSE) · 版权归 World Labs Technologies, Inc.（Apache-2.0）；需求原样摘自 README 和 atlas-flythrough 的评测用例，另附中文翻译。</sub>
+
+## 社区案例（2）
+
+### 🌍 世界观、3D 与风景
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/smallfly/status/2114837539542483433"><img src="https://pbs.twimg.com/amplify_video_thumb/2114837143868555264/img/OS6Az8F4Li4O2whg?format=webp&amp;name=small" alt="显示器变成通往异世界走廊的窗口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-483433&amp;lang=zh">显示器变成通往异世界走廊的窗口</a></b><br><sub>Atlas · @smallfly · 🔖 241</sub><br>镜头绕着办公桌上的显示器移动，屏幕像一扇带蓝色光边的传送门，通向它背后那条走廊的另一个版本。作者用 World Labs 的 Atlas 和 Marble 2 改造自己扫描的走廊，再以高斯泼溅实时渲染。</td><td width="33%" valign="top"><a href="https://x.com/smallfly/status/2117805436246032583"><img src="https://pbs.twimg.com/amplify_video_thumb/2117804885789782017/img/Pj5ccn0-p_388NZO?format=webp&amp;name=small" alt="办公室走廊变身老旧生物实验室" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=smallfly-032583&amp;lang=zh">办公室走廊变身老旧生物实验室</a></b><br><sub>Atlas · @smallfly · 🔖 52</sub><br>还是那套把显示器当窗口的装置，办公室走廊变成了一座破旧的生物技术研究所，墙体位置仍和现实对得上。作者拿现有的走廊扫描，用自己开发的工具 Ailleurs（基于 World Labs 的 Atlas 和 Marble 2）生成。</td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

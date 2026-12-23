@@ -10,6 +10,7 @@ prompts:
     title: "Five-second motion cover reveal (template)"
     title_zh: "5 秒动态封面揭幕（模板）"
     category: showreel
+    mode: image
     styles: [motion]
     techniques: [keyframes, camera, reference]
     note: "Starts without text, animates title, tagline and button in, and ends exactly on the supplied end frame."
@@ -51,6 +52,7 @@ prompts:
     title: "Subtle product reveal from a still photo"
     title_zh: "静态产品图的克制亮相"
     category: launch
+    mode: image
     styles: [photoreal]
     techniques: [camera, reference]
     note: "Image-to-video for ads: one restrained camera move plus 'ambient motion' keeps the product intact."
@@ -64,6 +66,7 @@ prompts:
     title: "Handheld neon rainy street from a start image"
     title_zh: "手持霓虹雨街（首帧生成）"
     category: story
+    mode: image
     styles: [cyber, photoreal]
     techniques: [camera, reference]
     note: "With a start image, the prompt adds only camera feel and atmosphere."

@@ -112,8 +112,8 @@ Give a reference image when the model accepts one. In text, repeat the same shor
 - **[CogVideoX](../models/cogvideox.md)**: Write one long, detailed English description; for image-to-video, say how the picture moves.
 - **[Open-Sora](../models/open-sora.md)**: Describe one scene in a detailed paragraph, or start from an image for more control.
 - **[Step-Video](../models/step-video.md)**: Follow the vendor order: quality words, subject, action, setting, camera, video type, style.
-- **[Kandinsky Video](../models/kandinsky.md)**: Write one 5-second scene as a paragraph; wrap speech in <S>…<E> and sounds in <AUDCAP>…<ENDAUDCAP>.
-- **[SANA-Video](../models/sana-video.md)**: Describe each shot with its start time, put speech in <d>…</d>, then give soundscape and music.
+- **[Kandinsky Video](../models/kandinsky.md)**: Write one 5-second scene as a paragraph; wrap speech in &lt;S>…&lt;E> and sounds in &lt;AUDCAP>…&lt;ENDAUDCAP>.
+- **[SANA-Video](../models/sana-video.md)**: Describe each shot with its start time, put speech in &lt;d>…&lt;/d>, then give soundscape and music.
 - **[PAN](../models/pan.md)**: Describe the starting state, then each action and its visible result in one unbroken shot.
 - **[MovieRoll](../models/movieroll.md)**: One paragraph, static or tracking camera, actions that can keep going.
 - **[HyperFlow H3](../models/hyperflow.md)**: Write subject, action, camera and sound in one prompt; no negative prompt.
@@ -142,5 +142,9 @@ Give a reference image when the model accepts one. In text, repeat the same shor
 - **[Kimi](../models/kimi.md)**: Attach a sketch or clip and name the tool: Blender, Three.js or Godot.
 - **[GLM](../models/glm.md)**: State the goal, context, limits and what counts as done, and ask for a plan first.
 - **[Qwen](../models/qwen.md)**: Fill in background, objective, style, audience and the exact files you want back.
+- **[Hedra](../models/hedra.md)**: The audio carries the words; use the prompt for who speaks, the mood, the gestures and the framing.
+- **[Krea Realtime](../models/krea-realtime.md)**: Write long captions that spell out the motion, then keep adjusting the prompt while it runs.
+- **[LongCat-Video](../models/longcat-video.md)**: Describe the scene in detail, in Chinese or English; in long videos give each segment its next action.
+- **[Ovi](../models/ovi.md)**: One detailed paragraph, spoken lines inside &lt;S> &lt;E>, and the sound described after 'Audio:' at the end.
 
 <sub>Last updated 2026-12-22.</sub>

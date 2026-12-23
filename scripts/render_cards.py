@@ -1,10 +1,10 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["playwright", "pillow"]
+# dependencies = ["playwright", "pillow", "pyyaml"]
 # ///
 """Render site/og.png (1200x630) and site/banner.png (1600x560) from site/og.html with the local Chrome.
 
-Usage: uv run scripts/render_cards.py [comma-separated case ids for the film strip; default: top picks, one per model]
+Usage: uv run scripts/render_cards.py [comma-separated case ids for the film strip; default: `banner` in data/featured.yaml]
 """
 
 import functools
@@ -13,6 +13,7 @@ import sys
 import threading
 from pathlib import Path
 
+import yaml
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
@@ -24,7 +25,8 @@ def main():
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT / "site"))
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    query = f"?ids={sys.argv[1]}" if len(sys.argv) > 1 else ""
+    ids = sys.argv[1] if len(sys.argv) > 1 else ",".join(yaml.safe_load((ROOT / "data" / "featured.yaml").read_text()).get("banner") or [])
+    query = f"?ids={ids}" if ids else ""
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome")
         for name, (w, h) in SIZES.items():

@@ -1,0 +1,47 @@
+model: lucy
+source_name: "Decart virtual try-on examples"
+source_url: https://github.com/DecartAI/tryon-examples
+license: MIT
+license_url: https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/LICENSE
+change_note: "Prompts copied unchanged from the README; they drive Lucy's real-time try-on model together with a garment image. © 2026 Decart AI, MIT."
+change_note_zh: "提示词原样取自 README；配合一张服装图，驱动 Lucy 的实时试衣模型。© 2026 Decart AI，MIT。"
+prompts:
+  - id: lucy-tryon-examples-001
+    title: "Try on a blue denim jacket"
+    title_zh: "试穿蓝色牛仔夹克"
+    category: launch
+    styles: [photoreal]
+    techniques: [reference]
+    note: "The official 'Substitute' pattern: what to replace, then the garment's colour, material and fit."
+    note_zh: "官方的 Substitute 写法：先说换哪件，再说颜色、材质和版型。"
+    url: "https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L92"
+    prompt: |-
+      Substitute the current top with a classic blue denim jacket with a relaxed fit
+    prompt_zh: |-
+      把现在的上衣换成一件宽松版经典蓝色牛仔夹克
+  - id: lucy-tryon-examples-002
+    title: "Try on a red plaid flannel shirt"
+    title_zh: "试穿红格子法兰绒衬衫"
+    category: launch
+    styles: [photoreal]
+    techniques: [reference]
+    note: "Names pattern and fabric; 'the current top' works even when you don't know what the person wears."
+    note_zh: "写出花纹和面料；不知道对方穿什么，就说 the current top。"
+    url: "https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L120"
+    prompt: |-
+      Substitute the current top with a red plaid flannel shirt with a relaxed fit
+    prompt_zh: |-
+      把现在的上衣换成一件宽松版红格子法兰绒衬衫
+  - id: lucy-tryon-examples-003
+    title: "Add a wide-brimmed straw hat"
+    title_zh: "戴上一顶宽檐草帽"
+    category: launch
+    styles: [photoreal]
+    techniques: [reference]
+    note: "'Add' is for items the person isn't wearing yet, with one clear shape detail."
+    note_zh: "身上还没有的东西用 Add，补一个明确的形状特征。"
+    url: "https://github.com/DecartAI/tryon-examples/blob/074ee714a0ba7fba33a376782783b4f6fdf49951/README.md?plain=1#L121"
+    prompt: |-
+      Add a wide-brimmed straw hat to the person's head
+    prompt_zh: |-
+      给人头上加一顶宽檐草帽

@@ -1,4 +1,4 @@
-# Stable Video（Stable Video）
+# Stable Video
 
 [← 全部模型](../../README.zh-CN.md) · [English](../../models/stable-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=stable-video&lang=zh)
 
@@ -15,7 +15,7 @@
 | **单条时长** | SV4D 输入 12 帧；SVD-XT 生成 25 帧 |
 | **分辨率** | 576x576（SV4D）、1024x576（SVD） |
 | **声音** | 无声 |
-| **输入方式** | 图生视频, 视频输入与编辑 |
+| **输入方式** | 图生视频、视频输入与编辑 |
 
 Stability 的托管 API 文档现在只列音频模型，视频模型只能自己部署。
 
@@ -43,7 +43,7 @@ python scripts/sampling/simple_video_sample_4d2.py --input_path [clip.mp4] --rem
 
 ### 写法示例
 
-本列表按官方写法写的语法示例，效果因次而异。
+本站按官方写法写的语法示例，效果因次而异。
 
 **一段发条玩具的视频，从抬高 10 度的视角生成新画面。**
 
@@ -52,5 +52,15 @@ python scripts/sampling/simple_video_sample_4d2.py --input_path wind_up_toy.mp4 
 ```
 
 [Stable Video ↗](https://stability.ai/news/stable-video-4d-20-new-upgrades-for-high-fidelity-novel-views-and-4d-generation-from-a-single-video)
+
+## 社区案例（1）
+
+### 🎬 故事与短片
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="发光病毒侵染蘑菇、蜥蜴与人类" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-mfq0bhrcaci&amp;lang=zh">发光病毒侵染蘑菇、蜥蜴与人类</a></b><br><sub>Stable Video · @World4AI</sub><br>一部早期 AI 短片，讲病毒蔓延危及人类：半透明的发光菌菇、长着霜刺的蜥蜴、头顶孢子的苍白人形从黑暗里浮现。先用 SDXL 出图，再用 Stable Video Diffusion 让画面动起来。</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
 
 <sub>最后更新于 2026-12-22。</sub>

@@ -40,4 +40,30 @@ Let the [character or object] [one clear action].
 
 [Official guide ↗](https://www.happyoyster.com/docs/happyoyster-1-5) · [HappyOyster ↗](https://www.happyoyster.com/)
 
+## Community cases (3)
+
+### ⚡ Action and VFX
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Eilelk-gUtE"><img src="https://i.ytimg.com/vi/Eilelk-gUtE/maxresdefault.jpg" alt="Spiked White Mecha Fires a Blue Energy Cannon" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-eilelk-gute">Spiked White Mecha Fires a Blue Energy Cannon</a></b><br><sub>HappyOyster 1.0 · @NK AIMusic AIVideo Suno</sub><br>A three-minute test in HappyOyster 1.0&#x27;s directing mode, played through without mid-run changes and auto-titled Celestial Vanguard. A spiked white mecha goes from glowing-eyed close-ups to firing a blue energy cannon in space.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🎵 Music Videos and Lyrics
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=4cIkMMZjvKQ"><img src="https://i.ytimg.com/vi/4cIkMMZjvKQ/maxresdefault.jpg" alt="Helmeted Figure Travels Surreal Electronic Music Sets" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-4cikmmzjvkq">Helmeted Figure Travels Surreal Electronic Music Sets</a></b><br><sub>HappyOyster · @BennyJ504</sub><br>A three-minute audiovisual experiment in Happy Oyster testing sound and picture together: a mirror-helmeted figure moves through a white strip-lit corridor, a red-and-blue room of yellow towers and a spiral floor ringed by starbursts.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
+### 🌍 Worlds, 3D and Scenery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/hasamaru_studio/status/2094745797162324377"><img src="https://pbs.twimg.com/amplify_video_thumb/2094745711338487808/img/lRQN_xW4fwNccpdq?format=webp&amp;name=small" alt="Walking through fantasy streets generated from one image" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hasamaru_studio-324377">Walking through fantasy streets generated from one image</a></b><br><sub>HappyOyster · @hasamaru_studio · 🔖 97</sub><br>HappyOyster&#x27;s Adventure mode turns a picture and a short description into a world steered live that expands as you move. The creator&#x27;s recording visits a cathedral square, a night-market fire pit and a dim street with a horse carriage.</td><td width="33%"></td><td width="33%"></td>
+</tr>
+</table>
+
 <sub>Last updated 2026-12-22.</sub>

@@ -64,6 +64,8 @@ entries:
     width: 1664
     height: 1248
     video_hd: https://video.twimg.com/amplify_video/1975939090555052032/vid/avc1/960x720/AjCXXWtzLR_ZUFnV.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 1270
     likes: 873
@@ -100,6 +102,8 @@ entries:
     width: 1172
     height: 2048
     video_hd: https://video.twimg.com/amplify_video/2029611921498947584/vid/avc1/720x1258/bsOkZQByqm71bVJ-.mp4?tag=21
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
   metrics:
     bookmarks: 505
     likes: 359
@@ -152,6 +156,8 @@ entries:
   date: '2026-04-26'
   description: 'A Titanic-style goodbye to Sora: the liner U.S.S. Sora goes down at night while lifeboats pull away and a group of anime girls keeps playing violins and cello on deck. Made with Sora 2 plus Nano Banana, Suno and ElevenLabs, then edited by hand.'
   description_zh: 给 Sora 的泰坦尼克式告别：夜里“U.S.S. Sora”号沉入冰海，救生艇划远，几个动画少女仍在甲板上拉小提琴和大提琴。画面用 Sora 2 生成，配合 Nano Banana、Suno、ElevenLabs，再手动剪辑。
+  craft: 'Split the work: Sora 2 for anime shots, ElevenLabs for consistent character voices, Suno for music, then edit by hand and slip in background sound jokes.'
+  craft_zh: 分工来做：Sora 2 出动画画面，ElevenLabs 给角色固定的声音，Suno 配乐，最后手工剪辑，再在背景里藏几个声音彩蛋。
   styles:
   - anime
   techniques:
@@ -250,6 +256,8 @@ entries:
   date: '2025-12-31'
   description: After a word with her cellmate, a fed-up granny slips out, shoves a guard down a stairwell, swipes through a lock and leaves in a tan uniform shirt, ending on a city night. It is the second part of the series, stitched in Sora 2 around a reusable character.
   description_zh: 忍无可忍的奶奶和狱友说完话，溜出牢房，把狱警推下楼梯，刷开门禁，换上狱警的衣服脱身，最后出现在城市夜色里。这是系列第二部，作者用自己做的角色在 Sora 2 里分段生成再拼接。
+  craft: Turn the granny from an earlier Sora video into a reusable character, describe each action in plain sentences, then join the clips with the app's stitching feature.
+  craft_zh: 把之前 Sora 视频里的奶奶做成可复用的角色，每段用大白话写她要做什么，最后用 App 自带的拼接功能连起来。
   styles:
   - photoreal
   techniques:
@@ -267,3 +275,237 @@ entries:
     video_hd: https://v.redd.it/4x1pnppnkkag1/CMAF_480.mp4
   metrics:
     likes: 143
+- id: bili-bv1mfspzkewu
+  model: sora
+  version: ''
+  category: story
+  mode: text
+  access: none
+  title: A school nightmare shot like phone footage
+  title_zh: 像手机随拍的校园怪梦
+  url: https://www.bilibili.com/video/BV1mFsPzKEWU/
+  author: 史蒂芬怪
+  author_name: 史蒂芬怪
+  platform: bilibili
+  date: '2025-10-19'
+  description: The second entry in a series where the creator rebuilds a strange dream with Sora, as vertical phone-style clips of a classroom, a night-time sports field and test papers.
+  description_zh: 作者用 Sora 重现一场离奇的梦，这是系列第二篇：教室、夜里的操场、摊开的卷子，全是竖屏手机随手拍的质感。
+  craft: Keep the footage dully ordinary and slip in one wrong detail, like a row of figures at the far end of a dark field.
+  craft_zh: 画面尽量平常，只插一个不对劲的细节，比如黑漆漆的操场尽头站着一排人影。
+  styles:
+  - documentary
+  - surreal
+  techniques:
+  - vertical
+  - multishot
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1mFsPzKEWU/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/1a4acbaf1a78f8f0cd9794c9f3e44afab7befc27.jpg@640w.webp
+    duration: 66
+    width: 1080
+    height: 1920
+  metrics:
+    bookmarks: 9942
+    likes: 30246
+    views: 428313
+- id: bili-bv1z84mzhe9z
+  model: sora
+  version: '2'
+  category: story
+  mode: text
+  access: none
+  title: Eerie urban-village scenes shot like phone footage
+  title_zh: 手机视角的城中村怪事恐怖短片
+  url: https://www.bilibili.com/video/BV1z84mzHE9z/
+  author: 渣佬晔
+  author_name: 渣佬晔
+  platform: bilibili
+  date: '2025-10-13'
+  description: A vertical horror anthology about odd happenings in a Chinese urban village, generated with Sora 2 to look like casual handheld recordings. It is the creator's second AI horror experiment.
+  description_zh: 竖屏恐怖短片，串起城中村日常里的种种怪事，画面像路人随手拍下的视频。用 Sora 2 生成，是作者第二个 AI 恐怖短片尝试。
+  craft: Vertical framing, ordinary street light and unpolished angles let horror beats pass as found footage.
+  craft_zh: 竖屏构图、寻常灯光加随意的角度，让恐怖情节像真实拍到的素材。
+  styles:
+  - documentary
+  - photoreal
+  techniques:
+  - multishot
+  - vertical
+  quality: 3
+  watch_url: https://www.bilibili.com/video/BV1z84mzHE9z/
+  media:
+    thumb: https://i0.hdslb.com/bfs/archive/d7f135864b0306e77bd785870d1bf44220b792bf.jpg@640w.webp
+    duration: 82
+    width: 1080
+    height: 1964
+  metrics:
+    bookmarks: 2411
+    likes: 14448
+    views: 538677
+- id: winnerthemax-1qv356h
+  model: sora
+  version: '2'
+  category: story
+  mode: image
+  access: none
+  title: Classic 2D Desert Tale with a Carved Relic
+  title_zh: 老派手绘风沙漠奇幻故事开篇
+  url: https://www.reddit.com/r/SoraAi/comments/1qv356h/im_attempting_to_make_a_full_length_sora_2d/
+  author: WinnerThemax
+  author_name: WinnerThemax
+  platform: reddit
+  date: '2026-02-03'
+  description: 'The first half minute of a planned 2D animated series: a turbaned man kneels over a large spiral-carved disc in a desert town, and a glowing magic pattern follows. The creator extends scenes in Sora by starting each clip from a screenshot of the previous ending.'
+  description_zh: 一部计划中的 2D 动画的前半分钟：裹头巾的男子在沙漠小城里跪地摆弄一块刻着螺旋纹的大圆盘，接着出现发光的法阵。作者用 Sora 制作，把每段结尾截图当作下一段的开头接着生成。
+  craft: Chain clips from a screenshot of the previous ending, and write fresh prompts whenever characters need to be set up.
+  craft_zh: 用上一段的结尾截图续接下一段，需要角色时另外单写提示词。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - keyframes
+  quality: 4
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1qv356h/im_attempting_to_make_a_full_length_sora_2d/
+  media:
+    thumb: https://external-preview.redd.it/aWMzbjU4ZG05Y2hnMZYlCRyC-Cte6CAYtpkVKApRs1k0AR_uDCaSe-KVgmV0.png?format=pjpg&auto=webp&s=f1e1b806a0a675b663ef375615a625716bd82fbc
+    video: https://v.redd.it/3drb3kim9chg1/CMAF_360.mp4
+    duration: 29
+    width: 854
+    height: 470
+    video_hd: https://v.redd.it/3drb3kim9chg1/CMAF_480.mp4
+  metrics:
+    likes: 140
+- id: azdesign-1q2n903
+  model: sora
+  version: '2'
+  category: social
+  mode: text
+  access: none
+  title: Manatee Airship Burns in a Vintage Newsreel
+  title_zh: 黑白新闻片里的海牛飞艇失事
+  url: https://www.reddit.com/r/SoraAi/comments/1q2n903/oh_the_huge_manatee/
+  author: azdesign
+  author_name: azdesign
+  platform: reddit
+  date: '2026-01-03'
+  description: A colossal manatee-shaped airship catches fire beside its mooring mast as onlookers in old coats watch, all styled as black-and-white archive film. A deadpan visual pun on a famous disaster broadcast, made with Sora.
+  description_zh: 海牛造型的巨型飞艇在系留塔旁起火，穿旧式大衣的人群在下面张望，整段做成黑白老胶片。用 Sora 制作，配合帖子标题，把那句著名的飞艇空难解说玩成了英文谐音梗。
+  craft: 'Film an absurd object with total newsreel seriousness: period framing, grain and dressed-up onlookers sell the pun.'
+  craft_zh: 把荒唐东西当正经新闻拍：老式构图、胶片颗粒、旧时代打扮的围观者，梗就更好笑。
+  styles:
+  - retro
+  - surreal
+  techniques:
+  - vertical
+  quality: 3
+  watch_url: https://www.reddit.com/r/SoraAi/comments/1q2n903/oh_the_huge_manatee/
+  media:
+    thumb: https://external-preview.redd.it/OHV4dTV5NmJ2MmJnMYJ2fF9UCgT_NUh9rudbdsAFSy8rN2c4g36MJm9TZKAo.png?format=pjpg&auto=webp&s=0ba69c765d3ddb351b660df8188003551d58075b
+    video: https://v.redd.it/jslpnqr9v2bg1/CMAF_360.mp4
+    duration: 10
+    width: 470
+    height: 854
+    video_hd: https://v.redd.it/jslpnqr9v2bg1/CMAF_480.mp4
+  metrics:
+    likes: 124
+- id: diesol-998203
+  model: sora
+  version: '2'
+  category: story
+  mode: text
+  access: none
+  title: Frostbite, a survival short in a frozen world
+  title_zh: 冰封世界里的求生短片
+  url: https://x.com/Diesol/status/1976937649311998203
+  author: Diesol
+  author_name: Dave Clark
+  platform: x
+  date: '2025-10-11'
+  description: A three-minute cold-toned drama moves between blizzard-swept streets, a quiet car ride and an old radio blinking red. The creator generated every shot from text in Sora 2 Pro and did the editing and direction.
+  description_zh: 近三分钟的冷色调短片：暴风雪里的街道、车里的侧脸、亮着红灯的旧收音机，讲一个寒冬求生的故事。作者用 Sora 2 Pro 纯文字生成全部画面，再自己剪辑执导。
+  craft: Hold one icy teal palette across every shot so separately generated text-to-video clips feel like one film.
+  craft_zh: 全片统一冰冷的青蓝色调，分头生成的镜头也能接成一部片子。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1976937044263026696/img/peVCNcb6fpj2ygFC.jpg
+    video: https://video.twimg.com/amplify_video/1976937044263026696/vid/avc1/472x270/8BsJsSJsbWeT7RSg.mp4?tag=21
+    duration: 178
+    width: 3584
+    height: 2048
+    video_hd: https://video.twimg.com/amplify_video/1976937044263026696/vid/avc1/1260x720/U-mRI4cjScR6eQaw.mp4?tag=21
+  metrics:
+    bookmarks: 1312
+    likes: 2545
+    views: 278623
+- id: emollick-413085
+  model: sora
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: Period romance with a duck on every head
+  title_zh: 人人头顶鸭子的摄政时代爱情剧
+  url: https://x.com/emollick/status/2036609949577413085
+  author: emollick
+  author_name: Ethan Mollick
+  platform: x
+  date: '2026-03-25'
+  description: A couple in period dress face off in a manicured garden, ducks in little hats perched on their heads, while a llama plays the flute. The creator says this prestige-drama parody was their most popular Sora clip and quotes its one-line prompt.
+  description_zh: 修剪整齐的花园里，一对摄政时代打扮的男女对视交谈，头上各顶一只戴小帽的鸭子，旁边羊驼在吹长笛。作者说这是自己最火的一条 Sora 视频，一句话提示词就贴在帖里。
+  craft: Play an absurd premise completely straight in prestige-drama style, because the serious acting is what makes it funny.
+  craft_zh: 荒唐设定用正剧拍法一本正经地演，越认真越好笑。
+  styles:
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2036609891717267456/img/Rx94gL8PmcUjmdh2.jpg
+    video: https://video.twimg.com/amplify_video/2036609891717267456/vid/avc1/472x270/pVRQU5XatI6y6bcR.mp4?tag=21
+    duration: 15
+    width: 1792
+    height: 1024
+    video_hd: https://video.twimg.com/amplify_video/2036609891717267456/vid/avc1/1260x720/IxHVrZ9Y84r2Ba3h.mp4?tag=21
+  metrics:
+    bookmarks: 590
+    likes: 3413
+    views: 316032
+- id: tokyo_valentine-881386
+  model: sora
+  version: '2'
+  category: launch
+  mode: image
+  access: post
+  title: One Illustration Becomes a Fast-Cut Runway Show
+  title_zh: 一张插画生成快剪时装秀
+  url: https://x.com/tokyo_Valentine/status/1975305063900881386
+  author: tokyo_Valentine
+  author_name: とすくん
+  platform: x
+  date: '2025-10-06'
+  description: From an attached drawing, Sora 2 invents a whole catwalk collection in related looks and new colors, jumping between models, close-ups and wide shots. The creator posts the prompt for anyone to reuse.
+  description_zh: 只给一张插画，Sora 2 就推演出一整场风格相近、配色换新的时装秀，走秀、特写和全景来回快切。作者公开了提示词，可以直接套用。
+  craft: Ask for many sub-second cut-ins and mixed camera angles to turn one reference image into an edited montage.
+  craft_zh: 在提示词里要求大量半秒级插入镜头和多机位，一张参考图就能出剪辑感很强的混剪。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - soundtrack
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/1975271445803769857/img/szOndD7cKwu2hRd9.jpg
+    video: https://video.twimg.com/amplify_video/1975271445803769857/vid/avc1/320x580/foQNF4rWpwkTpSVq.mp4?tag=21
+    duration: 10
+    width: 704
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/1975271445803769857/vid/avc1/704x1280/bvI2lk0OR00PbMQc.mp4?tag=21
+  metrics:
+    bookmarks: 72
+    likes: 141
+    views: 13569

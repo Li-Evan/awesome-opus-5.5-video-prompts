@@ -71,3 +71,217 @@ entries:
     bookmarks: 16
     likes: 48
     views: 3803
+- id: shitunote-117349
+  model: kimi
+  version: '3.1'
+  category: history
+  mode: code
+  access: post
+  title: Procedural Song-Dynasty River Market in Low Poly
+  title_zh: 代码生成清明上河图式汴京市井
+  url: https://x.com/shitunote/status/2115398558623117349
+  author: shitunote
+  author_name: 马识途
+  platform: x
+  date: '2026-10-28'
+  description: A low-poly Northern Song capital modelled after the Qingming scroll, with a winding river, arched bridge, boats and pedestrians written in Three.js by Kimi K3.1 Pro, then turned into a narrated Chinese tour. Both prompts are in the post.
+  description_zh: 仿《清明上河图》的低多边形汴京：弯曲的河道、虹桥、船只和行人都由 Kimi K3.1 Pro 用 Three.js 写出来，再做成带中文旁白的导览视频。两段提示词都贴在原帖里。
+  craft: 'Split the job into two prompts: first build the procedural scene, then request a narrated video, specifying the voice and fonts free for commercial use.'
+  craft_zh: 分两段提示：先搭程序化场景，再单独要旁白视频，并指定声线和可商用字体。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115397100309762048/img/ZXdf6lX28DCh9HB5.jpg
+    video: https://video.twimg.com/amplify_video/2115397100309762048/vid/avc1/480x270/PT1OhqDyG5Q6tG58.mp4?tag=29
+    duration: 101
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2115397100309762048/vid/avc1/1280x720/mdgVrUQOjgGkVFOE.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 18
+    views: 2148
+- id: thtbee_-116779
+  model: kimi
+  version: '3.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Mechanical Bee Specimen Page Built in 3D
+  title_zh: 3D 机械蜜蜂标本展示网页
+  url: https://x.com/thtbee_/status/2113729972754116779
+  author: thtbee_
+  author_name: Bee
+  platform: x
+  date: '2026-10-23'
+  description: A museum-style page titled Apis Mechanica presents a glass-and-brass mechanical bee with labelled anatomy and moving wings. The creator says Kimi K3.1 Pro finished it in 31 minutes, spawning subagents along the way.
+  description_zh: 一个叫 Apis Mechanica 的博物馆风网页，展示玻璃加黄铜质感的机械蜜蜂，部位带标注、翅膀会动。作者说 Kimi K3.1 Pro 用 31 分钟做完，途中还开了子代理。
+  craft: Present a procedural model as a labelled museum specimen, with a pale backdrop and restrained type, so fine parts read clearly.
+  craft_zh: 把程序生成的模型做成带标注的博物馆标本，浅底色配克制的字体，精细部件看得很清楚。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2113727051341697024/img/6K9WQZRrJ3au85r0.jpg
+    video: https://video.twimg.com/amplify_video/2113727051341697024/vid/avc1/480x270/9TO9IjXhNwKxIfK2.mp4?tag=29
+    duration: 29
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2113727051341697024/vid/avc1/1280x720/HnV2MZ9OdueSc4OA.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 137
+    views: 5713
+- id: adidotdev-277357
+  model: kimi
+  version: '3.1'
+  category: showreel
+  mode: code
+  access: none
+  title: Exploded Isometric Tube Turntable in Pure SVG
+  title_zh: 纯 SVG 电子管唱机爆炸图
+  url: https://x.com/Adidotdev/status/2114000799156277357
+  author: Adidotdev
+  author_name: Adit_Yah ☄️
+  platform: x
+  date: '2026-10-24'
+  description: An animated teardown of a direct-drive record player with vacuum tubes, drawn entirely in isometric SVG with flat four-tone shading on a cream plate. Kimi K3.1 made it with an anatomy skill and no outside assets, in about 18 minutes.
+  description_zh: 直驱电子管唱机的爆炸拆解动画，全部用等距 SVG 画出，四阶明暗，米色底像技术图版。作者用 Kimi K3.1 加一个 Anatomy skill 做成，不用任何外部素材，约 18 分钟完成。
+  craft: A fixed four-tone shading scheme and back-to-front draw order give flat SVG convincing volume.
+  craft_zh: 固定四阶明暗、按从后到前的顺序绘制，平面 SVG 也能有扎实的体积感。
+  styles:
+  - illustration
+  - motion
+  techniques:
+  - camera
+  tools:
+  - svg
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2113999810135273472/img/rx_YMWUW7jMWZasS.jpg
+    video: https://video.twimg.com/amplify_video/2113999810135273472/vid/avc1/320x400/NJlQ6YV1JQNgJKDn.mp4?tag=29
+    duration: 10
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2113999810135273472/vid/avc1/720x900/K3LdoF6caGfOWKcf.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 52
+    views: 2100
+- id: direkturcrypto-806643
+  model: kimi
+  version: '3.1'
+  category: story
+  mode: code
+  access: none
+  title: Indonesian Stick-Figure Cartoon Episode Built in Remotion
+  title_zh: Remotion 做的印尼语小人短剧
+  url: https://x.com/direkturcrypto/status/2116429103645806643
+  author: direkturcrypto
+  author_name: direktur.crypto
+  platform: x
+  date: '2026-10-31'
+  description: A three-minute 2D episode with round-headed characters, split screens, captions and synthetic voices, written by Kimi K3.1 Pro in Remotion under the Hermes harness. The creator puts the model bill at about Rp133,000 plus an ElevenLabs plan.
+  description_zh: 三分钟左右的印尼语 2D 短剧：圆脑袋小人、分屏、字幕和 AI 配音，由 Kimi K3.1 Pro 在 Hermes 框架里用 Remotion 写成。作者说模型费约 13.3 万印尼盾，另有 ElevenLabs 订阅费。
+  craft: Split screens, caption bars and reaction close-ups keep very simple characters engaging across a three-minute story.
+  craft_zh: 分屏、字幕条和反应特写，让极简小人也撑得起三分钟的剧情。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - dialogue
+  - multishot
+  tools:
+  - remotion
+  - elevenlabs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2116427706342809600/img/vHEqQYT-layRZrWZ.jpg
+    video: https://video.twimg.com/amplify_video/2116427706342809600/vid/avc1/480x270/Lwrihf_1VnWmDKF_.mp4?tag=29
+    duration: 180
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2116427706342809600/vid/avc1/1280x720/FlJD4qlU80rl3nD1.mp4?tag=29
+  metrics:
+    bookmarks: 119
+    likes: 179
+    views: 9582
+- id: kmno4z62942-734432
+  model: kimi
+  version: '3.1'
+  category: worlds
+  mode: code
+  access: none
+  title: Bedroom Rebuilt as 3D Scene from Two Photos
+  title_zh: 两张照片还原自己卧室的 3D 场景
+  url: https://x.com/Kmno4Z62942/status/2114311773637734432
+  author: Kmno4Z62942
+  author_name: 不要葱姜蒜
+  platform: x
+  date: '2026-10-25'
+  description: Given two photos, Kimi K3.1 Pro rebuilt the poster's room as a 3D scene you can orbit, down to quilt folds, furniture placement and an open cabinet door. The creator believes the model wrote it in Three.js itself.
+  description_zh: 只给两张照片，Kimi K3.1 Pro 就把作者的房间做成可以转着看的 3D 场景，被子褶皱、家具位置、开着的柜门都对得上。作者判断是模型自己用 Three.js 写的。
+  craft: 'Use a room you know as a spatial test: give two photos, then check small tells like fabric folds and open doors.'
+  craft_zh: 拿熟悉的房间当空间理解测试：给两张照片，再看褶皱、开着的柜门这些细节对不对。
+  styles:
+  - cg3d
+  techniques:
+  - reference
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2114310990406029312/img/NtgYPmyAECPeyImc.jpg
+    video: https://video.twimg.com/amplify_video/2114310990406029312/vid/avc1/454x270/V1I44cTbT-Di-GU4.mp4?tag=29
+    duration: 40
+    width: 3360
+    height: 1992
+    video_hd: https://video.twimg.com/amplify_video/2114310990406029312/vid/avc1/1214x720/gnhl-BewluR8K2s0.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 22
+    views: 1462
+- id: itangieff-893649
+  model: kimi
+  version: '3.1'
+  category: worlds
+  mode: code
+  access: partial
+  title: Documentary Flight Over Mars, Dust Devils to Ice
+  title_zh: 纪录片质感的火星飞行之旅
+  url: https://x.com/ITangieff/status/2115100357965893649
+  author: ITangieff
+  author_name: Ibra Tangieff
+  platform: x
+  date: '2026-10-27'
+  description: A minute-long documentary-style flight over Mars passes boulder fields, a towering dust devil and spiral troughs in polar ice. The creator says Kimi K3.1 made it in under an hour and posted the prompt in a reply.
+  description_zh: 一分钟的纪录片风火星飞行：掠过乱石荒原、高耸的尘卷风和极冠上的螺旋冰沟。作者说 Kimi K3.1 不到一小时就做出来了，提示词贴在回复里。
+  craft: A low sun with long shadows and one big landmark per beat sell planetary scale.
+  craft_zh: 低角度阳光拉出长影，每一段只突出一个大地标，行星尺度感就出来了。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2115099843387613184/img/TUBu5d3uxeeLH2Oj.jpg
+    video: https://video.twimg.com/amplify_video/2115099843387613184/vid/avc1/480x270/v3saEsHTAd_h3Q-N.mp4?tag=29
+    duration: 60
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2115099843387613184/vid/avc1/1280x720/xLhWogYT5QyH3PaW.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 21
+    views: 739

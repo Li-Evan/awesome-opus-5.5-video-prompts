@@ -1,0 +1,146 @@
+entries:
+- id: xirissy-517343
+  model: viggle
+  version: Remake
+  category: remix
+  mode: video
+  access: partial
+  title: Ramen stall standoff recast with animals
+  title_zh: 拉面摊对峙戏换上动物演员
+  url: https://x.com/xIrissy/status/2119006827824517343
+  prompt_url: https://x.com/xIrissy/status/2119006942618382794
+  author: xIrissy
+  author_name: Iris
+  platform: x
+  date: '2026-11-07'
+  description: A rainy night standoff at a ramen stall wipes between the original and a remake where a white owl cooks, a red panda courier waits and a grizzly in a flat cap comes for the briefcase. The creator says Viggle Remake took the 30-second, five-shot clip, three character sheets and one prompt, keeping the rain, cuts and voices.
+  description_zh: 雨夜拉面摊上的对峙，画面在原片和重制版之间来回划开：掌勺的换成白色猫头鹰，送货人换成小熊猫，来取公文包的是戴鸭舌帽的灰熊。作者说，把 30 秒、5 个镜头的原片、三张角色设定图和一段提示词交给 Viggle Remake 后，雨、剪辑点和原声都保留了下来。
+  craft: Map each new character to a specific actor by image number, then list everything that must stay unchanged.
+  craft_zh: 按图号写清哪张设定图换掉哪个演员，再逐项写明什么必须原样保留。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  - dialogue
+  quality: 5
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119006652372590592/img/OOyZw_8sDFyAeAOn.jpg
+    video: https://video.twimg.com/amplify_video/2119006652372590592/vid/avc1/480x270/VQ_QWHiYm0C_i9au.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119006652372590592/vid/avc1/1280x720/XuVtusu_QZjoufVC.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 59
+    likes: 119
+    views: 108566
+- id: hasamaru_studio-827435
+  model: viggle
+  version: Remake
+  category: remix
+  mode: video
+  access: none
+  title: Wanted poster chase recast as animals
+  title_zh: 通缉追捕短片换上动物演员
+  url: https://x.com/hasamaru_studio/status/2120107893462827435
+  author: hasamaru_studio
+  author_name: はさまるスタジオ (Hasamaru Studio)
+  platform: x
+  date: '2026-11-10'
+  description: In a misty old town, a German shepherd constable holds a wanted poster up to a tabby cat, then gives chase past fox and badger townsfolk, though some distant bystanders stay human. The creator says this is their own earlier short, all human originally, recast with Viggle's Remake agent, with the poster portrait redrawn as a cat too.
+  description_zh: 雾气弥漫的老城里，德牧警察拿着通缉令拦住一只虎斑猫，猫转身就跑，一路擦过狐狸、獾模样的行人，不过远处还有几个路人仍是人类。作者说原片是自己以前做的短片，里面本来全是人，用 Viggle 的 Remake 换角后，通缉令上的画像也改成了猫。
+  craft: Say who becomes what for every role, then check that posters and distant bystanders changed too.
+  craft_zh: 每个角色换成谁都写清楚，再检查通缉令画像和远处路人有没有跟着一起换。
+  styles:
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120107862424989696/img/D0VwUUHsc0ZuNVA5.jpg
+    video: https://video.twimg.com/amplify_video/2120107862424989696/vid/avc1/480x270/dPbzfTMA5vGiHTcI.mp4?tag=29
+    duration: 29
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120107862424989696/vid/avc1/1280x720/VaQzHMxQXWGzFv_-.mp4?tag=29
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    likes: 14
+    views: 2146
+- id: gesorameshack-313073
+  model: viggle
+  version: Remake
+  category: remix
+  mode: video
+  access: partial
+  title: One desk shot, three new evenings
+  title_zh: 同一段伏案镜头改出三个夜晚
+  url: https://x.com/GesoraMeshack/status/2118768862611313073
+  author: GesoraMeshack
+  author_name: Orikan
+  platform: x
+  date: '2026-11-06'
+  description: A man writing at a desk by a night window turns into an astronaut, then gets an ocean full of fish outside, then becomes a soft handmade miniature. All three start from the same AI-generated clip, each edited in Viggle Remake with a reference image and a prompt saying what to keep.
+  description_zh: 夜里在窗边伏案的男人，先变成宇航员，接着窗外换成鱼群游动的海底，最后整间屋子变成手工微缩模型的质感。三个版本都从同一段 AI 生成的原片改起，每次给 Viggle Remake 一张参考图和一段写明保留什么的提示词。
+  craft: Branch every variant from the original clip so edits don't pile on top of each other.
+  craft_zh: 每个版本都从原片单独改起，修改不会一层层叠在一起。
+  styles:
+  - photoreal
+  - stopmotion
+  techniques:
+  - reference
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118768833272164352/img/47hVbNFyjkhAFmFw.jpg
+    video: https://video.twimg.com/amplify_video/2118768833272164352/vid/avc1/480x270/YcOIjMHiWfWQqqNO.mp4?tag=16
+    duration: 12
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118768833272164352/vid/avc1/1280x720/dUmfLkXFoF5s4uwW.mp4?tag=16
+  note: A reply from the creator adds a promo or referral link.
+  note_zh: 作者在回复里附了推广或返佣链接。
+  metrics:
+    bookmarks: 12
+    likes: 85
+    views: 41708
+- id: viggleai-032951
+  model: viggle
+  version: Remake
+  category: remix
+  mode: video
+  access: none
+  title: Board rides restyled mid-motion
+  title_zh: 滑板、冲浪、单板边滑边换画风
+  url: https://x.com/ViggleAI/status/2118813812082032951
+  author: ViggleAI
+  author_name: ViggleAI
+  platform: x
+  date: '2026-11-06'
+  description: Skateboard, surf and snowboard shots wipe into comic-book art, knitted plush, an astronaut riding a board across the moon, pixel art, low-poly and a snowman rider. Viggle's reel carries a Viggle Remake watermark and ends on a card about restyling anything with it.
+  description_zh: 滑板、冲浪、单板的镜头一道道划成漫画风、毛线玩偶、在月面踩板滑行的宇航员、像素风、低多边形，最后骑手变成雪人。这是 Viggle 官方短片，画面带 Viggle Remake 水印，结尾打出用它换风格的字卡。
+  craft: Keep the original motion and camera and swap only the look; the same ride reads as a new world.
+  craft_zh: 动作和运镜照搬原片，只换画风，同一趟滑行就像换了个世界。
+  styles:
+  - illustration
+  - cg3d
+  - pixel
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118813349169238016/img/rwNFf16BScZDpNtX.jpg
+    video: https://video.twimg.com/amplify_video/2118813349169238016/vid/avc1/480x270/sbSVSfCwidVDmYF_.mp4?tag=29
+    duration: 17
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2118813349169238016/vid/avc1/1280x720/e4_dHcxhZN2ljSvd.mp4?tag=29
+  metrics:
+    bookmarks: 18
+    likes: 75
+    views: 3067

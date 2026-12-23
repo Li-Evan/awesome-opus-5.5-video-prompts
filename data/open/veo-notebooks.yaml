@@ -49,6 +49,7 @@ prompts:
     title: Zoom out over a flower field
     title_zh: 花田拉远配俏皮音乐
     category: worlds
+    mode: image
     styles: []
     techniques: [reference, camera, soundtrack]
     note: 'Image-to-video: the still already gives the scene, so the prompt only asks for a camera move and the music.'
@@ -62,6 +63,7 @@ prompts:
     title: Glass of milk placed beside cookies
     title_zh: 一杯牛奶放到饼干盘旁
     category: launch
+    mode: image
     styles: []
     techniques: [keyframes, vertical]
     note: 'First-and-last-frame control: a cookie still and a cookies-with-milk still are the endpoints; the text describes the action between them.'
@@ -101,6 +103,7 @@ prompts:
     title: Two people chat over coffee
     title_zh: 两人边喝咖啡边聊天
     category: story
+    mode: refs
     styles: []
     techniques: [reference, dialogue]
     note: Two subject reference images keep both people consistent; the text adds the setting, the action and the conversation topic.
@@ -114,6 +117,7 @@ prompts:
     title: Corgi jumps onto the couch to read
     title_zh: 柯基跳上沙发看书
     category: social
+    mode: refs
     styles: []
     techniques: [reference, vertical]
     note: A single scene reference fixes the living room while the text introduces a new character and a chain of actions.
@@ -127,6 +131,7 @@ prompts:
     title: Vase of flowers set on a kitchen table
     title_zh: 把插花花瓶放上餐桌
     category: launch
+    mode: refs
     styles: []
     techniques: [reference, vertical]
     note: A product reference image keeps the vase consistent while someone carries it in and sets it down.
@@ -140,6 +145,7 @@ prompts:
     title: Woman wheels a blue suitcase through flowers
     title_zh: 女子推着蓝色行李箱穿过花田
     category: launch
+    mode: refs
     styles: []
     techniques: [reference, camera]
     note: Combines scene, product and person references, then uses a shot size to frame them together.

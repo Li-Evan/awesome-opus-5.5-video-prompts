@@ -174,6 +174,12 @@ entries:
     bookmarks: 37
     likes: 140
     views: 7750
+  also:
+  - seedance
+  - veo
+  - kling
+  - runway
+  - hailuo
 - id: ludoviccreator-083833
   model: luma-ray
   version: '3'
@@ -410,3 +416,79 @@ entries:
     bookmarks: 16
     likes: 59
     views: 2712
+- id: ring_hyacinth-136962
+  model: luma-ray
+  version: '3'
+  category: remix
+  mode: video
+  access: partial
+  title: PowerPoint mock-ups rendered into Christmas shots
+  title_zh: PPT 草稿动画变成圣诞大片
+  url: https://x.com/ring_hyacinth/status/2002959587432136962
+  author: ring_hyacinth
+  author_name: Ring Hyacinth
+  platform: x
+  date: '2025-12-22'
+  description: Stacked comparisons show crude inputs, from a sleigh sliding across PowerPoint bars to simple live blocking, turned into detailed holiday scenes by Luma Ray3 Modify with Nano Banana first frames.
+  description_zh: 上下对照：PPT 里沿着柱状图滑动的雪橇、简单的实拍走位，被 Luma Ray3 Modify 改成精细的圣诞场景，首帧用 Nano Banana 画。
+  craft: Block the move cheaply, even with slide shapes or a phone take, paint the first frame, and give both to a video-modify model.
+  craft_zh: 先用 PPT 图形或手机随手拍排好走位，再画一张首帧，两样一起交给视频编辑模型。
+  styles:
+  - photoreal
+  techniques:
+  - keyframes
+  - reference
+  tools:
+  - nano-banana
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2002953372220235776/img/5HPxaPO1A-uw8-YS.jpg
+    video: https://video.twimg.com/amplify_video/2002953372220235776/vid/avc1/320x378/9nJF2skCUngPh_h9.mp4?tag=21
+    duration: 40
+    width: 1820
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2002953372220235776/vid/avc1/720x854/OKH957vpx_0stQP0.mp4?tag=21
+  note: The post also plugs a platform.
+  note_zh: 正文里顺带推广了一个平台。
+  metrics:
+    bookmarks: 197
+    likes: 284
+    views: 16380
+- id: seiiiiiiiiiiru-164724
+  model: luma-ray
+  version: '3'
+  category: music
+  mode: image
+  access: partial
+  title: Liquid paint morphs chained by start and end frames
+  title_zh: 首尾帧接力的流动颜料动画
+  url: https://x.com/seiiiiiiiiiiru/status/2012648596756164724
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2026-01-17'
+  description: Roughly two and a half minutes of paint swirls that keep reshaping, made with Ray3 from Niji 7 art and scored with Suno V5. In the replies the creator says each segment is generated between two still frames with only a short style phrase, and its last frame opens the next one.
+  description_zh: 约两分半钟、不断变形的颜料漩涡，素材图来自 Niji 7，用 Ray3 生成，Suno V5 配乐。作者在回复里说，每段给一张首帧和一张尾帧，提示词只写一个很短的风格词，再把尾帧当作下一段的首帧。
+  craft: Reuse each end image as the next start image and keep the prompt to a single phrase, so the morph can continue indefinitely.
+  craft_zh: 把上一段的尾帧当下一段的首帧，提示词只留一个短语，变形就能一直续下去。
+  styles:
+  - illustration
+  - surreal
+  techniques:
+  - keyframes
+  - transition
+  tools:
+  - suno
+  - midjourney
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2012645826669993984/img/NecFySbtyAUu8iUL.jpg
+    video: https://video.twimg.com/amplify_video/2012645826669993984/vid/avc1/320x424/c_NaHiYG-_iKUlUX.mp4?tag=21
+    duration: 158
+    width: 1080
+    height: 1432
+    video_hd: https://video.twimg.com/amplify_video/2012645826669993984/vid/avc1/720x954/xJWxqdDsfvSpH-l5.mp4?tag=21
+  metrics:
+    bookmarks: 31
+    likes: 136
+    views: 8918

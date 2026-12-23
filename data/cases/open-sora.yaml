@@ -1,0 +1,70 @@
+entries:
+- id: yangyou1991-877195
+  model: open-sora
+  version: '1.2'
+  category: launch
+  access: none
+  title: 'Open-Sora 1.2 reel: wildlife, portraits, neon city'
+  title_zh: Open-Sora 1.2 混剪：野生动物、人像、霓虹城市
+  url: https://x.com/YangYou1991/status/1803436212536877195
+  author: YangYou1991
+  author_name: Yang You
+  platform: x
+  date: '2024-06-19'
+  description: A watermarked demo montage moves from a sunset lake and red sea cliffs to animals, period portraits, a 3D-style curly-haired girl, a neon city, ruined towers and an armored figure in a forest. Title cards call out any aspect ratio, 720p and stable portraits, then end on the GitHub link.
+  description_zh: 带水印的演示混剪：日落湖面、赤色海崖、老虎和小狗等动物、古装人像、3D 风的卷发女孩、霓虹城市、废墟高楼和林中的装甲人影。字卡依次点出任意画幅、720p、人像稳定等卖点，结尾给出 GitHub 地址。
+  craft: Group demo shots under short title cards, one capability at a time, so the montage doubles as a feature list.
+  craft_zh: 按能力分组放演示镜头，每组前加一张短字卡，混剪就顺带成了功能清单。
+  styles:
+  - photoreal
+  - cg3d
+  - cyber
+  - fantasy
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1803436112221765634/pu/img/adzjkLVOfRlh_zgG.jpg
+    video: https://video.twimg.com/ext_tw_video/1803436112221765634/pu/vid/avc1/480x270/fshYsSw9B8wUXPH4.mp4?tag=12
+    duration: 65
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/ext_tw_video/1803436112221765634/pu/vid/avc1/1280x720/fYzj3B_5x5Q_5z3x.mp4?tag=12
+  metrics:
+    bookmarks: 12
+    likes: 44
+    views: 11462
+- id: hpcaitech-961788
+  model: open-sora
+  version: '1.0'
+  category: launch
+  mode: text
+  access: none
+  title: Prompt cards reveal Open-Sora 1.0 landscape clips
+  title_zh: 提示词字卡配 Open-Sora 1.0 风景短片
+  url: https://x.com/HPCAITech/status/1769905493684961788
+  author: HPCAITech
+  author_name: HPC-AI Tech
+  platform: x
+  date: '2024-03-19'
+  description: 'Title cards type out prompts and then show the results: a rocky coast from above, a waterfall, hot air balloons over a snowy valley, sunflowers, a starry lake and night traffic. HPC-AI Tech posted it as Open-Sora''s generation results, with the model weights offered on GitHub.'
+  description_zh: 片子先用字卡打出提示词，再放生成结果：俯拍的礁石海岸、瀑布、雪谷上空的热气球、向日葵田、星空下的湖和夜晚车流。潞晨科技把它作为 Open-Sora 的生成效果发布，模型权重放在 GitHub 上。
+  craft: Show each prompt right before its result so viewers can judge how closely the model followed it.
+  craft_zh: 每段结果前先打出提示词，观众一眼就能对照模型做到了多少。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg.jpg
+    video: https://video.twimg.com/ext_tw_video/1769904895745052672/pu/vid/avc1/480x270/31DsZWF4rmMMjBLG.mp4?tag=12
+    duration: 28
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/ext_tw_video/1769904895745052672/pu/vid/avc1/1280x720/u_Y6TXT-WcFUpMgE.mp4?tag=12
+  metrics:
+    bookmarks: 3
+    likes: 18
+    views: 8817

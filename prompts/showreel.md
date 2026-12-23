@@ -2,7 +2,7 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/prompts/showreel.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?c=showreel)
 
-Motion graphics, UI animation, kinetic type, title sequences and designer showreels. 71 cases, most saved first.
+Motion graphics, UI animation, kinetic type, title sequences and designer showreels. 124 cases, most saved first.
 
 Jump to: [From video models](#from-video-models) · [Code-rendered](#code-rendered) · [Code-rendered, with full prompts](#code-rendered-with-full-prompts)
 
@@ -10,13 +10,46 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy.jpg" alt="Noodles Take Shape as You Scroll" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945">Noodles Take Shape as You Scroll</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>Dough whips into wide noodles and a bowl of Shanxi oil-splashed noodles comes together as the page scrolls, reworking a viral croissant site. Six same-angle Nano Banana 3 stills become five Gemini Omni 1.2 Flash morphs, replayed frame by frame on a canvas.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0.jpg" alt="Car configurator site animated by AI video transitions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090">Car configurator site animated by AI video transitions</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>A demo car website where repainting, opening the hood and peeling down to the battery chassis play as smooth clips, built by a coding agent calling the LTX API, with GPT Images 2.5 for colour and wheel options and no 3D models. The post links the repo and website prompt.</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl.jpg" alt="Japanese flat-design motion graphic for a labour consultancy" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849">Japanese flat-design motion graphic for a labour consultancy</a></b><br><sub>Hailuo (MiniMax H3) H3 · @ponzponz15 · 🔖 176</sub><br>Big Japanese headlines over vector office scenes explain that hiring staff brings more rules to follow, under a consultancy logo. MiniMax H3 generated the 15-second piece on Runway&#x27;s unlimited plan, with the prompt given in the thread.</td>
+<td width="33%" valign="top"><a href="https://x.com/egeberkina/status/1953479810098852050"><img src="https://pbs.twimg.com/amplify_video_thumb/1953478093638692865/img/9qXlY0OBMYXE_UZ4?format=webp&amp;name=small" alt="Teal space toys morph in a seamless loop" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=egeberkina-852050">Teal space toys morph in a seamless loop</a></b><br><sub>Midjourney · @egeberkina · 🔖 1.9k</sub><br>A telescope satellite, a rover and a tiny astronaut in matching teal turn into one another on a white backdrop. The creator animated the loop in Midjourney&#x27;s HD video mode, starting from a look built with GPT-4o JSON prompting.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ozansihay-310798">Turkish kinetic type, one word per color screen</a></b><br><sub>Gemini Omni · @ozansihay · 🔖 1.6k</sub><br>Each Turkish word lands on its own bold background with a different entrance and sound effect, adding up to a sentence about the model itself. The full prompt given to Gemini Omni Flash is in the post.</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/2087539373420228818"><img src="https://pbs.twimg.com/amplify_video_thumb/2087539352259932160/img/1_rlhAv44gFwSAj_?format=webp&amp;name=small" alt="Jade and Stone Titles for an Ancient Epic" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-228818">Jade and Stone Titles for an Ancient Epic</a></b><br><sub>Hailuo H3 · @HBCoop_ · 🔖 920</sub><br>Jade pieces ring one credit, a dark mirror reflecting a feathered figure carries another, and a carved stone title is set with a green orb. MiniMax H3 made this series opener from text alone, and the prompt follows in the replies.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq.jpg" alt="Painted Worlds and a Street Interview Reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394">Painted Worlds and a Street Interview Reel</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>A reel of Veo 3.1 tests, moving from a swimmer in a starry painted sea and a leopard in a blue jungle to a Chinese street interview. Eight examples come with prompts in the thread.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502">Noir opening titles built from split comic panels</a></b><br><sub>Hailuo (MiniMax H3) H3 · @Stellakjbk · 🔖 166</sub><br>Silhouettes, a subway, a watch and a bridge flash through split panels with bold type and invented cast names. Made with MiniMax H3; the creator finds its light and camera work strong, but overly detailed prompts made results drift.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487">Title sequence morphing from lens to iris to light</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>Centred words such as ORIGIN, MATTER and LIGHT sit over round forms that flow from a camera lens to an eye&#x27;s iris to a flare. The 30-second sequence is a Seedance 2.5 generation run on Runway, with its prompt in the thread.</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tanabe_fragm-919515">Street dancer sprints through giant kinetic Japanese type</a></b><br><sub>Hailuo H3 · @tanabe_fragm · 🔖 787</sub><br>Claude Code pitched three ad concepts from a short brief and turned the chosen one into a MiniMax H3 prompt, run in MiniMax Design. The 15-second spot cuts a street dancer against huge kanji and flat shapes in a mostly orange, black and off-white palette.</td><td width="33%" valign="top"><a href="https://x.com/Tao100086/status/2130630939667787945"><img src="https://pbs.twimg.com/amplify_video_thumb/2130629589085130752/img/o2pTIRO2e7LCHrCy?format=webp&amp;name=small" alt="Noodles Take Shape as You Scroll" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tao100086-787945">Noodles Take Shape as You Scroll</a></b><br><sub>Gemini Omni 1.2 · @Tao100086 · 🔖 702</sub><br>Dough whips into wide noodles and a bowl of Shanxi oil-splashed noodles comes together as the page scrolls, reworking a viral croissant site. Six same-angle Nano Banana 3 stills become five Gemini Omni 1.2 Flash morphs, replayed frame by frame on a canvas.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2098464881498370090"><img src="https://pbs.twimg.com/amplify_video_thumb/2098459847088103424/img/8Q85Yp1K30Liqsz0?format=webp&amp;name=small" alt="Car configurator site animated by AI video transitions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-370090">Car configurator site animated by AI video transitions</a></b><br><sub>LTX · @AmirMushich · 🔖 598</sub><br>A demo car website where repainting, opening the hood and peeling down to the battery chassis play as smooth clips, built by a coding agent calling the LTX API, with GPT Images 2.5 for colour and wheel options and no 3D models. The post links the repo and website prompt.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3.jpg" alt="One skateboarder shifts through nine visual styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226">One skateboarder shifts through nine visual styles</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>A rider in a red jacket keeps skating as the world flips from anime to live-action looks to neon wireframe and beyond. The creator says PixVerse V7 fitted nine looks into one 60-second generation, priced at $0.14 per second.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/taya_mama_AI/status/2096612096003965254"><img src="https://pbs.twimg.com/amplify_video_thumb/2096611422797283328/img/C8LAesMcDr9ILny6?format=webp&amp;name=small" alt="Character walks through solid poster typography" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taya_mama_ai-965254">Character walks through solid poster typography</a></b><br><sub>Hailuo H3 · @taya_mama_AI · 🔖 484</sub><br>A black-clad figure strolls sideways through a magenta poster, touching, ducking and sidestepping headlines as if they were physical objects. MiniMax H3 Max Turbo on fal animated it from a poster reference image.</td><td width="33%" valign="top"><a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo?format=webp&amp;name=small" alt="Watercolor characters and a black cat on parade" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=keshiaiart-529057">Watercolor characters and a black cat on parade</a></b><br><sub>Kling 4.5 · @keshiAIart · 🔖 387</sub><br>A cast of painted girls, a white-haired gentleman and a leaping black cat parade across a blank paper backdrop in a 45-second piece made with the Kling 4.5 preview.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-644291">One quote transforms through kinetic typography</a></b><br><sub>Hailuo H3 · @umesh_ai · 🔖 296</sub><br>MiniMax H3 turns a single motivational line into a 15-second type animation that travels from a warm spark in darkness to bold editorial lettering. The timestamped prompt is in the post.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-364373">SANA-Video 2.5 reel: speech, shots, sound effects</a></b><br><sub>SANA-Video 2.5 · @xieenze_jr · 🔖 282</sub><br>A 74-second reel shows spoken lines in live-action, anime and 3D looks, a three-shot baby-dragon story, sound-matched creature, space-battle and explosion clips, then speed figures. It was posted for the release, and the project page says each clip and its audio came from SANA-Video 2.5.</td><td width="33%" valign="top"><a href="https://x.com/doctorwasif/status/2085599659326935100"><img src="https://pbs.twimg.com/amplify_video_thumb/2085599599801077760/img/koDdEvAQb0L9RUpH?format=webp&amp;name=small" alt="Spaghetti-western anime title sequence cut to beat" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=doctorwasif-935100">Spaghetti-western anime title sequence cut to beat</a></b><br><sub>Hailuo H3 · @doctorwasif · 🔖 260</sub><br>A gunslinger drawn as a solid black cut-out moves through burnt-orange poster frames, in a title sequence prompted to cut and freeze on the beat. Made with MiniMax H3 on OpenArt from a character image and an audio track; the on-screen lettering comes out garbled.</td><td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/2080515566964760764"><img src="https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H?format=webp&amp;name=small" alt="SANA-Video 2.0 montage: bottle village to popcorn" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-760764">SANA-Video 2.0 montage: bottle village to popcorn</a></b><br><sub>SANA-Video 2.0 · @xieenze_jr · 🔖 219</sub><br>A 24-second montage moves from a tiny village sealed in a bottle on a rough sea to fireworks over a snowy cabin, a fish riding a bicycle, a soaring hawk and bursting popcorn, ending on a grid of clips. Enze Xie posted it to announce SANA-Video 2.0 and its hybrid-attention design.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/AIWarper/status/2083045838377652641"><img src="https://pbs.twimg.com/amplify_video_thumb/2083045791871221761/img/Cncr1Eg5UOn82RkR?format=webp&amp;name=small" alt="Flat-color silhouette opening titles with Suno music" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aiwarper-652641">Flat-color silhouette opening titles with Suno music</a></b><br><sub>Hailuo H3 · @AIWarper · 🔖 210</sub><br>A long-haired figure in round glasses and headphones poses and sprints across blocks of blue, red and yellow like a 1990s jazz-anime opening. One reference image, a Suno track and a prompt went into MiniMax H3.</td><td width="33%" valign="top"><a href="https://x.com/ponzponz15/status/2091678685984329849"><img src="https://pbs.twimg.com/amplify_video_thumb/2091676427271954432/img/cMYP6Dyuns_ktitl?format=webp&amp;name=small" alt="Japanese flat-design motion graphic for a labour consultancy" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ponzponz15-329849">Japanese flat-design motion graphic for a labour consultancy</a></b><br><sub>Hailuo H3 · @ponzponz15 · 🔖 176</sub><br>Big Japanese headlines over vector office scenes explain that hiring staff brings more rules to follow, under a consultancy logo. MiniMax H3 generated the 15-second piece on Runway&#x27;s unlimited plan, with the prompt given in the thread.</td><td width="33%" valign="top"><a href="https://x.com/xiaoying_eth/status/1982730004791251394"><img src="https://pbs.twimg.com/amplify_video_thumb/1982726234158084096/img/dJv01dmWZGIp_8Nq?format=webp&amp;name=small" alt="Painted Worlds and a Street Interview Reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xiaoying_eth-251394">Painted Worlds and a Street Interview Reel</a></b><br><sub>Veo 3.1 · @xiaoying_eth · 🔖 171</sub><br>A reel of Veo 3.1 tests, moving from a swimmer in a starry painted sea and a leopard in a blue jungle to a Chinese street interview. Eight examples come with prompts in the thread.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stellakjbk-502502">Noir opening titles built from split comic panels</a></b><br><sub>Hailuo H3 · @Stellakjbk · 🔖 166</sub><br>Silhouettes, a subway, a watch and a bridge flash through split panels with bold type and invented cast names. Made with MiniMax H3; the creator finds its light and camera work strong, but overly detailed prompts made results drift.</td><td width="33%" valign="top"><a href="https://x.com/aziz4ai/status/2088748628571558159"><img src="https://pbs.twimg.com/amplify_video_thumb/2088748570186764289/img/SfPFIEqUlE9d0SqT?format=webp&amp;name=small" alt="The word imagine morphs through sun and chrome" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=aziz4ai-558159">The word imagine morphs through sun and chrome</a></b><br><sub>Hailuo H3 · @aziz4ai · 🔖 149</sub><br>The word imagine gives way to an orange sun above streaking blue-and-white rails, then returns in rough chrome lettering; a MiniMax H3 motion piece with its two-part prompt in the replies.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charaspowerai-354988">A space tear snaps into metal RIFT lettering</a></b><br><sub>Hailuo H3 · @CharaspowerAI · 🔖 142</sub><br>A white slit in the dark widens into a swirling fracture, then clamps shut into black metal letters with light glowing in their seams; a MiniMax H3 title sequence with its full prompt.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iqrasaifiai-159256">Anime intro with giant 3D words crashing down</a></b><br><sub>Hailuo H3 · @IqrasaifiAI · 🔖 141</sub><br>A swordswoman with red-streaked hair charges and leaps between huge 3D words on flat colour backdrops; a bring-your-own-character intro made with MiniMax H3, with the prompt in a reply.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=papadupapadu-562929">Or the Egg: A Sliced Red-and-Yellow Collage Film</a></b><br><sub>Hailuo H3 · @papadupapadu · 🔖 137</sub><br>A two-minute experimental piece of hard-edged red, pink and yellow panels, a huge orange moon and sliced faces. The team combined Midjourney, ChatGPT, Hailuo H3 and Claude Opus 5.5 with Premiere Pro, Boris FX and much hand editing.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=umesh_ai-256487">Title sequence morphing from lens to iris to light</a></b><br><sub>Seedance 2.5 · @umesh_ai · 🔖 101</sub><br>Centred words such as ORIGIN, MATTER and LIGHT sit over round forms that flow from a camera lens to an eye&#x27;s iris to a flare. The 30-second sequence is a Seedance 2.5 generation run on Runway, with its prompt in the thread.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/TaoRInne/status/2095086312319746202"><img src="https://pbs.twimg.com/amplify_video_thumb/2095083749683957760/img/Veo7f2qtXLzcY2gl?format=webp&amp;name=small" alt="Editorial fashion film sliced by floating typography" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=taorinne-746202">Editorial fashion film sliced by floating typography</a></b><br><sub>Hailuo H3 · @TaoRInne · 🔖 81</sub><br>Sunlit portraits, blossoms and hard-edged graphic frames collide like a moving magazine spread, with words cutting across the screen. Made with MiniMax H3 from reference images, Midjourney credited, using a prompt template whose five keywords you can swap.</td><td width="33%" valign="top"><a href="https://x.com/monami_ai01/status/2132761549840462226"><img src="https://pbs.twimg.com/amplify_video_thumb/2132761492189765632/img/rJYCTZ87_p3dGOr3?format=webp&amp;name=small" alt="One skateboarder shifts through nine visual styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=monami_ai01-462226">One skateboarder shifts through nine visual styles</a></b><br><sub>PixVerse 7 · @monami_ai01 · 🔖 50</sub><br>A rider in a red jacket keeps skating as the world flips from anime to live-action looks to neon wireframe and beyond. The creator says PixVerse V7 fitted nine looks into one 60-second generation, priced at $0.14 per second.</td><td width="33%" valign="top"><a href="https://x.com/noorwithwifi/status/2091194579689394463"><img src="https://pbs.twimg.com/amplify_video_thumb/2091194427658366976/img/aUl-JvZ4oSdA6qZc?format=webp&amp;name=small" alt="Falling shapes assemble into a colorful Tokyo skyline" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=noorwithwifi-394463">Falling shapes assemble into a colorful Tokyo skyline</a></b><br><sub>Seedance 2.5 · @noorwithwifi · 🔖 34</sub><br>Spheres, bars and cylinders drop onto a cream backdrop, build a Tokyo cityscape, burst into confetti, regroup around Skytree and sort into five color columns. One Seedance 2.5 text prompt produced the whole motion piece.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2090280005632938130"><img src="https://pbs.twimg.com/amplify_video_thumb/2090278374581387264/img/46_Ld1_kTF0NmALt?format=webp&amp;name=small" alt="Fan dancer loops through giant type and paper bursts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-938130">Fan dancer loops through giant type and paper bursts</a></b><br><sub>Hailuo H3 · @Cia0_exe · 🔖 23</sub><br>A dancer swings an oversized folding fan while rainbow echo trails, stacked slogans and flying paper build a seamless loop. MiniMax H3 on Runway made it from a single reference and a Chinese prompt of 7,235 characters.</td><td width="33%" valign="top"><a href="https://x.com/CharaspowerAI/status/2106398901267812627"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2106398870762631168/pu/img/yDTQW3yG8LiDxZzV?format=webp&amp;name=small" alt="Fuel-drop explosion forges a molten BURN title" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=charaspowerai-812627">Fuel-drop explosion forges a molten BURN title</a></b><br><sub>Hailuo H3 · @CharaspowerAI · 🔖 22</sub><br>A spark on a fuel droplet sets off chained fireballs and a fire vortex where molten metal casts the four letters, glowing and then cracking as they cool. A single MiniMax H3 prompt scripts the whole pyro sequence.</td><td width="33%" valign="top"><a href="https://x.com/HBCoop_/status/2114024432666873954"><img src="https://pbs.twimg.com/amplify_video_thumb/2114024368867246080/img/D-QhGiB4A_8bG048?format=webp&amp;name=small" alt="Fifteen Title Sequences and Idents in One Reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hbcoop_-873954">Fifteen Title Sequences and Idents in One Reel</a></b><br><sub>Hailuo H3 · @HBCoop_ · 🔖 18</sub><br>A reel of fifteen title cards and idents, from lettering over an orbital porthole to names cut in cracked stone. MiniMax H3 made thirteen, Seedance the other two, with ElevenLabs music; most prompts are linked in replies.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Dheepanratnam/status/2086312209919963371"><img src="https://pbs.twimg.com/amplify_video_thumb/2086310070996856833/img/t_Ix2obb_LiMWg4h?format=webp&amp;name=small" alt="Old field-guide bird sketches and colors itself" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=dheepanratnam-963371">Old field-guide bird sketches and colors itself</a></b><br><sub>Hailuo H3 · @Dheepanratnam · 🔖 14</sub><br>In an open antique book, a small bird on a branch emerges as a pencil study, gains ink, then fills with color while an egg appears on the facing page. MiniMax H3 animated it from a reference image in a single 15-second take.</td><td width="33%" valign="top"><a href="https://x.com/bmx_ai13/status/2077208527840391188"><img src="https://pbs.twimg.com/amplify_video_thumb/2077163019491217409/img/gMZPudu0dCc0NJEy?format=webp&amp;name=small" alt="Stop-Motion Deck Flips Through Handmade Card Art" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bmx_ai13-391188">Stop-Motion Deck Flips Through Handmade Card Art</a></b><br><sub>Seedance 2.0 · @bmx_ai13 · 🔖 14</sub><br>A locked overhead shot of a small deck on crimson, with the top card snapping to a new black, white and red illustration several times a second. Seedance 2.0 made the square art film from the long prompt in the post.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=opener_ai-099381">Mid-century cut-paper titles for Ink After Dark</a></b><br><sub>Hailuo H3 · @opener_ai · 🔖 14</sub><br>A slim woman in black trails a long curl of paper across vermilion, typewriter parts jump into close-up and the title lands in heavy serif type. Generated with MiniMax H3 through Apiframe.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/synthesiaIO/status/2109643938097430746"><img src="https://pbs.twimg.com/amplify_video_thumb/2109643882367438849/img/64i_l8vhZzAaOPUl?format=webp&amp;name=small" alt="One Syren Reel, From Teleshopping to Pixel Art" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-430746">One Syren Reel, From Teleshopping to Pixel Art</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 13</sub><br>The montage jumps from a pastel teleshopping host and a 1940s black-and-white radio announcer to kinetic type, a rainy neon street, a podcast panel and a pixel-art fighter select screen. Synthesia says every part came from Syren, its prompt-driven video creation tool.</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2082774526098874724"><img src="https://pbs.twimg.com/amplify_video_thumb/2082772865410338816/img/wQZjhenyhl6nJlWM?format=webp&amp;name=small" alt="Anime swordswoman loop framed by giant kinetic type" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-874724">Anime swordswoman loop framed by giant kinetic type</a></b><br><sub>Hailuo H3 · @Cia0_exe · 🔖 10</sub><br>An anime swordswoman sprints and presents an ornate sword that bursts into glass shards and then reforms, as giant lettering fills the frame. Made with Midjourney V8.2 and MiniMax H3; the long timed prompt, mostly in English, sits in the creator&#x27;s replies.</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083090068378616089"><img src="https://pbs.twimg.com/amplify_video_thumb/2083087808584101888/img/YJQUBTO4YrEgmQRA?format=webp&amp;name=small" alt="Rune-haloed swordbearer designed as a looping website hero" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-616089">Rune-haloed swordbearer designed as a looping website hero</a></b><br><sub>Hailuo H3 · @Cia0_exe · 🔖 9</sub><br>A gold-haired figure lifts a crystal greatsword inside a giant rune halo above the clouds, planned as an animated website hero where the halo doubles as the loader and the left side stays free for a headline. Made with MiniMax H3 and Midjourney V8.2, with the long Chinese prompt in the replies.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083525563491524882"><img src="https://pbs.twimg.com/amplify_video_thumb/2083520887723360256/img/u845oB7aCkvkyBMi?format=webp&amp;name=small" alt="Ink-wash swordswoman and a gold-veined blade" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-524882">Ink-wash swordswoman and a gold-veined blade</a></b><br><sub>Hailuo H3 · @Cia0_exe · 🔖 9</sub><br>A blue-haired swordswoman in coral red shoulders a gold-veined blade that shatters and reforges as ink billows, with English captions and large characters for ink and kintsugi. MiniMax H3 built it from a character reference and a roughly 5,000-character Chinese prompt.</td><td width="33%" valign="top"><a href="https://x.com/Naonekozamurai/status/2094340753195725179"><img src="https://pbs.twimg.com/amplify_video_thumb/2094340043196518400/img/SWsUN-WUFOgNZGgT?format=webp&amp;name=small" alt="Triathlon Silhouette in Bold Kinetic Typography" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=naonekozamurai-725179">Triathlon Silhouette in Bold Kinetic Typography</a></b><br><sub>Hailuo H3 · @Naonekozamurai · 🔖 9</sub><br>One solid black figure swims, cycles and runs across saturated colour fields while large sport names move to the beat, ending on a diagonal three-way split. Made with MiniMax H3 from a prompt timed in four blocks.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=shinebynous-622337">Seven flowers morph into one another on black</a></b><br><sub>Hailuo H3 · @Shinebynous · 🔖 6</sub><br>A lone bloom on black keeps folding and splitting its petals into new species, from calla lily to Himalayan poppy, with silk-like trails during one slow push-in. MiniMax H3 on Krea used seven flower photos as ordered references.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-304740">Global creators&#x27; 24-hour Step-Video relay film</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>A montage of creator clips under captions that start with &#x27;Imagine&#x27;: a polar bear strumming a guitar, an astronaut playing with a red ball on the moon, a family dinner, a robed elder before terracotta warriors and dolphins leaping over a city. The end card says global creators made it with Step-Video in a 24-hour relay.</td><td width="33%" valign="top"><a href="https://x.com/Cia0_exe/status/2083180088775045626"><img src="https://pbs.twimg.com/amplify_video_thumb/2083178671440023552/img/VMAqXAYVXbVbBr_s?format=webp&amp;name=small" alt="Ice-Pistol Heroine Acts Out Website Interactions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cia0_exe-045626">Ice-Pistol Heroine Acts Out Website Interactions</a></b><br><sub>Hailuo H3 · @Cia0_exe · 🔖 5</sub><br>In a palace hall, a mint-haired gunslinger in white draws, slides and fires twin ice pistols, each move standing in for a web action such as hovering, scrolling or submitting. MiniMax H3 and Midjourney V8.2 made this looping landing-page hero; the long Chinese prompt is in the replies.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/AdobeVideo/status/1838956684837847412"><img src="https://pbs.twimg.com/media/GYVJWzpXsAAeT9e?format=webp&amp;name=small" alt="Words Made of Sand, Neon and Ice" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adobevideo-847412">Words Made of Sand, Neon and Ice</a></b><br><sub>Adobe Firefly Video Model · @AdobeVideo · 🔖 5</sub><br>Three text effects play above their typed prompts: LOVE drawn in wet sand until a wave washes it away, a NEON sign the camera backs away from to reveal a cyberpunk alley, and frost crystals growing into the word ICE. Adobe posted it as a Firefly Video Model showcase, with no image uploaded for any of the three.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/synthesiaIO/status/2123047303376155044"><img src="https://pbs.twimg.com/amplify_video_thumb/2123047241858351104/img/0uCjRrbEM1Y8zTJt?format=webp&amp;name=small" alt="One Lighthouse, Ten Animation Styles in Syren" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=synthesiaio-155044">One Lighthouse, Ten Animation Styles in Syren</a></b><br><sub>Synthesia Syren · @synthesiaIO · 🔖 2</sub><br>A vertical card keeps the same lighthouse, sailboat and setting sun while cycling through claymation, blueprint, synthwave, paper cutout, thermal, ASCII, risograph, cel anime, liquid chrome and shadow puppet looks. According to Synthesia, the versions differ only in how the look was described.</td><td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990516055884194"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990407234637824/img/I876wspj27fbE4Fo?format=webp&amp;name=small" alt="Four-model test: a baby turtle heads to the sea" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-884194">Four-model test: a baby turtle heads to the sea</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>Artificial Analysis gives four models the same start image and prompt: in Utopai X&#x27;s take a hatchling turtle leaves tracks in the sand, gets tumbled by surf and paddles off underwater, then Dreamina Seedance 2.5, MiniMax H3 (768p) and FLUX 3 follow. The post&#x27;s phone-spin and trapeze tests are separate videos that are not shown here.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -24,25 +57,46 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q.jpg" alt="Orange dot leads a kinetic type showreel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305">Orange dot leads a kinetic type showreel</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>A 15-second motion-graphics piece in which a bouncing orange dot plays through big black type and ends on a card naming Opus 5.5 a motion designer. A design studio founder says it took three prompts.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116">Fifteen animation styles in one code-made reel</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>A three-minute tour of polished looks, from flat vector branding to a radar-screen HUD and pixel art, with the pictures, music and sound effects all written as code by Opus 5.5.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg" alt="Real squeezes and bounces drive the typography" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129">Real squeezes and bounces drive the typography</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>Filmed actions such as squeezing a sponge or bouncing a ball sit beside large type that deforms in step with them, shown in a custom control panel. The creator guided Opus 5.6 with an approach grounded in classic animation principles.</td>
+<td width="33%" valign="top"><a href="https://x.com/uxmiles/status/2104618175803609305"><img src="https://pbs.twimg.com/amplify_video_thumb/2104617675125096449/img/A0FMnJHSH2lb-61q?format=webp&amp;name=small" alt="Orange dot leads a kinetic type showreel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=uxmiles-609305">Orange dot leads a kinetic type showreel</a></b><br><sub>Claude Opus 5.5 · @uxmiles · 🔖 4.7k</sub><br>A 15-second motion-graphics piece in which a bouncing orange dot plays through big black type and ends on a card naming Opus 5.5 a motion designer. A design studio founder says it took three prompts.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=vincentwei93-604116">Fifteen animation styles in one code-made reel</a></b><br><sub>Claude Opus 5.5 · @VincentWei93 · 🔖 3.1k</sub><br>A three-minute tour of polished looks, from flat vector branding to a radar-screen HUD and pixel art, with the pictures, music and sound effects all written as code by Opus 5.5.</td><td width="33%" valign="top"><a href="https://x.com/AmirMushich/status/2135153900714160129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6?format=webp&amp;name=small" alt="Real squeezes and bounces drive the typography" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=amirmushich-160129">Real squeezes and bounces drive the typography</a></b><br><sub>Claude Opus 5.6 · @AmirMushich · 🔖 1.8k</sub><br>Filmed actions such as squeezing a sponge or bouncing a ball sit beside large type that deforms in step with them, shown in a custom control panel. The creator guided Opus 5.6 with an approach grounded in classic animation principles.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619">Moody title cards animated from an HTML page</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>Elegant title cards, a drifting golden line and spinning rings make up a dark, cinematic motion piece. The creator says Gemini 3.1 Pro turned an HTML page into it with a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg" alt="Three models animate onboarding from one prompt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013">Three models animate onboarding from one prompt</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>Side-by-side phone mockups compare Fable 5.2, GPT 6.3 Astra and Opus 5.6 on an identical prompt, each animating a splash screen and onboarding with little objects tumbling into place, all from code.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1Xrpj6ZEkk/"><img src="https://i0.hdslb.com/bfs/archive/31226dfe0bd4c76b344f80ed1ec0560fb096a715.jpg@640w.webp" alt="24 code-rendered styles from metro maps to glitch" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1xrpj6zekk">24 code-rendered styles from metro maps to glitch</a></b><br><sub>Claude Opus 5.5 · @哈库那玛塔塔AI · 🔖 337</sub><br>A sampler of 24 looks made with Claude Opus 5.5 over a national holiday, from clay stop-motion and ink painting to a subway-map line animation and a variety-show cooking gag. The prompts are only shared by private message.</td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chrisgpt-218494">Motion reel warns editors about their jobs</a></b><br><sub>Claude Fable 5.2 · @ChrisGPT · 🔖 1.1k</sub><br>A vertical reel runs through squash-and-stretch bounces, halftone comic scissors and a smiling sound-wave face, bragging near the end that the score is its own. The poster presents it as Fable 5.2 announcing it is coming for editing work.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mengto-478619">Moody title cards animated from an HTML page</a></b><br><sub>Gemini 3.1 · @MengTo · 🔖 1.1k</sub><br>Elegant title cards, a drifting golden line and spinning rings make up a dark, cinematic motion piece. The creator says Gemini 3.1 Pro turned an HTML page into it with a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2104674464868762046"><img src="https://pbs.twimg.com/amplify_video_thumb/2104672991703433216/img/bH3z6pQ-9dOuDQ-E?format=webp&amp;name=small" alt="Seamless Square Loop Where Every Gesture Morphs Scenes" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-762046">Seamless Square Loop Where Every Gesture Morphs Scenes</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 1k</sub><br>A 22-second square motion piece rendered in code by Claude Opus 5.5: a typed question keeps growing into new interfaces, including a music player, without one cut. The post includes a reusable template prompt.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996">Kinetic type promo with a particle ring</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>An 18-second promo types a line onto white, then flies words through a ring of colored particles and sets them beside a social-post card. The creator says Gemini 4 produced it from a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi.jpg" alt="Blocky 3D lettering and oversized headline cuts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999">Blocky 3D lettering and oversized headline cuts</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>A 15-second motion piece snaps between chunky block lettering, dot patterns and giant condensed headlines on vivid color. The creator says Opus 5.6 nailed it first try in under five minutes, using the prompt file they had earlier given GPT 6.3.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012">Editorial motion reel on parallax and sound</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>Magazine-dense layouts demonstrate motion principles with layered parallax cards and audio-reactive frequency charts. Gemini 4 Argon in Antigravity built it from a one-line 45-second showreel request, and the creator shared the source on GitHub.</td>
+<td width="33%" valign="top"><a href="https://x.com/jaimintf/status/2135147743366857013"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A?format=webp&amp;name=small" alt="Three models animate onboarding from one prompt" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jaimintf-857013">Three models animate onboarding from one prompt</a></b><br><sub>Claude Opus 5.6 · @jaimintf · 🔖 802</sub><br>Side-by-side phone mockups compare Fable 5.2, GPT 6.3 Astra and Opus 5.6 on an identical prompt, each animating a splash screen and onboarding with little objects tumbling into place, all from code.</td><td width="33%" valign="top"><a href="https://x.com/Jimosax/status/2127763502379200749"><img src="https://pbs.twimg.com/amplify_video_thumb/2127763413787119616/img/4cHwARM7Bxdqylbt?format=webp&amp;name=small" alt="Code-Only Motion Reel of Tiles, Particles and Characters" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=jimosax-200749">Code-Only Motion Reel of Tiles, Particles and Characters</a></b><br><sub>Claude Sonnet 5.5 · @Jimosax · 🔖 793</sub><br>A 15-second reel that jumps from geometric tile patterns to a glowing particle sphere and a round red character. Claude Sonnet 5.5 produced it all in code with the Make The Film skill.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1koSKzwEqZ/"><img src="https://i0.hdslb.com/bfs/archive/5d5ed17315cfeec111199267f6a0eb850a66fc6c.jpg@640w.webp" alt="Constructivist poster world you can fly through" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1koskzweqz">Constructivist poster world you can fly through</a></b><br><sub>Claude Opus 5.6 · @东亚最后的神人 · 🔖 301</sub><br>Bold red, cream and teal constructivist shapes with Cyrillic lettering give way to a retro-futurist 3D city, a glowing ring and a radio broadcast scene, recorded live in a browser window. The uploader says it showcases Claude Opus 5.6&#x27;s sense of aesthetics from a one-sentence request, which they post in full in their comment.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647">Code-only showreel from a Gemini arena checkpoint</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>Kinetic type, a spinning shape, a shader dashboard and an iridescent ribbon cycle through in 15 seconds. The poster ran a short résumé-showreel brief through an unreleased Gemini model nicknamed Krypton, asking for pure code.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298">Glitchy Zoomer Edit of Angels and Jets</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>A 26-second hyper-cut collage of a painted angel, swarms of fighter jets on a red sky, a turbine-like iris and towering type. Opus 5.6 Max spent just over four hours on it from a very detailed brief posted in the replies; the poster still finds it recognisably AI-made.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600">Four Models Build Identical Demos Side by Side</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>A two-minute split screen running the same prompts through Sonnet 5.6, Opus 5.6, Opus 5.5 and GPT-6.3 Astra: a pre-dawn highway animation, a 3D fighting game, an MMORPG website, a sushi counter and more. The poster rates Opus 5.6 the clear winner.</td>
+<td width="33%" valign="top"><a href="https://x.com/nayuengin/status/2135157348918603994"><img src="https://pbs.twimg.com/amplify_video_thumb/2135157181825851392/img/CbgKPy38VpuLTjJM?format=webp&amp;name=small" alt="Pure code turns formulas into planets and dandelions" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=nayuengin-603994">Pure code turns formulas into planets and dandelions</a></b><br><sub>Claude Opus 5.6 · @nayuengin · 🔖 298</sub><br>Asked to greet the creator by astonishing them with code alone, Opus 5.6 max made a 160-second film where on-screen formulas grow into a planet and a dandelion and source code fills the frame. The full Japanese prompt is in the post.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kloss_xyz-610054">Y3K liquid-chrome showreel with mercury sound design</a></b><br><sub>Claude Opus 5.5 · @kloss_xyz · 🔖 276</sub><br>A 90-second reel of iridescent metal blobs and tiny interface-style type on black, coded by Claude Opus 5.5 from a long art-direction brief that the creator posts.</td><td width="33%" valign="top"><a href="https://x.com/twoclipping/status/2107822293653041659"><img src="https://pbs.twimg.com/amplify_video_thumb/2107822027188924416/img/xfOoZDmjCc7r4pUQ?format=webp&amp;name=small" alt="Code remake of a voice-timed heat-cam motion piece" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=twoclipping-041659">Code remake of a voice-timed heat-cam motion piece</a></b><br><sub>Claude Opus 5.5 · @twoclipping · 🔖 269</sub><br>Opus 5.5 remakes a short by @jordanarchivess entirely in code: typed captions, a heat-camera profile and pixel-art objects timed to a spoken line. The shared prompt renders it on one HTML canvas with Playwright.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867">Neon Letters and Dominoes Taunt a Rival Model</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>Asked for a motion piece flaunting how it outclasses GPT-6.3 Astra, Opus 5.6 answered with a 34-second reel of glassy neon lettering, a glossy orb and toppling dominoes that poke fun at the rival.</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN.jpg" alt="One Circle Morphs From Pupil to Black Hole" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023">One Circle Morphs From Pupil to Black Hole</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 and 5.5 each answer the same brief with a 15-second code animation in which a single round shape passes through an eye, vinyl record, moon, coffee, space station and black hole. The poster says 5.6 accelerates into a climax, pushes the camera between scenes and adds a clock, eclipse and orange unprompted.</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM.jpg" alt="3D Demoscene Reel of Gears, Torii and Phoenix" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054">3D Demoscene Reel of Gears, Torii and Phoenix</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>Asked for a serious modern demoscene production in full 3D, Opus 5.6 on medium effort delivered about two and a half minutes of turning gears, torii over water and flames reshaping into a phoenix, soundtrack included, in just over 20 minutes.</td>
+<td width="33%" valign="top"><a href="https://x.com/notdwd/status/2105031774904766641"><img src="https://pbs.twimg.com/amplify_video_thumb/2105029513612853248/img/cFdPhGlxu7ZOfcZH?format=webp&amp;name=small" alt="One Orange Ball Demonstrates That Frames Are Code" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=notdwd-766641">One Orange Ball Demonstrates That Frames Are Code</a></b><br><sub>Claude Opus 5.5 · @notdwd · 🔖 253</sub><br>An on-screen input box types a request, a filmstrip stamps out a ball&#x27;s bounce on the beat, a viewer flips through it and the ball settles as a full stop. Claude Opus 5.5 produced the 12-second piece with synthesized sound in about five minutes.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=cheerselflin-634996">Kinetic type promo with a particle ring</a></b><br><sub>Gemini 4 · @cheerselflin · 🔖 227</sub><br>An 18-second promo types a line onto white, then flies words through a ring of colored particles and sets them beside a social-post card. The creator says Gemini 4 produced it from a single prompt.</td><td width="33%" valign="top"><a href="https://x.com/DamianoNotes/status/2135144344218734999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi?format=webp&amp;name=small" alt="Blocky 3D lettering and oversized headline cuts" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=damianonotes-734999">Blocky 3D lettering and oversized headline cuts</a></b><br><sub>Claude Opus 5.6 · @DamianoNotes · 🔖 218</sub><br>A 15-second motion piece snaps between chunky block lettering, dot patterns and giant condensed headlines on vivid color. The creator says Opus 5.6 nailed it first try in under five minutes, using the prompt file they had earlier given GPT 6.3.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=iamemily2050-320012">Editorial motion reel on parallax and sound</a></b><br><sub>Gemini 4 · @IamEmily2050 · 🔖 158</sub><br>Magazine-dense layouts demonstrate motion principles with layered parallax cards and audio-reactive frequency charts. Gemini 4 Argon in Antigravity built it from a one-line 45-second showreel request, and the creator shared the source on GitHub.</td><td width="33%" valign="top"><a href="https://x.com/mouri45/status/2107036053949575311"><img src="https://pbs.twimg.com/amplify_video_thumb/2107035456953315328/img/kfdEHTXg2WqJypNq?format=webp&amp;name=small" alt="Twenty-two video styles from one VR glasses brief" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=mouri45-575311">Twenty-two video styles from one VR glasses brief</a></b><br><sub>Claude Opus 5.5 · @mouri45 · 🔖 149</sub><br>Asked what kinds of video it could make, Claude Opus 5.5 produced 22 unofficial takes on a Meta VR Glasses intro, then one long reel labelling the tech behind each; some images and footage are Meta&#x27;s official material.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=samibizconsult-906928">A typed wish bursts into a particle film</a></b><br><sub>DeepSeek 4.1 · @SamiBizConsult · 🔖 131</sub><br>A typed line gives way to a glowing core, a particle storm and a lone monolith before the title card. Left to decide everything, DeepSeek V4.1 Flash wrote a WebGL2 engine driving 262,000 particles with synced sound in 79 minutes, for about $0.78.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=chetaslua-718647">Code-only showreel from a Gemini arena checkpoint</a></b><br><sub>Gemini 4 · @chetaslua · 🔖 82</sub><br>Kinetic type, a spinning shape, a shader dashboard and an iridescent ribbon cycle through in 15 seconds. The poster ran a short résumé-showreel brief through an unreleased Gemini model nicknamed Krypton, asking for pure code.</td><td width="33%" valign="top"><a href="https://x.com/FornYapayZeka/status/2131821027994845539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131820962769215488/img/sAzO-ZVGIarM6AZx?format=webp&amp;name=small" alt="Blue One-Eyed Mascot Fronts a Snappy Motion Edit" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fornyapayzeka-845539">Blue One-Eyed Mascot Fronts a Snappy Motion Edit</a></b><br><sub>GPT · @FornYapayZeka · 🔖 75</sub><br>A recurring one-eyed blue character moves through paper cards, app windows and a glowing fingerprint dial in a brisk motion-graphics edit. The creator cut it with Astra and rates the results best when Fable advises.</td><td width="33%" valign="top"><a href="https://x.com/tennbaitrend/status/2135112831666442661"><img src="https://pbs.twimg.com/amplify_video_thumb/2135112562270433280/img/td_LHhS9hQRfc3v2?format=webp&amp;name=small" alt="Sea, eye and black hole from code alone" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tennbaitrend-442661">Sea, eye and black hole from code alone</a></b><br><sub>Claude Opus 5.6 · @tennbaitrend · 🔖 63</sub><br>A sunset sea opens a reel that shows the request typed on screen, then cloud peaks, a giant eye, a black hole, a manga-style Mount Fuji and the source code, before returning to the sea. The poster says everything, music included, runs on 78,543 characters of code by Claude Opus 5.6, with no cameras or assets.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tkisrage-511298">Glitchy Zoomer Edit of Angels and Jets</a></b><br><sub>Claude Opus 5.6 · @tkisrage · 🔖 56</sub><br>A 26-second hyper-cut collage of a painted angel, swarms of fighter jets on a red sky, a turbine-like iris and towering type. Opus 5.6 Max spent just over four hours on it from a very detailed brief that the creator posted and later deleted; the poster still finds it recognisably AI-made.</td><td width="33%" valign="top"><a href="https://x.com/heyiamnick/status/2109174851412119558"><img src="https://pbs.twimg.com/amplify_video_thumb/2109174003533553665/img/Wcxt5v7Fkcl5C6cP?format=webp&amp;name=small" alt="One pencil line evolves through paper, blueprint and light" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=heyiamnick-119558">One pencil line evolves through paper, blueprint and light</a></b><br><sub>Claude Opus 5.5 · @heyiamnick · 🔖 54</sub><br>A looping 30-second showreel presenting Claude as a motion designer: one line moves from cream paper to a blueprint and then to cyan light on black without ever leaving the screen. The creator posted the full direction brief given to Claude Opus 5.5.</td><td width="33%" valign="top"><a href="https://x.com/arjunsh1607/status/2104295133432922126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104294375207636992/img/TrvH978Gur_2jLOa?format=webp&amp;name=small" alt="Dark studio showreel built from a one-line request" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=arjunsh1607-922126">Dark studio showreel built from a one-line request</a></b><br><sub>Claude Opus 5.5 · @arjunsh1607 · 🔖 48</sub><br>A 15-second reel for Pixelup Labs moves through project pages, a laptop on a stone plinth and big traction figures, all framed with film-style timecodes. Claude Opus 5.5 at Ultracode effort made it from a single short request.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=buildfastwithai-844291">Rust-Coded Reel Locked to a 128 BPM Grid</a></b><br><sub>Claude Opus 5.5 · @BuildFastWithAI · 🔖 22</sub><br>A 30-second reel built by Opus 5.5 with the fframes Rust library, moving through particle, shader and 3D sections plus a sound-reactive ring. The creator says all 1,800 frames passed data checks without ever being played.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tankazunori0914-156748">Kinetic Type Answers What Day It Is</a></b><br><sub>Claude Opus 5.5 · @tankazunori0914 · 🔖 20</sub><br>Asked to say what day it is through a cool 30-second motion graphic, Opus 5.5 showed weekday, date, week number and day of year over music synthesized in Python. The creator reports about 11 minutes including export, using HyperFrames.</td><td width="33%" valign="top"><p align="center"><a href="https://x.com/Adidotdev/status/2114000799156277357"><img src="https://pbs.twimg.com/amplify_video_thumb/2113999810135273472/img/rx_YMWUW7jMWZasS?format=webp&amp;name=small" alt="Exploded Isometric Tube Turntable in Pure SVG" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=adidotdev-277357">Exploded Isometric Tube Turntable in Pure SVG</a></b><br><sub>Kimi 3.1 · @Adidotdev · 🔖 16</sub><br>An animated teardown of a direct-drive record player with vacuum tubes, drawn entirely in isometric SVG with flat four-tone shading on a cream plate. Kimi K3.1 made it with an anatomy skill and no outside assets, in about 18 minutes.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ai_masaou-697600">Four Models Build Identical Demos Side by Side</a></b><br><sub>Claude Opus 5.6 · @AI_masaou · 🔖 11</sub><br>A two-minute split screen running the same prompts through Sonnet 5.6, Opus 5.6, Opus 5.5 and GPT-6.3 Astra: a pre-dawn highway animation, a 3D fighting game, an MMORPG website, a sushi counter and more. The poster rates Opus 5.6 the clear winner.</td><td width="33%" valign="top"><a href="https://x.com/RezAIT00/status/2135190955145728363"><img src="https://pbs.twimg.com/amplify_video_thumb/2135190391754289152/img/Sib7UTJLYpjTZGyH?format=webp&amp;name=small" alt="Galloping horse that changes art style as it runs" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rezait00-728363">Galloping horse that changes art style as it runs</a></b><br><sub>Claude Opus 5.6 · @RezAIT00 · 🔖 8</sub><br>A horse gallops without stopping from a photoreal sunset shoreline into a pencil sketchbook, an anime meadow, an origami figure on a desk, pixel art and glowing particles back on the water. The creator says Claude Opus 5.6 made it in pure code, with no Blender or video model, in about an hour using eight agents.</td><td width="33%" valign="top"><a href="https://x.com/diegocabezas01/status/2102170004795899965"><img src="https://pbs.twimg.com/amplify_video_thumb/2102079613786632192/img/KsN_D3jOhFVTSdnO?format=webp&amp;name=small" alt="Looping Robot Arm Restacks Colored Blocks on a Shelf" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=diegocabezas01-899965">Looping Robot Arm Restacks Colored Blocks on a Shelf</a></b><br><sub>Grok 4.7 · @diegocabezas01 · 🔖 7</sub><br>A rail-mounted robot arm picks up and restacks colored cubes on a wooden shelf in a soft flat illustration style. Grok 4.7 at xhigh wrote it from a one-line prompt, starting in an empty folder through the Grok Build CLI.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ethanbuckle10-171867">Neon Letters and Dominoes Taunt a Rival Model</a></b><br><sub>Claude Opus 5.6 · @EthanBuckle10 · 🔖 4</sub><br>Asked for a motion piece flaunting how it outclasses GPT-6.3 Astra, Opus 5.6 answered with a 34-second reel of glassy neon lettering, a glossy orb and toppling dominoes that poke fun at the rival.</td><td width="33%" valign="top"><a href="https://x.com/MinLiBuilds/status/2135213298199196023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212095017021440/img/bHNexA8H9q7agLuN?format=webp&amp;name=small" alt="One Circle Morphs From Pupil to Black Hole" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=minlibuilds-196023">One Circle Morphs From Pupil to Black Hole</a></b><br><sub>Claude Opus 5.6 · @MinLiBuilds · 🔖 4</sub><br>Opus 5.6 and 5.5 each answer the same brief with a 15-second code animation in which a single round shape passes through an eye, vinyl record, moon, coffee, space station and black hole. The poster says 5.6 accelerates into a climax, pushes the camera between scenes and adds a clock, eclipse and orange unprompted.</td><td width="33%" valign="top"><a href="https://x.com/ishiki_emo/status/2135209109452620054"><img src="https://pbs.twimg.com/amplify_video_thumb/2135209056617078785/img/FYKsPT-gEq7AEzGM?format=webp&amp;name=small" alt="3D Demoscene Reel of Gears, Torii and Phoenix" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ishiki_emo-620054">3D Demoscene Reel of Gears, Torii and Phoenix</a></b><br><sub>Claude Opus 5.6 · @ishiki_emo · 🔖 3</sub><br>Asked for a serious modern demoscene production in full 3D, Opus 5.6 on medium effort delivered about two and a half minutes of turning gears, torii over water and flames reshaping into a phoenix, soundtrack included, in just over 20 minutes.</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1vbSKzHEkw/"><img src="https://i1.hdslb.com/bfs/archive/83d20928992c149370d004e4fec63179de093224.jpg@640w.webp" alt="Four Models Animate a Clock, Sea and Crane" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1vbskzhekw">Four Models Animate a Clock, Sea and Crane</a></b><br><sub>Claude Opus 5.6 · @是科学吖 · 🔖 3</sub><br>A two-minute code-only face-off between Opus 5.6, Opus 5.5, Fable 5.2 and GPT-6.3 Astra at max effort, each building offline web pages for a Song-era water clock, a storm in a bottle and a self-folding paper crane. Opus 5.6 also wrote the briefs and cut the video; listed totals put it at about 81 minutes and an estimated $25.90.</td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1osSPzLE5F/"><img src="https://i1.hdslb.com/bfs/archive/b803e8053f81a25a48c48f70b5e0d2d5dd69f26b.jpg@640w.webp" alt="Poetry Characters Bloom Into Winter Solstice Scenery" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1osspzle5f">Poetry Characters Bloom Into Winter Solstice Scenery</a></b><br><sub>Claude Opus 5.6 · @Ai咖啡因 · 🔖 2</sub><br>A 59-second winter-solstice animation in a classical Chinese style, where characters from old poems regroup into a sun wheel, plum blossom, a lamp-lit inn, wild geese, snow and sunrise, co-created with Claude Opus 5.6.</td><td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=tcballard-576395">Pixel Logo Animations From a Three-Model Duel</a></b><br><sub>Claude Opus 5.6 · @tcballard · 🔖 1</sub><br>An unofficial test where Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra each animate the Omarchy logo for 30 seconds from one identical prompt, cycling through retro poster colours, wireframe lettering and clean pixel type.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="Galloping Horse Travels Through Art History Styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22">Galloping Horse Travels Through Art History Styles</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>From a very open request that mainly asks for top-tier aesthetics, Opus 5.6 on Extra built a 70-second lantern-like cabinet in which one running horse is redrawn as stone relief, Van Gogh brushwork and stained glass.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1a9SNzLE22/"><img src="https://i2.hdslb.com/bfs/archive/fc5b2a71306db79970490afbd9932617660f139e.jpg@640w.webp" alt="Galloping Horse Travels Through Art History Styles" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=bili-bv1a9snzle22">Galloping Horse Travels Through Art History Styles</a></b><br><sub>Claude Opus 5.6 · @小火火fifi · ♥ 3</sub><br>From a very open request that mainly asks for top-tier aesthetics, Opus 5.6 on Extra built a 70-second lantern-like cabinet in which one running horse is redrawn as stone relief, Van Gogh brushwork and stained glass.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeDesign/comments/1yr3owr/wow_opus_56_just_one_shotted_this/"><img src="https://external-preview.redd.it/wow-opus-5-6-just-one-shotted-this-v0-N2s2b3FhOHh1NDlpMT73yzJDiWwrb19BCuAgXL3LW93ZIOl0QPHNF_Mc0CfM.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=46e05c1009934503b2bbd425960c3b87fbef6289" alt="Studio website built on objects you can grab and throw" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=rare_guide_9830-1yr3owr">Studio website built on objects you can grab and throw</a></b><br><sub>Claude Opus 5.6 · u/Rare_Guide_9830</sub><br>A screen capture scrolls a site for a studio called Heft, where gym weights, rippling satin, iron filings around a magnet, toy letter blocks and a wrecking ball respond to the cursor. The poster says Opus 5.6 produced it in a single shot.</td><td width="33%" valign="top"><a href="https://www.reddit.com/r/ClaudeAI/comments/1yqsqtl/animation_test_for_opus_56/"><img src="https://external-preview.redd.it/animation-test-for-opus-5-6-v0-ZDJtM3hyZHN2MTlpMdFGMw5tQ3hqAlDVqPW4EDFTgcisVzCD5Y09uGQ6msGL.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4699f26f0b62bc1f147f77611976f0fcf8b1e973" alt="Animation sampler linked by one red ball" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=psychological_rate11-1yqsqtl">Animation sampler linked by one red ball</a></b><br><sub>Claude Opus 5.6 · u/Psychological_Rate11</sub><br>A reel opens on a big title card and moves through a one-bit hand-drawn fight, a paper boat on a layered sunset sea, a whale built from thousands of dots and an impossible staircase in an isometric city, with a red ball passing between scenes. The poster presents it as an animation test of Claude Opus 5.6, and the closing card says it was all done in Claude.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=web-claudedev-motion">Dot-map infographic comes alive in Claude Motion</a></b><br><sub>Claude Opus 5.6 · @Anthropic</sub><br>Inside the Claude Motion editor, a one-page infographic is turned into five scenes where blue, purple and green dots form buildings over a world map before the full poster returns. Anthropic says Opus 5.6 did this from a one-line request to animate the attached graphic, in a sped-up demo by Osebo.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -50,7 +104,7 @@ Jump to: [From video models](#from-video-models) · [Code-rendered](#code-render
 
 ### One-shape UI morph loop synced to music
 
-<a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA.jpg" alt="One-shape UI morph loop synced to music" width="480"></a>
+<a href="https://x.com/twoclipping/status/2103273003555402193"><img src="https://pbs.twimg.com/amplify_video_thumb/2103272964967804928/img/DTuQzS4NOGKMbTDA?format=webp&amp;name=small" alt="One-shape UI morph loop synced to music" width="480"></a>
 
 [@twoclipping](https://x.com/twoclipping) · 2026-09-24 · **Claude Opus 5.5** · 🔖 21.3k · ▶ 1.2M · `Template` · Playwright · ffmpeg · Python
 
@@ -154,7 +208,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Author: about 1.5 hours before rendering; $81 at API prices, about 3% of the weekly limit on Max 20x.</sub>
+<sub>About 1.5 hours before rendering; $81 at API prices, about 3% of the weekly limit on Max 20x.</sub>
 
 <sub>Also rendered from this prompt by: [@stephanlivera](https://x.com/stephanlivera/status/2103315922098470926), [@kenn](https://x.com/kenn/status/2103337314021937232), [@RaphaelAubryy](https://x.com/RaphaelAubryy/status/2103416909857190360), [@waiting4asi_](https://x.com/waiting4asi_/status/2103417955568767433), [@itsuki_dev](https://x.com/itsuki_dev/status/2103438087204618392), [@ajith_io](https://x.com/ajith_io/status/2103449416325890146), [@sudo_kiran](https://x.com/sudo_kiran/status/2103463886372696074), [@toddsaunders](https://x.com/toddsaunders/status/2103486372715864429), [@himanshutwtxs](https://x.com/himanshutwtxs/status/2103495232637882858), [@fionntobin](https://x.com/fionntobin/status/2103510776690479597), [@LeonKohli](https://x.com/LeonKohli/status/2103517696038191220), [@safarkhanshuvo](https://x.com/safarkhanshuvo/status/2103520091552059752) +32</sub>
 
@@ -164,7 +218,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Mobile game reward animation template
 
-<a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb.jpg" alt="Mobile game reward animation template" width="480"></a>
+<a href="https://x.com/op7418/status/2104085484347818226"><img src="https://pbs.twimg.com/amplify_video_thumb/2104085291439144961/img/iAeJM8TyuCSzDBKb?format=webp&amp;name=small" alt="Mobile game reward animation template" width="480"></a>
 
 [@op7418](https://x.com/op7418) · 2026-09-27 · **Claude Opus 5.5** · 🔖 1.6k · ▶ 142.1k · `Template` · Three.js · GSAP · Canvas · Web Audio
 
@@ -340,7 +394,7 @@ Finally tell me: how long each stage lasts, and which parameters adjust the inte
 
 ### Motion designer résumé reel on max effort
 
-[@darel023](https://x.com/darel023) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `Brief`
+[@heydarylll](https://x.com/heydarylll) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1.1k · ▶ 70.7k · `Brief`
 
 A 15-second motion design résumé reel on max effort: a hook in the first second, then typography, shape play, camera moves and colour shifts, paced as if cut to music.
 
@@ -356,15 +410,15 @@ You're a world-class motion designer, and this is your 15-second résumé reel. 
 
 </details>
 
-<sub>Effort: max · Author: about 1 hour on max effort.</sub>
+<sub>Effort: max · About 1 hour on max effort.</sub>
 
-[Original post ↗](https://x.com/darel023/status/2103424524297420829)
+[Original post ↗](https://x.com/heydarylll/status/2103424524297420829)
 
 ---
 
 ### Kinetic type bumper for a creator brand
 
-<a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X.jpg" alt="Kinetic type bumper for a creator brand" width="480"></a>
+<a href="https://x.com/techhalla/status/2103411244468498547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103409564657885184/img/yzB3EAzZHx4veQ_X?format=webp&amp;name=small" alt="Kinetic type bumper for a creator brand" width="480"></a>
 
 [@techhalla](https://x.com/techhalla) · 2026-09-25 · **Claude Opus 5.5** · 🔖 332 · ▶ 33.9k · `Spec`
 
@@ -476,7 +530,7 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 </details>
 
-<sub>Author: 14 minutes in total: 8 thinking, 2 building the HTML, 4 fixing and rendering.</sub>
+<sub>14 minutes in total: 8 thinking, 2 building the HTML, 4 fixing and rendering.</sub>
 
 [Original post ↗](https://x.com/techhalla/status/2103411244468498547) · Prompt posted in [this reply](https://x.com/techhalla/status/2103411247618146715).
 
@@ -484,7 +538,7 @@ AI 陈词滥调（大脑、机器人、神经网络、闪光）、柔和渐变�
 
 ### Showreel of advanced motion design techniques
 
-<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y.jpg" alt="Showreel of advanced motion design techniques" width="480"></a>
+<a href="https://x.com/lukasersil/status/2103742861971726495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103741580578295808/img/ZX8e_CdESlqGSX-y?format=webp&amp;name=small" alt="Showreel of advanced motion design techniques" width="480"></a>
 
 [@lukasersil](https://x.com/lukasersil) · 2026-09-26 · **Claude Opus 5.5** · 🔖 111 · ▶ 8.9k · `Brief`
 
@@ -534,7 +588,7 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 </details>
 
-<sub>Author: one prompt.</sub>
+<sub>One prompt.</sub>
 
 [Original post ↗](https://x.com/prasenx/status/2103538744695693512) · Prompt posted in [this reply](https://x.com/prasenx/status/2103706945123487925).
 
@@ -542,7 +596,7 @@ compose the soundtrack yourself, fully synthesized in code. no samples, no audio
 
 ### 90-second showreel with its own piano score
 
-<a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA.jpg" alt="90-second showreel with its own piano score" width="480"></a>
+<a href="https://x.com/kloss_xyz/status/2103557735086428547"><img src="https://pbs.twimg.com/amplify_video_thumb/2103557605553840129/img/uicU8-1TW2yOf3SA?format=webp&amp;name=small" alt="90-second showreel with its own piano score" width="480"></a>
 
 [@kloss_xyz](https://x.com/kloss_xyz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 75 · ▶ 46.2k · `Brief`
 
@@ -566,8 +620,6 @@ make a dynamic 16:9 aspect ratio 90-second motion graphics video that shows exac
 
 ### 15-second motion graphics with a designer's taste
 
-<a href="https://x.com/ChatGptAstra/status/2103834787647807540"><img src="https://pbs.twimg.com/amplify_video_thumb/2103834731167264768/img/cHxyp922JQDILh2G.jpg" alt="15-second motion graphics with a designer&#x27;s taste" width="480"></a>
-
 [@ChatGptAstra](https://x.com/ChatGptAstra) · 2026-09-26 · **Claude Opus 5.5** · 🔖 63 · ▶ 10.2k · `One-shot`
 
 A 15-second abstract motion graphics piece from a single Chinese sentence that asks only for a motion designer's refined taste.
@@ -590,7 +642,7 @@ With the refined taste of a motion designer, make a dynamic 15-second motion gra
 
 ### Job-application showreel for a motion agency
 
-<a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR.jpg" alt="Job-application showreel for a motion agency" width="480"></a>
+<a href="https://x.com/hanifproduktif/status/2103404901451829311"><img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR?format=webp&amp;name=small" alt="Job-application showreel for a motion agency" width="480"></a>
 
 [@hanifproduktif](https://x.com/hanifproduktif) · 2026-09-25 · **Claude Opus 5.5** · 🔖 56 · ▶ 5.2k · `One-shot`
 
@@ -654,19 +706,19 @@ make a dynamic 20-second motion graphics video that shows what an incredible mot
 
 </details>
 
-<sub>Author: about an hour and a half of rendering, $14 total.</sub>
+<sub>About an hour and a half of rendering, $14 total.</sub>
 
 [Original post ↗](https://x.com/monokern/status/2103563538828832979)
 
 ---
 
-### Topic showreel template with brand colors
+### Showreel prompt template, shown here on TypeSafe's Jev
 
-<a href="https://x.com/polydao/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS.jpg" alt="Topic showreel template with brand colors" width="480"></a>
+<a href="https://x.com/Mr_Buzzoni/status/2103783134206566862"><img src="https://pbs.twimg.com/amplify_video_thumb/2103693209062842368/img/u5o0IpLmvX0atbtS?format=webp&amp;name=small" alt="Showreel prompt template, shown here on TypeSafe&#x27;s Jev" width="480"></a>
 
-[@polydao](https://x.com/polydao) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `Template`
+[@Mr_Buzzoni](https://x.com/Mr_Buzzoni) · 2026-09-26 · **Claude Opus 5.5** · 🔖 26 · ▶ 4.4k · `Template`
 
-A fill-in version of the résumé showreel prompt with slots for length, topic and brand colors, sound synced to cuts; run in Claude Code on max.
+A fill-in version of the résumé showreel prompt with slots for length, topic and brand colors, sound synced to cuts; run in Claude Code on max. The sample here is about TypeSafe AI's Jev model and “Jev engineering”: an LLM writes, Jev decides and code acts.
 
 ```text
 Make a dynamic [24]-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. Go all out.
@@ -686,13 +738,13 @@ Only about [TOPIC]. Style: [BRAND COLORS], sound synced to the cuts.
 
 <sub>Inputs: Brand kit</sub>
 
-[Original post ↗](https://x.com/polydao/status/2103783134206566862)
+[Original post ↗](https://x.com/Mr_Buzzoni/status/2103783134206566862)
 
 ---
 
 ### Motion designer showreel from a one-line greeting
 
-<a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34.jpg" alt="Motion designer showreel from a one-line greeting" width="480"></a>
+<a href="https://x.com/zheke/status/2103418664854622583"><img src="https://pbs.twimg.com/amplify_video_thumb/2103410712672362496/img/2kYVCf-MSUHsrL34?format=webp&amp;name=small" alt="Motion designer showreel from a one-line greeting" width="480"></a>
 
 [@zheke](https://x.com/zheke) · 2026-09-25 · **Claude Opus 5.5** · 🔖 23 · ▶ 7.7k · `One-shot`
 
@@ -740,11 +792,11 @@ create a motion design video of a poster breaking out of its own frame.
 
 ### Beat-synced morphing UI element template
 
-<a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW.jpg" alt="Beat-synced morphing UI element template" width="480"></a>
+<a href="https://x.com/diamai_/status/2104191375809954126"><img src="https://pbs.twimg.com/amplify_video_thumb/2104182227026251776/img/OOPwBWLIP1t2MHCW?format=webp&amp;name=small" alt="Beat-synced morphing UI element template" width="480"></a>
 
 [@diamai_](https://x.com/diamai_) · 2026-09-27 · **Claude Opus 5.5** · 🔖 14 · ▶ 1k · `Template` · Python · Playwright · ffmpeg
 
-A 30-second square video where one UI element morphs through 8–12 states on the beat, rendered with Playwright subframes for motion blur.
+A 30-second 4:5 portrait video where one UI element morphs through 8–12 states on the beat, rendered with Playwright subframes for motion blur.
 
 > ⚠ Read before pasting into an agent: this prompt opens web links.
 
@@ -794,7 +846,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 </details>
 
-<sub>Inputs: Music · Author: the render took under 2 minutes on an M3 MacBook.</sub>
+<sub>Inputs: Music · The render took under 2 minutes on an M3 MacBook.</sub>
 
 [Original post ↗](https://x.com/diamai_/status/2104191375809954126) · Prompt posted in [this reply](https://x.com/diamai_/status/2104195085508157697).
 
@@ -802,7 +854,7 @@ For the final render, drive the page with Playwright, take 4 subframes per frame
 
 ### Showreel centerpiece motion graphics
 
-<a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi.jpg" alt="Showreel centerpiece motion graphics" width="480"></a>
+<a href="https://x.com/samuel_spitz/status/2103544855276503053"><img src="https://pbs.twimg.com/amplify_video_thumb/2103539685092151296/img/yzD9s1r5Jd0p0Rdi?format=webp&amp;name=small" alt="Showreel centerpiece motion graphics" width="480"></a>
 
 [@samuel_spitz](https://x.com/samuel_spitz) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.9k · `One-shot`
 
@@ -824,11 +876,11 @@ Create a motion graphics video that feels like the centerpiece of a world-class 
 
 ---
 
-### Portfolio-piece motion graphics reel
+### Portfolio-piece ad for the Stockwhiz stock-news app
 
 [@AIStockSavvy](https://x.com/AIStockSavvy) · 2026-09-25 · **Claude Opus 5.5** · 🔖 14 · ▶ 6k · `One-shot`
 
-A 15-second motion graphics reel framed as the best piece in a dream-job portfolio; the author also gave Opus a few website screenshots.
+A 15-second motion graphics promo for Stockwhiz, a stock-market news app, running through live headlines, earnings figures, price targets and a watchlist. It is framed as the best piece in a dream-job portfolio, and the author also gave Opus a few website screenshots.
 
 ```text
 Create a bold, dynamic 15-second motion graphics video that showcases your best motion design skills as if it’s the highlight of your portfolio for a dream job. Bring sharp timing, smooth transitions, and standout visuals. Push your creativity and make every second count.
@@ -850,7 +902,7 @@ Create a bold, dynamic 15-second motion graphics video that showcases your best 
 
 ### 3D badge unlock animation from Figma
 
-<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_.jpg" alt="3D badge unlock animation from Figma" width="480"></a>
+<a href="https://x.com/BThreeAgency/status/2103739079745827092"><img src="https://pbs.twimg.com/amplify_video_thumb/2103737876165054464/img/Nzr3PQ_8Q6MS6kl_?format=webp&amp;name=small" alt="3D badge unlock animation from Figma" width="480"></a>
 
 [@BThreeAgency](https://x.com/BThreeAgency) · 2026-09-26 · **Claude Opus 5.5** · 🔖 14 · ▶ 1.1k · `Brief` · Figma
 
@@ -869,7 +921,7 @@ cursor following the rules of physics. Keep it fast and smooth, it should not be
 
 </details>
 
-<sub>Inputs: Images</sub>
+<sub>Inputs: Images · A reply from the creator adds a promo or referral link.</sub>
 
 [Original post ↗](https://x.com/BThreeAgency/status/2103739079745827092)
 
@@ -915,7 +967,7 @@ Make this even more insane and futuristic, with such intricate details that when
 
 </details>
 
-<sub>Author: 31 minutes of reasoning and $4.20 in tokens.</sub>
+<sub>31 minutes of reasoning and $4.20 in tokens.</sub>
 
 [Original post ↗](https://x.com/kopert0x/status/2103872213812158914) · Prompt posted in [this reply](https://x.com/kopert0x/status/2103872310675439629).
 
@@ -961,7 +1013,7 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 </details>
 
-<sub>Author: one chat, about an hour.</sub>
+<sub>One chat, about an hour.</sub>
 
 [Original post ↗](https://x.com/Dannnnnok/status/2103846630088716687) · Prompt posted in [this reply](https://x.com/Dannnnnok/status/2103847239885939019).
 
@@ -969,7 +1021,7 @@ I’m curious to see how strong you are as a motion designer. To prove it, creat
 
 ### Looping showreel of one person's life cycle
 
-<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0.jpg" alt="Looping showreel of one person&#x27;s life cycle" width="480"></a>
+<a href="https://x.com/loicRambo/status/2103428454355980558"><img src="https://pbs.twimg.com/media/HTEsm9uXMAEANp0?format=webp&amp;name=small" alt="Looping showreel of one person&#x27;s life cycle" width="480"></a>
 
 [@loicRambo](https://x.com/loicRambo) · 2026-09-25 · **Claude Opus 5.5** · 🔖 7 · ▶ 392 · `Brief`
 
@@ -993,7 +1045,7 @@ make a dynamic 20-second motion graphics and animation video that shows what an 
 
 ### Kinetic typography speech: Build the Floor
 
-<a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW.jpg" alt="Kinetic typography speech: Build the Floor" width="480"></a>
+<a href="https://x.com/Gdgtify/status/2103458245213929495"><img src="https://pbs.twimg.com/amplify_video_thumb/2103442907357233152/img/Yob1ZkvwuXtjuzFW?format=webp&amp;name=small" alt="Kinetic typography speech: Build the Floor" width="480"></a>
 
 [@Gdgtify](https://x.com/Gdgtify) · 2026-09-25 · **Claude Opus 5.5** · 🔖 3 · ▶ 1.9k · `Spec` · SVG · Canvas
 
@@ -1062,7 +1114,7 @@ Make a dynamic 15-second motion graphics video of me introducing myself to a rec
 
 ### No-questions 15-second showreel
 
-<a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ.jpg" alt="No-questions 15-second showreel" width="480"></a>
+<a href="https://x.com/levabashidze/status/2103786742520184909"><img src="https://pbs.twimg.com/amplify_video_thumb/2103785942251122689/img/XwGFgbyIqZiYWhGQ?format=webp&amp;name=small" alt="No-questions 15-second showreel" width="480"></a>
 
 [@levabashidze](https://x.com/levabashidze) · 2026-09-26 · **Claude Opus 5.5** · 🔖 3 · ▶ 181 · `One-shot`
 
@@ -1108,11 +1160,11 @@ Create a dynamic 15-second motion graphics video that shows how incredible a mot
 
 ---
 
-### Code-driven animation render recipe
+### French ad for Klairon, a sales prospecting tool
 
 [@xelandre__](https://x.com/xelandre__) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `One-shot` · Playwright · ffmpeg
 
-A one-sentence render recipe: time-driven HTML/JS frames captured with Playwright and joined by ffmpeg into an MP4 with motion blur and synthesized sound.
+A 30-second French ad for Klairon, which watches a founder's target accounts for signals such as job changes, then writes and sends messages to the right prospects. It comes from a one-sentence render recipe: time-driven HTML/JS frames captured with Playwright and stitched with ffmpeg, plus motion blur and synthesized audio.
 
 ```text
 Code-driven animation: an HTML/JS page where every frame is calculated from the time, captured frame by frame with headless Chrome (Playwright), then assembled with ffmpeg into an MP4 with motion blur and code-generated sound.
@@ -1154,8 +1206,6 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 
 ### Open-ended show-off motion graphic
 
-<a href="https://x.com/nolkeeg/status/2103841917603635633"><img src="https://pbs.twimg.com/amplify_video_thumb/2103841849345552384/img/9xfY8JXjxbL4LSwv.jpg" alt="Open-ended show-off motion graphic" width="480"></a>
-
 [@nolkeeg](https://x.com/nolkeeg) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 456 · `Brief`
 
 A 45-second motion graphic where Opus 5.5 picks the style and subject itself, told not to use memories or skills and to beat GPT 6.
@@ -1180,7 +1230,7 @@ Please do not reference any previous memories or skills. I've been seeing all of
 
 ### Showreel prompt with a render recipe
 
-<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE.jpg" alt="Showreel prompt with a render recipe" width="480"></a>
+<a href="https://x.com/aichrislee/status/2103878567540961335"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2103878498657996800/pu/img/A4lto6DEv-5V1tsE?format=webp&amp;name=small" alt="Showreel prompt with a render recipe" width="480"></a>
 
 [@aichrislee](https://x.com/aichrislee) · 2026-09-26 · **Claude Opus 5.5** · 🔖 1 · ▶ 238 · `Brief` · Playwright · ffmpeg
 
@@ -1206,211 +1256,15 @@ Do not ask me any questions. Just build it and give me the MP4.
 
 </details>
 
-<sub>Author: took 36 minutes.</sub>
+<sub>Took 36 minutes.</sub>
 
 [Original post ↗](https://x.com/aichrislee/status/2103878567540961335)
 
 ---
 
-### Poké Ball morphing through Pokédex UI states
-
-<a href="https://x.com/TheGrootDev/status/2103516567824966114"><img src="https://pbs.twimg.com/amplify_video_thumb/2103516534241120256/img/la4WoyATEbAUArza.jpg" alt="Poké Ball morphing through Pokédex UI states" width="480"></a>
-
-[@TheGrootDev](https://x.com/TheGrootDev) · 2026-09-25 · **Claude Opus 5.5** · 🔖 1 · ▶ 227 · `Spec` · Playwright · ffmpeg
-
-A 14-second square UI motion loop in which one Poké Ball morphs through Pokédex states on a 120 BPM beat grid, rendered with Playwright and ffmpeg motion blur.
-
-> ⚠ Read before pasting into an agent: this prompt opens web links.
-
-```text
-<inputs>
-Ask me for: my featured Pokémon or starter trio, 8–12 Pokémon-themed UI states, and a royalty-free song around 120 BPM with a playful adventure or electronic feel. Confirm that the song’s license permits the intended use.Default palette: warm off-white, black, and Poké Ball red. Pokémon artwork keeps its original colors.
-</inputs>
-
-<direction>
-A Pokémon-inspired UI motion film with Dribbble-level polish. Imagine a beautifully designed modern Pokédex: playful, precise, and instantly http://recognizable.One shape, never cut: a Poké Ball continuously morphs into every interface component by changing its size, radius, and color. Its central button, dividing line, and outer shell become the controls and structure of each new state. Content swaps with a short blur and carefully separated enter/exit timing.
-
-A visible cursor drives every interaction with clicks, drags, and hover gestures. Use a light warm-gray canvas, clean Geist typography, consistent icon strokes, and crisp Pokémon artwork.
-
-Use tightly damped springs with only a tiny overshoot. The camera smoothly reframes each state so the interface stays large and readable. The ending returns exactly to the opening Poké Ball for a seamless loop.
-
-Banned: excessive bouncing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, generic dashboard layouts, abrupt scene changes, and unrelated floating elements.
-</direction>
-
-<structure>
-120 BPM, 4/4 time, 7 bars: 28 beats, approximately 14 seconds. Something intentional happens on every http://beat.Bar 1 — Poké Ball activation
-
-1. A closed Poké Ball sits centered; the cursor approaches.
-2. The cursor clicks its central button.
-3. The button becomes a circular scanning loader.
-4. The scan resolves into a check, and the shell stretches into a compact Pokédex.
-
-Bar 2 — Pokémon discovery
-5. The Pokédex expands to reveal the featured Pokémon.
-6. Its name, number, and type appear in a quick stagger.
-7. The cursor clicks the cry/play control.
-8. The control morphs into pause while a compact waveform animates.
-
-Bar 3 — Trainer controls
-9. The waveform flattens into a volume slider.
-10. The cursor drags its Poké Ball-shaped knob to maximum.
-11. Dragging beyond maximum elastically stretches the slider.
-12. On release, it settles and compresses into a shiny-mode toggle.
-
-Bar 4 — Pokémon details
-13. The cursor flips shiny mode; the artwork changes to the correct shiny variant.
-14. The toggle knob stretches into a liquid tab indicator.
-15. The cursor selects “Stats.”
-16. The card opens into a clean Pokémon stat chart.
-
-Bar 5 — Stats to search
-17. Stat bars draw themselves in sync with the beat.
-18. The cursor hovers over a bar; a readable tooltip appears.
-19. The chart retracts into the same container.
-20. The container compresses into a Pokédex search field.
-
-Bar 6 — Find and select
-21. The search field expands into a command palette.
-22. A short Pokémon name is typed; matching results filter.
-23. The cursor selects a result, revealing its miniature artwork and type.
-24. Enter confirms; the palette folds into an “Added to team” toast.
-
-Bar 7 — Return to the Poké Ball
-25. The toast’s confirmation mark becomes the Poké Ball’s central button.
-26. The toast contracts; its edges become the circular shell.
-27. The red upper half, white lower half, and black dividing line settle into place.
-28. The cursor returns along a smooth path, matching the opening position and velocity as the loop wraps.
-
-Use the chosen Pokémon consistently throughout. Keep visible text brief enough to read at this pace.
-</structure>
-
-<build>
-1. Build one self-contained HTML file with a square 1440×1440 composition. Compute every animated style from time inside seek(t): no CSS transitions, timers, or state carried between frames.
-2. Keep one persistent outer element throughout the sequence. Its internal artwork, labels, and controls may change, but the main silhouette must visibly connect every state.
-3. Use closed-form spring step responses. For repeated target changes, sum one spring response per change so animation remains a pure function of time.
-4. Give the tab indicator’s two edges different springs so the leading edge stretches ahead of the trailing edge. Apply the same technique to the toggle knob.
-5. Make drags direct manipulation: while held, values follow cursor position. On release, use a closed-form spring matching the release position and velocity.
-6. Analyze the supplied song with numpy to estimate the beat grid, verify the downbeat, and align the sequence. If the tempo differs from 120 BPM, adapt the timing to the actual music.
-7. Use licensed UI sounds and align their measured transient peaks with clicks, confirmations, and morph accents.
-8. Render with Playwright at four subframes per output frame. Blend each group of four with ffmpeg into a 60fps video for motion blur.
-9. Render one preview frame per beat before the full video. Fix anything cramped, unreadable, visually disconnected, or off the beat grid.
-10. Package artwork and fonts inside the HTML so rendering does not depend on network requests.
-</build><gotchas>
-Never put will-change on anything the camera scales; text can become blurry.Give outgoing and incoming content separate timing so labels never overlap during a morph.
-
-Use accurate Pokémon artwork, names, types, shiny colors, and stats. Do not invent variants or stretch character artwork when the container changes shape.
-
-Keep the main container recognizable through every transition. Pokémon artwork is content inside the morphing interface, not a replacement for the persistent shape.
-
-Match the loop boundary exactly: geometry, content, camera, cursor position, and cursor velocity. Export the interval [0, duration) without duplicating the endpoint frame. Make the audio loop cleanly too.
-</gotchas>
-
-<start>
-Ask me for the inputs, then show me the proposed Pokémon state list on the 28-beat grid before writing any code.
-</start>
-```
-
-<details><summary>中文译文</summary>
-
-```text
-<inputs>
-向我要这些：我的主打宝可梦或御三家、8–12 个宝可梦主题的 UI 状态，以及一首 120 BPM 左右、带俏皮冒险感或电子感的免版税歌曲。确认这首歌的授权允许预期用途。默认配色：暖米白、黑色和精灵球红。宝可梦原画保留原本的颜色。
-</inputs>
-
-<direction>
-一部受宝可梦启发的 UI 动效短片，达到 Dribbble 级的精致度。想象一台设计精美的现代宝可梦图鉴：俏皮、精准、一眼就能认出来。一个形状，全程不切镜：精灵球通过改变大小、圆角和颜色，连续变形成每一个界面组件。它的中央按钮、分割线和外壳变成每个新状态的控件和结构。内容切换时带一个短暂的模糊，入场和出场的时间要仔细错开。
-
-一个可见的光标用点击、拖拽和悬停手势驱动每一次交互。使用浅暖灰画布、干净的 Geist 字体、统一的图标描边，以及清晰锐利的宝可梦原画。
-
-使用阻尼很紧、只带一点点过冲的弹簧。镜头平滑地为每个状态重新取景，让界面始终够大、看得清。结尾精确回到开场的精灵球，形成无缝循环。
-
-禁止：过度弹跳、粒子爆发、辉光、UI 外框上的渐变、不统一的图标描边、空白时间、千篇一律的仪表盘布局、突兀的场景切换，以及无关的漂浮元素。
-</direction>
-
-<structure>
-120 BPM，4/4 拍，7 小节：28 拍，约 14 秒。每一拍都要有刻意安排的动作。第 1 小节 — 激活精灵球
-
-1. 一个闭合的精灵球居中；光标靠近。
-2. 光标点击它的中央按钮。
-3. 按钮变成一个圆形扫描加载器。
-4. 扫描完成变成对勾，外壳拉伸成一个小巧的宝可梦图鉴。
-
-第 2 小节 — 发现宝可梦
-5. 图鉴展开，露出主打宝可梦。
-6. 它的名字、编号和属性快速错落出现。
-7. 光标点击叫声/播放控件。
-8. 控件变形为暂停，同时一段小巧的波形动起来。
-
-第 3 小节 — 训练家控件
-9. 波形压平成一个音量滑块。
-10. 光标把精灵球形状的滑钮拖到最大。
-11. 拖过最大值时，滑块被弹性拉长。
-12. 松手后，它回稳并压缩成一个闪光模式开关。
-
-第 4 小节 — 宝可梦详情
-13. 光标打开闪光模式；原画换成正确的闪光版本。
-14. 开关滑钮拉伸成一个液态的标签页指示器。
-15. 光标选中“Stats”。
-16. 卡片展开成一张干净的宝可梦能力值图表。
-
-第 5 小节 — 从能力值到搜索
-17. 能力值条随节拍自己画出来。
-18. 光标悬停在一根条上；出现一个清晰可读的提示框。
-19. 图表缩回同一个容器。
-20. 容器压缩成图鉴的搜索框。
-
-第 6 小节 — 查找与选择
-21. 搜索框展开成一个命令面板。
-22. 输入一个简短的宝可梦名字；匹配结果随之筛选。
-23. 光标选中一个结果，露出它的小图和属性。
-24. 回车确认；面板折叠成一条“Added to team”提示。
-
-第 7 小节 — 回到精灵球
-25. 提示里的确认标记变成精灵球的中央按钮。
-26. 提示框收缩；它的边缘变成圆形外壳。
-27. 红色上半部、白色下半部和黑色分割线归位。
-28. 光标沿一条平滑路径返回，在循环衔接处与开场的位置和速度一致。
-
-全程统一使用选定的宝可梦。画面上的文字要足够简短，保证在这个节奏下读得完。
-</structure>
-
-<build>
-1. 做一个自包含的 HTML 文件，画面为 1440×1440 的正方形。所有动画样式都在 seek(t) 里由时间算出：不用 CSS transition、不用定时器，帧与帧之间不保留状态。
-2. 整个序列始终保留一个持久的外层元素。内部的原画、标签和控件可以变，但主体轮廓必须在视觉上把每个状态连起来。
-3. 使用闭式解的弹簧阶跃响应。目标值多次改变时，每次改变叠加一个弹簧响应，让动画保持为时间的纯函数。
-4. 给标签页指示器的两条边用不同的弹簧，让前沿先于后沿拉伸。开关滑钮也用同样的手法。
-5. 拖拽要做成直接操控：按住时数值跟随光标位置。松手时，用一个与松手时位置和速度相匹配的闭式弹簧。
-6. 用 numpy 分析提供的歌曲，估算节拍网格，核对强拍，并对齐整个序列。如果速度不是 120 BPM，就按实际音乐调整时间。
-7. 使用有授权的 UI 音效，把它们实测的瞬态峰值对齐到点击、确认和变形的重音上。
-8. 用 Playwright 渲染，每个输出帧 4 个子帧。用 ffmpeg 把每 4 个一组混合成 60fps 视频，得到运动模糊。
-9. 渲染完整视频之前，先每拍渲染一张预览帧。修掉任何拥挤、看不清、视觉上断开或不在节拍网格上的地方。
-10. 把原画和字体打包进 HTML，让渲染不依赖网络请求。
-</build><gotchas>
-绝不要给任何被镜头缩放的元素加 will-change，否则文字可能变糊。出场和入场的内容要分开计时，保证变形过程中标签永不重叠。
-
-使用准确的宝可梦原画、名字、属性、闪光配色和能力值。不要编造变体，容器变形时也不要拉伸角色原画。
-
-每次过渡都要让主容器保持可辨认。宝可梦原画是变形界面里的内容，不是那个持久形状的替代品。
-
-循环边界要精确匹配：几何形状、内容、镜头、光标位置和光标速度。导出区间 [0, duration)，不要重复终点帧。音频也要能干净地循环。
-</gotchas>
-
-<start>
-先向我要这些输入，然后在写任何代码之前，给我看在 28 拍网格上拟定的宝可梦状态列表。
-</start>
-```
-
-</details>
-
-<sub>Inputs: Music · Author: made in the Claude app with some back-and-forth follow-ups.</sub>
-
-[Original post ↗](https://x.com/TheGrootDev/status/2103516567824966114) · Prompt posted in [this reply](https://x.com/TheGrootDev/status/2103517147783946448).
-
----
-
 ### Samurai routine in a fiery display
 
-<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P.jpg" alt="Samurai routine in a fiery display" width="480"></a>
+<a href="https://x.com/chrisjdimarco/status/2103232192847524106"><img src="https://pbs.twimg.com/amplify_video_thumb/2103231768958509057/img/SMHCU_iFp1ClIn5P?format=webp&amp;name=small" alt="Samurai routine in a fiery display" width="480"></a>
 
 [@chrisjdimarco](https://x.com/chrisjdimarco) · 2026-09-24 · **Claude Opus 5.5** · ♥ 6 · ▶ 511 · `One-shot`
 
@@ -1429,30 +1283,6 @@ make a samurai dude in only javascript and have him doing a routine in a single 
 </details>
 
 [Original post ↗](https://x.com/chrisjdimarco/status/2103232192847524106)
-
----
-
-### 30-second showreel built from a résumé
-
-[@soroucsh](https://x.com/soroucsh) · 2026-09-26 · **Claude Opus 5.5** · ♥ 2 · ▶ 66 · `One-shot`
-
-A 30-second personal showreel of the author's skills, generated from their résumé with an adapted version of the showreel prompt.
-
-```text
-make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are for me for my skills, like it's your showreel for a résumé. go all out.  based on my resume and instructions i gave you.
-```
-
-<details><summary>中文译文</summary>
-
-```text
-制作一段 30 秒的动态图形视频，展示你是多么出色的动效设计师，为我、为我的技能而做，就像简历里的作品集一样。拿出全部本事。依据我的简历和我给你的说明。
-```
-
-</details>
-
-<sub>Inputs: Data</sub>
-
-[Original post ↗](https://x.com/soroucsh/status/2103986528527765885)
 
 ---
 
@@ -1550,7 +1380,7 @@ make a dynamic 15 second motion graphics video that shows what an incredible mot
 
 ### Portfolio video from the portfolio's own assets
 
-<a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX.jpg" alt="Portfolio video from the portfolio&#x27;s own assets" width="480"></a>
+<a href="https://x.com/kikelopezdesign/status/2103527289619173471"><img src="https://pbs.twimg.com/amplify_video_thumb/2103527163571949568/img/Cf_UADyCJ6Qm5dBX?format=webp&amp;name=small" alt="Portfolio video from the portfolio&#x27;s own assets" width="480"></a>
 
 [@kikelopezdesign](https://x.com/kikelopezdesign) · 2026-09-25 · **Claude Opus 5.5** · ▶ 106 · `One-shot`
 
@@ -1568,7 +1398,7 @@ Make a 20 second video about my portfolio from scratch, using only the portfolio
 
 </details>
 
-<sub>Inputs: Brand kit · Author: 7 minutes in total.</sub>
+<sub>Inputs: Brand kit · 7 minutes in total.</sub>
 
 [Original post ↗](https://x.com/kikelopezdesign/status/2103527289619173471)
 
@@ -1622,7 +1452,7 @@ Make a 20-second title sequence for a Netflix thriller that doesn't exist yet. M
 
 ### Showreel ad for a demanding jury
 
-<a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL.jpg" alt="Showreel ad for a demanding jury" width="480"></a>
+<a href="https://x.com/yumaeriel/status/2103794772926144729"><img src="https://pbs.twimg.com/amplify_video_thumb/2103794296264515585/img/9cf4SBDQO-orGfcL?format=webp&amp;name=small" alt="Showreel ad for a demanding jury" width="480"></a>
 
 [@yumaeriel](https://x.com/yumaeriel) · 2026-09-26 · **Claude Opus 5.5** · ▶ 76 · `One-shot`
 
@@ -1646,7 +1476,7 @@ Create a dynamic 15-second motion graphics ad that showcases the full extent of 
 
 ### 10-second motion designer showreel
 
-<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p.jpg" alt="10-second motion designer showreel" width="480"></a>
+<a href="https://x.com/bhanujraj/status/2103496403544928454"><img src="https://pbs.twimg.com/amplify_video_thumb/2103496092612751360/img/WFdxO7iAjK81i15p?format=webp&amp;name=small" alt="10-second motion designer showreel" width="480"></a>
 
 [@bhanujraj](https://x.com/bhanujraj) · 2026-09-25 · **Claude Opus 5.5** · ▶ 70 · `One-shot`
 
@@ -1670,7 +1500,7 @@ make a dynamic 10-second motion graphics video that shows what an incredible mot
 
 ### UI motion designer 15-second showreel
 
-<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW.jpg" alt="UI motion designer 15-second showreel" width="480"></a>
+<a href="https://x.com/michael_uxe/status/2103577403138429016"><img src="https://pbs.twimg.com/amplify_video_thumb/2103575612623634432/img/R_8vO4N9GmMapNYW?format=webp&amp;name=small" alt="UI motion designer 15-second showreel" width="480"></a>
 
 [@michael_uxe](https://x.com/michael_uxe) · 2026-09-25 · **Claude Opus 5.5** · ▶ 45 · `Brief`
 
