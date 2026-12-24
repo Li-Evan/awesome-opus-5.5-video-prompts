@@ -90,6 +90,8 @@ AI 视频提示词放映厅：覆盖各大模型的真实作品，每一条都�
 
 **[全部开放授权的官方提示词 →](zh-CN/guide/open-prompts.md)** · [24 个填空提示词模板 →](zh-CN/guide/templates.md)
 
+**[Nano AI 上还有一批按模型和场景分好的提示词 →](https://nanoai.run/zh/ai-video-prompts)** 都是我们自己写的，点开就填好参数。Nano AI 是我们自己的视频生成器，生成要花积分。
+
 ## 按用途挑
 
 <table>

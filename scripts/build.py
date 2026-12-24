@@ -906,6 +906,8 @@ README_T = {
         "copy_intro": "Full prompts, word for word from creators' own posts and from model makers' openly licensed guides.",
         "copy_there": " In [{k} more cases]({g}) the full prompt stays in the creator's own post; each card links straight to it.",
         "copy_remix": " Another {r} are [our own rewrites]({g}) from watching the video, marked as ours and untested.",
+        "nano": ("**[More prompts, by model and scene, on Nano AI →](https://nanoai.run/ai-video-prompts)** Written by us, ready to "
+                 "open with the settings filled in. Nano AI is our own video generator, and it charges credits."),
         "try": "Three to start with", "all_open": "All openly licensed official prompts →",
         "all_code": "Creator prompts by category →",
         "craft_h": "Prompting craft", "craft_intro": "Each model listens differently. The short version:",
@@ -950,6 +952,8 @@ README_T = {
         "copy_intro": "完整提示词，逐字摘自作者本人的帖子，以及模型厂商开放授权的官方指南。",
         "copy_there": "还有 [{k} 个案例]({g})的完整提示词留在作者自己的帖子里，卡片直接链到那一条。",
         "copy_remix": "另外 {r} 条是[本站看片仿写]({g})，已标明、没实测过。",
+        "nano": ("**[Nano AI 上还有一批按模型和场景分好的提示词 →](https://nanoai.run/zh/ai-video-prompts)** 都是我们自己写的，"
+                 "点开就填好参数。Nano AI 是我们自己的视频生成器，生成要花积分。"),
         "try": "先试这三条", "all_open": "全部开放授权的官方提示词 →", "all_code": "按题材看创作者提示词 →",
         "craft_h": "提示词手法", "craft_intro": "每个模型吃提示词的方式不一样，最短版本：",
         "craft_more": "全部 {k} 个模型的写法，加上景别、光线和声音 →", "more_models": "另外还有：", "matrix_more": "全部模型对照：时长、分辨率、声音、价格 →",
@@ -1101,6 +1105,7 @@ def copy_section(d, lang, s):
     L.append(f"{r['by_category']}{' · '.join(links)}\n")
     L.append(f"**[{r['all_open']}]({page('guide', 'open-prompts', lang)})** · "
              f"[{r['templates_more'].format(k=len(d['templates']['templates']))}]({page('guide', 'templates', lang)})\n")
+    L.append(r["nano"] + "\n")
     return L
 
 

@@ -415,6 +415,7 @@ html[lang="zh"] :is(.eyebrow,.slate span,.badge,.fact,.vocab th,.matrix th,.res 
 .tpl-list button:last-child{margin-bottom:34px}  /* room under the bottom fade */
 .tpl-list button[aria-selected="true"]{background:var(--text);color:var(--ink)}
 .tpl-list button[aria-selected="true"] .mono{color:var(--ink)}
+.tpl-more{margin:20px 0 0;color:var(--text-2);font-size:14px;max-width:760px}.tpl-more a{color:var(--text)}
 .tpl-view .cat{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--tally);margin-bottom:8px}
 .tpl-view .fits{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .tpl-view .pre mark{background:var(--tally-soft);color:var(--cream);border-radius:4px;padding:0 2px}
@@ -638,6 +639,7 @@ dialog .toast{bottom:28px}
         <select class="sel tpl-select" id="tpl-select" aria-label="Templates" data-i-aria="aria_templates"></select>
         <article class="panel tpl-view" id="tpl-view" role="tabpanel"></article>
       </div>
+      <p class="tpl-more" data-i-html="tp_nano"></p>
     </div>
   </section>
 
@@ -751,13 +753,14 @@ const I18N = {
     retired:"Retired", maker:"Maker demo", fresh:"NEW", play:"Play video", silent:"This Reddit preview has no sound. Open the post to hear it.",
     copy_say:"Copy", save:"☆ Save", unsave:"★ Saved", saved_h:"Saved", saved_toast:"Saved in this browser", unsaved_toast:"Removed from saved", nav_moves:"Camera", model_page:"Full model page →", closest_note:"no case has every word; showing the closest matches", near_count:"{n} with every word, then close matches", near_h:"Close matches", guides_more:"Show all {n}", colon:": ", sample_from:"Sample clip from", clip_nolicense:"no licence stated for the clip", col_price:"$/s at 720p+", pk_title:"Find a model by need", pk_len15:"15 s+ per clip", pk_len30:"30 s+ per clip", pk_hd:"1080p+", pk_uhd:"4K", pk_audio:"Native sound", pk_lip:"Lip sync", pk_refs:"4+ reference images", pk_v2v:"Edits video", pk_open:"Open weights", pk_result:"{n} models match", pk_result_1:"{n} model matches", pk_none:"No model meets all of these. Remove one.", pk_note:"Filters use only what each model's profile states; a value it does not state never matches. Retired models are left out.", remix_h:"Our rewrite", remix_badge:"Rewrite", remix_note:"Written by us from watching this video. It is not the creator's prompt and has not been run.", author_add:"Are you the creator? Add your prompt →", mv_num:"Camera", mv_title:'Frame it<br><em>on purpose.</em>', mv_lede:"Camera moves, shot sizes and angles, rendered live in your browser, each with a phrase to paste into a prompt and real cases that use it.", mv_examples:"{n} real examples", mv_more:"Show all {n}",
     nav_templates:"Templates", tp_num:"Templates", tp_title:'Fill the brackets.<br><em>Roll camera.</em>', tp_lede:"Fill-in prompts for real jobs. Swap the [brackets] for your own words, copy, and pick a model that fits.", tp_examples:"See real examples", tp_fits:"Good fits",
+    tp_nano:'Want to run one right away? <a href="https://nanoai.run/ai-video-prompts" target="_blank" rel="noopener">More prompts by model and scene</a> open with the settings filled in on Nano AI. That is our own generator, and it charges credits.',
     c_num:"Craft", c_title:'Stop prompting.<br><em>Start directing.</em>', c_lede:"The words that change a shot, for video models and for code-rendered video. Click any phrase to copy it.",
     tk_h:"Directing code-rendered video (Claude and friends)",
     eq_num:"Equipment", eq_title:'Tools, skills <em>&amp; reading.</em>', eq_lede:"Renderers, skills, official guides and the model makers' own prompt resources.", guides_h:"Official prompting guides · {n} models",
     how:"How to prompt", formula:"Formula", do:"Do", avoid:"Avoid", examples:"Syntax examples (written for this list)", guide:"Official guide ↗", site:"Model site ↗", show_cases:"Show {n} cases",
     spec_latest:"Latest", spec_released:"Released", spec_access:"Where to use", spec_pricing:"Pricing", spec_length:"Clip length", spec_res:"Resolution", spec_audio:"Sound", spec_modes:"Inputs",
     foot1:'Prompts, videos and thumbnails belong to their creators and are cited with a link to the source; previews stream from the original posts. Official prompts keep their own open licenses. Curation, translations and notes are CC BY 4.0. Creators can <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=creator-request.yml" target="_blank" rel="noopener">ask for removal</a> at any time.',
-    foot2:'Community-maintained, not affiliated with any model maker. <a href="https://github.com/Li-Evan/awesome-ai-video-prompts" target="_blank" rel="noopener">Source on GitHub</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=suggest-prompt.yml" target="_blank" rel="noopener">Submit a case</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/contributing.md" target="_blank" rel="noopener">Contribute</a>',
+    foot2:'Community-maintained, not affiliated with any model maker. <a href="https://github.com/Li-Evan/awesome-ai-video-prompts" target="_blank" rel="noopener">Source on GitHub</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=suggest-prompt.yml" target="_blank" rel="noopener">Submit a case</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/.github/contributing.md" target="_blank" rel="noopener">Contribute</a> · <a href="https://nanoai.run/ai-video-prompts" target="_blank" rel="noopener">Nano AI, our video generator</a>',
     updated:"Data updated {d}."
   },
   zh: {
@@ -786,13 +789,14 @@ const I18N = {
     retired:"已下线", maker:"厂商演示", fresh:"新", play:"播放视频", silent:"Reddit 的预览没有声音，想听请打开原帖。",
     copy_say:"复制", save:"☆ 收藏", unsave:"★ 已收藏", saved_h:"我的收藏", saved_toast:"已收藏，只存在这个浏览器里", unsaved_toast:"已取消收藏", nav_moves:"镜头", model_page:"模型详情页 →", closest_note:"没有案例匹配全部关键词，先显示最接近的", near_count:"前 {n} 个匹配全部关键词，后面是相近结果", near_h:"相近结果", guides_more:"展开全部 {n} 个", colon:"：", sample_from:"样片来自", clip_nolicense:"样片未注明授权", col_price:"720p 起价/秒", pk_title:"按需求挑模型", pk_len15:"单条 15 秒以上", pk_len30:"单条 30 秒以上", pk_hd:"1080p 以上", pk_uhd:"4K", pk_audio:"自带声音", pk_lip:"对口型", pk_refs:"4 张以上参考图", pk_v2v:"能改视频", pk_open:"开放权重", pk_result:"{n} 个模型符合", pk_none:"没有模型同时满足，去掉一项试试。", pk_note:"只按各模型档案里写明的参数筛，没写明的不算符合；已下线的模型不列。", remix_h:"本站仿写", remix_badge:"仿写", remix_note:"本站看着这条视频写的，不是作者的原提示词，也没有实际跑过。", author_add:"是你做的？来补上你的提示词 →", mv_num:"镜头语言", mv_title:'每个镜头，<br><em>都有讲究。</em>', mv_lede:"运镜、景别和机位都在你的浏览器里实时渲染：每种配一句可以直接放进提示词的写法，加上真实案例。", mv_examples:"{n} 个真实案例", mv_more:"展开全部 {n} 种",
     nav_templates:"模板", tp_num:"模板", tp_title:'填好空，<br><em>就开拍。</em>', tp_lede:"常见用途的填空提示词。把【】换成你的内容，复制，再挑一个合适的模型。", tp_examples:"看同类真实案例", tp_fits:"适合",
+    tp_nano:'想马上生成？<a href="https://nanoai.run/zh/ai-video-prompts" target="_blank" rel="noopener">Nano AI 上还有一批按模型和场景分好的提示词</a>，点开就填好参数。那是我们自己的生成器，生成要花积分。',
     c_num:"手法", c_title:'别光写提示词，<br><em>像导演一样说戏。</em>', c_lede:"换几个词，镜头就不一样。视频模型和代码成片都适用，点任意短语即可复制。",
     tk_h:"用代码做视频，怎么当导演（Claude 等）",
     eq_num:"工具", eq_title:'工具、Skill <em>和教程</em>', eq_lede:"渲染器、Skill、官方指南，以及模型厂商自己的提示词资源。", guides_h:"官方提示词指南 · {n} 个模型",
     how:"提示词怎么写", formula:"公式", do:"要这样写", avoid:"别这样写", examples:"写法示例（本库撰写）", guide:"官方指南 ↗", site:"模型官网 ↗", show_cases:"看 {n} 个案例",
     spec_latest:"最新版本", spec_released:"发布", spec_access:"哪里能用", spec_pricing:"价格", spec_length:"单条时长", spec_res:"分辨率", spec_audio:"声音", spec_modes:"输入方式",
     foot1:'提示词、视频和封面归原作者所有，这里引用并附原帖链接；预览视频直接从原帖加载。官方提示词沿用各自的开放协议。整理、译文和笔记以 CC BY 4.0 发布。作者随时可以<a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=creator-request.yml" target="_blank" rel="noopener">申请撤下</a>。',
-    foot2:'社区维护，与任何模型厂商无关。<a href="https://github.com/Li-Evan/awesome-ai-video-prompts" target="_blank" rel="noopener">GitHub 源码</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=suggest-prompt.yml" target="_blank" rel="noopener">投稿案例</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/contributing.zh-CN.md" target="_blank" rel="noopener">参与贡献</a>',
+    foot2:'社区维护，与任何模型厂商无关。<a href="https://github.com/Li-Evan/awesome-ai-video-prompts" target="_blank" rel="noopener">GitHub 源码</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=suggest-prompt.yml" target="_blank" rel="noopener">投稿案例</a> · <a href="https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/.github/contributing.zh-CN.md" target="_blank" rel="noopener">参与贡献</a> · <a href="https://nanoai.run/zh/ai-video-prompts" target="_blank" rel="noopener">Nano AI，我们的视频生成器</a>',
     updated:"数据更新于 {d}。"
   }
 };

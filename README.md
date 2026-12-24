@@ -90,6 +90,8 @@ Full prompts from creators, by what you're making: [Product Launches and Ads](pr
 
 **[All openly licensed official prompts →](guide/open-prompts.md)** · [24 fill-in prompt templates →](guide/templates.md)
 
+**[More prompts, by model and scene, on Nano AI →](https://nanoai.run/ai-video-prompts)** Written by us, ready to open with the settings filled in. Nano AI is our own video generator, and it charges credits.
+
 ## Browse by what you're making
 
 <table>
