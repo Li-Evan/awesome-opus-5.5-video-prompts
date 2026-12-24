@@ -179,7 +179,7 @@ entries:
   version: 2 Pro
   category: social
   mode: refs
-  access: partial
+  access: post
   title: Elevator Encounter Gives Grandpa a Giant White Afro
   title_zh: 电梯偶遇爆炸头，大爷也跟着潮了
   url: https://x.com/lordartcry/status/2120402650315513939
@@ -210,6 +210,12 @@ entries:
     likes: 17
     views: 12864
     bookmarks: 0
+  prompt_url: https://x.com/lordartcry/status/2120402653939396624
+  posted_chars: 7134
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: apilpirman-119049
   model: p-video
   version: 2 Pro
@@ -317,7 +323,7 @@ entries:
   version: '2'
   category: music
   mode: text
-  access: partial
+  access: post
   title: Blackout dance routine in a neon-lined studio
   title_zh: 灯带排练室里的黑衣群舞
   url: https://x.com/PlangtonI/status/2104837932402221200

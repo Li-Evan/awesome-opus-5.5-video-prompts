@@ -108,6 +108,11 @@ entries:
     bookmarks: 10
     likes: 18
     views: 2148
+  posted_chars: 207
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - none
 - id: thtbee_-116779
   model: kimi
   version: '3.1'
@@ -255,7 +260,7 @@ entries:
   version: '3.1'
   category: worlds
   mode: code
-  access: partial
+  access: post
   title: Documentary Flight Over Mars, Dust Devils to Ice
   title_zh: 纪录片质感的火星飞行之旅
   url: https://x.com/ITangieff/status/2115100357965893649
@@ -285,3 +290,9 @@ entries:
     bookmarks: 3
     likes: 21
     views: 739
+  prompt_url: https://x.com/ITangieff/status/2115100361178448371
+  posted_chars: 1919
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none

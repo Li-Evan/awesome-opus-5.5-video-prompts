@@ -248,7 +248,7 @@ entries:
   version: H3 Flex
   category: action
   mode: text
-  access: partial
+  access: post
   title: Cosmic rider surfs a blazing light board
   title_zh: 踩着光板穿越星海的骑手
   url: https://x.com/0xbisc/status/2116025916816228459
@@ -275,12 +275,18 @@ entries:
     bookmarks: 57
     likes: 113
     views: 6594
+  prompt_url: https://x.com/0xbisc/status/2116025923191652700
+  posted_chars: 2806
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: glitterpixely-392420
   model: pika
   version: H3 Flex
   category: social
   mode: text
-  access: partial
+  access: post
   title: Photo booth poses with a grumpy furry beast
   title_zh: 和毛绒怪兽拍一组搞怪大头贴
   url: https://x.com/GlitterPixely/status/2115881903077392420
@@ -310,6 +316,13 @@ entries:
     bookmarks: 19
     likes: 73
     views: 12563
+  prompt_url: https://x.com/GlitterPixely/status/2115881909490270514
+  posted_chars: 3146
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - music
 - id: pika_labs-872326
   model: pika
   version: H3 Flex
@@ -479,3 +492,8 @@ entries:
     bookmarks: 2
     likes: 2
     views: 311
+  posted_chars: 2786
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none

@@ -2,7 +2,7 @@
 
 [← Back to the list](../README.md) · **English** · [简体中文](../zh-CN/guide/open-prompts.md)
 
-Example prompts published by model makers under open licenses. Pick a model to read them; each keeps its source and license. [Licence texts](../licenses/README.md).
+Example prompts published by model makers under open licenses. Pick a model to read them; each keeps its source and license. [Licence texts](../data/licenses/README.md).
 
 ## Video generation models
 

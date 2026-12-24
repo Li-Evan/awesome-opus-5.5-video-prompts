@@ -178,6 +178,12 @@ entries:
     bookmarks: 2310
     likes: 2171
     views: 253782
+  prompt_url: https://x.com/Yun_HDY/status/2133541565742428224
+  posted_chars: 5727
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: keshiaiart-108358
   model: kling
   version: '4.5'
@@ -316,6 +322,7 @@ entries:
     bookmarks: 645
     likes: 648
     views: 31526
+  prompt_url: https://x.com/aimikoda/status/2134814346148487211
 - id: studio_yebisu-831873
   model: kling
   version: '4.5'
@@ -498,6 +505,12 @@ entries:
     views: 34765
   also:
   - seedance
+  prompt_url: https://x.com/AibeginnerR8/status/2110935160434610592
+  posted_chars: 2975
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: hiromi_sound-094302
   model: kling
   version: '4.5'
@@ -705,6 +718,12 @@ entries:
     bookmarks: 94
     likes: 140
     views: 8265
+  prompt_url: https://x.com/eattheethos/status/2133014772857860542
+  posted_chars: 21959
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: fellmentke-908549
   model: kling
   version: '4.5'
@@ -891,6 +910,11 @@ entries:
     views: 24940
   also:
   - veo
+  posted_chars: 630
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: buildbacknever-1qcoif5
   model: kling
   version: ''
@@ -1109,6 +1133,11 @@ entries:
     bookmarks: 1279
     likes: 4728
     views: 169521
+  posted_chars: 968
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: bili-bv1x6wf6eehh
   model: kling
   version: '4.0'
@@ -1344,6 +1373,12 @@ entries:
     bookmarks: 3
     likes: 7
     views: 1822
+  prompt_url: https://x.com/liyue_ai/status/2135152082927903199
+  posted_chars: 2994
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: bili-bv1xamrz1eqy
   model: kling
   version: '4.5'
@@ -2546,6 +2581,7 @@ entries:
     bookmarks: 3309
     likes: 2360
     views: 148767
+  prompt_url: https://x.com/HalimAlrasihi/status/2000625772227137722
 - id: aimikoda-259244
   model: kling
   version: '4.5'
@@ -2652,6 +2688,11 @@ entries:
     bookmarks: 1082
     likes: 1070
     views: 49037
+  posted_chars: 3431
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: keshiaiart-746328
   model: kling
   version: '4.5'
@@ -2691,7 +2732,7 @@ entries:
   version: '3.0'
   category: social
   mode: image
-  access: partial
+  access: post
   title: Pajama Guy Swaps Into Magazine-Style Outfit Cards
   title_zh: 睡衣小哥换装变身穿搭卡片
   url: https://x.com/0xbisc/status/2061804939601731640
@@ -2723,12 +2764,18 @@ entries:
     bookmarks: 846
     likes: 866
     views: 53411
+  prompt_url: https://x.com/0xbisc/status/2061804942298681659
+  posted_chars: 2228
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: blendibyl-283914
   model: kling
   version: '4.5'
   category: action
   mode: image
-  access: partial
+  access: post
   title: Black-caped fighter battles a horned demon on grassland
   title_zh: 黑斗篷战士草原大战长角魔物
   url: https://x.com/BlendiByl/status/2132723961058283914
@@ -2760,6 +2807,12 @@ entries:
     bookmarks: 470
     likes: 1197
     views: 62192
+  prompt_url: https://x.com/BlendiByl/status/2132827984386003203
+  posted_chars: 4406
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: koldo2k-699739
   model: kling
   version: ''
@@ -2862,6 +2915,11 @@ entries:
     bookmarks: 550
     likes: 750
     views: 138675
+  posted_chars: 349
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: keshiaiart-747768
   model: kling
   version: '4.5'
@@ -2970,6 +3028,11 @@ entries:
     bookmarks: 270
     likes: 269
     views: 19087
+  posted_chars: 83
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: esotericcofe-501775
   model: kling
   version: O1
@@ -3003,6 +3066,10 @@ entries:
     bookmarks: 191
     likes: 479
     views: 35809
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - footage
 - id: totaku_original-564323
   model: kling
   version: '2.0'
@@ -3150,6 +3217,11 @@ entries:
     bookmarks: 17
     likes: 49
     views: 2132
+  posted_chars: 114
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: henrydaubrez-990688
   model: kling
   version: '4.5'
@@ -3299,6 +3371,11 @@ entries:
     bookmarks: 166
     likes: 235
     views: 10607
+  posted_chars: 1576
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: diplomeme-342795
   model: kling
   version: '4.0'
@@ -3336,6 +3413,11 @@ entries:
     bookmarks: 21
     likes: 74
     views: 3842
+  posted_chars: 12819
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: double_burger_2-288136
   model: kling
   version: '4.5'
@@ -3449,6 +3531,11 @@ entries:
     bookmarks: 397
     likes: 263
     views: 78607
+  posted_chars: 2234
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: diplomeme-250653
   model: kling
   version: '3.0'
@@ -3483,12 +3570,17 @@ entries:
     bookmarks: 80
     likes: 148
     views: 9007
+  posted_chars: 1837
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mayorkingai-930061
   model: kling
   version: '4.0'
   category: story
   mode: text
-  access: partial
+  access: post
   title: Cantina boss erupts at courier in Spanish-language drama
   title_zh: 墨西哥酒馆里老大对手下发飙的对白戏
   url: https://x.com/MayorKingAI/status/2111902123520930061
@@ -3520,12 +3612,18 @@ entries:
     bookmarks: 54
     likes: 110
     views: 6148
+  prompt_url: https://x.com/MayorKingAI/status/2111902136875565360
+  posted_chars: 9920
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mayorkingai-432812
   model: kling
   version: '4.0'
   category: story
   mode: text
-  access: partial
+  access: post
   title: Kitchen-table confession of a hidden job loss
   title_zh: 深夜餐桌上，丈夫坦白早已失业
   url: https://x.com/MayorKingAI/status/2111427300533432812
@@ -3555,12 +3653,18 @@ entries:
     bookmarks: 35
     likes: 78
     views: 5384
+  prompt_url: https://x.com/MayorKingAI/status/2111427314248774100
+  posted_chars: 7217
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: shikoba_86-099777
   model: kling
   version: '4.0'
   category: remix
   mode: video
-  access: partial
+  access: post
   title: One park bench clip, re-edited several ways
   title_zh: 同一段公园长椅视频的多种改法
   url: https://x.com/shikoba_86/status/2111760132535099777
@@ -3588,6 +3692,13 @@ entries:
     bookmarks: 31
     likes: 53
     views: 3903
+  prompt_url: https://x.com/shikoba_86/status/2111760138214293935
+  posted_chars: 2880
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
+  - footage
 - id: aiwithbloodline-896801
   model: kling
   version: '4.0'
@@ -3626,6 +3737,11 @@ entries:
     bookmarks: 3
     likes: 52
     views: 1510
+  posted_chars: 2026
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: antibokeh_-636795
   model: kling
   version: '4.0'
@@ -3661,6 +3777,7 @@ entries:
     bookmarks: 1190
     likes: 838
     views: 55993
+  prompt_url: https://x.com/antibokeh_/status/2122009901966774470
 - id: lettyvesper-477615
   model: kling
   version: '4.0'
@@ -3696,6 +3813,11 @@ entries:
     bookmarks: 1
     likes: 217
     views: 25982
+  posted_chars: 2459
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: rizwanaly07-348958
   model: kling
   version: '4.0'
@@ -3732,6 +3854,11 @@ entries:
     bookmarks: 15
     likes: 110
     views: 3609
+  posted_chars: 2656
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: ludoviccreator-771583
   model: kling
   version: '3.0'
@@ -3765,6 +3892,11 @@ entries:
     bookmarks: 261
     likes: 477
     views: 39059
+  posted_chars: 395
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: onofumi_ai-029634
   model: kling
   version: '4.0'
@@ -3836,6 +3968,11 @@ entries:
     bookmarks: 340
     likes: 745
     views: 51065
+  posted_chars: 325
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: tapehead_lab-514002
   model: kling
   version: '4.0'
@@ -3908,6 +4045,11 @@ entries:
     bookmarks: 155
     likes: 222
     views: 20199
+  posted_chars: 2266
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: ugogofx-359380
   model: kling
   version: ''
@@ -3991,3 +4133,265 @@ entries:
     bookmarks: 106
     likes: 222
     views: 20255
+- id: shironagasu_ai-596681
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Giant hand reaches into a hand-drawn town
+  title_zh: 上帝视角：巨手伸进手绘小城
+  url: https://x.com/shironagasu_ai/status/2134989603786596681
+  author: shironagasu_ai
+  author_name: シロナガス| AIart
+  platform: x
+  date: '2026-12-21'
+  description: A girl with a camera leans over a miniature painted town; seen from inside it, colour swatches, a giant hand and her lens loom above the tiny residents. Kling 4.5 Preview animated it, with nijijourney v8 art, Suno music and Claude Opus 5.5 also credited.
+  description_zh: 少女端着相机俯看桌上手绘的迷你小城；镜头一进到城里，天上就是色卡、一只巨手和相机镜头，压在小人头顶。视频由 Kling 4.5 Preview 生成，还用到 nijijourney v8、Suno 配乐和 Claude Opus 5.5。
+  craft: Break the picture's scale with one oversized hand so a quiet illustration becomes a story about who is watching.
+  craft_zh: 一只尺度失常的大手打破画面，安静的插画立刻变成“谁在看着谁”的故事。
+  styles:
+  - illustration
+  - anime
+  - surreal
+  techniques:
+  - vertical
+  tools:
+  - midjourney
+  - suno
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/media/HaEBi7EaAAE4wJe.jpg
+    video: https://video.twimg.com/amplify_video/2134989397888286720/vid/avc1/320x422/qaw7A-4d34Yxd4bs.mp4?tag=29
+    duration: 36
+    width: 1248
+    height: 1648
+    video_hd: https://video.twimg.com/amplify_video/2134989397888286720/vid/avc1/720x950/wVtKfPpcnALE3SSI.mp4?tag=29
+  metrics:
+    bookmarks: 1158
+    likes: 3396
+    views: 112731
+- id: umesh_ai-460949
+  model: kling
+  version: '4.0'
+  category: social
+  mode: text
+  access: post
+  title: Handheld Night Chase Behind a Mischievous Cat
+  title_zh: 跟拍夜游猫咪一镜到底
+  url: https://x.com/umesh_ai/status/2104595267794460949
+  author: umesh_ai
+  author_name: Umesh
+  platform: x
+  date: '2026-09-28'
+  description: An amateur-style camera races after a cat through a dim hallway, yard and sleeping street in one unbroken run, generated with Kling 4.0 Flash during an early preview.
+  description_zh: 业余手持感的镜头一路追着猫穿过昏暗走廊、后院和沉睡的街道，一气呵成。用抢先体验版 Kling 4.0 Flash 生成。
+  craft: Ask for a single fast-forward-feeling take and list the cat's antics along its route.
+  craft_zh: 要求快进感的一镜到底，再把猫一路上干的坏事按路线列出来。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - onetake
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104595110025658368/img/4BUI1rEfXshGtg_k.jpg
+    video: https://video.twimg.com/amplify_video/2104595110025658368/vid/avc1/480x270/ol7a0httQQT_cpFd.mp4?tag=29
+    duration: 20
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2104595110025658368/vid/avc1/1280x720/frO9PQ-J56eGYKDH.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 319
+    views: 37785
+  prompt_url: https://x.com/umesh_ai/status/2104595270671724936
+  posted_chars: 2232
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
+- id: double_burger_2-642302
+  model: kling
+  version: '4.5'
+  category: story
+  mode: text
+  access: none
+  title: Comic-ink short of a frazzled coder and a COMMIT button
+  title_zh: 漫画风短片：憔悴程序员与 COMMIT 按钮
+  url: https://x.com/double_burger_2/status/2135330761104642302
+  author: double_burger_2
+  author_name: Leo
+  platform: x
+  date: '2026-12-22'
+  description: An inked comic short cuts from AI logos on golden podiums to a black scribbled mass in a cluttered room, yellow rings of repeated figures, a man facing a screen of code changes, a giant red COMMIT button and a lone desk in a green room. Made with Claude Opus 5.6 and Kling 4.5.
+  description_zh: 手绘墨线漫画短片：金色领奖台上摆着几家 AI 的标志，杂乱房间里涌出一团黑色乱线，黄底上一圈圈重复的小人，男人盯着满屏代码改动，接着是巨大的红色 COMMIT 按钮，最后他独自坐在绿色房间的办公桌前。由 Claude Opus 5.6 搭配 Kling 4.5 制作。
+  craft: Give each beat its own flat, limited palette (blue, yellow, red, green) so every shot reads like a poster.
+  craft_zh: 每个段落用一套简洁的平涂配色（蓝、黄、红、绿），帧帧像海报。
+  styles:
+  - illustration
+  - cyber
+  techniques:
+  - multishot
+  - transition
+  tools:
+  - claude-app
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135315819211165696/img/Y4ddAW67qEnimurW.jpg
+    video: https://video.twimg.com/amplify_video/2135315819211165696/vid/avc1/476x270/8nuG7oC_ElD_qp6P.mp4?tag=29
+    duration: 45
+    width: 1908
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135315819211165696/vid/avc1/1272x720/JXvzlVUWzIChTAE5.mp4?tag=29
+  metrics:
+    bookmarks: 34
+    likes: 75
+    views: 6706
+- id: thallo19070520-075688
+  model: kling
+  version: '4.5'
+  category: game
+  mode: image
+  access: none
+  title: Red-eyed manga girl moves on a mustard backdrop
+  title_zh: 黄底上的红瞳漫画少女动起来
+  url: https://x.com/Thallo19070520/status/2135307510945075688
+  author: Thallo19070520
+  author_name: Thallo Jostar
+  platform: x
+  date: '2026-12-22'
+  description: A black-haired character in flat illustration style poses with a drink bottle against solid yellow; Kling 4.5 preview animated it from Krea 2 start and end frames in a ComfyUI pipeline that Claude ran and edited.
+  description_zh: 黑发红瞳的扁平插画少女在纯黄背景上抱着饮料瓶做动作；Krea 2 出首尾帧，Kling 4.5 预览版补动画，Nano Banana 3 修手，Claude 通过 ComfyUI 编排并剪辑。
+  craft: Control motion with start and end frames, repair hands with an image model and let an agent drive ComfyUI and the edit.
+  craft_zh: 首尾帧控制动作，图像模型修手，再让智能体调用 ComfyUI 并完成剪辑。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - keyframes
+  tools:
+  - comfyui
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135306854469386240/img/mRJww57aJd4Cm-Yb.jpg
+    video: https://video.twimg.com/amplify_video/2135306854469386240/vid/avc1/406x270/sRlZg41lO7tyRdZl.mp4?tag=29
+    duration: 25
+    width: 1760
+    height: 1168
+    video_hd: https://video.twimg.com/amplify_video/2135306854469386240/vid/avc1/1084x720/nkMDr1bVGxn94QMn.mp4?tag=29
+  metrics:
+    bookmarks: 18
+    likes: 110
+    views: 2225
+- id: miruma0519-004461
+  model: kling
+  version: '4.5'
+  category: story
+  mode: text
+  access: none
+  title: 'Winter Flower: a Woman in Black and a White Tree'
+  title_zh: 《冬花》黑衣女子与银白巨树
+  url: https://x.com/miruma0519/status/2135356487317004461
+  author: miruma0519
+  author_name: Narumi/大阪
+  platform: x
+  date: '2026-12-22'
+  description: A pale woman with straight black hair watches the snow, a dark hand glitters with frost and ice splits open, before a tiny figure stands under a huge glowing white tree at night. It closes on her cupping white petals. The creator paired Opus 5.6 with Kling 4.5.
+  description_zh: 肤色苍白的黑发女子望着落雪，深色的手上闪着霜光，冰面裂开；夜里，一个小小的身影站在发亮的银白巨树下，最后她捧起飘落的白色花瓣。作者用 Opus 5.6 搭配可灵 4.5 完成。
+  craft: Hold a muted blue-white palette through close details so the wide reveal of the glowing tree lands harder.
+  craft_zh: 前面用蓝白冷色的细节特写铺垫，最后拉开露出发亮的巨树，冲击更强。
+  styles:
+  - anime
+  - illustration
+  techniques:
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135356386657902592/img/Ci8zFNlGZi9YrSqs.jpg
+    video: https://video.twimg.com/amplify_video/2135356386657902592/vid/avc1/480x270/DD0DJp0CYT1vEwQ5.mp4?tag=29
+    duration: 21
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135356386657902592/vid/avc1/1280x720/dqUz4Y6JFeeVM2Wj.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 30
+    views: 1534
+- id: daculturedswine-328829
+  model: kling
+  version: '4.5'
+  category: story
+  mode: image
+  access: none
+  title: Violet Tether, an original revenge anime trailer
+  title_zh: 紫衣女刺客的复仇动画预告
+  url: https://x.com/DaCulturedSwine/status/2135269594445328829
+  author: DaCulturedSwine
+  author_name: TheCulturedSwine
+  platform: x
+  date: '2026-12-22'
+  description: A blade-wielding woman in purple works through seven targets, from a shattering indoor duel to lightning-lit fog and rooftop wires. Kling 4.5 on Higgsfield animated it, and Claude Opus 5.6 handled editing, sound and titles.
+  description_zh: 紫衣持刃的女子按名单逐个清算，从碎片飞溅的室内对决打到雷雾和高楼钢索之间。动画用 Higgsfield 上的可灵 4.5，剪辑、混音和字幕由 Claude Opus 5.6 完成。
+  craft: Give each target its own palette and weather so a long trailer stays readable.
+  craft_zh: 每个对手配一套色调和天气，长预告也不会看乱。
+  styles:
+  - anime
+  techniques:
+  - multishot
+  - soundtrack
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135268960979369984/img/AMg-0MgyQruKEBnZ.jpg
+    video: https://video.twimg.com/amplify_video/2135268960979369984/vid/avc1/480x270/jn0CCBlhsuE-qUVN.mp4?tag=29
+    duration: 204
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135268960979369984/vid/avc1/1280x720/u12a7TG9u8Jd7NwZ.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 8
+    views: 5016
+- id: k_kaori_dododo-122616
+  model: kling
+  version: '4.5'
+  category: worlds
+  mode: image
+  access: none
+  title: Dreamlike bubble garden dissolving into pixels
+  title_zh: 泡泡梦境画面化作像素碎片
+  url: https://x.com/k_kaori_dododo/status/2135349995478122616
+  author: k_kaori_dododo
+  author_name: かおり【doの始祖】
+  platform: x
+  date: '2026-12-22'
+  description: Vertical fantasy imagery of a girl in flowing pink, giant blossoms and glassy orbs breaks into colourful pixel grain and gathers around a huge blue eye. The creator combined Midjourney art, the Kling 4.5 preview and Opus 5.6.
+  description_zh: 竖屏奇幻画面里，粉裙少女被巨大的花朵和玻璃球环绕，画面散成彩色像素颗粒，最后聚到一只巨大的蓝眼睛上。作者把 Midjourney、Kling 4.5 预览版和 Opus 5.6 组合起来制作。
+  craft: Pixel-grain dissolves make a memorable bridge between dreamy generated shots.
+  craft_zh: 用像素颗粒消散来衔接梦幻镜头，转场很有记忆点。
+  styles:
+  - surreal
+  - illustration
+  techniques:
+  - transition
+  - vertical
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135349828683259904/img/4aqAnz_epRkgTmhy.jpg
+    video: https://video.twimg.com/amplify_video/2135349828683259904/vid/avc1/320x568/YtDqvPMNd_GLSVyn.mp4?tag=29
+    duration: 41
+    width: 1080
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2135349828683259904/vid/avc1/720x1280/WPmZFlY_gyvt8T4W.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 9
+    views: 808

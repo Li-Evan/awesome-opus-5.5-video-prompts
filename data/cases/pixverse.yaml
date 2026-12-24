@@ -104,6 +104,11 @@ entries:
     bookmarks: 34
     likes: 54
     views: 14787
+  posted_chars: 2411
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: bili-bv1alxc6gebp
   model: pixverse
   version: ''
@@ -174,6 +179,7 @@ entries:
     bookmarks: 270
     likes: 313
     views: 28287
+  prompt_url: https://x.com/aziz4ai/status/1962750906509795392
 - id: allaaisling-784678
   model: pixverse
   version: '7'

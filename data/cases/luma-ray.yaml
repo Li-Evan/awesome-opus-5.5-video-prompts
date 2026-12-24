@@ -34,6 +34,11 @@ entries:
     bookmarks: 75
     likes: 346
     views: 14373
+  posted_chars: 1031
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ludoviccreator-883852
   model: luma-ray
   version: '3'
@@ -66,6 +71,11 @@ entries:
     bookmarks: 50
     likes: 169
     views: 7397
+  posted_chars: 278
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-640373
   model: luma-ray
   version: '3'
@@ -100,6 +110,11 @@ entries:
     bookmarks: 63
     likes: 156
     views: 7903
+  posted_chars: 639
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-927193
   model: luma-ray
   version: '3'
@@ -133,6 +148,11 @@ entries:
     bookmarks: 61
     likes: 149
     views: 5971
+  posted_chars: 513
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: kanaworks_ai-408677
   model: luma-ray
   version: '3'
@@ -180,6 +200,11 @@ entries:
   - kling
   - runway
   - hailuo
+  posted_chars: 446
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: ludoviccreator-083833
   model: luma-ray
   version: '3'
@@ -214,6 +239,11 @@ entries:
     bookmarks: 46
     likes: 108
     views: 4879
+  posted_chars: 384
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-682967
   model: luma-ray
   version: '3'
@@ -248,6 +278,11 @@ entries:
     bookmarks: 43
     likes: 108
     views: 5049
+  posted_chars: 336
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-014659
   model: luma-ray
   version: '3'
@@ -281,6 +316,11 @@ entries:
     bookmarks: 22
     likes: 86
     views: 4927
+  posted_chars: 744
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-072882
   model: luma-ray
   version: '3'
@@ -315,6 +355,11 @@ entries:
     bookmarks: 23
     likes: 70
     views: 5511
+  posted_chars: 234
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: ludoviccreator-216816
   model: luma-ray
   version: '3'
@@ -348,6 +393,11 @@ entries:
     bookmarks: 19
     likes: 66
     views: 2981
+  posted_chars: 268
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-823708
   model: luma-ray
   version: '3'
@@ -382,6 +432,11 @@ entries:
     bookmarks: 16
     likes: 60
     views: 2542
+  posted_chars: 224
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-595244
   model: luma-ray
   version: '3'
@@ -416,6 +471,11 @@ entries:
     bookmarks: 16
     likes: 59
     views: 2712
+  posted_chars: 318
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ring_hyacinth-136962
   model: luma-ray
   version: '3'

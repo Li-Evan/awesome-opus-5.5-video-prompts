@@ -18,16 +18,16 @@
 ## 提示词
 
 - **你自己的作品**：可以逐字附上完整提示词（`access: full`）。
-- **开放协议的官方提示词**（模型厂商文档，CC BY、MIT、Apache 等）：放进 `data/open/`，写明来源和协议，再跑一次 `uv run scripts/sync_licenses.py`，把协议原文存进 `licenses/`。
+- **开放协议的官方提示词**（模型厂商文档，CC BY、MIT、Apache 等）：放进 `data/open/`，写明来源和协议，再跑一次 `uv run scripts/sync_licenses.py`，把协议原文存进 `data/licenses/`。
 - **别人的帖子**：不要把他的提示词抄进来。填 `access: post`（提示词在原帖里）或 `access: none`，做法用自己的话写进 `craft`。
 - **作者本人**可以用[作者表单](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=add-prompt.yml)补上自己的提示词。
 - **仿写**：`data/remix.yaml` 存的是本站看画面写的提示词，按案例 id 对应。展示时永远标明是本站写的、没跑过，绝不当成作者的。里面不写真人、品牌和影视游戏角色。
 
 ## 如何添加
 
-`README*.md`、`models/`、`prompts/`、`guide/`、`zh-CN/`、`m/`、`index.html`、`llms.txt`、`sitemap.xml`、`feed.xml`、`site/data.json` 和 `site/prompts.json` 都是自动生成的，不要手改。
+`README*.md`、`models/`、`prompts/`、`guide/`、`zh-CN/`、`m/`、`index.html`、`llms.txt`、`sitemap.xml`、`site/feed.xml`、`site/data.json`、`site/prompts.json`、`site/p/` 和 `site/ui/` 都是自动生成的，不要手改。
 
-1. 在 `data/cases/<模型>.yaml` 里加一条（模型代号见 [`data/models.yaml`](data/models.yaml)，分类、画风、手法和输入方式见 [`data/taxonomy.yaml`](data/taxonomy.yaml)）。
+1. 在 `data/cases/<模型>.yaml` 里加一条（模型代号见 [`data/models.yaml`](../data/models.yaml)，分类、画风、手法和输入方式见 [`data/taxonomy.yaml`](../data/taxonomy.yaml)）。
 
    ```yaml
    - id: somecreator-402193            # 必填：<作者小写>-<帖子 ID 后 6 位>
@@ -74,13 +74,13 @@
 
 ## 新增或更新模型
 
-模型信息在 [`data/models.yaml`](data/models.yaml)：版本、规格、哪里能用，以及一份简短的提示词指南。每个数字都要对照厂商官方页面，并附官方指南链接。下线的模型标 `status: retired`，不要删。
+模型信息在 [`data/models.yaml`](../data/models.yaml)：版本、规格、哪里能用，以及一份简短的提示词指南。每个数字都要对照厂商官方页面，并附官方指南链接。下线的模型标 `status: retired`，不要删。
 
 一个视频里同一条提示词跑了多个模型的，把其余模型写进 `also`，比如 `also: [kling, veo]`，按任意一个筛都能找到。
 
-“按需求挑模型”读 [`data/specs.yaml`](data/specs.yaml)：改档案时一起改，厂商没写明的参数就别填。
+“按需求挑模型”读 [`data/specs.yaml`](../data/specs.yaml)：改档案时一起改，厂商没写明的参数就别填。
 
-运镜、景别和机位在 [`data/moves.yaml`](data/moves.yaml)，每个 `id` 在 `site/template.html` 里有一段小动画。它的 `q` 写一个词，或 [`data/taxonomy.yaml`](data/taxonomy.yaml) 里的同义词组，网站按它统计真实案例。
+运镜、景别和机位在 [`data/moves.yaml`](../data/moves.yaml)，每个 `id` 在 `site/template.html` 里有一段小动画。它的 `q` 写一个词，或 [`data/taxonomy.yaml`](../data/taxonomy.yaml) 里的同义词组，网站按它统计真实案例。
 
 ## 同一条提示词，不同的视频
 

@@ -30,6 +30,12 @@ entries:
     bookmarks: 9
     likes: 108
     views: 1321
+  prompt_url: https://x.com/Korgamiai/status/2130327519735795845
+  posted_chars: 2378
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: tomlikesrobots-472311
   model: vidu
   version: Q4
@@ -164,7 +170,7 @@ entries:
   version: ''
   category: story
   mode: image
-  access: post
+  access: none
   title: Dolly zoom, whip pan and crane-out from keyframes
   title_zh: 首尾帧做变焦、甩镜和升降拉远
   url: https://www.bilibili.com/video/BV1s8L165ETs/

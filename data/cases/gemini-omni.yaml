@@ -32,6 +32,11 @@ entries:
     bookmarks: 824
     likes: 539
     views: 46718
+  posted_chars: 2161
+  posted_lang: en
+  kind: spec
+  inputs:
+  - reference-video
 - id: kodama_aiojisan-689338
   model: gemini-omni
   version: '1.2'
@@ -74,7 +79,7 @@ entries:
   version: ''
   category: worlds
   mode: video
-  access: post
+  access: partial
   title: Hong Kong FPV Flights From Two Agents
   title_zh: 维港穿越机航拍的两版对比
   url: https://x.com/leaf_sanren/status/2126944249136730359
@@ -215,6 +220,12 @@ entries:
     bookmarks: 265
     likes: 232
     views: 13215
+  prompt_url: https://x.com/KrevixAi/status/2101930645320618466
+  posted_chars: 1120
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: gorden_sun-991028
   model: gemini-omni
   version: '1.2'
@@ -282,6 +293,12 @@ entries:
     bookmarks: 187
     likes: 137
     views: 8562
+  prompt_url: https://x.com/KrevixAi/status/2094338687169347822
+  posted_chars: 11596
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: krevixai-640919
   model: gemini-omni
   version: ''
@@ -317,6 +334,12 @@ entries:
     bookmarks: 135
     likes: 105
     views: 5954
+  prompt_url: https://x.com/KrevixAi/status/2098754302877577475
+  posted_chars: 1566
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: ozansihay-310798
   model: gemini-omni
   version: ''
@@ -352,6 +375,11 @@ entries:
     bookmarks: 1554
     likes: 1243
     views: 121028
+  posted_chars: 519
+  posted_lang: tr
+  kind: brief
+  inputs:
+  - none
 - id: leaf_sanren-115170
   model: gemini-omni
   version: ''
@@ -425,12 +453,17 @@ entries:
     bookmarks: 701
     likes: 1380
     views: 228042
+  posted_chars: 168
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - footage
 - id: krevixai-822040
   model: gemini-omni
   version: ''
   category: launch
   mode: image
-  access: partial
+  access: post
   title: Black-gloved hand swipes through designer sofas
   title_zh: 黑手套一挥，沙发一款款换场
   url: https://x.com/KrevixAi/status/2099935072010822040
@@ -461,12 +494,18 @@ entries:
     bookmarks: 345
     likes: 245
     views: 12622
+  prompt_url: https://x.com/KrevixAi/status/2099935075093622827
+  posted_chars: 1441
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: techiebysa-354159
   model: gemini-omni
   version: '1.1'
   category: social
   mode: text
-  access: partial
+  access: post
   title: Embroidery threads stitch world landmarks onto fabric
   title_zh: 一针一线绣出世界名胜
   url: https://x.com/TechieBySA/status/2094066231997354159
@@ -495,12 +534,18 @@ entries:
     bookmarks: 247
     likes: 275
     views: 34034
+  prompt_url: https://x.com/TechieBySA/status/2094066239760974233
+  posted_chars: 739
+  posted_lang: en
+  kind: template
+  inputs:
+  - none
 - id: jerrod_lew-967902
   model: gemini-omni
   version: '1.2'
   category: worlds
   mode: image
-  access: partial
+  access: post
   title: Skyscraper assembles floor by floor with crash zooms
   title_zh: 高楼层层拼装，镜头猛推细节
   url: https://x.com/jerrod_lew/status/2119026684443967902
@@ -529,12 +574,18 @@ entries:
     bookmarks: 232
     likes: 250
     views: 14973
+  prompt_url: https://x.com/jerrod_lew/status/2119026702282338443
+  posted_chars: 265
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: alexanderchen-089166
   model: gemini-omni
   version: ''
   category: remix
   mode: video
-  access: partial
+  access: post
   title: Touching a glass pitcher sets off material swaps
   title_zh: 手一碰，玻璃壶接连换材质
   url: https://x.com/alexanderchen/status/2057176690519089166
@@ -562,6 +613,12 @@ entries:
     bookmarks: 165
     likes: 216
     views: 122975
+  prompt_url: https://x.com/alexanderchen/status/2057176691903279524
+  posted_chars: 649
+  posted_lang: en
+  kind: brief
+  inputs:
+  - footage
 - id: johnagi168-160940
   model: gemini-omni
   version: '1.1'
@@ -597,12 +654,17 @@ entries:
     bookmarks: 142
     likes: 172
     views: 15026
+  posted_chars: 94
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - images
 - id: krevixai-960664
   model: gemini-omni
   version: ''
   category: explainer
   mode: image
-  access: partial
+  access: post
   title: Macro Walkthrough of a Tooth Getting Filled
   title_zh: 微距镜头看完整个补牙过程
   url: https://x.com/KrevixAi/status/2098824814873960664
@@ -634,6 +696,12 @@ entries:
     bookmarks: 80
     likes: 50
     views: 6055
+  prompt_url: https://x.com/KrevixAi/status/2098824819420848303
+  posted_chars: 1456
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: stellakjbk-029518
   model: gemini-omni
   version: ''
@@ -669,6 +737,11 @@ entries:
     bookmarks: 31
     likes: 57
     views: 10929
+  posted_chars: 974
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: mrdascreates-484872
   model: gemini-omni
   version: '1.2'
@@ -703,6 +776,7 @@ entries:
     bookmarks: 27
     likes: 54
     views: 2570
+  prompt_url: https://x.com/MrDasCreates/status/2118899425972203952
 - id: viralops_-004544
   model: gemini-omni
   version: '1.2'
@@ -742,6 +816,11 @@ entries:
     bookmarks: 216
     likes: 157
     views: 9372
+  posted_chars: 2989
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: aiwithbloodline-609877
   model: gemini-omni
   version: ''
@@ -778,6 +857,11 @@ entries:
     bookmarks: 26
     likes: 70
     views: 2813
+  posted_chars: 769
+  posted_lang: en
+  kind: template
+  inputs:
+  - none
 - id: fujimoto_hina-210064
   model: gemini-omni
   version: ''
@@ -816,6 +900,11 @@ entries:
     bookmarks: 13
     likes: 65
     views: 3272
+  posted_chars: 3665
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: leelinai123-545947
   model: gemini-omni
   version: ''
@@ -854,12 +943,17 @@ entries:
     bookmarks: 23
     likes: 30
     views: 4764
+  posted_chars: 8830
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: strength04_x-966138
   model: gemini-omni
   version: ''
   category: social
   mode: image
-  access: partial
+  access: post
   title: Miniature farmhouse and pool built brick by brick
   title_zh: 一砖一瓦搭出带泳池的微缩农舍
   url: https://x.com/Strength04_X/status/2085930145374966138
@@ -892,6 +986,12 @@ entries:
     bookmarks: 1292
     likes: 1195
     views: 80867
+  prompt_url: https://x.com/Strength04_X/status/2085930397666328858
+  posted_chars: 10258
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - none
 - id: strength04_x-801458
   model: gemini-omni
   version: ''
@@ -1014,7 +1114,7 @@ entries:
   version: Flash
   category: social
   mode: image
-  access: partial
+  access: post
   title: Miniature luxury treehouse built up piece by piece
   title_zh: 树枝上一步步搭成迷你豪华树屋
   url: https://x.com/Strength04_X/status/2086643354385944937
@@ -1043,12 +1143,18 @@ entries:
     bookmarks: 461
     likes: 517
     views: 29659
+  prompt_url: https://x.com/Strength04_X/status/2086643633521041855
+  posted_chars: 13927
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - none
 - id: xiaokooeye-630895
   model: gemini-omni
   version: ''
   category: worlds
   mode: text
-  access: partial
+  access: post
   title: A cloud woman swings above the mountain peaks
   title_zh: 云做的女子在雪山之上荡秋千
   url: https://x.com/XiaoKooeye/status/2085747183446630895
@@ -1074,3 +1180,113 @@ entries:
     bookmarks: 13
     likes: 17
     views: 6177
+  prompt_url: https://x.com/XiaoKooeye/status/2085747240300339568
+  posted_chars: 1038
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
+- id: maxescu-877264
+  model: gemini-omni
+  version: ''
+  category: remix
+  mode: video
+  access: none
+  title: One Waiting-Room Clip Rewritten as Polaroids and More
+  title_zh: 一段候诊室视频的多种改法
+  url: https://x.com/maxescu/status/2060431716934877264
+  author: maxescu
+  author_name: Alex Patrascu
+  platform: x
+  date: '2026-05-29'
+  description: Two people sit on waiting-room chairs in the top clip, while the Omni edits below move them to a window or a bench and even lay the scene out as Polaroids on a table. The source footage came from Seedance 2.0.
+  description_zh: 上面是两人坐在候诊椅上的原片，下面是 Gemini Omni 的各种改法：换到窗边、长椅上，甚至变成桌上一张张拍立得。原片由 Seedance 2.0 生成。
+  craft: Treat a finished clip as raw material and ask for new settings and presentations of the same action.
+  craft_zh: 把成片当素材，让模型换场景、换呈现方式重演同一段动作，甚至变成桌上的照片。
+  styles:
+  - photoreal
+  tools:
+  - seedance
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2060430999583145984/img/51jEkujoJKWCrM9a.jpg
+    video: https://video.twimg.com/amplify_video/2060430999583145984/vid/avc1/320x360/628MlfJyWz_1UZ2r.mp4?tag=27
+    duration: 70
+    width: 1280
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2060430999583145984/vid/avc1/720x810/5jBRatP0vEuobvCG.mp4?tag=27
+  metrics:
+    bookmarks: 227
+    likes: 318
+    views: 25344
+- id: strength04_x-493293
+  model: gemini-omni
+  version: Flash
+  category: social
+  mode: image
+  access: post
+  title: Giant hands build a miniature lakeside cabin
+  title_zh: 巨手在湖边搭出迷你小木屋
+  url: https://x.com/Strength04_X/status/2088098956534493293
+  author: Strength04_X
+  author_name: M-studioAi
+  platform: x
+  date: '2026-08-14'
+  description: Human fingers assemble a timber frame on a tiny platform in the water and finish a miniature house with roof and porch. Nano Banana 2 images were animated with Gemini Omni Flash.
+  description_zh: 一双大手在水边小平台上搭木框架，最后建成带屋顶和露台的迷你小屋。Nano Banana 2 出图，再由 Gemini Omni Flash 做成视频。
+  craft: Show the build in clear stages with real fingers in frame to sell the miniature scale.
+  craft_zh: 分阶段展示搭建过程，让手指入画，微缩尺度立刻成立。
+  styles:
+  - photoreal
+  tools:
+  - nano-banana
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2088098330937278464/img/EdR_2LS4IA1NyWVq.jpg
+    video: https://video.twimg.com/amplify_video/2088098330937278464/vid/avc1/480x270/Uxm3tEcax9g6SNqH.mp4?tag=29
+    duration: 55
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2088098330937278464/vid/avc1/1280x720/GREcwEYVgQdfKJTP.mp4?tag=29
+  metrics:
+    bookmarks: 182
+    likes: 259
+    views: 13601
+  prompt_url: https://x.com/Strength04_X/status/2088099110641607165
+  posted_chars: 9805
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
+- id: vladdubchak_x-128622
+  model: gemini-omni
+  version: ''
+  category: explainer
+  mode: image
+  access: partial
+  title: Paper-cut collage panels animated like Vox explainers
+  title_zh: Vox 风纸片拼贴动画讲解
+  url: https://x.com/vladdubchak_x/status/2079607787475128622
+  author: vladdubchak_x
+  author_name: Vlad Dubchak
+  platform: x
+  date: '2026-07-21'
+  description: 'Cut-paper tiles move side by side: a diver on a board, a miner opening a crystal seam and a lantern bearer under a swirl of moths. The team made it with Gemini Omni through a skill they open-sourced.'
+  description_zh: 几块剪纸画面并排动起来：跳台上的跳水者、凿开晶脉的矿工、被飞蛾环绕的提灯人。团队用自己开源的 Skill 调用 Gemini Omni 制作。
+  craft: Build each idea as layered paper on one bold flat color and move only a few pieces.
+  craft_zh: 每个概念做成纯色底上的分层剪纸，只让少数几个部件动。
+  styles:
+  - illustration
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2079599766594342912/img/X3cavUW2Ppw9Ae6v.jpg
+    video: https://video.twimg.com/amplify_video/2079599766594342912/vid/avc1/480x270/s8XPc5a_YF1FRphS.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2079599766594342912/vid/avc1/1280x720/B-EyDXruqrizC--g.mp4?tag=29
+  metrics:
+    bookmarks: 213
+    likes: 155
+    views: 12771

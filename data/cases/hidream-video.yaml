@@ -36,6 +36,11 @@ entries:
   metrics:
     likes: 2
     views: 4567
+  posted_chars: 227
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: artificialanlys-281035
   model: hidream-video
   also:
@@ -73,6 +78,11 @@ entries:
   metrics:
     likes: 6
     views: 5262
+  posted_chars: 255
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: artificialanlys-843321
   model: hidream-video
   version: '1.0'
@@ -109,6 +119,11 @@ entries:
     likes: 11
     views: 4665
     bookmarks: 0
+  posted_chars: 139
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: artificialanlys-181694
   model: hidream-video
   version: '1.1'
@@ -147,3 +162,8 @@ entries:
     likes: 1
     views: 270
     bookmarks: 0
+  posted_chars: 446
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images

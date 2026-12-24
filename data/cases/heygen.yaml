@@ -118,7 +118,7 @@ entries:
   version: '1.0'
   category: story
   mode: text
-  access: partial
+  access: post
   title: Colleagues Clash Over a Layoff After Hours
   title_zh: 深夜办公室里的裁员对峙
   url: https://x.com/LudovicCreator/status/2127477867978137913
@@ -148,6 +148,12 @@ entries:
     bookmarks: 3
     likes: 23
     views: 1313
+  prompt_url: https://x.com/LudovicCreator/status/2127477890321186988
+  posted_chars: 1390
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: jodessiah-573851
   model: heygen
   version: '1.0'

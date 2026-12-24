@@ -33,6 +33,11 @@ entries:
     bookmarks: 2
     likes: 4
     views: 470
+  posted_chars: 895
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: alexgnewmedia-657314
   model: ovi
   version: ''
@@ -67,6 +72,11 @@ entries:
     bookmarks: 99
     likes: 125
     views: 12728
+  posted_chars: 679
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: alexgnewmedia-760330
   model: ovi
   version: ''
@@ -103,3 +113,8 @@ entries:
     likes: 4
     views: 458
     bookmarks: 0
+  posted_chars: 726
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none

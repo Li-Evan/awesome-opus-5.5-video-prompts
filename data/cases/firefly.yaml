@@ -263,6 +263,11 @@ entries:
     bookmarks: 3
     likes: 7
     views: 969
+  posted_chars: 538
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: florioshi-745326
   model: firefly
   version: ''

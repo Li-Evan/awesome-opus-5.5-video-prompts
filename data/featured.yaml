@@ -13,6 +13,8 @@ covers:
   launch: hss1128_-802172
   game: blendibyl-921976
   remix: rayisdoingfilm-353784
+  story: whorange__-553144
+  self: alexgreensh-808308
 # Film strip on site/banner.png and site/og.png, left to right; the third frame is highlighted (scripts/render_cards.py).
 banner:
   - bili-bv1xamrz1eqy
@@ -24,3 +26,10 @@ banner:
   - john_my07-789557
   - techiebysa-354159
   - felixrieseberg-211159
+# Good cases whose cover says little at a glance (a blank frame, a title card); the README grids skip them.
+plain_covers:
+  - anmoltukrel-737435
+  - bili-bv1a9dzboeyi
+  - xikhar-122403
+  - twoclipping-402193
+  - shfred0-236158

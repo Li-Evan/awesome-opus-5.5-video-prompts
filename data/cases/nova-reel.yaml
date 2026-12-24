@@ -92,12 +92,17 @@ entries:
     height: 1080
   metrics:
     views: 2255
+  posted_chars: 41
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: yt-d1roevp8qjq
   model: nova-reel
   version: '1.1'
   category: worlds
   mode: image
-  access: none
+  access: partial
   title: 'Above Zero: Glaciers and a Lone Penguin'
   title_zh: 《Above Zero》冰川与企鹅
   url: https://www.youtube.com/watch?v=D1RoeVp8qJQ

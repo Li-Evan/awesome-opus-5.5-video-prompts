@@ -33,6 +33,7 @@ entries:
     bookmarks: 347
     likes: 415
     views: 30410
+  prompt_url: https://x.com/rayisdoingfilm/status/1950924171216609429
 - id: joelkwartler-391612
   model: runway
   version: '4.5'
@@ -207,6 +208,12 @@ entries:
   - compare
   also:
   - kling
+  prompt_url: https://x.com/MayorKingAI/status/2015893775290335252
+  posted_chars: 7257
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: aifreak_tool-359951
   model: runway
   version: '4.5'
@@ -340,6 +347,12 @@ entries:
     bookmarks: 110
     likes: 145
     views: 28095
+  posted_chars: 69
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
+  - footage
 - id: jerrod_lew-566134
   model: runway
   version: Aleph 2

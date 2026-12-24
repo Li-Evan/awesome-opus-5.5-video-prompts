@@ -247,6 +247,11 @@ entries:
     bookmarks: 32
     likes: 105
     views: 12598
+  posted_chars: 738
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: bebuu_ai-174182
   model: qwen
   version: '4'
@@ -536,6 +541,11 @@ entries:
     bookmarks: 20
     likes: 41
     views: 4374
+  posted_chars: 710
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: aijoey-686854
   model: qwen
   version: '4'
@@ -605,6 +615,11 @@ entries:
     bookmarks: 6
     likes: 16
     views: 1055
+  posted_chars: 100
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: stevibe-273721
   model: qwen
   version: '4'

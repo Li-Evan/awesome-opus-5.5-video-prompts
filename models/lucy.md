@@ -272,7 +272,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/semihdev/status/2085696841782374609"><img src="https://pbs.twimg.com/amplify_video_thumb/2085696441842823169/img/yBtVyFR3T8qzQ_K6?format=webp&amp;name=small" alt="Finger Frame Turns a Face Into a 3D Cartoon" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=semihdev-374609">Finger Frame Turns a Face Into a 3D Cartoon</a></b><br><sub>Lucy 2.5 · @semihdev · 🔖 117</sub><br>Fingers on a webcam form a frame around a face, and only the area inside it becomes a 3D animated-film character that follows the expressions live. Semih Kışlar made it by trying fal&#x27;s Lucy 2.5 in an open-source finger-frame app.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/semihdev/status/2085696841782374609"><img src="https://pbs.twimg.com/amplify_video_thumb/2085696441842823169/img/yBtVyFR3T8qzQ_K6?format=webp&amp;name=small" alt="Finger Frame Turns a Face Into a 3D Cartoon" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=semihdev-374609">Finger Frame Turns a Face Into a 3D Cartoon</a></b><br><sub>Lucy 2.5 · @semihdev · 🔖 117</sub><br>Fingers on a webcam form a frame around a face, and only the area inside it becomes a 3D animated-film character that follows the expressions live. Semih Kışlar made it by trying fal&#x27;s Lucy 2.5 in an open-source finger-frame app.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -280,7 +280,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Yokohara_h/status/2078133805320380672"><img src="https://pbs.twimg.com/amplify_video_thumb/2078132946201100288/img/JXTU2qNDydQntQIq?format=webp&amp;name=small" alt="One image turns a webcam user into a VTuber" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yokohara_h-380672">One image turns a webcam user into a VTuber</a></b><br><sub>Lucy 2.5 · @Yokohara_h · 🔖 2.4k</sub><br>The person on camera appears as a brown-haired anime girl and then a realistic young woman, while a corner inset shows the actual webcam. The creator tried Lucy 2.5 Realtime from one image and reports little delay.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/Yokohara_h/status/2078133805320380672"><img src="https://pbs.twimg.com/amplify_video_thumb/2078132946201100288/img/JXTU2qNDydQntQIq?format=webp&amp;name=small" alt="One image turns a webcam user into a VTuber" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yokohara_h-380672">One image turns a webcam user into a VTuber</a></b><br><sub>Lucy 2.5 · @Yokohara_h · 🔖 2.4k</sub><br>The person on camera appears as a brown-haired anime girl and then a realistic young woman, while a corner inset shows the actual webcam. The creator tried Lucy 2.5 Realtime from one image and reports little delay.</td><td width="50%"></td>
 </tr>
 </table>
 

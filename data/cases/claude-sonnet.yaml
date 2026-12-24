@@ -1005,7 +1005,7 @@ entries:
   version: '5.5'
   category: self
   mode: code
-  access: partial
+  access: post
   title: Sonnet 5.5 makes its own black-backdrop launch film
   title_zh: Sonnet 5.5 给自己拍发布片
   url: https://x.com/AbhinavXJ/status/2104805179401068964
@@ -1032,6 +1032,10 @@ entries:
     bookmarks: 262
     likes: 531
     views: 34904
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: thespacerr-354723
   model: claude-sonnet
   version: '5.5'
@@ -1603,7 +1607,7 @@ entries:
   version: '5.5'
   category: game
   mode: code
-  access: partial
+  access: post
   title: Foggy trench shooter with a bodycam look
   title_zh: 执法记录仪视角的雾中战壕枪战
   url: https://x.com/superalesha/status/2104920915112829231
@@ -1633,3 +1637,330 @@ entries:
     likes: 30
     views: 2857
   demo_url: https://alesha-pro.github.io/bench-portal/games/fogline/
+- id: rezait00-678365
+  model: claude-sonnet
+  version: '5.6'
+  category: worlds
+  mode: code
+  access: partial
+  title: Cut fruit opens into tiny living dioramas
+  title_zh: 切开水果露出鲜活的微缩世界
+  url: https://x.com/RezAIT00/status/2130284353376678365
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-08'
+  description: A knife parts fruit on a kitchen counter to uncover tiny jungles with a parrot and other little scenes in a 40-second film. The creator says a routed Sonnet 5.6 preview checkpoint wrote the code and synthesized the sound in three unaided hours.
+  description_zh: 厨房台面上，刀切开水果，露出藏着鹦鹉的小雨林等微缩场景，全片 40 秒。作者说自己被分流到了 Sonnet 5.6 预览版，它独自干了 3 小时，代码和声音全是它做的。
+  craft: A repeatable reveal, cut then world, gives a code film a clear rhythm with room for variety.
+  craft_zh: 切开即进入一个世界，这个可重复的结构让代码短片节奏清晰又有变化。
+  styles:
+  - cg3d
+  - surreal
+  techniques:
+  - transition
+  - slowmo
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2130281738664296449/img/8v_InyorFj9CDqzI.jpg
+    video: https://video.twimg.com/amplify_video/2130281738664296449/vid/avc1/320x400/KfemRHZCAf6nMDK8.mp4?tag=29
+    duration: 40
+    width: 1080
+    height: 1350
+    video_hd: https://video.twimg.com/amplify_video/2130281738664296449/vid/avc1/720x900/OlZUaO4etHN8JI4F.mp4?tag=29
+  metrics:
+    bookmarks: 437
+    likes: 1012
+    views: 47247
+- id: envoldev-533202
+  model: claude-sonnet
+  version: '5.6'
+  category: worlds
+  mode: code
+  access: none
+  title: Four models render the same cathedral of ice
+  title_zh: 四个模型同题渲染冰之大教堂
+  url: https://x.com/EnvolDev/status/2135285873713533202
+  author: EnvolDev
+  author_name: Tony
+  platform: x
+  date: '2026-12-22'
+  description: A four-way grid of one code-only brief, a ship among towering icebergs, rendered by Opus 5.6, Sonnet 5.6, GPT-6.3 Astra and Fable 5.2. The creator lists each run's cost and time and singles out Sonnet's ice detail.
+  description_zh: 四宫格对比同一道纯代码题目：冰山之间航行的船，分别由 Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 和 Fable 5.2 渲染。作者列出各自花费与耗时，尤其称赞 Sonnet 的冰层细节。
+  craft: Run one identical brief and log cost and time, so quality-per-dollar differences become visible.
+  craft_zh: 同一道题并记录费用和耗时，画质与性价比的差异一目了然。
+  styles:
+  - photoreal
+  - cg3d
+  techniques:
+  - compare
+  tools:
+  - threejs
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135285800057339904/img/8Y264JQdG6skCvId.jpg
+    video: https://video.twimg.com/amplify_video/2135285800057339904/vid/avc1/302x270/9mrceW-ZtBP-ykhV.mp4?tag=29
+    duration: 25
+    width: 2160
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2135285800057339904/vid/avc1/810x720/Hws9y4HE2EqiaDAs.mp4?tag=29
+  metrics:
+    bookmarks: 261
+    likes: 497
+    views: 196304
+- id: rezait00-005266
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: partial
+  title: Endless dive from a marble through nested worlds
+  title_zh: 从弹珠钻进七层嵌套世界
+  url: https://x.com/RezAIT00/status/2129754548877005266
+  author: RezAIT00
+  author_name: Rez
+  platform: x
+  date: '2026-12-07'
+  description: The camera plunges into a glass marble, tunnels through seven 3D worlds and a bedroom window, and ends where it started without a single cut. The creator credits a 'routed' Sonnet 5.5, hinting at a newer model, for one HTML page of about 7,200 lines with no outside assets.
+  description_zh: 镜头钻进一颗玻璃弹珠，连续穿过七个 3D 世界和一扇卧室窗户，最后回到起点，全程没有剪辑点。作者称这个约 7200 行的单 HTML 文件出自“被路由”的 Sonnet 5.5（暗示实际跑的可能是新模型），不用任何外部素材。
+  craft: End on the very object the journey started inside to turn a flythrough into a seamless loop.
+  craft_zh: 让结尾落回起点那颗弹珠，穿越镜头自然变成无缝循环。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  - loop
+  - transition
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2129753684892348416/img/hYTG2bO6h4o7BrU2.jpg
+    video: https://video.twimg.com/amplify_video/2129753684892348416/vid/avc1/480x270/lDJdcrJ7RCtWhEri.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2129753684892348416/vid/avc1/1280x720/dIXl-Gvu55_8xPnh.mp4?tag=29
+  metrics:
+    bookmarks: 304
+    likes: 586
+    views: 28517
+- id: jimosax-428238
+  model: claude-sonnet
+  version: '5.5'
+  category: explainer
+  mode: code
+  access: none
+  title: Honeybee Waggle Dance Explained on a Glowing Comb
+  title_zh: 蜂巢上演示蜜蜂的摇摆舞
+  url: https://x.com/Jimosax/status/2126506975605428238
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-11-28'
+  description: A honeybee dances on a golden comb while angle and timing overlays decode the message, then the view opens onto a flower field; Claude Sonnet 5.5 coded it from a single prompt.
+  description_zh: 蜜蜂在金色蜂巢上跳舞，角度和时长标注解读舞蹈传递的信息，随后镜头转向花海。Claude Sonnet 5.5 只用一条提示词、纯代码做成。
+  craft: Draw angle and duration guides straight onto the 3D bee so the mechanism reads at a glance.
+  craft_zh: 把角度和时长辅助线直接画在 3D 蜜蜂上，原理一眼看懂。
+  styles:
+  - cg3d
+  - motion
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126506773947531264/img/jPaNoWNGSeootsvw.jpg
+    video: https://video.twimg.com/amplify_video/2126506773947531264/vid/avc1/480x270/Q-f7qGEJnBSfASYK.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126506773947531264/vid/avc1/1280x720/fOuJEOrgFG9rZ2Wb.mp4?tag=29
+  metrics:
+    bookmarks: 156
+    likes: 196
+    views: 12744
+- id: devteamdrew-296116
+  model: claude-sonnet
+  version: '5.5'
+  category: showreel
+  mode: code
+  access: none
+  title: Folded-paper shapes lead to a little block character
+  title_zh: 折纸图形一路变到方块小家伙
+  url: https://x.com/devteamdrew/status/2108254006036296116
+  author: devteamdrew
+  author_name: DreW
+  platform: x
+  date: '2026-10-08'
+  description: An origami crane, gold hexagon mirrors on a purple slab, a white folded ribbon and a crumpled terracotta ball take turns over bold colour bands, ending on a small blocky character. The creator made the animation with Claude Sonnet 5.5 and Haiku 5.5.
+  description_zh: 纸鹤、紫色平台上的金色六边形镜面、白色折带和揉皱的陶土色纸团依次出现在大胆的色带上，最后是一只方块小家伙。作者用 Claude Sonnet 5.5 和 Haiku 5.5 做出这段动画。
+  craft: One tight palette per scene plus concentric background rings gives simple shapes depth without any 3D.
+  craft_zh: 每一幕只用一组配色，再铺同心圆背景，简单图形不用 3D 也有层次。
+  styles:
+  - motion
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/HVT1wpSWUAAxJzt.jpg
+    video: https://video.twimg.com/amplify_video/2108245877496172544/vid/avc1/480x270/fQy139iVqj7sIxeB.mp4?tag=29
+    duration: 32
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2108245877496172544/vid/avc1/1280x720/lbCC5ouEdguLc0ex.mp4?tag=29
+  metrics:
+    bookmarks: 87
+    likes: 210
+    views: 55758
+- id: jimosax-778107
+  model: claude-sonnet
+  version: '5.5'
+  category: showreel
+  mode: code
+  access: none
+  title: Animation Principles Told Through Moving Headline Type
+  title_zh: 会动的标题字讲动画原理
+  url: https://x.com/Jimosax/status/2126537613498778107
+  author: Jimosax
+  author_name: James Dimachkie
+  platform: x
+  date: '2026-11-28'
+  description: It opens on a line claiming nothing moves, walks through numbered figures such as squash and stretch, and ends with everything in motion. The creator says Claude Sonnet 5.5 produced it purely in code from a single prompt and skill.
+  description_zh: 开场打出一句「Nothing moves」，接着是挤压拉伸等带图号的小节，最后变成全员开动的「Everything moves」。作者说用 Claude Sonnet 5.5 纯代码完成，一个技能、一条提示词，一次做成。
+  craft: Label each segment like a textbook figure so viewers learn a motion principle while watching it performed.
+  craft_zh: 给每段配上教科书式的图号和名称，观众边看演示边记住动画原理。
+  styles:
+  - motion
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2126537238989467648/img/EoD-QL5KSGHsrEux.jpg
+    video: https://video.twimg.com/amplify_video/2126537238989467648/vid/avc1/480x270/vJ7XRhnBWyfZurc2.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2126537238989467648/vid/avc1/1280x720/Qw1yb5PIfIHZN78b.mp4?tag=29
+  metrics:
+    bookmarks: 106
+    likes: 117
+    views: 7692
+- id: vib3coded-277727
+  model: claude-sonnet
+  version: '5.5'
+  category: social
+  mode: code
+  access: post
+  title: Rubber bands squeeze a watermelon until it bursts
+  title_zh: 皮筋一圈圈把西瓜勒到爆开
+  url: https://x.com/vib3coded/status/2104928244382277727
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-09-29'
+  description: Each tap adds one more band to a striped melon, pinching it into an hourglass until rind, pulp and seeds spray across the floor. Sonnet 5.5 built the interactive 3D toy as a single HTML file with Three.js.
+  description_zh: 每点一下就给西瓜多套一根皮筋，瓜身被勒成葫芦腰，最后瓜皮、瓜瓤和瓜子四处飞溅。Sonnet 5.5 用 Three.js 做成一个单网页的可玩小玩具。
+  craft: Turning a famous experiment into a tap-by-tap toy builds anticipation for the burst.
+  craft_zh: 把经典解压实验做成一下一下加压的玩具，爆开前的期待感拉满。
+  styles:
+  - cg3d
+  tools:
+  - threejs
+  - webgl
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2104928086571589632/img/0lC4cYBJc1SCdmh3.jpg
+    video: https://video.twimg.com/amplify_video/2104928086571589632/vid/avc1/432x270/PQxsr3k2Wv2k2ZpS.mp4?tag=29
+    duration: 17
+    width: 2560
+    height: 1600
+    video_hd: https://video.twimg.com/amplify_video/2104928086571589632/vid/avc1/1152x720/MwPaAapYJO14iQO_.mp4?tag=29
+  metrics:
+    bookmarks: 32
+    likes: 103
+    views: 426281
+  prompt_url: https://x.com/vib3coded/status/2104928569415577640
+  posted_chars: 5577
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
+- id: vib3coded-478784
+  model: claude-sonnet
+  version: '5.5'
+  category: game
+  mode: code
+  access: post
+  title: Pixel-art basketball final with a packed crowd
+  title_zh: 像素篮球总决赛满场观众
+  url: https://x.com/vib3coded/status/2118465677455478784
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-11-05'
+  description: Two voxel teams play out a five-on-five title game in a floating arena with replays, while side panels let the viewer coach. Sonnet 5.5 built it as one self-contained Three.js page.
+  description_zh: 浮空球馆里两支像素球队打总决赛，带即时回放，观众还能在侧边栏当教练。Sonnet 5.5 用 Three.js 做成一个单独的网页。
+  craft: Spell out rules, court surfaces and match events in the brief so the simulation feels like a whole occasion.
+  craft_zh: 把规则、场地材质和比赛事件都写进需求，比赛才像一场完整的盛事。
+  styles:
+  - pixel
+  - cg3d
+  tools:
+  - threejs
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118465463856328704/img/pwDo2V38sTzUxiQe.jpg
+    video: https://video.twimg.com/amplify_video/2118465463856328704/vid/avc1/480x270/i6kCz7CFV5wfGaGb.mp4?tag=29
+    duration: 18
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2118465463856328704/vid/avc1/1280x720/WweQr5yr2tRzX3to.mp4?tag=29
+  metrics:
+    bookmarks: 149
+    likes: 209
+    views: 19584
+  prompt_url: https://x.com/vib3coded/status/2118465899158220956
+  posted_chars: 4869
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
+- id: vib3coded-246106
+  model: claude-sonnet
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: post
+  title: Floating pixel fairground with first-person coaster rides
+  title_zh: 浮空像素游乐园坐过山车
+  url: https://x.com/vib3coded/status/2118765227584246106
+  author: vib3coded
+  author_name: Vib3Coded
+  platform: x
+  date: '2026-11-06'
+  description: An autumn island in the sky carries three roller coasters, a carousel and a Ferris wheel, and the view can drop into a front-seat ride. Sonnet 5.5 built it with Three.js to run in the browser.
+  description_zh: 天空里的秋日小岛上有三条过山车、旋转木马和摩天轮，还能切到第一人称坐车飞驰。Sonnet 5.5 用 Three.js 做出来，浏览器直接能跑。
+  craft: Render the 3D scene to a low-resolution target and scale it up for a crisp pixel-art look.
+  craft_zh: 先渲染到低分辨率画布再放大，3D 场景就有干净的像素味。
+  styles:
+  - pixel
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118764939376480256/img/HeiKkWkihMmBge8_.jpg
+    video: https://video.twimg.com/amplify_video/2118764939376480256/vid/avc1/426x270/z34xLuJnhdkssrg6.mp4?tag=29
+    duration: 17
+    width: 2560
+    height: 1620
+    video_hd: https://video.twimg.com/amplify_video/2118764939376480256/vid/avc1/1136x720/acScTNL6zQQlM1CC.mp4?tag=29
+  metrics:
+    bookmarks: 137
+    likes: 248
+    views: 12912
+  prompt_url: https://x.com/vib3coded/status/2118765349701116393
+  posted_chars: 3491
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none

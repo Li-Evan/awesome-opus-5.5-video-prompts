@@ -33,6 +33,11 @@ entries:
     bookmarks: 821
     likes: 1147
     views: 119332
+  posted_chars: 68
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: dropdeadlegs84-1rjo1ri
   model: midjourney-video
   version: ''
@@ -773,6 +778,7 @@ entries:
     bookmarks: 1938
     likes: 2048
     views: 224183
+  prompt_url: https://x.com/egeberkina/status/1953479813617860724
 - id: nickfloats-217473
   model: midjourney-video
   version: ''
@@ -874,6 +880,11 @@ entries:
     bookmarks: 253
     likes: 308
     views: 27116
+  posted_chars: 118
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: nickfloats-488339
   model: midjourney-video
   version: ''

@@ -139,6 +139,12 @@ entries:
     bookmarks: 314
     likes: 654
     views: 39259
+  prompt_url: https://x.com/aimikoda/status/2128466200715837629
+  posted_chars: 4692
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: huff4congress-065863
   model: grok-imagine
   version: ''
@@ -174,6 +180,11 @@ entries:
     bookmarks: 47
     likes: 231
     views: 79113
+  posted_chars: 151
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: aimikoda-334711
   model: grok-imagine
   version: ''
@@ -212,12 +223,17 @@ entries:
     bookmarks: 118
     likes: 197
     views: 9442
+  posted_chars: 4347
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: dvorahfr-938035
   model: grok-imagine
   version: ''
   category: social
   mode: text
-  access: partial
+  access: post
   title: Fluffy chicks tussle over a worm, seen from ground level
   title_zh: 地面视角看小毛鸡抢虫子
   url: https://x.com/dvorahfr/status/2107161388367938035
@@ -246,6 +262,11 @@ entries:
     bookmarks: 12
     likes: 133
     views: 5710
+  posted_chars: 61
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: knightworlds-870531
   model: grok-imagine
   version: ''
@@ -282,6 +303,11 @@ entries:
     bookmarks: 16
     likes: 126
     views: 5320
+  posted_chars: 852
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: dvorahfr-586538
   model: grok-imagine
   version: ''
@@ -385,6 +411,11 @@ entries:
     bookmarks: 550
     likes: 3341
     views: 1261366
+  posted_chars: 503
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: tetsuoai-665201
   model: grok-imagine
   version: '1.5'
@@ -613,7 +644,7 @@ entries:
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: A lone woman walks rain-soaked Tokyo at night
   title_zh: 雨夜日本街头的独行女子
   url: https://x.com/minchoi/status/2127624472048050384
@@ -641,6 +672,12 @@ entries:
     bookmarks: 152
     likes: 240
     views: 36102
+  prompt_url: https://x.com/minchoi/status/2127624598543888541
+  posted_chars: 1871
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: 94vanai-378954
   model: grok-imagine
   version: ''
@@ -673,6 +710,11 @@ entries:
     bookmarks: 13
     likes: 33
     views: 3923
+  posted_chars: 554
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: kallistosiii-390205
   model: grok-imagine
   version: ''
@@ -715,7 +757,7 @@ entries:
   version: ''
   category: explainer
   mode: text
-  access: partial
+  access: post
   title: Automated AI newscast over candy-colored 3D sets
   title_zh: 糖果色布景里的自动 AI 新闻播报
   url: https://x.com/old_pgmrs_will/status/2108908117874635170
@@ -743,3 +785,78 @@ entries:
     bookmarks: 157
     likes: 121
     views: 9941
+  posted_chars: 34
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - none
+- id: hedo_ist-330804
+  model: grok-imagine
+  version: ''
+  category: story
+  mode: image
+  access: none
+  title: Illustrated beach comedy with a singer on the sand
+  title_zh: 插画风沙滩喜剧与海边歌手
+  url: https://x.com/hedo_ist/status/2061826441709330804
+  author: hedo_ist
+  author_name: hedoήist
+  platform: x
+  date: '2026-06-02'
+  description: 'A sunlit beach comedy in a bold poster-illustration style: a big man in a flowered shirt clutching his brow, a friend''s frantic phone call captioned "Mom, i love you", and a singer with a microphone on the sand. The creator says Grok alone was enough for the whole short, singing lip-sync included.'
+  description_zh: 海报插画风的阳光沙滩小喜剧：扶着额头的花衬衫大叔、配着“Mom, i love you”字幕的慌张电话，还有坐在沙滩上拿麦克风唱歌的歌手。作者称整支短片只靠 Grok 完成，唱歌对口型也包括在内。
+  craft: Let a strong illustration style and a simple story carry the film instead of chasing fast action.
+  craft_zh: 靠鲜明的插画风和简单的故事撑起片子，不必硬追快节奏动作。
+  styles:
+  - illustration
+  - anime
+  techniques:
+  - dialogue
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2061824484470935553/img/Yd8Qn-Nce1LEyAGx.jpg
+    video: https://video.twimg.com/amplify_video/2061824484470935553/vid/avc1/496x270/wKKTurXcy7SoM5z4.mp4?tag=27
+    duration: 34
+    width: 1472
+    height: 800
+    video_hd: https://video.twimg.com/amplify_video/2061824484470935553/vid/avc1/1324x720/pHleH4CCEhv5lN2T.mp4?tag=27
+  metrics:
+    bookmarks: 375
+    likes: 802
+    views: 88384
+- id: chrisgwinnla-587237
+  model: grok-imagine
+  version: '1.5'
+  category: story
+  mode: image
+  access: none
+  title: Burst Frames From an Imaginary Italian Giallo
+  title_zh: 虚构铅黄悬疑片的片段连拍
+  url: https://x.com/ChrisGwinnLA/status/2067314439280587237
+  author: ChrisGwinnLA
+  author_name: Christopher Gwinn | Grindhouse Glitch
+  platform: x
+  date: '2026-06-17'
+  description: 'Short 1970s-style scenes go by: a suited man looking down in a wood-panelled room, a black-hooded figure reaching toward the camera and standing in a dark hall, a tense exchange by a window. Grok Imagine 1.5 grew them from one reference image, and the creator roughed up the picture to feel older.'
+  description_zh: 一段段 70 年代质感的小场景：木墙房间里低头的西装男人，朝镜头伸手、又站在昏暗大厅里的黑衣兜帽人，还有窗边气氛紧张的对峙。用 Grok Imagine 1.5 从一张参考图扩展而来，作者又把画面做旧了一些。
+  craft: Generate a burst of new scenes from one style reference, then pull the best frames to seed further shots.
+  craft_zh: 从一张风格参考图连拍出一批新场景，再截出好帧当下一步的起点。
+  styles:
+  - retro
+  - photoreal
+  techniques:
+  - reference
+  - multishot
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2067312975942500352/img/GYBAn3PRINIGlD6A.jpg
+    video: https://video.twimg.com/amplify_video/2067312975942500352/vid/avc1/480x270/yw-02kNYq8k0umLx.mp4?tag=28
+    duration: 23
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2067312975942500352/vid/avc1/1280x720/sEfe1VZw10-_X2dT.mp4?tag=28
+  metrics:
+    bookmarks: 211
+    likes: 314
+    views: 18586

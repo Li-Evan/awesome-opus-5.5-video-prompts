@@ -230,7 +230,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="Camera Orbits a Painted Autumn Cabin From One Image" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kijaidesign-484527">Camera Orbits a Painted Autumn Cabin From One Image</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>A single picture of a riverside cabin in golden woods becomes an eight-second vertical orbit. Made with CogVideoX 1.5 image-to-video plus the DimensionX orbit LoRA, starting from an older Lumina-generated image.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="Camera Orbits a Painted Autumn Cabin From One Image" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kijaidesign-484527">Camera Orbits a Painted Autumn Cabin From One Image</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>A single picture of a riverside cabin in golden woods becomes an eight-second vertical orbit. Made with CogVideoX 1.5 image-to-video plus the DimensionX orbit LoRA, starting from an older Lumina-generated image.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -238,7 +238,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="Fine-tuned effects crush, crumble and slice objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=risingsayak-893398">Fine-tuned effects crush, crumble and slice objects</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>A grid of short clips from CogVideoX fine-tunes trained on small datasets: a press crushes a burger, a knife reveals cake inside a red cup, and other objects crumble or burst.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="Fine-tuned effects crush, crumble and slice objects" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=risingsayak-893398">Fine-tuned effects crush, crumble and slice objects</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>A grid of short clips from CogVideoX fine-tunes trained on small datasets: a press crushes a burger, a knife reveals cake inside a red cup, and other objects crumble or burst.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -246,7 +246,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="Rough mockup edits become live-action motion" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ingi_erlingsson-746954">Rough mockup edits become live-action motion</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>Side-by-side tests pair crude mockup edits, such as a moving hand, a tumbling car and a smiley ball on water, with the realistic video NoiseWarp and CogVideoX make from them in ComfyUI.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="Rough mockup edits become live-action motion" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ingi_erlingsson-746954">Rough mockup edits become live-action motion</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>Side-by-side tests pair crude mockup edits, such as a moving hand, a tumbling car and a smiley ball on water, with the realistic video NoiseWarp and CogVideoX make from them in ComfyUI.</td><td width="50%"></td>
 </tr>
 </table>
 

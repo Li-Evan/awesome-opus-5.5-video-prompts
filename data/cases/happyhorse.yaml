@@ -38,6 +38,11 @@ entries:
     bookmarks: 14
     likes: 281
     views: 46610
+  posted_chars: 1996
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: aiwithjessica-226113
   model: happyhorse
   version: '1.1'
@@ -73,6 +78,12 @@ entries:
     bookmarks: 90
     likes: 189
     views: 86497
+  prompt_url: https://x.com/AIwithJessica/status/2079355843083133009
+  posted_chars: 3169
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: just_sharon7-436632
   model: happyhorse
   version: '1.1'
@@ -108,6 +119,11 @@ entries:
     bookmarks: 29
     likes: 143
     views: 32435
+  posted_chars: 1577
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: liluocheng13-874938
   model: happyhorse
   version: '1.0'
@@ -147,6 +163,11 @@ entries:
     bookmarks: 9
     likes: 77
     views: 6288
+  posted_chars: 2857
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: umesh_ai-985375
   model: happyhorse
   version: ''

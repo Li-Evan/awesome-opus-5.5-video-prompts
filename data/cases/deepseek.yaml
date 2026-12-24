@@ -31,6 +31,12 @@ entries:
     bookmarks: 45
     likes: 77
     views: 273357
+  prompt_url: https://x.com/MinLiBuilds/status/2125253648687227135
+  posted_chars: 2047
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: bili-bv1xra56cell
   model: deepseek
   version: '4.1'
@@ -301,7 +307,7 @@ entries:
   version: '4.1'
   category: game
   mode: code
-  access: none
+  access: partial
   title: Drivable polar expedition scene rendered live in WebGL
   title_zh: 点开照片驶入冰原的 WebGL 游戏
   url: https://www.bilibili.com/video/BV1qMUcziE5P/
@@ -394,6 +400,11 @@ entries:
     bookmarks: 19
     likes: 53
     views: 2584
+  posted_chars: 170
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: deepseek_ai-125495
   model: deepseek
   version: '4.1'
@@ -466,7 +477,7 @@ entries:
   version: '4.1'
   category: explainer
   mode: code
-  access: none
+  access: post
   title: Sunlight to aurora told entirely in shaders
   title_zh: 纯着色器讲述阳光到极光的旅程
   url: https://x.com/MiaAI_lab/status/2133919984791278036
@@ -497,6 +508,12 @@ entries:
     bookmarks: 78
     likes: 298
     views: 18497
+  prompt_url: https://x.com/MiaAI_lab/status/2133920460622422022
+  posted_chars: 296
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: itsmeajaykv-126427
   model: deepseek
   version: '4.1'
@@ -608,6 +625,11 @@ entries:
     bookmarks: 28
     likes: 61
     views: 10804
+  posted_chars: 302
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: itsmeajaykv-718958
   model: deepseek
   version: '4.1'

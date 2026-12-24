@@ -67,6 +67,11 @@ entries:
     bookmarks: 446
     likes: 678
     views: 54960
+  posted_chars: 1801
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: venturetwins-852912
   model: flux-video
   version: '3'
@@ -134,6 +139,11 @@ entries:
     bookmarks: 193
     likes: 293
     views: 13447
+  posted_chars: 1839
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: axsauer-230307
   model: flux-video
   version: '3.1'
@@ -204,6 +214,11 @@ entries:
     bookmarks: 144
     likes: 251
     views: 19203
+  posted_chars: 1206
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: umesh_ai-781096
   model: flux-video
   version: '3'
@@ -238,6 +253,12 @@ entries:
     bookmarks: 105
     likes: 170
     views: 14170
+  prompt_url: https://x.com/umesh_ai/status/2100598287544037831
+  posted_chars: 4799
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: cyrildiagne-869274
   model: flux-video
   version: '3.1'
@@ -307,6 +328,12 @@ entries:
     bookmarks: 71
     likes: 102
     views: 16641
+  prompt_url: https://x.com/seeksteve/status/2085587042428129744
+  posted_chars: 218
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: lars_pragmata-700643
   model: flux-video
   version: '3.1'
@@ -410,6 +437,11 @@ entries:
     bookmarks: 627
     likes: 847
     views: 116602
+  posted_chars: 936
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: genel_ai-733012
   model: flux-video
   version: '3'

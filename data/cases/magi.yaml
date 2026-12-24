@@ -76,6 +76,11 @@ entries:
     views: 2620
   also:
   - seedance
+  posted_chars: 1187
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: miramusic_ai-642185
   model: magi
   version: '2'
@@ -266,6 +271,11 @@ entries:
     bookmarks: 40
     likes: 300
     views: 85759
+  posted_chars: 519
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: yt-hzd6vku6dcs
   model: magi
   version: '2'
@@ -408,12 +418,17 @@ entries:
     bookmarks: 63
     likes: 422
     views: 58981
+  posted_chars: 2412
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ciri_ai-304780
   model: magi
   version: '2'
   category: story
   mode: refs
-  access: post
+  access: partial
   title: Unbothered Parisian quietly fixes mishaps in the rain
   title_zh: 雨中巴黎女子淡定化解街头小意外
   url: https://x.com/Ciri_ai/status/2125795679201304780

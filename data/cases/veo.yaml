@@ -47,12 +47,17 @@ entries:
   - wan
   - luma-ray
   - hailuo
+  posted_chars: 504
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: venturetwins-968071
   model: veo
   version: '3.1'
   category: worlds
   mode: image
-  access: post
+  access: partial
   title: Timelapse Room Makeovers Between Two Stills
   title_zh: 首尾帧做出室内改造延时
   url: https://x.com/venturetwins/status/1992725268855968071
@@ -155,6 +160,12 @@ entries:
     bookmarks: 384
     likes: 1199
     views: 4930832
+  prompt_url: https://x.com/GeminiApp/status/1978573620508303677
+  posted_chars: 605
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: hbcoop_-087487
   model: veo
   version: '3.1'
@@ -194,6 +205,11 @@ entries:
     bookmarks: 314
     likes: 366
     views: 28202
+  posted_chars: 661
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: fujimoto_hina-540334
   model: veo
   version: '3.1'
@@ -230,6 +246,11 @@ entries:
     bookmarks: 241
     likes: 282
     views: 10880
+  posted_chars: 2730
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: xiaoying_eth-251394
   model: veo
   version: '3.1'
@@ -303,6 +324,11 @@ entries:
     bookmarks: 48
     likes: 58
     views: 7544
+  posted_chars: 65
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - images
 - id: servasyy_ai-901952
   model: veo
   version: '3'
@@ -340,6 +366,7 @@ entries:
     bookmarks: 58
     likes: 52
     views: 8678
+  prompt_url: https://x.com/servasyy_ai/status/2000155622244061681
 - id: interestingheat866-1uokcfm
   model: veo
   version: ''
@@ -411,6 +438,11 @@ entries:
     video_hd: https://v.redd.it/6ulims8ldgjg1/CMAF_720.mp4
   metrics:
     likes: 51
+  posted_chars: 64
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: johnnysbacklinks-1q9w0vh
   model: veo
   version: '3'
@@ -891,7 +923,7 @@ entries:
   version: '3'
   category: remix
   mode: image
-  access: partial
+  access: post
   title: Panther and cat act out notes on frame one
   title_zh: 首帧写好指令，黑豹和小黑猫照着演
   url: https://x.com/venturetwins/status/1948771505783144641
@@ -919,6 +951,11 @@ entries:
     bookmarks: 2058
     likes: 3411
     views: 290688
+  posted_chars: 252
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: martinnebelong-197784
   model: veo
   version: '3'
@@ -959,7 +996,7 @@ entries:
   version: '3'
   category: worlds
   mode: text
-  access: partial
+  access: post
   title: One Take From Food Stalls Into a Packed Arcade
   title_zh: 一镜从小吃摊穿进热闹街机厅
   url: https://x.com/MayorKingAI/status/1940545714393940344
@@ -988,6 +1025,12 @@ entries:
     bookmarks: 929
     likes: 742
     views: 247940
+  prompt_url: https://x.com/MayorKingAI/status/1940545726775546277
+  posted_chars: 588
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: coffeevectors-187884
   model: veo
   version: '3'
@@ -1025,12 +1068,13 @@ entries:
     bookmarks: 804
     likes: 909
     views: 89332
+  prompt_url: https://x.com/CoffeeVectors/status/1945508256199086310
 - id: coffeevectors-936509
   model: veo
   version: '3'
   category: action
   mode: image
-  access: partial
+  access: post
   title: Iron mask layers peel open to reveal faces
   title_zh: 机械面甲层层打开露出人脸
   url: https://x.com/CoffeeVectors/status/1948082017070936509
@@ -1062,6 +1106,11 @@ entries:
     bookmarks: 515
     likes: 821
     views: 48138
+  posted_chars: 236
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - images
 - id: fujimoto_hina-802907
   model: veo
   version: '3.1'
@@ -1098,6 +1147,11 @@ entries:
     bookmarks: 72
     likes: 119
     views: 16946
+  posted_chars: 2281
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: strength04_x-235749
   model: veo
   version: '3.1'
@@ -1134,6 +1188,11 @@ entries:
     bookmarks: 16
     likes: 144
     views: 4261
+  posted_chars: 2374
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ai_for_success-664695
   model: veo
   version: '3'
@@ -1169,6 +1228,11 @@ entries:
     bookmarks: 336
     likes: 300
     views: 31797
+  posted_chars: 1193
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: chillaikalan__-824452
   model: veo
   version: '3.1'
@@ -1206,6 +1270,11 @@ entries:
     bookmarks: 550
     likes: 577
     views: 31191
+  posted_chars: 1836
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: fujimoto_hina-328800
   model: veo
   version: '3.1'
@@ -1245,7 +1314,7 @@ entries:
   version: '3'
   category: launch
   mode: text
-  access: partial
+  access: post
   title: Clear suitcase fills with smoke and turns yellow
   title_zh: 透明行李箱灌满黄烟后变成黄色
   url: https://x.com/Salmaaboukarr/status/1946929763030839573
@@ -1271,6 +1340,12 @@ entries:
     bookmarks: 2370
     likes: 2427
     views: 278460
+  prompt_url: https://x.com/Salmaaboukarr/status/1946929765232886097
+  posted_chars: 1434
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: iamemily2050-938275
   model: veo
   version: '3'
@@ -1305,6 +1380,11 @@ entries:
     bookmarks: 1237
     likes: 823
     views: 68906
+  posted_chars: 1399
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: fujimoto_hina-372359
   model: veo
   version: '3.1'
@@ -1341,6 +1421,11 @@ entries:
     bookmarks: 58
     likes: 79
     views: 2847
+  posted_chars: 3467
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: iamemily2050-724371
   model: veo
   version: '3'
@@ -1377,6 +1462,11 @@ entries:
     bookmarks: 289
     likes: 298
     views: 40183
+  posted_chars: 2066
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: azed_ai-871273
   model: veo
   version: '3'
@@ -1412,6 +1502,11 @@ entries:
     bookmarks: 249
     likes: 311
     views: 23141
+  posted_chars: 1768
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: charaspowerai-649943
   model: veo
   version: '3'
@@ -1446,6 +1541,11 @@ entries:
     bookmarks: 232
     likes: 280
     views: 25349
+  posted_chars: 1782
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: heyglif-238817
   model: veo
   version: '3'
@@ -1481,6 +1581,11 @@ entries:
     bookmarks: 458
     likes: 389
     views: 76555
+  posted_chars: 1733
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: iamemily2050-589314
   model: veo
   version: '3'
@@ -1520,6 +1625,11 @@ entries:
     bookmarks: 194
     likes: 327
     views: 22030
+  posted_chars: 3460
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: azed_ai-939993
   model: veo
   version: '3'
@@ -1556,3 +1666,8 @@ entries:
     bookmarks: 72
     likes: 153
     views: 8363
+  posted_chars: 665
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none

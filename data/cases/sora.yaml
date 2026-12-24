@@ -33,6 +33,12 @@ entries:
     bookmarks: 1843
     likes: 2942
     views: 244371
+  prompt_url: https://x.com/EccentrismArt/status/1976308351303811496
+  posted_chars: 1224
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: framer_x-802022
   model: sora
   version: '2'
@@ -70,6 +76,12 @@ entries:
     bookmarks: 1270
     likes: 873
     views: 66014
+  prompt_url: https://x.com/Framer_X/status/1975945204679995536
+  posted_chars: 5435
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: mho_23-716753
   model: sora
   version: '2'
@@ -509,3 +521,8 @@ entries:
     bookmarks: 72
     likes: 141
     views: 13569
+  posted_chars: 978
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images

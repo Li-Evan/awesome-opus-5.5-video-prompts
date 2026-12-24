@@ -36,6 +36,11 @@ entries:
     bookmarks: 642
     likes: 643
     views: 36785
+  posted_chars: 1466
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: umesh_ai-411987
   model: hailuo
   version: H3
@@ -70,6 +75,12 @@ entries:
     bookmarks: 527
     likes: 462
     views: 58205
+  prompt_url: https://x.com/umesh_ai/status/2084227247586832868
+  posted_chars: 4307
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: aimikoda-283013
   model: hailuo
   version: H3
@@ -105,6 +116,11 @@ entries:
     bookmarks: 478
     likes: 419
     views: 29248
+  posted_chars: 2483
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: strength04_x-876376
   model: hailuo
   version: H3
@@ -137,6 +153,12 @@ entries:
     bookmarks: 157
     likes: 410
     views: 22632
+  prompt_url: https://x.com/Strength04_X/status/2101868833103602102
+  posted_chars: 9037
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: magnific-448271
   model: hailuo
   version: H3
@@ -172,6 +194,7 @@ entries:
     bookmarks: 329
     likes: 274
     views: 132418
+  prompt_url: https://x.com/magnific/status/2090423743298625761
 - id: doctorwasif-793574
   model: hailuo
   version: H3
@@ -209,6 +232,12 @@ entries:
     bookmarks: 14
     likes: 165
     views: 11676
+  posted_chars: 1815
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - music
 - id: azed_ai-870552
   model: hailuo
   version: H3
@@ -245,6 +274,12 @@ entries:
     bookmarks: 94
     likes: 149
     views: 7803
+  prompt_url: https://x.com/azed_ai/status/2087932482431910146
+  posted_chars: 4731
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: itsshara_ai-366484
   model: hailuo
   version: H3
@@ -282,6 +317,12 @@ entries:
     bookmarks: 31
     likes: 131
     views: 21221
+  prompt_url: https://x.com/itsshara_ai/status/2084571207161266231
+  posted_chars: 6250
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: ai_artworkgen-818272
   model: hailuo
   version: H3
@@ -321,6 +362,12 @@ entries:
     bookmarks: 104
     likes: 124
     views: 7069
+  posted_chars: 550
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - music
 - id: opener_ai-691127
   model: hailuo
   also:
@@ -359,6 +406,12 @@ entries:
     bookmarks: 98
     likes: 115
     views: 11804
+  prompt_url: https://x.com/opener_ai/status/2084814345343783308
+  posted_chars: 3140
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: kaanakz-692586
   model: hailuo
   version: H3
@@ -503,6 +556,12 @@ entries:
     bookmarks: 11
     likes: 62
     views: 13443
+  prompt_url: https://x.com/beginnersblog1/status/2083039427669230034
+  posted_chars: 6412
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: bennydaball_og-093293
   model: hailuo
   version: H3
@@ -602,6 +661,12 @@ entries:
     bookmarks: 176
     likes: 166
     views: 33490
+  prompt_url: https://x.com/ponzponz15/status/2091678690191216733
+  posted_chars: 5666
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: geekcatx-559272
   model: hailuo
   version: H3
@@ -640,6 +705,12 @@ entries:
     views: 103695
   also:
   - seedance
+  prompt_url: https://x.com/GeekCatX/status/2102984513794253008
+  posted_chars: 1047
+  posted_lang: zh
+  kind: template
+  inputs:
+  - reference-video
 - id: stellakjbk-502502
   model: hailuo
   version: H3
@@ -707,6 +778,12 @@ entries:
     bookmarks: 574
     likes: 589
     views: 95049
+  prompt_url: https://x.com/GeekCatX/status/2091813786051334176
+  posted_chars: 5245
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: devajyoti1231-1vgynd7
   model: hailuo
   version: H3
@@ -808,6 +885,11 @@ entries:
     video_hd: https://v.redd.it/7u35nfhhuxph1/CMAF_1080.mp4
   metrics:
     likes: 1549
+  posted_chars: 212
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: mlshih-1yikyur
   model: hailuo
   version: H3
@@ -1253,7 +1335,7 @@ entries:
   version: H3
   category: remix
   mode: image
-  access: partial
+  access: post
   title: Faux speedpaint grows a character from rough sketch
   title_zh: 以假乱真的角色插画绘制过程
   url: https://x.com/aimikoda/status/2094576083198951676
@@ -1283,6 +1365,12 @@ entries:
     bookmarks: 3374
     likes: 2389
     views: 7248641
+  prompt_url: https://x.com/aimikoda/status/2094576338187543010
+  posted_chars: 3140
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: hal2400_ai-733385
   model: hailuo
   version: ''
@@ -1355,6 +1443,11 @@ entries:
     bookmarks: 296
     likes: 339
     views: 23086
+  posted_chars: 3814
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mito_ai_la-874431
   model: hailuo
   version: H3
@@ -1467,7 +1560,7 @@ entries:
   version: H3
   category: story
   mode: image
-  access: partial
+  access: post
   title: Snowy Japanese short from one storyboard image
   title_zh: 一张分镜图生成的雪日短片
   url: https://x.com/TanLuAI/status/2116758528992113025
@@ -1497,6 +1590,12 @@ entries:
     bookmarks: 194
     likes: 133
     views: 22805
+  prompt_url: https://x.com/TanLuAI/status/2116758533412909524
+  posted_chars: 1548
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: papadupapadu-562929
   model: hailuo
   version: H3
@@ -1569,12 +1668,17 @@ entries:
     bookmarks: 56
     likes: 196
     views: 11265
+  posted_chars: 810
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: cia0_exe-616089
   model: hailuo
   version: H3
   category: showreel
   mode: refs
-  access: partial
+  access: post
   title: Rune-haloed swordbearer designed as a looping website hero
   title_zh: 符文光环执剑者的网页首屏动画
   url: https://x.com/Cia0_exe/status/2083090068378616089
@@ -1609,12 +1713,18 @@ entries:
     bookmarks: 9
     likes: 97
     views: 61028
+  prompt_url: https://x.com/Cia0_exe/status/2083090227166658684
+  posted_chars: 4349
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: cia0_exe-874724
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Anime swordswoman loop framed by giant kinetic type
   title_zh: 超大字体衬托的动漫女剑客循环短片
   url: https://x.com/Cia0_exe/status/2082774526098874724
@@ -1649,6 +1759,12 @@ entries:
     bookmarks: 10
     likes: 86
     views: 63595
+  prompt_url: https://x.com/Cia0_exe/status/2082774668562538636
+  posted_chars: 6912
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: forever7943-690333
   model: hailuo
   version: ''
@@ -1764,7 +1880,7 @@ entries:
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Jade and Stone Titles for an Ancient Epic
   title_zh: 翡翠和石刻拼出的玛雅剧集片头
   url: https://x.com/HBCoop_/status/2087539373420228818
@@ -1794,6 +1910,12 @@ entries:
     bookmarks: 920
     likes: 1030
     views: 49197
+  prompt_url: https://x.com/HBCoop_/status/2087539385508278670
+  posted_chars: 2278
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tanabe_fragm-919515
   model: hailuo
   version: H3
@@ -1833,12 +1955,17 @@ entries:
     bookmarks: 787
     likes: 618
     views: 68269
+  posted_chars: 7177
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - none
 - id: pixelaigc-929579
   model: hailuo
   version: H3
   category: story
   mode: text
-  access: partial
+  access: post
   title: Period-drama confrontation from a home PC running H3
   title_zh: 家用显卡本地跑出的古典庄园对峙戏
   url: https://x.com/PixelAigc/status/2093563293306929579
@@ -1873,12 +2000,18 @@ entries:
     bookmarks: 684
     likes: 478
     views: 84584
+  prompt_url: https://x.com/PixelAigc/status/2093563300328141192
+  posted_chars: 3496
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: thefinnmckenty-617683
   model: hailuo
   version: H3
   category: remix
   mode: video
-  access: partial
+  access: post
   title: Real hallway walk reborn as a 1970s spooky cartoon
   title_zh: 走廊实拍秒变七十年代鬼屋动画
   url: https://x.com/thefinnmckenty/status/2102140381001617683
@@ -1943,6 +2076,11 @@ entries:
     bookmarks: 35
     likes: 142
     views: 10787
+  posted_chars: 696
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: doctorwasif-935100
   model: hailuo
   version: H3
@@ -1978,6 +2116,12 @@ entries:
     bookmarks: 260
     likes: 317
     views: 59157
+  posted_chars: 901
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - music
 - id: taya_mama_ai-965254
   model: hailuo
   version: H3
@@ -2016,12 +2160,17 @@ entries:
     bookmarks: 484
     likes: 430
     views: 60368
+  posted_chars: 2035
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: kentdhani-992627
   model: hailuo
   version: H3
   category: story
   mode: refs
-  access: partial
+  access: post
   title: Face stays steady as train lights sweep past
   title_zh: 列车灯光扫过脸庞依然不走样
   url: https://x.com/kentdhani/status/2107736392247992627
@@ -2051,6 +2200,12 @@ entries:
     bookmarks: 236
     likes: 200
     views: 26315
+  prompt_url: https://x.com/kentdhani/status/2107736396861526115
+  posted_chars: 8562
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: egeberkina-588086
   model: hailuo
   version: H3
@@ -2087,6 +2242,11 @@ entries:
     bookmarks: 206
     likes: 232
     views: 23274
+  posted_chars: 2251
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: lepadphone-376793
   model: hailuo
   version: H3
@@ -2196,6 +2356,12 @@ entries:
     bookmarks: 360
     likes: 301
     views: 40642
+  posted_chars: 6957
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - reference-video
 - id: cocktailpeanut-024495
   model: hailuo
   version: H3
@@ -2232,6 +2398,11 @@ entries:
     bookmarks: 75
     likes: 95
     views: 8190
+  posted_chars: 1281
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: oggii_0-165289
   model: hailuo
   version: H3
@@ -2268,6 +2439,11 @@ entries:
     bookmarks: 62
     likes: 71
     views: 17236
+  posted_chars: 1429
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: endfolding79421-734840
   model: hailuo
   version: H3
@@ -2307,6 +2483,11 @@ entries:
     bookmarks: 67
     likes: 44
     views: 3977
+  posted_chars: 3456
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: diplomeme-380671
   model: hailuo
   version: H3
@@ -2345,6 +2526,11 @@ entries:
     bookmarks: 33
     likes: 103
     views: 14167
+  posted_chars: 1315
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: cocktailpeanut-167396
   model: hailuo
   version: H3
@@ -2378,12 +2564,17 @@ entries:
     bookmarks: 41
     likes: 80
     views: 10460
+  posted_chars: 852
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: glitterpixely-872626
   model: hailuo
   version: H3
   category: game
   mode: text
-  access: partial
+  access: post
   title: Fire-ringed fighter gets a game-style character reveal
   title_zh: 火环战士的游戏风角色登场短片
   url: https://x.com/GlitterPixely/status/2086599324125872626
@@ -2412,6 +2603,13 @@ entries:
     bookmarks: 27
     likes: 110
     views: 5094
+  prompt_url: https://x.com/GlitterPixely/status/2086599326646628538
+  posted_chars: 5689
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - music
 - id: codewithhajra-166116
   model: hailuo
   version: H3
@@ -2449,12 +2647,17 @@ entries:
     bookmarks: 20
     likes: 108
     views: 10293
+  posted_chars: 3514
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: azed_ai-076759
   model: hailuo
   version: H3
   category: social
   mode: text
-  access: partial
+  access: post
   title: Stand-Up Comic Works a Brick-Walled Club Crowd
   title_zh: 砖墙小剧场里的单口喜剧
   url: https://x.com/azed_ai/status/2087208466264076759
@@ -2485,6 +2688,12 @@ entries:
     bookmarks: 27
     likes: 86
     views: 4864
+  prompt_url: https://x.com/azed_ai/status/2087208478758842551
+  posted_chars: 1936
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ivanfioravanti-290296
   model: hailuo
   version: H3
@@ -2557,6 +2766,12 @@ entries:
     bookmarks: 25
     likes: 72
     views: 15217
+  posted_chars: 4832
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
+  - music
 - id: noorwithwifi-907132
   model: hailuo
   version: H3
@@ -2591,12 +2806,17 @@ entries:
     bookmarks: 10
     likes: 107
     views: 12891
+  posted_chars: 475
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: amcontroo-637965
   model: hailuo
   version: H3
   category: launch
   mode: image
-  access: partial
+  access: post
   title: Camera Lens Commercial with an Exploded Glass View
   title_zh: 镜片分解展示的镜头广告
   url: https://x.com/AmControo/status/2085366255540637965
@@ -2627,6 +2847,12 @@ entries:
     bookmarks: 11
     likes: 98
     views: 37529
+  prompt_url: https://x.com/AmControo/status/2085366794995306954
+  posted_chars: 2082
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: maercihh-805571
   model: hailuo
   version: H3
@@ -2662,6 +2888,11 @@ entries:
     bookmarks: 16
     likes: 82
     views: 9079
+  posted_chars: 2934
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: itxsarmadd-666438
   model: hailuo
   version: H3
@@ -2698,6 +2929,11 @@ entries:
     bookmarks: 9
     likes: 92
     views: 7538
+  posted_chars: 1362
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: diplomeme-116099
   model: hailuo
   version: H3
@@ -2733,6 +2969,11 @@ entries:
     bookmarks: 17
     likes: 67
     views: 2011
+  posted_chars: 2380
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: yourplugai-698388
   model: hailuo
   version: H3
@@ -2769,12 +3010,17 @@ entries:
     bookmarks: 6
     likes: 98
     views: 9969
+  posted_chars: 8421
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: kiber_alla-894024
   model: hailuo
   version: H3
   category: music
   mode: refs
-  access: partial
+  access: post
   title: Poster-Style Lyric Video with a Woman in Red
   title_zh: 红衣女子与海报式大字歌词
   url: https://x.com/Kiber_Alla/status/2085138181133894024
@@ -2809,7 +3055,7 @@ entries:
   version: H3
   category: game
   mode: refs
-  access: partial
+  access: post
   title: Dachshund Skateboard Select Screen Rolls into Gameplay
   title_zh: 腊肠狗当滑板的游戏选择界面
   url: https://x.com/0xbisc/status/2084626773015417323
@@ -2841,6 +3087,12 @@ entries:
     bookmarks: 26
     likes: 33
     views: 3567
+  prompt_url: https://x.com/0xbisc/status/2084626778233143444
+  posted_chars: 3549
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: itxsarmadd-186579
   model: hailuo
   version: H3
@@ -2876,6 +3128,11 @@ entries:
     bookmarks: 8
     likes: 86
     views: 2365
+  posted_chars: 1870
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: sipteaandcoffee-571041
   model: hailuo
   version: H3
@@ -2911,6 +3168,11 @@ entries:
     bookmarks: 16
     likes: 61
     views: 35644
+  posted_chars: 1116
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: feesyiam-320190
   model: hailuo
   version: H3
@@ -2948,6 +3210,11 @@ entries:
     bookmarks: 11
     likes: 70
     views: 11000
+  posted_chars: 2771
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: aiwarper-652641
   model: hailuo
   version: H3
@@ -3022,12 +3289,17 @@ entries:
     bookmarks: 22
     likes: 34
     views: 2445
+  posted_chars: 1077
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: dheepanratnam-963371
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Old field-guide bird sketches and colors itself
   title_zh: 老图鉴里的小鸟自己起稿上色
   url: https://x.com/Dheepanratnam/status/2086312209919963371
@@ -3058,6 +3330,12 @@ entries:
     bookmarks: 14
     likes: 51
     views: 1852
+  prompt_url: https://x.com/Dheepanratnam/status/2086312213745197085
+  posted_chars: 4328
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: cocktailpeanut-182507
   model: hailuo
   version: H3
@@ -3092,12 +3370,17 @@ entries:
     bookmarks: 14
     likes: 49
     views: 6122
+  posted_chars: 342
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: mayorkingai-938945
   model: hailuo
   version: H3
   category: social
   mode: text
-  access: partial
+  access: post
   title: Anime couple's souls leave during a horror movie
   title_zh: 看恐怖片吓到灵魂出窍的动漫情侣
   url: https://x.com/MayorKingAI/status/2107531471103938945
@@ -3127,6 +3410,12 @@ entries:
     bookmarks: 15
     likes: 45
     views: 2601
+  prompt_url: https://x.com/MayorKingAI/status/2107531484244627614
+  posted_chars: 3650
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: cocktailpeanut-335284
   model: hailuo
   version: H3
@@ -3161,12 +3450,17 @@ entries:
     bookmarks: 14
     likes: 42
     views: 3633
+  posted_chars: 765
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: stellakjbk-263455
   model: hailuo
   version: H3
   category: action
   mode: image
-  access: partial
+  access: post
   title: Xianxia duel with a towering crimson phantom
   title_zh: 仙侠对决：赤色巨影与云上仙宫
   url: https://x.com/Stellakjbk/status/2086021869040263455
@@ -3197,12 +3491,18 @@ entries:
     bookmarks: 14
     likes: 33
     views: 9562
+  prompt_url: https://x.com/Stellakjbk/status/2086021965815373850
+  posted_chars: 1131
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: dheepanratnam-844521
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: partial
+  access: post
   title: Hushed off-roader concept ad on a misty moor
   title_zh: 静谧越野车广告：荒原与雄鹿
   url: https://x.com/Dheepanratnam/status/2084201268977844521
@@ -3234,12 +3534,18 @@ entries:
     bookmarks: 9
     likes: 46
     views: 2952
+  prompt_url: https://x.com/Dheepanratnam/status/2084201274661056775
+  posted_chars: 6511
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: opener_ai-099381
   model: hailuo
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Mid-century cut-paper titles for Ink After Dark
   title_zh: 复古剪纸风片头《Ink After Dark》
   url: https://x.com/opener_ai/status/2087042643369099381
@@ -3274,12 +3580,18 @@ entries:
     bookmarks: 14
     likes: 29
     views: 1277
+  prompt_url: https://x.com/opener_ai/status/2087042646397403306
+  posted_chars: 4326
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: cia0_exe-524882
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Ink-wash swordswoman and a gold-veined blade
   title_zh: 墨色剑客与金纹长刃
   url: https://x.com/Cia0_exe/status/2083525563491524882
@@ -3311,6 +3623,12 @@ entries:
     bookmarks: 9
     likes: 40
     views: 4091
+  prompt_url: https://x.com/Cia0_exe/status/2083525568377876535
+  posted_chars: 4973
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: taaruk_-612348
   model: hailuo
   version: H3
@@ -3348,6 +3666,11 @@ entries:
     bookmarks: 11
     likes: 34
     views: 6076
+  posted_chars: 1706
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: glennhasabeard-997920
   model: hailuo
   version: H3
@@ -3421,6 +3744,11 @@ entries:
     bookmarks: 13
     likes: 21
     views: 1324
+  posted_chars: 1101
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: shinebynous-622337
   model: hailuo
   version: H3
@@ -3462,6 +3790,11 @@ entries:
     bookmarks: 6
     likes: 27
     views: 1289
+  posted_chars: 4495
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: mireilledartois-311602
   model: hailuo
   version: H3
@@ -3496,6 +3829,12 @@ entries:
     bookmarks: 3
     likes: 30
     views: 1915
+  posted_chars: 330
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - music
 - id: junwatu-911311
   model: hailuo
   version: H3
@@ -3531,6 +3870,11 @@ entries:
     bookmarks: 5
     likes: 24
     views: 934
+  posted_chars: 1267
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: haruuraeadss-947872
   model: hailuo
   version: H3
@@ -3568,6 +3912,11 @@ entries:
     bookmarks: 5
     likes: 21
     views: 4773
+  posted_chars: 2190
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: haruuraeadss-247434
   model: hailuo
   version: H3
@@ -3603,12 +3952,17 @@ entries:
     bookmarks: 4
     likes: 22
     views: 17362
+  posted_chars: 3210
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: varts_works-101788
   model: hailuo
   version: H3
   category: story
   mode: refs
-  access: partial
+  access: post
   title: Slow-falling paper after a death-game ballroom brawl
   title_zh: 死亡游戏混战后，纸片缓缓飘落
   url: https://x.com/varts_works/status/2107369186121101788
@@ -3639,12 +3993,18 @@ entries:
     bookmarks: 1
     likes: 21
     views: 917
+  prompt_url: https://x.com/varts_works/status/2107369189359104119
+  posted_chars: 1521
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: ponzponz15-282216
   model: hailuo
   version: H3
   category: launch
   mode: text
-  access: partial
+  access: post
   title: Three Little Pigs retold as a home-builder ad
   title_zh: 三只小猪改编成盖房公司广告
   url: https://x.com/ponzponz15/status/2097891416798282216
@@ -3676,6 +4036,12 @@ entries:
     bookmarks: 215
     likes: 278
     views: 33485
+  prompt_url: https://x.com/ponzponz15/status/2097891420808101968
+  posted_chars: 5994
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: eternityspring-114535
   model: hailuo
   version: H3
@@ -3712,6 +4078,7 @@ entries:
     bookmarks: 234
     likes: 138
     views: 80083
+  prompt_url: https://x.com/eternityspring/status/2091187821474382194
 - id: minmin_4410-326626
   model: hailuo
   version: H3
@@ -3783,6 +4150,11 @@ entries:
     bookmarks: 171
     likes: 118
     views: 14257
+  posted_chars: 6203
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: charaspowerai-354988
   model: hailuo
   version: H3
@@ -3819,12 +4191,17 @@ entries:
     bookmarks: 142
     likes: 161
     views: 8885
+  posted_chars: 1058
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: steftranquillin-553907
   model: hailuo
   version: H3
   category: remix
   mode: video
-  access: partial
+  access: post
   title: New camera angles on a giant wall-clinging octopus
   title_zh: 给扒在楼上的巨型章鱼补拍新机位
   url: https://x.com/steftranquillin/status/2102318276642553907
@@ -3856,12 +4233,18 @@ entries:
     bookmarks: 153
     likes: 126
     views: 8759
+  prompt_url: https://x.com/steftranquillin/status/2102318279863718257
+  posted_chars: 2172
+  posted_lang: en
+  kind: spec
+  inputs:
+  - reference-video
 - id: photogenicweeke-317751
   model: hailuo
   version: H3
   category: remix
   mode: image
-  access: partial
+  access: post
   title: Fake drawing timelapse of a girl watering a fern
   title_zh: 以假乱真的少女浇花手绘过程
   url: https://x.com/PhotogenicWeekE/status/2093133440359317751
@@ -3890,12 +4273,18 @@ entries:
     bookmarks: 145
     likes: 149
     views: 46174
+  prompt_url: https://x.com/PhotogenicWeekE/status/2093133529785983467
+  posted_chars: 1001
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: aziz4ai-558159
   model: hailuo
   version: H3
   category: showreel
   mode: refs
-  access: partial
+  access: post
   title: The word imagine morphs through sun and chrome
   title_zh: 单词变形成太阳和金属质感大字
   url: https://x.com/aziz4ai/status/2088748628571558159
@@ -3926,12 +4315,18 @@ entries:
     bookmarks: 149
     likes: 111
     views: 8323
+  prompt_url: https://x.com/aziz4ai/status/2088748633860853984
+  posted_chars: 4678
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: iqrasaifiai-159256
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Anime intro with giant 3D words crashing down
   title_zh: 巨型立体字砸场的动画开场
   url: https://x.com/IqrasaifiAI/status/2100030154668159256
@@ -3965,6 +4360,12 @@ entries:
     bookmarks: 141
     likes: 130
     views: 6844
+  prompt_url: https://x.com/IqrasaifiAI/status/2100030155590865221
+  posted_chars: 2244
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: pixelaigc-549391
   model: hailuo
   version: H3
@@ -3999,6 +4400,11 @@ entries:
     bookmarks: 134
     likes: 148
     views: 17062
+  posted_chars: 293
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - images
 - id: spectromachina-401499
   model: hailuo
   version: H3
@@ -4036,12 +4442,17 @@ entries:
     bookmarks: 112
     likes: 184
     views: 11976
+  posted_chars: 691
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: artedeingenio-004950
   model: hailuo
   version: H3
   category: music
   mode: text
-  access: partial
+  access: post
   title: Brutalist dance wrapped in motion-tracking boxes
   title_zh: 混凝土大厅里被追踪框锁住的舞者
   url: https://x.com/Artedeingenio/status/2095818230292004950
@@ -4072,6 +4483,12 @@ entries:
     bookmarks: 108
     likes: 136
     views: 8546
+  prompt_url: https://x.com/Artedeingenio/status/2095818233932661214
+  posted_chars: 6571
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: eternityspring-097333
   model: hailuo
   version: H3
@@ -4142,12 +4559,17 @@ entries:
     bookmarks: 70
     likes: 206
     views: 8670
+  posted_chars: 3728
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: whorange__-974704
   model: hailuo
   version: H3
   category: action
   mode: refs
-  access: partial
+  access: post
   title: Braided blade fighter duels a giant wading bird
   title_zh: 长辫少女挥巨刃大战巨型水鸟
   url: https://x.com/whorange__/status/2090392284516974704
@@ -4182,12 +4604,19 @@ entries:
     bookmarks: 76
     likes: 169
     views: 59118
+  prompt_url: https://x.com/whorange__/status/2090392289206239415
+  posted_chars: 1261
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - images
+  - reference-video
 - id: aisearchio-043716
   model: hailuo
   version: H3
   category: music
   mode: refs
-  access: partial
+  access: post
   title: Boy-band dance video synced to an uploaded song
   title_zh: 跟着上传歌曲卡点的男团 MV
   url: https://x.com/aisearchio/status/2082932693613043716
@@ -4218,12 +4647,19 @@ entries:
     bookmarks: 76
     likes: 154
     views: 11569
+  prompt_url: https://x.com/aisearchio/status/2082932695479517354
+  posted_chars: 343
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - music
 - id: geekcatx-459885
   model: hailuo
   version: H3
   category: worlds
   mode: image
-  access: partial
+  access: post
   title: Looking up through pink lotuses to blue sky
   title_zh: 仰拍荷花与老树的治愈风景
   url: https://x.com/GeekCatX/status/2096937966434459885
@@ -4253,6 +4689,12 @@ entries:
     bookmarks: 97
     likes: 86
     views: 10527
+  prompt_url: https://x.com/GeekCatX/status/2096938211922895326
+  posted_chars: 2264
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: taorinne-746202
   model: hailuo
   version: H3
@@ -4290,12 +4732,17 @@ entries:
     bookmarks: 81
     likes: 121
     views: 12005
+  posted_chars: 3157
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
 - id: ivanka_humeniuk-931081
   model: hailuo
   version: H3
   category: music
   mode: refs
-  access: partial
+  access: post
   title: Three-Woman Dark-Pop Music Video With Lip Sync
   title_zh: 三人暗黑流行MV，对口型一次生成
   url: https://x.com/ivanka_humeniuk/status/2082854898907931081
@@ -4327,12 +4774,16 @@ entries:
     bookmarks: 74
     likes: 113
     views: 6629
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: stellakjbk-958664
   model: hailuo
   version: H3
   category: worlds
   mode: image
-  access: partial
+  access: post
   title: Tiny Figures Before Colossal Xianxia Cloud Palaces
   title_zh: 仙侠云海巨景前的渺小身影
   url: https://x.com/Stellakjbk/status/2085040940196958664
@@ -4358,6 +4809,12 @@ entries:
     bookmarks: 61
     likes: 123
     views: 17626
+  prompt_url: https://x.com/Stellakjbk/status/2085042076455174589
+  posted_chars: 543
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: endfolding79421-536216
   model: hailuo
   version: H3
@@ -4396,12 +4853,18 @@ entries:
     bookmarks: 78
     likes: 71
     views: 5514
+  posted_chars: 3198
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - reference-video
 - id: mi7_crypto-383681
   model: hailuo
   version: H3
   category: launch
   mode: image
-  access: partial
+  access: post
   title: Fictional soda ad built from a generated storyboard
   title_zh: 虚构汽水广告：先画分镜板再生成
   url: https://x.com/mi7_crypto/status/2083042578883383681
@@ -4432,12 +4895,18 @@ entries:
     bookmarks: 11
     likes: 189
     views: 3593
+  prompt_url: https://x.com/mi7_crypto/status/2083042581626376521
+  posted_chars: 3255
+  posted_lang: ja
+  kind: pipeline
+  inputs:
+  - images
 - id: artedeingenio-900560
   model: hailuo
   version: H3
   category: music
   mode: text
-  access: partial
+  access: post
   title: Silhouette swordsman slashes through giant slogan typography
   title_zh: 黑色剪影剑客劈开巨幅标语
   url: https://x.com/Artedeingenio/status/2099492332944900560
@@ -4504,6 +4973,11 @@ entries:
     bookmarks: 17
     likes: 102
     views: 2758
+  posted_chars: 3280
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: codewithhajra-554459
   model: hailuo
   version: H3
@@ -4539,12 +5013,17 @@ entries:
     bookmarks: 18
     likes: 92
     views: 4536
+  posted_chars: 3872
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: shamsamin56-143224
   model: hailuo
   version: H3
   category: game
   mode: refs
-  access: partial
+  access: post
   title: Cyberpunk loadout screen opens into a neon city
   title_zh: 赛博游戏换装界面切到霓虹城市画面
   url: https://x.com/ShamsAmin56/status/2082798559901143224
@@ -4576,12 +5055,18 @@ entries:
     bookmarks: 13
     likes: 103
     views: 16844
+  prompt_url: https://x.com/ShamsAmin56/status/2082798564032282747
+  posted_chars: 3746
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: cia0_exe-938130
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Fan dancer loops through giant type and paper bursts
   title_zh: 扇舞者与巨型动态文字的无缝循环
   url: https://x.com/Cia0_exe/status/2090280005632938130
@@ -4617,6 +5102,12 @@ entries:
     bookmarks: 23
     likes: 72
     views: 18730
+  prompt_url: https://x.com/Cia0_exe/status/2090280084574023969
+  posted_chars: 7235
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: pixelaigc-483549
   model: hailuo
   version: H3
@@ -4652,6 +5143,11 @@ entries:
     bookmarks: 27
     likes: 59
     views: 4987
+  posted_chars: 380
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - images
 - id: sadiamalik182-783085
   model: hailuo
   version: H3
@@ -4687,6 +5183,11 @@ entries:
     bookmarks: 9
     likes: 109
     views: 23171
+  posted_chars: 2450
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: itxsarmadd-087216
   model: hailuo
   version: H3
@@ -4729,7 +5230,7 @@ entries:
   version: H3
   category: music
   mode: refs
-  access: partial
+  access: post
   title: Robot-headed singer performs on a foggy blue street
   title_zh: 蓝雾老街上唱跳的机器人头歌手
   url: https://x.com/bennash/status/2083065653104107776
@@ -4758,6 +5259,13 @@ entries:
     bookmarks: 14
     likes: 91
     views: 7054
+  prompt_url: https://x.com/bennash/status/2083065655390031980
+  posted_chars: 127
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - reference-video
+  - music
 - id: aiehon_aya-597837
   model: hailuo
   version: H3
@@ -4793,12 +5301,17 @@ entries:
     bookmarks: 25
     likes: 56
     views: 3491
+  posted_chars: 725
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: amcontroo-035223
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: partial
+  access: post
   title: Coffee ad spells words out of beans and steam
   title_zh: 用咖啡豆和热气拼出单词的咖啡广告
   url: https://x.com/AmControo/status/2083552263449035223
@@ -4828,6 +5341,12 @@ entries:
     bookmarks: 7
     likes: 107
     views: 52799
+  prompt_url: https://x.com/AmControo/status/2083553142436716587
+  posted_chars: 4713
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: zephyraleigh-370965
   model: hailuo
   version: H3
@@ -4863,6 +5382,11 @@ entries:
     bookmarks: 23
     likes: 50
     views: 6375
+  posted_chars: 2728
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: lettyvesper-113181
   model: hailuo
   version: H3
@@ -4898,6 +5422,11 @@ entries:
     bookmarks: 1
     likes: 113
     views: 2455
+  posted_chars: 1379
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: aiwithsaira-210536
   model: hailuo
   version: H3
@@ -4935,12 +5464,17 @@ entries:
     bookmarks: 11
     likes: 78
     views: 13912
+  posted_chars: 2366
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: ivanka_humeniuk-464203
   model: hailuo
   version: H3
   category: game
   mode: refs
-  access: partial
+  access: post
   title: Mona Lisa Becomes a Playable RPG Character
   title_zh: 蒙娜丽莎变成可操控的游戏角色
   url: https://x.com/ivanka_humeniuk/status/2083555429758464203
@@ -4972,6 +5506,12 @@ entries:
     bookmarks: 15
     likes: 66
     views: 2579
+  prompt_url: https://x.com/ivanka_humeniuk/status/2083555447529755017
+  posted_chars: 16152
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: aresotik-194942
   model: hailuo
   version: H3
@@ -5047,6 +5587,7 @@ entries:
     bookmarks: 5
     likes: 86
     views: 16927
+  prompt_url: https://x.com/Cia0_exe/status/2083180243687227676
 - id: allaaisling-494764
   model: hailuo
   version: H3
@@ -5080,6 +5621,11 @@ entries:
     bookmarks: 22
     likes: 37
     views: 2240
+  posted_chars: 1990
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: maercihh-679353
   model: hailuo
   version: H3
@@ -5113,12 +5659,17 @@ entries:
     bookmarks: 13
     likes: 64
     views: 7182
+  posted_chars: 1528
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: eternityspring-959894
   model: hailuo
   version: H3
   category: story
   mode: image
-  access: partial
+  access: post
   title: A New Top Scholar's Triumph in First Person
   title_zh: 第一视角看状元及第的古装短片
   url: https://x.com/eternityspring/status/2102418200503959894
@@ -5149,6 +5700,12 @@ entries:
     bookmarks: 22
     likes: 34
     views: 10157
+  prompt_url: https://x.com/eternityspring/status/2102418204744466900
+  posted_chars: 7699
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: haruuraeadss-080299
   model: hailuo
   version: H3
@@ -5187,12 +5744,17 @@ entries:
     bookmarks: 4
     likes: 87
     views: 34494
+  posted_chars: 3956
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: cia0_exe-279974
   model: hailuo
   version: H3
   category: game
   mode: image
-  access: partial
+  access: post
   title: Lightning Fan-Dance Skill Reel with Giant Calligraphy
   title_zh: 雷属性舞扇角色的大字技能预告
   url: https://x.com/Cia0_exe/status/2091392123497279974
@@ -5225,12 +5787,18 @@ entries:
     bookmarks: 17
     likes: 47
     views: 34714
+  prompt_url: https://x.com/Cia0_exe/status/2091392216786932089
+  posted_chars: 7409
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: futurevibesai-085017
   model: hailuo
   version: H3
   category: history
   mode: text
-  access: partial
+  access: post
   title: Rome Travel Reel with Magazine-Style Headlines
   title_zh: 杂志大标题风格的罗马竖屏短片
   url: https://x.com/FutureVibesAi/status/2096549119234085017
@@ -5259,6 +5827,12 @@ entries:
     bookmarks: 19
     likes: 39
     views: 1871
+  prompt_url: https://x.com/FutureVibesAi/status/2096549334649381263
+  posted_chars: 3885
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: glennhasabeard-846429
   model: hailuo
   version: H3
@@ -5301,7 +5875,7 @@ entries:
   version: H3
   category: story
   mode: image
-  access: partial
+  access: post
   title: Paper-Cut Diver and Cat Meet a Glowing Jellyfish
   title_zh: 纸雕小潜水员和猫遇见发光水母
   url: https://x.com/AiMeowing/status/2082964095410512241
@@ -5332,6 +5906,12 @@ entries:
     bookmarks: 6
     likes: 77
     views: 12390
+  prompt_url: https://x.com/AiMeowing/status/2082964098925355430
+  posted_chars: 2424
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: allaaisling-446745
   model: hailuo
   version: H3
@@ -5367,12 +5947,17 @@ entries:
     bookmarks: 7
     likes: 69
     views: 18085
+  posted_chars: 2239
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: cia0_exe-009447
   model: hailuo
   version: H3
   category: action
   mode: refs
-  access: partial
+  access: post
   title: Swordswoman Splits Boulders With a Molten Greatsword
   title_zh: 女剑客一刀劈开巨石，熔岩迸出
   url: https://x.com/Cia0_exe/status/2082693906224009447
@@ -5409,7 +5994,7 @@ entries:
   version: H3
   category: music
   mode: text
-  access: partial
+  access: post
   title: Red-Haired Fighter in an Anime Lyric Video
   title_zh: 红发少年蓝焰斩击动漫MV
   url: https://x.com/whorange__/status/2090671364281884983
@@ -5438,12 +6023,18 @@ entries:
     bookmarks: 9
     likes: 63
     views: 1729
+  prompt_url: https://x.com/whorange__/status/2090671367423496255
+  posted_chars: 1685
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: artedeingenio-114973
   model: hailuo
   version: H3
   category: launch
   mode: text
-  access: partial
+  access: post
   title: Earbud Commercial With an Exploded-View Breakdown
   title_zh: 耳机广告：零件爆炸拆解加声波
   url: https://x.com/Artedeingenio/status/2097262898368114973
@@ -5475,6 +6066,12 @@ entries:
     bookmarks: 20
     likes: 30
     views: 2848
+  prompt_url: https://x.com/Artedeingenio/status/2097262901920760289
+  posted_chars: 5645
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: xavier_mitjana-160587
   model: hailuo
   version: H3
@@ -5509,6 +6106,11 @@ entries:
     bookmarks: 9
     likes: 59
     views: 13072
+  posted_chars: 556
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: chatgptpaglu-548018
   model: hailuo
   version: H3
@@ -5544,12 +6146,17 @@ entries:
     bookmarks: 5
     likes: 69
     views: 2254
+  posted_chars: 2646
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: cia0_exe-613775
   model: hailuo
   version: H3
   category: story
   mode: refs
-  access: partial
+  access: post
   title: Red-Clad Heroine Trailer With Ribbons of Crimson Energy
   title_zh: 红衣女战士挥动赤红能量的预告片
   url: https://x.com/Cia0_exe/status/2091147848058613775
@@ -5583,6 +6190,12 @@ entries:
     bookmarks: 9
     likes: 56
     views: 28765
+  prompt_url: https://x.com/Cia0_exe/status/2091148555977470131
+  posted_chars: 4849
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: underwoodxie96-386563
   model: hailuo
   version: H3
@@ -5618,6 +6231,11 @@ entries:
     bookmarks: 10
     likes: 50
     views: 13447
+  posted_chars: 2623
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: hbcoop_-873954
   model: hailuo
   version: H3
@@ -5655,12 +6273,13 @@ entries:
     bookmarks: 18
     likes: 20
     views: 2543
+  prompt_url: https://x.com/HBCoop_/status/2114024452329820622
 - id: h64g_-516749
   model: hailuo
   version: H3
   category: music
   mode: refs
-  access: partial
+  access: post
   title: Solo Singer Before Giant Kinetic Lyric Projections
   title_zh: 巨幅动态歌词前的独唱MV
   url: https://x.com/h64g_/status/2092307579221516749
@@ -5760,6 +6379,11 @@ entries:
     bookmarks: 7
     likes: 46
     views: 2942
+  posted_chars: 3781
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: bmx_ai13-983412
   model: hailuo
   version: H3
@@ -5794,12 +6418,17 @@ entries:
     bookmarks: 15
     likes: 22
     views: 734
+  posted_chars: 1922
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tokyo_valentine-341084
   model: hailuo
   version: H3
   category: social
   mode: refs
-  access: partial
+  access: post
   title: An Unbreakable Thread with a Rewind Button
   title_zh: 剪不断的线居然带收线键
   url: https://x.com/tokyo_Valentine/status/2102267666694341084
@@ -5830,6 +6459,12 @@ entries:
     bookmarks: 11
     likes: 31
     views: 3371
+  prompt_url: https://x.com/tokyo_Valentine/status/2102267670620221538
+  posted_chars: 5263
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: naonekozamurai-725179
   model: hailuo
   version: H3
@@ -5866,6 +6501,11 @@ entries:
     bookmarks: 9
     likes: 35
     views: 8065
+  posted_chars: 4180
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - none
 - id: bmx_ai13-933528
   model: hailuo
   version: H3
@@ -5902,6 +6542,11 @@ entries:
     bookmarks: 5
     likes: 44
     views: 2225
+  posted_chars: 4890
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: harboriis-733357
   model: hailuo
   version: H3
@@ -5937,6 +6582,11 @@ entries:
     bookmarks: 7
     likes: 38
     views: 2326
+  posted_chars: 1841
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: cardoso-781551
   model: hailuo
   version: H3
@@ -5975,12 +6625,17 @@ entries:
     bookmarks: 8
     likes: 33
     views: 4725
+  posted_chars: 3757
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: glennhasabeard-876810
   model: hailuo
   version: H3
   category: worlds
   mode: image
-  access: post
+  access: partial
   title: Peeling Wallpaper Reveals Open Sky Behind the Wall
   title_zh: 墙纸卷落，墙后露出蓝天
   url: https://x.com/GlennHasABeard/status/2102041528654876810
@@ -6018,7 +6673,7 @@ entries:
   version: H3
   category: social
   mode: image
-  access: partial
+  access: post
   title: Stopping the Rain Leaves a Personal Raincloud
   title_zh: 想让雨停，结果头顶多了朵雨云
   url: https://x.com/tokyo_Valentine/status/2106945512389877940
@@ -6049,6 +6704,12 @@ entries:
     bookmarks: 9
     likes: 28
     views: 1564
+  prompt_url: https://x.com/tokyo_Valentine/status/2106945516118691977
+  posted_chars: 5476
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: bmx_ai13-216780
   model: hailuo
   version: H3
@@ -6087,6 +6748,11 @@ entries:
     bookmarks: 10
     likes: 24
     views: 2429
+  posted_chars: 5037
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: sebatheepan-927857
   model: hailuo
   version: H3
@@ -6124,6 +6790,11 @@ entries:
     bookmarks: 6
     likes: 23
     views: 816
+  posted_chars: 1166
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: amynys-407287
   model: hailuo
   version: H3
@@ -6161,6 +6832,11 @@ entries:
     likes: 41
     views: 857
     bookmarks: 0
+  posted_chars: 751
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: tebasaki3d-030578
   model: hailuo
   version: H3
@@ -6192,12 +6868,17 @@ entries:
     bookmarks: 2
     likes: 34
     views: 1695
+  posted_chars: 51
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - none
 - id: hbcoop_-886660
   model: hailuo
   version: H3
   category: social
   mode: text
-  access: partial
+  access: post
   title: Toppling dominoes trace giant letters on wood
   title_zh: 多米诺骨牌一路倒下拼出大字
   url: https://x.com/HBCoop_/status/2100948748079886660
@@ -6227,12 +6908,18 @@ entries:
     bookmarks: 6
     likes: 21
     views: 2233
+  prompt_url: https://x.com/HBCoop_/status/2100948760163652081
+  posted_chars: 1123
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ankit_patel211-078815
   model: hailuo
   version: H3
   category: action
   mode: text
-  access: partial
+  access: post
   title: Jetpack jumper dives off a cliff into canyon chase
   title_zh: 喷气背包跃崖俯冲的峡谷追逐
   url: https://x.com/Ankit_patel211/status/2082794108998078815
@@ -6262,6 +6949,12 @@ entries:
     bookmarks: 4
     likes: 27
     views: 2328
+  prompt_url: https://x.com/Ankit_patel211/status/2082794111384580244
+  posted_chars: 820
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: drjoetw-836142
   model: hailuo
   version: H3
@@ -6298,12 +6991,17 @@ entries:
     bookmarks: 5
     likes: 23
     views: 25671
+  posted_chars: 434
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: allaaisling-053234
   model: hailuo
   version: H3
   category: game
   mode: refs
-  access: partial
+  access: post
   title: Hover racer on a track that folds mid-race
   title_zh: 赛道边跑边折叠的悬浮竞速
   url: https://x.com/AllaAisling/status/2091617234930053234
@@ -6334,12 +7032,18 @@ entries:
     bookmarks: 4
     likes: 26
     views: 1847
+  prompt_url: https://x.com/AllaAisling/status/2091617327368360348
+  posted_chars: 2040
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: mrdascreates-245401
   model: hailuo
   version: H3
   category: action
   mode: text
-  access: partial
+  access: post
   title: Glowing particles condense into a colossal whale
   title_zh: 发光粒子在深海凝成巨鲸
   url: https://x.com/MrDasCreates/status/2087462260218245401
@@ -6372,6 +7076,12 @@ entries:
     bookmarks: 4
     likes: 26
     views: 714
+  prompt_url: https://x.com/MrDasCreates/status/2087462398936678454
+  posted_chars: 1208
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: glennhasabeard-803897
   model: hailuo
   version: H3
@@ -6444,6 +7154,12 @@ entries:
     bookmarks: 5
     likes: 21
     views: 2480
+  prompt_url: https://x.com/mi7_crypto/status/2083042581626376521
+  posted_chars: 3255
+  posted_lang: ja
+  kind: pipeline
+  inputs:
+  - images
 - id: glennhasabeard-046499
   model: hailuo
   version: H3
@@ -6522,12 +7238,17 @@ entries:
     bookmarks: 4
     likes: 22
     views: 1120
+  posted_chars: 3948
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: varts_works-578150
   model: hailuo
   version: H3
   category: action
   mode: refs
-  access: partial
+  access: post
   title: One-take banquet brawl built from character sheets
   title_zh: 一镜到底的宴会厅大混战
   url: https://x.com/varts_works/status/2107143985265578150
@@ -6558,6 +7279,12 @@ entries:
     bookmarks: 3
     likes: 22
     views: 1468
+  prompt_url: https://x.com/varts_works/status/2107143993964564504
+  posted_chars: 2623
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: glennhasabeard-062213
   model: hailuo
   version: H3
@@ -6749,7 +7476,7 @@ entries:
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Character reveal with giant type behind poses
   title_zh: 大字排版衬托的角色登场秀
   url: https://x.com/aimikoda/status/2087828526577705303
@@ -6779,12 +7506,18 @@ entries:
     bookmarks: 1419
     likes: 1255
     views: 201716
+  prompt_url: https://x.com/aimikoda/status/2087828806178418963
+  posted_chars: 6834
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
 - id: ponzponz15-560115
   model: hailuo
   version: H3
   category: launch
   mode: text
-  access: partial
+  access: post
   title: Curry Delivery App Promo in Flat Motion
   title_zh: 扁平动效风的咖喱外卖 App 宣传
   url: https://x.com/ponzponz15/status/2087108170271560115
@@ -6810,6 +7543,12 @@ entries:
     bookmarks: 1179
     likes: 763
     views: 206486
+  prompt_url: https://x.com/ponzponz15/status/2087108173366960612
+  posted_chars: 2639
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: keety2591756-765882
   model: hailuo
   version: H3
@@ -6845,6 +7584,12 @@ entries:
     bookmarks: 48
     likes: 59
     views: 3862
+  posted_chars: 420
+  posted_lang: ja
+  kind: brief
+  inputs:
+  - images
+  - music
 - id: lianaalane-708458
   model: hailuo
   version: H3
@@ -6880,6 +7625,11 @@ entries:
     bookmarks: 9
     likes: 155
     views: 12500
+  posted_chars: 3773
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: simplyannisa-303513
   model: hailuo
   version: H3
@@ -6913,6 +7663,11 @@ entries:
     bookmarks: 23
     likes: 111
     views: 11897
+  posted_chars: 1626
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: sipteaandcoffee-799762
   model: hailuo
   version: H3
@@ -6950,6 +7705,11 @@ entries:
     bookmarks: 60
     likes: 107
     views: 15324
+  posted_chars: 5702
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: madmax_series-186452
   model: hailuo
   version: H3
@@ -6987,6 +7747,11 @@ entries:
     bookmarks: 13
     likes: 89
     views: 14899
+  posted_chars: 6905
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: noorwithwifi-810731
   model: hailuo
   version: H3
@@ -7023,12 +7788,17 @@ entries:
     bookmarks: 16
     likes: 76
     views: 2025
+  posted_chars: 303
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: i_amshiti-903017
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: none
+  access: post
   title: Open-Heart Watch Commercial With Black-Tie Styling
   title_zh: 镂空机械表的晚宴风广告
   url: https://x.com/I_amShiti/status/2083051609953903017
@@ -7058,6 +7828,12 @@ entries:
     bookmarks: 3
     likes: 60
     views: 19775
+  prompt_url: https://x.com/I_amShiti/status/2083051633177686503
+  posted_chars: 2885
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: imastudio_ai-241208
   model: hailuo
   version: H3
@@ -7092,6 +7868,11 @@ entries:
     bookmarks: 46
     likes: 63
     views: 7664
+  posted_chars: 18992
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: endfolding79421-087323
   model: hailuo
   version: H3
@@ -7128,6 +7909,11 @@ entries:
     bookmarks: 54
     likes: 35
     views: 9141
+  posted_chars: 4374
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: influencer_seo-108362
   model: hailuo
   version: H3
@@ -7162,6 +7948,12 @@ entries:
     bookmarks: 22
     likes: 21
     views: 1852
+  posted_chars: 745
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - logo
 - id: sebatheepan-599712
   model: hailuo
   version: H3
@@ -7195,6 +7987,11 @@ entries:
     bookmarks: 16
     likes: 33
     views: 1580
+  posted_chars: 3981
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: krevixai-565341
   model: hailuo
   version: H3
@@ -7232,6 +8029,11 @@ entries:
     bookmarks: 15
     likes: 19
     views: 9440
+  posted_chars: 6354
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tomw852-195837
   model: hailuo
   version: H3
@@ -7273,7 +8075,7 @@ entries:
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Sword dancer poses before giant chrome lettering
   title_zh: 剑舞者与巨型金属立体字
   url: https://x.com/opener_ai/status/2085159317578330229
@@ -7299,6 +8101,12 @@ entries:
     bookmarks: 7
     likes: 35
     views: 1561
+  prompt_url: https://x.com/opener_ai/status/2085159327539798202
+  posted_chars: 2892
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: i_muhammadali44-773704
   model: hailuo
   version: H3
@@ -7335,6 +8143,11 @@ entries:
     bookmarks: 3
     likes: 35
     views: 6375
+  posted_chars: 1560
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: aiwithjessica-317082
   model: hailuo
   version: H3
@@ -7369,12 +8182,17 @@ entries:
     bookmarks: 2
     likes: 95
     views: 41546
+  posted_chars: 1025
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: techiebysa-972483
   model: hailuo
   version: H3
   category: social
   mode: image
-  access: partial
+  access: post
   title: Giant hands assemble a stadium piece by piece
   title_zh: 一双巨手一块块搭出体育场
   url: https://x.com/TechieBySA/status/2096606005068972483
@@ -7402,6 +8220,12 @@ entries:
     bookmarks: 32
     likes: 53
     views: 4969
+  prompt_url: https://x.com/TechieBySA/status/2096606012002214373
+  posted_chars: 3279
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: yourplugai-621325
   model: hailuo
   version: H3
@@ -7439,6 +8263,11 @@ entries:
     bookmarks: 11
     likes: 111
     views: 8120
+  posted_chars: 1693
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: iamrealsnow-178598
   model: hailuo
   version: H3
@@ -7471,6 +8300,7 @@ entries:
     bookmarks: 7
     likes: 131
     views: 2244
+  prompt_url: https://x.com/iamrealsnow/status/2088493311934005580
 - id: monetizationdon-231027
   model: hailuo
   version: H3
@@ -7505,6 +8335,11 @@ entries:
     bookmarks: 4
     likes: 124
     views: 3992
+  posted_chars: 2808
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: shamiweb3-814722
   model: hailuo
   version: H3
@@ -7543,6 +8378,11 @@ entries:
     bookmarks: 6
     likes: 95
     views: 16368
+  posted_chars: 5430
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: taliaaariz-947525
   model: hailuo
   version: H3
@@ -7578,6 +8418,11 @@ entries:
     bookmarks: 6
     likes: 106
     views: 7479
+  posted_chars: 665
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: itscosmicants-211198
   model: hailuo
   version: H3
@@ -7613,12 +8458,17 @@ entries:
     bookmarks: 33
     likes: 31
     views: 2476
+  posted_chars: 747
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: nexus_to_nova-224793
   model: hailuo
   version: H3
   category: story
   mode: text
-  access: partial
+  access: post
   title: Tense living-room confrontation between a couple
   title_zh: 客厅里的摊牌：情侣对峙戏
   url: https://x.com/NEXUS_TO_NOVA/status/2082548512286224793
@@ -7647,6 +8497,12 @@ entries:
     bookmarks: 15
     likes: 62
     views: 3443
+  prompt_url: https://x.com/NEXUS_TO_NOVA/status/2082548515587358962
+  posted_chars: 1925
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ou_zhen599-720924
   model: hailuo
   version: H3
@@ -7684,6 +8540,11 @@ entries:
     bookmarks: 27
     likes: 26
     views: 2783
+  posted_chars: 5929
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: hey_leomartin-665060
   model: hailuo
   version: H3
@@ -7718,6 +8579,12 @@ entries:
     bookmarks: 4
     likes: 28
     views: 40910
+  posted_chars: 714
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
+  - reference-video
 - id: alexgnewmedia-347863
   model: hailuo
   version: H3
@@ -7754,6 +8621,11 @@ entries:
     bookmarks: 2
     likes: 11
     views: 47710
+  posted_chars: 865
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: cocktailpeanut-317172
   model: hailuo
   version: H3
@@ -7789,6 +8661,11 @@ entries:
     bookmarks: 16
     likes: 29
     views: 3882
+  posted_chars: 1436
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: auqibhabib-646502
   model: hailuo
   version: H3 Max
@@ -7823,6 +8700,11 @@ entries:
     bookmarks: 7
     likes: 44
     views: 2373
+  posted_chars: 1959
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: aianddesign-288619
   model: hailuo
   version: H3
@@ -7857,6 +8739,11 @@ entries:
     bookmarks: 7
     likes: 43
     views: 1832
+  posted_chars: 354
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: naonekozamurai-149442
   model: hailuo
   version: H3
@@ -7892,12 +8779,17 @@ entries:
     likes: 59
     views: 3685
     bookmarks: 0
+  posted_chars: 3787
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: luxaios-103224
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: partial
+  access: post
   title: Silver-haired model in a monochrome studio lookbook
   title_zh: 银发男模的黑白影棚穿搭大片
   url: https://x.com/luxaios/status/2083024913322103224
@@ -7927,6 +8819,12 @@ entries:
     bookmarks: 1
     likes: 45
     views: 814
+  prompt_url: https://x.com/luxaios/status/2083024977151119578
+  posted_chars: 2863
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: haruuraeadss-064531
   model: hailuo
   version: H3
@@ -7962,6 +8860,11 @@ entries:
     bookmarks: 2
     likes: 13
     views: 17227
+  posted_chars: 3199
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: haruuraeadss-738298
   model: hailuo
   version: H3
@@ -7998,6 +8901,11 @@ entries:
     likes: 11
     views: 13877
     bookmarks: 0
+  posted_chars: 3469
+  posted_lang: ja
+  kind: template
+  inputs:
+  - images
 - id: manuagi01-470161
   model: hailuo
   version: H3
@@ -8035,6 +8943,12 @@ entries:
     bookmarks: 2
     likes: 1
     views: 2302
+  prompt_url: https://x.com/ManuAGI01/status/2086319308368744568
+  posted_chars: 91050
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: manuagi01-477564
   model: hailuo
   version: H3
@@ -8070,6 +8984,12 @@ entries:
     views: 1622
     bookmarks: 0
     likes: 0
+  prompt_url: https://x.com/ManuAGI01/status/2086049612583063983
+  posted_chars: 46761
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: noel_ai_lab-063208
   model: hailuo
   version: H3
@@ -8138,6 +9058,11 @@ entries:
     bookmarks: 199
     likes: 338
     views: 33360
+  posted_chars: 3119
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: strength04_x-362785
   model: hailuo
   version: '2.3'
@@ -8213,7 +9138,7 @@ entries:
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Japanese flat motion graphics from a video model
   title_zh: 视频模型做出的日文扁平动效
   url: https://x.com/ponzponz15/status/2087455628621230462
@@ -8240,6 +9165,12 @@ entries:
     bookmarks: 357
     likes: 298
     views: 60470
+  prompt_url: https://x.com/ponzponz15/status/2087455633301705066
+  posted_chars: 8184
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
 - id: aichof21-973915
   model: hailuo
   version: H3
@@ -8310,6 +9241,11 @@ entries:
     bookmarks: 194
     likes: 186
     views: 13493
+  posted_chars: 5557
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: umesh_ai-588916
   model: hailuo
   version: H3
@@ -8345,6 +9281,11 @@ entries:
     bookmarks: 125
     likes: 306
     views: 19331
+  posted_chars: 793
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: hoko525-608425
   model: hailuo
   version: H3
@@ -8450,6 +9391,11 @@ entries:
     bookmarks: 131
     likes: 154
     views: 7561
+  posted_chars: 595
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: cocktailpeanut-495564
   model: hailuo
   version: H3
@@ -8484,6 +9430,11 @@ entries:
     bookmarks: 86
     likes: 138
     views: 25882
+  posted_chars: 986
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: itxabdullaa-689457
   model: hailuo
   version: H3
@@ -8527,7 +9478,7 @@ entries:
   version: H3
   category: ugc
   mode: text
-  access: partial
+  access: post
   title: AI streamer with a rendered live chat
   title_zh: 带实时聊天框的 AI 女主播直播间
   url: https://x.com/GlitterPixely/status/2084481873158328598
@@ -8555,12 +9506,18 @@ entries:
     bookmarks: 31
     likes: 214
     views: 25371
+  prompt_url: https://x.com/GlitterPixely/status/2084481875490312226
+  posted_chars: 4289
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: stellakjbk-449246
   model: hailuo
   version: H3
   category: worlds
   mode: text
-  access: partial
+  access: post
   title: Moonlit Chinese water town and glowing tree
   title_zh: 月下水乡与发光的蓝色巨树
   url: https://x.com/Stellakjbk/status/2084691296472449246
@@ -8589,6 +9546,12 @@ entries:
     bookmarks: 64
     likes: 104
     views: 19917
+  prompt_url: https://x.com/Stellakjbk/status/2084691437136863285
+  posted_chars: 380
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - images
 - id: just_sharon7-103678
   model: hailuo
   version: H3
@@ -8625,12 +9588,17 @@ entries:
     bookmarks: 228
     likes: 276
     views: 21107
+  posted_chars: 6406
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: mayz1169-333455
   model: hailuo
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Anime Character PV With Neon Graphic Cuts
   title_zh: 高饱和图形快切的二次元角色 PV
   url: https://x.com/Mayz1169/status/2090701318625333455
@@ -8660,12 +9628,18 @@ entries:
     bookmarks: 164
     likes: 227
     views: 19494
+  prompt_url: https://x.com/Mayz1169/status/2090701782544744762
+  posted_chars: 6961
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mayz1169-247409
   model: hailuo
   version: H3
   category: game
   mode: text
-  access: partial
+  access: post
   title: Silhouette Swordswoman Under a Moon in Violet Graphics
   title_zh: 紫白撞色的月下剑士游戏 PV
   url: https://x.com/Mayz1169/status/2086427292755247409
@@ -8694,6 +9668,12 @@ entries:
     bookmarks: 164
     likes: 203
     views: 30068
+  prompt_url: https://x.com/Mayz1169/status/2086428189887479881
+  posted_chars: 2354
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: charaspowerai-731416
   model: hailuo
   version: H3
@@ -8729,6 +9709,11 @@ entries:
     bookmarks: 129
     likes: 126
     views: 7623
+  posted_chars: 1264
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-006428
   model: hailuo
   version: H3
@@ -8764,6 +9749,11 @@ entries:
     bookmarks: 84
     likes: 135
     views: 6082
+  posted_chars: 1367
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: zarairahh-716345
   model: hailuo
   version: H3
@@ -8799,12 +9789,17 @@ entries:
     bookmarks: 11
     likes: 117
     views: 20821
+  posted_chars: 2955
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mayz1169-142588
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Y2K Game-Style Anime Intro With Giant Type
   title_zh: Y2K 游戏风二次元角色片头
   url: https://x.com/Mayz1169/status/2095875210562142588
@@ -8834,6 +9829,12 @@ entries:
     bookmarks: 60
     likes: 91
     views: 6501
+  prompt_url: https://x.com/Mayz1169/status/2095875508307464311
+  posted_chars: 3188
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: itxabdullaa-872509
   model: hailuo
   version: H3
@@ -8906,6 +9907,11 @@ entries:
     bookmarks: 8
     likes: 92
     views: 4329
+  posted_chars: 2404
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: itxabdullaa-249079
   model: hailuo
   version: H3
@@ -8941,6 +9947,11 @@ entries:
     bookmarks: 6
     likes: 71
     views: 2107
+  posted_chars: 3081
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: itxabdullaa-300930
   model: hailuo
   version: H3
@@ -8975,6 +9986,11 @@ entries:
     bookmarks: 26
     likes: 124
     views: 6145
+  posted_chars: 3225
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: charaspowerai-039920
   model: hailuo
   version: H3
@@ -9009,6 +10025,11 @@ entries:
     bookmarks: 10
     likes: 22
     views: 3150
+  posted_chars: 662
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: chaemate_-401562
   model: hailuo
   version: H3
@@ -9044,6 +10065,11 @@ entries:
     bookmarks: 6
     likes: 105
     views: 26954
+  posted_chars: 6103
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: chaemate_-128023
   model: hailuo
   version: H3
@@ -9079,6 +10105,11 @@ entries:
     bookmarks: 6
     likes: 103
     views: 26861
+  posted_chars: 3381
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: opener_ai-735905
   model: hailuo
   version: H3
@@ -9115,6 +10146,11 @@ entries:
     bookmarks: 5
     likes: 16
     views: 989
+  posted_chars: 2642
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: charaspowerai-469270
   model: hailuo
   version: H3
@@ -9149,6 +10185,11 @@ entries:
     bookmarks: 31
     likes: 49
     views: 3867
+  posted_chars: 999
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: abulu8-808615
   model: hailuo
   version: H3
@@ -9222,6 +10263,11 @@ entries:
     bookmarks: 7
     likes: 107
     views: 11129
+  posted_chars: 4858
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - none
 - id: umesh_ai-452380
   model: hailuo
   version: H3
@@ -9256,6 +10302,11 @@ entries:
     bookmarks: 20
     likes: 75
     views: 2979
+  posted_chars: 492
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ruinolab-873091
   model: hailuo
   version: H3
@@ -9331,6 +10382,11 @@ entries:
     bookmarks: 9
     likes: 58
     views: 3826
+  posted_chars: 3527
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: craftian_keskin-137433
   model: hailuo
   version: H3
@@ -9367,6 +10423,11 @@ entries:
     bookmarks: 7
     likes: 15
     views: 13547
+  posted_chars: 3397
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: beginnersblog1-410508
   model: hailuo
   version: H3
@@ -9403,12 +10464,17 @@ entries:
     bookmarks: 12
     likes: 14
     views: 1635
+  posted_chars: 3416
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: abulu8-943073
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: partial
+  access: post
   title: Stormy-shore perfume spot with ice shards hanging midair
   title_zh: 冷海岸上的香水广告，碎冰悬在半空
   url: https://x.com/abulu8/status/2082919486399943073
@@ -9437,12 +10503,19 @@ entries:
     bookmarks: 1
     likes: 29
     views: 10588
+  prompt_url: https://x.com/abulu8/status/2082919493060514051
+  posted_chars: 5465
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - logo
 - id: dheepanratnam-455917
   model: hailuo
   version: H3
   category: launch
   mode: refs
-  access: partial
+  access: post
   title: Bakery morning told through clock-stamped vertical shots
   title_zh: 用时间戳串起面包房清晨的广告
   url: https://x.com/Dheepanratnam/status/2086199653922455917
@@ -9474,12 +10547,19 @@ entries:
     bookmarks: 8
     likes: 19
     views: 1410
+  prompt_url: https://x.com/Dheepanratnam/status/2086199658091532439
+  posted_chars: 5630
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - logo
 - id: derek_wall90176-855938
   model: hailuo
   version: H3
   category: history
   mode: text
-  access: partial
+  access: post
   title: Xiamen lacquer-thread sculpture shown step by step
   title_zh: 厦门漆线雕工序逐道呈现
   url: https://x.com/derek_wall90176/status/2086464559439855938
@@ -9509,6 +10589,12 @@ entries:
     bookmarks: 8
     likes: 12
     views: 4942
+  prompt_url: https://x.com/derek_wall90176/status/2086465595055501467
+  posted_chars: 3897
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: glennhasabeard-027971
   model: hailuo
   version: H3
@@ -9580,6 +10666,11 @@ entries:
     bookmarks: 7
     likes: 11
     views: 2602
+  posted_chars: 3242
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: aiehon_aya-428159
   model: hailuo
   version: H3
@@ -9615,6 +10706,11 @@ entries:
     bookmarks: 6
     likes: 14
     views: 2175
+  posted_chars: 1419
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: haruuraeadss-773075
   model: hailuo
   version: H3
@@ -9649,6 +10745,11 @@ entries:
     bookmarks: 1
     likes: 17
     views: 8870
+  posted_chars: 2716
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - images
 - id: bmx_ai13-229978
   model: hailuo
   version: H3
@@ -9683,6 +10784,11 @@ entries:
     bookmarks: 6
     likes: 12
     views: 1780
+  posted_chars: 3584
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tanabe_fragm-917120
   model: hailuo
   version: H3
@@ -9719,6 +10825,11 @@ entries:
     bookmarks: 6
     likes: 11
     views: 1667
+  posted_chars: 3037
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: glennhasabeard-316365
   model: hailuo
   version: H3 Max
@@ -9822,6 +10933,11 @@ entries:
     bookmarks: 6
     likes: 8
     views: 1239
+  posted_chars: 1728
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: underwoodxie96-867462
   model: hailuo
   version: H3
@@ -9858,6 +10974,11 @@ entries:
     bookmarks: 2
     likes: 13
     views: 5136
+  posted_chars: 882
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: bmx_ai13-425131
   model: hailuo
   version: H3
@@ -9894,6 +11015,11 @@ entries:
     bookmarks: 3
     likes: 13
     views: 596
+  posted_chars: 1953
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: drjoetw-333827
   model: hailuo
   version: H3
@@ -9928,6 +11054,11 @@ entries:
     bookmarks: 1
     likes: 6
     views: 8772
+  posted_chars: 1550
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ozuozuai99-960451
   model: hailuo
   version: H3
@@ -9962,6 +11093,11 @@ entries:
     bookmarks: 1
     likes: 16
     views: 1277
+  posted_chars: 401
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - none
 - id: pewdenai-555943
   model: hailuo
   version: H3
@@ -9996,6 +11132,11 @@ entries:
     bookmarks: 2
     likes: 13
     views: 1096
+  posted_chars: 2035
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: zhongying14-313955
   model: hailuo
   version: H3
@@ -10032,12 +11173,17 @@ entries:
     bookmarks: 4
     likes: 3
     views: 2867
+  posted_chars: 783
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: lukasersil-854152
   model: hailuo
   version: H3
   category: showreel
   mode: text
-  access: partial
+  access: post
   title: Empty suit grows a surreal collaged head
   title_zh: 空西装长出万物拼成的脑袋
   url: https://x.com/lukasersil/status/2082727329390854152
@@ -10068,12 +11214,18 @@ entries:
     bookmarks: 4
     likes: 6
     views: 839
+  prompt_url: https://x.com/lukasersil/status/2082727332637290602
+  posted_chars: 1791
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: abulu8-894447
   model: hailuo
   version: H3
   category: music
   mode: text
-  access: partial
+  access: post
   title: Paper-relief dancer twirls among giant red peonies
   title_zh: 剪纸浮雕里的舞者与红牡丹
   url: https://x.com/abulu8/status/2089309241072894447
@@ -10101,12 +11253,18 @@ entries:
     bookmarks: 1
     likes: 15
     views: 449
+  prompt_url: https://x.com/abulu8/status/2089309248920388060
+  posted_chars: 6711
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: vkuoo-961590
   model: hailuo
   version: H3
   category: showreel
   mode: image
-  access: partial
+  access: post
   title: Architecture presentation board that animates itself
   title_zh: 建筑方案展板自己动了起来
   url: https://x.com/vkuoo/status/2086254335021961590
@@ -10135,6 +11293,12 @@ entries:
     bookmarks: 4
     likes: 5
     views: 801
+  prompt_url: https://x.com/vkuoo/status/2086254339061174735
+  posted_chars: 5298
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: cia0_exe-876535
   model: hailuo
   version: H3
@@ -10171,6 +11335,11 @@ entries:
     bookmarks: 2
     likes: 3
     views: 4958
+  posted_chars: 4973
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: tanabe_fragm-795780
   model: hailuo
   version: H3
@@ -10206,6 +11375,11 @@ entries:
     bookmarks: 2
     likes: 7
     views: 1099
+  posted_chars: 2765
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: xianshi666123-378626
   model: hailuo
   version: H3
@@ -10242,6 +11416,11 @@ entries:
     bookmarks: 2
     likes: 2
     views: 2395
+  posted_chars: 1082
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: manuagi01-951530
   model: hailuo
   version: H3
@@ -10276,5 +11455,848 @@ entries:
     video_hd: https://video.twimg.com/amplify_video/2085985975143186432/vid/avc1/1280x720/mqL3fdHQvPPg0mKH.mp4?tag=29
   metrics:
     views: 2098
+    bookmarks: 0
+    likes: 0
+  prompt_url: https://x.com/ManuAGI01/status/2085984340312498444
+  posted_chars: 136323
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
+- id: aimikoda-135392
+  model: hailuo
+  version: H3
+  category: game
+  mode: refs
+  access: post
+  title: Anime warrior introduced from boots up to face
+  title_zh: 从靴子摇到脸的角色登场
+  url: https://x.com/aimikoda/status/2086412223061135392
+  author: aimikoda
+  author_name: Kōda
+  platform: x
+  date: '2026-08-09'
+  description: The camera opens on an anime fighter's boots, travels up past fluttering clothes and lands on her portrait, with the turnaround sheet below. MiniMax H3 worked from a single character reference and a prompt timed in four-second blocks.
+  description_zh: 镜头从动漫女战士的靴子起，沿着飘动的衣摆往上摇到脸，下方是角色设定图。MiniMax H3 只用一张角色参考，提示词按4秒一段排节奏。
+  craft: Open on a detail, reveal the silhouette in timed stages and save the face for last to build presence.
+  craft_zh: 先拍局部细节，按时间分段露出全身，脸留到最后，气场就出来了。
+  styles:
+  - anime
+  techniques:
+  - timeline
+  - reference
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086412141729402880/img/8hxZX-hc394yGe7P.jpg
+    video: https://video.twimg.com/amplify_video/2086412141729402880/vid/avc1/320x338/ajKHgBmnWb9ts_fl.mp4?tag=29
+    duration: 15
+    width: 2410
+    height: 2560
+    video_hd: https://video.twimg.com/amplify_video/2086412141729402880/vid/avc1/720x764/ryALd7Jn6U_DRDuY.mp4?tag=29
+  metrics:
+    bookmarks: 1669
+    likes: 1508
+    views: 114188
+  posted_chars: 2393
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
+- id: upedrolli46470-729170
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: none
+  title: Soldier faces a giant machine on a misty beach
+  title_zh: 迷雾海滩上士兵直面巨型机械
+  url: https://x.com/UPedrolli46470/status/2084295431446729170
+  author: UPedrolli46470
+  author_name: Jewelry Bonney's Nika
+  platform: x
+  date: '2026-08-03'
+  description: Muted, filmic shots follow a young soldier on a grey shoreline, from close-up to a looming structure in the fog. It ran locally on an INT8 build of MiniMax H3 in ComfyUI with an RTX 5070 Ti, taking about 170 seconds.
+  description_zh: 低饱和的电影画面跟着一名年轻士兵走过灰色海岸，从面部特写到雾中的庞然大物。作者在 RTX 5070 Ti 上用 ComfyUI 本地跑 MiniMax H3 量化版，约 170 秒出片。
+  craft: Have an LLM translate the film shots you picture into cinematography terms before pasting them into a local model.
+  craft_zh: 先让大模型把脑中设想的电影镜头翻成专业术语，再贴给本地视频模型。
+  styles:
+  - photoreal
+  - cyber
+  techniques:
+  - camera
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084295418717065218/img/Co5qF7pqBGCImS7r.jpg
+    video: https://video.twimg.com/amplify_video/2084295418717065218/vid/avc1/466x270/kpQGgRE5kNymQ6r_.mp4?tag=29
+    duration: 10
+    width: 608
+    height: 352
+    video_hd: https://video.twimg.com/amplify_video/2084295418717065218/vid/avc1/608x352/C9xpMNotusyiCNlJ.mp4?tag=29
+  metrics:
+    bookmarks: 704
+    likes: 701
+    views: 78083
+- id: seiiiiiiiiiiru-701596
+  model: hailuo
+  version: H3
+  category: remix
+  mode: video
+  access: none
+  title: After Effects shapes steering a 3D character
+  title_zh: 用 AE 图形动画指挥角色动作
+  url: https://x.com/seiiiiiiiiiiru/status/2085122150491701596
+  author: seiiiiiiiiiiru
+  author_name: SEIIIRU😈AIを使う映像クリエイター
+  platform: x
+  date: '2026-08-05'
+  description: A split screen shows a plain After Effects shape animation on top and a stylized character following it below. The creator gave MiniMax H3 both the shape clip and a character picture as references.
+  description_zh: 分屏对照：上面是 AE 做的简单图形动画，下面的角色照着它动。作者把图形视频和角色图一起交给 MiniMax H3 做参考。
+  craft: Block out motion with simple shapes and hand it over as a reference video instead of describing it.
+  craft_zh: 先用简单图形排好动作，当参考视频交给模型，胜过文字描述。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - reference
+  tools:
+  - after-effects
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085118781412818944/img/SYHKVah_4JO9fhvO.jpg
+    video: https://video.twimg.com/amplify_video/2085118781412818944/vid/avc1/320x356/y5519BKB4lf4cpJb.mp4?tag=29
+    duration: 9
+    width: 1344
+    height: 1500
+    video_hd: https://video.twimg.com/amplify_video/2085118781412818944/vid/avc1/720x802/RueuowfgfWzK1Iz-.mp4?tag=29
+  metrics:
+    bookmarks: 171
+    likes: 301
+    views: 20839
+- id: liyue_ai-983702
+  model: hailuo
+  version: H3
+  category: launch
+  mode: text
+  access: post
+  title: Mecha game season ad with crisp Chinese text
+  title_zh: 中文清晰的机甲手游广告
+  url: https://x.com/liyue_ai/status/2083930797845983702
+  author: liyue_ai
+  author_name: 李岳
+  platform: x
+  date: '2026-08-02'
+  description: A silver-and-blue mech powers up in a black hangar while game-style panels and stats unfold around it, ending on a clean title card. Made with MiniMax H3 from a timed prompt; the post also compares H3 with Seedance 2.0.
+  description_zh: 银蓝配色机甲在黑色机库里亮起，游戏界面和属性数值绕着它展开，最后定格标题。用 MiniMax H3 按时间段写的提示词生成，原帖还拿它和 Seedance 2.0 对比。
+  craft: Listing the only words and numbers allowed on screen, and forbidding extras, helps the model render a clean game interface.
+  craft_zh: 把画面里允许出现的文字和数字逐个写死，并禁止多加字，游戏界面就干净准确。
+  styles:
+  - cg3d
+  - cyber
+  techniques:
+  - timeline
+  - multishot
+  - soundtrack
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083930336367661056/img/8dwxSn7sSJNnRzyv.jpg
+    video: https://video.twimg.com/amplify_video/2083930336367661056/vid/avc1/480x270/aHGgQiHi11lt8zEK.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083930336367661056/vid/avc1/1280x720/uJj0D1xfAmJX9Lwa.mp4?tag=29
+  metrics:
+    bookmarks: 115
+    likes: 128
+    views: 50196
+  posted_chars: 583
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
+- id: socialwithaayan-154461
+  model: hailuo
+  version: H3
+  category: worlds
+  mode: refs
+  access: post
+  title: Queen Rides a Butterfly Dragon Over Giant Flowers
+  title_zh: 女王骑蝶龙飞越巨型花海
+  url: https://x.com/socialwithaayan/status/2084973029357154461
+  author: socialwithaayan
+  author_name: Muhammad Ayan
+  platform: x
+  date: '2026-08-05'
+  description: A queen glides on a butterfly-winged dragon among blooms as tall as trees, with Hailuo H3 and Seedance 2.0 takes stacked. Both came from one prompt, and the creator found H3 sharper and cleaner.
+  description_zh: 女王骑着蝶翼龙低空掠过树一样高的花丛，画面上下对比 Hailuo H3 和 Seedance 2.0。两边用同一份提示词，作者觉得 H3 更清晰、色彩更干净。
+  craft: Size the flowers like trees and keep the flight as one unbroken move to sell the scale.
+  craft_zh: 把花写到树那么高，再用一个不中断的飞行镜头，尺度感就出来了。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - compare
+  - onetake
+  - reference
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084972987032485888/img/YAKt-_r0uiuamhMJ.jpg
+    video: https://video.twimg.com/amplify_video/2084972987032485888/vid/avc1/320x414/bDWguE-W5D4z0E_J.mp4?tag=14
+    duration: 15
+    width: 2700
+    height: 3500
+    video_hd: https://video.twimg.com/amplify_video/2084972987032485888/vid/avc1/720x932/uEfNR34eFnRTBsga.mp4?tag=14
+  metrics:
+    bookmarks: 79
+    likes: 110
+    views: 34946
+  prompt_url: https://x.com/socialwithaayan/status/2084973042267234328
+  posted_chars: 4965
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
+- id: liyue_ai-097539
+  model: hailuo
+  version: H3
+  category: action
+  mode: text
+  access: partial
+  title: One-take skateboard ride through changing seasons
+  title_zh: 滑板一镜穿越春夏秋冬
+  url: https://x.com/liyue_ai/status/2082835339820097539
+  author: liyue_ai
+  author_name: 李岳
+  platform: x
+  date: '2026-07-30'
+  description: The camera trails a skater from a spring path by the water through green hills and autumn leaves to a snowfield, with outfits changing as the seasons do. The creator reran a prompt first written for Seedance 2.0 on MiniMax H3 and praised its music and sound effects.
+  description_zh: 镜头一路跟着滑手，从水边的春日小路、绿草坡、落叶满地的秋天公园滑到雪原，场景换季服装也跟着换。作者把原本写给 Seedance 2.0 的提示词拿到 MiniMax H3 上跑，尤其喜欢它的配乐和音效。
+  craft: Use a trick such as an ollie to trigger each season change so a one-take journey stays continuous without cuts.
+  craft_zh: 用豚跳这样的动作触发换季，一镜到底的旅程不用剪辑也能接上。
+  styles:
+  - cg3d
+  techniques:
+  - onetake
+  - transition
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2082834833290747904/img/krKPTVc6EVDlIITv.jpg
+    video: https://video.twimg.com/amplify_video/2082834833290747904/vid/avc1/480x270/zRsp4nIQJelbqfho.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2082834833290747904/vid/avc1/1280x720/Sq-24r6SPSuWhMcN.mp4?tag=29
+  metrics:
+    bookmarks: 46
+    likes: 54
+    views: 22825
+- id: aiwithaly-459646
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Secret rooftop flower garden above a sunlit city
+  title_zh: 城市天台上的秘密花园
+  url: https://x.com/aiwithaly/status/2084141213574459646
+  author: aiwithaly
+  author_name: Ali
+  platform: x
+  date: '2026-08-03'
+  description: A woman steps into a blooming garden over the skyline, reaches out to a hovering bird and settles on a bench in warm light. Generated with MiniMax H3 from a text prompt.
+  description_zh: 女子走进俯瞰城市的天台花园，伸手靠近悬停的小鸟，最后在暖金色的阳光里坐上长椅。用文字提示词由 MiniMax H3 生成。
+  craft: Give a calm piece a simple arc (discover, explore, rest) and tie the shots together with golden-hour backlight.
+  craft_zh: 给安静的短片一条简单的线：发现、漫步、小憩，再用黄金时刻的逆光串起镜头。
+  styles:
+  - photoreal
+  techniques:
+  - multishot
+  - camera
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084141065884557312/img/a_GhdIGmwX6YHxrc.jpg
+    video: https://video.twimg.com/amplify_video/2084141065884557312/vid/avc1/480x270/nAzEivTWHVeLaKKR.mp4?tag=29
+    duration: 15
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2084141065884557312/vid/avc1/1280x720/gzgffQJ9YgccHxwg.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 152
+    views: 15528
+  posted_chars: 880
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
+- id: cia0_exe-372249
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Street artist finishes a mural with crisp lettering
+  title_zh: 蓝粉发涂鸦女孩画壁画，字迹清晰
+  url: https://x.com/Cia0_exe/status/2083427992236372249
+  author: Cia0_exe
+  author_name: Cia0
+  platform: x
+  date: '2026-08-01'
+  description: A painter with half-blue, half-pink hair covers a wall with a dragon; later shots bring glossy dripping letters on a blue wall and a dark-haired figure holding a butterfly-tipped staff. MiniMax H3 made it using Midjourney V8.2 art and a long Chinese prompt.
+  description_zh: 蓝粉双色头发的女孩在街头墙上画龙，后面的镜头里，蓝墙上出现油亮滴落的字母，还有一位深色头发的角色举着顶端是蝴蝶的长杆；用 Midjourney V8.2 出图，再配中文长提示词让 MiniMax H3 生成。
+  craft: Give character and anatomy locks their own blocks, stating exactly two hands and one brush so fast strokes never sprout extra limbs.
+  craft_zh: 角色锁定和解剖锁定单独成段：写明只有两只手、一支画笔，快速挥笔的残影不能变成多余肢体。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - reference
+  tools:
+  - midjourney
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083425309651841025/img/s7Y7t3q0FADNrbWb.jpg
+    video: https://video.twimg.com/amplify_video/2083425309651841025/vid/avc1/480x270/5qzna-e-GxraJfIZ.mp4?tag=29
+    duration: 30
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2083425309651841025/vid/avc1/1280x720/HheniMF7OeTIWkvb.mp4?tag=29
+  metrics:
+    bookmarks: 15
+    likes: 96
+    views: 21569
+  prompt_url: https://x.com/Cia0_exe/status/2083428271992218104
+  posted_chars: 3481
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
+- id: aiwithaly-978149
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: A full laundry routine performed step by step
+  title_zh: 从分拣到叠衣的完整洗衣日常
+  url: https://x.com/aiwithaly/status/2091749172361978149
+  author: aiwithaly
+  author_name: Ali
+  platform: x
+  date: '2026-08-24'
+  description: A woman sorts clothes, runs the washer, hangs a shirt on the balcony and folds the dry pile indoors, a chain of ordinary chores generated with MiniMax H3.
+  description_zh: 女子分拣衣物、开洗衣机、到阳台晾衬衫、回屋叠好干衣服，一连串家务动作由 MiniMax H3 生成。
+  craft: Write the prompt as a chain of concrete actions with moves between rooms to test whether hands, fabric and objects stay consistent.
+  craft_zh: 把提示词写成一串具体动作加换房间的过渡，正好检验手、布料和物品能不能始终对得上。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2091748948210061312/img/ocnwPxi3TSzUaAfE.jpg
+    video: https://video.twimg.com/amplify_video/2091748948210061312/vid/avc1/480x270/4lFlE3F6ydiKFqSu.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2091748948210061312/vid/avc1/1280x720/_rwCdLQutwnBZNa2.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 133
+    views: 10718
+  posted_chars: 1263
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
+- id: captainhahaa-756753
+  model: hailuo
+  version: H3
+  category: story
+  mode: refs
+  access: post
+  title: Retro space cowboy lip-syncs astride an alien beast
+  title_zh: 复古太空牛仔骑异兽对口型
+  url: https://x.com/CaptainHaHaa/status/2084992190317756753
+  author: CaptainHaHaa
+  author_name: Captain HaHaa
+  platform: x
+  date: '2026-08-05'
+  description: A mustached rider in a 1970s practical-effects world climbs rocky hills on a horned creature while lip-syncing; the creator fed the same brief and audio to both Seedance 2.0 and MiniMax H3.
+  description_zh: 留着小胡子的太空牛仔骑着长角异兽翻越岩山、边走边对口型，画面像 70 年代实拍特效片；作者用同一套提示词和音频对比 MiniMax H3 与 Seedance 2.0。
+  craft: Use the audio clip as the timing reference and ask for a deliberately campy practical-effects look to give creature shots real charm.
+  craft_zh: 让音频当节奏基准，再点名要略带舞台感的老式实拍特效质感，怪兽镜头会很有味道。
+  styles:
+  - retro
+  - fantasy
+  techniques:
+  - compare
+  - dialogue
+  tools:
+  - seedance
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2084991244972007424/img/jjpqok0-AkKVFIt_.jpg
+    video: https://video.twimg.com/amplify_video/2084991244972007424/vid/avc1/480x270/nX0kqu1eaDtaZG6O.mp4?tag=29
+    duration: 24
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2084991244972007424/vid/avc1/1280x720/9w6rWIEWZY0TbGNS.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 103
+    views: 19955
+  prompt_url: https://x.com/CaptainHaHaa/status/2084992193996186058
+  posted_chars: 1146
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+  - music
+- id: aiwithaly-300751
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: post
+  title: Korean market shopping drifting into a rainy alley
+  title_zh: 韩国菜市场到雨巷的寻常一天
+  url: https://x.com/aiwithaly/status/2094643685338300751
+  author: aiwithaly
+  author_name: Ali
+  platform: x
+  date: '2026-09-01'
+  description: A young woman picks fruit, tastes street food and wanders on with her tote through a crowded traditional market. The MiniMax H3 prompt follows one character and her bag from the stalls to a rainy lane.
+  description_zh: 年轻女子在热闹的传统市场挑水果、尝小吃，拎着环保袋一路走向安静的雨巷。MiniMax H3 提示词让同一个人物和购物袋贯穿每个场景。
+  craft: Track a prop's state, like a bag growing heavier, to keep a day-in-the-life edit continuous.
+  craft_zh: 让道具状态跟着变化，比如袋子越拎越沉，生活流剪辑会更连贯。
+  styles:
+  - photoreal
+  - documentary
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094643607630434304/img/nH5PoaU4ZZjMIqYn.jpg
+    video: https://video.twimg.com/amplify_video/2094643607630434304/vid/avc1/480x270/23rmnk1im5TTMtFN.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2094643607630434304/vid/avc1/1280x720/YLlkC6ImCzLN3wt4.mp4?tag=29
+  metrics:
+    bookmarks: 10
+    likes: 108
+    views: 7617
+  posted_chars: 2311
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
+- id: itxabdullaa-206139
+  model: hailuo
+  version: H3
+  category: action
+  mode: refs
+  access: post
+  title: Ink-Smoke Sword Duel in a White Void
+  title_zh: 白色虚空中的水墨烟雾对决
+  url: https://x.com/itxabdullaa/status/2099115096937206139
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-09-13'
+  description: An armored swordsman and a twin-bladed woman clash as black smoke and glossy dark liquid swirl against pure white. Generated on Hailuo using MiniMax H3, from a detailed timed prompt that fixes both character designs.
+  description_zh: 重甲武士与双刀女剑士在纯白空间里交锋，黑色烟墨与镜面般的液体翻卷缠绕。用 MiniMax H3 在 Hailuo 上生成，提示词锁定两个角色设定并按时间分段。
+  craft: Keep the palette to black, silver and white and let smoke trails draw each strike, so fast combat stays legible.
+  craft_zh: 色彩只留黑、银、白，让烟墨拖尾勾出每一击，高速打斗依然看得清。
+  styles:
+  - illustration
+  - fantasy
+  techniques:
+  - reference
+  - timeline
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099115024237449216/img/ptQH5hzIKV6n1ZVq.jpg
+    video: https://video.twimg.com/amplify_video/2099115024237449216/vid/avc1/480x270/Ezf-YelKKBYHOPnj.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2099115024237449216/vid/avc1/1280x720/tBvmXmQBCPJDsDOK.mp4?tag=29
+  metrics:
+    bookmarks: 11
+    likes: 90
+    views: 4493
+  posted_chars: 3097
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+- id: itxabdullaa-960837
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: partial
+  title: Dark Space Opera Teaser With Fleet Silhouettes
+  title_zh: 暗调太空歌剧舰队预告片
+  url: https://x.com/itxabdullaa/status/2083854803801960837
+  author: itxabdullaa
+  author_name: ÀBDŪLLÂH
+  platform: x
+  date: '2026-08-02'
+  description: A lone silhouette faces a fleet through a vast viewport and an officer waits in cold shadow, cut like a theatrical trailer. Generated on Hailuo using MiniMax H3, with part of the prompt shared.
+  description_zh: 一个孤独剪影站在巨大舷窗前望着舰队，军官在冷暗光影里静立，剪辑节奏像电影预告。用 MiniMax H3 在 Hailuo 上生成，作者只公开了部分提示词。
+  craft: Spell out trailer devices such as split-second black frames and restrained title cards to set the teaser's rhythm.
+  craft_zh: 把一闪而过的黑场、克制的字幕卡这类预告片手法写进提示词，节奏立刻成型。
+  styles:
+  - cyber
+  - photoreal
+  techniques:
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2083854665813532672/img/j447sCVTjaHwgI8U.jpg
+    video: https://video.twimg.com/amplify_video/2083854665813532672/vid/avc1/480x270/9gqeIoJTBKIxpDRi.mp4?tag=29
+    duration: 15
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2083854665813532672/vid/avc1/1280x720/L7KCcpsaJmsrT4te.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 88
+    views: 1909
+- id: ou_zhen599-690595
+  model: hailuo
+  version: H3
+  category: action
+  mode: image
+  access: post
+  title: Wounded Survivor Returns Fire in a Ruin
+  title_zh: 废楼里负伤女子持枪还击
+  url: https://x.com/ou_zhen599/status/2097704785646690595
+  author: ou_zhen599
+  author_name: Loriel.AI
+  platform: x
+  date: '2026-09-09'
+  description: A dust-covered woman with a backpack takes cover among broken concrete and trades shots with a gunman at the window in hazy daylight. MiniMax H3 animated it from one still in ComfyUI.
+  description_zh: 满身尘土、背着背包的女子在碎混凝土间找掩体，向窗边的枪手还击，日光里尘雾弥漫。用 ComfyUI 中的 MiniMax H3 把一张静帧做成了视频。
+  craft: Anchor the first frame to a reference still and spell out wardrobe and injuries so identity holds through the action.
+  craft_zh: 首帧锁定参考图，把服装和伤痕逐项写清，交火时人物也不走样。
+  styles:
+  - photoreal
+  techniques:
+  - structured
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2097703487840903168/img/CAdGZ2EFU36amr9P.jpg
+    video: https://video.twimg.com/amplify_video/2097703487840903168/vid/avc1/480x270/sRGpyjKDmvc-f1Zh.mp4?tag=29
+    duration: 14
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2097703487840903168/vid/avc1/1280x720/Dpb1-sWG-gOgfvZD.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 16
+    views: 1555
+  posted_chars: 4969
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+- id: glennhasabeard-951434
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: partial
+  title: Wax seal stamps a living koi pond
+  title_zh: 火漆印里游出一尾锦鲤
+  url: https://x.com/GlennHasABeard/status/2107473740023951434
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-10-06'
+  description: A brass stamp presses teal wax on an envelope and lifts to reveal a tiny pond with an orange koi swimming in it. Generated locally with open-weight MiniMax H3 in ComfyUI, then upscaled to 4K.
+  description_zh: 黄铜印章压住信封上的青色火漆，抬起后火漆印里竟是一汪小池，游着一尾橘色锦鲤。用开源权重的 MiniMax H3 在本地 ComfyUI 生成，再放大到 4K。
+  craft: Keep the stamp pressed for two seconds so the reveal on lifting feels earned.
+  craft_zh: 印章多压两秒再抬起，揭晓才有分量。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - slowmo
+  tools:
+  - comfyui
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107473713046212609/img/2L5V8OTZ0oSf6Mz7.jpg
+    video: https://video.twimg.com/amplify_video/2107473713046212609/vid/avc1/486x270/_teZW4vkxqhmtceA.mp4?tag=29
+    duration: 15
+    width: 3456
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2107473713046212609/vid/avc1/1296x720/YWfVsSZfVXlNpBNL.mp4?tag=29
+  metrics:
+    bookmarks: 3
+    likes: 17
+    views: 533
+- id: glennhasabeard-832865
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: partial
+  title: White ink drop becomes a little ghost
+  title_zh: 水杯里的墨滴变成小幽灵
+  url: https://x.com/GlennHasABeard/status/2112325403582832865
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-10-19'
+  description: A drop of white ink falls into a glass against black, forms a little ghost on the way down and then billows apart. Made locally with MiniMax H3 in ComfyUI and upscaled to 4K.
+  description_zh: 一滴白墨落进黑色背景前的水杯，下沉途中变成小幽灵，随后散开。用 MiniMax H3 在本地 ComfyUI 生成，再放大到 4K。
+  craft: Thicken the liquid and darken the water so a shape can form mid-fall before dispersing.
+  craft_zh: 液体写得稠一点、背景压暗，形状才能在下沉途中成形。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - slowmo
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2112324067386609664/img/40vJM4RZRqRZXlwa.jpg
+    video: https://video.twimg.com/amplify_video/2112324067386609664/vid/avc1/486x270/ykf8hUuCreJWHWsF.mp4?tag=29
+    duration: 15
+    width: 3456
+    height: 1920
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2112324067386609664/vid/avc1/1296x720/6BWHp_Obc1D2Zf7u.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 21
+    views: 671
+- id: glennhasabeard-639673
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: partial
+  title: Paint roller reveals a meadow through the wall
+  title_zh: 滚筒一刷，墙上透出草地
+  url: https://x.com/GlennHasABeard/status/2107231924309639673
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-10-05'
+  description: A roller climbs a bare wall and, instead of paint, leaves a strip that opens onto a sunny field. Generated locally with MiniMax H3 in ComfyUI, then upscaled to 4K.
+  description_zh: 滚筒沿白墙往上推，刷出来的不是油漆，而是一道通向阳光草地的窗口。用 MiniMax H3 在本地 ComfyUI 生成后放大到 4K。
+  craft: Require the roller to move only upward while touching, so scrubbing never smears the reveal.
+  craft_zh: 规定滚筒贴墙时只能向上走，来回蹭会把画面抹糊。
+  styles:
+  - photoreal
+  - surreal
+  techniques:
+  - transition
+  tools:
+  - comfyui
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107231840184455168/img/mfHa0yyL22_XOzCX.jpg
+    video: https://video.twimg.com/amplify_video/2107231840184455168/vid/avc1/486x270/0aEWfidyk6G_GCbr.mp4?tag=29
+    duration: 15
+    width: 3456
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2107231840184455168/vid/avc1/1296x720/tmYNdUuWDxQ_1k6F.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 18
+    views: 576
+- id: glennhasabeard-136738
+  model: hailuo
+  version: H3
+  category: social
+  mode: image
+  access: partial
+  title: Fuzzy one-eyed creature misses a laser dot
+  title_zh: 独眼毛球扑激光扑了个空
+  url: https://x.com/GlennHasABeard/status/2094472529939136738
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-08-31'
+  description: A purple furry one-eyed creature watches a red dot slide across a living-room floor, goes after it and comes up empty, then ends up sprawled on the sofa with the dot on its own fur. Made with Hailuo H3 from one reference image as a single handheld take.
+  description_zh: 紫色独眼毛球怪盯着客厅地板上移动的红点，追过去却扑了个空，最后仰躺在沙发上，红点正好落在自己身上。用一张参考图让海螺 H3 生成，手持跟拍一镜完成。
+  craft: Write the miss as the end state; describing only the pounce tends to make him catch it.
+  craft_zh: 把扑空写成结束状态，只写扑的动作它往往就扑中了。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - onetake
+  - reference
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2094472507680083969/img/_WY5r2Uj5bJx2jgL.jpg
+    video: https://video.twimg.com/amplify_video/2094472507680083969/vid/avc1/472x270/SSJ2QrA65YE9A4Ib.mp4?tag=29
+    duration: 15
+    width: 1344
+    height: 768
+    video_hd: https://video.twimg.com/amplify_video/2094472507680083969/vid/avc1/1260x720/uHr4XBI50disTJx4.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 19
+    views: 639
+- id: glennhasabeard-963421
+  model: hailuo
+  version: H3
+  category: social
+  mode: text
+  access: partial
+  title: Tower of blocks slides into a staircase
+  title_zh: 积木塔一格格滑成楼梯
+  url: https://x.com/GlennHasABeard/status/2106840279885963421
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-10-04'
+  description: A stack of coloured blocks shifts rightward piece by piece into neat steps without anything toppling. Generated locally with MiniMax H3 after a collapse-and-land version defied physics.
+  description_zh: 一摞彩色积木逐块向右挪，变成整齐的台阶，一块都没倒。用 MiniMax H3 本地生成，最初“倒塌后按序落位”的版本过不了物理关。
+  craft: When physics keeps breaking a shot, redesign the action into one that could really happen.
+  craft_zh: 物理老出错时，把动作改成现实中真能做到的。
+  styles:
+  - photoreal
+  tools:
+  - comfyui
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106840214974889984/img/EDiindZ0nX-drMhD.jpg
+    video: https://video.twimg.com/amplify_video/2106840214974889984/vid/avc1/486x270/26PRFKS9zkDYeMh6.mp4?tag=29
+    duration: 15
+    width: 3456
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2106840214974889984/vid/avc1/1296x720/yy_EWXes-Hwcxo5A.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 14
+    views: 670
+- id: glennhasabeard-612863
+  model: hailuo
+  version: H3
+  category: story
+  mode: text
+  access: partial
+  title: Ceiling fan spins up before desk papers lift
+  title_zh: 吊扇慢慢加速，桌上纸张延后掀起
+  url: https://x.com/GlennHasABeard/status/2099888647306612863
+  author: GlennHasABeard
+  author_name: Glenn Williams
+  platform: x
+  date: '2026-09-15'
+  description: A locked camera watches a desk and ceiling fan as the fan slowly reaches speed and the paper stack only reacts late. Made with MiniMax H3 Max as a test of timing a cause and its result separately.
+  description_zh: 固定机位拍着书桌和吊扇：风扇慢慢转到全速，纸堆过了很久才有反应。作者用 MiniMax H3 Max 测试怎么把原因和结果分开定时间。
+  craft: State which seconds must stay still before the reaction, so the model does not fire the effect immediately.
+  craft_zh: 把“哪几秒还不能发生”明确写出来，否则模型会让结果立刻出现。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  quality: 2
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2099888614498811904/img/olPwlo4E3ibplfZk.jpg
+    video: https://video.twimg.com/amplify_video/2099888614498811904/vid/avc1/468x270/M1Xvvggp14o6GXc-.mp4?tag=29
+    duration: 15
+    width: 3328
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2099888614498811904/vid/avc1/1248x720/GjwXqADl_qCafTsp.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 17
+    views: 580
+- id: manuagi01-105162
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: Animated boy meets a moonlit dragon
+  title_zh: 月夜少年与黑龙的动画短片
+  url: https://x.com/ManuAGI01/status/2086321605073105162
+  author: ManuAGI01
+  author_name: ManuAGI 🤖 - ( ManuIn )
+  platform: x
+  date: '2026-08-09'
+  description: A dark-haired boy faces a winged black creature holding a glowing shard, then the story sweeps into flight across a huge moon. The creator turned one storyboard sheet into the finished sequence with MiniMax H3 on Higgsfield and posted the prompt.
+  description_zh: 黑发少年面对一只叼着发光碎片的黑龙，接着画面转到巨大月亮前的飞行。作者在 Higgsfield 上用 MiniMax H3 把一张分镜表直接变成成片，并附上提示词。
+  craft: Use one storyboard sheet as the master reference and list which sheet elements must never appear on screen.
+  craft_zh: 用一张分镜表当总参考，同时列清哪些版面元素绝不能出现在画面里。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - higgsfield
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2086321411879211009/img/E3C9-MpXs6CP923-.jpg
+    video: https://video.twimg.com/amplify_video/2086321411879211009/vid/avc1/480x270/5MUNiUyqHLM3rNTj.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2086321411879211009/vid/avc1/1280x720/9xqlrM_QnXvRr6sq.mp4?tag=29
+  metrics:
+    views: 1891
+    bookmarks: 0
+    likes: 0
+- id: manuagi01-647644
+  model: hailuo
+  version: H3
+  category: story
+  mode: image
+  access: post
+  title: Little gardener and her runaway rain cloud
+  title_zh: 小园丁和闯祸的小雨云
+  url: https://x.com/ManuAGI01/status/2085986990919647644
+  author: ManuAGI01
+  author_name: ManuAGI 🤖 - ( ManuIn )
+  platform: x
+  date: '2026-08-08'
+  description: In a sunny greenhouse a helpful cloud overwaters everything, a snail drifts off on a leaf, the girl hauls buckets and the cloud ends up sulking. MiniMax H3 on Higgsfield animated it from a second storyboard sheet that picks up where part one ended.
+  description_zh: 阳光花房里，热心的小雨云浇水过头，蜗牛坐着叶子漂走，小女孩提着桶忙活，最后雨云垂头丧气。作者在 Higgsfield 上用 MiniMax H3 按第二张分镜表续接上一段生成。
+  craft: Restate where part one ended and lock the character designs before animating part two.
+  craft_zh: 做续集时先交代上一段停在哪，再锁定角色造型。
+  styles:
+  - cg3d
+  - illustration
+  techniques:
+  - reference
+  - multishot
+  tools:
+  - higgsfield
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2085986920182788096/img/ZSHxOFF6kSyuaaOS.jpg
+    video: https://video.twimg.com/amplify_video/2085986920182788096/vid/avc1/480x270/mu4Ig0jkfUzhwWCr.mp4?tag=29
+    duration: 15
+    width: 2560
+    height: 1440
+    video_hd: https://video.twimg.com/amplify_video/2085986920182788096/vid/avc1/1280x720/F6sj1DCiw6rC5VjV.mp4?tag=29
+  metrics:
+    views: 1504
     bookmarks: 0
     likes: 0

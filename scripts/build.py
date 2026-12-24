@@ -27,11 +27,14 @@ REPO = "Li-Evan/awesome-ai-video-prompts"
 REPO_URL = f"https://github.com/{REPO}"
 SITE_URL = "https://li-evan.github.io/awesome-ai-video-prompts/"
 NAME = "Awesome AI Video Prompts"
-COLUMNS = 3
+COLUMNS = 2  # three columns get cut off on a phone
 PICKS = 12
 TOP = 12
+MODELS_SHOWN = 8  # rows per group in the README's model tables; the rest are links under the table
+FORMULAS = 10  # README rows in the prompting table; the guide holds every model
 PER_SECTION = 12
 PER_CATEGORY = 60  # cards per section on a category page; the site holds the rest
+SHARDS = 16  # site/p/NN.json: the gallery fetches only the shard a case is in
 
 KINDS = {
     "one-shot": ("One-shot", "一句话"),
@@ -63,7 +66,7 @@ LANGS = {"en": ("English", "英文"), "zh": ("Chinese", "中文"), "ja": ("Japan
          "pt": ("Portuguese", "葡萄牙文"), "fr": ("French", "法文"), "de": ("German", "德文"), "ko": ("Korean", "韩文"),
          "it": ("Italian", "意大利文"), "ru": ("Russian", "俄文"), "tr": ("Turkish", "土耳其文"), "id": ("Indonesian", "印尼文"),
          "ar": ("Arabic", "阿拉伯文"), "vi": ("Vietnamese", "越南文"), "nl": ("Dutch", "荷兰文"), "pl": ("Polish", "波兰文"),
-         "th": ("Thai", "泰文"), "hi": ("Hindi", "印地文")}
+         "th": ("Thai", "泰文"), "hi": ("Hindi", "印地文"), "cs": ("Czech", "捷克文")}
 ENGINES = {"generate": ("Video models", "视频生成模型"), "code": ("Code-rendered", "代码成片")}
 MODEL_GROUPS = {
     "flagship": ("Video generation models", "视频生成模型"),
@@ -97,7 +100,7 @@ T = {
         "original": "Original post ↗", "watch": "Watch the video ↗", "src_code": "Source code ↗", "live_demo": "Live demo ↗", "partial": "The author shared only part of this prompt.",
         "prompt_from": "Prompt posted in [this reply]({u}).", "prompt_repo": "Prompts are in the creator's [GitHub repository]({u}).", "remakes": "Also rendered from this prompt by",
         "tools": "Tools", "inputs": "Inputs", "effort": "Effort", "updated": "Last updated {d}.",
-        "from_models": "From video models", "from_code": "Code-rendered, with full prompts", "from_posts": "Code-rendered",
+        "prompt_there": "prompt ↗", "from_models": "From video models", "from_code": "Full prompts", "from_posts": "Code-rendered",
         "jump": "Jump to", "written_here": "Written for this list to show the syntax; results will vary.",
         "check": "Read before pasting into an agent: this prompt {x}.",
         "how_to": "How to prompt {m}", "formula": "Formula", "do": "Do", "avoid": "Avoid", "official": "Official guide",
@@ -115,7 +118,7 @@ T = {
         "partial": "作者只公开了这条提示词的一部分。", "prompt_from": "提示词发在[这条回复]({u})里。",
         "prompt_repo": "提示词在作者的 [GitHub 仓库]({u})里。",
         "remakes": "用同一条提示词做过的还有", "tools": "工具", "inputs": "素材", "effort": "推理强度", "updated": "最后更新于 {d}。",
-        "from_models": "视频生成模型做的", "from_code": "代码成片（含完整提示词）", "from_posts": "代码成片", "jump": "跳到",
+        "prompt_there": "提示词 ↗", "from_models": "视频生成模型做的", "from_code": "完整提示词", "from_posts": "代码成片", "jump": "跳到",
         "written_here": "本站按官方写法写的语法示例，效果因次而异。",
         "check": "交给 Agent 运行前先看一眼：这条提示词{x}。", "how_to": "{m} 提示词怎么写", "formula": "公式",
         "do": "要这样写", "avoid": "别这样写", "official": "官方提示指南", "syntax_examples": "写法示例",
@@ -281,6 +284,11 @@ def validate(d):
                 fail(f"{where} has a prompt but access is {e.get('access')}")
         elif e.get("access") == "full":
             fail(f"{where} says the full prompt is here but has none")
+        for k in ("posted_chars", "posted_lang"):
+            if k in e and (e.get("prompt") or e.get("access") != "post"):
+                fail(f"{where} {k} describes a prompt left in the creator's post, so it needs access: post and no stored prompt")
+        if e.get("posted_lang") and e["posted_lang"] not in LANGS:
+            fail(f"{where} unknown posted_lang {e['posted_lang']}")
         if is_aggregator(e["url"]):
             fail(f"{where} links an aggregator")
         for k in ("code_url", "demo_url"):
@@ -292,7 +300,7 @@ def validate(d):
                 fail(f"open/{s['_file']} missing {k}")
         if s["model"] not in models:
             fail(f"open/{s['_file']} unknown model {s['model']}")
-        if s.get("license") != "CC-BY-4.0" and not (ROOT / "licenses" / (s["_file"][:-5] + ".txt")).exists():
+        if s.get("license") != "CC-BY-4.0" and not (ROOT / "data" / "licenses" / (s["_file"][:-5] + ".txt")).exists():
             fail(f"open/{s['_file']} has no licence copy; run uv run scripts/sync_licenses.py")
         for p in s.get("prompts") or []:
             for k in ("id", "title", "title_zh", "prompt", "category"):
@@ -351,7 +359,7 @@ def validate(d):
             fail(f"remix {x['id']}: the case already has the creator's own prompt")
     if len({x["id"] for x in d["remix"]}) != len(d["remix"]):
         fail("remix.yaml repeats an id")
-    missing = [h for h in d["featured"]["hero"] + list((d["featured"].get("covers") or {}).values()) + (d["featured"].get("banner") or []) if h not in ids]
+    missing = [h for h in d["featured"]["hero"] + list((d["featured"].get("covers") or {}).values()) + (d["featured"].get("banner") or []) + (d["featured"].get("plain_covers") or []) if h not in ids]
     if missing:
         fail(f"featured.yaml: unknown case ids {missing}")
 
@@ -588,7 +596,8 @@ def card(d, e, lang, title_link, with_desc=True):
         sub.append(f"🔖 {fmt_n(m['bookmarks'])}")
     elif m.get("likes"):
         sub.append(f"♥ {fmt_n(m['likes'])}")
-    parts.append(f'<b><a href="{esc(title_link)}">{esc(title)}</a></b><br><sub>{esc(" · ".join(sub))}</sub>')
+    there = f' · <a href="{esc(e.get("prompt_url") or e["url"])}">{T[lang]["prompt_there"]}</a>' if e.get("access") == "post" else ""
+    parts.append(f'<b><a href="{esc(title_link)}">{esc(title)}</a></b><br><sub>{esc(" · ".join(sub))}{there}</sub>')
     if with_desc:
         parts.append(f"<br>{esc(pick(e, 'description', lang))}")
     return f'<td width="{100 // COLUMNS}%" valign="top">{"".join(parts)}</td>'
@@ -603,13 +612,15 @@ def table(cells, columns=COLUMNS):
     return "<table>\n" + "\n".join(rows) + "\n</table>"
 
 
-def diverse(entries, n, per_model=3, per_category=3, landscape_only=False):
+def diverse(entries, n, per_model=3, per_category=3, landscape_only=False, skip=()):
     out, mc, cc = [], Counter(), Counter()
     for e in entries:
         media = e.get("media") or {}
         if not media.get("thumb") or media.get("dark"):
             continue
-        if landscape_only and (media.get("width") or 0) < (media.get("height") or 0):
+        if landscape_only and not (media.get("width") and media.get("height") and 1.6 <= media["width"] / media["height"] <= 1.95):
+            continue  # even rows on GitHub
+        if e["id"] in skip:
             continue
         if mc[e["model"]] >= per_model or cc[e["category"]] >= per_category:
             continue
@@ -877,9 +888,8 @@ def render_model(d, m, lang, today):
 README_T = {
     "en": {
         "tagline": "The screening room for AI video prompts: real work from every major model, each traced to the creator's own post.",
-        "lead": ("**{n} cases from {c} creators and {all} models profiled**, plus {p} prompts you can copy right now. Video models "
-                 "(Veo, Kling, Seedance and friends) generate pixels; code-writing models (Claude, GPT, Gemini) draw every "
-                 "frame in code. Pick a model, pick what you're making, and see how it was actually done."),
+        "lead": ("**{n} cases · {c} creators · {all} models · {p} prompts to copy.** Video models (Seedance, Kling, Veo) generate "
+                 "pixels; code-writing models (Claude, GPT, Gemini) draw every frame in code."),
         "models_h": "Pick a model", "models_intro": "Two ways to make AI video: models that generate pixels, and code-writing models that draw every frame. Numbers are cases in this collection.",
         "browse_h": "Browse by what you're making", "picks_h": "Editor's picks", "fresh_h": "Just in",
         "see_all": "▶ Search all {n} cases, watch previews and copy prompts on the site →",
@@ -893,12 +903,13 @@ README_T = {
         "picks_intro": "The most striking work in the collection, at most three per model.",
         "saved_h": "Most saved", "saved_intro": "Ranked by bookmarks on the original post, the best signal of \"I want to reuse this\". Work already shown above is left out.",
         "copy_h": "Copy-ready prompts", "templates_more": "{k} fill-in prompt templates →", "moves_more": "{k} camera moves and shot sizes, animated →",
-        "copy_intro": "Full prompts you can paste today: verbatim from creators for code-rendered video, and from model makers' openly licensed guides for video models.",
-        "copy_remix": " We also wrote {r} rewrites from watching cases whose creator shared no prompt: shot prompts for video models and build briefs for code-written videos. They are marked as ours and untested; copy them from the case in the [web gallery]({g}).",
+        "copy_intro": "Full prompts, word for word from creators' own posts and from model makers' openly licensed guides.",
+        "copy_there": " In [{k} more cases]({g}) the full prompt stays in the creator's own post; each card links straight to it.",
+        "copy_remix": " Another {r} are [our own rewrites]({g}) from watching the video, marked as ours and untested.",
         "try": "Three to start with", "all_open": "All openly licensed official prompts →",
-        "all_code": "Code-rendered prompts by category →",
+        "all_code": "Creator prompts by category →",
         "craft_h": "Prompting craft", "craft_intro": "Each model listens differently. The short version:",
-        "craft_more": "Camera moves, shot sizes, light, sound and per-model syntax →",
+        "craft_more": "All {k} models, plus shot sizes, light and sound →", "more_models": "Also here: ",
         "matrix_more": "Compare every model: length, resolution, sound, price →",
         "toolkit_more": "Directing code-rendered video: the director's toolkit →",
         "agent_h": "Use it from your agent",
@@ -920,12 +931,12 @@ README_T = {
                    "released under [CC BY 4.0](LICENSE). If you are a creator and want your work removed or credited differently, "
                    "[open an issue]({repo}/issues/new?template=creator-request.yml) and it will be handled quickly."),
         "contrib": ("Made something worth adding? [Submit a case]({repo}/issues/new?template=suggest-prompt.yml) with the link to your post, "
-                    "or read [contributing.md](contributing.md) and open a pull request."),
+                    "or read [the contributing guide](.github/contributing.md) and open a pull request."),
     },
     "zh": {
         "tagline": "AI 视频提示词放映厅：覆盖各大模型的真实作品，每一条都能追到作者本人的原帖。",
-        "lead": ("**{all} 个模型的档案，{n} 个案例，{c} 位创作者**，外加 {p} 条现在就能复制的完整提示词。视频模型（Veo、可灵、Seedance 等）直接生成画面；"
-                 "代码模型（Claude、GPT、Gemini）写代码画出每一帧。先挑模型，再挑你要做什么，看别人到底是怎么做出来的。"),
+        "lead": ("**{n} 个案例 · {c} 位创作者 · {all} 个模型 · {p} 条可复制提示词。**视频模型（Seedance、可灵、Veo 等）直接生成画面；"
+                 "代码模型（Claude、GPT、Gemini）写代码画出每一帧。"),
         "models_h": "按模型挑", "models_intro": "做 AI 视频有两条路：视频模型直接出画面；会写代码的模型写出程序，一帧帧画出来。数字是本站收录的案例数。",
         "see_all": "▶ 打开网站：搜全部 {n} 个案例、看预览、复制提示词 →",
         "by_category": "按题材看作者公开的完整提示词：", "group_empty": "只有档案，还没有案例。",
@@ -936,11 +947,12 @@ README_T = {
         "compare_h": "同题多模型对比", "compare_intro": "同一个创意，几个模型摆在一起出片，差别一眼就能看出来。", "compare_all": "全部对比案例 →",
         "saved_h": "收藏最多", "saved_intro": "按原帖收藏数排序。收藏数最能说明「我想拿来用」。上面出现过的作品不再重复。",
         "copy_h": "可直接复制的提示词", "templates_more": "{k} 个填空提示词模板 →", "moves_more": "{k} 种运镜与景别动画图鉴 →",
-        "copy_intro": "今天就能粘贴的完整提示词：代码成片部分逐字摘自创作者本人，视频模型部分来自厂商开放授权的官方指南。",
-        "copy_remix": "另有 {r} 条本站看视频仿写的提示词（给视频模型的镜头描述，和给写代码模型的制作需求），都标明仿写、没实测过，在[在线画廊]({g})里打开对应案例就能复制。",
-        "try": "先试这三条", "all_open": "全部开放授权的官方提示词 →", "all_code": "按题材看代码成片提示词 →",
+        "copy_intro": "完整提示词，逐字摘自作者本人的帖子，以及模型厂商开放授权的官方指南。",
+        "copy_there": "还有 [{k} 个案例]({g})的完整提示词留在作者自己的帖子里，卡片直接链到那一条。",
+        "copy_remix": "另外 {r} 条是[本站看片仿写]({g})，已标明、没实测过。",
+        "try": "先试这三条", "all_open": "全部开放授权的官方提示词 →", "all_code": "按题材看创作者提示词 →",
         "craft_h": "提示词手法", "craft_intro": "每个模型吃提示词的方式不一样，最短版本：",
-        "craft_more": "运镜、景别、光线、声音和各模型写法 →", "matrix_more": "全部模型对照：时长、分辨率、声音、价格 →",
+        "craft_more": "全部 {k} 个模型的写法，加上景别、光线和声音 →", "more_models": "另外还有：", "matrix_more": "全部模型对照：时长、分辨率、声音、价格 →",
         "toolkit_more": "用代码做视频的导演手册 →",
         "agent_h": "让你的 Agent 直接用",
         "agent_text": ("整个合集都能被程序读取：[`llms.txt`](llms.txt)、[`site/data.json`](site/data.json)（案例和模型）、"
@@ -957,7 +969,7 @@ README_T = {
         "rights": ("提示词、视频和封面归原作者所有，这里引用并附原帖链接。官方提示词沿用各自的开放协议，逐条注明。整理、说明、译文、模型笔记和工具箱以 "
                    "[CC BY 4.0](LICENSE) 发布。如果你是作者，希望撤下作品或调整署名，请[提一个 issue]({repo}/issues/new?template=creator-request.yml)，会尽快处理。"),
         "contrib": ("做出了值得收录的东西？带上你的原帖链接[投稿一个案例]({repo}/issues/new?template=suggest-prompt.yml)，"
-                    "或者看 [contributing.zh-CN.md](contributing.zh-CN.md) 提 PR。"),
+                    "或者看 [贡献指南](.github/contributing.zh-CN.md) 提 PR。"),
     },
 }
 
@@ -967,7 +979,8 @@ def stats(d):
     models = {e["model"] for e in d["entries"]} | {s["model"] for s in d["open"]}
     own, official = sum(1 for e in d["entries"] if e.get("prompt")), sum(1 for _ in open_prompts(d))
     return {"n": len(d["entries"]), "c": len(creators), "m": len(models), "all": len(d["models"]),
-            "p": own + official, "pc": own, "po": official, "r": len(d["remix"])}
+            "p": own + official, "pc": own, "po": official, "r": len(d["remix"]),
+            "there": sum(1 for e in d["entries"] if e.get("access") == "post")}
 
 
 def case_counts(entries):
@@ -987,25 +1000,30 @@ def model_table(d, lang, group):
     if not models:
         return ""
     engine = "code" if group in ("code", "retired") else "generate"
+    models, more = models[:MODELS_SHOWN], models[MODELS_SHOWN:]
     # a word joiner keeps GitHub from breaking the two-character heading over two lines
     cases = "案\u2060例" if lang == "zh" else t["cases"]
-    if engine == "generate":
-        head = [t["model"], t["latest"], t["best"], f"{t['length']} · {t['resolution']}", t["audio"], cases]
-    else:
-        head = [t["model"], t["latest"], t["best"], cases]
+    head = [t["model"], t["best"], cases]  # three columns still fit a phone
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * (len(head) - 1) + "---:|"]
     for m in models:
-        link = f"**[{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))})**<br><sub>{cell(pick(m, 'vendor', lang))}</sub>"
-        ver = cell(m["version"]) + (f"<br><sub>{m['released']}</sub>" if m.get("released") else "")
+        # non-breaking hyphens keep a date on one line in a narrow cell
+        released = f"({m['released']})".replace("-", "\u2011") if m.get("released") else ""
+        version = " ".join(x for x in (cell(m["version"]), released) if x)
         if m["status"] == "retired":
-            ver += f"<br><sub>{STATUS['retired'][1 if lang == 'zh' else 0]}</sub>"
-        row = [link, ver, cell(pick(m, "best", lang))]
+            version += f" · {STATUS['retired'][1 if lang == 'zh' else 0]}"
+        link = (f"**[{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))})**"
+                f"<br><sub>{cell(pick(m, 'vendor', lang))}" + (f"<br>{version}" if version else "") + "</sub>")
+        best = cell(pick(m, "best", lang))
         if engine == "generate":
-            s = m.get("specs") or {}
-            row += [f"<sub>{cell(pick(s, 'duration', lang)) or '—'}<br>{cell(pick(s, 'resolution', lang)) or '—'}</sub>",
-                    f"<sub>{cell(pick(s, 'audio', lang)) or '—'}</sub>"]
-        row.append(str(counts[m["slug"]] or "—"))
-        out.append("| " + " | ".join(row) + " |")
+            spec = [cell(pick(m.get("specs") or {}, k, lang)) for k in ("duration", "resolution", "audio")]
+            if spec[2] in ("None", "None documented", "无", "没有", "无声"):
+                spec[2] = "无声" if lang == "zh" else "silent"
+            if any(spec):
+                best += "<br><sub>" + " · ".join(x for x in spec if x) + "</sub>"
+        out.append(f"| {link} | {best} | {counts[m['slug']] or '—'} |")
+    if more:
+        out.append("\n" + README_T[lang]["more_models"] + " · ".join(
+            f"[{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))}) {counts[m['slug']]}" for m in more))
     return "\n".join(out)
 
 
@@ -1039,15 +1057,15 @@ def category_tiles(d, lang, avoid=()):
         if cover:
             used.add(cover["id"])
             img = f'<a href="{link}"><img src="{esc(sized(cover["media"]["thumb"]))}" alt="{esc(pick(c, "title", lang))}" width="100%"></a><br>'
-        cells.append(f'<td width="25%" valign="top">{img}<b><a href="{link}">{c["emoji"]} {esc(pick(c, "title", lang))}</a></b>'
+        cells.append(f'<td width="{100 // COLUMNS}%" valign="top">{img}<b><a href="{link}">{c["emoji"]} {esc(pick(c, "title", lang))}</a></b>'
                      f"<br><sub>{esc(T[lang]['cases_n'].format(n=len(es)))}</sub></td>")
     t = README_T[lang]
     extra = [(t["tile_templates"].format(n=len(d["templates"]["templates"])), t["tile_templates_sub"], rel(src, page("guide", "templates", lang))),
              (t["tile_moves"].format(n=len(d["moves"]["moves"])), t["tile_moves_sub"], rel(src, page("guide", "camera-moves", lang))),
              (t["tile_compare"], t["tile_compare_sub"], gallery(lang, t="compare"))]
-    for title, sub, link in extra[: (-len(cells)) % 4]:
-        cells.append(f'<td width="25%" valign="top"><br><b><a href="{esc(link)}">{esc(title)} →</a></b><br><sub>{esc(sub)}</sub></td>')
-    return table(cells, columns=4)
+    for title, sub, link in extra[: (-len(cells)) % COLUMNS]:
+        cells.append(f'<td width="{100 // COLUMNS}%" valign="top"><br><b><a href="{esc(link)}">{esc(title)} →</a></b><br><sub>{esc(sub)}</sub></td>')
+    return table(cells)
 
 
 def starters(d):
@@ -1070,7 +1088,7 @@ def starters(d):
 def copy_section(d, lang, s):
     r, src = README_T[lang], page("readme", lang=lang)
     L = [f"## {r['copy_h']}\n",
-         r["copy_intro"] + (r["copy_remix"].format(r=s["r"], g=gallery(lang, a="remix")) if s["r"] else "") + "\n",
+         r["copy_intro"] + (r["copy_there"].format(k=s["there"], g=gallery(lang, a="post")) if s["there"] else "") + (r["copy_remix"].format(r=s["r"], g=gallery(lang, a="remix")) if s["r"] else "") + "\n",
          f"**{r['try']}**\n"]
     for e in starters(d):
         L.append(f"- **{pick(e, 'title', lang)}** ({meta_line(d, e, lang)})\n")
@@ -1093,9 +1111,10 @@ def render_readme(d, lang, today):
     other = page("readme", lang="zh" if lang == "en" else "en")
     ranked = sorted(d["entries"], key=taste, reverse=True)
     since = (date.fromisoformat(today) - timedelta(days=3)).isoformat()
-    fresh = diverse([e for e in ranked if str(e["date"])[:10] >= since], 6, per_model=2, landscape_only=True)
-    compare = diverse([e for e in ranked if "compare" in (e.get("techniques") or [])], 6, per_model=2, landscape_only=True)
-    nav = ([r["fresh_h"]] if len(fresh) >= 3 else []) + [r["picks_h"], r["copy_h"], r["browse_h"], r["models_h"], r["saved_h"], r["compare_h"], r["craft_h"]]
+    plain = set((d.get("featured") or {}).get("plain_covers") or [])
+    fresh = diverse([e for e in ranked if str(e["date"])[:10] >= since], 6, per_model=2, landscape_only=True, skip=plain)
+    compare = diverse([e for e in ranked if "compare" in (e.get("techniques") or [])], 6, per_model=2, landscape_only=True, skip=plain)
+    nav = [r["picks_h"], r["copy_h"], r["browse_h"], r["models_h"], r["craft_h"]]
     L = ['<div align="center">\n',
          f'<a href="{gallery(lang)}"><img src="site/banner.png" alt="{NAME}" width="100%"></a>\n',
          f"# {NAME} [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n",
@@ -1114,7 +1133,7 @@ def render_readme(d, lang, today):
     L.append(f"## {r['picks_h']}\n")
     L.append(r["picks_intro"] + "\n")
     shown_fresh = {e["id"] for e in fresh} if len(fresh) >= 3 else set()
-    picks = diverse([e for e in ranked if e["id"] not in shown_fresh], PICKS, landscape_only=True)
+    picks = diverse([e for e in ranked if e["id"] not in shown_fresh], PICKS, landscape_only=True, skip=plain)
     L.append(table([card(d, e, lang, detail_link(d, e, lang, src), with_desc=False) for e in picks]) + "\n")
 
     L.extend(copy_section(d, lang, s))
@@ -1136,7 +1155,7 @@ def render_readme(d, lang, today):
     L.append(r["saved_intro"] + "\n")
     used = {e["id"] for e in picks} | {e["id"] for e in fresh}
     top = diverse([e for e in sorted(d["entries"], key=score, reverse=True) if e["id"] not in used], TOP,
-                  per_model=6, per_category=4, landscape_only=True)
+                  per_model=6, per_category=4, landscape_only=True, skip=plain)
     L.append(table([card(d, e, lang, detail_link(d, e, lang, src), with_desc=False) for e in top]) + "\n")
 
     L.append(f"## {r['compare_h']}\n")
@@ -1149,13 +1168,13 @@ def render_readme(d, lang, today):
     L.append("| " + ("Model | Formula" if lang == "en" else "模型 | 公式") + " |")
     L.append("|---|---|")
     counts = Counter(e["model"] for e in d["entries"])
-    for m in sorted(d["models"], key=lambda m: -counts[m["slug"]]):
-        g = m.get("prompt_guide") or {}
-        if pick(g, "short", lang) and m["status"] != "retired" and counts[m["slug"]]:
-            L.append(f"| [{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))}) | {cell(pick(g, 'short', lang))} |")
+    with_formula = [m for m in sorted(d["models"], key=lambda m: -counts[m["slug"]])
+                    if pick(m.get("prompt_guide") or {}, "short", lang) and m["status"] != "retired" and counts[m["slug"]]]
+    for m in with_formula[:FORMULAS]:
+        L.append(f"| [{model_name(m, lang)}]({rel(src, page('model', m['slug'], lang))}) | {cell(pick(m['prompt_guide'], 'short', lang))} |")
     L.append("")
     L.append(f"**[{r['moves_more'].format(k=len(d['moves']['moves']))}]({page('guide', 'camera-moves', lang)})** · "
-             f"**[{r['craft_more']}]({page('guide', 'prompting', lang)})** · "
+             f"**[{r['craft_more'].format(k=len(with_formula))}]({page('guide', 'prompting', lang)})** · "
              f"[{r['toolkit_more']}]({page('guide', 'director-toolkit', lang)})\n")
 
     L.append(f"## {r['agent_h']}\n")
@@ -1259,7 +1278,7 @@ def render_open(d, lang, today):
     title = "Openly licensed official prompts" if lang == "en" else "开放授权的官方提示词"
     intro = ("Example prompts published by model makers under open licenses. Pick a model to read them; each keeps its source and license."
              if lang == "en" else "模型厂商以开放协议发布的示例提示词。点开模型即可阅读，逐条注明来源和协议。")
-    where = rel(src, "licenses/README.md")
+    where = rel(src, "data/licenses/README.md")
     intro += f" [Licence texts]({where})." if lang == "en" else f"[各来源的协议原文]({where})。"
     L = guide_head(d, "open-prompts", title, intro, lang)
     for group, names in MODEL_GROUPS.items():
@@ -1391,7 +1410,7 @@ def excerpt(text, n=200):
 def site_data(d, today):
     keys = ("id", "model", "version", "category", "mode", "access", "styles", "techniques", "title", "title_zh", "url",
             "watch_url", "author", "handle", "author_name", "platform", "date", "description", "description_zh", "craft", "craft_zh",
-            "prompt_lang", "prompt_url", "partial", "kind", "tools", "inputs", "effort", "note", "note_zh", "media",
+            "prompt_lang", "prompt_url", "partial", "posted_chars", "posted_lang", "kind", "tools", "inputs", "effort", "note", "note_zh", "media",
             "metrics", "remakes", "quality", "pick", "also", "code_url", "demo_url")
     entries, prompts = [], {}
     for e in d["entries"]:
@@ -1434,6 +1453,34 @@ def site_data(d, today):
         "hero": d["featured"]["hero"],
     }
     return data, prompts
+
+
+# The page draws its grid from ui/core.json and reads ui/text.json right after: a search or an open case needs that, a card does not.
+# Outside readers get everything in one piece from site/data.json.
+LATER = ("description", "description_zh", "craft", "craft_zh", "note", "note_zh", "url", "watch_url", "author_name", "prompt_url",
+         "posted_chars", "posted_lang", "inputs", "checks", "effort", "remakes", "partial")
+FIRST_PER_MODEL = 3  # the default order opens with every model's best cases, so those cards carry their text from the start
+
+
+def split_page_data(data):
+    ranked, seen, first = sorted(data["entries"], key=lambda e: (bool(e.get("pick")), e.get("quality") or 0, e.get("access") == "full", e.get("pop") or 0), reverse=True), Counter(), set(data["hero"])
+    for e in ranked:
+        seen[e["model"]] += 1
+        if seen[e["model"]] <= FIRST_PER_MODEL:
+            first.add(e["id"])
+    entries, text = [], {}
+    for e in data["entries"]:
+        row, later = dict(e), {}
+        if e["id"] not in first:
+            later = {k: row.pop(k) for k in LATER if k in row}
+            media = dict(row.get("media") or {})
+            if "video_hd" in media:
+                later["hd"] = media.pop("video_hd")
+                row["media"] = media
+        entries.append(row)
+        if later:
+            text[e["id"]] = later
+    return {**data, "entries": entries}, text
 
 
 def render_llms(d):
@@ -1591,7 +1638,7 @@ def render_feed(d, today):
                      f"<id>{link}</id><updated>{str(e['date'])[:10]}T00:00:00Z</updated><author><name>{esc(e['author'])}</name></author>"
                      f"<summary>{esc(e['description'])}</summary></entry>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
-            f"<title>{NAME}</title><id>{SITE_URL}</id><link href=\"{SITE_URL}\"/><link rel=\"self\" href=\"{SITE_URL}feed.xml\"/>"
+            f"<title>{NAME}</title><id>{SITE_URL}</id><link href=\"{SITE_URL}\"/><link rel=\"self\" href=\"{SITE_URL}site/feed.xml\"/>"
             f"<updated>{today}T00:00:00Z</updated>\n" + "\n".join(items) + "\n</feed>\n")
 
 
@@ -1618,6 +1665,11 @@ def outputs(d, today):
     data, prompts = site_data(d, today)
     out["site/data.json"] = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     out["site/prompts.json"] = json.dumps(prompts, ensure_ascii=False, separators=(",", ":"))
+    for name, part in zip(("core", "text"), split_page_data(data)):
+        out[f"site/ui/{name}.json"] = json.dumps(part, ensure_ascii=False, separators=(",", ":"))
+    for k in range(SHARDS):
+        part = {i: v for i, v in prompts.items() if sum(i.encode()) % SHARDS == k}
+        out[f"site/p/{k:02d}.json"] = json.dumps(part, ensure_ascii=False, separators=(",", ":"))
     s = stats(d)
     tpl = (ROOT / "site" / "template.html").read_text()
     out["index.html"] = (tpl.replace("{{CREATOR_PROMPTS}}", str(s["pc"])).replace("{{OFFICIAL_PROMPTS}}", str(s["po"]))
@@ -1625,7 +1677,7 @@ def outputs(d, today):
                          .replace("{{MODELS}}", str(s["all"])).replace("{{PROMPTS}}", str(s["p"])).replace("{{REWRITES}}", str(s["r"]))
                          .replace("{{UPDATED}}", today).replace("{{SITE_URL}}", SITE_URL).replace("{{REPO_URL}}", REPO_URL))
     urls = [SITE_URL, SITE_URL + "?lang=zh"] + [page_url(m["slug"], lang) for m in pages_for(d) for lang in ("en", "zh")]
-    out["feed.xml"] = render_feed(d, today)
+    out["site/feed.xml"] = render_feed(d, today)
     out["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                           + "".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
                           + "</urlset>\n")

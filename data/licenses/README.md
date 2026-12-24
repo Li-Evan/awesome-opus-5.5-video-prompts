@@ -1,6 +1,6 @@
 # Licences of the official prompts
 
-Each set in [`data/open/`](../data/open) is copied from the source below under its licence. The copies keep the licence text (and the NOTICE file when the source has one). Changes made here are listed in each set's `change_note`; Chinese translations were added.
+Each set in [`data/open/`](../open) is copied from the source below under its licence. The copies keep the licence text (and the NOTICE file when the source has one). Changes made here are listed in each set's `change_note`; Chinese translations were added.
 
 | Set | Source | Licence | Text | Notice |
 |---|---|---|---|---|

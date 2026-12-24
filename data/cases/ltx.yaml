@@ -69,6 +69,7 @@ entries:
     bookmarks: 598
     likes: 625
     views: 249577
+  prompt_url: https://github.com/amirmushichge/veyra-interactive-car/blob/v1.0.0/docs/RECREATE.md
 - id: d_studioproject-684644
   model: ltx
   version: '2.5'
@@ -112,7 +113,7 @@ entries:
   version: '2.5'
   category: game
   mode: text
-  access: post
+  access: partial
   title: AI fire footage becomes explosions in a browser game
   title_zh: AI 生成的火焰变成网页游戏爆炸
   url: https://x.com/AmirMushich/status/2131449211287666918
@@ -144,6 +145,7 @@ entries:
     bookmarks: 89
     likes: 86
     views: 9108
+  prompt_url: https://x.com/AmirMushich/status/2131449212634104218
 - id: eugeniofierro3-040613
   model: ltx
   version: '2'
@@ -180,6 +182,11 @@ entries:
     bookmarks: 29
     likes: 77
     views: 4657
+  posted_chars: 1832
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: wilzap-083328
   model: ltx
   version: '2.5'
@@ -538,3 +545,45 @@ entries:
     bookmarks: 183
     likes: 137
     views: 95641
+- id: brentlynch-313804
+  model: ltx
+  version: '2.3'
+  category: story
+  mode: image
+  access: post
+  title: Barbarian Comforts a Smoking Skeletal Monster
+  title_zh: 女战士安慰冒烟的骷髅巨怪
+  url: https://x.com/BrentLynch/status/2076146539857313804
+  author: BrentLynch
+  author_name: Brent Lynch
+  platform: x
+  date: '2026-07-12'
+  description: In a rocky canyon a looming, smoking skeletal creature leans in with a grim question and ends up needing consolation, like an 80s practical-effects fantasy. Made with LTX 2.3 from a GPT Image 2 start frame.
+  description_zh: 岩石峡谷里，冒烟的骷髅巨怪凑近发问，气氛从阴森转成伤感的安慰，像 80 年代的实物特效奇幻片。用 GPT Image 2 做首帧、LTX 2.3 生成。
+  craft: Time each line and describe the voices so an ominous setup can turn into a tender joke.
+  craft_zh: 给台词标好时间段和声线，让阴森开场拐成带笑的温情戏。
+  styles:
+  - fantasy
+  - retro
+  techniques:
+  - timeline
+  - dialogue
+  tools:
+  - gpt-image
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2076145518389190656/img/EbEZSWs0o6yE1aXk.jpg
+    video: https://video.twimg.com/amplify_video/2076145518389190656/vid/avc1/480x270/49J6JR8_8n8Tv10B.mp4?tag=28
+    duration: 16
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2076145518389190656/vid/avc1/1280x720/ifmIhRYB0EXJ0X2J.mp4?tag=28
+  metrics:
+    bookmarks: 138
+    likes: 155
+    views: 14693
+  posted_chars: 1970
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images

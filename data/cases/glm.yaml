@@ -362,6 +362,11 @@ entries:
     bookmarks: 11
     likes: 24
     views: 1395
+  posted_chars: 125
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: bili-bv15tyszoe47
   model: glm
   version: '5.4'
@@ -658,6 +663,11 @@ entries:
     bookmarks: 17
     likes: 103
     views: 6047
+  posted_chars: 339
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: itsmeajaykv-477050
   model: glm
   version: '5.4'

@@ -30,7 +30,7 @@ h1 em{font-style:italic;color:var(--tally)}
 .sub .zh{font-family:var(--zh);font-weight:500;font-size:calc(var(--u)*1.75);color:var(--text-2);letter-spacing:.04em}
 /* 1200x630 is narrower: let the title break before "code." and stack the subtitles */
 @media (max-aspect-ratio:2/1){h1 .br{display:block}.sub{flex-direction:column;gap:calc(var(--u)*1)}}
-@media (min-aspect-ratio:2/1){.strip{height:calc(var(--u)*27.5)}h1{font-size:calc(var(--u)*9.2)}.sub .en{font-size:calc(var(--u)*3.5)}.sub .zh{font-size:calc(var(--u)*1.95)}}
+@media (min-aspect-ratio:2/1){.strip{height:calc(var(--u)*30)}h1{font-size:calc(var(--u)*9.2)}.sub .en{font-size:calc(var(--u)*3.5)}.sub .zh{font-size:calc(var(--u)*1.95)}}
 
 .stats{position:absolute;z-index:3;right:calc(var(--u)*5.2);top:calc(var(--u)*4.4);text-align:right;font-family:var(--mono);font-size:calc(var(--u)*1.02);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:2}
 .stats b{display:block;font-family:var(--display);font-weight:500;font-size:calc(var(--u)*4.6);line-height:1;color:var(--text);letter-spacing:-.02em}
@@ -40,7 +40,8 @@ h1 em{font-style:italic;color:var(--tally)}
 /* film strip */
 .cast{position:absolute;z-index:3;left:calc(var(--u)*5.2);right:calc(var(--u)*30);top:calc(var(--u)*24);font-family:var(--mono);font-size:calc(var(--u)*1.02);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:2.1;white-space:normal;max-height:calc(var(--u)*4.4);overflow:hidden}
 .cast span{margin-right:calc(var(--u)*1.6);white-space:nowrap}.cast i{display:inline-block;width:calc(var(--u)*.6);height:calc(var(--u)*.6);border-radius:50%;margin-right:calc(var(--u)*.6);vertical-align:middle;background:var(--mc)}
-@media (max-aspect-ratio:2/1){.cast{display:none}.strip{height:calc(var(--u)*23);bottom:-4vh}}
+.cast{display:none}  /* too small to read once GitHub scales the banner down */
+@media (max-aspect-ratio:2/1){.strip{height:calc(var(--u)*23);bottom:-4vh}}
 .strip{position:absolute;z-index:2;left:-8vw;right:-8vw;bottom:-2vh;height:calc(var(--u)*25);transform:rotate(-4deg);
   background:var(--base);box-shadow:0 calc(var(--u)*-2) calc(var(--u)*8) rgba(0,0,0,.7)}
 .holes{position:absolute;left:0;right:0;height:calc(var(--u)*2.9);display:flex;align-items:center;gap:calc(var(--u)*1.25);padding-left:calc(var(--u)*.6);overflow:hidden}

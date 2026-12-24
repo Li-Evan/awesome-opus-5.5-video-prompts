@@ -197,7 +197,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="Pasta City Ad for a Fictional Brand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-g87nawcszq0">Pasta City Ad for a Fictional Brand</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>A sunlit hill town built from pasta, with meatball-lined streets, gives way to a steaming cannelloni tube, a family dinner and boxes from the fictional Cafaro brand. Amazon Ads made it with Nova Reel to show how an advertiser could picture a boxed pasta product.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="Pasta City Ad for a Fictional Brand" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-g87nawcszq0">Pasta City Ad for a Fictional Brand</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>A sunlit hill town built from pasta, with meatball-lined streets, gives way to a steaming cannelloni tube, a family dinner and boxes from the fictional Cafaro brand. Amazon Ads made it with Nova Reel to show how an advertiser could picture a boxed pasta product.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -205,7 +205,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="One Prompt Follows a Lone Wolf" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-rgfox8_5j18">One Prompt Follows a Lone Wolf</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>One wolf with a silver-tipped dark coat and amber eyes stands, drinks and rests through golden-lit forest and mountain shots for about two minutes. AWS made it in Nova Reel 1.1&#x27;s automated mode from a single prompt to show the character staying consistent across shots.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="One Prompt Follows a Lone Wolf" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-rgfox8_5j18">One Prompt Follows a Lone Wolf</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>One wolf with a silver-tipped dark coat and amber eyes stands, drinks and rests through golden-lit forest and mountain shots for about two minutes. AWS made it in Nova Reel 1.1&#x27;s automated mode from a single prompt to show the character staying consistent across shots.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -213,7 +213,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=D1RoeVp8qJQ"><img src="https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg" alt="Above Zero: Glaciers and a Lone Penguin" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-d1roevp8qjq">Above Zero: Glaciers and a Lone Penguin</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>Overcast glacier walls, deep crevasses, an ice front crashing into the sea and a lone penguin on drifting floes play out as a moody nature piece. AWS used Nova Reel 1.1&#x27;s manual mode, giving each shot its own starting image made with Nova Canvas.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=D1RoeVp8qJQ"><img src="https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg" alt="Above Zero: Glaciers and a Lone Penguin" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-d1roevp8qjq">Above Zero: Glaciers and a Lone Penguin</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>Overcast glacier walls, deep crevasses, an ice front crashing into the sea and a lone penguin on drifting floes play out as a moody nature piece. AWS used Nova Reel 1.1&#x27;s manual mode, giving each shot its own starting image made with Nova Canvas.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -221,7 +221,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ"><img src="https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg" alt="Raccoon Plays Guitar on the Seabed" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-xut7tumv7yq">Raccoon Plays Guitar on the Seabed</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>A raccoon peers into the camera underwater, a guitar turns up on the sandy floor, and the animal ends up strumming it while orange fish swim past. AWS says Nova Reel 1.1&#x27;s automated mode planned the whole multi-shot clip from one short sentence.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ"><img src="https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg" alt="Raccoon Plays Guitar on the Seabed" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-xut7tumv7yq">Raccoon Plays Guitar on the Seabed</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services · <a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ">prompt ↗</a></sub><br>A raccoon peers into the camera underwater, a guitar turns up on the sandy floor, and the animal ends up strumming it while orange fish swim past. AWS says Nova Reel 1.1&#x27;s automated mode planned the whole multi-shot clip from one short sentence.</td><td width="50%"></td>
 </tr>
 </table>
 

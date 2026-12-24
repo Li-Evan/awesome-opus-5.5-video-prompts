@@ -844,7 +844,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-040838&amp;lang=zh">暗房升镜头：同一提示词对比四个模型</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>红光暗房里男人查看底片，提示词要求镜头缓缓升起转为俯拍。Cosmos3-Super 与 LTX-2 Pro、Wan 2.2、HunyuanVideo-1.5 用同一条提示词并排对比。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-040838&amp;lang=zh">暗房升镜头：同一提示词对比四个模型</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1 · <a href="https://x.com/ArtificialAnlys/status/2061494728278040838">提示词 ↗</a></sub><br>红光暗房里男人查看底片，提示词要求镜头缓缓升起转为俯拍。Cosmos3-Super 与 LTX-2 Pro、Wan 2.2、HunyuanVideo-1.5 用同一条提示词并排对比。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -852,7 +852,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061309855563120837"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="一张图生成带声音的 F1 座舱追逐" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-120837&amp;lang=zh">一张图生成带声音的 F1 座舱追逐</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 78</sub><br>镜头从座舱 Halo 护环后方看出去，追着前车掠过看台，穿过一串林间弯道。英伟达称画面和声音由 Cosmos 3 根据一张输入图和一句简短的运动描述生成。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061309855563120837"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="一张图生成带声音的 F1 座舱追逐" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-120837&amp;lang=zh">一张图生成带声音的 F1 座舱追逐</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 78 · <a href="https://x.com/NVIDIAAI/status/2061309855563120837">提示词 ↗</a></sub><br>镜头从座舱 Halo 护环后方看出去，追着前车掠过看台，穿过一串林间弯道。英伟达称画面和声音由 Cosmos 3 根据一张输入图和一句简短的运动描述生成。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -860,7 +860,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="模型先规划机械臂动作再生成画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=prithvijitch-271860&amp;lang=zh">模型先规划机械臂动作再生成画面</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>摆满玩具车和小人的桌面上，Cosmos 3 的推理模块先标出物体、规划机械臂从抽屉取积木的轨迹，再交给生成模块把动作画出来。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="模型先规划机械臂动作再生成画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=prithvijitch-271860&amp;lang=zh">模型先规划机械臂动作再生成画面</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>摆满玩具车和小人的桌面上，Cosmos 3 的推理模块先标出物体、规划机械臂从抽屉取积木的轨迹，再交给生成模块把动作画出来。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -868,7 +868,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="行车记录仪视角：海岸公路突发落石" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-161354&amp;lang=zh">行车记录仪视角：海岸公路突发落石</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>行车记录仪画面沿海边悬崖公路前进，经过落石警示牌后，前方石块和尘土倾泻到车道上。英伟达把它作为 Cosmos 3 音画同步生成的示例发布。</td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1 · <a href="https://x.com/ArtificialAnlys/status/2061494730417115402">提示词 ↗</a></sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="行车记录仪视角：海岸公路突发落石" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-161354&amp;lang=zh">行车记录仪视角：海岸公路突发落石</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>行车记录仪画面沿海边悬崖公路前进，经过落石警示牌后，前方石块和尘土倾泻到车道上。英伟达把它作为 Cosmos 3 音画同步生成的示例发布。</td>
 </tr>
 </table>
 
@@ -876,7 +876,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="沸锅溢出泡沫露出发光大字" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=zekun_hao-781362&amp;lang=zh">沸锅溢出泡沫露出发光大字</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>煤气灶上的锅沸腾溢出，泡沫顺着锅身淌下时，发绿光的 COSMOS3 字样亮了出来。发布者称自己牵头做了 Cosmos3-Super 的图生视频模型。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="沸锅溢出泡沫露出发光大字" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=zekun_hao-781362&amp;lang=zh">沸锅溢出泡沫露出发光大字</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>煤气灶上的锅沸腾溢出，泡沫顺着锅身淌下时，发绿光的 COSMOS3 字样亮了出来。发布者称自己牵头做了 Cosmos3-Super 的图生视频模型。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -884,7 +884,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2117332458450702458"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="深度视频变成写实机械手画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-702458&amp;lang=zh">深度视频变成写实机械手画面</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 7</sub><br>机械臂和手的灰度深度画面与据此生成的彩色视频并排播放，是两段抓放玩具的动作，厨房风格、材质和玩具各不相同。NVIDIA 用它展示 Cosmos 给仿真画面换外观时，动作仍然跟着深度输入走。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2117332458450702458"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="深度视频变成写实机械手画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-702458&amp;lang=zh">深度视频变成写实机械手画面</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 7</sub><br>机械臂和手的灰度深度画面与据此生成的彩色视频并排播放，是两段抓放玩具的动作，厨房风格、材质和玩具各不相同。NVIDIA 用它展示 Cosmos 给仿真画面换外观时，动作仍然跟着深度输入走。</td><td width="50%"></td>
 </tr>
 </table>
 

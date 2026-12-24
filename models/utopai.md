@@ -45,7 +45,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=utopaistudios-793639">Utopai X launch reel of film-style quick cuts</a></b><br><sub>Utopai X · @UtopaiStudios · 🔖 66</sub><br>Fifteen seconds of quick cuts: a figure walking a dim office corridor, an astronaut&#x27;s glove, a boxer training beside his seated coach, a vintage-plane pilot, a 3D-animated girl with a violin in a boat, a bellboy, a black muscle car on wet night streets. The corridor shot opens and closes the reel, with &quot;UTOPAI X&quot; on screen throughout.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=utopaistudios-793639">Utopai X launch reel of film-style quick cuts</a></b><br><sub>Utopai X · @UtopaiStudios · 🔖 66</sub><br>Fifteen seconds of quick cuts: a figure walking a dim office corridor, an astronaut&#x27;s glove, a boxer training beside his seated coach, a vintage-plane pilot, a 3D-animated girl with a violin in a boat, a bellboy, a black muscle car on wet night streets. The corridor shot opens and closes the reel, with &quot;UTOPAI X&quot; on screen throughout.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -53,7 +53,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990516055884194"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990407234637824/img/I876wspj27fbE4Fo?format=webp&amp;name=small" alt="Four-model test: a baby turtle heads to the sea" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-884194">Four-model test: a baby turtle heads to the sea</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>Artificial Analysis gives four models the same start image and prompt: in Utopai X&#x27;s take a hatchling turtle leaves tracks in the sand, gets tumbled by surf and paddles off underwater, then Dreamina Seedance 2.5, MiniMax H3 (768p) and FLUX 3 follow. The post&#x27;s phone-spin and trapeze tests are separate videos that are not shown here.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990516055884194"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990407234637824/img/I876wspj27fbE4Fo?format=webp&amp;name=small" alt="Four-model test: a baby turtle heads to the sea" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-884194">Four-model test: a baby turtle heads to the sea</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>Artificial Analysis gives four models the same start image and prompt: in Utopai X&#x27;s take a hatchling turtle leaves tracks in the sand, gets tumbled by surf and paddles off underwater, then Dreamina Seedance 2.5, MiniMax H3 (768p) and FLUX 3 follow. The post&#x27;s phone-spin and trapeze tests are separate videos that are not shown here.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -61,7 +61,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990513052705196"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990230390259712/img/0NjCoiLZTLxonYR3?format=webp&amp;name=small" alt="Four-model lip-sync test: a talking brass bird" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-705196">Four-model lip-sync test: a talking brass bird</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>Artificial Analysis gives four models the same start image and prompt for a dialogue and lip-sync task, in which a woman, a man and a butting-in brass bird banter in a hotel lobby. Utopai X goes first, followed by Seedance 2.5, MiniMax H3 and FLUX 3. This video covers only that one task.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2115990513052705196"><img src="https://pbs.twimg.com/amplify_video_thumb/2115990230390259712/img/0NjCoiLZTLxonYR3?format=webp&amp;name=small" alt="Four-model lip-sync test: a talking brass bird" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-705196">Four-model lip-sync test: a talking brass bird</a></b><br><sub>Utopai X · @ArtificialAnlys · 🔖 1</sub><br>Artificial Analysis gives four models the same start image and prompt for a dialogue and lip-sync task, in which a woman, a man and a butting-in brass bird banter in a hotel lobby. Utopai X goes first, followed by Seedance 2.5, MiniMax H3 and FLUX 3. This video covers only that one task.</td><td width="50%"></td>
 </tr>
 </table>
 

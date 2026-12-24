@@ -472,7 +472,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-040838">Darkroom crane-up test, one prompt on four models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>A man checks a film negative in a red-lit darkroom as the camera is told to rise overhead. Cosmos3-Super runs beside LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 on the same request.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-040838">Darkroom crane-up test, one prompt on four models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1 · <a href="https://x.com/ArtificialAnlys/status/2061494728278040838">prompt ↗</a></sub><br>A man checks a film negative in a red-lit darkroom as the camera is told to rise overhead. Cosmos3-Super runs beside LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 on the same request.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -480,7 +480,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061309855563120837"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="F1 cockpit chase with sound from one image" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-120837">F1 cockpit chase with sound from one image</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 78</sub><br>From behind the cockpit halo, an open-wheel race car chases rivals past grandstands and through a run of tree-lined bends. NVIDIA says Cosmos 3 generated the clip and its sound from one input image and a short motion prompt.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061309855563120837"><img src="https://pbs.twimg.com/amplify_video_thumb/2061309775070236672/img/UvzjGx6W0Udc2LxV?format=webp&amp;name=small" alt="F1 cockpit chase with sound from one image" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-120837">F1 cockpit chase with sound from one image</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 78 · <a href="https://x.com/NVIDIAAI/status/2061309855563120837">prompt ↗</a></sub><br>From behind the cockpit halo, an open-wheel race car chases rivals past grandstands and through a run of tree-lined bends. NVIDIA says Cosmos 3 generated the clip and its sound from one input image and a short motion prompt.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -488,7 +488,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="Model plans a robot pick, then renders it" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=prithvijitch-271860">Model plans a robot pick, then renders it</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>On a table full of toy vehicles, the reasoning side of Cosmos 3 labels objects and plots a gripper path to take a block from a drawer, and its video generator then renders that plan.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/prithvijitch/status/2061316933367271860"><img src="https://pbs.twimg.com/amplify_video_thumb/2061316633369686016/img/ocpck_Kq3aV0sj-l?format=webp&amp;name=small" alt="Model plans a robot pick, then renders it" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=prithvijitch-271860">Model plans a robot pick, then renders it</a></b><br><sub>Cosmos 3 · @prithvijitch · ♥ 3</sub><br>On a table full of toy vehicles, the reasoning side of Cosmos 3 labels objects and plots a gripper path to take a block from a drawer, and its video generator then renders that plan.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -496,7 +496,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="Pot boils over: four image-to-video models" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402">Pot boils over: four image-to-video models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>A four-up grid animates one kitchen still: in the Cosmos panel the pot foams over onto the lit burner, while LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 handle it differently. Artificial Analysis made it from a shared start image and a one-line instruction for its image-to-video arena results.</td><td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="Rockfall blocks a coastal road, dashcam view" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-161354">Rockfall blocks a coastal road, dashcam view</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>A dashcam drive follows a cliffside coastal road, passes a falling-rocks sign, and then boulders and dust spill across the lane ahead. NVIDIA posted it as a Cosmos 3 example of generating picture and sound together.</td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="Pot boils over: four image-to-video models" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402">Pot boils over: four image-to-video models</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1 · <a href="https://x.com/ArtificialAnlys/status/2061494730417115402">prompt ↗</a></sub><br>A four-up grid animates one kitchen still: in the Cosmos panel the pot foams over onto the lit burner, while LTX-2 Pro, Wan 2.2 and HunyuanVideo-1.5 handle it differently. Artificial Analysis made it from a shared start image and a one-line instruction for its image-to-video arena results.</td><td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2061871999237161354"><img src="https://pbs.twimg.com/amplify_video_thumb/2061871925773914112/img/T79irX4Ja8goEB_6?format=webp&amp;name=small" alt="Rockfall blocks a coastal road, dashcam view" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-161354">Rockfall blocks a coastal road, dashcam view</a></b><br><sub>Cosmos 3 · @NVIDIAAI · ♥ 8</sub><br>A dashcam drive follows a cliffside coastal road, passes a falling-rocks sign, and then boulders and dust spill across the lane ahead. NVIDIA posted it as a Cosmos 3 example of generating picture and sound together.</td>
 </tr>
 </table>
 
@@ -504,7 +504,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="Boiling pot foams over to reveal glowing lettering" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=zekun_hao-781362">Boiling pot foams over to reveal glowing lettering</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>A pot boils over on a gas stove, and as foam pours down its side a neon-green COSMOS3 sign lights up. Shared by a researcher who says they led Cosmos3-Super&#x27;s image-to-video work.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/zekun_hao/status/2061334037151781362"><img src="https://pbs.twimg.com/amplify_video_thumb/2061329899680567296/img/8szs618T5dIPXpiO?format=webp&amp;name=small" alt="Boiling pot foams over to reveal glowing lettering" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=zekun_hao-781362">Boiling pot foams over to reveal glowing lettering</a></b><br><sub>Cosmos 3 · @zekun_hao · 🔖 8</sub><br>A pot boils over on a gas stove, and as foam pours down its side a neon-green COSMOS3 sign lights up. Shared by a researcher who says they led Cosmos3-Super&#x27;s image-to-video work.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -512,7 +512,7 @@ In a cybernetic lab-style kitchen equipped with holographic UI panels and seamle
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/NVIDIAAI/status/2117332458450702458"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="Depth video becomes detailed robot-hand footage" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-702458">Depth video becomes detailed robot-hand footage</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 7</sub><br>Grayscale depth views of a robot arm and hand sit beside the colour video generated from them: two toy-handling runs, each with its own kitchen-style room, materials and toy. NVIDIA posted it to show that Cosmos can restyle a simulated scene while the movement still follows the depth input.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/NVIDIAAI/status/2117332458450702458"><img src="https://pbs.twimg.com/amplify_video_thumb/2117325843404120064/img/n7qVM59tISTisV_i?format=webp&amp;name=small" alt="Depth video becomes detailed robot-hand footage" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=nvidiaai-702458">Depth video becomes detailed robot-hand footage</a></b><br><sub>Cosmos 3 · @NVIDIAAI · 🔖 7</sub><br>Grayscale depth views of a robot arm and hand sit beside the colour video generated from them: two toy-handling runs, each with its own kitchen-style room, materials and toy. NVIDIA posted it to show that Cosmos can restyle a simulated scene while the movement still follows the depth input.</td><td width="50%"></td>
 </tr>
 </table>
 

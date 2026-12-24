@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["pyyaml"]
 # ///
-"""Keep a copy of each openly licensed source's LICENSE (and NOTICE, if any) under licenses/.
+"""Keep a copy of each openly licensed source's LICENSE (and NOTICE, if any) under data/licenses/.
 
 Apache-2.0, MIT and OpenMDW ask that copies carry the licence text. Run after adding a file to data/open/:
     uv run scripts/sync_licenses.py
@@ -16,7 +16,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "licenses"
+OUT = ROOT / "data" / "licenses"
 MARKS = {"Apache-2.0": "Apache License", "MIT": "Permission is hereby granted", "MIT-0": "Permission is hereby granted",
          "OpenMDW-1.1": "OpenMDW"}
 # a model card declares the licence but carries no text; use the code repository's copy of the same licence
@@ -72,7 +72,7 @@ def main():
                     break
         rows.append((path.stem, s["source_name"], s["source_url"], lic, f"{path.stem}.txt", notice))
     lines = ["# Licences of the official prompts", "",
-             "Each set in [`data/open/`](../data/open) is copied from the source below under its licence. "
+             "Each set in [`data/open/`](../open) is copied from the source below under its licence. "
              "The copies keep the licence text (and the NOTICE file when the source has one). "
              "Changes made here are listed in each set's `change_note`; Chinese translations were added.", "",
              "| Set | Source | Licence | Text | Notice |", "|---|---|---|---|---|"]

@@ -75,6 +75,12 @@ entries:
     bookmarks: 188
     likes: 190
     views: 15925
+  posted_chars: 566
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - images
+  - reference-video
 - id: victorinfocus-261198
   model: wan
   version: '3.0'
@@ -112,6 +118,12 @@ entries:
     bookmarks: 163
     likes: 258
     views: 40535
+  prompt_url: https://x.com/VictorInFocus/status/2088029683778486638
+  posted_chars: 1200
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: hbcoop_-828065
   model: wan
   version: '2.5'
@@ -159,6 +171,11 @@ entries:
   - runway
   - seedance
   - veo
+  posted_chars: 159
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: caravfxaigc-468867
   model: wan
   version: HappyWan
@@ -195,6 +212,12 @@ entries:
     bookmarks: 200
     likes: 295
     views: 28171
+  prompt_url: https://x.com/caravfxaigc/status/2129200243413745795
+  posted_chars: 1214
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: leaf_sanren-910774
   model: wan
   version: HappyWan
@@ -338,6 +361,12 @@ entries:
     bookmarks: 1079
     likes: 486
     views: 39864
+  posted_chars: 616
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
+  - reference-video
 - id: double_burger_2-296964
   model: wan
   also:
@@ -413,6 +442,12 @@ entries:
     bookmarks: 331
     likes: 349
     views: 38416
+  posted_chars: 434
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - images
+  - reference-video
 - id: ludoviccreator-293226
   model: wan
   version: '2.6'
@@ -449,6 +484,11 @@ entries:
     bookmarks: 143
     likes: 223
     views: 13977
+  posted_chars: 636
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: churvikv-975049
   model: wan
   version: '3.0'
@@ -486,6 +526,11 @@ entries:
     bookmarks: 4
     likes: 118
     views: 3510
+  posted_chars: 2547
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - none
 - id: just_sharon7-137137
   model: wan
   version: '2.7'
@@ -522,6 +567,11 @@ entries:
     bookmarks: 8
     likes: 100
     views: 6751
+  posted_chars: 2289
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ludoviccreator-481899
   model: wan
   version: '2.6'
@@ -558,6 +608,11 @@ entries:
     bookmarks: 50
     likes: 84
     views: 9415
+  posted_chars: 599
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: shamiweb3-649937
   model: wan
   version: '2.7'
@@ -594,6 +649,11 @@ entries:
     bookmarks: 1
     likes: 83
     views: 8257
+  posted_chars: 1130
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ludoviccreator-801061
   model: wan
   version: '2.6'
@@ -628,6 +688,11 @@ entries:
     bookmarks: 24
     likes: 77
     views: 9173
+  posted_chars: 746
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ludoviccreator-525801
   model: wan
   version: '2.6'
@@ -663,6 +728,11 @@ entries:
     bookmarks: 24
     likes: 68
     views: 9668
+  posted_chars: 1376
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: just_sharon7-429526
   model: wan
   version: '2.7'
@@ -732,6 +802,11 @@ entries:
     bookmarks: 6
     likes: 53
     views: 4700
+  posted_chars: 3541
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: ludoviccreator-351864
   model: wan
   version: '2.7'
@@ -769,6 +844,11 @@ entries:
     bookmarks: 21
     likes: 47
     views: 2391
+  posted_chars: 846
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: loukidefi-912324
   model: wan
   version: HappyWan
@@ -805,6 +885,11 @@ entries:
     bookmarks: 1
     likes: 36
     views: 681
+  posted_chars: 1521
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: prometheanaix-458476
   model: wan
   version: '3.0'
@@ -841,12 +926,17 @@ entries:
     bookmarks: 1
     likes: 28
     views: 19826
+  posted_chars: 4591
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: tanluai-258070
   model: wan
   version: HappyWan
   category: story
   mode: refs
-  access: post
+  access: partial
   title: 75-second wuxia one-take driven by block previz
   title_zh: 白模预演驱动的 75 秒古风一镜到底
   url: https://x.com/TanLuAI/status/2132143723442258070
@@ -886,7 +976,7 @@ entries:
   version: HappyWan
   category: story
   mode: refs
-  access: partial
+  access: post
   title: Hanok banquet one-take threads past dozens of guests
   title_zh: 韩屋晚宴长镜头，穿过满堂宾客
   url: https://x.com/TanLuAI/status/2133475248846884999
@@ -918,6 +1008,12 @@ entries:
     bookmarks: 661
     likes: 561
     views: 87355
+  posted_chars: 16570
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - images
+  - reference-video
 - id: budget_stop9989-1qi6mzz
   model: wan
   version: '2.2'
@@ -1060,6 +1156,12 @@ entries:
     bookmarks: 4552
     likes: 1952
     views: 215496
+  posted_chars: 2847
+  posted_lang: en
+  kind: template
+  inputs:
+  - images
+  - script
 - id: ozansihay-100352
   model: wan
   version: HappyWan
@@ -1108,7 +1210,7 @@ entries:
   version: '3.0'
   category: remix
   mode: video
-  access: partial
+  access: post
   title: One Clip Re-Shot From New Camera Angles
   title_zh: 同一段动作换机位重拍
   url: https://x.com/Framer_X/status/2101324357108658433
@@ -1141,6 +1243,12 @@ entries:
     bookmarks: 876
     likes: 1165
     views: 66346
+  prompt_url: https://x.com/Framer_X/status/2101324362045411753
+  posted_chars: 1016
+  posted_lang: en
+  kind: template
+  inputs:
+  - reference-video
 - id: twoclipping-552462
   model: wan
   version: '3.0'
@@ -1184,7 +1292,7 @@ entries:
   version: '2.6'
   category: social
   mode: text
-  access: partial
+  access: post
   title: Knitted knife slices a wool burger in half
   title_zh: 针织刀切开毛线汉堡
   url: https://x.com/1littlecoder/status/2000914574338613316
@@ -1215,6 +1323,12 @@ entries:
     bookmarks: 330
     likes: 615
     views: 55408
+  prompt_url: https://x.com/1littlecoder/status/2000914576700006861
+  posted_chars: 498
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: goodmanprotocol-135159
   model: wan
   version: HappyWan
@@ -1252,6 +1366,11 @@ entries:
     bookmarks: 12
     likes: 67
     views: 6712
+  posted_chars: 1778
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: henrydaubrez-892597
   model: wan
   version: HappyWan
@@ -1330,7 +1449,7 @@ entries:
   version: '3.0'
   category: action
   mode: text
-  access: partial
+  access: post
   title: Spear girl versus giant in three-model anime test
   title_zh: 长枪少女战巨汉的三模型对比
   url: https://x.com/Dani__oros/status/2084474998459396477
@@ -1364,12 +1483,18 @@ entries:
     bookmarks: 151
     likes: 245
     views: 27266
+  prompt_url: https://x.com/Dani__oros/status/2084475003223896189
+  posted_chars: 6842
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: socialwithaayan-593830
   model: wan
   version: '3.0'
   category: story
   mode: text
-  access: partial
+  access: post
   title: Steampunk detective montage through fog and brass
   title_zh: 雾气与黄铜里的蒸汽朋克侦探
   url: https://x.com/socialwithaayan/status/2092581849650593830
@@ -1403,12 +1528,18 @@ entries:
     bookmarks: 187
     likes: 115
     views: 77123
+  prompt_url: https://x.com/socialwithaayan/status/2092581862179017214
+  posted_chars: 1818
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: aitalesnbh-845016
   model: wan
   version: '3.0'
   category: ugc
   mode: text
-  access: partial
+  access: post
   title: British tourist's street-food vlog in Mumbai
   title_zh: 英国游客在孟买吃街头小吃
   url: https://x.com/AITalesNBH/status/2092352446676845016
@@ -1438,6 +1569,12 @@ entries:
     bookmarks: 140
     likes: 163
     views: 8669
+  prompt_url: https://x.com/AITalesNBH/status/2092352451558924375
+  posted_chars: 4383
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: rosey_watson-153103
   model: wan
   version: '3.0'
@@ -1472,6 +1609,11 @@ entries:
     bookmarks: 36
     likes: 302
     views: 41319
+  posted_chars: 3823
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: iam_mian7-346612
   model: wan
   version: '3.0'
@@ -1508,6 +1650,11 @@ entries:
     bookmarks: 33
     likes: 254
     views: 41560
+  posted_chars: 3133
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: iam_mian7-706753
   model: wan
   version: '3.0'
@@ -1543,6 +1690,11 @@ entries:
     bookmarks: 32
     likes: 225
     views: 34355
+  posted_chars: 3800
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: taliaaariz-636649
   model: wan
   version: '3.0'
@@ -1578,6 +1730,11 @@ entries:
     bookmarks: 39
     likes: 178
     views: 14645
+  posted_chars: 874
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: ai_lifehack55-578482
   model: wan
   also:
@@ -1619,6 +1776,11 @@ entries:
     bookmarks: 34
     likes: 190
     views: 7757
+  posted_chars: 4052
+  posted_lang: ja
+  kind: pipeline
+  inputs:
+  - images
 - id: fellmentke-504970
   model: wan
   version: '3.0'
@@ -1659,6 +1821,11 @@ entries:
     bookmarks: 48
     likes: 115
     views: 105402
+  posted_chars: 2292
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: iam_mian7-124056
   model: wan
   version: '3.0'
@@ -1694,6 +1861,11 @@ entries:
     bookmarks: 8
     likes: 227
     views: 35222
+  posted_chars: 1381
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: inshrah_ali_-664865
   model: wan
   version: '3.0'
@@ -1728,6 +1900,11 @@ entries:
     bookmarks: 20
     likes: 135
     views: 19400
+  posted_chars: 3449
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tanluai-823822
   model: wan
   version: '3.0'
@@ -1764,6 +1941,7 @@ entries:
     bookmarks: 39
     likes: 42
     views: 7430
+  prompt_url: https://x.com/TanLuAI/status/2096388390354915392
 - id: nooneishere2603-191894
   model: wan
   version: '3.0'
@@ -1798,6 +1976,11 @@ entries:
     bookmarks: 11
     likes: 88
     views: 2077
+  posted_chars: 2137
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: allaaisling-006226
   model: wan
   version: '3.0'
@@ -1832,12 +2015,17 @@ entries:
     bookmarks: 12
     likes: 38
     views: 1995
+  posted_chars: 1289
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: mrdascreates-550354
   model: wan
   version: '3.0'
   category: worlds
   mode: text
-  access: partial
+  access: post
   title: An Anime Girl on a Sunset Sea Cliff
   title_zh: 夕阳海崖上的动画少女
   url: https://x.com/MrDasCreates/status/2102339127123550354
@@ -1868,6 +2056,12 @@ entries:
     bookmarks: 4
     likes: 42
     views: 1409
+  prompt_url: https://x.com/MrDasCreates/status/2102339329024770341
+  posted_chars: 1797
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: inshrah_ali_-709075
   model: wan
   version: '3.0'
@@ -1903,6 +2097,11 @@ entries:
     bookmarks: 8
     likes: 205
     views: 22738
+  posted_chars: 3208
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: allaaisling-298044
   model: wan
   version: '3.0'
@@ -1937,6 +2136,11 @@ entries:
     bookmarks: 10
     likes: 35
     views: 1983
+  posted_chars: 658
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: amynys-997372
   model: wan
   version: '3.0'
@@ -1972,6 +2176,11 @@ entries:
     bookmarks: 1
     likes: 35
     views: 694
+  posted_chars: 1732
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: 3dvr3-997087
   model: wan
   version: '4.0'
@@ -2045,6 +2254,12 @@ entries:
     bookmarks: 300
     likes: 208
     views: 19673
+  posted_chars: 995
+  posted_lang: en
+  kind: pipeline
+  inputs:
+  - images
+  - footage
 - id: wtry1102-395151
   model: wan
   version: HappyWan
@@ -2118,6 +2333,11 @@ entries:
     bookmarks: 6
     likes: 334
     views: 29353
+  posted_chars: 2559
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: johnagi168-707473
   model: wan
   version: '3.0'
@@ -2154,6 +2374,11 @@ entries:
     bookmarks: 155
     likes: 233
     views: 93891
+  posted_chars: 3993
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: seiiiiiiiiiiru-016714
   model: wan
   version: ''
@@ -2224,6 +2449,11 @@ entries:
     bookmarks: 31
     likes: 158
     views: 16760
+  posted_chars: 4061
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: zarairahh-032430
   model: wan
   version: '3.0'
@@ -2259,6 +2489,11 @@ entries:
     bookmarks: 22
     likes: 148
     views: 15361
+  posted_chars: 4126
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: diplomeme-123914
   model: wan
   version: '3.0'
@@ -2293,6 +2528,11 @@ entries:
     bookmarks: 21
     likes: 62
     views: 2581
+  posted_chars: 4039
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: yourplugai-060170
   model: wan
   version: '3.0'
@@ -2328,3 +2568,45 @@ entries:
     bookmarks: 6
     likes: 96
     views: 1896
+  posted_chars: 1008
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
+- id: laviniavelle-743382
+  model: wan
+  version: '3.0'
+  category: action
+  mode: text
+  access: post
+  title: Silver mech opens a portal in snowy pines
+  title_zh: 雪松林里机甲开启蓝色传送门
+  url: https://x.com/laviniavelle/status/2121118690137743382
+  author: laviniavelle
+  author_name: Lavinia
+  platform: x
+  date: '2026-11-13'
+  description: A boy and his golden retriever hide behind a rock as a silver mech walks past, takes a glowing red artifact and opens a swirling blue portal. The creator generated it in Flova using Wan 3.0 and posted the prompt.
+  description_zh: 男孩和金毛躲在石头后面，看银色机甲走过、拾起发红光的物件，开出一道旋转的蓝色传送门。作者在 Flova 上用 Wan 3.0 生成，提示词在帖子里。
+  craft: Frame the giant from behind a hidden bystander so every move it makes feels large.
+  craft_zh: 让躲着的旁观者当视角锚点，机甲的每个动作都显得更大。
+  styles:
+  - cyber
+  - photoreal
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2121118522470461441/img/CmK3XQZ0JXz7-PxG.jpg
+    video: https://video.twimg.com/amplify_video/2121118522470461441/vid/avc1/480x270/8LB1mRRUmjKy6DOs.mp4?tag=29
+    duration: 30
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2121118522470461441/vid/avc1/1280x720/q509RznYWzCHl6gn.mp4?tag=29
+  metrics:
+    bookmarks: 13
+    likes: 211
+    views: 27538
+  posted_chars: 596
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none

@@ -51,7 +51,7 @@ Mid-run: [the same caption with one thing changed].
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/krea_ai/status/1980358158376988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="Krea Realtime open-source launch reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=krea_ai-988747">Krea Realtime open-source launch reel</a></b><br><sub>Krea Realtime 14B · @krea_ai · 🔖 716</sub><br>Krea&#x27;s launch clip cuts between a hummingbird at red flowers, a purple bloom close-up, a red sports car drifting on a forest road and an armoured rider galloping at golden hour, with title cards announcing open weights, 11 fps and 14 billion parameters before a six-panel grid. The announcement describes a 14B autoregressive model distilled from Wan 2.1 text-to-video that generates at 11 fps on a single B200.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/krea_ai/status/1980358158376988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="Krea Realtime open-source launch reel" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=krea_ai-988747">Krea Realtime open-source launch reel</a></b><br><sub>Krea Realtime 14B · @krea_ai · 🔖 716</sub><br>Krea&#x27;s launch clip cuts between a hummingbird at red flowers, a purple bloom close-up, a red sports car drifting on a forest road and an armoured rider galloping at golden hour, with title cards announcing open weights, 11 fps and 14 billion parameters before a six-panel grid. The announcement describes a 14B autoregressive model distilled from Wan 2.1 text-to-video that generates at 11 fps on a single B200.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -59,7 +59,7 @@ Mid-run: [the same caption with one thing changed].
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/fffiloni/status/2070416138513666424"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="Astronaut walking through a misty jungle" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=fffiloni-666424">Astronaut walking through a misty jungle</a></b><br><sub>Krea Realtime 14B · @fffiloni · 🔖 2</sub><br>An astronaut in a white suit strides toward the camera along a wet path through palms and haze in one unbroken shot. The creator posted it alongside their ZeroGPU Gradio demo for Krea Realtime Video text-to-video.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/fffiloni/status/2070416138513666424"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="Astronaut walking through a misty jungle" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=fffiloni-666424">Astronaut walking through a misty jungle</a></b><br><sub>Krea Realtime 14B · @fffiloni · 🔖 2</sub><br>An astronaut in a white suit strides toward the camera along a wet path through palms and haze in one unbroken shot. The creator posted it alongside their ZeroGPU Gradio demo for Krea Realtime Video text-to-video.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -67,7 +67,7 @@ Mid-run: [the same caption with one thing changed].
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ericxtang/status/1997722690921136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="Real-time puppy with and without style LoRA" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ericxtang-136165">Real-time puppy with and without style LoRA</a></b><br><sub>Krea Realtime 14B · @ericxtang · 🔖 2</sub><br>A puppy sits on a grassy hill in two side-by-side versions, the right one restyled into a rounded cartoon look. The creator ran Krea Realtime 14B with a Pixar-like style LoRA inside Daydream Scope.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ericxtang/status/1997722690921136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="Real-time puppy with and without style LoRA" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ericxtang-136165">Real-time puppy with and without style LoRA</a></b><br><sub>Krea Realtime 14B · @ericxtang · 🔖 2</sub><br>A puppy sits on a grassy hill in two side-by-side versions, the right one restyled into a rounded cartoon look. The creator ran Krea Realtime 14B with a Pixar-like style LoRA inside Daydream Scope.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -75,7 +75,7 @@ Mid-run: [the same caption with one thing changed].
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="Live canvas demo: dragging an oval steers a car" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=erwannmillon-034663">Live canvas demo: dragging an oval steers a car</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ErwannMillon/status/1977821340356034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="Live canvas demo: dragging an oval steers a car" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=erwannmillon-034663">Live canvas demo: dragging an oval steers a car</a></b><br><sub>Krea Realtime 14B · @ErwannMillon · 🔖 3</sub><br>Dragging a red oval across a two-colour canvas steers a red sports car around a race track in the generated video, with a short lag. A Krea researcher posted this a week before release as a demo of a 14B real-time video model they had trained.</td><td width="50%"></td>
 </tr>
 </table>
 

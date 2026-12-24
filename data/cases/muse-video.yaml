@@ -37,6 +37,12 @@ entries:
     bookmarks: 354
     likes: 330
     views: 42628
+  prompt_url: https://x.com/genel_ai/status/2119356662226223529
+  posted_chars: 886
+  posted_lang: ja
+  kind: template
+  inputs:
+  - images
 - id: maxescu-968607
   model: muse-video
   version: '2'
@@ -74,6 +80,11 @@ entries:
     bookmarks: 150
     likes: 123
     views: 6414
+  posted_chars: 336
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: bobolv235824-263658
   model: muse-video
   version: ''
@@ -107,6 +118,12 @@ entries:
     bookmarks: 7550
     likes: 9708
     views: 1301812
+  prompt_url: https://x.com/bobolv235824/status/2125585066898403702
+  posted_chars: 6023
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: kevin_t_ngo-021034
   model: muse-video
   version: '2'
@@ -177,6 +194,11 @@ entries:
     bookmarks: 2251
     likes: 2552
     views: 350026
+  posted_chars: 2155
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mattshumer_-787904
   model: muse-video
   version: '2'
@@ -246,6 +268,11 @@ entries:
     bookmarks: 671
     likes: 1047
     views: 170364
+  posted_chars: 3393
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: msjiaozhu-018453
   model: muse-video
   version: '2'
@@ -281,6 +308,12 @@ entries:
     bookmarks: 748
     likes: 872
     views: 113644
+  prompt_url: https://x.com/msjiaozhu/status/2134502570999865361
+  posted_chars: 1027
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: techhalla-477261
   model: muse-video
   version: '2'
@@ -393,6 +426,12 @@ entries:
     bookmarks: 275
     likes: 424
     views: 57260
+  prompt_url: https://x.com/vastxie/status/2133357705024942120
+  posted_chars: 3485
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: suoha_ai-212199
   model: muse-video
   version: '2'
@@ -468,6 +507,11 @@ entries:
     bookmarks: 315
     likes: 326
     views: 13805
+  posted_chars: 1650
+  posted_lang: en
+  kind: spec
+  inputs:
+  - images
 - id: marcusyul-725156
   model: muse-video
   version: '2'
@@ -646,6 +690,11 @@ entries:
     bookmarks: 50
     likes: 46
     views: 11418
+  posted_chars: 484
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: leaf_sanren-183753
   model: muse-video
   version: ''
@@ -681,6 +730,11 @@ entries:
     bookmarks: 1484
     likes: 1456
     views: 334965
+  posted_chars: 1969
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: yobert88ace-804012
   model: muse-video
   version: ''
@@ -756,7 +810,7 @@ entries:
   version: ''
   category: action
   mode: text
-  access: partial
+  access: post
   title: One-Minute Kung Fu Duel Under Neon Rain
   title_zh: 霓虹雨夜里的一分钟功夫对决
   url: https://x.com/jarvis11x/status/2105686832063434859
@@ -890,6 +944,11 @@ entries:
     bookmarks: 720
     likes: 1219
     views: 227599
+  posted_chars: 492
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: leaf_sanren-300077
   model: muse-video
   version: ''
@@ -925,6 +984,11 @@ entries:
     bookmarks: 184
     likes: 140
     views: 19720
+  posted_chars: 389
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - none
 - id: yangleiocx3-532723
   model: muse-video
   version: ''
@@ -960,6 +1024,11 @@ entries:
     bookmarks: 116
     likes: 128
     views: 16802
+  posted_chars: 820
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: voidjan-595864
   model: muse-video
   version: ''
@@ -993,6 +1062,11 @@ entries:
     bookmarks: 79
     likes: 89
     views: 12632
+  posted_chars: 72
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: pixelaigc-133102
   model: muse-video
   version: ''
@@ -1030,6 +1104,11 @@ entries:
     bookmarks: 45
     likes: 54
     views: 13533
+  posted_chars: 75
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: 7998l201-258714
   model: muse-video
   version: ''
@@ -1066,6 +1145,11 @@ entries:
     bookmarks: 46
     likes: 43
     views: 8435
+  posted_chars: 377
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: 7998l201-203745
   model: muse-video
   version: ''
@@ -1101,6 +1185,11 @@ entries:
     bookmarks: 35
     likes: 33
     views: 14985
+  posted_chars: 578
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: 29meat_ai-570564
   model: muse-video
   version: ''
@@ -1172,6 +1261,11 @@ entries:
     bookmarks: 28
     likes: 12
     views: 6699
+  posted_chars: 359
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - images
 - id: soranlan-909638
   model: muse-video
   version: ''
@@ -1207,6 +1301,11 @@ entries:
     bookmarks: 36
     likes: 45
     views: 14443
+  posted_chars: 1986
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: li9292-639671
   model: muse-video
   version: ''
@@ -1243,12 +1342,17 @@ entries:
     bookmarks: 37
     likes: 13
     views: 12670
+  posted_chars: 808
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: drizzlenotes-652691
   model: muse-video
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: Blue-hour portrait above a snowy lit village
   title_zh: 蓝调时刻雪中村庄旁的女子特写
   url: https://x.com/DrizzleNotes/status/2132303114103652691
@@ -1276,6 +1380,12 @@ entries:
     bookmarks: 25
     likes: 46
     views: 9963
+  prompt_url: https://x.com/DrizzleNotes/status/2132303140909428948
+  posted_chars: 902
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: li9292-341602
   model: muse-video
   version: ''
@@ -1313,12 +1423,17 @@ entries:
     bookmarks: 33
     likes: 17
     views: 7827
+  posted_chars: 1362
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: bobolv235824-281657
   model: muse-video
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: Pink-haired girl aboard a harbour ferry
   title_zh: 港口渡轮上的粉发女孩
   url: https://x.com/bobolv235824/status/2128877695782281657
@@ -1346,6 +1461,12 @@ entries:
     bookmarks: 26
     likes: 25
     views: 6909
+  prompt_url: https://x.com/bobolv235824/status/2128877801029919134
+  posted_chars: 8297
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: 0xbawan-760636
   model: muse-video
   version: ''
@@ -1381,6 +1502,11 @@ entries:
     bookmarks: 22
     likes: 26
     views: 6260
+  posted_chars: 620
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: andyfeng2016-389670
   model: muse-video
   version: ''
@@ -1420,7 +1546,7 @@ entries:
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: Extreme beauty macro of lashes, skin and lips
   title_zh: 睫毛、皮肤与红唇的超近微距
   url: https://x.com/bobolv235824/status/2128119887948329117
@@ -1449,12 +1575,18 @@ entries:
     bookmarks: 391
     likes: 434
     views: 57382
+  prompt_url: https://x.com/bobolv235824/status/2128119922282873273
+  posted_chars: 4680
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: mzixioxio155612-904952
   model: muse-video
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: Earphone portrait at a windy seaside station
   title_zh: 海边车站戴耳机少女的风中特写
   url: https://x.com/mzixioxio155612/status/2133007196929904952
@@ -1480,6 +1612,12 @@ entries:
     bookmarks: 309
     likes: 430
     views: 52724
+  prompt_url: https://x.com/mzixioxio155612/status/2133007731951120841
+  posted_chars: 4089
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: 7998l201-483529
   model: muse-video
   version: ''
@@ -1517,6 +1655,11 @@ entries:
     bookmarks: 143
     likes: 131
     views: 44240
+  posted_chars: 960
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: 7998l201-978451
   model: muse-video
   version: ''
@@ -1553,6 +1696,11 @@ entries:
     bookmarks: 106
     likes: 111
     views: 21818
+  posted_chars: 528
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: 7998l201-457928
   model: muse-video
   version: ''
@@ -1588,6 +1736,11 @@ entries:
     bookmarks: 30
     likes: 22
     views: 9677
+  posted_chars: 1515
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: cgnot996-350754
   model: muse-video
   version: ''
@@ -1655,12 +1808,17 @@ entries:
     bookmarks: 18
     likes: 22
     views: 4102
+  posted_chars: 345
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
 - id: supereasyit-023217
   model: muse-video
   version: ''
   category: story
   mode: text
-  access: partial
+  access: post
   title: A woman's quiet ferry crossing, shot like film
   title_zh: 渡轮上独自出神的女孩，胶片情绪片
   url: https://x.com/supereasyit/status/2115445144636023217
@@ -1688,3 +1846,373 @@ entries:
     bookmarks: 9
     likes: 21
     views: 2486
+  prompt_url: https://x.com/supereasyit/status/2115445302132175099
+  posted_chars: 801
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
+- id: 7998l201-462539
+  model: muse-video
+  version: ''
+  category: story
+  mode: refs
+  access: post
+  title: A firefly moment through a boyfriend's eyes
+  title_zh: 男友镜头里的指尖萤火虫
+  url: https://x.com/7998l201/status/2107299500054462539
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-06'
+  description: A young woman in a meadow full of fireflies catches one on her fingertip and turns to the camera with a smile and a line of dialogue. Muse Video made the ten-second vertical take from a character reference and the full prompt given in the post.
+  description_zh: 女孩在满是萤火虫的夏夜草地上俯身，指尖接住一只，回头笑着跟镜头说话。这段 10 秒竖屏一镜到底的画面，由 Muse Video 根据角色参考图和帖子里的完整提示词生成。
+  craft: Define the camera as the partner's eyes and spell out which parts of him may enter the frame.
+  craft_zh: 把镜头写成对方的眼睛，再讲明他身上哪些部位可以入画，第一视角更容易守住。
+  styles:
+  - photoreal
+  techniques:
+  - onetake
+  - dialogue
+  - reference
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107299454399508480/img/w-hW4LRYeuHFAcMT.jpg
+    video: https://video.twimg.com/amplify_video/2107299454399508480/vid/avc1/320x568/sPVKsLqLFX7qr9sT.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2107299454399508480/vid/avc1/720x1280/gRJkCPKoqg1bNE4U.mp4?tag=29
+  metrics:
+    bookmarks: 12
+    likes: 18
+    views: 3922
+  posted_chars: 319
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - images
+- id: 7998l201-059734
+  model: muse-video
+  version: ''
+  category: story
+  mode: refs
+  access: post
+  title: Period-Drama Hero Gets Jealous of a Cat
+  title_zh: 古装男主竟和白猫争宠
+  url: https://x.com/7998l201/status/2107145726254059734
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-05'
+  description: In a sunny courtyard, a young man in pale robes sulks at a young woman's white cat, moves it aside and takes its place in her arms as she laughs. Muse followed two character portraits and a second-by-second script with lines.
+  description_zh: 午后庭院里，男主对着抱白猫的女主酸溜溜地抗议，把猫挪开后自己赖进她怀里，逗得她直笑。Muse 按两张角色图和逐秒台词脚本生成。
+  craft: Lock faces to separate portraits and give each three-second beat one spoken line and one action.
+  craft_zh: 用两张人像锁脸，每三秒只安排一句台词和一个动作。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  - timeline
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107145674085273601/img/Bn6pfTzSQMLqkEZt.jpg
+    video: https://video.twimg.com/amplify_video/2107145674085273601/vid/avc1/432x270/wjiqapjWmOq-deEE.mp4?tag=29
+    duration: 10
+    width: 1152
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2107145674085273601/vid/avc1/1152x720/6El17gWJhCbgb5lN.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 12
+    views: 3576
+  posted_chars: 435
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
+- id: 7998l201-250152
+  model: muse-video
+  version: ''
+  category: story
+  mode: refs
+  access: post
+  title: Shy tape-measure moment in a costume romance
+  title_zh: 绣房量腰的古装甜宠片段
+  url: https://x.com/7998l201/status/2107146150990250152
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-05'
+  description: In a sunlit sewing room a young man loops a measuring tape around a woman's waist, both turn bashful and she bursts out laughing. Muse generated the 10-second scene from two character images and a second-by-second prompt.
+  description_zh: 午后绣房里，男主拿软尺给女主量腰，两人耳根发红，最后女主笑出声。Muse 参考两张角色图和按秒写的提示词生成了这段 10 秒短片。
+  craft: Lock faces to character sheets, script three timed beats and list likely failures, such as a vanishing prop, as constraints.
+  craft_zh: 用角色图锁脸，剧情分三段按秒写，再把软尺凭空消失这类常见翻车点列进限制。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  - timeline
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107146109831548930/img/YEbeLYlf5egpvA_q.jpg
+    video: https://video.twimg.com/amplify_video/2107146109831548930/vid/avc1/432x270/Oq5MpUrCUKcceyBH.mp4?tag=29
+    duration: 10
+    width: 1152
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2107146109831548930/vid/avc1/1152x720/r0gyJP-vAstOrCIU.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 7
+    views: 4285
+  posted_chars: 445
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
+- id: 7998l201-726122
+  model: muse-video
+  version: ''
+  category: ugc
+  mode: text
+  access: post
+  title: First-person snow date with a girl in red
+  title_zh: 第一视角：初雪里的红裙女友
+  url: https://x.com/7998l201/status/2106939471266726122
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-05'
+  description: Seen through a boyfriend's eyes, a woman in red spins in a snowy park, gazes up at the flakes, leans in under his arm and looks back laughing in a dark scarf. Muse generated the 10-second clip from a timed prompt aiming for a casual iPhone recording.
+  description_zh: 以男友视角拍摄：红裙女生在雪地公园转圈，仰头看雪花，靠进他的臂弯，最后围着深色围巾回头大笑。这段 10 秒视频由 Muse 按分段提示词生成，刻意做出 iPhone 随手拍的质感。
+  craft: Keep the viewer off camera except for an arm, and time each action in beats of a few seconds.
+  craft_zh: 拍摄者只露手臂不露脸，动作按两到四秒一段排好。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - dialogue
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106939307051429888/img/Pa5Eq89QAP6sXBQ2.jpg
+    video: https://video.twimg.com/amplify_video/2106939307051429888/vid/avc1/320x568/K9NgyMuJ7FUJjZTn.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106939307051429888/vid/avc1/720x1280/sLYAzdAqp2nNj0Bg.mp4?tag=29
+  metrics:
+    bookmarks: 8
+    likes: 6
+    views: 2146
+  posted_chars: 312
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
+- id: 7998l201-903809
+  model: muse-video
+  version: ''
+  category: action
+  mode: text
+  access: post
+  title: Two robed women race into golden clouds
+  title_zh: 白衣青衣两女子金色云海竞速
+  url: https://x.com/7998l201/status/2106721239498903809
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: Filmed from behind, one woman in white and one in teal overtake each other past floating islands, a cloud waterfall and a sunlit pavilion. Muse generated the unbroken 10-second chase from a detailed prompt with timed beats and camera rules.
+  description_zh: 镜头从身后追拍，白衣与青衣女子在浮岛、云瀑和朝阳楼阁间你追我赶。这段 10 秒长镜头由 Muse 生成，提示词按秒写明剧情和运镜要求。
+  craft: Spell out each overtake as close in, offset, pass and pull away so the racers never seem to teleport.
+  craft_zh: 每次反超都写清追近、错开、掠过、拉开四步，人物就不会瞬移。
+  styles:
+  - fantasy
+  - photoreal
+  techniques:
+  - onetake
+  - timeline
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106721076072116226/img/T3-4fW4nDV8ky-Fa.jpg
+    video: https://video.twimg.com/amplify_video/2106721076072116226/vid/avc1/480x270/oaHl2CgXOQCVlBHV.mp4?tag=29
+    duration: 10
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106721076072116226/vid/avc1/1280x720/SLhqgVrcrufRx8td.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 7
+    views: 3008
+  posted_chars: 965
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
+- id: 7998l201-624466
+  model: muse-video
+  version: ''
+  category: social
+  mode: text
+  access: post
+  title: Jealous girlfriend competes with a neighbour's retriever
+  title_zh: 女友跟邻居家金毛争宠吃醋
+  url: https://x.com/7998l201/status/2106643634095624466
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: From the boyfriend's viewpoint, she frowns at a golden retriever, clings to his arm and then walks him off smiling. Muse generated the vertical 10-second skit from a prompt with timed beats, a handheld phone look and a list of things to avoid.
+  description_zh: 男友第一视角：她瞪着金毛、抱住他的胳膊宣示主权，最后笑着把人拉走。Muse 按分段提示词生成这条 10 秒竖屏小剧场，要求手机手持质感，并列出禁忌项。
+  craft: Write a tiny three-beat rivalry with a line of dialogue per beat for a believable handheld skit.
+  craft_zh: 三段小冲突、每段一句台词，配手机手持质感就很像真事。
+  styles:
+  - photoreal
+  techniques:
+  - timeline
+  - dialogue
+  - onetake
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106643480743456768/img/tL1O9g1joG9s0g9M.jpg
+    video: https://video.twimg.com/amplify_video/2106643480743456768/vid/avc1/320x568/M7XF5XOUxeHDn7nw.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106643480743456768/vid/avc1/720x1280/rkp0rMuHLfMs_0h6.mp4?tag=29
+  metrics:
+    bookmarks: 6
+    likes: 6
+    views: 3541
+  posted_chars: 508
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
+- id: 7998l201-217177
+  model: muse-video
+  version: ''
+  category: remix
+  mode: refs
+  access: post
+  title: Courtyard hanfu dance recast with a new face
+  title_zh: 古风庭院舞蹈换人复刻
+  url: https://x.com/7998l201/status/2106730824448217177
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: A woman in a flowing pale gown dances and spins among plum blossoms and marble railings. Muse took her face from a portrait and the outfit, setting, moves and camera from a reference clip.
+  description_zh: 身穿米白纱裙的女子在梅花与白石栏杆间起舞旋转。Muse 用一张人像定长相，服装、场景、动作和机位则照参考视频复刻。
+  craft: Let the image define who it is and the video define wardrobe and action, then script moves by second.
+  craft_zh: 长相交给图片，穿搭和动作交给视频，再按秒写舞步。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - reference
+  - timeline
+  - vertical
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106730564250439680/img/iiXB65PXgctJN4qb.jpg
+    video: https://video.twimg.com/amplify_video/2106730564250439680/vid/avc1/320x568/eIrg7ubj28OcnkAu.mp4?tag=29
+    duration: 10
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2106730564250439680/vid/avc1/720x1280/raHhCePc7WlO_XSV.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 3
+    views: 2720
+  posted_chars: 430
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
+  - reference-video
+- id: 7998l201-980003
+  model: muse-video
+  version: ''
+  category: story
+  mode: refs
+  access: post
+  title: Stolen kiss under a peach tree
+  title_zh: 桃树下偷亲的古风甜剧片段
+  url: https://x.com/7998l201/status/2107155598399980003
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-05'
+  description: A young man dozes against a blossoming tree, a woman in pale yellow steals a kiss on his cheek and runs, and he wakes up smiling. Muse generated the 10-second scene from two character sheets and a second-by-second prompt.
+  description_zh: 男主靠着桃树打盹，浅黄襦裙的女主俯身亲了下他脸颊就跑，他睁眼笑着摸脸。这段 10 秒视频由 Muse 根据两张角色图和按秒写的提示词生成。
+  craft: Give each lead a character sheet, time every beat and list banned faults such as face swaps and teleporting.
+  craft_zh: 两位主角各给一张角色图，按秒排动作，再把换脸、瞬移这类毛病列为禁项。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - timeline
+  - reference
+  - dialogue
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2107155551675461632/img/8H3LOaToZTCQyVTS.jpg
+    video: https://video.twimg.com/amplify_video/2107155551675461632/vid/avc1/432x270/H5_RReN5ZwhyRM6a.mp4?tag=29
+    duration: 10
+    width: 1152
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2107155551675461632/vid/avc1/1152x720/tTOnM31HwV6l0MGc.mp4?tag=29
+  metrics:
+    bookmarks: 2
+    likes: 1
+    views: 3001
+  posted_chars: 443
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - images
+- id: 7998l201-276470
+  model: muse-video
+  version: ''
+  category: worlds
+  mode: text
+  access: partial
+  title: Whip pans carry two travellers across Chinese landscapes
+  title_zh: 甩镜穿越雪山、水乡与大漠
+  url: https://x.com/7998l201/status/2106699139908276470
+  author: 7998l201
+  author_name: Ryan
+  platform: x
+  date: '2026-10-04'
+  description: A costumed pair runs from icy peaks into a bamboo-lined water town and on to a Dunhuang-style desert. Three 10-second Muse clips were joined with whip-pan transitions.
+  description_zh: 一对古装人物从冰雪世界跑进竹林水乡，再奔向敦煌风的大漠。三段 10 秒的 Muse 视频用甩镜转场拼在一起。
+  craft: Begin and end clips on a whip pan so separate generations join into one run.
+  craft_zh: 片段首尾都用甩镜，分开生成的画面就能连成一路。
+  styles:
+  - photoreal
+  - fantasy
+  techniques:
+  - transition
+  - multishot
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106698860794138624/img/eL5IyT_V2mJtO2TZ.jpg
+    video: https://video.twimg.com/amplify_video/2106698860794138624/vid/avc1/480x270/UgiqGgT58k7z-rq3.mp4?tag=29
+    duration: 29
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2106698860794138624/vid/avc1/1280x720/33Lil76P1RTDI6CG.mp4?tag=29
+  metrics:
+    bookmarks: 1
+    likes: 2
+    views: 1589
+  prompt_url: https://x.com/7998l201/status/2106751531328635125

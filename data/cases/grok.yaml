@@ -269,6 +269,11 @@ entries:
     bookmarks: 15
     likes: 63
     views: 11914
+  posted_chars: 107
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: old_pgmrs_will-289339
   model: grok
   version: '4.7'
@@ -340,12 +345,16 @@ entries:
     bookmarks: 2
     likes: 11
     views: 6845
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: buildfastwithai-515259
   model: grok
   version: '4.7'
   category: game
   mode: code
-  access: partial
+  access: post
   title: Papercraft fighters duel in a one-shot game
   title_zh: 一次生成的纸偶格斗小游戏
   url: https://x.com/BuildFastWithAI/status/2102363250306515259
@@ -375,3 +384,9 @@ entries:
     likes: 4
     views: 456
   code_url: https://github.com/buildfastwithai/buildfast-skills
+  prompt_url: https://x.com/BuildFastWithAI/status/2102363369194094822
+  posted_chars: 725
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none

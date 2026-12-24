@@ -69,10 +69,10 @@ The woman in the red scarf slowly turns her head to the left and blinks. Behind 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/laszlogaal_/status/1891840450287620604"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891839299294986242/pu/img/Q5GDk7GBQJcOUjb4?format=webp&amp;name=small" alt="黑白胶片颗粒里，旅人靠窗打盹" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=laszlogaal_-620604&amp;lang=zh">黑白胶片颗粒里，旅人靠窗打盹</a></b><br><sub>HunyuanVideo · @laszlogaal_ · 🔖 17</sub><br>黑白 4:3 画面里，旅人靠着车窗发呆、打盹。全片用 HunyuanVideo 在一张服役五年的普通显卡上本地渲染，再靠自训的粗颗粒 8 毫米胶片 LoRA 和后期调色做出老电影味。</td><td width="33%" valign="top"><a href="https://x.com/kk_design_dev/status/1903855327508144512"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1903855099505688576/pu/img/qOzydOUSZ2Tw3Coi?format=webp&amp;name=small" alt="自制视频 LoRA 生成的雪景人像" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kk_design_dev-144512&amp;lang=zh">自制视频 LoRA 生成的雪景人像</a></b><br><sub>HunyuanVideo · @kk_design_dev · 🔖 23</sub><br>白外套的短发女子在朦胧的冬日背景前转头对镜头微笑。作者先用 Flux 出底图做成视频，再截图在 fal 上训练 HunyuanVideo LoRA，花费约 5 美元。</td><td width="33%" valign="top"><a href="https://x.com/kiyoshi_shin/status/1897685561181347855"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1897684771775614976/pu/img/1Z6Q2MIEL4Uc3vWr?format=webp&amp;name=small" alt="本地 4090 让街头人像动起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kiyoshi_shin-347855&amp;lang=zh">本地 4090 让街头人像动起来</a></b><br><sub>HunyuanVideo · @kiyoshi_shin · 🔖 4</sub><br>日式小商店街上，围着围巾的女子转身抬手，身后有路人经过。这是本地跑的 HunyuanVideo 图生视频测试，960x720，RTX 4090 每生成 2 秒要 6–7 分钟。</td>
+<td width="50%" valign="top"><a href="https://x.com/laszlogaal_/status/1891840450287620604"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891839299294986242/pu/img/Q5GDk7GBQJcOUjb4?format=webp&amp;name=small" alt="黑白胶片颗粒里，旅人靠窗打盹" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=laszlogaal_-620604&amp;lang=zh">黑白胶片颗粒里，旅人靠窗打盹</a></b><br><sub>HunyuanVideo · @laszlogaal_ · 🔖 17</sub><br>黑白 4:3 画面里，旅人靠着车窗发呆、打盹。全片用 HunyuanVideo 在一张服役五年的普通显卡上本地渲染，再靠自训的粗颗粒 8 毫米胶片 LoRA 和后期调色做出老电影味。</td><td width="50%" valign="top"><a href="https://x.com/kk_design_dev/status/1903855327508144512"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1903855099505688576/pu/img/qOzydOUSZ2Tw3Coi?format=webp&amp;name=small" alt="自制视频 LoRA 生成的雪景人像" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kk_design_dev-144512&amp;lang=zh">自制视频 LoRA 生成的雪景人像</a></b><br><sub>HunyuanVideo · @kk_design_dev · 🔖 23</sub><br>白外套的短发女子在朦胧的冬日背景前转头对镜头微笑。作者先用 Flux 出底图做成视频，再截图在 fal 上训练 HunyuanVideo LoRA，花费约 5 美元。</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=zshO2oy_s1w"><img src="https://i.ytimg.com/vi/zshO2oy_s1w/maxresdefault.jpg" alt="月球车故事：四个开源模型同题对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-zsho2oy_s1w&amp;lang=zh">月球车故事：四个开源模型同题对比</a></b><br><sub>Kandinsky Video 6.0 Lite · @Applied AI Notes</sub><br>四宫格画面里，宇航员驾着发光月球车驶过月面，在火箭旁停车下来，右下角一格是 Kandinsky 6.0 Lite。作者 Applied AI Notes 说，各模型都从自己上一场的尾帧接着生成下一场，统一为 720p、无声。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/kiyoshi_shin/status/1897685561181347855"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1897684771775614976/pu/img/1Z6Q2MIEL4Uc3vWr?format=webp&amp;name=small" alt="本地 4090 让街头人像动起来" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kiyoshi_shin-347855&amp;lang=zh">本地 4090 让街头人像动起来</a></b><br><sub>HunyuanVideo · @kiyoshi_shin · 🔖 4</sub><br>日式小商店街上，围着围巾的女子转身抬手，身后有路人经过。这是本地跑的 HunyuanVideo 图生视频测试，960x720，RTX 4090 每生成 2 秒要 6–7 分钟。</td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=zshO2oy_s1w"><img src="https://i.ytimg.com/vi/zshO2oy_s1w/maxresdefault.jpg" alt="月球车故事：四个开源模型同题对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-zsho2oy_s1w&amp;lang=zh">月球车故事：四个开源模型同题对比</a></b><br><sub>Kandinsky Video 6.0 Lite · @Applied AI Notes</sub><br>四宫格画面里，宇航员驾着发光月球车驶过月面，在火箭旁停车下来，右下角一格是 Kandinsky 6.0 Lite。作者 Applied AI Notes 说，各模型都从自己上一场的尾帧接着生成下一场，统一为 720p、无声。</td>
 </tr>
 </table>
 
@@ -80,7 +80,7 @@ The woman in the red scarf slowly turns her head to the left and blinks. Behind 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=0tuGBrDbXU0"><img src="https://i.ytimg.com/vi/0tuGBrDbXU0/maxresdefault.jpg" alt="像随手拍一样真实的日常片段" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-0tugbrdbxu0&amp;lang=zh">像随手拍一样真实的日常片段</a></b><br><sub>HunyuanVideo · @KudzuEye</sub><br>一组随手拍风格的日常片段，比如活动上捧着派大吃的男人、在红色双层巴士前和同伴合影挥手的女人，用来展示一个主打业余相机质感、细节更好的 Hunyuan LoRA。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=0tuGBrDbXU0"><img src="https://i.ytimg.com/vi/0tuGBrDbXU0/maxresdefault.jpg" alt="像随手拍一样真实的日常片段" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-0tugbrdbxu0&amp;lang=zh">像随手拍一样真实的日常片段</a></b><br><sub>HunyuanVideo · @KudzuEye</sub><br>一组随手拍风格的日常片段，比如活动上捧着派大吃的男人、在红色双层巴士前和同伴合影挥手的女人，用来展示一个主打业余相机质感、细节更好的 Hunyuan LoRA。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -88,7 +88,7 @@ The woman in the red scarf slowly turns her head to the left and blinks. Behind 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/kohya_tech/status/1996429707198484559"><img src="https://pbs.twimg.com/amplify_video_thumb/1996429613611012096/img/3eQuzy9noIgeV5Bc?format=webp&amp;name=small" alt="静图训练的 LoRA 让动画歌手开唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kohya_tech-484559&amp;lang=zh">静图训练的 LoRA 让动画歌手开唱</a></b><br><sub>HunyuanVideo 1.5 · @kohya_tech · 🔖 5</sub><br>黑发带蓝色挑染的动画女孩握着话筒唱歌，彩纸纷飞。作者说 HunyuanVideo 1.5 文生视频的 LoRA 训练跑通了，训练素材只用静态图。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/kohya_tech/status/1996429707198484559"><img src="https://pbs.twimg.com/amplify_video_thumb/1996429613611012096/img/3eQuzy9noIgeV5Bc?format=webp&amp;name=small" alt="静图训练的 LoRA 让动画歌手开唱" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kohya_tech-484559&amp;lang=zh">静图训练的 LoRA 让动画歌手开唱</a></b><br><sub>HunyuanVideo 1.5 · @kohya_tech · 🔖 5</sub><br>黑发带蓝色挑染的动画女孩握着话筒唱歌，彩纸纷飞。作者说 HunyuanVideo 1.5 文生视频的 LoRA 训练跑通了，训练素材只用静态图。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -96,7 +96,7 @@ The woman in the red scarf slowly turns her head to the left and blinks. Behind 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1</sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2061494730417115402"><img src="https://pbs.twimg.com/amplify_video_thumb/2061494075141091328/img/W480mMydQ2Rv1UW5?format=webp&amp;name=small" alt="沸水溢锅：四个图生视频模型同场对比" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-115402&amp;lang=zh">沸水溢锅：四个图生视频模型同场对比</a></b><br><sub>Cosmos 3 · @ArtificialAnlys · 🔖 1 · <a href="https://x.com/ArtificialAnlys/status/2061494730417115402">提示词 ↗</a></sub><br>四宫格把同一张厨房静图动起来：Cosmos 那格里锅中泡沫漫出、浇到点燃的灶眼上，LTX-2 Pro、Wan 2.2 和 HunyuanVideo-1.5 的处理各不相同。Artificial Analysis 用同一张首帧加一句指令制作，随图生视频榜单结果一起发布。</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -104,7 +104,7 @@ The woman in the red scarf slowly turns her head to the left and blinks. Behind 
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1864440991836426694"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1864440520413466624/pu/img/3z_SloSIAp3RzXvB?format=webp&amp;name=small" alt="视频重绘：越野车变身踏水河马" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kijaidesign-426694&amp;lang=zh">视频重绘：越野车变身踏水河马</a></b><br><sub>HunyuanVideo · @Kijaidesign · 🔖 247</sub><br>上下对照画面：原片是越野车扬尘飞驰，经 HunyuanVideo 视频重绘后变成河马踏水狂奔。作者称用自己写的节点，不到 20GB 显存，约两分钟就采样出 101 帧 768×432 画面。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1864440991836426694"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1864440520413466624/pu/img/3z_SloSIAp3RzXvB?format=webp&amp;name=small" alt="视频重绘：越野车变身踏水河马" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kijaidesign-426694&amp;lang=zh">视频重绘：越野车变身踏水河马</a></b><br><sub>HunyuanVideo · @Kijaidesign · 🔖 247</sub><br>上下对照画面：原片是越野车扬尘飞驰，经 HunyuanVideo 视频重绘后变成河马踏水狂奔。作者称用自己写的节点，不到 20GB 显存，约两分钟就采样出 101 帧 768×432 画面。</td><td width="50%"></td>
 </tr>
 </table>
 

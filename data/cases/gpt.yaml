@@ -172,6 +172,12 @@ entries:
     bookmarks: 433
     likes: 936
     views: 88867
+  prompt_url: https://x.com/gabrielchua/status/2131510093833531459
+  posted_chars: 533
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: benwerner-440513
   model: gpt
   version: '6.3'
@@ -280,6 +286,12 @@ entries:
     bookmarks: 208
     likes: 220
     views: 34171
+  prompt_url: https://x.com/Mulight/status/2132084625812095359
+  posted_chars: 253
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - reference-video
 - id: crazykaomei-229183
   model: gpt
   version: '6.3'
@@ -347,6 +359,12 @@ entries:
     bookmarks: 1131
     likes: 1395
     views: 138925
+  prompt_url: https://x.com/pradeepXkapoor/status/2131778744964845914
+  posted_chars: 1150
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: rionaifantasy-702027
   model: gpt
   version: '6.3'
@@ -530,7 +548,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: post
+  access: partial
   title: Narrated 3D house tour built from a listing
   title_zh: 丢个房源链接，生成带解说的看房片
   url: https://x.com/venturetwins/status/2131605814012154240
@@ -872,6 +890,11 @@ entries:
     likes: 1428
     views: 187154
   code_url: https://github.com/RezAIT00/breakwater
+  posted_chars: 73
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: akokoi1-000172
   model: gpt
   version: '6.3'
@@ -910,7 +933,7 @@ entries:
   version: '6.3'
   category: self
   mode: code
-  access: partial
+  access: post
   title: Star-flecked whales drift from deep sea to clouds
   title_zh: 星光鲸鱼从深海游进云端
   url: https://x.com/gabrielchua/status/2131468189033021740
@@ -940,6 +963,12 @@ entries:
     bookmarks: 232
     likes: 871
     views: 33710
+  prompt_url: https://x.com/gabrielchua/status/2131468192241565812
+  posted_chars: 338
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: gabrielchua-883967
   model: gpt
   version: '6.2'
@@ -1289,6 +1318,11 @@ entries:
     bookmarks: 1225
     likes: 1469
     views: 164365
+  posted_chars: 480
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: teddyaisi-138338
   model: gpt
   version: '6.2'
@@ -1397,6 +1431,11 @@ entries:
     bookmarks: 694
     likes: 1099
     views: 147192
+  posted_chars: 87
+  posted_lang: ja
+  kind: brief
+  inputs:
+  - none
 - id: notjazii-515461
   model: gpt
   version: '6.3'
@@ -1572,6 +1611,11 @@ entries:
     bookmarks: 54
     likes: 116
     views: 10381
+  posted_chars: 67
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - images
 - id: lepadphone-314319
   model: gpt
   version: '6.3'
@@ -1645,7 +1689,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: none
+  access: post
   title: White House interiors rebuilt in Blender
   title_zh: 用 Blender 复刻白宫室内
   url: https://x.com/Layton_Gott/status/2131790647367786527
@@ -1678,6 +1722,12 @@ entries:
     bookmarks: 51
     likes: 113
     views: 9654
+  prompt_url: https://x.com/Layton_Gott/status/2131791579882926404
+  posted_chars: 1763
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: tomiyasu16-745268
   model: gpt
   version: '6.3'
@@ -1784,7 +1834,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: none
+  access: post
   title: Lantern-lit rowboat battles a storm-tossed sea
   title_zh: 风暴巨浪中亮着灯的小木船
   url: https://x.com/TokenGremlin/status/2131479284850335892
@@ -1811,12 +1861,18 @@ entries:
     bookmarks: 142
     likes: 893
     views: 30521
+  prompt_url: https://x.com/TokenGremlin/status/2131479402026320070
+  posted_chars: 244
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: alin_zone-419696
   model: gpt
   version: '6.3'
   category: worlds
   mode: code
-  access: none
+  access: post
   title: Anime tram crossing a mirror sea at sunset
   title_zh: 夕阳镜面海上的动漫电车
   url: https://x.com/alin_zone/status/2131582405899419696
@@ -1846,6 +1902,12 @@ entries:
     bookmarks: 238
     likes: 306
     views: 111754
+  prompt_url: https://x.com/alin_zone/status/2131588082101297499
+  posted_chars: 2890
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: manju_summoner-659731
   model: gpt
   version: '6.3'
@@ -1953,6 +2015,11 @@ entries:
     bookmarks: 439
     likes: 850
     views: 41585
+  posted_chars: 194
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: dereknee-175783
   model: gpt
   version: '6.3'
@@ -2038,7 +2105,7 @@ entries:
   version: '6.1'
   category: worlds
   mode: code
-  access: partial
+  access: post
   title: Miniature convenience store glowing on a dark base
   title_zh: 夜色里发光的微缩便利店模型
   url: https://x.com/beefnoode/status/2107417865406324750
@@ -2066,6 +2133,12 @@ entries:
     bookmarks: 473
     likes: 464
     views: 39642
+  prompt_url: https://x.com/beefnoode/status/2107417931017761271
+  posted_chars: 838
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: artificialanlys-855205
   model: gpt
   version: '6.2'
@@ -2144,6 +2217,11 @@ entries:
     views: 78955
   code_url: https://github.com/yuanyang749/yuanmingyuan
   demo_url: https://yuanyang749.github.io/yuanmingyuan/
+  posted_chars: 68
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: chetanankola-438037
   model: gpt
   version: '6'
@@ -2214,6 +2292,11 @@ entries:
     bookmarks: 227
     likes: 168
     views: 33397
+  posted_chars: 184
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - none
 - id: kdnbmb-213388
   model: gpt
   version: '6.3'
@@ -2287,7 +2370,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: partial
+  access: post
   title: Underwater Dragon Palace Rendered Entirely in Code
   title_zh: 纯代码做出的海底龙宫
   url: https://x.com/Ayu_AI_0912/status/2131650489515430004
@@ -2316,6 +2399,12 @@ entries:
     bookmarks: 140
     likes: 162
     views: 37512
+  prompt_url: https://x.com/Ayu_AI_0912/status/2131650493298643303
+  posted_chars: 1394
+  posted_lang: ja
+  kind: template
+  inputs:
+  - none
 - id: aniketjart-182737
   model: gpt
   version: '6.1'
@@ -2381,6 +2470,11 @@ entries:
     bookmarks: 148
     likes: 173
     views: 13289
+  posted_chars: 57
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: omarsar0-801925
   model: gpt
   version: '6.3'
@@ -2421,7 +2515,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: partial
+  access: post
   title: Golden tree inside a glass dome over water
   title_zh: 玻璃穹顶下的水上金色树
   url: https://x.com/su_nagomi/status/2131946760885162256
@@ -2448,6 +2542,12 @@ entries:
     bookmarks: 144
     likes: 154
     views: 15810
+  prompt_url: https://x.com/su_nagomi/status/2131946766119678377
+  posted_chars: 1840
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - none
 - id: _satyam_ai-554241
   model: gpt
   version: '6.2'
@@ -2515,6 +2615,11 @@ entries:
     bookmarks: 131
     likes: 179
     views: 16265
+  posted_chars: 82
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - none
 - id: toshi_nyaruo_ai-322864
   model: gpt
   version: '6.3'
@@ -2550,6 +2655,11 @@ entries:
     bookmarks: 130
     likes: 150
     views: 16545
+  posted_chars: 81
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - none
 - id: crazykaomei-210886
   model: gpt
   version: '6.3'
@@ -2655,6 +2765,11 @@ entries:
     bookmarks: 98
     likes: 160
     views: 21440
+  posted_chars: 204
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: maxifirtman-161073
   model: gpt
   version: '6.3'
@@ -2753,6 +2868,11 @@ entries:
     bookmarks: 51
     likes: 85
     views: 15028
+  posted_chars: 77
+  posted_lang: tr
+  kind: one-shot
+  inputs:
+  - none
 - id: rohoqinai-590311
   model: gpt
   version: '6.3'
@@ -2854,6 +2974,11 @@ entries:
     bookmarks: 36
     likes: 73
     views: 6415
+  posted_chars: 129
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: rezait00-792514
   model: gpt
   version: '6.3'
@@ -2996,12 +3121,13 @@ entries:
     bookmarks: 31
     likes: 69
     views: 4639
+  prompt_url: https://x.com/AkshikaW/status/2131841434919801002
 - id: cfenghub-943045
   model: gpt
   version: '6.3'
   category: action
   mode: code
-  access: partial
+  access: post
   title: Comet impact animated over generated still plates
   title_zh: 彗星撞地球：静帧底图加手写着色器
   url: https://x.com/cfenghub/status/2131925320290943045
@@ -3030,6 +3156,12 @@ entries:
     bookmarks: 36
     likes: 49
     views: 7797
+  prompt_url: https://x.com/cfenghub/status/2131925320693661834
+  posted_chars: 80
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: notoro_ai-193733
   model: gpt
   version: '6.3'
@@ -3064,6 +3196,13 @@ entries:
     bookmarks: 23
     likes: 77
     views: 4943
+  posted_chars: 49
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - images
+  - music
+  - script
 - id: dpkomiseri-424559
   model: gpt
   version: '6.3'
@@ -3169,6 +3308,10 @@ entries:
     bookmarks: 20
     likes: 65
     views: 5323
+  posted_lang: ko
+  kind: one-shot
+  inputs:
+  - none
 - id: hqmank-336278
   model: gpt
   version: '6.3'
@@ -3200,6 +3343,11 @@ entries:
     bookmarks: 23
     likes: 31
     views: 2625
+  posted_chars: 201
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: gavinpurcell-911318
   model: gpt
   version: '6.3'
@@ -3372,6 +3520,10 @@ entries:
     bookmarks: 4
     likes: 52
     views: 1738
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - none
 - id: red8358-497205
   model: gpt
   version: '6.3'
@@ -3446,6 +3598,11 @@ entries:
     bookmarks: 10
     likes: 28
     views: 2108
+  posted_chars: 91
+  posted_lang: ja
+  kind: brief
+  inputs:
+  - none
 - id: ai_teikoku-341375
   model: gpt
   version: '6.3'
@@ -3550,6 +3707,11 @@ entries:
     bookmarks: 4
     likes: 36
     views: 3926
+  posted_chars: 49
+  posted_lang: zh
+  kind: pipeline
+  inputs:
+  - none
 - id: thexsami-245705
   model: gpt
   version: '6.3'
@@ -3592,7 +3754,7 @@ entries:
   version: '6.3'
   category: story
   mode: code
-  access: none
+  access: post
   title: Hooded flame guardian faces a colossal golden deity
   title_zh: 风暴长堤上，护火者直面金色巨神
   url: https://x.com/RainG999/status/2131554335557607767
@@ -3622,6 +3784,12 @@ entries:
     bookmarks: 7
     likes: 22
     views: 4304
+  prompt_url: https://x.com/RainG999/status/2131557488197791883
+  posted_chars: 4475
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: suzacque-339094
   model: gpt
   version: '6.3'
@@ -3659,6 +3827,11 @@ entries:
     bookmarks: 5
     likes: 24
     views: 6339
+  posted_chars: 85
+  posted_lang: ja
+  kind: brief
+  inputs:
+  - images
 - id: kunal_twts-711037
   model: gpt
   version: '6.3'
@@ -3764,7 +3937,7 @@ entries:
   version: '6.3'
   category: worlds
   mode: code
-  access: none
+  access: post
   title: Silk labels, thread machinery, moths and particle rings
   title_zh: 丝绸主题短片：标签、机关、飞蛾与粒子环
   url: https://x.com/pradeepXkapoor/status/2131826426726715793
@@ -3793,6 +3966,12 @@ entries:
     bookmarks: 8
     likes: 15
     views: 3119
+  prompt_url: https://x.com/pradeepXkapoor/status/2131894195627696555
+  posted_chars: 3861
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: wabisabi_pomo-013644
   model: gpt
   version: '6.3'
@@ -3900,6 +4079,11 @@ entries:
     bookmarks: 11
     likes: 6
     views: 1481
+  posted_chars: 1574
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: mmmryo-310367
   model: gpt
   version: '6.3'
@@ -3997,12 +4181,16 @@ entries:
     bookmarks: 1
     likes: 18
     views: 10882
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: densitylucky-319343
   model: gpt
   version: '6.3'
   category: worlds
   mode: code
-  access: none
+  access: post
   title: Glowing whale glides from sunset into moonlight
   title_zh: 星光鲸鱼从晚霞游进月夜
   url: https://x.com/Densitylucky/status/2131479428744319343
@@ -4031,6 +4219,12 @@ entries:
     bookmarks: 5
     likes: 17
     views: 1639
+  prompt_url: https://x.com/Densitylucky/status/2131479498600431855
+  posted_chars: 1150
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
 - id: finiyang-936492
   model: gpt
   version: '6.3'
@@ -4065,6 +4259,11 @@ entries:
     bookmarks: 5
     likes: 16
     views: 1970
+  posted_chars: 204
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: heyotter666-690094
   model: gpt
   version: '6.3'
@@ -4135,6 +4334,11 @@ entries:
     bookmarks: 1
     likes: 24
     views: 1108
+  posted_chars: 31
+  posted_lang: ja
+  kind: one-shot
+  inputs:
+  - images
 - id: guriham_lab-478475
   model: gpt
   version: '6.3'
@@ -4237,6 +4441,11 @@ entries:
     likes: 15
     views: 1296
     bookmarks: 0
+  posted_chars: 524
+  posted_lang: ja
+  kind: spec
+  inputs:
+  - none
 - id: adefola_-760353
   model: gpt
   version: '6.3'
@@ -4268,3 +4477,509 @@ entries:
     likes: 15
     views: 1291
     bookmarks: 0
+- id: emollick-893821
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: Shader city of gothic towers drowned in storm
+  title_zh: 着色器画出风暴怒海中的哥特城
+  url: https://x.com/emollick/status/2131606595498893821
+  author: emollick
+  author_name: Ethan Mollick
+  platform: x
+  date: '2026-12-12'
+  description: A shader renders an endless neo-gothic city half-submerged in a churning sea, with lit windows, arched bridges and breaking waves. Astra 6.3 made it from two short requests, the second simply asking for a better version.
+  description_zh: 一个着色器画出无尽的新哥特城市：高塔半浸在翻涌的海里，窗户亮灯、拱桥横跨、浪头拍打。Astra 6.3 只收到两条短指令，第二条就是让它做得更好。
+  craft: A short, vivid brief followed by one plain improvement pass can push a shader much further.
+  craft_zh: 一句画面感强的需求，再追加一句“做得更好”，就能让着色器明显升级。
+  styles:
+  - cg3d
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131606426833276928/img/1WHna0P4YbAljsEu.jpg
+    video: https://video.twimg.com/amplify_video/2131606426833276928/vid/avc1/480x270/HYgL4gRvqgm5ZUf7.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131606426833276928/vid/avc1/1280x720/SXQ1z5LsTlx1BxPQ.mp4?tag=29
+  metrics:
+    bookmarks: 197
+    likes: 906
+    views: 69201
+- id: aravsrinivas-702097
+  model: gpt
+  version: '6.3'
+  category: history
+  mode: code
+  access: none
+  title: Voyager 1 ray-traced from launch to interstellar space
+  title_zh: 旅行者一号从发射到星际空间
+  url: https://x.com/AravSrinivas/status/2135773775983702097
+  author: AravSrinivas
+  author_name: Aravind Srinivas
+  platform: x
+  date: '2026-12-23'
+  description: A two-minute documentary-style flight passes Jupiter, drifts through Saturn's ring ice and reaches the Pale Blue Dot, with dated captions. Inside Perplexity Computer, agents running Opus 5.6 and Astra 6.3 wrote a C++ and Vulkan ray tracer and scored the film with real plasma-wave recordings.
+  description_zh: 两分钟纪录片式飞行：掠过木星、穿过土星环的碎冰，直到“暗淡蓝点”，配带日期的字幕。Perplexity Computer 里的 Astra 6.3 与 Opus 5.6 多智能体写出 C++/Vulkan 光追渲染器，还把真实的等离子波录音做进配乐。
+  craft: 'Ground a code-rendered space film in real material: mission dates for captions, NASA imagery for textures and probe recordings for sound.'
+  craft_zh: 用真实素材打底：任务日期做字幕、NASA 图像做贴图、探测器实录进声音。
+  styles:
+  - documentary
+  - cg3d
+  - photoreal
+  techniques:
+  - soundtrack
+  - camera
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135638743336075264/img/S5RazYrsBFU9Cgwb.jpg
+    video: https://video.twimg.com/amplify_video/2135638743336075264/vid/avc1/480x270/nlvmcZ52FYx8_ddB.mp4?tag=29
+    duration: 120
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2135638743336075264/vid/avc1/1280x720/ommg00XX2cjdp8Zq.mp4?tag=29
+  metrics:
+    bookmarks: 58
+    likes: 289
+    views: 25647
+- id: colooooors-121084
+  model: gpt
+  version: '6.3'
+  category: music
+  mode: code
+  access: none
+  title: Virtual Hands Play Any MIDI File on Piano
+  title_zh: 能弹任意 MIDI 的网页钢琴手
+  url: https://x.com/colooooors/status/2135285539339121084
+  author: colooooors
+  author_name: david
+  platform: x
+  date: '2026-12-22'
+  description: Two lifelike hands work a piano keyboard as coloured notes rain down, driven by whatever MIDI file is loaded. The browser project was built partly with Astra 6.3 and partly with Claude Opus 5.6.
+  description_zh: 一双逼真的手在琴键上弹奏，彩色音符从上方落下，载入任何 MIDI 文件都能弹。这个网页项目是用 Astra 6.3 和 Claude Opus 5.6 一起做的。
+  craft: Pair animated hands with falling-note cues so viewers can check every keypress against the music.
+  craft_zh: 手部动画配上下落音符，每一下按键都能和音乐对上，很有说服力。
+  styles:
+  - cg3d
+  - photoreal
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135284356901945344/img/CjieaPidz1loonRm.jpg
+    video: https://video.twimg.com/amplify_video/2135284356901945344/vid/avc1/480x270/csI5lkODLSvJGHUl.mp4?tag=29
+    duration: 257
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2135284356901945344/vid/avc1/1280x720/-To-drnqkdiK_iIM.mp4?tag=29
+  metrics:
+    bookmarks: 95
+    likes: 96
+    views: 6634
+- id: kloss_xyz-634217
+  model: gpt
+  version: '6.3'
+  category: showreel
+  mode: code
+  access: post
+  title: Galloping horse that exists only in moving noise
+  title_zh: 一暂停就消失的噪点奔马
+  url: https://x.com/kloss_xyz/status/2131917480549634217
+  author: kloss_xyz
+  author_name: klöss
+  platform: x
+  date: '2026-12-13'
+  description: The frame is pure colored static, yet a galloping stallion appears while it plays and vanishes when paused. The creator says GPT-6.3 Astra reverse-engineered a viral style and coded the 16-second film in nine minutes.
+  description_zh: 画面乍看全是彩色噪点，一播放就有骏马在奔跑，按下暂停马就不见了。作者让 GPT-6.3 Astra 反推一种爆红画风，称它九分钟就用代码做出了这支 16 秒短片。
+  craft: Hide a shape in motion alone by moving the texture inside its outline differently from the background.
+  craft_zh: 让轮廓内外的噪点以不同方式运动，图形只有动起来才看得见。
+  styles:
+  - motion
+  - surreal
+  quality: 4
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131879258838745088/img/EFidG2k5LILuMJhW.jpg
+    video: https://video.twimg.com/amplify_video/2131879258838745088/vid/avc1/320x568/HPZ-3weg1u3Nkwr4.mp4?tag=29
+    duration: 16
+    width: 720
+    height: 1280
+    video_hd: https://video.twimg.com/amplify_video/2131879258838745088/vid/avc1/720x1280/XoYnBDWi7SiajQY2.mp4?tag=29
+  metrics:
+    bookmarks: 48
+    likes: 124
+    views: 11416
+  prompt_url: https://x.com/kloss_xyz/status/2131917609637675395
+  posted_chars: 5628
+  posted_lang: en
+  kind: spec
+  inputs:
+  - reference-video
+- id: envoldev-623462
+  model: gpt
+  version: '6.2'
+  category: worlds
+  mode: code
+  access: none
+  title: Storm-battered lighthouse rendered by four models
+  title_zh: 四个模型同做风暴中的灯塔
+  url: https://x.com/EnvolDev/status/2123091774520623462
+  author: EnvolDev
+  author_name: Tony
+  platform: x
+  date: '2026-11-18'
+  description: A split screen shows a rocky lighthouse in rough seas as built by GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.2 and Opus 5.5. The creator lists what each run cost and how long it took.
+  description_zh: 四分屏对比同一座风浪中的礁石灯塔，分别由 GPT-6.2 Astra、GPT-6.2 Sol、Fable 5.2 和 Opus 5.5 制作。作者列出了每次的花费和耗时。
+  craft: Judge water and architecture separately; the creator found different models stronger at each.
+  craft_zh: 把海水和建筑分开评判，作者发现两者各有更擅长的模型。
+  styles:
+  - cg3d
+  - photoreal
+  techniques:
+  - compare
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2123091637643706370/img/xjvObJxO7bsKUMF7.jpg
+    video: https://video.twimg.com/amplify_video/2123091637643706370/vid/avc1/302x270/l7k5djXgfJu-OiH0.mp4?tag=29
+    duration: 25
+    width: 2160
+    height: 1920
+    video_hd: https://video.twimg.com/amplify_video/2123091637643706370/vid/avc1/810x720/5FST8Pguxn6r1vtF.mp4?tag=29
+  metrics:
+    bookmarks: 48
+    likes: 101
+    views: 11378
+- id: oicai777-053203
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: First-person glide into Tao Yuanming's Peach Blossom Spring
+  title_zh: 第一人称一镜走进《桃花源记》
+  url: https://x.com/Oicai777/status/2135286414095053203
+  author: Oicai777
+  author_name: 黑猫警长
+  platform: x
+  date: '2026-12-22'
+  description: The camera drifts past a moored boat, blossoming trees and thatched houses in one unbroken view, recreating the classic Chinese tale in 4K with GPT-6.3 Astra working in Blender.
+  description_zh: 画面以第一人称穿过泊船、桃花和茅屋村落，全程不切镜；作者让 GPT-6.3 Astra 在 Blender 里重现陶渊明的《桃花源记》，输出 4K 60 帧。
+  craft: Adapt a well-known text with a clear route into a single first-person journey, so the story itself plans the camera path.
+  craft_zh: 挑一篇路线清楚的古文当脚本，顺着文中行程走一镜到底，运镜路线就现成了。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - onetake
+  - camera
+  tools:
+  - blender
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135285677424250880/img/nDZRSLd2xCnXKnCv.jpg
+    video: https://video.twimg.com/amplify_video/2135285677424250880/vid/avc1/480x270/murRSiufq__1bs7h.mp4?tag=29
+    duration: 36
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2135285677424250880/vid/avc1/1280x720/htNl2Cb3if_788zd.mp4?tag=29
+  metrics:
+    bookmarks: 21
+    likes: 97
+    views: 11336
+- id: yamamugaming-878966
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Card battler where summoned cards burst to life
+  title_zh: 打出卡牌当场具现化的对战游戏
+  url: https://x.com/YamamuGaming/status/2135285387509878966
+  author: YamamuGaming
+  author_name: やまむー【YamamuYoutube】
+  platform: x
+  date: '2026-12-22'
+  description: A prototype card game throws each played card's illustration and effect onto the screen before the board of units resolves it. The developer built it with GPT-6.3 Astra and says sound effects are still missing.
+  description_zh: 卡牌对战原型：每张牌打出时插画和特效放大登场，再回到棋盘上结算。开发者用 GPT-6.3 Astra 制作，音效还没加。
+  craft: Give every card its own entrance effect so a plain board game feels like a summoning.
+  craft_zh: 给每张卡单独的登场演出，普通棋盘对战也有召唤感。
+  styles:
+  - anime
+  - fantasy
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135284068485132288/img/2CHTLFG9jxlbNcqa.jpg
+    video: https://video.twimg.com/amplify_video/2135284068485132288/vid/avc1/480x270/FJ6F0iMmA8AnJEL5.mp4?tag=29
+    duration: 51
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135284068485132288/vid/avc1/1280x720/O6jTI-TYSsYrNOei.mp4?tag=29
+  metrics:
+    bookmarks: 27
+    likes: 55
+    views: 6076
+- id: gabrielchua-840666
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: Whales Leap Beneath a Black Hole Sky
+  title_zh: 黑洞下的海面与跃起的鲸鱼
+  url: https://x.com/gabrielchua/status/2131581548998840666
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-12-12'
+  description: A red-sailed boat drifts under a swirling black hole while whales breach and the sky later turns pink with floating lanterns. GPT-6.3 Astra built it as one small HTML file from an open brief to make the most impressive visual it could.
+  description_zh: 红帆小船漂在旋转的黑洞之下，鲸鱼跃出海面，随后天空转为粉紫，亮起点点灯火。GPT-6.3 Astra 只用一个不到 100KB 的 HTML 文件做出来，需求就是做出尽可能酷的画面。
+  craft: Stack one huge focal object, a tiny boat and leaping wildlife to give a code-drawn scene depth and scale.
+  craft_zh: 一个巨大主体、一叶小舟再加跃起的生物，层层叠起，代码画面就有了纵深和尺度感。
+  styles:
+  - surreal
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131581214821904384/img/7GQvSBYugrlErPRs.jpg
+    video: https://video.twimg.com/amplify_video/2131581214821904384/vid/avc1/480x270/jI52lIVkhXWQ6i3D.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131581214821904384/vid/avc1/1280x720/wG_mTexE9PAfaKZf.mp4?tag=29
+  metrics:
+    bookmarks: 19
+    likes: 70
+    views: 4880
+  posted_chars: 120
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
+- id: sdomianidze-409173
+  model: gpt
+  version: '6.3'
+  category: game
+  mode: code
+  access: none
+  title: Black Cat Wades Through a Cozy Game Pond
+  title_zh: 黑猫踩水的治愈系小游戏
+  url: https://x.com/sdomianidze/status/2135304622814409173
+  author: sdomianidze
+  author_name: Sandro Domianidze
+  platform: x
+  date: '2026-12-22'
+  description: A black cat splashes across bright shallows and lily pads past ducklings and a frog in a stylized 3D game. The creator is developing it with GPT-6.3 Astra and has just added the water creatures.
+  description_zh: 一只黑猫在清澈浅水和荷叶间踩水前行，身边游过小鸭子，还有青蛙蹲着。作者用 GPT-6.3 Astra 持续开发这款风格化 3D 游戏，这次新加了水中生物。
+  craft: A few small animals and long soft shadows are enough to make simple low-poly water feel alive.
+  craft_zh: 几只小动物加上柔和的长影子，就能让简单的低多边形水面活起来。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135298049517748224/img/BRATIB2PiBodEJ-7.jpg
+    video: https://video.twimg.com/amplify_video/2135298049517748224/vid/avc1/480x270/mxfvod1REm3Na_hi.mp4?tag=29
+    duration: 29
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2135298049517748224/vid/avc1/1280x720/I6hhUDIBSpzXfYkq.mp4?tag=29
+  metrics:
+    bookmarks: 9
+    likes: 96
+    views: 2287
+- id: gabrielchua-777642
+  model: gpt
+  version: '6.3'
+  category: self
+  mode: code
+  access: post
+  title: Surreal Plastic Chairs on a White Salt Flat
+  title_zh: 白色盐滩上的超现实塑料椅
+  url: https://x.com/gabrielchua/status/2131494213598777642
+  author: gabrielchua
+  author_name: Gabriel Chua
+  platform: x
+  date: '2026-12-11'
+  description: Rows of white plastic chairs fill a bright salt flat, one takes to the air near a lone red chair, and chairs later stack into a tall form. GPT-6.3 Astra made the film after being asked to introduce itself in a way nobody could scroll past.
+  description_zh: 烈日下的盐滩排满白色塑料椅，一把白椅腾空而起，红椅独自伫立，随后椅子层层叠高。作者让 GPT-6.3 Astra 拍一部让人划不走的自我介绍短片，并在回复里公开了提示词。
+  craft: Multiply one mundane object across a landscape, then single out a red one to give a surreal scene its protagonist.
+  craft_zh: 把一件日常物品铺满整片风景，再单独挑出一个红色的，超现实画面就有了主角。
+  styles:
+  - surreal
+  - photoreal
+  - cg3d
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2131493842314817536/img/HrpDWSfsnrio4WFb.jpg
+    video: https://video.twimg.com/amplify_video/2131493842314817536/vid/avc1/480x270/IyGb2InvZPjt8gjp.mp4?tag=29
+    duration: 40
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2131493842314817536/vid/avc1/1280x720/7FiREBWvmH2JroR0.mp4?tag=29
+  metrics:
+    bookmarks: 14
+    likes: 76
+    views: 3431
+  prompt_url: https://x.com/gabrielchua/status/2131494216870338751
+  posted_chars: 446
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
+- id: abdulkadirkls-567980
+  model: gpt
+  version: '6.3'
+  category: showreel
+  mode: code
+  access: none
+  title: One-word title cards tour Istanbul from airport to mosque
+  title_zh: 从机场到清真寺的伊斯坦布尔单词片头
+  url: https://x.com/abdulkadirkls/status/2135293909500567980
+  author: abdulkadirkls
+  author_name: Abdulkadir Keleş
+  platform: x
+  date: '2026-12-22'
+  description: After a plane and a yellow taxi at the airport, slim serif captions name a loaded kumpir, a dolphin leaping in the Bosphorus and a white ferry, ending on a domed mosque with tulips at sunset. The creator polished the prompt with Claude Opus 5.6 and had GPT-6.3 Astra generate the piece.
+  description_zh: 开场是机场上空的飞机和黄色出租车，随后细衬线字幕依次点出土耳其烤土豆、博斯普鲁斯海峡跃起的海豚和白色渡轮，最后停在夕阳下郁金香环绕的清真寺。作者先用 Claude Opus 5.6 打磨提示词，再交给 GPT-6.3 Astra 生成。
+  craft: Give each shot one local icon and a one-word caption, then save the city's name for the landmark at the end.
+  craft_zh: 每个镜头只放一个当地标志，配一个单词字幕，城市名留到最后的地标画面再出。
+  styles:
+  - photoreal
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135293878576074752/img/xUbHj93U6CAi0BuR.jpg
+    video: https://video.twimg.com/amplify_video/2135293878576074752/vid/avc1/480x270/XuJaO9XKjKRmt_9V.mp4?tag=29
+    duration: 20
+    width: 1280
+    height: 720
+    video_hd: https://video.twimg.com/amplify_video/2135293878576074752/vid/avc1/1280x720/EKIpIXGxANfSbNnb.mp4?tag=29
+  metrics:
+    bookmarks: 16
+    likes: 15
+    views: 1541
+- id: routeking_-273604
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: none
+  title: Snowy Song-dynasty town lights up for spring
+  title_zh: 雪中宋城华灯初上迎新春
+  url: https://x.com/routeking_/status/2135258000357273604
+  author: routeking_
+  author_name: 公路之王
+  platform: x
+  date: '2026-12-22'
+  description: A high view over snow-capped tiled roofs, red gateways, arched bridges and wet stone streets as warm lanterns glow at dusk. The creator says GPT-6.3 Astra generated the scene purely in code on a C++, OpenGL and GLSL renderer, shown here at six times speed.
+  description_zh: 俯瞰积雪的瓦顶、朱红牌坊、拱桥和湿亮的石板街，暮色里灯笼暖光点点。作者称场景由 GPT-6.3 Astra 纯代码生成，底层是 C++、OpenGL 和 GLSL，画面做了 6 倍加速。
+  craft: Build and grade the empty set first, using warm lantern light against cold snow, before adding any characters.
+  craft_zh: 先做空镜场景，用暖色灯火衬冷色雪景定好气氛，再往里加人物。
+  styles:
+  - cg3d
+  - fantasy
+  techniques:
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135254758747406336/img/NmALquJ6j3xV0N0o.jpg
+    video: https://video.twimg.com/amplify_video/2135254758747406336/vid/avc1/480x270/gKqANXk7DpmgTpb8.mp4?tag=29
+    duration: 10
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2135254758747406336/vid/avc1/1280x720/yuCoS0nWmFnCInFG.mp4?tag=29
+  metrics:
+    bookmarks: 5
+    likes: 21
+    views: 1951
+- id: raing999-412461
+  model: gpt
+  version: '6.3'
+  category: story
+  mode: code
+  access: post
+  title: Planet-sized excavator swallows a moon's mountains
+  title_zh: 行星级采矿机铲起整座山
+  url: https://x.com/RainG999/status/2135272878132412461
+  author: RainG999
+  author_name: Rain
+  platform: x
+  date: '2026-12-22'
+  description: A tiny amber-lit rover crosses a barren moon before three peaks rise and turn out to be ore in a colossal bucket wheel. GPT-6.3 Astra wrote the 41-second single-take short in Three.js and WebGL from a timed brief posted in the replies.
+  description_zh: 亮着琥珀灯的小矿车在荒凉卫星上行驶，三座山峰忽然升起，原来只是巨型斗轮铲起的矿石。GPT-6.3 Astra 按回复里分时段的提示词，用 Three.js 和 WebGL 写出这段 41 秒一镜到底短片。
+  craft: Hide the true scale at first, then pull back so familiar mountains turn out to be cargo.
+  craft_zh: 先藏住真实尺度，再拉远让熟悉的山峰变成铲中货物。
+  styles:
+  - cyber
+  - cg3d
+  techniques:
+  - onetake
+  - timeline
+  - camera
+  tools:
+  - threejs
+  - webgl
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135264799131148288/img/kuUMLXUXtRN_g1p9.jpg
+    video: https://video.twimg.com/amplify_video/2135264799131148288/vid/avc1/644x270/5XhX-cv7kAiMasE1.mp4?tag=29
+    duration: 41
+    width: 1920
+    height: 804
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2135264799131148288/vid/avc1/1718x720/2-OBfMJU9Rc9y3Mf.mp4?tag=29
+  metrics:
+    likes: 11
+    views: 953
+    bookmarks: 0
+  prompt_url: https://x.com/RainG999/status/2135273623359480281
+  posted_chars: 925
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none
+- id: lingo24-860424
+  model: gpt
+  version: '6.3'
+  category: worlds
+  mode: code
+  access: post
+  title: Floating city that forms a giant whale
+  title_zh: 由悬浮建筑拼成的巨鲸之城
+  url: https://x.com/lingo24/status/2135247301035860424
+  author: lingo24
+  author_name: lingo
+  platform: x
+  date: '2026-12-22'
+  description: In a stacked comparison, GPT-6.3 Astra and Claude Opus 5.6 each render an interactive whale-shaped city of temples, gardens and waterfalls above a sea of clouds. The full art brief is in the replies.
+  description_zh: 上下分屏对比 GPT-6.3 Astra 和 Claude Opus 5.6：云海之上，由神殿、花园和瀑布组成一座可旋转观看的鲸形城市。完整提示词在回复里。
+  craft: Arrange many small structures so they read as one creature from one angle and a city from another.
+  craft_zh: 让同一组建筑换个角度看，就从一头鲸变成一座城。
+  styles:
+  - fantasy
+  - cg3d
+  techniques:
+  - compare
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2135246201205264384/img/1FlBG2ZBqjwLMPec.jpg
+    video: https://video.twimg.com/amplify_video/2135246201205264384/vid/avc1/320x400/UTM7E66fT82bkxpj.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 2400
+    video_hd: https://video.twimg.com/amplify_video/2135246201205264384/vid/avc1/720x900/cTpLeDoOn_AYXhts.mp4?tag=29
+  metrics:
+    likes: 7
+    views: 2840
+    bookmarks: 0
+  prompt_url: https://x.com/lingo24/status/2135247376289816633
+  posted_chars: 1457
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none

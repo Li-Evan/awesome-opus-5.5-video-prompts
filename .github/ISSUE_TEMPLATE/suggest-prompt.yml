@@ -7,9 +7,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks! Please read the [contribution guidelines](https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/contributing.md) first. The model must be stated in the creator's own post, thread, or replies.
+        Thanks! Please read the [contribution guidelines](https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/.github/contributing.md) first. The model must be stated in the creator's own post, thread, or replies.
 
-        感谢推荐！可以用中文填写。请先看[贡献指南](https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/contributing.zh-CN.md)。用的是什么模型，必须写在作者本人的帖子、帖子串或回复里。
+        感谢推荐！可以用中文填写。请先看[贡献指南](https://github.com/Li-Evan/awesome-ai-video-prompts/blob/main/.github/contributing.zh-CN.md)。用的是什么模型，必须写在作者本人的帖子、帖子串或回复里。
   - type: input
     id: url
     attributes:

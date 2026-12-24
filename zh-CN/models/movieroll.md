@@ -48,7 +48,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=linbin46984-589142&amp;lang=zh">MovieRoll 一分钟长视频演示</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>摄影棚里的女子在一分钟连续画面里依次完成六个动作，最后举起写着 MovieRoll 的牌子；随后是原理图、Base 与 Distilled 两版的片段拼图，以及和其他长视频方法的同题对比。论文合著者 Bin Lin 随北京大学与腾讯混元的开源发布贴出这段视频，多数画面按 2.5 到 4 倍速播放。</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=linbin46984-589142&amp;lang=zh">MovieRoll 一分钟长视频演示</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>摄影棚里的女子在一分钟连续画面里依次完成六个动作，最后举起写着 MovieRoll 的牌子；随后是原理图、Base 与 Distilled 两版的片段拼图，以及和其他长视频方法的同题对比。论文合著者 Bin Lin 随北京大学与腾讯混元的开源发布贴出这段视频，多数画面按 2.5 到 4 倍速播放。</td><td width="50%"></td>
 </tr>
 </table>
 

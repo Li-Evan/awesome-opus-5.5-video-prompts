@@ -71,6 +71,11 @@ entries:
     bookmarks: 82
     likes: 292
     views: 29473
+  posted_chars: 163
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: iamemily2050-320012
   model: gemini
   version: '4'
@@ -105,6 +110,11 @@ entries:
     bookmarks: 158
     likes: 282
     views: 13064
+  posted_chars: 101
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: som_samantray-1ybi0lt
   model: gemini
   version: Neon
@@ -293,6 +303,11 @@ entries:
     bookmarks: 41
     likes: 118
     views: 10904
+  posted_chars: 10065
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: fofrai-222407
   model: gemini
   version: '4'
@@ -474,7 +489,7 @@ entries:
   version: '4'
   category: worlds
   mode: code
-  access: partial
+  access: post
   title: Floating Pagoda Islands of a Celestial Palace
   title_zh: 代码搭出的浮空九重天宫
   url: https://x.com/cfenghub/status/2123162154132242885
@@ -503,6 +518,12 @@ entries:
     bookmarks: 44
     likes: 93
     views: 10895
+  prompt_url: https://x.com/cfenghub/status/2123162324810829983
+  posted_chars: 558
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: lemomo_ai-937733
   model: gemini
   version: Neon
@@ -567,3 +588,45 @@ entries:
     bookmarks: 3
     likes: 46
     views: 21904
+- id: akokoi1-369472
+  model: gemini
+  version: '4'
+  category: explainer
+  mode: code
+  access: post
+  title: Exploded Electric Motor Explainer in Three.js
+  title_zh: Three.js 电动机拆解讲解
+  url: https://x.com/akokoi1/status/2120403057364369472
+  author: akokoi1
+  author_name: WY
+  platform: x
+  date: '2026-11-11'
+  description: A 3D motor comes apart into its components and focuses on the commutator, with captioned panels explaining how motors and generators work. Gemini 4 Carbon on High built it over about three hours using only Three.js.
+  description_zh: 3D 电动机拆解成一个个零件，再聚焦换向器，配中文说明讲解电动机与发电机原理。Gemini 4 Carbon 用 High 档跑了约三小时，纯靠 Three.js 写成。
+  craft: Pair an exploded view with part-by-part captions so the mechanism can be followed without narration.
+  craft_zh: 爆炸视图配上逐个零件的说明，不用旁白也能看懂原理。
+  styles:
+  - cg3d
+  techniques:
+  - camera
+  tools:
+  - threejs
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2120398696269717504/img/_Wz-2yPDXUk5--Xv.jpg
+    video: https://video.twimg.com/amplify_video/2120398696269717504/vid/avc1/436x270/EU1d8ZxZE898X9CZ.mp4?tag=29
+    duration: 25
+    width: 1748
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2120398696269717504/vid/avc1/1164x720/nYjiwufIVM4s1aMy.mp4?tag=29
+  metrics:
+    bookmarks: 20
+    likes: 34
+    views: 14191
+  prompt_url: https://x.com/akokoi1/status/2120407931351163029
+  posted_chars: 8653
+  posted_lang: zh
+  kind: spec
+  inputs:
+  - none

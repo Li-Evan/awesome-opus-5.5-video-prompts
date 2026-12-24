@@ -644,7 +644,7 @@ Starting from the waist, the girl's body gradually turns into a data stream and 
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-304740">Global creators&#x27; 24-hour Step-Video relay film</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>A montage of creator clips under captions that start with &#x27;Imagine&#x27;: a polar bear strumming a guitar, an astronaut playing with a red ball on the moon, a family dinner, a robed elder before terracotta warriors and dolphins leaping over a city. The end card says global creators made it with Step-Video in a 24-hour relay.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-304740">Global creators&#x27; 24-hour Step-Video relay film</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>A montage of creator clips under captions that start with &#x27;Imagine&#x27;: a polar bear strumming a guitar, an astronaut playing with a red ball on the moon, a family dinner, a robed elder before terracotta warriors and dolphins leaping over a city. The end card says global creators made it with Step-Video in a 24-hour relay.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -652,7 +652,7 @@ Starting from the waist, the girl's body gradually turns into a data stream and 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891524789442920741"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z?format=webp&amp;name=small" alt="Blue-lit corps de ballet in one take" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-920741">Blue-lit corps de ballet in one take</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 38</sub><br>A lead ballerina in a white tutu dances on a blue-lit stage while two symmetrical rows of dancers move their arms in unison behind her. StepFun posted this silent 8-second clip to introduce Step-Video-T2V.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/StepFun_ai/status/1891524789442920741"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z?format=webp&amp;name=small" alt="Blue-lit corps de ballet in one take" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-920741">Blue-lit corps de ballet in one take</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 38</sub><br>A lead ballerina in a white tutu dances on a blue-lit stage while two symmetrical rows of dancers move their arms in unison behind her. StepFun posted this silent 8-second clip to introduce Step-Video-T2V.</td><td width="50%"></td>
 </tr>
 </table>
 
@@ -660,7 +660,7 @@ Starting from the waist, the girl's body gradually turns into a data stream and 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891527027624391148"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891525794939416576/pu/img/jmyTctZpCwbtDq6K?format=webp&amp;name=small" alt="Glowing water takes the shape of a dolphin" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-391148">Glowing water takes the shape of a dolphin</a></b><br><sub>Step-Video · @StepFun_ai · 🔖 8</sub><br>A luminous splash forms a leaping dolphin against black, followed by a dolphin diving through clear blue water. StepFun shared the footage when it opened free access to Step-Video-T2V.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://x.com/StepFun_ai/status/1891527027624391148"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891525794939416576/pu/img/jmyTctZpCwbtDq6K?format=webp&amp;name=small" alt="Glowing water takes the shape of a dolphin" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-391148">Glowing water takes the shape of a dolphin</a></b><br><sub>Step-Video · @StepFun_ai · 🔖 8</sub><br>A luminous splash forms a leaping dolphin against black, followed by a dolphin diving through clear blue water. StepFun shared the footage when it opened free access to Step-Video-T2V.</td><td width="50%"></td>
 </tr>
 </table>
 

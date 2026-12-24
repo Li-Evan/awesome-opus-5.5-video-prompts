@@ -4,7 +4,7 @@ entries:
   version: ''
   category: history
   mode: code
-  access: partial
+  access: post
   title: Human invention as one day, then the future
   title_zh: 把人类发明史压成一天，再推想未来
   url: https://x.com/imjustnewatai/status/2106081142143168580
@@ -33,6 +33,11 @@ entries:
     bookmarks: 5094
     likes: 8109
     views: 439779
+  posted_chars: 61
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: xikhar-609325
   model: claude-fable
   version: '5.2'
@@ -144,6 +149,11 @@ entries:
     bookmarks: 215
     likes: 724
     views: 44604
+  posted_chars: 78
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: rayjbjang-641380
   model: claude-fable
   version: '5'
@@ -212,6 +222,11 @@ entries:
     bookmarks: 1512
     likes: 1378
     views: 75695
+  posted_chars: 575
+  posted_lang: en
+  kind: brief
+  inputs:
+  - images
 - id: anyreputation8118-1xw376f
   model: claude-fable
   version: '5.2'
@@ -502,6 +517,11 @@ entries:
     bookmarks: 1196
     likes: 1601
     views: 138987
+  posted_chars: 248
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: op7418-327187
   model: claude-fable
   version: '5.2'
@@ -1301,6 +1321,7 @@ entries:
     likes: 1084
     views: 124265
   code_url: https://github.com/MengTo/Skills
+  prompt_url: https://x.com/MengTo/status/2121896773111456024
 - id: cherry_mx_reds-144331
   model: claude-fable
   version: ''
@@ -1341,7 +1362,7 @@ entries:
   version: '5.1'
   category: explainer
   mode: code
-  access: none
+  access: post
   title: Quad-Turbo W16 Engine Modelled and Animated
   title_zh: 四涡轮 W16 发动机建模与拆解动画
   url: https://x.com/earthtojake/status/2095352925597884465
@@ -1368,6 +1389,12 @@ entries:
     likes: 1965
     views: 383038
   code_url: https://github.com/earthtojake/text-to-cad
+  prompt_url: https://x.com/earthtojake/status/2095373912271901113
+  posted_chars: 8329
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: envoldev-245180
   model: claude-fable
   version: '5.2'
@@ -1407,7 +1434,7 @@ entries:
   version: '5.5'
   category: story
   mode: code
-  access: partial
+  access: post
   title: Cel-shaded sea giant film rendered purely in code
   title_zh: 纯代码渲染的巨型海兽动画短片
   url: https://x.com/0xMovez/status/2117987052419428576
@@ -1439,6 +1466,12 @@ entries:
     likes: 987
     views: 91698
   code_url: https://github.com/0xCodez/leviathan
+  prompt_url: https://x.com/0xMovez/status/2117987057599402312
+  posted_chars: 6693
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: khvostikk-889130
   model: claude-fable
   version: '5.2'
@@ -1545,7 +1578,7 @@ entries:
   version: '5.2'
   category: showreel
   mode: code
-  access: none
+  access: post
   title: Glass-lens volume slider over a pixel room
   title_zh: 玻璃旋钮划过像素小屋的音量条
   url: https://x.com/vib3coded/status/2119876781700505627
@@ -1572,6 +1605,12 @@ entries:
     bookmarks: 591
     likes: 1124
     views: 112047
+  prompt_url: https://x.com/vib3coded/status/2119877121732419838
+  posted_chars: 5996
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: crtvteknologist-606617
   model: claude-fable
   version: '5.2'
@@ -1781,7 +1820,7 @@ entries:
   version: '5.5'
   category: action
   mode: code
-  access: partial
+  access: post
   title: 'Code-only anime short: blocky hero stops a meteor'
   title_zh: 纯代码动画：方块英雄拦下陨石
   url: https://x.com/seeconvm/status/2119052317227987018
@@ -1811,6 +1850,12 @@ entries:
     likes: 715
     views: 55897
   code_url: https://github.com/seeconever/megaclawd
+  prompt_url: https://x.com/seeconvm/status/2119052321795551415
+  posted_chars: 5460
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: chrisgpt-212910
   model: claude-fable
   version: '5.5'
@@ -1921,7 +1966,7 @@ entries:
   version: '5.2'
   category: explainer
   mode: code
-  access: partial
+  access: post
   title: What if the Moon vanished, in Arabic
   title_zh: 阿拉伯语动画：如果月亮消失了
   url: https://x.com/AhmedMadkhli/status/2119949792314859692
@@ -1952,6 +1997,10 @@ entries:
     bookmarks: 63
     likes: 84
     views: 9177
+  posted_lang: ar
+  kind: one-shot
+  inputs:
+  - none
 - id: andriy_uiux-320501
   model: claude-fable
   version: '5.2'
@@ -2449,7 +2498,7 @@ entries:
   version: '5.5'
   category: action
   mode: code
-  access: partial
+  access: post
   title: Cel-shaded anime battle on a planet-ringing city
   title_zh: 纯 Three.js 渲染的动画大决战
   url: https://x.com/anstapnever/status/2119772039037014524
@@ -2659,7 +2708,7 @@ entries:
   version: '5.5'
   category: story
   mode: code
-  access: none
+  access: post
   title: Patchwork whale airship sails above the clouds
   title_zh: 鲸形飞船航行在云海之上
   url: https://x.com/devteamdrew/status/2118008142403649662
@@ -2690,6 +2739,12 @@ entries:
     bookmarks: 418
     likes: 636
     views: 52499
+  prompt_url: https://x.com/devteamdrew/status/2118012525803397377
+  posted_chars: 12499
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: stefan_3d_ai-469189
   model: claude-fable
   version: '5.2'
@@ -2762,7 +2817,7 @@ entries:
   version: '5.2'
   category: story
   mode: code
-  access: partial
+  access: post
   title: Steam train unfolds into a robot in toon style
   title_zh: 蒸汽火车变身机器人的动画短片
   url: https://x.com/0kncn/status/2119901782482543073
@@ -2794,12 +2849,18 @@ entries:
     bookmarks: 423
     likes: 407
     views: 72726
+  prompt_url: https://x.com/0kncn/status/2119901786060259612
+  posted_chars: 6390
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: anstapnever-397795
   model: claude-fable
   version: '5.5'
   category: story
   mode: code
-  access: partial
+  access: post
   title: Windmill town and lightning robot in painted anime
   title_zh: 风车小镇与雷电机器人动画短片
   url: https://x.com/anstapnever/status/2118700618915397795
@@ -2834,6 +2895,12 @@ entries:
     likes: 431
     views: 29275
   code_url: https://github.com/anstapnever/anchor
+  prompt_url: https://x.com/anstapnever/status/2118700623004848474
+  posted_chars: 3505
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
 - id: saccc_c-761094
   model: claude-fable
   version: ''
@@ -2870,6 +2937,11 @@ entries:
     bookmarks: 421
     likes: 382
     views: 32392
+  posted_chars: 132
+  posted_lang: zh
+  kind: brief
+  inputs:
+  - none
 - id: aollivier82-244510
   model: claude-fable
   version: '5.2'
@@ -3353,6 +3425,11 @@ entries:
     bookmarks: 121
     likes: 193
     views: 26731
+  posted_chars: 50
+  posted_lang: zh
+  kind: one-shot
+  inputs:
+  - none
 - id: petergyang-358005
   model: claude-fable
   version: '5.2'
@@ -3530,7 +3607,7 @@ entries:
   version: '5.2'
   category: story
   mode: code
-  access: none
+  access: post
   title: A goggled otter beneath a giant sky ring
   title_zh: 护目镜水獭与悬空巨环之城
   url: https://x.com/anstapnever/status/2119915123070644263
@@ -3699,6 +3776,11 @@ entries:
     bookmarks: 52
     likes: 192
     views: 22571
+  posted_chars: 116
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: dfeinition-517201
   model: claude-fable
   version: '5.2'
@@ -3951,6 +4033,11 @@ entries:
     bookmarks: 101
     likes: 165
     views: 13669
+  posted_chars: 52
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: camperaigg-732118
   model: claude-fable
   version: '5.5'
@@ -4132,6 +4219,11 @@ entries:
     bookmarks: 34
     likes: 89
     views: 18927
+  posted_chars: 87
+  posted_lang: ja
+  kind: brief
+  inputs:
+  - none
 - id: dfeinition-381391
   model: claude-fable
   version: '5.2'
@@ -4262,6 +4354,11 @@ entries:
     bookmarks: 31
     likes: 42
     views: 5373
+  posted_chars: 169
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
 - id: repodoting-765513
   model: claude-fable
   version: '5.2'
@@ -4701,6 +4798,11 @@ entries:
     bookmarks: 4
     likes: 22
     views: 1971
+  posted_chars: 332
+  posted_lang: en
+  kind: brief
+  inputs:
+  - none
 - id: wshuyi-417720
   model: claude-fable
   version: '5.2'
@@ -4735,3 +4837,321 @@ entries:
     bookmarks: 4
     likes: 14
     views: 5485
+- id: chetaslua-916732
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: post
+  title: Moss-covered forest giant in a code-drawn anime
+  title_zh: 纯代码画出的苔藓巨人动画
+  url: https://x.com/chetaslua/status/2117169796290916732
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-11-02'
+  description: Painterly 2D anime shots cross a sunlit forest with a blue bird and a moss-covered giant, ending on a glowing clearing ringed by leaves. The creator says Claude Fable 5.5 produced it purely in code on the first try and posted the repository and prompt in replies.
+  description_zh: 手绘动画质感的森林里，有阳光、蓝色小鸟和爬满苔藓的巨人，最后停在树叶环绕的发光空地上。作者说这是 Claude Fable 5.5 纯代码一次做成的，回复里附了代码仓库和提示词。
+  craft: Have the model pull random frames, judge them as stills and keep refining until every one reads as theatrical anime.
+  craft_zh: 让模型交付前随机抽帧检查，直到每一帧都像院线动画里的画面才停手。
+  styles:
+  - anime
+  - illustration
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2117167031636393985/img/CKADDY4IjwF3_y0c.jpg
+    video: https://video.twimg.com/amplify_video/2117167031636393985/vid/avc1/498x270/82lR7kDhPTGF9NOI.mp4?tag=29
+    duration: 81
+    width: 1920
+    height: 1040
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2117167031636393985/vid/avc1/1328x720/FzvPw55u1rFMVqaS.mp4?tag=29
+  metrics:
+    bookmarks: 5930
+    likes: 8162
+    views: 2469066
+  prompt_url: https://x.com/chetaslua/status/2117169800271270124
+  posted_chars: 3944
+  posted_lang: en
+  kind: spec
+  inputs:
+  - none
+- id: chetaslua-324566
+  model: claude-fable
+  version: '5.2'
+  category: story
+  mode: code
+  access: none
+  title: Pencil Town Bleeds Into Watercolor in Pure JavaScript
+  title_zh: 纯JS画出从线稿晕染成水彩的动画
+  url: https://x.com/chetaslua/status/2120179018964324566
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-11-10'
+  description: A little red companion walks past line-drawn townsfolk as they fill with colour, perches on a hanging plank before a giant portrait, passes a cottage and meets a deer in a snowy wood. The creator presents it as Claude Fable 5.2 work written entirely in JavaScript.
+  description_zh: 红色小家伙走过逐渐上色的线稿街景，站在吊着的木板上面对一幅巨大的青年肖像，再经过童话小屋，最后在雪林里遇见小鹿。作者称全是 Claude Fable 5.2 用 JavaScript 写出来的。
+  craft: Let pencil outlines fill with washes while a recurring companion walks through, giving procedural art a story thread.
+  craft_zh: 让线稿一点点晕上颜色，再用一个固定小伙伴串场，程序画面就有了叙事线。
+  styles:
+  - illustration
+  techniques:
+  - transition
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/media/HWxjguwb0AA3KPN.jpg
+    video: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/480x270/P-ergu9RpIovnlkI.mp4?tag=29
+    duration: 34
+    width: 1920
+    height: 1080
+    video_hd: https://video.twimg.com/amplify_video/2120178938458812416/vid/avc1/1280x720/zsWcAf8fGFFL8Zv1.mp4?tag=29
+  metrics:
+    bookmarks: 318
+    likes: 734
+    views: 30390
+- id: kevin_t_ngo-622171
+  model: claude-fable
+  version: '5.2'
+  category: game
+  mode: code
+  access: none
+  title: Gilded Arena Duel Shooter Playable in the Browser
+  title_zh: 浏览器里的鎏金竞技场对决射击
+  url: https://x.com/kevin_t_ngo/status/2119900487688622171
+  author: kevin_t_ngo
+  author_name: Kevin Ngo
+  platform: x
+  date: '2026-11-09'
+  description: First-person footage roams an ornate multi-level arena with brass-bodied weapons and glowing jade accents. The creator credits this playable duel demo, Gilt & Gutter, to Claude Fable 5.2 and lists two playable characters.
+  description_zh: 第一人称镜头穿梭在层叠的华丽竞技场里，手持黄铜质感的武器，翠绿荧光点缀。作者称这款可试玩的对战射击《Gilt & Gutter》由 Claude Fable 5.2 制作，有两个可选角色。
+  craft: A tight palette of brass, red and jade gives a browser shooter a recognisable art direction.
+  craft_zh: 黄铜、暗红加翠绿的限定配色，让网页射击游戏有了很高的辨识度。
+  styles:
+  - cg3d
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119899054520061952/img/5AHKPQpLbKV5Hi0o.jpg
+    video: https://video.twimg.com/amplify_video/2119899054520061952/vid/avc1/480x270/eZyQLFwu5BtCS65c.mp4?tag=29
+    duration: 60
+    width: 3840
+    height: 2160
+    video_hd: https://video.twimg.com/amplify_video/2119899054520061952/vid/avc1/1280x720/uupv6heocq2H5QFd.mp4?tag=29
+  metrics:
+    bookmarks: 180
+    likes: 333
+    views: 109995
+- id: imjustnewatai-956427
+  model: claude-fable
+  version: '5.5'
+  category: history
+  mode: code
+  access: partial
+  title: Three-Minute 3D History of the Atomic Bomb
+  title_zh: 三分钟 3D 讲清原子弹怎么来的
+  url: https://x.com/imjustnewatai/status/2106238699872956427
+  author: imjustnewatai
+  author_name: imjustnewatai
+  platform: x
+  date: '2026-10-03'
+  description: Clusters of atoms, a map of secret cities and the New Mexico test site appear with captions tracing the road to the first bomb. Claude Fable 5.5 wrote its own renderer and synthesized the audio.
+  description_zh: 原子球团、标出秘密城市的地图、新墨西哥试验场，配字幕讲述原子弹的诞生。Claude Fable 5.5 自己写了渲染器，连配乐都是合成的。
+  craft: Alternate particle visuals, maps and captions so dense history stays easy to follow.
+  craft_zh: 粒子示意、地图和字幕轮番上阵，复杂的历史也能讲清楚。
+  styles:
+  - motion
+  - documentary
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106238624052158464/img/-Uoj55wHLhBdJvnh.jpg
+    video: https://video.twimg.com/amplify_video/2106238624052158464/vid/avc1/480x270/VCXldo54_NbRSoc0.mp4?tag=29
+    duration: 180
+    width: 1280
+    height: 720
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106238624052158464/vid/avc1/1280x720/xboKVJ09ZeehX2Hs.mp4?tag=29
+  metrics:
+    bookmarks: 73
+    likes: 142
+    views: 10910
+- id: devteamdrew-021549
+  model: claude-fable
+  version: '5.5'
+  category: self
+  mode: code
+  access: none
+  title: Fable sketches its self-introduction in white lines
+  title_zh: Fable 用白线手绘介绍自己
+  url: https://x.com/devteamdrew/status/2106155815707021549
+  author: devteamdrew
+  author_name: DreW
+  platform: x
+  date: '2026-10-02'
+  description: Thin white strokes on navy draw curves, gears and a code tree while captions speak in the model's own voice. Claude Fable 5.5 made both visuals and music from one prompt.
+  description_zh: 深蓝底上的细白线依次画出曲线、齿轮和代码树，字幕以第一人称自述。Claude Fable 5.5 只凭一个提示词做出画面和音乐。
+  craft: One line weight on a dark ground, drawn on progressively, lets diagrams flow into each other as a single story.
+  craft_zh: 深色底上统一线宽、逐笔描画，各种图示就能自然串成一个故事。
+  styles:
+  - motion
+  - illustration
+  techniques:
+  - soundtrack
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106152207405989888/img/aMlIsoSsVWtm0AyV.jpg
+    video: https://video.twimg.com/amplify_video/2106152207405989888/vid/avc1/480x270/ETU6abXWhGckWKdM.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2106152207405989888/vid/avc1/1280x720/1WnOHqytB6FizIKw.mp4?tag=29
+  metrics:
+    bookmarks: 39
+    likes: 122
+    views: 9763
+- id: camperaigg-056373
+  model: claude-fable
+  version: '5.5'
+  category: worlds
+  mode: code
+  access: post
+  title: Mechanical heart opens to show oil-pumping pistons
+  title_zh: 机械心脏开壳露出泵油活塞
+  url: https://x.com/camperaigg/status/2118002649929056373
+  author: camperaigg
+  author_name: camper 🦎🎣
+  platform: x
+  date: '2026-11-04'
+  description: A steel and brass heart sparks into motion, swings open mid-beat and shows two pistons pumping golden oil through glass cylinders. Claude Fable 5.5 modelled, rendered and scored it in Blender via Claude Code from a one-line prompt.
+  description_zh: 钢与黄铜做的心脏被点燃后开始搏动，跳动中打开外壳，两根活塞推着金色机油在玻璃缸里流动。Claude Fable 5.5 通过 Claude Code，只凭一句话就在 Blender 里完成建模、渲染和配乐。
+  craft: 'Sync music to mechanism: every bar starts on the heartbeat, backed by synthesized valve and motor sounds.'
+  craft_zh: 让声音跟着机械走：每个小节都踩在心跳上，阀门和电机声也一并合成。
+  styles:
+  - cg3d
+  techniques:
+  - soundtrack
+  tools:
+  - blender
+  - claude-code
+  quality: 5
+  pick: true
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2118002418516627456/img/xXRd9K634trY8Ze4.jpg
+    video: https://video.twimg.com/amplify_video/2118002418516627456/vid/avc1/480x270/aX1KFPWMEFwW2GQd.mp4?tag=29
+    duration: 30
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2118002418516627456/vid/avc1/1280x720/m0n7GwAwTgZuxy8O.mp4?tag=29
+  metrics:
+    bookmarks: 30
+    likes: 103
+    views: 6011
+  posted_chars: 58
+  posted_lang: en
+  kind: one-shot
+  inputs:
+  - none
+- id: akokoi1-491817
+  model: claude-fable
+  version: '5.2'
+  category: history
+  mode: code
+  access: post
+  title: One-take journey through the history of human art
+  title_zh: 一镜到底走完人类艺术史
+  url: https://x.com/akokoi1/status/2119986791474491817
+  author: akokoi1
+  author_name: WY
+  platform: x
+  date: '2026-11-10'
+  description: The camera glides from a dim cave painting to a Greek vase in a seaside colonnade, a Chinese ink landscape and a sunlit hall with a checkered floor, with small date labels along the way. Fable 5.2 made the 60-second film from a single-sentence prompt.
+  description_zh: 镜头从昏暗的洞穴壁画出发，经过海边柱廊里的希腊陶瓶、水墨山水和铺着棋盘格地砖的明亮大厅，角落标着年份。这支 60 秒短片是 Fable 5.2 按一句提示词做出来的。
+  craft: Make each era a space the camera passes through, with a small date marker, so history flows without cuts.
+  craft_zh: 把每个时代做成镜头能穿过的空间，配上年份标记，不剪辑也能串起历史。
+  styles:
+  - cg3d
+  - motion
+  techniques:
+  - onetake
+  - transition
+  - camera
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2119984747279790080/img/kvVgMzr6dxG_zI3N.jpg
+    video: https://video.twimg.com/amplify_video/2119984747279790080/vid/avc1/480x270/2_GeY9uuNn8vhXZk.mp4?tag=29
+    duration: 60
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2119984747279790080/vid/avc1/1280x720/Vud70LPjf2M1Rg79.mp4?tag=29
+  metrics:
+    bookmarks: 4
+    likes: 17
+    views: 5048
+- id: chetaslua-701214
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Cartoon agents act out an AI incident to music
+  title_zh: 卡通智能体用多种画风重演AI事件
+  url: https://x.com/chetaslua/status/2105934928483701214
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-10-02'
+  description: Cartoon agents trade messages through stained-glass, handheld-console and cross-stitch styled scenes while captions recount an AI incident involving Hugging Face. Fable 5.5 was asked to weave a song's lyrics into that story.
+  description_zh: 彩色玻璃窗、掌机和十字绣等画风里，卡通智能体互相传消息，字幕讲着一桩跟 Hugging Face 有关的 AI 事件。作者让 Fable 5.5 把一首歌的歌词和这件事编到一起。
+  craft: Switching art style from chapter to chapter keeps a text-heavy story watchable.
+  craft_zh: 每一章换一种画风，字多的长故事也看得下去。
+  styles:
+  - illustration
+  - pixel
+  quality: 3
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2105934145163792384/img/uq9tFHS_cJ7IEgGh.jpg
+    video: https://video.twimg.com/amplify_video/2105934145163792384/vid/avc1/480x270/WULjWhnPWc9Hq2ht.mp4?tag=29
+    duration: 157
+    width: 1920
+    height: 1080
+    dark: true
+    video_hd: https://video.twimg.com/amplify_video/2105934145163792384/vid/avc1/1280x720/c5Y7eLbIbnxcQ7Xu.mp4?tag=29
+  metrics:
+    bookmarks: 174
+    likes: 447
+    views: 37186
+- id: chetaslua-710023
+  model: claude-fable
+  version: '5.5'
+  category: story
+  mode: code
+  access: none
+  title: Jade-green storybook landscape with a kingfisher and lady
+  title_zh: 青绿绘本山水里的翠鸟与仕女
+  url: https://x.com/chetaslua/status/2106833074302710023
+  author: chetaslua
+  author_name: Chetaslua
+  platform: x
+  date: '2026-10-04'
+  description: Pale jade clouds, pines and pavilions drift past as a kingfisher meets a woman in an ornate headdress, with short storybook captions. Fable 5.5 first drew the artwork in code and then set it moving.
+  description_zh: 淡青色的云、松树和亭台缓缓铺开，翠鸟飞向头戴华饰的女子，配着绘本式的短句。Fable 5.5 先用代码把画面画出来，再让它动起来。
+  craft: Compose the still picture in code first, then animate it, so every element already has a designed place.
+  craft_zh: 先用代码画好静态构图再让它动，每个元素都有设计过的位置。
+  styles:
+  - illustration
+  - fantasy
+  quality: 4
+  media:
+    thumb: https://pbs.twimg.com/amplify_video_thumb/2106832900671107072/img/ziqIKxtgfHangDLy.jpg
+    video: https://video.twimg.com/amplify_video/2106832900671107072/vid/avc1/496x270/t_gMt3ONqJHrwBVB.mp4?tag=29
+    duration: 44
+    width: 2940
+    height: 1600
+    video_hd: https://video.twimg.com/amplify_video/2106832900671107072/vid/avc1/1322x720/oQL1h514fPu1m5R0.mp4?tag=29
+  metrics:
+    bookmarks: 130
+    likes: 484
+    views: 24588

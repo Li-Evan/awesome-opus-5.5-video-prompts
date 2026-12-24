@@ -59,7 +59,7 @@ python scripts/sampling/simple_video_sample_4d2.py --input_path wind_up_toy.mp4 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="Glowing infection mutates mushrooms, lizards and humans" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-mfq0bhrcaci">Glowing infection mutates mushrooms, lizards and humans</a></b><br><sub>Stable Video · @World4AI</sub><br>An early AI short about a spreading virus: translucent glowing fungi, a frost-spined lizard and a pale, spore-crowned humanoid emerge from deep shadow. SDXL made the images and Stable Video Diffusion animated them.</td><td width="33%"></td><td width="33%"></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="Glowing infection mutates mushrooms, lizards and humans" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-mfq0bhrcaci">Glowing infection mutates mushrooms, lizards and humans</a></b><br><sub>Stable Video · @World4AI</sub><br>An early AI short about a spreading virus: translucent glowing fungi, a frost-spined lizard and a pale, spore-crowned humanoid emerge from deep shadow. SDXL made the images and Stable Video Diffusion animated them.</td><td width="50%"></td>
 </tr>
 </table>
 
