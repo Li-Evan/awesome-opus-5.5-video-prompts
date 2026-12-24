@@ -1,6 +1,6 @@
 # SkyReels
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/skyreels.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=skyreels&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/skyreels.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=skyreels&lang=zh)
 
 > 用文字、图片或带标签的参考素材生成 3 到 15 秒视频，声音可选，也能续写和改片。V4 只能在线用，开放权重的最新版是 V3。
 
@@ -192,7 +192,7 @@ Transfer the diamond morphing effect from @video_1 onto the subject in @image_1.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=FaKpfEHijOY"><img src="https://i.ytimg.com/vi/FaKpfEHijOY/maxresdefault.jpg" alt="黑暗中被光束照亮的奇异生物" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-fakpfehijoy&amp;lang=zh">黑暗中被光束照亮的奇异生物</a></b><br><sub>SkyReels · @Mauricio Tonon</sub><br>一组安静的奇异生物，有长着蓝色翅膀的龙、双眼发光的狐猴和通体荧光的水母，各自孤零零地待在近乎全黑的画面里。静帧用 Google Imagen 生成，再用 SkyReels 图生视频，作者说一次都没重抽。</td><td width="33%" valign="top"><a href="https://x.com/seiiiiiiiiiiru/status/1894618859099099190"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1894618661274750976/pu/img/BAN23A9WX2XfcFtv?format=webp&amp;name=small" alt="夏日稻田小路上的动漫骑行" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=seiiiiiiiiiiru-099190&amp;lang=zh">夏日稻田小路上的动漫骑行</a></b><br><sub>SkyReels 1 · @seiiiiiiiiiiru · 🔖 53</sub><br>明亮的动漫田园里，背着背包的骑行者沿土路穿过绿色稻田，头顶是高耸的积云，是作者试用 SkyReels V1 网页版做的样片。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=FaKpfEHijOY"><img src="https://i.ytimg.com/vi/FaKpfEHijOY/maxresdefault.jpg" alt="黑暗中被光束照亮的奇异生物" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-fakpfehijoy&amp;lang=zh">黑暗中被光束照亮的奇异生物</a></b><br><sub>SkyReels · @Mauricio Tonon</sub><br>一组安静的奇异生物，有长着蓝色翅膀的龙、双眼发光的狐猴和通体荧光的水母，各自孤零零地待在近乎全黑的画面里。静帧用 Google Imagen 生成，再用 SkyReels 图生视频，作者说一次都没重抽。</td><td width="33%" valign="top"><a href="https://x.com/seiiiiiiiiiiru/status/1894618859099099190"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1894618661274750976/pu/img/BAN23A9WX2XfcFtv?format=webp&amp;name=small" alt="夏日稻田小路上的动漫骑行" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=seiiiiiiiiiiru-099190&amp;lang=zh">夏日稻田小路上的动漫骑行</a></b><br><sub>SkyReels 1 · @seiiiiiiiiiiru · 🔖 53</sub><br>明亮的动漫田园里，背着背包的骑行者沿土路穿过绿色稻田，头顶是高耸的积云，是作者试用 SkyReels V1 网页版做的样片。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -200,7 +200,7 @@ Transfer the diamond morphing effect from @video_1 onto the subject in @image_1.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/SkyReels/status/1914154092324376867"><img src="https://pbs.twimg.com/amplify_video_thumb/1914153315203747841/img/aSSS1K0ryT1rkuX7?format=webp&amp;name=small" alt="碧蓝水面下悠游的海龟长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=skyreels-376867&amp;lang=zh">碧蓝水面下悠游的海龟长镜头</a></b><br><sub>SkyReels 2 · @SkyReels · 🔖 4</sub><br>整整半分钟，镜头一直跟着一只贴着水面下方游动的海龟。SkyReels 用它展示 V2 模型的长视频生成能力。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/SkyReels/status/1914154092324376867"><img src="https://pbs.twimg.com/amplify_video_thumb/1914153315203747841/img/aSSS1K0ryT1rkuX7?format=webp&amp;name=small" alt="碧蓝水面下悠游的海龟长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=skyreels-376867&amp;lang=zh">碧蓝水面下悠游的海龟长镜头</a></b><br><sub>SkyReels 2 · @SkyReels · 🔖 4</sub><br>整整半分钟，镜头一直跟着一只贴着水面下方游动的海龟。SkyReels 用它展示 V2 模型的长视频生成能力。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -208,7 +208,7 @@ Transfer the diamond morphing effect from @video_1 onto the subject in @image_1.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2034149355540897941"><img src="https://pbs.twimg.com/amplify_video_thumb/2034147258342772740/img/rEAF0BDqYYXiJx2u?format=webp&amp;name=small" alt="盆栽旁来回撞击的牛顿摆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=artificialanlys-897941&amp;lang=zh">盆栽旁来回撞击的牛顿摆</a></b><br><sub>SkyReels 4 · @ArtificialAnlys · 🔖 6</sub><br>钢珠在桌面牛顿摆上来回撞击，旁边摆着小盆栽，光线柔和。这是 Artificial Analysis 放出的 SkyReels V4 样片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/ArtificialAnlys/status/2034149355540897941"><img src="https://pbs.twimg.com/amplify_video_thumb/2034147258342772740/img/rEAF0BDqYYXiJx2u?format=webp&amp;name=small" alt="盆栽旁来回撞击的牛顿摆" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=artificialanlys-897941&amp;lang=zh">盆栽旁来回撞击的牛顿摆</a></b><br><sub>SkyReels 4 · @ArtificialAnlys · 🔖 6</sub><br>钢珠在桌面牛顿摆上来回撞击，旁边摆着小盆栽，光线柔和。这是 Artificial Analysis 放出的 SkyReels V4 样片。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

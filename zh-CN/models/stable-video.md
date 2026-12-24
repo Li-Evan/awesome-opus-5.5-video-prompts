@@ -1,6 +1,6 @@
 # Stable Video
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/stable-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=stable-video&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/stable-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=stable-video&lang=zh)
 
 > Stability AI 的开源视频模型只看图、不读文字：SV4D 2.0 给运动中的物体生成新视角，SVD 让静态图片动起来。
 
@@ -59,7 +59,7 @@ python scripts/sampling/simple_video_sample_4d2.py --input_path wind_up_toy.mp4 
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="发光病毒侵染蘑菇、蜥蜴与人类" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-mfq0bhrcaci&amp;lang=zh">发光病毒侵染蘑菇、蜥蜴与人类</a></b><br><sub>Stable Video · @World4AI</sub><br>一部早期 AI 短片，讲病毒蔓延危及人类：半透明的发光菌菇、长着霜刺的蜥蜴、头顶孢子的苍白人形从黑暗里浮现。先用 SDXL 出图，再用 Stable Video Diffusion 让画面动起来。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=mfQ0BHRCacI"><img src="https://i.ytimg.com/vi/mfQ0BHRCacI/maxresdefault.jpg" alt="发光病毒侵染蘑菇、蜥蜴与人类" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-mfq0bhrcaci&amp;lang=zh">发光病毒侵染蘑菇、蜥蜴与人类</a></b><br><sub>Stable Video · @World4AI</sub><br>一部早期 AI 短片，讲病毒蔓延危及人类：半透明的发光菌菇、长着霜刺的蜥蜴、头顶孢子的苍白人形从黑暗里浮现。先用 SDXL 出图，再用 Stable Video Diffusion 让画面动起来。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

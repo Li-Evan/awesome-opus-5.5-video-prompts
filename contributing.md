@@ -20,7 +20,7 @@ Not accepted: other people's lists, galleries, and prompt directories (link the 
 - **Your own work:** include the full prompt verbatim (`access: full`).
 - **Openly licensed prompts** (model makers' docs under CC BY, MIT, Apache…): add them to `data/open/` with the source and license, then run `uv run scripts/sync_licenses.py` to keep a copy of the license text in `licenses/`.
 - **Someone else's post:** do not copy their prompt here. Set `access: post` (the prompt is in their post) or `access: none`, and describe the method in your own words in `craft`.
-- **Creators** can add their own prompt with the [author form](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=add-prompt.yml).
+- **Creators** can add their own prompt with the [author form](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=add-prompt.yml).
 - **Rewrites:** `data/remix.yaml` holds prompts we wrote from a video's frames, keyed by case id. They are always shown as ours and untested, never as the creator's. No real people, brands or franchise characters.
 
 ## How to add a case
@@ -70,7 +70,7 @@ Everything under `README*.md`, `models/`, `prompts/`, `guide/`, `zh-CN/`, `m/`, 
 
 3. Open a pull request. One case per pull request is easiest to review.
 
-Don't want to edit YAML? [Open an issue](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new/choose) with the link to the creator's post.
+Don't want to edit YAML? [Open an issue](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new/choose) with the link to the creator's post.
 
 ## New or updated models
 
@@ -103,4 +103,4 @@ remakes:
 
 If a preview stopped playing, a post is gone, or something is wrong, open an issue or a pull request. A weekly job checks every thumbnail and preview and opens an issue for the broken ones.
 
-Creators who want their work removed or credited differently can use the [takedown form](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=creator-request.yml); these requests are handled first.
+Creators who want their work removed or credited differently can use the [takedown form](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=creator-request.yml); these requests are handled first.

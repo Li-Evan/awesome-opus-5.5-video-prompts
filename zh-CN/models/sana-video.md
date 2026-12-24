@@ -1,6 +1,6 @@
 # SANA-Video
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/sana-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=sana-video&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/sana-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=sana-video&lang=zh)
 
 > 英伟达开源模型，文字直接生成 5 到 15 秒、带对白、音效和配乐的多镜头视频，单张 46 到 80GB 显存的显卡就能跑。
 
@@ -390,7 +390,7 @@ integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/1972865626399285693"><img src="https://pbs.twimg.com/amplify_video_thumb/1972865558258630656/img/JkzdEUOmu9o962vA?format=webp&amp;name=small" alt="沙漠里三枚火箭齐齐升空" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-285693&amp;lang=zh">沙漠里三枚火箭齐齐升空</a></b><br><sub>SANA-Video · @xieenze_jr · 🔖 65</sub><br>三枚火箭在橙色烟尘与火焰中同时升空，旁边停着卡车，远处是群山。这是 SANA-Video 发布时放出的样片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/1972865626399285693"><img src="https://pbs.twimg.com/amplify_video_thumb/1972865558258630656/img/JkzdEUOmu9o962vA?format=webp&amp;name=small" alt="沙漠里三枚火箭齐齐升空" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=xieenze_jr-285693&amp;lang=zh">沙漠里三枚火箭齐齐升空</a></b><br><sub>SANA-Video · @xieenze_jr · 🔖 65</sub><br>三枚火箭在橙色烟尘与火焰中同时升空，旁边停着卡车，远处是群山。这是 SANA-Video 发布时放出的样片。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -398,7 +398,7 @@ integrated_multimodal_description: [Shot 1] 真人实拍，照片级写实，全
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-364373&amp;lang=zh">SANA-Video 2.5 发布样片：对白、分镜、音效</a></b><br><sub>SANA-Video 2.5 · @xieenze_jr · 🔖 282</sub><br>74 秒样片依次展示实拍感、动漫和 3D 画风下的对白，一只小飞龙的三镜头故事，恐龙、太空战、爆炸等带音效的片段，最后给出速度数据。这条样片随版本发布一起放出，项目页写明各片段及声音均由 SANA-Video 2.5 生成。</td><td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/2080515566964760764"><img src="https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H?format=webp&amp;name=small" alt="SANA-Video 2.0 混剪：从瓶中村庄到爆米花" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=xieenze_jr-760764&amp;lang=zh">SANA-Video 2.0 混剪：从瓶中村庄到爆米花</a></b><br><sub>SANA-Video 2.0 · @xieenze_jr · 🔖 219</sub><br>24 秒混剪从风浪中封着小村庄的玻璃瓶，切到雪屋上空的烟花、骑自行车的鱼、翱翔的鹰和炸开的爆米花，最后拼成多宫格。Enze Xie 用它发布采用混合注意力设计的 SANA-Video 2.0。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=xieenze_jr-364373&amp;lang=zh">SANA-Video 2.5 发布样片：对白、分镜、音效</a></b><br><sub>SANA-Video 2.5 · @xieenze_jr · 🔖 282</sub><br>74 秒样片依次展示实拍感、动漫和 3D 画风下的对白，一只小飞龙的三镜头故事，恐龙、太空战、爆炸等带音效的片段，最后给出速度数据。这条样片随版本发布一起放出，项目页写明各片段及声音均由 SANA-Video 2.5 生成。</td><td width="33%" valign="top"><a href="https://x.com/xieenze_jr/status/2080515566964760764"><img src="https://pbs.twimg.com/amplify_video_thumb/2080515508412256256/img/VrM-zPyQocfD_b7H?format=webp&amp;name=small" alt="SANA-Video 2.0 混剪：从瓶中村庄到爆米花" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=xieenze_jr-760764&amp;lang=zh">SANA-Video 2.0 混剪：从瓶中村庄到爆米花</a></b><br><sub>SANA-Video 2.0 · @xieenze_jr · 🔖 219</sub><br>24 秒混剪从风浪中封着小村庄的玻璃瓶，切到雪屋上空的烟花、骑自行车的鱼、翱翔的鹰和炸开的爆米花，最后拼成多宫格。Enze Xie 用它发布采用混合注意力设计的 SANA-Video 2.0。</td><td width="33%"></td>
 </tr>
 </table>
 

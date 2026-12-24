@@ -1,6 +1,6 @@
 # Mochi
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/mochi.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=mochi&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/mochi.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=mochi&lang=zh)
 
 > Genmo 2024 年开源的 10B 文生视频模型。官方仓库已下架，公司转做机器人；Hugging Face 上还有重新打包的权重。
 
@@ -182,7 +182,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1848762405779574990"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1848745801926795264/pu/img/ONMVPClUBWNoHmDu?format=webp&amp;name=small" alt="Mochi 1 预览版发布合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-574990&amp;lang=zh">Mochi 1 预览版发布合集</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1.6k</sub><br>一连串写实短镜头：冰原上穿兽皮的旅人、红灯笼中的红裙女子、和鲨鱼一起游泳的人、火山口、沙丘、各种动物和一堆篝火。这是 Genmo 发布开源模型 Mochi 1 预览版时放出的合集。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1848762405779574990"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1848745801926795264/pu/img/ONMVPClUBWNoHmDu?format=webp&amp;name=small" alt="Mochi 1 预览版发布合集" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=genmoai-574990&amp;lang=zh">Mochi 1 预览版发布合集</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1.6k</sub><br>一连串写实短镜头：冰原上穿兽皮的旅人、红灯笼中的红裙女子、和鲨鱼一起游泳的人、火山口、沙丘、各种动物和一堆篝火。这是 Genmo 发布开源模型 Mochi 1 预览版时放出的合集。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -190,7 +190,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="全城人狂奔回家搞创作" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-knj31gwchks&amp;lang=zh">全城人狂奔回家搞创作</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>上班族、警察、工人、护士和服务员在街头狂奔，最后人潮塞满整条大街，打出 Genmo Mochi 1 字样。AI Fiction Factory 拿“大家都跑着去用新模型做视频”这个梗拍的短片。</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1901768522495037650"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1901768376818823168/pu/img/pbY_zdWOpN5NVoip?format=webp&amp;name=small" alt="烛光下冒着热气的炖菜和面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-037650&amp;lang=zh">烛光下冒着热气的炖菜和面包</a></b><br><sub>Mochi 1 · @genmoai · ♥ 3</sub><br>一碗炖菜冒着热气，旁边是面包，背景烛光摇曳。Genmo 称这是用 Mochi v1 做的圣帕特里克节短片。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=KNJ31GwCHKs"><img src="https://i.ytimg.com/vi/KNJ31GwCHKs/maxresdefault.jpg" alt="全城人狂奔回家搞创作" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-knj31gwchks&amp;lang=zh">全城人狂奔回家搞创作</a></b><br><sub>Mochi 1 preview · @AiFicFac</sub><br>上班族、警察、工人、护士和服务员在街头狂奔，最后人潮塞满整条大街，打出 Genmo Mochi 1 字样。AI Fiction Factory 拿“大家都跑着去用新模型做视频”这个梗拍的短片。</td><td width="33%" valign="top"><a href="https://x.com/genmoai/status/1901768522495037650"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1901768376818823168/pu/img/pbY_zdWOpN5NVoip?format=webp&amp;name=small" alt="烛光下冒着热气的炖菜和面包" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=genmoai-037650&amp;lang=zh">烛光下冒着热气的炖菜和面包</a></b><br><sub>Mochi 1 · @genmoai · ♥ 3</sub><br>一碗炖菜冒着热气，旁边是面包，背景烛光摇曳。Genmo 称这是用 Mochi v1 做的圣帕特里克节短片。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -198,7 +198,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1968696629059297558"><img src="https://pbs.twimg.com/amplify_video_thumb/1968694438944710659/img/MZwqjeL_CYNu3njn?format=webp&amp;name=small" alt="向日葵上采蜜的熊蜂微距特写" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-297558&amp;lang=zh">向日葵上采蜜的熊蜂微距特写</a></b><br><sub>Mochi · @genmoai · 🔖 11</sub><br>熊蜂在明亮的向日葵花盘上忙碌，花盘纹理和细小的身体动作清晰可见。Genmo 在宣布 Mochi 小更新时放出的样片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1968696629059297558"><img src="https://pbs.twimg.com/amplify_video_thumb/1968694438944710659/img/MZwqjeL_CYNu3njn?format=webp&amp;name=small" alt="向日葵上采蜜的熊蜂微距特写" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=genmoai-297558&amp;lang=zh">向日葵上采蜜的熊蜂微距特写</a></b><br><sub>Mochi · @genmoai · 🔖 11</sub><br>熊蜂在明亮的向日葵花盘上忙碌，花盘纹理和细小的身体动作清晰可见。Genmo 在宣布 Mochi 小更新时放出的样片。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -206,7 +206,7 @@ A cello is propped up against a wall, a single spotlight illuminating it. The wo
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1871809405865631833"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1871809107885449216/pu/img/C8VKwK-N5WDRfCsA?format=webp&amp;name=small" alt="钩针圣诞小人在雪地跳舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=genmoai-631833&amp;lang=zh">钩针圣诞小人在雪地跳舞</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1</sub><br>毛线钩出来的小精灵、篝火旁的圣诞老人、红鼻子驯鹿、小白熊和穿 Genmo 毛衣的绿色小人，在迷你节日布景里扭动跳舞。这是 Genmo 用 Mochi 做的圣诞问候。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/genmoai/status/1871809405865631833"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1871809107885449216/pu/img/C8VKwK-N5WDRfCsA?format=webp&amp;name=small" alt="钩针圣诞小人在雪地跳舞" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=genmoai-631833&amp;lang=zh">钩针圣诞小人在雪地跳舞</a></b><br><sub>Mochi 1 preview · @genmoai · 🔖 1</sub><br>毛线钩出来的小精灵、篝火旁的圣诞老人、红鼻子驯鹿、小白熊和穿 Genmo 毛衣的绿色小人，在迷你节日布景里扭动跳舞。这是 Genmo 用 Mochi 做的圣诞问候。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

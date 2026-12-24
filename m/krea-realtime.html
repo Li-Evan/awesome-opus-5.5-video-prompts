@@ -7,9 +7,9 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0a09'/><circle cx='32' cy='32' r='11' fill='%23ff5b35'/></svg>">
 <title>Krea Realtime video prompts, examples and specs · Awesome AI Video Prompts</title>
 <meta name="description" content="A 14B open-weight model based on Wan 2.1 that streams video as it makes it (Krea reports 11 fps on one NVIDIA B200 and first frames in about a second). You can change the prompt mid-run or restyle a video or webcam feed.">
-<link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/krea-realtime.html">
-<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/krea-realtime.html">
-<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/krea-realtime.html">
+<link rel="canonical" href="https://li-evan.github.io/awesome-ai-video-prompts/m/krea-realtime.html">
+<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-ai-video-prompts/m/krea-realtime.html">
+<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-ai-video-prompts/zh-CN/m/krea-realtime.html">
 <meta property="og:title" content="Krea Realtime video prompts, examples and specs">
 <meta property="og:description" content="A 14B open-weight model based on Wan 2.1 that streams video as it makes it (Krea reports 11 fps on one NVIDIA B200 and first frames in about a second). You can change the prompt mid-run or restyle a video or webcam feed.">
 <meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI.jpg">
@@ -30,11 +30,11 @@ ul{padding-left:18px;max-width:760px}.g{display:grid;grid-template-columns:repea
 details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:700}details details{border:0;padding:0 0 4px}details details summary{font-weight:400;font-size:13.5px;color:var(--muted)}footer{margin:60px 0 40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}</style>
 </head>
 <body>
-<header><div class="w"><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/krea-realtime.html">中文</a></div></header>
+<header><div class="w"><a href="https://li-evan.github.io/awesome-ai-video-prompts/"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-ai-video-prompts/zh-CN/m/krea-realtime.html">中文</a></div></header>
 <main class="w">
 <h1>Krea Realtime</h1>
 <p class="sum">A 14B open-weight model based on Wan 2.1 that streams video as it makes it (Krea reports 11 fps on one NVIDIA B200 and first frames in about a second). You can change the prompt mid-run or restyle a video or webcam feed.</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=krea-realtime">See all 4 cases in the gallery</a><a href="https://www.krea.ai/blog/krea-realtime-14b" target="_blank" rel="noopener">Official guide ↗</a><a href="https://huggingface.co/krea/krea-realtime-video" target="_blank" rel="noopener">Krea Realtime ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-ai-video-prompts/?m=krea-realtime">See all 4 cases in the gallery</a><a href="https://www.krea.ai/blog/krea-realtime-14b" target="_blank" rel="noopener">Official guide ↗</a><a href="https://huggingface.co/krea/krea-realtime-video" target="_blank" rel="noopener">Krea Realtime ↗</a></div>
 <table><tr><td>Latest</td><td>14B</td></tr><tr><td>Released</td><td>2025-10-20</td></tr><tr><td>Where to use</td><td>Open weights on Hugging Face; run them with Krea&#x27;s server code or diffusers</td></tr><tr><td>Pricing</td><td>Free weights; you need your own GPU (40 GB+ VRAM recommended)</td></tr><tr><td>Clip length</td><td>No stated limit; streams block by block for long clips</td></tr><tr><td>Resolution</td><td>832×480 in Krea&#x27;s code</td></tr><tr><td>Inputs</td><td>Text only, Image to video, Video editing</td></tr></table>
 <p class="sum">Hugging Face labels the weights Apache-2.0, but Krea&#x27;s GitHub inference code is CC BY-NC-SA 4.0 (non-commercial), so check before commercial use. Krea says complex camera moves are weak and results are less varied. The start-image option is in the demo server code, not on the model card.</p>
 <h2>How to prompt Krea Realtime</h2>
@@ -45,10 +45,10 @@ Mid-run: [the same caption with one thing changed].</span></div>
 <h3>Avoid</h3><ul><li>Complex camera moves; Krea says the model struggles with them.</li><li>Leaving one short line as the only prompt for a long run.</li></ul>
 <h2>Community cases (4)</h2>
 <div class="g">
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krea_ai-988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="" loading="lazy"><b>Krea Realtime open-source launch reel</b><small>@krea_ai · <span style="white-space:nowrap">2025-10-20</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="" loading="lazy"><b>Live canvas demo: dragging an oval steers a car</b><small>@ErwannMillon · <span style="white-space:nowrap">2025-10-13</span> · maker demo</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fffiloni-666424"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="" loading="lazy"><b>Astronaut walking through a misty jungle</b><small>@fffiloni · <span style="white-space:nowrap">2026-06-26</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericxtang-136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="" loading="lazy"><b>Real-time puppy with and without style LoRA</b><small>@ericxtang · <span style="white-space:nowrap">2025-12-07</span></small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=krea_ai-988747"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="" loading="lazy"><b>Krea Realtime open-source launch reel</b><small>@krea_ai · <span style="white-space:nowrap">2025-10-20</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=erwannmillon-034663"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="" loading="lazy"><b>Live canvas demo: dragging an oval steers a car</b><small>@ErwannMillon · <span style="white-space:nowrap">2025-10-13</span> · maker demo</small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=fffiloni-666424"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="" loading="lazy"><b>Astronaut walking through a misty jungle</b><small>@fffiloni · <span style="white-space:nowrap">2026-06-26</span></small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ericxtang-136165"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="" loading="lazy"><b>Real-time puppy with and without style LoRA</b><small>@ericxtang · <span style="white-space:nowrap">2025-12-07</span></small></a>
 </div>
 <footer>Prompts, videos and thumbnails belong to their creators and are cited with a link to the source. Last updated 2026-12-22.</footer>
 </main>

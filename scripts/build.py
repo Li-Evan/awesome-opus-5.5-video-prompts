@@ -23,9 +23,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-REPO = "Li-Evan/awesome-opus-5.5-video-prompts"
+REPO = "Li-Evan/awesome-ai-video-prompts"
 REPO_URL = f"https://github.com/{REPO}"
-SITE_URL = "https://li-evan.github.io/awesome-opus-5.5-video-prompts/"
+SITE_URL = "https://li-evan.github.io/awesome-ai-video-prompts/"
 NAME = "Awesome AI Video Prompts"
 COLUMNS = 3
 PICKS = 12

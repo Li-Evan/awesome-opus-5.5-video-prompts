@@ -1,6 +1,6 @@
 # Runway GWM Worlds
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/runway-gwm.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=runway-gwm&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/runway-gwm.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=runway-gwm&lang=zh)
 
 > Runway 实时世界模型的研究预览版：从一张图或一段视频开场，运行中用文字动作和台词指挥角色和场景。
 
@@ -71,7 +71,7 @@ Actions:
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-920040&amp;lang=zh">GWM Worlds 2 发布片：边生成边玩</a></b><br><sub>Runway GWM Worlds 2 · @runwayml · 🔖 402</sub><br>画面在一个个标着“由 GWM Worlds 2 生成”的可玩场景之间切换：骑恐龙、雪地摩托、沙漠剑客、废墟里的士兵、玩具赛车。屏幕上叠着方向键、动作时间轴和世界设定文字，展示怎么边生成边操控。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=runwayml-920040&amp;lang=zh">GWM Worlds 2 发布片：边生成边玩</a></b><br><sub>Runway GWM Worlds 2 · @runwayml · 🔖 402</sub><br>画面在一个个标着“由 GWM Worlds 2 生成”的可玩场景之间切换：骑恐龙、雪地摩托、沙漠剑客、废墟里的士兵、玩具赛车。屏幕上叠着方向键、动作时间轴和世界设定文字，展示怎么边生成边操控。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -79,7 +79,7 @@ Actions:
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/runwayml/status/1999190929815580731"><img src="https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg?format=webp&amp;name=small" alt="初代 GWM Worlds：走进一张场景图" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=runwayml-580731&amp;lang=zh">初代 GWM Worlds：走进一张场景图</a></b><br><sub>Runway GWM Worlds GWM-1 · @runwayml · 🔖 137</sub><br>一串可以四处走动的场景：沙漠吉普、古希腊风格的街道、直升机掠过火山、珊瑚礁、划皮艇、霓虹城市，多数画面叠着方向键。Runway 发布时介绍，给它一张静态场景，它就实时生成能走进去的空间，带几何、光照和物理。</td><td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095548906281042144"><img src="https://pbs.twimg.com/amplify_video_thumb/2095547675772895235/img/fWdZaVxnZE-XYpRK?format=webp&amp;name=small" alt="按时间轴指令推进的雨中漫步" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=c_valenzuelab-042144&amp;lang=zh">按时间轴指令推进的雨中漫步</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 1.5k</sub><br>女子走在湿漉漉的街上，身旁有清扫工，下方轨道显示当前触发的动作指令。演示的是 GWM Worlds 2 的 WorldPrompt：把持续状态和随时间发生的事件分开描述。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/runwayml/status/1999190929815580731"><img src="https://pbs.twimg.com/amplify_video_thumb/1999184955969064960/img/Ygd599G0ukt7rhBg?format=webp&amp;name=small" alt="初代 GWM Worlds：走进一张场景图" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=runwayml-580731&amp;lang=zh">初代 GWM Worlds：走进一张场景图</a></b><br><sub>Runway GWM Worlds GWM-1 · @runwayml · 🔖 137</sub><br>一串可以四处走动的场景：沙漠吉普、古希腊风格的街道、直升机掠过火山、珊瑚礁、划皮艇、霓虹城市，多数画面叠着方向键。Runway 发布时介绍，给它一张静态场景，它就实时生成能走进去的空间，带几何、光照和物理。</td><td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095548906281042144"><img src="https://pbs.twimg.com/amplify_video_thumb/2095547675772895235/img/fWdZaVxnZE-XYpRK?format=webp&amp;name=small" alt="按时间轴指令推进的雨中漫步" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=c_valenzuelab-042144&amp;lang=zh">按时间轴指令推进的雨中漫步</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 1.5k</sub><br>女子走在湿漉漉的街上，身旁有清扫工，下方轨道显示当前触发的动作指令。演示的是 GWM Worlds 2 的 WorldPrompt：把持续状态和随时间发生的事件分开描述。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -87,7 +87,7 @@ Actions:
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095639005974962554"><img src="https://pbs.twimg.com/amplify_video_thumb/2095638908885188610/img/ntt6q8oao34R_XTf?format=webp&amp;name=small" alt="蓝色玩具大脚车追红车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=c_valenzuelab-962554&amp;lang=zh">蓝色玩具大脚车追红车</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 23</sub><br>这里播放的是蓝色玩具大脚车在低多边形后院赛道上追红车；原帖还有一段绿色史莱姆撞进仓库货架，两段都带 GWM Worlds 2 水印。Runway CEO 说先定义好世界，再用动作指令和镜头来操控。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/c_valenzuelab/status/2095639005974962554"><img src="https://pbs.twimg.com/amplify_video_thumb/2095638908885188610/img/ntt6q8oao34R_XTf?format=webp&amp;name=small" alt="蓝色玩具大脚车追红车" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=c_valenzuelab-962554&amp;lang=zh">蓝色玩具大脚车追红车</a></b><br><sub>Runway GWM Worlds 2 · @c_valenzuelab · 🔖 23</sub><br>这里播放的是蓝色玩具大脚车在低多边形后院赛道上追红车；原帖还有一段绿色史莱姆撞进仓库货架，两段都带 GWM Worlds 2 水印。Runway CEO 说先定义好世界，再用动作指令和镜头来操控。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

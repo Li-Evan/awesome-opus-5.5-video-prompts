@@ -1,6 +1,6 @@
 # CogVideoX
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/cogvideox.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=cogvideox&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/cogvideox.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=cogvideox&lang=zh)
 
 > 智谱开源的视频模型。1.5 版只有 5B；更早的 2B 更轻，但只能出 720x480、6 秒的视频。两者开省显存模式后普通显卡都能跑。更新的 CogVideoX-3 只能走 API，可以配音效。
 
@@ -359,7 +359,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="单图环绕秋日河畔小木屋" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=kijaidesign-484527&amp;lang=zh">单图环绕秋日河畔小木屋</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>一张金秋林间河畔小屋的静图，变成 8 秒竖屏环绕镜头。用 CogVideoX 1.5 图生视频加 DimensionX 环绕 LoRA 制作，底图是作者早前用 Lumina 生成的。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Kijaidesign/status/1857450536091484527"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1857450163788206081/pu/img/hsdPDhqefk7bcmA3?format=webp&amp;name=small" alt="单图环绕秋日河畔小木屋" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=kijaidesign-484527&amp;lang=zh">单图环绕秋日河畔小木屋</a></b><br><sub>CogVideoX 1.5 · @Kijaidesign · 🔖 178</sub><br>一张金秋林间河畔小屋的静图，变成 8 秒竖屏环绕镜头。用 CogVideoX 1.5 图生视频加 DimensionX 环绕 LoRA 制作，底图是作者早前用 Lumina 生成的。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -367,7 +367,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="微调出的压扁、崩塌和切开特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=risingsayak-893398&amp;lang=zh">微调出的压扁、崩塌和切开特效</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>作者用小数据集微调 CogVideoX 做特效：液压机压扁汉堡、刀切开红杯子露出蛋糕层，还有物体崩散和爆燃。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/RisingSayak/status/1884916047779893398"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1884914947278417920/pu/img/5UE-EMnHyd4gq5ar?format=webp&amp;name=small" alt="微调出的压扁、崩塌和切开特效" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=risingsayak-893398&amp;lang=zh">微调出的压扁、崩塌和切开特效</a></b><br><sub>CogVideoX · @RisingSayak · 🔖 57</sub><br>作者用小数据集微调 CogVideoX 做特效：液压机压扁汉堡、刀切开红杯子露出蛋糕层，还有物体崩散和爆燃。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -375,7 +375,7 @@ A panda, dressed in a small, red jacket and a tiny hat, sits on a wooden stool i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="粗糙草稿动画变成实拍质感画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ingi_erlingsson-746954&amp;lang=zh">粗糙草稿动画变成实拍质感画面</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>左边是在实拍素材上粗略摆出的动作草稿，右边是 NoiseWarp 配 CogVideoX 在 ComfyUI 里生成的结果：手、翻滚的汽车、水上的笑脸球都照着草稿动。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/ingi_erlingsson/status/1881751662135746954"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1881748995384430592/pu/img/Yz8XCDZmK5AY5wiv?format=webp&amp;name=small" alt="粗糙草稿动画变成实拍质感画面" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ingi_erlingsson-746954&amp;lang=zh">粗糙草稿动画变成实拍质感画面</a></b><br><sub>CogVideoX · @ingi_erlingsson · 🔖 33</sub><br>左边是在实拍素材上粗略摆出的动作草稿，右边是 NoiseWarp 配 CogVideoX 在 ComfyUI 里生成的结果：手、翻滚的汽车、水上的笑脸球都照着草稿动。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

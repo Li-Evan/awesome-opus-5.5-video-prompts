@@ -1,6 +1,6 @@
 # Amazon Nova Reel
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/nova-reel.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=nova-reel&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/nova-reel.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=nova-reel&lang=zh)
 
 > 亚马逊云在 2026 年 9 月 30 日让 Nova Reel 下线，现在调用会直接报错。
 
@@ -331,7 +331,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="虚构意面品牌广告《意面之城》" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-g87nawcszq0&amp;lang=zh">虚构意面品牌广告《意面之城》</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>阳光下一座用意面搭起来的山城，街上摆满肉丸，随后切到冒热气的大通心粉卷、一家人吃晚饭和虚构品牌 Cafaro 的包装盒。Amazon Ads 用 Nova Reel 做的广告示范。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=g87NaWcszq0"><img src="https://i.ytimg.com/vi/g87NaWcszq0/maxresdefault.jpg" alt="虚构意面品牌广告《意面之城》" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-g87nawcszq0&amp;lang=zh">虚构意面品牌广告《意面之城》</a></b><br><sub>Amazon Nova Reel 1.0 · @Amazon News</sub><br>阳光下一座用意面搭起来的山城，街上摆满肉丸，随后切到冒热气的大通心粉卷、一家人吃晚饭和虚构品牌 Cafaro 的包装盒。Amazon Ads 用 Nova Reel 做的广告示范。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -339,7 +339,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="一条提示词跟拍一匹孤狼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-rgfox8_5j18&amp;lang=zh">一条提示词跟拍一匹孤狼</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>同一匹毛尖泛银、琥珀色眼睛的狼，在金色光线下的森林和山坡上站立、喝水、趴着休息，全片约两分钟。AWS 用 Nova Reel 1.1 自动模式、一条提示词生成，展示角色跨镜头保持一致。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RGFOx8_5J18"><img src="https://i.ytimg.com/vi/RGFOx8_5J18/maxresdefault.jpg" alt="一条提示词跟拍一匹孤狼" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-rgfox8_5j18&amp;lang=zh">一条提示词跟拍一匹孤狼</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>同一匹毛尖泛银、琥珀色眼睛的狼，在金色光线下的森林和山坡上站立、喝水、趴着休息，全片约两分钟。AWS 用 Nova Reel 1.1 自动模式、一条提示词生成，展示角色跨镜头保持一致。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -347,7 +347,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=D1RoeVp8qJQ"><img src="https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg" alt="《Above Zero》冰川与企鹅" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-d1roevp8qjq&amp;lang=zh">《Above Zero》冰川与企鹅</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>阴天下的冰川高墙、深裂缝、崩落入海的冰面，最后一只企鹅独自站在浮冰上，像一段自然纪录片。AWS 用 Nova Reel 1.1 手动模式，每个镜头先用 Nova Canvas 出一张起始图。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=D1RoeVp8qJQ"><img src="https://i.ytimg.com/vi/D1RoeVp8qJQ/maxresdefault.jpg" alt="《Above Zero》冰川与企鹅" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-d1roevp8qjq&amp;lang=zh">《Above Zero》冰川与企鹅</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>阴天下的冰川高墙、深裂缝、崩落入海的冰面，最后一只企鹅独自站在浮冰上，像一段自然纪录片。AWS 用 Nova Reel 1.1 手动模式，每个镜头先用 Nova Canvas 出一张起始图。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -355,7 +355,7 @@ Slow dolly back shot revealing the entire poolside scene. Water ripples gently i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ"><img src="https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg" alt="浣熊在海底弹吉他" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-xut7tumv7yq&amp;lang=zh">浣熊在海底弹吉他</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>浣熊在水下凑近镜头，沙底躺着一把吉他，最后它抱着弹起来，橙红色的鱼从身边游过。AWS 称整条多镜头短片是 Nova Reel 1.1 自动模式只凭一句话排出来的。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XUt7TuMv7yQ"><img src="https://i.ytimg.com/vi/XUt7TuMv7yQ/maxresdefault.jpg" alt="浣熊在海底弹吉他" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-xut7tumv7yq&amp;lang=zh">浣熊在海底弹吉他</a></b><br><sub>Amazon Nova Reel 1.1 · @Amazon Web Services</sub><br>浣熊在水下凑近镜头，沙底躺着一把吉他，最后它抱着弹起来，橙红色的鱼从身边游过。AWS 称整条多镜头短片是 Nova Reel 1.1 自动模式只凭一句话排出来的。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

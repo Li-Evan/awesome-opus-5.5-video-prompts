@@ -1,6 +1,6 @@
 # Ovi
 
-[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/ovi.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=ovi)
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/ovi.md) · [Open in the gallery](https://li-evan.github.io/awesome-ai-video-prompts/?m=ovi)
 
 > Character.AI's open model that generates video and sound in one go from text or a first frame: lip-synced dialogue, sound effects and music, up to 10 seconds.
 
@@ -137,7 +137,7 @@ A young woman with light brown hair pulled into two buns with purple scrunchies,
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-864927">Tense two-shot at a foggy military camp</a></b><br><sub>Ovi 1.0 · @alexgnewmedia · 🔖 2</sub><br>A woman in a white sleeveless top and a man in a dark coat hold a tense exchange under floodlights in thick fog while soldiers move among vehicles behind them. It is one of the creator&#x27;s early Ovi tests, with dialogue and sound generated together with the picture.</td><td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819663377760330"><img src="https://pbs.twimg.com/amplify_video_thumb/1974815375633043457/img/lbULwj8fTlPdDKXp?format=webp&amp;name=small" alt="Weary knight murmurs on a misty forest path" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-760330">Weary knight murmurs on a misty forest path</a></b><br><sub>Ovi · @alexgnewmedia · ♥ 4</sub><br>An armored knight in a red cloak stands on a fog-bound woodland trail and speaks one quiet, weary line over matching forest ambience. The full Ovi prompt is posted.</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-864927">Tense two-shot at a foggy military camp</a></b><br><sub>Ovi 1.0 · @alexgnewmedia · 🔖 2</sub><br>A woman in a white sleeveless top and a man in a dark coat hold a tense exchange under floodlights in thick fog while soldiers move among vehicles behind them. It is one of the creator&#x27;s early Ovi tests, with dialogue and sound generated together with the picture.</td><td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819663377760330"><img src="https://pbs.twimg.com/amplify_video_thumb/1974815375633043457/img/lbULwj8fTlPdDKXp?format=webp&amp;name=small" alt="Weary knight murmurs on a misty forest path" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-760330">Weary knight murmurs on a misty forest path</a></b><br><sub>Ovi · @alexgnewmedia · ♥ 4</sub><br>An armored knight in a red cloak stands on a fog-bound woodland trail and speaks one quiet, weary line over matching forest ambience. The full Ovi prompt is posted.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -145,7 +145,7 @@ A young woman with light brown hair pulled into two buns with purple scrunchies,
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819655798657314"><img src="https://pbs.twimg.com/amplify_video_thumb/1974813227427962880/img/T500oysrVWiVeMki?format=webp&amp;name=small" alt="Woman in amber shades speaks on a street" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-657314">Woman in amber shades speaks on a street</a></b><br><sub>Ovi · @alexgnewmedia · 🔖 99</sub><br>A woman with wavy hair and a red jacket addresses the lens as it eases toward her on a sunny city street, with voice and picture generated together. The creator shared the prompt used with the open-source Ovi model.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819655798657314"><img src="https://pbs.twimg.com/amplify_video_thumb/1974813227427962880/img/T500oysrVWiVeMki?format=webp&amp;name=small" alt="Woman in amber shades speaks on a street" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-657314">Woman in amber shades speaks on a street</a></b><br><sub>Ovi · @alexgnewmedia · 🔖 99</sub><br>A woman with wavy hair and a red jacket addresses the lens as it eases toward her on a sunny city street, with voice and picture generated together. The creator shared the prompt used with the open-source Ovi model.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

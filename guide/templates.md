@@ -37,7 +37,7 @@ Twenty-four fill-in templates for the jobs people actually make videos for. Repl
 
 One 8-second shot that makes a single product look expensive.
 
-Good fits: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=product-hero)
+Good fits: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=product-hero)
 
 ```text
 Macro close-up of [product, material and colour] standing on [surface] in a [dark / bright] studio.
@@ -55,7 +55,7 @@ Sound: a low swell, then one crisp [click / pour / snap] on the final frame.
 
 A complete small ad with a hook, a use moment and a payoff.
 
-Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Wan](../models/wan.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=product-ad-15s)
+Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Wan](../models/wan.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=product-ad-15s)
 
 ```text
 15-second vertical ad for [product] aimed at [audience]. Same product and colours in every shot.
@@ -74,7 +74,7 @@ Voiceover, friendly and unhurried: "[one line under 12 words]". Light music, no 
 
 Satisfying close-ups where the sound does half the work.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=food-asmr)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=food-asmr)
 
 ```text
 Extreme macro of [food] on a [board / pan / plate]. A [knife / spoon / hand] slowly [cuts / pours / breaks] it.
@@ -91,7 +91,7 @@ Audio: crisp, close-miked [crunch / sizzle / pour] sounds only. No music, no voi
 
 A lookbook that feels like a magazine shoot in motion.
 
-Good fits: [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Veo](../models/veo.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=fashion-film)
+Good fits: [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Veo](../models/veo.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=fashion-film)
 
 ```text
 A model in [outfit, fabric and colour] walks through [location] at [time of day].
@@ -108,7 +108,7 @@ Ambient sound of [place] and a slow, minimal beat.
 
 A casual phone-style recommendation that does not feel like an ad.
 
-Good fits: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Grok Imagine](../models/grok-imagine.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=ugc-testimonial)
+Good fits: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Grok Imagine](../models/grok-imagine.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=ugc-testimonial)
 
 ```text
 Vertical phone selfie video. [Person: age, hair, casual clothes] sits in [everyday place], natural window light,
@@ -125,7 +125,7 @@ Small natural gestures, one quick glance at the product. Room tone only, no musi
 
 A vox pop with a question, an unexpected answer and a reaction.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Gemini Omni](../models/gemini-omni.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=street-interview)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Gemini Omni](../models/gemini-omni.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=street-interview)
 
 ```text
 Street interview on [busy place] at [time]. Handheld camera, shallow depth of field, a microphone enters frame.
@@ -142,7 +142,7 @@ The interviewer laughs softly. Audio: traffic and crowd, clear voices, no music.
 
 A short scene with tension carried by faces and two lines.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=dialogue-scene)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=dialogue-scene)
 
 ```text
 [Setting, time, weather]. [Character A: face, clothes] and [Character B: face, clothes] sit [facing / side by side].
@@ -160,7 +160,7 @@ Restrained acting, soft practical lights, [ambient sound]. No music until the la
 
 A trailer that builds from quiet to loud with one recurring character.
 
-Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Wan](../models/wan.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=trailer-30s)
+Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Wan](../models/wan.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=trailer-30s)
 
 ```text
 30-second trailer for an original [genre] film. Protagonist in every shot: [face, hair, clothing, one odd detail].
@@ -178,7 +178,7 @@ Score: low drone rising into percussion. Consistent [colour palette] throughout.
 
 One continuous flight that travels through several spaces.
 
-Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Veo](../models/veo.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=one-take-tour)
+Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Veo](../models/veo.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=one-take-tour)
 
 ```text
 One continuous FPV drone shot, no cuts. Start on [opening detail], pull back and fly through [doorway / window]
@@ -195,7 +195,7 @@ Sound: wind that changes as we move between spaces.
 
 A readable chase where the geography stays clear.
 
-Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=chase)
+Good fits: [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=chase)
 
 ```text
 [Runner] is chased by [pursuer] through [location with obstacles]. Screen direction: always left to right.
@@ -212,7 +212,7 @@ Handheld energy, motion blur, footsteps and impacts in sync.
 
 Turn image A into image B with a visible in-between.
 
-Good fits: [Kling](../models/kling.md) · [Vidu](../models/vidu.md) · [Veo](../models/veo.md) · [PixVerse](../models/pixverse.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=transformation)
+Good fits: [Kling](../models/kling.md) · [Vidu](../models/vidu.md) · [Veo](../models/veo.md) · [PixVerse](../models/pixverse.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=transformation)
 
 ```text
 First frame: [your image A]. Last frame: [your image B].
@@ -229,7 +229,7 @@ A rising shimmer sound that lands exactly when the change completes.
 
 A hand-drawn style fight with original characters.
 
-Good fits: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=anime-fight)
+Good fits: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=anime-fight)
 
 ```text
 Hand-drawn anime, bold line art, limited-animation timing with sharp smears. Two original characters:
@@ -246,7 +246,7 @@ Shot 3: slow motion as [attack] passes close to a face. Shot 4: both land back t
 
 A warm, handmade little story in three beats.
 
-Good fits: [Veo](../models/veo.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [PixVerse](../models/pixverse.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=clay-short)
+Good fits: [Veo](../models/veo.md) · [Hailuo (MiniMax H3)](../models/hailuo.md) · [PixVerse](../models/pixverse.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=clay-short)
 
 ```text
 Stop-motion claymation with visible fingerprints in the clay and a slightly choppy 12 fps feel.
@@ -263,7 +263,7 @@ Soft studio light, miniature depth of field, playful plucked-string music and sq
 
 A single wildlife behaviour with calm narration.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=nature-doc)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=nature-doc)
 
 ```text
 Nature documentary. Telephoto shot of [animal] in [habitat] at dawn, breath visible in cold air.
@@ -280,7 +280,7 @@ Audio: wind, distant birds, the animal's movement; no music.
 
 Cuts that land on your own track.
 
-Good fits: [Seedance](../models/seedance.md) · [Wan](../models/wan.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=music-video)
+Good fits: [Seedance](../models/seedance.md) · [Wan](../models/wan.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=music-video)
 
 ```text
 Music video for [Audio 1], [genre] at [tempo] BPM. Performer: [look] (from [Image 1]).
@@ -296,7 +296,7 @@ Palette: [two colours]. Keep the performer's face and outfit identical in every 
 
 Subtle motion from one picture without changing it.
 
-Good fits: [Midjourney Video](../models/midjourney-video.md) · [Grok Imagine](../models/grok-imagine.md) · [Kling](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=animate-still)
+Good fits: [Midjourney Video](../models/midjourney-video.md) · [Grok Imagine](../models/grok-imagine.md) · [Kling](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=animate-still)
 
 ```text
 Animate the image. Only these things move: [hair and clothes in a light breeze], [steam / clouds / water],
@@ -312,7 +312,7 @@ Camera: very slow push-in. Loop-friendly: end close to where it began.
 
 Keep one face, outfit and prop consistent through a short story.
 
-Good fits: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [HappyHorse](../models/happyhorse.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=character-refs)
+Good fits: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [HappyHorse](../models/happyhorse.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=character-refs)
 
 ```text
 [Image 1] is [name], keep face, hair and outfit identical. [Image 2] is the [prop]. [Image 3] is the [location].
@@ -328,7 +328,7 @@ Scene 3: wide shot, [name] walks away holding it. Same colour grade and lens thr
 
 Turn a phone clip into another look while keeping the performance.
 
-Good fits: [Luma Ray](../models/luma-ray.md) · [Runway](../models/runway.md) · [Wan](../models/wan.md) · [Gemini Omni](../models/gemini-omni.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=restyle)
+Good fits: [Luma Ray](../models/luma-ray.md) · [Runway](../models/runway.md) · [Wan](../models/wan.md) · [Gemini Omni](../models/gemini-omni.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=restyle)
 
 ```text
 Restyle the input video as [target look: watercolor animation / claymation / 1970s film / snowy night].
@@ -344,7 +344,7 @@ Keep the same people, actions, timing and camera movement. Change [surfaces, lig
 
 A 30-second launch video drawn entirely with code, easy to revise.
 
-Good fits: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=saas-launch)
+Good fits: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=saas-launch)
 
 ```text
 Make a 30-second 1920x1080 launch video for [product] with HyperFrames (or Remotion). Use my real assets in
@@ -360,7 +360,7 @@ call to action (24-30s). Show me one still per scene before animating. Make visu
 
 A diagram-driven explainer where every element is accurate.
 
-Good fits: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=explainer-code)
+Good fits: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=explainer-code)
 
 ```text
 Explain [topic] to [audience] in a 60-second animation (Manim or HTML canvas). First write the script and
@@ -376,7 +376,7 @@ keep labels on screen long enough to read. Add a calm voiceover with TTS and bur
 
 Words that move with your song, frame-accurate.
 
-Good fits: [Claude Opus](../models/claude-opus.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=lyric-kinetic)
+Good fits: [Claude Opus](../models/claude-opus.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=lyric-kinetic)
 
 ```text
 Build a lyric video for ./song.mp3 with Remotion, 1080x1920. Transcribe with word-level timestamps, show one line
@@ -392,7 +392,7 @@ Palette [two colours], font [name]. Render stills at three beats for me to appro
 
 A retro trailer for a game that does not exist yet.
 
-Good fits: [Claude Opus](../models/claude-opus.md) · [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=pixel-game)
+Good fits: [Claude Opus](../models/claude-opus.md) · [Seedance](../models/seedance.md) · [Kling](../models/kling.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=pixel-game)
 
 ```text
 16-bit pixel art trailer for an original game called [name]. Hero: [sprite description].
@@ -408,7 +408,7 @@ a level-up burst; end card with the logo. Crisp pixels, limited palette, chiptun
 
 A calm, real-estate quality tour of a space.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=interior-walkthrough)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=interior-walkthrough)
 
 ```text
 Slow gimbal walk through [building type] designed in [style], [materials]. Enter from [entry], pass [room],
@@ -424,7 +424,7 @@ No people. Soft room tone and distant [outdoor sound].
 
 One unsettling shot that pays off in the last second.
 
-Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Real examples](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=horror-tension)
+Good fits: [Veo](../models/veo.md) · [Kling](../models/kling.md) · [Seedance](../models/seedance.md) · [Real examples](https://li-evan.github.io/awesome-ai-video-prompts/?tp=horror-tension)
 
 ```text
 Locked-off shot of [ordinary place] at night, one practical light. [Person] does [mundane action].

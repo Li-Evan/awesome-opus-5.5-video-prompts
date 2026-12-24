@@ -1,6 +1,6 @@
 # MovieRoll
 
-[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/movieroll.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=movieroll)
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/movieroll.md) · [Open in the gallery](https://li-evan.github.io/awesome-ai-video-prompts/?m=movieroll)
 
 > Tencent Hunyuan's open model for long video. It makes clips up to a minute at 480p from text or an image, and a list of prompts can walk a scene through several events.
 
@@ -48,7 +48,7 @@ The license does not apply in the EU, UK or South Korea. MovieRoll-Distilled can
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=linbin46984-589142">MovieRoll Shows Minute-Long Continuous Video</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>A woman on a studio set performs six actions across one continuous minute and ends by raising a MovieRoll sign, followed by method diagrams, grids of Base and Distilled clips and side-by-side tests against other long-video methods. Co-author Bin Lin posted the reel with the Peking University and Tencent Hunyuan release, and most footage is sped up 2.5x to 4x.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=linbin46984-589142">MovieRoll Shows Minute-Long Continuous Video</a></b><br><sub>MovieRoll Base / Distilled · @LinBin46984 · 🔖 12</sub><br>A woman on a studio set performs six actions across one continuous minute and ends by raising a MovieRoll sign, followed by method diagrams, grids of Base and Distilled clips and side-by-side tests against other long-video methods. Co-author Bin Lin posted the reel with the Peking University and Tencent Hunyuan release, and most footage is sped up 2.5x to 4x.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

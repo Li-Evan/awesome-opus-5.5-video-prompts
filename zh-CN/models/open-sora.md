@@ -1,6 +1,6 @@
 # Open-Sora
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/open-sora.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=open-sora&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/open-sora.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=open-sora&lang=zh)
 
 > 潞晨科技开源的 11B 模型，支持文生和图生视频，训练代码一起公开。2025 年 3 月之后没有再出新模型。
 
@@ -302,7 +302,7 @@ In a flash of lightning, a wizard appeared from thin air, his long robes billowi
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195&amp;lang=zh">Open-Sora 1.2 混剪：野生动物、人像、霓虹城市</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>带水印的演示混剪：日落湖面、赤色海崖、老虎和小狗等动物、古装人像、3D 风的卷发女孩、霓虹城市、废墟高楼和林中的装甲人影。字卡依次点出任意画幅、720p、人像稳定等卖点，结尾给出 GitHub 地址。</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="提示词字卡配 Open-Sora 1.0 风景短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788&amp;lang=zh">提示词字卡配 Open-Sora 1.0 风景短片</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>片子先用字卡打出提示词，再放生成结果：俯拍的礁石海岸、瀑布、雪谷上空的热气球、向日葵田、星空下的湖和夜晚车流。潞晨科技把它作为 Open-Sora 的生成效果发布，模型权重放在 GitHub 上。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yangyou1991-877195&amp;lang=zh">Open-Sora 1.2 混剪：野生动物、人像、霓虹城市</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>带水印的演示混剪：日落湖面、赤色海崖、老虎和小狗等动物、古装人像、3D 风的卷发女孩、霓虹城市、废墟高楼和林中的装甲人影。字卡依次点出任意画幅、720p、人像稳定等卖点，结尾给出 GitHub 地址。</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="提示词字卡配 Open-Sora 1.0 风景短片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=hpcaitech-961788&amp;lang=zh">提示词字卡配 Open-Sora 1.0 风景短片</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>片子先用字卡打出提示词，再放生成结果：俯拍的礁石海岸、瀑布、雪谷上空的热气球、向日葵田、星空下的湖和夜晚车流。潞晨科技把它作为 Open-Sora 的生成效果发布，模型权重放在 GitHub 上。</td><td width="33%"></td>
 </tr>
 </table>
 

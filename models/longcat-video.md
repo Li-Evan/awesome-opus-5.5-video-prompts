@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/longcat-video.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=longcat-video)
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/longcat-video.md) · [Open in the gallery](https://li-evan.github.io/awesome-ai-video-prompts/?m=longcat-video)
 
 > Meituan's open 13.6B video model turns text or an image into video and keeps extending clips for minutes. Its Avatar checkpoints make a character talk or sing to audio you supply.
 
@@ -152,7 +152,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video launch: a four-minute night drive" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-763838">LongCat-Video launch: a four-minute night drive</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>From Meituan&#x27;s post open-sourcing LongCat-Video: one continuous take of more than four minutes drives forward through night traffic, past lit towers, trees and street lamps with the moon overhead. The post presents a 13.6B base model that handles text-to-video, image-to-video and video continuation.</td><td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/2000929976917615040"><img src="https://pbs.twimg.com/amplify_video_thumb/2000928312307408898/img/wmNuK1GZge7N-QwF?format=webp&amp;name=small" alt="LongCat avatar launch: singing, talking and selling" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-615040">LongCat avatar launch: singing, talking and selling</a></b><br><sub>LongCat-Video Avatar · @Meituan_LongCat · 🔖 167</sub><br>A night-time singer, a talk-show host and a kitchen presenter perform in turn, each under a caption naming a skill. Meituan used the reel to release LongCat-Video-Avatar, an audio-driven model aimed at long videos.</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video launch: a four-minute night drive" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-763838">LongCat-Video launch: a four-minute night drive</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>From Meituan&#x27;s post open-sourcing LongCat-Video: one continuous take of more than four minutes drives forward through night traffic, past lit towers, trees and street lamps with the moon overhead. The post presents a 13.6B base model that handles text-to-video, image-to-video and video continuation.</td><td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/2000929976917615040"><img src="https://pbs.twimg.com/amplify_video_thumb/2000928312307408898/img/wmNuK1GZge7N-QwF?format=webp&amp;name=small" alt="LongCat avatar launch: singing, talking and selling" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-615040">LongCat avatar launch: singing, talking and selling</a></b><br><sub>LongCat-Video Avatar · @Meituan_LongCat · 🔖 167</sub><br>A night-time singer, a talk-show host and a kitchen presenter perform in turn, each under a caption naming a skill. Meituan used the reel to release LongCat-Video-Avatar, an audio-driven model aimed at long videos.</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -160,7 +160,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=linoy_tsaban-350157">Three caricature portraits trade lines about a cat</a></b><br><sub>LongCat-Video Avatar 1.6 · @linoy_tsaban · 🔖 18</sub><br>Three exaggerated portraits (a curly-haired man with a mustache, a cat-headed woman and a bald man with a giant white mustache) take turns speaking short lines about a missing cat while the others dim. The creator made the portraits with a Krea 2 LoRA and the voices with Drama 3, then animated them with LongCat-Video-Avatar 1.6.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=linoy_tsaban-350157">Three caricature portraits trade lines about a cat</a></b><br><sub>LongCat-Video Avatar 1.6 · @linoy_tsaban · 🔖 18</sub><br>Three exaggerated portraits (a curly-haired man with a mustache, a cat-headed woman and a bald man with a giant white mustache) take turns speaking short lines about a missing cat while the others dim. The creator made the portraits with a Krea 2 LoRA and the voices with Drama 3, then animated them with LongCat-Video-Avatar 1.6.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -168,7 +168,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=victormustar-412356">Sloth, woman and anglerfish speak from still images</a></b><br><sub>LongCat-Video Avatar 1.6 · @victormustar · 🔖 141</sub><br>A sloth in a velvet jacket, a young woman with braids and a fish-faced diver talk with matching mouth movements. The creator built a Hugging Face Space where LongCat Avatar 1.6 turns an image plus audio into a talking clip.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=victormustar-412356">Sloth, woman and anglerfish speak from still images</a></b><br><sub>LongCat-Video Avatar 1.6 · @victormustar · 🔖 141</sub><br>A sloth in a velvet jacket, a young woman with braids and a fish-faced diver talk with matching mouth movements. The creator built a Hugging Face Space where LongCat Avatar 1.6 turns an image plus audio into a talking clip.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -176,7 +176,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/LatentSpacer/status/2123340773852615150"><img src="https://pbs.twimg.com/amplify_video_thumb/2123340637940445184/img/mtSuMOTpdasOT9TE?format=webp&amp;name=small" alt="Chimp radio host explains LongCat Avatar" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=latentspacer-615150">Chimp radio host explains LongCat Avatar</a></b><br><sub>LongCat-Video Avatar 1.6 · @LatentSpacer · 🔖 98</sub><br>A chimpanzee radio host in headphones runs a late-night call-in show about talking pictures, patching in two chimp callers while diagrams of the model&#x27;s inputs and chained segments appear beside him. The creator ported LongCat Video Avatar 1.6 to ComfyUI and drove the talking head from a start image, a prompt and speech.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/LatentSpacer/status/2123340773852615150"><img src="https://pbs.twimg.com/amplify_video_thumb/2123340637940445184/img/mtSuMOTpdasOT9TE?format=webp&amp;name=small" alt="Chimp radio host explains LongCat Avatar" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=latentspacer-615150">Chimp radio host explains LongCat Avatar</a></b><br><sub>LongCat-Video Avatar 1.6 · @LatentSpacer · 🔖 98</sub><br>A chimpanzee radio host in headphones runs a late-night call-in show about talking pictures, patching in two chimp callers while diagrams of the model&#x27;s inputs and chained segments appear beside him. The creator ported LongCat Video Avatar 1.6 to ComfyUI and drove the talking head from a start image, a prompt and speech.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -184,7 +184,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pu-pxj58kF4"><img src="https://i.ytimg.com/vi/pu-pxj58kF4/maxresdefault.jpg" alt="AI lounge singer performs a full song" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-pu-pxj58kf4">AI lounge singer performs a full song</a></b><br><sub>LongCat-Video Avatar 1.6 · @Donny M</sub><br>A blonde AI singer in glasses performs in a candle-lit lounge through a song of nearly five minutes, switching between leaning by a piano, sitting with a handheld mic and standing at a mic stand. The creator says LongCat Avatar 1.6 in Wan2GP built it from five stills and the isolated vocal, rendered in pieces joined at pauses, with candle flicker added afterwards.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pu-pxj58kF4"><img src="https://i.ytimg.com/vi/pu-pxj58kF4/maxresdefault.jpg" alt="AI lounge singer performs a full song" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-pu-pxj58kf4">AI lounge singer performs a full song</a></b><br><sub>LongCat-Video Avatar 1.6 · @Donny M</sub><br>A blonde AI singer in glasses performs in a candle-lit lounge through a song of nearly five minutes, switching between leaning by a piano, sitting with a handheld mic and standing at a mic stand. The creator says LongCat Avatar 1.6 in Wan2GP built it from five stills and the isolated vocal, rendered in pieces joined at pauses, with candle flicker added afterwards.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -192,7 +192,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Meituan_LongCat/status/2059998123674452350"><img src="https://pbs.twimg.com/amplify_video_thumb/2059913450059681793/img/FYQT1zmZHA7H3UOk?format=webp&amp;name=small" alt="Kitten sulks when its owner gets home late" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-452350">Kitten sulks when its owner gets home late</a></b><br><sub>LongCat-Video Avatar 1.5 · @Meituan_LongCat · 🔖 2</sub><br>A fluffy orange kitten speaks to camera under a point-of-view caption about coming home late, then a card asks what you will do next. It is Meituan&#x27;s maker demo for LongCat-Video-Avatar 1.5.</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Meituan_LongCat/status/2059998123674452350"><img src="https://pbs.twimg.com/amplify_video_thumb/2059913450059681793/img/FYQT1zmZHA7H3UOk?format=webp&amp;name=small" alt="Kitten sulks when its owner gets home late" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-452350">Kitten sulks when its owner gets home late</a></b><br><sub>LongCat-Video Avatar 1.5 · @Meituan_LongCat · 🔖 2</sub><br>A fluffy orange kitten speaks to camera under a point-of-view caption about coming home late, then a card asks what you will do next. It is Meituan&#x27;s maker demo for LongCat-Video-Avatar 1.5.</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

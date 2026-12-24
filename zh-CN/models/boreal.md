@@ -1,6 +1,6 @@
 # Boreal
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/boreal.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=boreal&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/boreal.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=boreal&lang=zh)
 
 > Creatify 主打广告的视频模型，在 MiniMax H3 上做后训练。按文字、首尾帧或参考素材生成 1–15 秒有声视频。
 
@@ -81,7 +81,7 @@ Smooth continuous dolly push-in toward <detail>, visible parallax, the product i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345755590644058"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="Creatify 用广告助手做的 Boreal-H3 发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-644058&amp;lang=zh">Creatify 用广告助手做的 Boreal-H3 发布片</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 180</sub><br>46 秒发布片，穿插文字说明：翼装俯冲、水花里的香水瓶、漂移的红色跑车、用平铺产品图做出的运动紧身裤广告、拆成一层层零件的相机镜头、厨房里同一个年轻人的几个镜头、一栋楼从白天到夜晚。快结束时放出和广告助手的对话界面，说整片是它做的，最后一张字卡请观众自己来试。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345755590644058"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345684694331392/img/b81cV-6i8qv-glxa?format=webp&amp;name=small" alt="Creatify 用广告助手做的 Boreal-H3 发布片" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=creatify_labs-644058&amp;lang=zh">Creatify 用广告助手做的 Boreal-H3 发布片</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 180</sub><br>46 秒发布片，穿插文字说明：翼装俯冲、水花里的香水瓶、漂移的红色跑车、用平铺产品图做出的运动紧身裤广告、拆成一层层零件的相机镜头、厨房里同一个年轻人的几个镜头、一栋楼从白天到夜晚。快结束时放出和广告助手的对话界面，说整片是它做的，最后一张字卡请观众自己来试。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -89,7 +89,7 @@ Smooth continuous dolly push-in toward <detail>, visible parallax, the product i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345835211030741"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v?format=webp&amp;name=small" alt="穿翼装跳崖，落地吃热狗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-030741&amp;lang=zh">穿翼装跳崖，落地吃热狗</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 5</sub><br>14 秒一镜到底：男子穿翼装跳下悬崖，贴着海面从帆船和游艇中间飞过，落在热闹的沙滩上，走到小推车旁拿起热狗就咬。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2105345835211030741"><img src="https://pbs.twimg.com/amplify_video_thumb/2105345792877948928/img/1zeNYMmayCtNbU2v?format=webp&amp;name=small" alt="穿翼装跳崖，落地吃热狗" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=creatify_labs-030741&amp;lang=zh">穿翼装跳崖，落地吃热狗</a></b><br><sub>Boreal H3 · @Creatify_Labs · 🔖 5</sub><br>14 秒一镜到底：男子穿翼装跳下悬崖，贴着海面从帆船和游艇中间飞过，落在热闹的沙滩上，走到小推车旁拿起热狗就咬。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -97,7 +97,7 @@ Smooth continuous dolly push-in toward <detail>, visible parallax, the product i
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2100366073644433875"><img src="https://pbs.twimg.com/amplify_video_thumb/2100365724044943360/img/pKhDS3iRP3YQMh61?format=webp&amp;name=small" alt="穿蓝外套的小鸭子出门闯世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=creatify_labs-433875&amp;lang=zh">穿蓝外套的小鸭子出门闯世界</a></b><br><sub>Boreal · @Creatify_Labs · 🔖 4</sub><br>穿蓝色小外套的小鸭子从窗台出发，坐进藤篮，沿土路摇摇摆摆经过一个背包，又划着小盆穿过池塘，最后在餐馆里啃起长薯条。官方用 Boreal 生成。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Creatify_Labs/status/2100366073644433875"><img src="https://pbs.twimg.com/amplify_video_thumb/2100365724044943360/img/pKhDS3iRP3YQMh61?format=webp&amp;name=small" alt="穿蓝外套的小鸭子出门闯世界" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=creatify_labs-433875&amp;lang=zh">穿蓝外套的小鸭子出门闯世界</a></b><br><sub>Boreal · @Creatify_Labs · 🔖 4</sub><br>穿蓝色小外套的小鸭子从窗台出发，坐进藤篮，沿土路摇摇摆摆经过一个背包，又划着小盆穿过池塘，最后在餐馆里啃起长薯条。官方用 Boreal 生成。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

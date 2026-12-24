@@ -1,6 +1,6 @@
 # Lucy
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/lucy.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=lucy&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/lucy.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=lucy&lang=zh)
 
 > Decart 的实时改视频模型。打字说要换什么、加什么、改成什么风格（可附参考图），它直接改实时的 720p 画面。
 
@@ -448,7 +448,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/semihdev/status/2085696841782374609"><img src="https://pbs.twimg.com/amplify_video_thumb/2085696441842823169/img/yBtVyFR3T8qzQ_K6?format=webp&amp;name=small" alt="手指框出一张 3D 动画脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=semihdev-374609&amp;lang=zh">手指框出一张 3D 动画脸</a></b><br><sub>Lucy 2.5 · @semihdev · 🔖 117</sub><br>对着摄像头用手指比出取景框，只有框里的部分变成 3D 动画电影角色，表情实时跟着走。作者 Semih Kışlar 用一个开源的手指取景框应用试玩了 fal 上的 Lucy 2.5。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/semihdev/status/2085696841782374609"><img src="https://pbs.twimg.com/amplify_video_thumb/2085696441842823169/img/yBtVyFR3T8qzQ_K6?format=webp&amp;name=small" alt="手指框出一张 3D 动画脸" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=semihdev-374609&amp;lang=zh">手指框出一张 3D 动画脸</a></b><br><sub>Lucy 2.5 · @semihdev · 🔖 117</sub><br>对着摄像头用手指比出取景框，只有框里的部分变成 3D 动画电影角色，表情实时跟着走。作者 Semih Kışlar 用一个开源的手指取景框应用试玩了 fal 上的 Lucy 2.5。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -456,7 +456,7 @@ Add a wide-brimmed straw hat to the person's head
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Yokohara_h/status/2078133805320380672"><img src="https://pbs.twimg.com/amplify_video_thumb/2078132946201100288/img/JXTU2qNDydQntQIq?format=webp&amp;name=small" alt="一张图，摄像头前秒变虚拟主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yokohara_h-380672&amp;lang=zh">一张图，摄像头前秒变虚拟主播</a></b><br><sub>Lucy 2.5 · @Yokohara_h · 🔖 2.4k</sub><br>摄像头里的人实时变成棕发动漫少女，又变成写实的年轻女子，角落小窗保留原始画面。作者试用 Lucy 2.5 Realtime，只给一张图，延迟很低。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Yokohara_h/status/2078133805320380672"><img src="https://pbs.twimg.com/amplify_video_thumb/2078132946201100288/img/JXTU2qNDydQntQIq?format=webp&amp;name=small" alt="一张图，摄像头前秒变虚拟主播" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yokohara_h-380672&amp;lang=zh">一张图，摄像头前秒变虚拟主播</a></b><br><sub>Lucy 2.5 · @Yokohara_h · 🔖 2.4k</sub><br>摄像头里的人实时变成棕发动漫少女，又变成写实的年轻女子，角落小窗保留原始画面。作者试用 Lucy 2.5 Realtime，只给一张图，延迟很低。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

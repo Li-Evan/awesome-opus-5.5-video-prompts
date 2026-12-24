@@ -1,6 +1,6 @@
 # Ovi
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/ovi.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=ovi&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/ovi.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=ovi&lang=zh)
 
 > Character.AI 开源的音视频模型：给一段文字或一张首帧图，画面和声音一起生成，有对口型的台词、音效和配乐，最长 10 秒。
 
@@ -202,7 +202,7 @@ A young woman with light brown hair pulled into two buns with purple scrunchies,
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-864927&amp;lang=zh">雾夜军营里的紧张双人对话</a></b><br><sub>Ovi 1.0 · @alexgnewmedia · 🔖 2</sub><br>探照灯和浓雾里，穿白色无袖上衣的女子与深色大衣男子紧张地对话，身后士兵在车辆间走动。这是作者早期的 Ovi 测试片段之一，对白和音效与画面一起生成。</td><td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819663377760330"><img src="https://pbs.twimg.com/amplify_video_thumb/1974815375633043457/img/lbULwj8fTlPdDKXp?format=webp&amp;name=small" alt="迷雾林间低声独白的疲惫骑士" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-760330&amp;lang=zh">迷雾林间低声独白的疲惫骑士</a></b><br><sub>Ovi · @alexgnewmedia · ♥ 4</sub><br>披红斗篷的盔甲骑士站在雾气弥漫的林间小路上，低声说出一句疲惫的独白，林中声响同步出现。完整的 Ovi 提示词已公开。</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-864927&amp;lang=zh">雾夜军营里的紧张双人对话</a></b><br><sub>Ovi 1.0 · @alexgnewmedia · 🔖 2</sub><br>探照灯和浓雾里，穿白色无袖上衣的女子与深色大衣男子紧张地对话，身后士兵在车辆间走动。这是作者早期的 Ovi 测试片段之一，对白和音效与画面一起生成。</td><td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819663377760330"><img src="https://pbs.twimg.com/amplify_video_thumb/1974815375633043457/img/lbULwj8fTlPdDKXp?format=webp&amp;name=small" alt="迷雾林间低声独白的疲惫骑士" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-760330&amp;lang=zh">迷雾林间低声独白的疲惫骑士</a></b><br><sub>Ovi · @alexgnewmedia · ♥ 4</sub><br>披红斗篷的盔甲骑士站在雾气弥漫的林间小路上，低声说出一句疲惫的独白，林中声响同步出现。完整的 Ovi 提示词已公开。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -210,7 +210,7 @@ A young woman with light brown hair pulled into two buns with purple scrunchies,
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819655798657314"><img src="https://pbs.twimg.com/amplify_video_thumb/1974813227427962880/img/T500oysrVWiVeMki?format=webp&amp;name=small" alt="街头戴琥珀墨镜的女子对镜开口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=alexgnewmedia-657314&amp;lang=zh">街头戴琥珀墨镜的女子对镜开口</a></b><br><sub>Ovi · @alexgnewmedia · 🔖 99</sub><br>戴琥珀色墨镜、穿红外套的卷发女子在阳光街头对着缓缓推近的镜头说话，画面和人声一起生成。作者公开了在开源模型 Ovi 上用的提示词。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/alexgnewmedia/status/1974819655798657314"><img src="https://pbs.twimg.com/amplify_video_thumb/1974813227427962880/img/T500oysrVWiVeMki?format=webp&amp;name=small" alt="街头戴琥珀墨镜的女子对镜开口" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=alexgnewmedia-657314&amp;lang=zh">街头戴琥珀墨镜的女子对镜开口</a></b><br><sub>Ovi · @alexgnewmedia · 🔖 99</sub><br>戴琥珀色墨镜、穿红外套的卷发女子在阳光街头对着缓缓推近的镜头说话，画面和人声一起生成。作者公开了在开源模型 Ovi 上用的提示词。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

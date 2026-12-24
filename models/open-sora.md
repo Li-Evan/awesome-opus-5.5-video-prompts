@@ -1,6 +1,6 @@
 # Open-Sora
 
-[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/open-sora.md) · [Open in the gallery](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=open-sora)
+[← All models](../README.md) · **English** · [简体中文](../zh-CN/models/open-sora.md) · [Open in the gallery](https://li-evan.github.io/awesome-ai-video-prompts/?m=open-sora)
 
 > An open 11B model for text-to-video and image-to-video, released with its training code. No new model has come out since March 2025.
 
@@ -198,7 +198,7 @@ Prompt switching with |segment| markers: the car is repeated word for word while
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yangyou1991-877195">Open-Sora 1.2 reel: wildlife, portraits, neon city</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>A watermarked demo montage moves from a sunset lake and red sea cliffs to animals, period portraits, a 3D-style curly-haired girl, a neon city, ruined towers and an armored figure in a forest. Title cards call out any aspect ratio, 720p and stable portraits, then end on the GitHub link.</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="Prompt cards reveal Open-Sora 1.0 landscape clips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=hpcaitech-961788">Prompt cards reveal Open-Sora 1.0 landscape clips</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>Title cards type out prompts and then show the results: a rocky coast from above, a waterfall, hot air balloons over a snowy valley, sunflowers, a starry lake and night traffic. HPC-AI Tech posted it as Open-Sora&#x27;s generation results, with the model weights offered on GitHub.</td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yangyou1991-877195">Open-Sora 1.2 reel: wildlife, portraits, neon city</a></b><br><sub>Open-Sora 1.2 · @YangYou1991 · 🔖 12</sub><br>A watermarked demo montage moves from a sunset lake and red sea cliffs to animals, period portraits, a 3D-style curly-haired girl, a neon city, ruined towers and an armored figure in a forest. Title cards call out any aspect ratio, 720p and stable portraits, then end on the GitHub link.</td><td width="33%" valign="top"><a href="https://x.com/HPCAITech/status/1769905493684961788"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1769904895745052672/pu/img/FXmpyh-xjHti8Hjg?format=webp&amp;name=small" alt="Prompt cards reveal Open-Sora 1.0 landscape clips" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=hpcaitech-961788">Prompt cards reveal Open-Sora 1.0 landscape clips</a></b><br><sub>Open-Sora 1.0 · @HPCAITech · 🔖 3</sub><br>Title cards type out prompts and then show the results: a rocky coast from above, a waterfall, hot air balloons over a snowy valley, sunflowers, a starry lake and night traffic. HPC-AI Tech posted it as Open-Sora&#x27;s generation results, with the model weights offered on GitHub.</td><td width="33%"></td>
 </tr>
 </table>
 

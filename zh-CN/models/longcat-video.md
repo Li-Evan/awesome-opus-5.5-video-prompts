@@ -1,6 +1,6 @@
 # LongCat-Video
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/longcat-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=longcat-video&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/longcat-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=longcat-video&lang=zh)
 
 > 美团开源的 136 亿参数视频模型：用文字或图片生成视频，还能一段段往下接，接到几分钟。另有 Avatar 版，给一段声音就能让人物说话或唱歌。
 
@@ -224,7 +224,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video 发布：四分多钟的夜间行车长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-763838&amp;lang=zh">LongCat-Video 发布：四分多钟的夜间行车长镜头</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>美团开源 LongCat-Video 时放出的一段四分多钟长镜头：车辆视角在夜间车流里一路向前，两旁是亮灯的高楼、树木和路灯，天上挂着月亮。帖子介绍这是一个支持文生视频、图生视频和视频续写的 13.6B 基础模型。</td><td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/2000929976917615040"><img src="https://pbs.twimg.com/amplify_video_thumb/2000928312307408898/img/wmNuK1GZge7N-QwF?format=webp&amp;name=small" alt="LongCat 数字人发布：唱歌、对谈、带货" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-615040&amp;lang=zh">LongCat 数字人发布：唱歌、对谈、带货</a></b><br><sub>LongCat-Video Avatar · @Meituan_LongCat · 🔖 167</sub><br>夜色中的歌手、访谈节目主持人和厨房里的带货主播轮番登场，每段配一句能力说明。美团用这支片子发布主打长视频的音频驱动模型 LongCat-Video-Avatar。</td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/1982083998852763838"><img src="https://pbs.twimg.com/amplify_video_thumb/1982076252665126912/img/4hbFcJRqr4aeVQ5J?format=webp&amp;name=small" alt="LongCat-Video 发布：四分多钟的夜间行车长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-763838&amp;lang=zh">LongCat-Video 发布：四分多钟的夜间行车长镜头</a></b><br><sub>LongCat-Video Base · @Meituan_LongCat · 🔖 189</sub><br>美团开源 LongCat-Video 时放出的一段四分多钟长镜头：车辆视角在夜间车流里一路向前，两旁是亮灯的高楼、树木和路灯，天上挂着月亮。帖子介绍这是一个支持文生视频、图生视频和视频续写的 13.6B 基础模型。</td><td width="33%" valign="top"><a href="https://x.com/Meituan_LongCat/status/2000929976917615040"><img src="https://pbs.twimg.com/amplify_video_thumb/2000928312307408898/img/wmNuK1GZge7N-QwF?format=webp&amp;name=small" alt="LongCat 数字人发布：唱歌、对谈、带货" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-615040&amp;lang=zh">LongCat 数字人发布：唱歌、对谈、带货</a></b><br><sub>LongCat-Video Avatar · @Meituan_LongCat · 🔖 167</sub><br>夜色中的歌手、访谈节目主持人和厨房里的带货主播轮番登场，每段配一句能力说明。美团用这支片子发布主打长视频的音频驱动模型 LongCat-Video-Avatar。</td><td width="33%"></td>
 </tr>
 </table>
 
@@ -232,7 +232,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=linoy_tsaban-350157&amp;lang=zh">三张夸张肖像轮流开口聊一只猫</a></b><br><sub>LongCat-Video Avatar 1.6 · @linoy_tsaban · 🔖 18</sub><br>三张造型夸张的肖像（卷发胡子男、猫头女士、大白胡子光头先生）轮流说一句关于丢猫的台词，其余两张同时变暗。作者用 Krea 2 LoRA 做肖像、Drama 3 配音，再用 LongCat-Video-Avatar 1.6 让它们开口。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=linoy_tsaban-350157&amp;lang=zh">三张夸张肖像轮流开口聊一只猫</a></b><br><sub>LongCat-Video Avatar 1.6 · @linoy_tsaban · 🔖 18</sub><br>三张造型夸张的肖像（卷发胡子男、猫头女士、大白胡子光头先生）轮流说一句关于丢猫的台词，其余两张同时变暗。作者用 Krea 2 LoRA 做肖像、Drama 3 配音，再用 LongCat-Video-Avatar 1.6 让它们开口。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -240,7 +240,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=victormustar-412356&amp;lang=zh">树懒、女子和鮟鱇鱼开口说话</a></b><br><sub>LongCat-Video Avatar 1.6 · @victormustar · 🔖 141</sub><br>穿丝绒外套的树懒、扎辫子的年轻女子和鱼脸潜水员依次开口，嘴型对得上。作者做了一个 Hugging Face 演示页，LongCat Avatar 1.6 用图片加音频就能生成说话视频。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=victormustar-412356&amp;lang=zh">树懒、女子和鮟鱇鱼开口说话</a></b><br><sub>LongCat-Video Avatar 1.6 · @victormustar · 🔖 141</sub><br>穿丝绒外套的树懒、扎辫子的年轻女子和鱼脸潜水员依次开口，嘴型对得上。作者做了一个 Hugging Face 演示页，LongCat Avatar 1.6 用图片加音频就能生成说话视频。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -248,7 +248,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/LatentSpacer/status/2123340773852615150"><img src="https://pbs.twimg.com/amplify_video_thumb/2123340637940445184/img/mtSuMOTpdasOT9TE?format=webp&amp;name=small" alt="黑猩猩电台主播讲解 LongCat Avatar" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=latentspacer-615150&amp;lang=zh">黑猩猩电台主播讲解 LongCat Avatar</a></b><br><sub>LongCat-Video Avatar 1.6 · @LatentSpacer · 🔖 98</sub><br>戴耳机的黑猩猩电台主播主持一档聊“会说话的照片”的深夜热线节目，先后接进两位黑猩猩听众的来电，旁边弹出模型输入和分段接续的示意图。作者把 LongCat Video Avatar 1.6 移植到 ComfyUI，用首帧图、提示词和语音驱动这个说话角色。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/LatentSpacer/status/2123340773852615150"><img src="https://pbs.twimg.com/amplify_video_thumb/2123340637940445184/img/mtSuMOTpdasOT9TE?format=webp&amp;name=small" alt="黑猩猩电台主播讲解 LongCat Avatar" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=latentspacer-615150&amp;lang=zh">黑猩猩电台主播讲解 LongCat Avatar</a></b><br><sub>LongCat-Video Avatar 1.6 · @LatentSpacer · 🔖 98</sub><br>戴耳机的黑猩猩电台主播主持一档聊“会说话的照片”的深夜热线节目，先后接进两位黑猩猩听众的来电，旁边弹出模型输入和分段接续的示意图。作者把 LongCat Video Avatar 1.6 移植到 ComfyUI，用首帧图、提示词和语音驱动这个说话角色。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -256,7 +256,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pu-pxj58kF4"><img src="https://i.ytimg.com/vi/pu-pxj58kF4/maxresdefault.jpg" alt="AI 驻唱歌手完整唱完一首歌" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=yt-pu-pxj58kf4&amp;lang=zh">AI 驻唱歌手完整唱完一首歌</a></b><br><sub>LongCat-Video Avatar 1.6 · @Donny M</sub><br>戴眼镜的金发 AI 歌手在烛光酒廊里唱完一首近五分钟的歌，在钢琴旁倚唱、手持话筒坐唱、扶话筒架站唱之间切换。作者称用 Wan2GP 里的 LongCat Avatar 1.6，从五张静帧和分离出的人声生成，分段渲染后在停顿处接起来，烛光闪动是后加的。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=pu-pxj58kF4"><img src="https://i.ytimg.com/vi/pu-pxj58kF4/maxresdefault.jpg" alt="AI 驻唱歌手完整唱完一首歌" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=yt-pu-pxj58kf4&amp;lang=zh">AI 驻唱歌手完整唱完一首歌</a></b><br><sub>LongCat-Video Avatar 1.6 · @Donny M</sub><br>戴眼镜的金发 AI 歌手在烛光酒廊里唱完一首近五分钟的歌，在钢琴旁倚唱、手持话筒坐唱、扶话筒架站唱之间切换。作者称用 Wan2GP 里的 LongCat Avatar 1.6，从五张静帧和分离出的人声生成，分段渲染后在停顿处接起来，烛光闪动是后加的。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -264,7 +264,7 @@ black line sketch style, an airplane flies through the sky, leaving a white trai
 
 <table>
 <tr>
-<td width="33%" valign="top"><p align="center"><a href="https://x.com/Meituan_LongCat/status/2059998123674452350"><img src="https://pbs.twimg.com/amplify_video_thumb/2059913450059681793/img/FYQT1zmZHA7H3UOk?format=webp&amp;name=small" alt="主人晚归，小橘猫开口闹脾气" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=meituan_longcat-452350&amp;lang=zh">主人晚归，小橘猫开口闹脾气</a></b><br><sub>LongCat-Video Avatar 1.5 · @Meituan_LongCat · 🔖 2</sub><br>画面打着“你回家晚了”的第一视角字幕，毛茸茸的小橘猫对着镜头开口，最后黑底字卡问你打算怎么办。这是美团为 LongCat-Video-Avatar 1.5 做的官方演示。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><p align="center"><a href="https://x.com/Meituan_LongCat/status/2059998123674452350"><img src="https://pbs.twimg.com/amplify_video_thumb/2059913450059681793/img/FYQT1zmZHA7H3UOk?format=webp&amp;name=small" alt="主人晚归，小橘猫开口闹脾气" width="52%"></a></p><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=meituan_longcat-452350&amp;lang=zh">主人晚归，小橘猫开口闹脾气</a></b><br><sub>LongCat-Video Avatar 1.5 · @Meituan_LongCat · 🔖 2</sub><br>画面打着“你回家晚了”的第一视角字幕，毛茸茸的小橘猫对着镜头开口，最后黑底字卡问你打算怎么办。这是美团为 LongCat-Video-Avatar 1.5 做的官方演示。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 

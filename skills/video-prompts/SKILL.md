@@ -7,8 +7,8 @@ description: Find real AI video examples and write better video prompts for a sp
 
 Data lives in the Awesome AI Video Prompts collection. Read it over HTTP:
 
-- Cases, models and taxonomy: `https://li-evan.github.io/awesome-opus-5.5-video-prompts/site/data.json`
-- Full prompts keyed by case id: `https://li-evan.github.io/awesome-opus-5.5-video-prompts/site/prompts.json`
+- Cases, models and taxonomy: `https://li-evan.github.io/awesome-ai-video-prompts/site/data.json`
+- Full prompts keyed by case id: `https://li-evan.github.io/awesome-ai-video-prompts/site/prompts.json`
 
 `data.json` holds `entries` (community cases), `open` (openly licensed official prompts), `templates` (fill-in prompts for common jobs, with models that fit), `moves` (camera moves, shot sizes and angles with a phrase for each), `models` (specs, numeric `num` fields such as `max_seconds` or `audio`, official `links.guide` and `prompt_guide`) and `categories`, `styles`, `techniques`, `modes`. In `prompts.json`, `remix_en` / `remix_zh` are our own prompts written from a case's footage.
 

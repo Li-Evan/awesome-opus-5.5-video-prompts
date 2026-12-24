@@ -7,9 +7,9 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0a09'/><circle cx='32' cy='32' r='11' fill='%23ff5b35'/></svg>">
 <title>Krea Realtime 视频提示词、案例与参数 · Awesome AI Video Prompts</title>
 <meta name="description" content="Krea 公开权重的 14B 实时视频模型，在 Wan 2.1 基础上改成，边生成边播放（官方称单张 B200 每秒 11 帧，约 1 秒看到第一帧）。生成途中能改提示词，也能给视频或摄像头画面换风格。">
-<link rel="canonical" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/krea-realtime.html">
-<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/krea-realtime.html">
-<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/zh-CN/m/krea-realtime.html">
+<link rel="canonical" href="https://li-evan.github.io/awesome-ai-video-prompts/zh-CN/m/krea-realtime.html">
+<link rel="alternate" hreflang="en" href="https://li-evan.github.io/awesome-ai-video-prompts/m/krea-realtime.html">
+<link rel="alternate" hreflang="zh-CN" href="https://li-evan.github.io/awesome-ai-video-prompts/zh-CN/m/krea-realtime.html">
 <meta property="og:title" content="Krea Realtime 视频提示词、案例与参数">
 <meta property="og:description" content="Krea 公开权重的 14B 实时视频模型，在 Wan 2.1 基础上改成，边生成边播放（官方称单张 B200 每秒 11 帧，约 1 秒看到第一帧）。生成途中能改提示词，也能给视频或摄像头画面换风格。">
 <meta property="og:image" content="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI.jpg">
@@ -30,11 +30,11 @@ ul{padding-left:18px;max-width:760px}.g{display:grid;grid-template-columns:repea
 details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:700}details details{border:0;padding:0 0 4px}details details summary{font-weight:400;font-size:13.5px;color:var(--muted)}footer{margin:60px 0 40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}</style>
 </head>
 <body>
-<header><div class="w"><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?lang=zh"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/m/krea-realtime.html">English</a></div></header>
+<header><div class="w"><a href="https://li-evan.github.io/awesome-ai-video-prompts/?lang=zh"><b>●</b> Awesome AI Video Prompts</a> · <a href="https://li-evan.github.io/awesome-ai-video-prompts/m/krea-realtime.html">English</a></div></header>
 <main class="w">
 <h1>Krea Realtime</h1>
 <p class="sum">Krea 公开权重的 14B 实时视频模型，在 Wan 2.1 基础上改成，边生成边播放（官方称单张 B200 每秒 11 帧，约 1 秒看到第一帧）。生成途中能改提示词，也能给视频或摄像头画面换风格。</p>
-<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=krea-realtime&amp;lang=zh">在画廊里看全部 4 个案例</a><a href="https://www.krea.ai/blog/krea-realtime-14b" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://huggingface.co/krea/krea-realtime-video" target="_blank" rel="noopener">Krea Realtime ↗</a></div>
+<div class="cta"><a class="p" href="https://li-evan.github.io/awesome-ai-video-prompts/?m=krea-realtime&amp;lang=zh">在画廊里看全部 4 个案例</a><a href="https://www.krea.ai/blog/krea-realtime-14b" target="_blank" rel="noopener">官方提示指南 ↗</a><a href="https://huggingface.co/krea/krea-realtime-video" target="_blank" rel="noopener">Krea Realtime ↗</a></div>
 <table><tr><td>最新版本</td><td>14B</td></tr><tr><td>发布时间</td><td>2025-10-20</td></tr><tr><td>哪里能用</td><td>权重在 Hugging Face 公开下载；用 Krea 的服务端代码或 diffusers 自己跑</td></tr><tr><td>价格</td><td>权重免费；显卡自备（建议 40GB 以上显存）</td></tr><tr><td>单条时长</td><td>官方没写时长上限；一段接一段连续生成长视频</td></tr><tr><td>分辨率</td><td>832×480（Krea 代码里用的尺寸）</td></tr><tr><td>输入方式</td><td>纯文字、图生视频、视频输入与编辑</td></tr></table>
 <p class="sum">Hugging Face 上权重标的是 Apache-2.0，但 GitHub 里的推理代码是 CC BY-NC-SA 4.0（不许商用），商用前要看清楚。Krea 自己说复杂运镜做不好，出来的结果变化也偏少。拿一张图当开头的功能只在演示服务代码里有，模型页面没提。</p>
 <h2>Krea Realtime 提示词怎么写</h2>
@@ -45,10 +45,10 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 <h3>别这样写</h3><ul><li>复杂运镜，Krea 自己说这个模型做不好。</li><li>长时间生成只给一句很短的提示词。</li></ul>
 <h2>社区案例（4）</h2>
 <div class="g">
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=krea_ai-988747&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="" loading="lazy"><b>Krea Realtime 开源发布短片</b><small>@krea_ai · <span style="white-space:nowrap">2025-10-20</span> · 厂商演示</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=erwannmillon-034663&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="" loading="lazy"><b>实时画布演示：拖动椭圆控制跑车</b><small>@ErwannMillon · <span style="white-space:nowrap">2025-10-13</span> · 厂商演示</small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=fffiloni-666424&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="" loading="lazy"><b>宇航员穿行雾气丛林</b><small>@fffiloni · <span style="white-space:nowrap">2026-06-26</span></small></a>
-<a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=ericxtang-136165&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="" loading="lazy"><b>实时生成小狗，加风格 LoRA 前后对比</b><small>@ericxtang · <span style="white-space:nowrap">2025-12-07</span></small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=krea_ai-988747&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1980348781506723841/img/-eGBvQn6Bxxk-fgI?format=webp&amp;name=small" alt="" loading="lazy"><b>Krea Realtime 开源发布短片</b><small>@krea_ai · <span style="white-space:nowrap">2025-10-20</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=erwannmillon-034663&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1977821015410610176/img/p6VVWJmMTWzWb8CS?format=webp&amp;name=small" alt="" loading="lazy"><b>实时画布演示：拖动椭圆控制跑车</b><small>@ErwannMillon · <span style="white-space:nowrap">2025-10-13</span> · 厂商演示</small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=fffiloni-666424&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/2070416127138660352/img/VYzAZntnw0wII4-V?format=webp&amp;name=small" alt="" loading="lazy"><b>宇航员穿行雾气丛林</b><small>@fffiloni · <span style="white-space:nowrap">2026-06-26</span></small></a>
+<a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=ericxtang-136165&amp;lang=zh"><img src="https://pbs.twimg.com/amplify_video_thumb/1997722014967058432/img/JF5wImAq0haTUPfN?format=webp&amp;name=small" alt="" loading="lazy"><b>实时生成小狗，加风格 LoRA 前后对比</b><small>@ericxtang · <span style="white-space:nowrap">2025-12-07</span></small></a>
 </div>
 <footer>提示词、视频和封面归原作者所有，这里引用并附原帖链接。最后更新于 2026-12-22。</footer>
 </main>

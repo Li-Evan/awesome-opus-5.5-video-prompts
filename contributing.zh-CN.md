@@ -20,7 +20,7 @@
 - **你自己的作品**：可以逐字附上完整提示词（`access: full`）。
 - **开放协议的官方提示词**（模型厂商文档，CC BY、MIT、Apache 等）：放进 `data/open/`，写明来源和协议，再跑一次 `uv run scripts/sync_licenses.py`，把协议原文存进 `licenses/`。
 - **别人的帖子**：不要把他的提示词抄进来。填 `access: post`（提示词在原帖里）或 `access: none`，做法用自己的话写进 `craft`。
-- **作者本人**可以用[作者表单](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=add-prompt.yml)补上自己的提示词。
+- **作者本人**可以用[作者表单](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=add-prompt.yml)补上自己的提示词。
 - **仿写**：`data/remix.yaml` 存的是本站看画面写的提示词，按案例 id 对应。展示时永远标明是本站写的、没跑过，绝不当成作者的。里面不写真人、品牌和影视游戏角色。
 
 ## 如何添加
@@ -70,7 +70,7 @@
 
 3. 提 Pull Request。一个 PR 放一个案例最方便审核。
 
-不想改 YAML？直接[提 issue](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new/choose)，贴上作者原帖链接。
+不想改 YAML？直接[提 issue](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new/choose)，贴上作者原帖链接。
 
 ## 新增或更新模型
 
@@ -103,4 +103,4 @@ remakes:
 
 预览播不了、原帖删了、信息有误，都可以提 issue 或 PR。每周有一个定时任务检查所有封面和预览，坏掉的会自动开 issue。
 
-作者如果希望撤下作品或调整署名，请用[作者申请表](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts/issues/new?template=creator-request.yml)，这类请求优先处理。
+作者如果希望撤下作品或调整署名，请用[作者申请表](https://github.com/Li-Evan/awesome-ai-video-prompts/issues/new?template=creator-request.yml)，这类请求优先处理。

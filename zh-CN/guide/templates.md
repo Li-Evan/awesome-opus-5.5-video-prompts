@@ -37,7 +37,7 @@
 
 用一个 8 秒镜头把一件产品拍得很高级。
 
-适合: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=product-hero&lang=zh)
+适合: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=product-hero&lang=zh)
 
 ```text
 微距特写：【产品，材质和颜色】立在【台面】上，【暗调 / 亮调】影棚。
@@ -55,7 +55,7 @@
 
 一支有钩子、有使用场景、有收尾的完整小广告。
 
-适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [万相](../models/wan.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=product-ad-15s&lang=zh)
+适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [万相](../models/wan.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=product-ad-15s&lang=zh)
 
 ```text
 15 秒竖屏广告，卖【产品】给【人群】。每个镜头里产品和配色保持一致。
@@ -74,7 +74,7 @@
 
 靠声音撑起一半观感的解压特写。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=food-asmr&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=food-asmr&lang=zh)
 
 ```text
 【食物】放在【砧板 / 平底锅 / 盘子】上的超微距。一把【刀 / 勺子 / 手】慢慢地【切开 / 浇上 / 掰开】它。
@@ -91,7 +91,7 @@
 
 像杂志大片动起来的穿搭短片。
 
-适合: [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [Veo](../models/veo.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=fashion-film&lang=zh)
+适合: [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [Veo](../models/veo.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=fashion-film&lang=zh)
 
 ```text
 模特穿着【服装：面料、颜色】，在【时间】走过【地点】。
@@ -108,7 +108,7 @@
 
 像随手拍的手机口播，看着不像广告。
 
-适合: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Grok Imagine](../models/grok-imagine.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=ugc-testimonial&lang=zh)
+适合: [Veo](../models/veo.md) · [Seedance](../models/seedance.md) · [Grok Imagine](../models/grok-imagine.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=ugc-testimonial&lang=zh)
 
 ```text
 竖屏手机自拍。【人物：年龄、发型、日常穿着】坐在【生活场景】里，自然窗光，轻微手持晃动。
@@ -125,7 +125,7 @@
 
 一问一答加反应的街访。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Gemini Omni](../models/gemini-omni.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=street-interview&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Gemini Omni](../models/gemini-omni.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=street-interview&lang=zh)
 
 ```text
 【热闹地点】的街头采访，【时间】。手持镜头，浅景深，话筒伸进画面。
@@ -142,7 +142,7 @@
 
 用表情和两句台词撑起张力的小场景。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=dialogue-scene&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=dialogue-scene&lang=zh)
 
 ```text
 【场景、时间、天气】。【角色甲：长相、穿着】和【角色乙：长相、穿着】【面对面 / 并排】坐着。
@@ -160,7 +160,7 @@
 
 从安静到爆发、同一个主角贯穿的预告片。
 
-适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [万相](../models/wan.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=trailer-30s&lang=zh)
+适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [万相](../models/wan.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=trailer-30s&lang=zh)
 
 ```text
 原创【类型】电影的 30 秒预告。主角每个镜头都出现：【长相、发型、穿着、一个特别的细节】。
@@ -178,7 +178,7 @@
 
 一口气飞过好几个空间的连续镜头。
 
-适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [Veo](../models/veo.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=one-take-tour&lang=zh)
+适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [Veo](../models/veo.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=one-take-tour&lang=zh)
 
 ```text
 一镜到底的 FPV 无人机镜头，不剪辑。从【开场细节】开始，拉远穿过【门 / 窗】
@@ -195,7 +195,7 @@
 
 看得清空间关系的追逐。
 
-适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=chase&lang=zh)
+适合: [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=chase&lang=zh)
 
 ```text
 【逃跑者】在【有障碍的地点】被【追赶者】追。画面方向始终从左往右。
@@ -212,7 +212,7 @@
 
 让图 A 有过程地变成图 B。
 
-适合: [可灵](../models/kling.md) · [Vidu](../models/vidu.md) · [Veo](../models/veo.md) · [PixVerse](../models/pixverse.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=transformation&lang=zh)
+适合: [可灵](../models/kling.md) · [Vidu](../models/vidu.md) · [Veo](../models/veo.md) · [PixVerse](../models/pixverse.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=transformation&lang=zh)
 
 ```text
 首帧：【图 A】。尾帧：【图 B】。
@@ -229,7 +229,7 @@
 
 原创角色的手绘动画风打斗。
 
-适合: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=anime-fight&lang=zh)
+适合: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=anime-fight&lang=zh)
 
 ```text
 手绘日式动画，线条硬朗，有限动画的节奏加夸张拖影。两个原创角色：
@@ -246,7 +246,7 @@
 
 三个节拍讲一个手作感的小故事。
 
-适合: [Veo](../models/veo.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [PixVerse](../models/pixverse.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=clay-short&lang=zh)
+适合: [Veo](../models/veo.md) · [海螺（MiniMax H3）](../models/hailuo.md) · [PixVerse](../models/pixverse.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=clay-short&lang=zh)
 
 ```text
 黏土定格动画，黏土上看得见指纹，略带 12 帧的顿挫感。
@@ -263,7 +263,7 @@
 
 一个动物行为配上沉稳旁白。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=nature-doc&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=nature-doc&lang=zh)
 
 ```text
 自然纪录片。黎明时分长焦拍摄【栖息地】里的【动物】，冷空气里能看到呼出的白气。
@@ -280,7 +280,7 @@
 
 让画面踩在你自己的歌上。
 
-适合: [Seedance](../models/seedance.md) · [万相](../models/wan.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=music-video&lang=zh)
+适合: [Seedance](../models/seedance.md) · [万相](../models/wan.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=music-video&lang=zh)
 
 ```text
 给【音频 1】做 MV，【曲风】，【速度】BPM。表演者：【造型】（来自【图片 1】）。
@@ -296,7 +296,7 @@
 
 一张图轻轻动起来，画面内容不变。
 
-适合: [Midjourney 视频](../models/midjourney-video.md) · [Grok Imagine](../models/grok-imagine.md) · [可灵](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=animate-still&lang=zh)
+适合: [Midjourney 视频](../models/midjourney-video.md) · [Grok Imagine](../models/grok-imagine.md) · [可灵](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=animate-still&lang=zh)
 
 ```text
 让这张图动起来。只有这些在动：【微风吹动头发和衣角】、【蒸汽 / 云 / 水】、
@@ -312,7 +312,7 @@
 
 一个角色的脸、衣服、道具在小故事里保持一致。
 
-适合: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [HappyHorse](../models/happyhorse.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=character-refs&lang=zh)
+适合: [Seedance](../models/seedance.md) · [Vidu](../models/vidu.md) · [HappyHorse](../models/happyhorse.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=character-refs&lang=zh)
 
 ```text
 【图片 1】是【角色名】，脸、发型、衣服保持完全一致。【图片 2】是【道具】。【图片 3】是【场景】。
@@ -328,7 +328,7 @@
 
 把手机实拍改成另一种画风，动作表演保留。
 
-适合: [Luma Ray](../models/luma-ray.md) · [Runway](../models/runway.md) · [万相](../models/wan.md) · [Gemini Omni](../models/gemini-omni.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=restyle&lang=zh)
+适合: [Luma Ray](../models/luma-ray.md) · [Runway](../models/runway.md) · [万相](../models/wan.md) · [Gemini Omni](../models/gemini-omni.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=restyle&lang=zh)
 
 ```text
 把输入视频改成【目标风格：水彩动画 / 黏土 / 70 年代胶片 / 雪夜】。
@@ -344,7 +344,7 @@
 
 全用代码画的 30 秒发布片，改起来很方便。
 
-适合: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=saas-launch&lang=zh)
+适合: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=saas-launch&lang=zh)
 
 ```text
 用 HyperFrames（或 Remotion）给【产品】做一支 30 秒、1920x1080 的发布视频，用 ./assets 里我的真实素材
@@ -360,7 +360,7 @@
 
 图示驱动、细节准确的讲解视频。
 
-适合: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=explainer-code&lang=zh)
+适合: [Claude Opus](../models/claude-opus.md) · [Claude Sonnet](../models/claude-sonnet.md) · [GPT](../models/gpt.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=explainer-code&lang=zh)
 
 ```text
 用 60 秒动画（Manim 或 HTML Canvas）给【受众】讲清【主题】。先写旁白稿并逐条核对事实，再分五个场景。
@@ -375,7 +375,7 @@
 
 歌词逐帧踩着音乐动。
 
-适合: [Claude Opus](../models/claude-opus.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=lyric-kinetic&lang=zh)
+适合: [Claude Opus](../models/claude-opus.md) · [GPT](../models/gpt.md) · [Gemini](../models/gemini.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=lyric-kinetic&lang=zh)
 
 ```text
 用 Remotion 给 ./song.mp3 做 1080x1920 歌词视频。按字级时间戳转写，一次一行，
@@ -390,7 +390,7 @@
 
 给还不存在的游戏做一支复古预告。
 
-适合: [Claude Opus](../models/claude-opus.md) · [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=pixel-game&lang=zh)
+适合: [Claude Opus](../models/claude-opus.md) · [Seedance](../models/seedance.md) · [可灵](../models/kling.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=pixel-game&lang=zh)
 
 ```text
 给原创游戏【名字】做 16-bit 像素风预告。主角：【像素角色描述】。
@@ -406,7 +406,7 @@
 
 房产宣传级别的安静空间漫游。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=interior-walkthrough&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Luma Ray](../models/luma-ray.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=interior-walkthrough&lang=zh)
 
 ```text
 稳定器缓慢走进【风格】的【建筑类型】，材质是【材料】。从【入口】进来，经过【房间】，
@@ -422,7 +422,7 @@
 
 一个让人发毛、最后一秒兑现的镜头。
 
-适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [看真实案例](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?tp=horror-tension&lang=zh)
+适合: [Veo](../models/veo.md) · [可灵](../models/kling.md) · [Seedance](../models/seedance.md) · [看真实案例](https://li-evan.github.io/awesome-ai-video-prompts/?tp=horror-tension&lang=zh)
 
 ```text
 夜里的【普通场景】固定机位，只有一盏灯。【人物】在做【日常小事】。

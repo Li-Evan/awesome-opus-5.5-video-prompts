@@ -1,6 +1,6 @@
 # Step-Video
 
-[← 全部模型](../../README.zh-CN.md) · [English](../../models/step-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-opus-5.5-video-prompts/?m=step-video&lang=zh)
+[← 全部模型](../../README.zh-CN.md) · [English](../../models/step-video.md) · **简体中文** · [在画廊里打开](https://li-evan.github.io/awesome-ai-video-prompts/?m=step-video&lang=zh)
 
 > 阶跃星辰开源的 30B 模型：文生视频约 8 秒，图生视频约 4 秒，中英文提示词都支持；大约需要 80GB 显存。
 
@@ -388,7 +388,7 @@ Stable picture, smooth motion, realistic details. A white-haired calligrapher in
 
 <table>
 <tr>
-<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-304740&amp;lang=zh">全球创作者用 Step-Video 接力 24 小时的短片</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>一支创作者作品混剪，字幕多以“Imagine”开头：北极熊弹吉他、宇航员在月球上玩红球、一家人围桌吃饭、兵马俑前的古装长者、在城市上空跃起的海豚。片尾写明这是全球创作者用 Step-Video 经 24 小时接力做成的。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-304740&amp;lang=zh">全球创作者用 Step-Video 接力 24 小时的短片</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 6</sub><br>一支创作者作品混剪，字幕多以“Imagine”开头：北极熊弹吉他、宇航员在月球上玩红球、一家人围桌吃饭、兵马俑前的古装长者、在城市上空跃起的海豚。片尾写明这是全球创作者用 Step-Video 经 24 小时接力做成的。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -396,7 +396,7 @@ Stable picture, smooth motion, realistic details. A white-haired calligrapher in
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891524789442920741"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z?format=webp&amp;name=small" alt="蓝色舞台芭蕾群舞长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-920741&amp;lang=zh">蓝色舞台芭蕾群舞长镜头</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 38</sub><br>蓝色灯光的舞台上，穿白色舞裙的领舞在中间起舞，身后左右两排舞者整齐摆臂。这是阶跃星辰发布 Step-Video-T2V 时放出的 8 秒无声短片。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891524789442920741"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891524253469794304/pu/img/VRC9Jz8AXwgWOa_z?format=webp&amp;name=small" alt="蓝色舞台芭蕾群舞长镜头" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-920741&amp;lang=zh">蓝色舞台芭蕾群舞长镜头</a></b><br><sub>Step-Video T2V · @StepFun_ai · 🔖 38</sub><br>蓝色灯光的舞台上，穿白色舞裙的领舞在中间起舞，身后左右两排舞者整齐摆臂。这是阶跃星辰发布 Step-Video-T2V 时放出的 8 秒无声短片。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
@@ -404,7 +404,7 @@ Stable picture, smooth motion, realistic details. A white-haired calligrapher in
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891527027624391148"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891525794939416576/pu/img/jmyTctZpCwbtDq6K?format=webp&amp;name=small" alt="发光水花化作跃起的海豚" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-opus-5.5-video-prompts/?p=stepfun_ai-391148&amp;lang=zh">发光水花化作跃起的海豚</a></b><br><sub>Step-Video · @StepFun_ai · 🔖 8</sub><br>发光的水花在黑暗中聚成跃起的海豚，随后是海豚潜入清澈蓝水的画面。阶跃星辰开放 Step-Video-T2V 免费使用时发布。</td><td width="33%"></td><td width="33%"></td>
+<td width="33%" valign="top"><a href="https://x.com/StepFun_ai/status/1891527027624391148"><img src="https://pbs.twimg.com/ext_tw_video_thumb/1891525794939416576/pu/img/jmyTctZpCwbtDq6K?format=webp&amp;name=small" alt="发光水花化作跃起的海豚" width="100%"></a><br><b><a href="https://li-evan.github.io/awesome-ai-video-prompts/?p=stepfun_ai-391148&amp;lang=zh">发光水花化作跃起的海豚</a></b><br><sub>Step-Video · @StepFun_ai · 🔖 8</sub><br>发光的水花在黑暗中聚成跃起的海豚，随后是海豚潜入清澈蓝水的画面。阶跃星辰开放 Step-Video-T2V 免费使用时发布。</td><td width="33%"></td><td width="33%"></td>
 </tr>
 </table>
 
